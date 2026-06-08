@@ -1,0 +1,28 @@
+{
+  "home": {
+    "title": "PokéWiki",
+    "searchPlaceholder": "Buscar Pokémon...",
+    "searchEmpty": "No se encontraron resultados",
+    "searchByNumber": "Busca por nombre o número nacional"
+  },
+  "pokemon": {
+    "nationalNumber": "#{number}",
+    "noResults": "No se encontró ningún Pokémon",
+    "backToHome": "Volver al inicio",
+    "stats": "Estadísticas",
+    "info": "Información",
+    "height": "Altura",
+    "weight": "Peso",
+    "baseExp": "Exp. base",
+    "abilities": "Habilidades",
+    "hidden": "oculta",
+    "evolution": "Evolución",
+    "moves": "Movimientos",
+    "encounters": "Localizaciones",
+    "noEvolution": "Este Pokémon no evoluciona"
+  },
+  "common": {
+    "close": "Cerrar",
+    "search": "Buscar"
+  }
+}
