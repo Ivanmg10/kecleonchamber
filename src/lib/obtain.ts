@@ -21,8 +21,32 @@ export interface ObtainMethods {
   evolution: string | null
   breeding: string | null
   transfer: string | null
-  locations: { name: string; method: string }[]
+  locations: { method: string; areas: string[]; details: { area: string; minLevel: number; maxLevel: number; chance: number }[] }[]
+  giftDescriptions: Record<string, string>
   gameNotes: { game: string; note: string }[]
+  eggGroups: string[]
+  hatchCounter: number | null
+  genderRate: number
+  genderName: string
+}
+
+export const ENCOUNTER_METHODS: Record<string, { es: string; en: string }> = {
+  walk: { es: "A pie", en: "Walking" },
+  "old-rod": { es: "Caña vieja", en: "Old Rod" },
+  "good-rod": { es: "Caña buena", en: "Good Rod" },
+  "super-rod": { es: "Supercaña", en: "Super Rod" },
+  surf: { es: "Surf", en: "Surf" },
+  "rock-smash": { es: "Golpe roca", en: "Rock Smash" },
+  headbutt: { es: "Golpe cabeza", en: "Headbutt" },
+  gift: { es: "Regalo", en: "Gift" },
+  "only-one": { es: "Único", en: "Only one" },
+  "sos-calling": { es: "Llamada SOS", en: "SOS Calling" },
+  "tall-grass": { es: "Hierba alta", en: "Tall grass" },
+  "dark-grass": { es: "Hierba oscura", en: "Dark grass" },
+  "yellow-flowers": { es: "Flores amarillas", en: "Yellow flowers" },
+  "purple-flowers": { es: "Flores moradas", en: "Purple flowers" },
+  "red-flowers": { es: "Flores rojas", en: "Red flowers" },
+  "rough-terrain": { es: "Terreno escarpado", en: "Rough terrain" },
 }
 
 interface ObtainTranslations {
@@ -113,7 +137,11 @@ export function computeObtainMethods(
     evolutionStages: EvolutionStage[][]
     selectedGen: number
     availableGens: number[]
-    encounters: { game: string; location: string; method: string }[]
+    encounters: { game: string; location: string; method: string; minLevel: number; maxLevel: number; chance: number }[]
+    eggGroups: string[]
+    hatchCounter: number | null
+    genderRate: number
+    genderName: string
   },
   t: ObtainTranslations
 ): ObtainMethods {
@@ -158,15 +186,42 @@ export function computeObtainMethods(
 
   const filtered = encounters.filter((e) => VERSION_GEN[e.game] === selectedGen)
   const seen = new Set<string>()
-  const locations: { name: string; method: string }[] = []
+  const byMethod = new Map<string, { area: string; minLevel: number; maxLevel: number; chance: number }[]>()
   for (const e of filtered) {
-    const key = formatLocation(e.location).toLowerCase()
+    const normalizedMethod = e.method.toLowerCase().replace(/\s+/g, "-")
+    const area = formatLocation(e.location)
+    const key = `${normalizedMethod}|${area.toLowerCase()}`
     if (!seen.has(key)) {
       seen.add(key)
-      locations.push({ name: formatLocation(e.location), method: e.method })
+      if (!byMethod.has(normalizedMethod)) {
+        byMethod.set(normalizedMethod, [])
+      }
+      byMethod.get(normalizedMethod)!.push({
+        area,
+        minLevel: e.minLevel,
+        maxLevel: e.maxLevel,
+        chance: e.chance,
+      })
     }
   }
-  locations.sort((a, b) => a.name.localeCompare(b.name))
+  const locations: ObtainMethods["locations"] = []
+  for (const [method, details] of byMethod) {
+    details.sort((a, b) => a.area.localeCompare(b.area))
+    locations.push({ method, areas: details.map((d) => d.area), details })
+  }
+  locations.sort((a, b) => a.method.localeCompare(b.method))
+
+  const giftDescriptions: Record<string, string> = {}
+  for (const e of filtered) {
+    const normalizedMethod = e.method.toLowerCase().replace(/\s+/g, "-")
+    if (normalizedMethod === "gift" || normalizedMethod === "only-one") {
+      const area = formatLocation(e.location)
+      const prefix = normalizedMethod === "gift" ? "Regalo" : "Único"
+      if (!giftDescriptions[e.game]) {
+        giftDescriptions[e.game] = `Recibir como ${prefix.toLowerCase()} en ${area}`
+      }
+    }
+  }
 
   const gameNotes: { game: string; note: string }[] = []
 
@@ -195,5 +250,5 @@ export function computeObtainMethods(
     }
   }
 
-  return { evolution, breeding, transfer, locations, gameNotes }
+  return { evolution, breeding, transfer, locations, giftDescriptions, gameNotes, eggGroups: params.eggGroups, hatchCounter: params.hatchCounter, genderRate: params.genderRate, genderName: params.genderName }
 }

@@ -40,4 +40,5 @@ export const TYPE_NAMES_ES: Record<string, string> = {
   dark: "Siniestro",
   fairy: "Hada",
   stellar: "Astral",
+  shadow: "Sombra",
 }

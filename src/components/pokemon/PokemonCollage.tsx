@@ -66,7 +66,6 @@ export function PokemonCollage({ gen }: Props) {
   return (
     <div className="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
       <div className="absolute inset-0 bg-background/70 dark:bg-muted/30" />
-      {/* Radial gradient for smooth edges */}
       <div
         className="absolute inset-0"
         style={{

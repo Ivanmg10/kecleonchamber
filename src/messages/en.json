@@ -56,11 +56,19 @@
     "tradeFrom": "Trade from {source}",
     "breedingIncense": "Breed: breed {parent} with incense",
     "breedingWith": "Breed: with {line}",
-    "itsEvolution": "its evolution"
+    "itsEvolution": "its evolution",
+    "walk": "Walking",
+    "surf": "Surf",
+    "rod": "Fishing",
+    "gift": "Gift",
+    "only-one": "Unique",
+    "headbutt": "Headbutt",
+    "rock-smash": "Rock Smash"
   },
   "header": {
     "gen": "Gen",
-    "pokedex": "Pokédex"
+    "pokedex": "Pokédex",
+    "breeding": "Breeding"
   },
   "pokedex": {
     "title": "Pokédex",

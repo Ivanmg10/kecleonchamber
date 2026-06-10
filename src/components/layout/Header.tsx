@@ -4,7 +4,7 @@ import { useState, useEffect, useCallback } from "react"
 import { useRouter, useParams, usePathname } from "next/navigation"
 import { useLocale, useTranslations } from "next-intl"
 import { motion } from "framer-motion"
-import { Search, ChevronDown, BookOpen } from "lucide-react"
+import { Search, ChevronDown, BookOpen, Egg } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { ThemeToggle } from "@/components/theme/ThemeToggle"
 import { SpotlightSearch } from "@/components/search/SpotlightSearch"
@@ -150,6 +150,15 @@ export function Header() {
           >
             <BookOpen className="size-4" />
             <span className="hidden sm:inline">{t("header.pokedex")}</span>
+          </Link>
+
+          {/* Breeding link */}
+          <Link
+            href={`/${locale}/${currentGen}/breeding`}
+            className="flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground hover:bg-muted/50"
+          >
+            <Egg className="size-4" />
+            <span className="hidden sm:inline">{t("header.breeding")}</span>
           </Link>
 
           {/* Search trigger button */}

@@ -5,20 +5,62 @@ import { useTranslations } from "next-intl"
 import { cn } from "@/lib/utils"
 import { VERSION_GEN, VERSION_GRADIENT, GEN_ALL_GAMES } from "@/lib/generations"
 import type { ObtainMethods } from "@/lib/obtain"
-import { formatLocation } from "@/lib/obtain"
-import { ArrowRightLeft, Egg, Repeat, MapPin, Gift, Star } from "lucide-react"
+import { formatLocation, ENCOUNTER_METHODS } from "@/lib/obtain"
+import Link from "next/link"
+import { useParams } from "next/navigation"
+
+const EGG_GROUP_LABELS: Record<string, { es: string; en: string }> = {
+  monster: { es: "Monstruo", en: "Monster" },
+  "water1": { es: "Agua 1", en: "Water 1" },
+  bug: { es: "Bicho", en: "Bug" },
+  flying: { es: "Volador", en: "Flying" },
+  ground: { es: "Campo", en: "Field" },
+  fairy: { es: "Hada", en: "Fairy" },
+  plant: { es: "Planta", en: "Grass" },
+  humanshape: { es: "Humanoide", en: "Human-Like" },
+  "water3": { es: "Agua 3", en: "Water 3" },
+  mineral: { es: "Mineral", en: "Mineral" },
+  indeterminate: { es: "Amorfo", en: "Amorphous" },
+  "water2": { es: "Agua 2", en: "Water 2" },
+  ditto: { es: "Ditto", en: "Ditto" },
+  dragon: { es: "Dragón", en: "Dragon" },
+  "no-eggs": { es: "Desconocido", en: "Undiscovered" },
+}
+
+interface EncounterData {
+  game: string
+  location: string
+  method: string
+  minLevel: number
+  maxLevel: number
+  chance: number
+}
 
 interface Props {
   obtainMethods: ObtainMethods
   selectedGen: number | null
-  encounters: { game: string; location: string; method: string }[]
+  encounters: EncounterData[]
+  locale: string
 }
 
-export function EncounterSection({ obtainMethods, selectedGen, encounters }: Props) {
-  const t = useTranslations("pokemon")
-  const [selectedGame, setSelectedGame] = useState<string | null>(null)
+function methodStyles(method: string) {
+  const m = method.toLowerCase().replace(/\s+/g, "-")
+  if (m === "gift") return "text-blue-400"
+  if (m === "only-one") return "text-yellow-400"
+  if (m.includes("rod")) return "text-cyan-400"
+  if (m === "surf") return "text-blue-500"
+  if (m === "walk" || m.startsWith("tall-grass") || m.startsWith("dark-grass") || m.startsWith("yellow") || m.startsWith("purple") || m.startsWith("red-")) return "text-green-500"
+  if (m === "rock-smash") return "text-orange-500"
+  if (m === "headbutt") return "text-emerald-500"
+  return "text-muted-foreground"
+}
 
-  const { evolution, breeding, transfer, locations, gameNotes } = obtainMethods
+export function EncounterSection({ obtainMethods, selectedGen, encounters, locale }: Props) {
+  const [selectedGame, setSelectedGame] = useState<string | null>(null)
+  const params = useParams()
+  const currentLocale = typeof params?.locale === "string" ? params.locale : locale
+
+  const { evolution, breeding, transfer, locations, gameNotes, giftDescriptions, eggGroups, hatchCounter, genderRate, genderName } = obtainMethods
 
   const noteMap = useMemo(() => {
     const map = new Map<string, string>()
@@ -29,22 +71,34 @@ export function EncounterSection({ obtainMethods, selectedGen, encounters }: Pro
   }, [gameNotes])
 
   const allGames = selectedGen != null ? (GEN_ALL_GAMES[selectedGen] ?? []) : []
-
   const activeGame = selectedGame ?? allGames[0] ?? null
 
-  const filteredLocations = (() => {
+  const filteredLocations = useMemo(() => {
     if (!activeGame) return locations
-    return locations.filter((loc) =>
-      encounters.some(
-        (e) =>
-          e.game === activeGame &&
-          formatLocation(e.location) === loc.name &&
-          VERSION_GEN[e.game] === selectedGen
-      )
-    )
-  })()
+
+    return locations
+      .map((group) => {
+        const filteredDetails = group.details.filter((d) =>
+          encounters.some(
+            (e) =>
+              e.game === activeGame &&
+              formatLocation(e.location) === d.area &&
+              e.method.toLowerCase().replace(/\s+/g, "-") === group.method
+          )
+        )
+        if (filteredDetails.length === 0) return null
+        return {
+          method: group.method,
+          areas: filteredDetails.map((d) => d.area),
+          details: filteredDetails,
+        }
+      })
+      .filter((g): g is { method: string; areas: string[]; details: { area: string; minLevel: number; maxLevel: number; chance: number }[] } => g != null)
+  }, [activeGame, locations, encounters])
 
   const activeNote = activeGame ? noteMap.get(activeGame) ?? null : null
+
+  const specialNote = activeGame ? (giftDescriptions[activeGame] ?? null) : null
 
   const hasAny = evolution || breeding || transfer || locations.length > 0 || gameNotes.length > 0
   if (!hasAny) return null
@@ -54,9 +108,9 @@ export function EncounterSection({ obtainMethods, selectedGen, encounters }: Pro
       {/* Game filter */}
       {allGames.length > 1 && (
         <div className="flex flex-wrap gap-1.5">
-            {allGames.map((game) => {
-              const grad = VERSION_GRADIENT[game] ?? "from-muted to-muted"
-              const isActive = selectedGame === game || (!selectedGame && game === allGames[0])
+          {allGames.map((game) => {
+            const grad = VERSION_GRADIENT[game] ?? "from-muted to-muted"
+            const isActive = selectedGame === game || (!selectedGame && game === allGames[0])
 
             return (
               <span
@@ -68,11 +122,9 @@ export function EncounterSection({ obtainMethods, selectedGen, encounters }: Pro
                 )}
               >
                 <button
-                  onClick={() =>
-                    setSelectedGame(selectedGame === game ? null : game)
-                  }
+                  onClick={() => setSelectedGame(selectedGame === game ? null : game)}
                   className={cn(
-                    "rounded-[10px] px-3 py-1 text-xs font-bold capitalize transition-all",
+                    "rounded-[10px] px-3 py-1 text-xs font-bold capitalize transition-all cursor-pointer",
                     isActive
                       ? `bg-gradient-to-r ${grad} text-white`
                       : "bg-muted/80 text-muted-foreground hover:bg-accent/60"
@@ -86,62 +138,129 @@ export function EncounterSection({ obtainMethods, selectedGen, encounters }: Pro
         </div>
       )}
 
-      {/* Info lines */}
+      {(evolution || breeding) && (
+        <hr className="border-border/40" />
+      )}
+
+      {/* Evolution / Breeding */}
       <div className="space-y-1.5">
         {evolution && (
-          <div className="flex items-center gap-2 rounded-lg border bg-card px-3 py-2 text-sm">
-            <ArrowRightLeft className="size-4 shrink-0 text-emerald-500" />
-            <span>{evolution}</span>
+          <div className="rounded-lg border border-emerald-500/20 bg-emerald-500/5 px-3 py-2 text-sm text-muted-foreground">
+            {evolution}
           </div>
         )}
         {breeding && (
-          <div className="flex items-center gap-2 rounded-lg border bg-card px-3 py-2 text-sm">
-            <Egg className="size-4 shrink-0 text-pink-400" />
-            <span>{breeding}</span>
-          </div>
-        )}
-        {transfer && (
-          <div className="flex items-center gap-2 rounded-lg border bg-card px-3 py-2 text-sm">
-            <Repeat className="size-4 shrink-0 text-amber-500" />
-            <span>{transfer}</span>
+          <div className="rounded-lg border border-pink-400/20 bg-pink-400/5 px-3 py-2 text-sm">
+            <p className="text-muted-foreground">{breeding}</p>
+            {eggGroups.length > 0 && !eggGroups.includes("no-eggs") && (
+              <div className="mt-2 space-y-1 border-t border-pink-400/10 pt-2">
+                <div className="flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground">
+                  <Link
+                    href={`/${currentLocale}/${typeof params?.gen === "string" ? params.gen : "9"}/breeding`}
+                    className="font-medium text-foreground/70 transition-colors hover:text-pink-400"
+                  >
+                    {locale === "es" ? "Grupo" : "Group"}:
+                  </Link>
+                  {eggGroups.map((g) => {
+                    const label = EGG_GROUP_LABELS[g]?.[locale as "es" | "en"] ?? g
+                    return (
+                      <Link
+                        key={g}
+                        href={`/${currentLocale}/${typeof params?.gen === "string" ? params.gen : "9"}/breeding/${g}`}
+                        className="rounded-md border border-border/50 bg-muted/30 px-1.5 py-0.5 transition-colors hover:border-pink-400/40 hover:bg-pink-400/5"
+                      >
+                        {label}
+                      </Link>
+                    )
+                  })}
+                </div>
+                {hatchCounter != null && (
+                  <p className="text-xs text-muted-foreground/70">
+                    {locale === "es" ? "Eclosión" : "Hatch"}: {hatchCounter} {locale === "es" ? "ciclos" : "cycles"} (~{hatchCounter * 257} {locale === "es" ? "pasos" : "steps"})
+                  </p>
+                )}
+                <p className="text-xs text-muted-foreground/70">
+                  {locale === "es" ? "Sexo" : "Gender"}:{" "}
+                  {genderName === "genderless" ? (locale === "es" ? "Sin sexo" : "Genderless") :
+                   genderName === "male-only" ? (locale === "es" ? "100% ♂" : "100% ♂") :
+                   genderName === "female-only" ? (locale === "es" ? "100% ♀" : "100% ♀") :
+                   `${((1 - genderRate / 8) * 100).toFixed(1)}% ♂ / ${((genderRate / 8) * 100).toFixed(1)}% ♀`}
+                </p>
+              </div>
+            )}
           </div>
         )}
       </div>
 
-      {(evolution || breeding || transfer) && (filteredLocations.length > 0 || activeNote) && (
+      {(((evolution || breeding) && (transfer || (!specialNote && filteredLocations.length > 0) || activeNote || specialNote)) || transfer || activeNote || specialNote || (!specialNote && filteredLocations.length > 0)) && (
         <hr className="border-border/40" />
       )}
 
-      {/* Game note */}
-      {activeNote && (
-        <div className="flex items-center gap-2 rounded-lg border bg-card px-3 py-2 text-sm">
-          <Repeat className="size-4 shrink-0 text-amber-500" />
-          <span>{activeNote}</span>
+      {/* Transfer */}
+      {transfer && (
+        <div className="rounded-lg border border-purple-500/20 bg-purple-500/5 px-3 py-2 text-sm text-muted-foreground">
+          {transfer}
         </div>
       )}
 
-      {/* Locations list */}
-      {filteredLocations.length > 0 && (
-        <div className="space-y-1">
-          {filteredLocations.map((loc) => {
-            const isGift = loc.method.toLowerCase() === "gift"
-            const isStar = loc.method.toLowerCase() === "only-one"
+      {/* Special note (hand-curated description) */}
+      {specialNote && (
+        <div className="rounded-lg border border-blue-400/30 bg-blue-400/5 px-3 py-2 text-sm text-muted-foreground">
+          {specialNote}
+        </div>
+      )}
+
+      {/* Game note (auto-generated trade/transfer note) */}
+      {activeNote && (
+        <div className="rounded-lg border border-amber-500/20 bg-amber-500/5 px-3 py-2 text-sm text-muted-foreground">
+          {activeNote}
+        </div>
+      )}
+
+      {/* Locations grouped by method — skip if special note covers it */}
+      {!specialNote && filteredLocations.length > 0 && (
+        <div className="space-y-2">
+          {filteredLocations.map((group) => {
+            const rawMethod = group.method
+            const methodLabel = ENCOUNTER_METHODS[rawMethod]
+              ? (ENCOUNTER_METHODS[rawMethod][locale as "es" | "en"] ?? rawMethod)
+              : rawMethod.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase())
+
+            const isGift = rawMethod === "gift" || rawMethod === "only-one"
+
             return (
               <div
-                key={loc.name}
-                className="flex items-center gap-2 rounded-lg border bg-card px-3 py-2 text-sm"
+                key={group.method}
+                className="flex items-start gap-2 rounded-lg border bg-card px-3 py-2.5 text-sm"
               >
-                {isGift ? (
-                  <Gift className="size-4 shrink-0 text-blue-400" />
-                ) : isStar ? (
-                  <Star className="size-4 shrink-0 text-yellow-400" />
-                ) : (
-                  <MapPin className="size-4 shrink-0 text-red-400" />
-                )}
-                <span>{loc.name}</span>
-                <span className="ml-auto shrink-0 text-[10px] capitalize text-muted-foreground">
-                  {isGift ? t("gift") : isStar ? t("unique") : ""}
+                <span className={cn("shrink-0 font-semibold", methodStyles(rawMethod))}>
+                  {methodLabel}
                 </span>
+                <div className="min-w-0">
+                  {isGift ? (
+                    <span className="text-muted-foreground">
+                      {group.areas.join(", ")}
+                    </span>
+                  ) : (
+                    <div className="space-y-0.5">
+                      {group.details.map((d) => (
+                        <div key={d.area} className="text-muted-foreground">
+                          {d.area}
+                          {d.minLevel != null && (
+                            <span className="ml-1 text-xs text-muted-foreground/60">
+                              nv.{d.minLevel}{d.maxLevel !== d.minLevel ? `-${d.maxLevel}` : ""}
+                            </span>
+                          )}
+                          {d.chance > 0 && d.chance < 100 && (
+                            <span className="ml-1 text-xs text-muted-foreground/60">
+                              {d.chance}%
+                            </span>
+                          )}
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
               </div>
             )
           })}

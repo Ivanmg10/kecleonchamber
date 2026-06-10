@@ -56,11 +56,19 @@
     "tradeFrom": "Intercambiar desde {source}",
     "breedingIncense": "Cría: criar {parent} con incienso",
     "breedingWith": "Cría: con {line}",
-    "itsEvolution": "su evolución"
+    "itsEvolution": "su evolución",
+    "walk": "A pie",
+    "surf": "Surf",
+    "rod": "Pesca",
+    "gift": "Regalo",
+    "only-one": "Único",
+    "headbutt": "Golpe cabeza",
+    "rock-smash": "Golpe roca"
   },
   "header": {
     "gen": "Gen",
-    "pokedex": "Pokédex"
+    "pokedex": "Pokédex",
+    "breeding": "Cría"
   },
   "pokedex": {
     "title": "Pokédex",

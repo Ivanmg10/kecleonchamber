@@ -47,7 +47,7 @@ interface Props {
   abilities: { name: string; isHidden: boolean }[]
   evolutionStages: EvolutionStage[][]
   rawMoves: RawMove[]
-  encounters: { game: string; location: string; method: string }[]
+  encounters: { game: string; location: string; method: string; minLevel: number; maxLevel: number; chance: number }[]
   obtainMethods: ObtainMethods
   selectedGen: number
   availableGens: number[]
@@ -434,6 +434,7 @@ export function PokemonContent({
                     obtainMethods={obtainMethods}
                     selectedGen={selectedGen}
                     encounters={encounters}
+                    locale={locale}
                   />
                 </div>
               </motion.div>

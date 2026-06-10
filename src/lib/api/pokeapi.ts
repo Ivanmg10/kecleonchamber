@@ -1,30 +1,43 @@
 import Pokedex from "pokedex-promise-v2"
+import { unstable_cache } from "next/cache"
 
 const P = new Pokedex()
 
-export async function getPokemonByName(name: string) {
-  try {
-    return await P.getPokemonByName(name)
-  } catch {
-    return null
-  }
-}
+export const getPokemonByName = unstable_cache(
+  async (name: string) => {
+    try {
+      return await P.getPokemonByName(name)
+    } catch {
+      return null
+    }
+  },
+  ["pkmn-by-name"],
+  { revalidate: 7200 }
+)
 
-export async function getPokemonSpeciesByName(name: string) {
-  try {
-    return await P.getPokemonSpeciesByName(name)
-  } catch {
-    return null
-  }
-}
+export const getPokemonSpeciesByName = unstable_cache(
+  async (name: string) => {
+    try {
+      return await P.getPokemonSpeciesByName(name)
+    } catch {
+      return null
+    }
+  },
+  ["pkmn-species"],
+  { revalidate: 7200 }
+)
 
-export async function getEvolutionChainById(id: number) {
-  try {
-    return await P.getEvolutionChainById(id)
-  } catch {
-    return null
-  }
-}
+export const getEvolutionChainById = unstable_cache(
+  async (id: number) => {
+    try {
+      return await P.getEvolutionChainById(id)
+    } catch {
+      return null
+    }
+  },
+  ["pkmn-evo-chain"],
+  { revalidate: 7200 }
+)
 
 export function extractEvolutionChainId(url: string): number {
   const parts = url.split("/").filter(Boolean)
@@ -232,7 +245,8 @@ export interface EncounterEntry {
   chance: number
 }
 
-export async function getEncounters(url: string): Promise<EncounterEntry[]> {
+export const getEncounters = unstable_cache(
+  async (url: string): Promise<EncounterEntry[]> => {
   try {
     const res = await fetch(url)
     if (!res.ok) return []
@@ -268,14 +282,18 @@ export async function getEncounters(url: string): Promise<EncounterEntry[]> {
   } catch {
     return []
   }
-}
+},
+  ["pkmn-encounters"],
+  { revalidate: 7200 }
+)
 
 export interface PokedexEntry {
   entryNumber: number
   slug: string
 }
 
-export async function getPokedexByName(name: string): Promise<PokedexEntry[]> {
+export const getPokedexByName = unstable_cache(
+  async (name: string): Promise<PokedexEntry[]> => {
   try {
     const res = await fetch(`https://pokeapi.co/api/v2/pokedex/${name}`)
     if (!res.ok) return []
@@ -292,5 +310,8 @@ export async function getPokedexByName(name: string): Promise<PokedexEntry[]> {
   } catch {
     return []
   }
-}
+},
+  ["pkmn-pokedex"],
+  { revalidate: 7200 }
+)
 

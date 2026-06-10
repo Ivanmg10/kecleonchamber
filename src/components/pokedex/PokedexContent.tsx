@@ -13,7 +13,7 @@ import {
 import { REGIONAL_DEX_NAMES, GAME_POKEDEX, NATIONAL_MAX, type DexType } from "@/lib/pokedex-data"
 import { GEN_SPRITE_GAME } from "@/lib/generations"
 import { useCaughtPokemon } from "@/hooks/useCaughtPokemon"
-import { fadeUp, fadeDown, staggerGrid, staggerGridItem } from "@/lib/animations"
+import { fadeUp, fadeDown } from "@/lib/animations"
 import type { PokemonSearchEntry } from "@/types/search"
 import searchIndex from "@/data/pokemon-search.json"
 import { ArrowLeft, Monitor, Search, X } from "lucide-react"
@@ -24,7 +24,7 @@ const typedIndex = searchIndex as PokemonSearchEntry[]
 interface Props {
   locale: string
   gen: number
-  regionalEntries: Record<string, string[]>
+  regionalEntries: Record<string, { slug: string; entryNumber: number }[]>
 }
 
 export function PokedexContent({ locale, gen, regionalEntries }: Props) {
@@ -63,11 +63,15 @@ export function PokedexContent({ locale, gen, regionalEntries }: Props) {
   const pokemonList = useMemo(() => {
     if (dexType === "regional") {
       const gameKey = selectedGame ?? defaultGameKey
-      const slugs = regionalEntries[gameKey]
-      if (!slugs || slugs.length === 0) return []
-      const slugSet = new Set(slugs)
+      const entries = regionalEntries[gameKey]
+      if (!entries || entries.length === 0) return []
       const bySlug = new Map(typedIndex.map((p) => [p.slug, p]))
-      return slugs.map((slug) => bySlug.get(slug)).filter((p): p is PokemonSearchEntry => p != null)
+      return entries
+        .map((e) => {
+          const pokemon = bySlug.get(e.slug)
+          return pokemon ? { ...pokemon, entryNumber: e.entryNumber } : null
+        })
+        .filter((p): p is PokemonSearchEntry & { entryNumber: number } => p != null)
     }
     const maxId = NATIONAL_MAX[gen]
     if (!maxId) return []
@@ -80,7 +84,8 @@ export function PokedexContent({ locale, gen, regionalEntries }: Props) {
     return pokemonList.filter((p) =>
       p.nameEs.toLowerCase().includes(q) ||
       p.nameEn.toLowerCase().includes(q) ||
-      p.nationalNumber.toLowerCase().includes(q)
+      p.nationalNumber.toLowerCase().includes(q) ||
+      ("entryNumber" in p && String(p.entryNumber).padStart(3, "0").includes(q))
     )
   }, [pokemonList, searchQuery])
 
@@ -267,10 +272,10 @@ export function PokedexContent({ locale, gen, regionalEntries }: Props) {
         <motion.div
           key={gridKey}
           className="grid grid-cols-3 gap-2 sm:grid-cols-4 sm:gap-3 md:grid-cols-6 lg:grid-cols-8"
-          variants={staggerGrid}
-          initial="hidden"
-          animate="visible"
-          exit={{ opacity: 0, transition: { duration: 0.15 } }}
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+          transition={{ duration: 0.15 }}
         >
           {filteredList.map((pokemon) => {
             const isCaught = caught.has(pokemon.id)
@@ -279,7 +284,10 @@ export function PokedexContent({ locale, gen, regionalEntries }: Props) {
             return (
               <motion.div
                 key={pokemon.id}
-                variants={staggerGridItem}
+                initial={{ opacity: 0, scale: 0.92 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true, margin: "-20px" }}
+                transition={{ duration: 0.2, ease: "easeOut" }}
                 className="group relative"
               >
                 <button
@@ -349,7 +357,9 @@ export function PokedexContent({ locale, gen, regionalEntries }: Props) {
                   </motion.div>
 
                   <span className="text-[11px] font-medium text-muted-foreground">
-                    {pokemon.nationalNumber}
+                    {dexType === "regional" && "entryNumber" in pokemon
+                      ? `#${String(pokemon.entryNumber).padStart(3, "0")}`
+                      : pokemon.nationalNumber}
                   </span>
                   <span className="line-clamp-1 text-xs font-semibold">
                     {locale === "es" ? pokemon.nameEs : pokemon.nameEn}

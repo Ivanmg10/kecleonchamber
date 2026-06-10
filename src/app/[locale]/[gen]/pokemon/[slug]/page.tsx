@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
-import { getTranslations } from "next-intl/server"
+import { getMessages, getTranslations } from "next-intl/server"
 import {
   getPokemonByName,
   getPokemonSpeciesByName,
@@ -64,7 +64,10 @@ export default async function PokemonPage({
   }
 
   const chainId = extractEvolutionChainId(species.evolution_chain.url)
-  const evolutionChain = await getEvolutionChainById(chainId)
+  const [evolutionChain, encountersRaw] = await Promise.all([
+    getEvolutionChainById(chainId),
+    getEncounters(pokemon.location_area_encounters),
+  ])
 
   const t = await getTranslations({ locale, namespace: "pokemon" })
 
@@ -109,7 +112,7 @@ export default async function PokemonPage({
     : []
 
   const rawMoves = extractMoves(pokemon)
-  const encounters = await getEncounters(pokemon.location_area_encounters)
+  const encounters = encountersRaw
 
   const flavorTextEntries = species.flavor_text_entries.map((e) => ({
     flavor_text: e.flavor_text,
@@ -136,12 +139,6 @@ export default async function PokemonPage({
   }
   availableGens.sort((a, b) => a - b)
 
-  const simpleEncounters = encounters.map((e) => ({
-    game: e.game,
-    location: e.location,
-    method: e.method,
-  }))
-
   const translations: Record<string, string> = {
     backToHome: t("backToHome"),
     abilities: t("abilities"),
@@ -156,20 +153,32 @@ export default async function PokemonPage({
     encounters: t("encounters"),
   }
 
-  const obtT = await getTranslations({ locale, namespace: "obtain" })
+  const obtMessages = await getMessages({ locale })
+  const obt = (obtMessages as { obtain: Record<string, string> }).obtain ?? {}
   const obtainTranslations = {
-    level: obtT("level"),
-    item: obtT("item"),
-    trade: obtT("trade"),
-    evolvesFrom: obtT("evolvesFrom"),
-    noTransferGen1_2: obtT("noTransferGen1_2"),
-    transferFromGen: obtT("transferFromGen"),
-    transferFromHome: obtT("transferFromHome"),
-    tradeFrom: obtT("tradeFrom"),
-    breedingIncense: obtT("breedingIncense"),
-    breedingWith: obtT("breedingWith"),
-    itsEvolution: obtT("itsEvolution"),
+    level: obt.level ?? "Level",
+    item: obt.item ?? "Item",
+    trade: obt.trade ?? "Trade",
+    evolvesFrom: obt.evolvesFrom ?? "Evolves from {name}",
+    noTransferGen1_2: obt.noTransferGen1_2 ?? "Not transferable from Gen I-II",
+    transferFromGen: obt.transferFromGen ?? "Transfer from {source}",
+    transferFromHome: obt.transferFromHome ?? "Transfer from Pokémon HOME",
+    tradeFrom: obt.tradeFrom ?? "Trade from {source}",
+    breedingIncense: obt.breedingIncense ?? "Breed {parent} with incense",
+    breedingWith: obt.breedingWith ?? "Breed: with {line}",
+    itsEvolution: obt.itsEvolution ?? "its evolution",
   }
+
+  const eggGroupNames = (species.egg_groups ?? []).map((g) => g.name)
+  const hatchCounter = (species as { hatch_counter?: number }).hatch_counter ?? null
+  const genderRate = (species as { gender_rate?: number }).gender_rate ?? -1
+  const genderName = genderRate === -1
+    ? "genderless"
+    : genderRate === 0
+    ? "male-only"
+    : genderRate === 8
+    ? "female-only"
+    : "mixed"
 
   const obtainMethods = computeObtainMethods({
     pokemon,
@@ -177,8 +186,18 @@ export default async function PokemonPage({
     evolutionStages,
     selectedGen,
     availableGens,
-    encounters: simpleEncounters,
+    encounters,
+    eggGroups: eggGroupNames,
+    hatchCounter,
+    genderRate,
+    genderName,
   }, obtainTranslations)
+
+  const specialNotes = (await import("@/data/encounter-notes.json")).default as Record<string, Record<string, string>>
+  const pokemonNotes = specialNotes[slug] ?? {}
+  for (const [game, note] of Object.entries(pokemonNotes)) {
+    obtainMethods.giftDescriptions[game] = note
+  }
 
   return (
     <PokemonContent
@@ -201,7 +220,7 @@ export default async function PokemonPage({
       abilities={abilities}
       evolutionStages={evolutionStages}
       rawMoves={rawMoves}
-      encounters={simpleEncounters}
+      encounters={encounters}
       obtainMethods={obtainMethods}
       selectedGen={selectedGen}
       availableGens={availableGens}
