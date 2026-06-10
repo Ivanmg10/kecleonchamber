@@ -3,7 +3,8 @@
 import { useState, useEffect, useCallback } from "react"
 import { useRouter, useParams, usePathname } from "next/navigation"
 import { useLocale, useTranslations } from "next-intl"
-import { Search, ChevronDown } from "lucide-react"
+import { motion } from "framer-motion"
+import { Search, ChevronDown, BookOpen } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { ThemeToggle } from "@/components/theme/ThemeToggle"
 import { SpotlightSearch } from "@/components/search/SpotlightSearch"
@@ -76,7 +77,12 @@ export function Header() {
           isHome ? "bg-transparent border-transparent" : "bg-background/80"
         )}
       >
-        <div className="mx-auto flex h-14 max-w-6xl items-center gap-4 px-4">
+        <motion.div
+          className="mx-auto flex h-14 max-w-6xl items-center gap-4 px-4"
+          initial={{ opacity: 0, y: -6 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.25, ease: "easeOut" }}
+        >
           <Link
             href={`/${locale}/${currentGen}`}
             className="shrink-0 text-lg font-extrabold tracking-tight"
@@ -93,7 +99,7 @@ export function Header() {
                 GEN_GRADIENT[currentGen]
               )}
             >
-              Gen {currentGen}
+              {t("header.gen")} {currentGen}
               <ChevronDown className={cn("size-4 transition-transform", genOpen && "rotate-180")} />
             </button>
 
@@ -127,7 +133,7 @@ export function Header() {
                             isDisabled && "cursor-not-allowed"
                           )}
                         >
-                          {GEN_LABEL[gen]?.es ?? `Gen ${gen}`}
+                          {GEN_LABEL[gen]?.[locale as "es" | "en"] ?? `${t("header.gen")} ${gen}`}
                         </button>
                       </span>
                     )
@@ -136,6 +142,15 @@ export function Header() {
               </div>
             )}
           </div>
+
+          {/* Pokedex link */}
+          <Link
+            href={`/${locale}/${currentGen}/pokedex`}
+            className="flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground hover:bg-muted/50"
+          >
+            <BookOpen className="size-4" />
+            <span className="hidden sm:inline">{t("header.pokedex")}</span>
+          </Link>
 
           {/* Search trigger button */}
           <button
@@ -150,7 +165,7 @@ export function Header() {
           </button>
 
           <ThemeToggle />
-        </div>
+        </motion.div>
       </header>
     </>
   )

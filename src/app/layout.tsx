@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import { Geist, Geist_Mono } from "next/font/google"
 import { ThemeScript } from "@/components/theme/theme-script"
 import { ThemeProvider } from "@/components/theme/ThemeProvider"
+import { HtmlLangSetter } from "@/components/layout/HtmlLangSetter"
 import "./globals.css"
 
 const geistSans = Geist({
@@ -15,8 +16,11 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: "PokéWiki",
-  description: "Wiki completa de Pokémon",
+  title: {
+    template: "%s — PokéWiki",
+    default: "PokéWiki",
+  },
+  description: "Complete Pokémon wiki",
 }
 
 export default function RootLayout({
@@ -35,6 +39,7 @@ export default function RootLayout({
       </head>
       <body className="min-h-dvh bg-background text-foreground">
         <ThemeProvider>
+          <HtmlLangSetter />
           {children}
         </ThemeProvider>
       </body>

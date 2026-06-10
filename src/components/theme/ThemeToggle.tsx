@@ -1,11 +1,13 @@
 "use client"
 
+import { useTranslations } from "next-intl"
 import { useTheme } from "./ThemeProvider"
 import { Sun, Moon } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
 export function ThemeToggle() {
   const { resolvedTheme, toggleTheme } = useTheme()
+  const t = useTranslations("theme")
 
   return (
     <Button
@@ -13,7 +15,7 @@ export function ThemeToggle() {
       size="icon-sm"
       onClick={toggleTheme}
       aria-label={
-        resolvedTheme === "dark" ? "Cambiar a modo claro" : "Cambiar a modo oscuro"
+        resolvedTheme === "dark" ? t("switchToLight") : t("switchToDark")
       }
     >
       {resolvedTheme === "dark" ? (

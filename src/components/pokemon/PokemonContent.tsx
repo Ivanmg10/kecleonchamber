@@ -1,6 +1,8 @@
 "use client"
 
 import { useState, useMemo, useEffect } from "react"
+import { useTranslations } from "next-intl"
+import { motion, AnimatePresence } from "framer-motion"
 import { cn } from "@/lib/utils"
 import {
   GEN_GAMES,
@@ -16,6 +18,7 @@ import { EncounterSection } from "@/components/pokemon/EncounterSection"
 import type { RawMove, EvolutionStage } from "@/lib/api/pokeapi"
 import type { ObtainMethods } from "@/lib/obtain"
 import { setDisabledGens } from "@/lib/gen-store"
+import { fadeUp, scaleIn, staggerContainer, staggerItem } from "@/lib/animations"
 import { ArrowLeft, Ruler, Weight, Zap, ChevronDown } from "lucide-react"
 import Link from "next/link"
 
@@ -79,6 +82,7 @@ export function PokemonContent({
   translations,
   methodLabels,
 }: Props) {
+  const t = useTranslations("pokemon")
   const [gameState, setGameState] = useState<{ gen: number; game: string | null; shiny: boolean; female: boolean }>({
     gen: selectedGen,
     game: null,
@@ -163,19 +167,26 @@ export function PokemonContent({
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-8">
-      <Link
-        href={`/${locale}/${selectedGen}`}
-        className="mb-6 inline-flex items-center gap-1.5 text-sm text-muted-foreground transition-colors hover:text-foreground"
-      >
-        <ArrowLeft className="size-4" />
-        {translations.backToHome}
-      </Link>
+      <motion.div variants={fadeUp} initial="hidden" animate="visible">
+        <Link
+          href={`/${locale}/${selectedGen}`}
+          className="mb-6 inline-flex items-center gap-1.5 text-sm text-muted-foreground transition-colors hover:text-foreground"
+        >
+          <ArrowLeft className="size-4" />
+          {translations.backToHome}
+        </Link>
+      </motion.div>
 
       {/* ===== Glass container 1: Pokemon info ===== */}
-      <div className="rounded-2xl border border-border/30 bg-muted/30 p-4 backdrop-blur-md sm:p-6">
+      <motion.div
+        className="rounded-2xl border border-border/30 bg-muted/30 p-4 backdrop-blur-md sm:p-6"
+        variants={scaleIn}
+        initial="hidden"
+        animate="visible"
+      >
         {/* Header: sprite + info */}
         <div className="grid gap-6 sm:grid-cols-[auto_1fr] sm:gap-10">
-          <div>
+          <motion.div variants={fadeUp}>
           <div className="mx-auto flex size-48 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-muted/50 p-1 sm:mx-0 sm:size-56">
             {resolvedSpriteUrl ? (
               <div className="relative flex items-center justify-center">
@@ -211,7 +222,7 @@ export function PokemonContent({
                 })}
               </div>
             ) : (
-              <div className="text-xs text-muted-foreground">Sin imagen</div>
+              <div className="text-xs text-muted-foreground">{t("noImage")}</div>
             )}
           </div>
 
@@ -290,15 +301,15 @@ export function PokemonContent({
                       : "bg-muted/80 text-muted-foreground hover:bg-accent/60"
                   )}
                 >
-                  {isShiny ? "✦ Shiny" : "☆ Shiny"}
+                  {isShiny ? "✦ " + t("shiny") : "☆ " + t("shiny")}
                 </button>
               </span>
             </div>
             )}
           </div>
-          </div>
+          </motion.div>
 
-          <div>
+          <motion.div variants={fadeUp}>
             <span className="text-xs font-medium text-muted-foreground">
               {nationalNumber}
             </span>
@@ -340,7 +351,7 @@ export function PokemonContent({
                 ))}
               </div>
             </div>
-            </div>
+            </motion.div>
           </div>
 
         {/* Evolution Chain */}
@@ -354,7 +365,7 @@ export function PokemonContent({
         {/* Stats */}
         <section className="mt-10">
           <h2 className="mb-4 text-lg font-bold">{translations.stats}</h2>
-          <StatTable stats={stats} total={totalStats} />
+          <StatTable stats={stats} total={totalStats} totalLabel={t("total")} />
         </section>
 
         {/* Info */}
@@ -386,11 +397,17 @@ export function PokemonContent({
             )}
           </div>
         </section>
-      </div>
+      </motion.div>
 
       {/* ===== Glass container 2: Encounters ===== */}
       {encounters.length > 0 && selectedGen >= 1 && obtainMethods && (
-        <div className="mt-6 rounded-2xl border border-border/30 bg-muted/30 p-4 backdrop-blur-md sm:p-6">
+        <motion.div
+          className="mt-6 rounded-2xl border border-border/30 bg-muted/30 p-4 backdrop-blur-md sm:p-6"
+          variants={fadeUp}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+        >
           <button
             onClick={() => setEncountersOpen(!encountersOpen)}
             className="flex w-full items-center gap-2 text-left"
@@ -403,21 +420,37 @@ export function PokemonContent({
               )}
             />
           </button>
-          {encountersOpen && (
-            <div className="mt-4">
-              <EncounterSection
-                obtainMethods={obtainMethods}
-                selectedGen={selectedGen}
-                encounters={encounters}
-              />
-            </div>
-          )}
-        </div>
+          <AnimatePresence>
+            {encountersOpen && (
+              <motion.div
+                initial={{ height: 0, opacity: 0 }}
+                animate={{ height: "auto", opacity: 1 }}
+                exit={{ height: 0, opacity: 0 }}
+                transition={{ duration: 0.2, ease: "easeInOut" }}
+                className="overflow-hidden"
+              >
+                <div className="mt-4">
+                  <EncounterSection
+                    obtainMethods={obtainMethods}
+                    selectedGen={selectedGen}
+                    encounters={encounters}
+                  />
+                </div>
+              </motion.div>
+            )}
+          </AnimatePresence>
+        </motion.div>
       )}
 
       {/* ===== Glass container 3: Moves ===== */}
       {rawMoves.length > 0 && (
-        <div className="mt-6 rounded-2xl border border-border/30 bg-muted/30 p-4 backdrop-blur-md sm:p-6">
+        <motion.div
+          className="mt-6 rounded-2xl border border-border/30 bg-muted/30 p-4 backdrop-blur-md sm:p-6"
+          variants={fadeUp}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+        >
           <button
             onClick={() => setMovesOpen(!movesOpen)}
             className="flex w-full items-center gap-2 text-left"
@@ -430,17 +463,27 @@ export function PokemonContent({
               )}
             />
           </button>
-          {movesOpen && (
-            <div className="mt-4">
-              <MovesSection
-                moves={rawMoves}
-                methodLabels={methodLabels}
-                locale={locale}
-                selectedGen={selectedGen}
-              />
-            </div>
-          )}
-        </div>
+          <AnimatePresence>
+            {movesOpen && (
+              <motion.div
+                initial={{ height: 0, opacity: 0 }}
+                animate={{ height: "auto", opacity: 1 }}
+                exit={{ height: 0, opacity: 0 }}
+                transition={{ duration: 0.2, ease: "easeInOut" }}
+                className="overflow-hidden"
+              >
+                <div className="mt-4">
+                  <MovesSection
+                    moves={rawMoves}
+                    methodLabels={methodLabels}
+                    locale={locale}
+                    selectedGen={selectedGen}
+                  />
+                </div>
+              </motion.div>
+            )}
+          </AnimatePresence>
+        </motion.div>
       )}
     </div>
   )

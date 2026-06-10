@@ -1,6 +1,7 @@
 "use client"
 
 import { useState, useMemo } from "react"
+import { useTranslations } from "next-intl"
 import { cn } from "@/lib/utils"
 import { VERSION_GEN, VERSION_GRADIENT, GEN_ALL_GAMES } from "@/lib/generations"
 import type { ObtainMethods } from "@/lib/obtain"
@@ -14,6 +15,7 @@ interface Props {
 }
 
 export function EncounterSection({ obtainMethods, selectedGen, encounters }: Props) {
+  const t = useTranslations("pokemon")
   const [selectedGame, setSelectedGame] = useState<string | null>(null)
 
   const { evolution, breeding, transfer, locations, gameNotes } = obtainMethods
@@ -30,7 +32,7 @@ export function EncounterSection({ obtainMethods, selectedGen, encounters }: Pro
 
   const activeGame = selectedGame ?? allGames[0] ?? null
 
-  const filteredLocations = useMemo(() => {
+  const filteredLocations = (() => {
     if (!activeGame) return locations
     return locations.filter((loc) =>
       encounters.some(
@@ -40,7 +42,7 @@ export function EncounterSection({ obtainMethods, selectedGen, encounters }: Pro
           VERSION_GEN[e.game] === selectedGen
       )
     )
-  }, [activeGame, locations, encounters, selectedGen])
+  })()
 
   const activeNote = activeGame ? noteMap.get(activeGame) ?? null : null
 
@@ -138,7 +140,7 @@ export function EncounterSection({ obtainMethods, selectedGen, encounters }: Pro
                 )}
                 <span>{loc.name}</span>
                 <span className="ml-auto shrink-0 text-[10px] capitalize text-muted-foreground">
-                  {isGift ? "Regalo" : isStar ? "Único" : ""}
+                  {isGift ? t("gift") : isStar ? t("unique") : ""}
                 </span>
               </div>
             )

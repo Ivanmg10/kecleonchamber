@@ -1,6 +1,7 @@
 "use client"
 
 import { useMemo } from "react"
+import { useTranslations } from "next-intl"
 import { getGenFromVersionGroup } from "@/lib/generations"
 import type { RawMove } from "@/lib/api/pokeapi"
 
@@ -14,6 +15,8 @@ interface Props {
 const METHOD_ORDER = ["level-up", "machine", "egg", "tutor"]
 
 export function MovesSection({ moves, methodLabels, locale, selectedGen }: Props) {
+  const t = useTranslations("pokemon")
+
   const filtered = useMemo(() => {
     if (selectedGen == null) return moves
     return moves.filter((m) =>
@@ -42,7 +45,7 @@ export function MovesSection({ moves, methodLabels, locale, selectedGen }: Props
   if (methods.length === 0) {
     return (
       <p className="py-8 text-center text-sm text-muted-foreground">
-        Sin movimientos en esta generación
+        {t("noMoves")}
       </p>
     )
   }
@@ -77,7 +80,7 @@ export function MovesSection({ moves, methodLabels, locale, selectedGen }: Props
 
       {filtered.length === 0 && selectedGen != null && (
         <p className="py-6 text-center text-sm text-muted-foreground">
-          Sin movimientos en esta generación
+          {t("noMoves")}
         </p>
       )}
     </div>

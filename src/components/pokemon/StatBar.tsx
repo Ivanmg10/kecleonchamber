@@ -1,4 +1,5 @@
 import { cn } from "@/lib/utils"
+import { motion } from "framer-motion"
 
 interface StatBarProps {
   label: string
@@ -17,9 +18,12 @@ export function StatBar({ label, value, color, percent }: StatBarProps) {
         {value}
       </span>
       <div className="relative h-3.5 flex-1 overflow-hidden rounded-full bg-muted">
-        <div
-          className={cn("h-full rounded-full transition-all", color)}
-          style={{ width: percent }}
+        <motion.div
+          className={cn("h-full rounded-full", color)}
+          initial={{ width: 0 }}
+          whileInView={{ width: percent }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5, ease: "easeOut" }}
         />
       </div>
     </div>
@@ -29,9 +33,10 @@ export function StatBar({ label, value, color, percent }: StatBarProps) {
 interface StatRowProps {
   stats: { name: string; value: number; label: string; color: string; percent: string }[]
   total: number
+  totalLabel: string
 }
 
-export function StatTable({ stats, total }: StatRowProps) {
+export function StatTable({ stats, total, totalLabel }: StatRowProps) {
   return (
     <div className="space-y-3">
       {stats.map((stat) => (
@@ -46,7 +51,7 @@ export function StatTable({ stats, total }: StatRowProps) {
       <div className="mt-4 border-t pt-3">
         <div className="flex items-center gap-4">
           <span className="w-16 shrink-0 text-right text-sm font-bold text-muted-foreground sm:w-20">
-            Total
+            {totalLabel}
           </span>
           <span className="w-9 shrink-0 text-right text-sm font-extrabold tabular-nums">
             {total}

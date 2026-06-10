@@ -2,6 +2,7 @@
 
 import Link from "next/link"
 import { useMemo } from "react"
+import { useTranslations } from "next-intl"
 import { ArrowRight } from "lucide-react"
 import { getGenSpriteUrl, getHomeSpriteUrl } from "@/lib/generations"
 import { cn } from "@/lib/utils"
@@ -57,30 +58,48 @@ function pickDetail(
   return details[bestIdx]
 }
 
-function evoCondition(d: EvolutionDetail): string | null {
+interface EvoTranslations {
+  level: string
+  friendship: string
+  day: string
+  night: string
+  beauty: string
+  affection: string
+  rain: string
+  female: string
+  male: string
+  atkGtDef: string
+  atkLtDef: string
+  atkEqDef: string
+  trade: string
+  item: string
+  shed: string
+}
+
+function evoCondition(d: EvolutionDetail, t: EvoTranslations): string | null {
   const parts: string[] = []
-  if (d.minLevel != null) parts.push(`Nv. ${d.minLevel}`)
-  if (d.happiness != null) parts.push("Amistad")
-  if (d.timeOfDay === "day") parts.push("Día")
-  if (d.timeOfDay === "night") parts.push("Noche")
-  if (d.beauty != null) parts.push("Belleza")
-  if (d.affection != null) parts.push("Afecto")
-  if (d.rain) parts.push("Lluvia")
-  if (d.gender === 1) parts.push("Hembra")
-  if (d.gender === 2) parts.push("Macho")
+  if (d.minLevel != null) parts.push(`${t.level} ${d.minLevel}`)
+  if (d.happiness != null) parts.push(t.friendship)
+  if (d.timeOfDay === "day") parts.push(t.day)
+  if (d.timeOfDay === "night") parts.push(t.night)
+  if (d.beauty != null) parts.push(t.beauty)
+  if (d.affection != null) parts.push(t.affection)
+  if (d.rain) parts.push(t.rain)
+  if (d.gender === 1) parts.push(t.female)
+  if (d.gender === 2) parts.push(t.male)
   if (d.knownMove) parts.push(d.knownMove.replace(/-/g, " "))
   if (d.location) parts.push(d.location.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()))
   if (d.partySpecies) parts.push(d.partySpecies.replace(/-/g, " "))
   if (d.tradeSpecies) parts.push(`x ${d.tradeSpecies.replace(/-/g, " ")}`)
   if (d.statsCondition != null) {
-    if (d.statsCondition === 1) parts.push("Atk > Def")
-    if (d.statsCondition === -1) parts.push("Atk < Def")
-    if (d.statsCondition === 0) parts.push("Atk = Def")
+    if (d.statsCondition === 1) parts.push(t.atkGtDef)
+    if (d.statsCondition === -1) parts.push(t.atkLtDef)
+    if (d.statsCondition === 0) parts.push(t.atkEqDef)
   }
   if (d.trigger && d.trigger !== "level-up") {
-    if (d.trigger === "trade") parts.push("Intercambio")
-    else if (d.trigger === "use-item") parts.push(d.item?.replace(/-/g, " ") ?? "Objeto")
-    else if (d.trigger === "shed") parts.push("Muda")
+    if (d.trigger === "trade") parts.push(t.trade)
+    else if (d.trigger === "use-item") parts.push(d.item?.replace(/-/g, " ") ?? t.item)
+    else if (d.trigger === "shed") parts.push(t.shed)
     else parts.push(d.trigger.replace(/-/g, " "))
   }
   return parts.length > 0 ? parts.join(" · ") : null
@@ -145,6 +164,7 @@ function PokemonCard({
 }
 
 export function EvolutionChain({ stages, locale, selectedGen }: Props) {
+  const t = useTranslations("evo")
   const isGen = selectedGen != null && selectedGen >= 1 && selectedGen <= 5
 
   const allSprites = useMemo(() => {
@@ -161,6 +181,24 @@ export function EvolutionChain({ stages, locale, selectedGen }: Props) {
     }
     return spritesByPokemon
   }, [stages])
+
+  const evoT = {
+    level: t("level"),
+    friendship: t("friendship"),
+    day: t("day"),
+    night: t("night"),
+    beauty: t("beauty"),
+    affection: t("affection"),
+    rain: t("rain"),
+    female: t("female"),
+    male: t("male"),
+    atkGtDef: t("atkGtDef"),
+    atkLtDef: t("atkLtDef"),
+    atkEqDef: t("atkEqDef"),
+    trade: t("trade"),
+    item: t("item"),
+    shed: t("shed"),
+  }
 
   if (stages.length <= 1) return null
 
@@ -204,7 +242,7 @@ export function EvolutionChain({ stages, locale, selectedGen }: Props) {
             const x = size / 2 + Math.cos(angle) * radius
             const y = size / 2 + Math.sin(angle) * radius
             const detail = pickDetail(evo.details, selectedGen)
-            const cond = detail ? evoCondition(detail) : null
+            const cond = detail ? evoCondition(detail, evoT) : null
 
             return (
               <div
@@ -255,7 +293,7 @@ export function EvolutionChain({ stages, locale, selectedGen }: Props) {
                 <div className="flex flex-col items-center gap-6 px-4">
                   {nextStage.map((next) => {
                     const detail = pickDetail(next.details, selectedGen)
-                    const cond = detail ? evoCondition(detail) : null
+                    const cond = detail ? evoCondition(detail, evoT) : null
                     return (
                       <div
                         key={next.name}

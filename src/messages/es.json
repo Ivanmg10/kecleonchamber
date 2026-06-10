@@ -19,7 +19,67 @@
     "evolution": "Evolución",
     "moves": "Movimientos",
     "encounters": "Localizaciones",
-    "noEvolution": "Este Pokémon no evoluciona"
+    "noEvolution": "Este Pokémon no evoluciona",
+    "noMoves": "Sin movimientos en esta generación",
+    "noImage": "Sin imagen",
+    "shiny": "Shiny",
+    "total": "Total",
+    "notFound": "Pokémon no encontrado",
+    "gift": "Regalo",
+    "unique": "Único"
+  },
+  "evo": {
+    "level": "Nv.",
+    "friendship": "Amistad",
+    "day": "Día",
+    "night": "Noche",
+    "beauty": "Belleza",
+    "affection": "Afecto",
+    "rain": "Lluvia",
+    "female": "Hembra",
+    "male": "Macho",
+    "atkGtDef": "Atk > Def",
+    "atkLtDef": "Atk < Def",
+    "atkEqDef": "Atk = Def",
+    "trade": "Intercambio",
+    "item": "Objeto",
+    "shed": "Muda"
+  },
+  "obtain": {
+    "level": "Nivel",
+    "item": "Objeto",
+    "trade": "Intercambio",
+    "evolvesFrom": "Evoluciona de {name}",
+    "noTransferGen1_2": "No transferible desde Gen I-II (incompatibilidad de hardware)",
+    "transferFromGen": "Transferir desde {source}",
+    "transferFromHome": "Transferir desde Pokémon HOME",
+    "tradeFrom": "Intercambiar desde {source}",
+    "breedingIncense": "Cría: criar {parent} con incienso",
+    "breedingWith": "Cría: con {line}",
+    "itsEvolution": "su evolución"
+  },
+  "header": {
+    "gen": "Gen",
+    "pokedex": "Pokédex"
+  },
+  "pokedex": {
+    "title": "Pokédex",
+    "regional": "Regional",
+    "national": "Nacional",
+    "default": "Por defecto",
+    "caught": "Capturados",
+    "total": "Total",
+    "back": "Volver al inicio",
+    "markCaught": "Marcar como capturado",
+    "removeCaught": "Desmarcar",
+    "loading": "Cargando...",
+    "searchPlaceholder": "Buscar Pokémon...",
+    "searchEmpty": "Sin resultados",
+    "empty": "No hay Pokémon en esta Pokédex"
+  },
+  "theme": {
+    "switchToLight": "Cambiar a modo claro",
+    "switchToDark": "Cambiar a modo oscuro"
   },
   "common": {
     "close": "Cerrar",

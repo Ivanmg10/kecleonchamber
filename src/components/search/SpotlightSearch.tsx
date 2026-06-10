@@ -1,8 +1,9 @@
 "use client"
 
-import { useState, useCallback, useRef } from "react"
+import { useState, useCallback, useEffect, useRef } from "react"
 import { useRouter, useParams } from "next/navigation"
 import { useLocale, useTranslations } from "next-intl"
+import { motion, AnimatePresence } from "framer-motion"
 import { Search } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { searchPokemon } from "@/lib/fuse-search"
@@ -43,7 +44,21 @@ export function SpotlightSearch({ onClose, initialQuery = "" }: Props) {
   const [activeIndex, setActiveIndex] = useState(
     initialQuery.trim() ? 0 : -1
   )
+  const [searching, setSearching] = useState(false)
   const inputRef = useRef<HTMLInputElement>(null)
+  const contentRef = useRef<HTMLDivElement>(null)
+  const onCloseRef = useRef(onClose)
+  const debounceRef = useRef<ReturnType<typeof setTimeout>>(null)
+
+  useEffect(() => {
+    onCloseRef.current = onClose
+  })
+
+  useEffect(() => {
+    return () => {
+      if (debounceRef.current) clearTimeout(debounceRef.current)
+    }
+  }, [])
 
   const handleSearch = useCallback(
     (q: string) => {
@@ -51,11 +66,18 @@ export function SpotlightSearch({ onClose, initialQuery = "" }: Props) {
       if (!q.trim()) {
         setResults([])
         setActiveIndex(-1)
+        setSearching(false)
+        if (debounceRef.current) clearTimeout(debounceRef.current)
         return
       }
-      const data = searchPokemon(q).filter((p) => getPokemonGen(p.id) <= currentGen)
-      setResults(data)
-      setActiveIndex(data.length > 0 ? 0 : -1)
+      setSearching(true)
+      if (debounceRef.current) clearTimeout(debounceRef.current)
+      debounceRef.current = setTimeout(() => {
+        const data = searchPokemon(q).filter((p) => getPokemonGen(p.id) <= currentGen)
+        setResults(data)
+        setActiveIndex(data.length > 0 ? 0 : -1)
+        setSearching(false)
+      }, 150)
     },
     [currentGen]
   )
@@ -69,6 +91,24 @@ export function SpotlightSearch({ onClose, initialQuery = "" }: Props) {
     },
     [locale, currentGen, router, onClose]
   )
+
+  useEffect(() => {
+    const handleEscape = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onCloseRef.current()
+    }
+    document.addEventListener("keydown", handleEscape)
+    return () => document.removeEventListener("keydown", handleEscape)
+  }, [])
+
+  useEffect(() => {
+    const handleClick = (e: MouseEvent) => {
+      if (contentRef.current && !contentRef.current.contains(e.target as Node)) {
+        onCloseRef.current()
+      }
+    }
+    document.addEventListener("click", handleClick)
+    return () => document.removeEventListener("click", handleClick)
+  }, [])
 
   const handleKeyDown = useCallback(
     (e: React.KeyboardEvent) => {
@@ -88,26 +128,18 @@ export function SpotlightSearch({ onClose, initialQuery = "" }: Props) {
             navigateToPokemon(results[activeIndex >= 0 ? activeIndex : 0])
           }
           break
-        case "Escape":
-          onClose()
-          break
       }
     },
-    [results, activeIndex, navigateToPokemon, onClose]
+    [results, activeIndex, navigateToPokemon]
   )
 
   return (
-    <div
-      className="fixed inset-0 z-50 flex items-start justify-center pt-[15vh]"
-      onClick={(e) => {
-        if (e.target === e.currentTarget) onClose()
-      }}
-    >
+    <div className="fixed inset-0 z-50 flex items-start justify-center pt-[15vh]">
       {/* Backdrop */}
       <div className="fixed inset-0 bg-background/70 backdrop-blur-md" />
 
       {/* Content */}
-      <div className="relative z-10 w-full max-w-xl px-4">
+      <div ref={contentRef} className="relative z-10 w-full max-w-xl px-4">
         {/* Search input */}
         <div className="relative mb-2">
           <Search className="pointer-events-none absolute left-4 top-1/2 size-5 -translate-y-1/2 text-muted-foreground" />
@@ -125,9 +157,31 @@ export function SpotlightSearch({ onClose, initialQuery = "" }: Props) {
           />
         </div>
 
+        {/* Loading spinner */}
+        <AnimatePresence>
+          {searching && (
+            <motion.div
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              className="flex items-center justify-center gap-2 rounded-2xl border bg-card p-6 text-sm text-muted-foreground"
+            >
+              <div className="size-4 animate-spin rounded-full border-2 border-muted border-t-foreground" />
+              {t("common.search")}...
+            </motion.div>
+          )}
+        </AnimatePresence>
+
         {/* Results */}
-        {results.length > 0 && (
-          <div className="max-h-96 overflow-auto rounded-2xl border bg-card p-2 shadow-lg">
+        <AnimatePresence>
+          {!searching && results.length > 0 && (
+            <motion.div
+              initial={{ opacity: 0, y: -4 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -4 }}
+              transition={{ duration: 0.15 }}
+              className="max-h-96 overflow-auto rounded-2xl border bg-card p-2 shadow-lg"
+            >
             {results.map((pokemon, i) => (
               <button
                 key={pokemon.id}
@@ -178,14 +232,23 @@ export function SpotlightSearch({ onClose, initialQuery = "" }: Props) {
                 </div>
               </button>
             ))}
-          </div>
-        )}
+            </motion.div>
+          )}
+        </AnimatePresence>
 
-        {query.length > 0 && results.length === 0 && (
-          <div className="rounded-2xl border bg-card p-8 text-center text-sm text-muted-foreground">
-            {t("home.searchEmpty")}
-          </div>
-        )}
+        <AnimatePresence>
+          {!searching && query.length > 0 && results.length === 0 && (
+            <motion.div
+              initial={{ opacity: 0, y: -4 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -4 }}
+              transition={{ duration: 0.15 }}
+              className="rounded-2xl border bg-card p-8 text-center text-sm text-muted-foreground"
+            >
+              {t("home.searchEmpty")}
+            </motion.div>
+          )}
+        </AnimatePresence>
       </div>
     </div>
   )

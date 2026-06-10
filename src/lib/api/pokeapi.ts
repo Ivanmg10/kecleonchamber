@@ -270,3 +270,27 @@ export async function getEncounters(url: string): Promise<EncounterEntry[]> {
   }
 }
 
+export interface PokedexEntry {
+  entryNumber: number
+  slug: string
+}
+
+export async function getPokedexByName(name: string): Promise<PokedexEntry[]> {
+  try {
+    const res = await fetch(`https://pokeapi.co/api/v2/pokedex/${name}`)
+    if (!res.ok) return []
+    const data = await res.json() as {
+      pokemon_entries: {
+        entry_number: number
+        pokemon_species: { name: string; url: string }
+      }[]
+    }
+    return data.pokemon_entries.map((e) => ({
+      entryNumber: e.entry_number,
+      slug: e.pokemon_species.name,
+    })).sort((a, b) => a.entryNumber - b.entryNumber)
+  } catch {
+    return []
+  }
+}
+

@@ -35,12 +35,13 @@ export async function generateMetadata({
   params: Promise<PageParams>
 }): Promise<Metadata> {
   const { locale, slug } = await params
+  const t = await getTranslations({ locale, namespace: "pokemon" })
   const species = await getPokemonSpeciesByName(slug)
-  if (!species) return { title: "Pokémon no encontrado" }
+  if (!species) return { title: t("notFound") }
 
   const name = getLocaleName(species.names, locale)
   return {
-    title: `${name} — PokéWiki`,
+    title: name,
     description: getFlavorText(species.flavor_text_entries, locale),
   }
 }
@@ -141,15 +142,6 @@ export default async function PokemonPage({
     method: e.method,
   }))
 
-  const obtainMethods = computeObtainMethods({
-    pokemon,
-    species,
-    evolutionStages,
-    selectedGen,
-    availableGens,
-    encounters: simpleEncounters,
-  })
-
   const translations: Record<string, string> = {
     backToHome: t("backToHome"),
     abilities: t("abilities"),
@@ -163,6 +155,30 @@ export default async function PokemonPage({
     moves: t("moves"),
     encounters: t("encounters"),
   }
+
+  const obtT = await getTranslations({ locale, namespace: "obtain" })
+  const obtainTranslations = {
+    level: obtT("level"),
+    item: obtT("item"),
+    trade: obtT("trade"),
+    evolvesFrom: obtT("evolvesFrom"),
+    noTransferGen1_2: obtT("noTransferGen1_2"),
+    transferFromGen: obtT("transferFromGen"),
+    transferFromHome: obtT("transferFromHome"),
+    tradeFrom: obtT("tradeFrom"),
+    breedingIncense: obtT("breedingIncense"),
+    breedingWith: obtT("breedingWith"),
+    itsEvolution: obtT("itsEvolution"),
+  }
+
+  const obtainMethods = computeObtainMethods({
+    pokemon,
+    species,
+    evolutionStages,
+    selectedGen,
+    availableGens,
+    encounters: simpleEncounters,
+  }, obtainTranslations)
 
   return (
     <PokemonContent

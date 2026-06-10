@@ -1,0 +1,78 @@
+import { notFound } from "next/navigation"
+import { PokedexContent } from "@/components/pokedex/PokedexContent"
+import { GEN_GAMES, GEN_SPRITE_GAME, GEN_ALL_GAMES } from "@/lib/generations"
+import { GAME_POKEDEX } from "@/lib/pokedex-data"
+import { getPokedexByName } from "@/lib/api/pokeapi"
+import type { PokedexEntry } from "@/lib/api/pokeapi"
+
+async function fetchRegionalDexes(gen: number): Promise<Record<string, string[]>> {
+  const games = gen >= 1 && gen <= 5
+    ? (GEN_GAMES[gen] ?? []).map((g) => g.key)
+    : [GEN_SPRITE_GAME[gen]].filter(Boolean)
+
+  const seenDexes = new Set<string>()
+  const dexFetches: Promise<{ gameKey: string; slugs: string[] }[]>[] = []
+
+  for (const gameKey of games) {
+    const mapping = GAME_POKEDEX[gameKey]
+    if (!mapping) continue
+    const { pokedexNames } = mapping
+    const filtered = pokedexNames.filter((n) => !seenDexes.has(n))
+    filtered.forEach((n) => seenDexes.add(n))
+
+    dexFetches.push(
+      Promise.all(
+        pokedexNames.map((name) => getPokedexByName(name))
+      ).then((results) => {
+        const slugSet = new Set<string>()
+        for (const entries of results) {
+          for (const e of entries) {
+            slugSet.add(e.slug)
+          }
+        }
+        return [{ gameKey, slugs: [...slugSet] }]
+      })
+    )
+  }
+
+  const allResults = await Promise.all(dexFetches)
+  const result: Record<string, string[]> = {}
+  for (const items of allResults) {
+    for (const item of items) {
+      result[item.gameKey] = item.slugs
+    }
+  }
+  return result
+}
+
+export default async function PokedexPage({
+  params,
+}: {
+  params: Promise<{ locale: string; gen: string }>
+}) {
+  const { locale, gen: genStr } = await params
+  const gen = parseInt(genStr)
+  if (isNaN(gen) || gen < 1 || gen > 9) {
+    notFound()
+  }
+
+  const regionalEntries = await fetchRegionalDexes(gen)
+
+  return (
+    <PokedexContent
+      locale={locale}
+      gen={gen}
+      regionalEntries={regionalEntries}
+    />
+  )
+}
+
+export function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string; gen: string }>
+}) {
+  return {
+    title: "Pokédex",
+  }
+}
