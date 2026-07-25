@@ -6,6 +6,7 @@ import { cn } from "@/lib/utils"
 import { VERSION_GEN, VERSION_GRADIENT, GEN_ALL_GAMES } from "@/lib/generations"
 import type { ObtainMethods } from "@/lib/obtain"
 import { formatLocation, ENCOUNTER_METHODS } from "@/lib/obtain"
+import { resolveLocationUrl } from "@/lib/api/pokeapi"
 import Link from "next/link"
 import { useParams } from "next/navigation"
 
@@ -59,6 +60,7 @@ export function EncounterSection({ obtainMethods, selectedGen, encounters, local
   const [selectedGame, setSelectedGame] = useState<string | null>(null)
   const params = useParams()
   const currentLocale = typeof params?.locale === "string" ? params.locale : locale
+  const currentGen = typeof params?.gen === "string" ? parseInt(params.gen) : 9
 
   const { evolution, breeding, transfer, locations, gameNotes, giftDescriptions, eggGroups, hatchCounter, genderRate, genderName } = obtainMethods
 
@@ -75,7 +77,6 @@ export function EncounterSection({ obtainMethods, selectedGen, encounters, local
 
   const filteredLocations = useMemo(() => {
     if (!activeGame) return locations
-
     return locations
       .map((group) => {
         const filteredDetails = group.details.filter((d) =>
@@ -97,7 +98,6 @@ export function EncounterSection({ obtainMethods, selectedGen, encounters, local
   }, [activeGame, locations, encounters])
 
   const activeNote = activeGame ? noteMap.get(activeGame) ?? null : null
-
   const specialNote = activeGame ? (giftDescriptions[activeGame] ?? null) : null
 
   const hasAny = evolution || breeding || transfer || locations.length > 0 || gameNotes.length > 0
@@ -203,64 +203,106 @@ export function EncounterSection({ obtainMethods, selectedGen, encounters, local
         </div>
       )}
 
-      {/* Special note (hand-curated description) */}
+      {/* Special note */}
       {specialNote && (
         <div className="rounded-lg border border-blue-400/30 bg-blue-400/5 px-3 py-2 text-sm text-muted-foreground">
           {specialNote}
         </div>
       )}
 
-      {/* Game note (auto-generated trade/transfer note) */}
+      {/* Game note */}
       {activeNote && (
         <div className="rounded-lg border border-amber-500/20 bg-amber-500/5 px-3 py-2 text-sm text-muted-foreground">
           {activeNote}
         </div>
       )}
 
-      {/* Locations grouped by method — skip if special note covers it */}
+      {/* Locations grouped by method — always open */}
       {!specialNote && filteredLocations.length > 0 && (
-        <div className="space-y-2">
+        <div className="space-y-1.5">
           {filteredLocations.map((group) => {
             const rawMethod = group.method
             const methodLabel = ENCOUNTER_METHODS[rawMethod]
               ? (ENCOUNTER_METHODS[rawMethod][locale as "es" | "en"] ?? rawMethod)
               : rawMethod.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase())
-
             const isGift = rawMethod === "gift" || rawMethod === "only-one"
 
             return (
-              <div
-                key={group.method}
-                className="flex items-start gap-2 rounded-lg border bg-card px-3 py-2.5 text-sm"
-              >
-                <span className={cn("shrink-0 font-semibold", methodStyles(rawMethod))}>
-                  {methodLabel}
-                </span>
-                <div className="min-w-0">
-                  {isGift ? (
-                    <span className="text-muted-foreground">
-                      {group.areas.join(", ")}
-                    </span>
-                  ) : (
-                    <div className="space-y-0.5">
-                      {group.details.map((d) => (
-                        <div key={d.area} className="text-muted-foreground">
-                          {d.area}
-                          {d.minLevel != null && (
-                            <span className="ml-1 text-xs text-muted-foreground/60">
-                              nv.{d.minLevel}{d.maxLevel !== d.minLevel ? `-${d.maxLevel}` : ""}
-                            </span>
-                          )}
-                          {d.chance > 0 && d.chance < 100 && (
-                            <span className="ml-1 text-xs text-muted-foreground/60">
-                              {d.chance}%
-                            </span>
-                          )}
-                        </div>
-                      ))}
-                    </div>
-                  )}
+              <div key={group.method} className="rounded-lg border bg-card overflow-hidden">
+                <div className="flex items-center gap-3 px-3 py-2.5">
+                  <span className={cn("shrink-0 font-semibold text-sm", methodStyles(rawMethod))}>
+                    {methodLabel}
+                  </span>
+                  <span className="text-xs text-muted-foreground">
+                    {group.areas.length}
+                  </span>
                 </div>
+
+                {isGift ? (
+                  <div className="border-t px-3 py-2 text-sm text-muted-foreground">
+                    {group.areas.map((area, i) => {
+                      const url = resolveLocationUrl(area, currentLocale, currentGen)
+                      return (
+                        <span key={area}>
+                          {i > 0 && ", "}
+                          {url ? (
+                            <Link href={url} className="hover:text-primary underline-offset-2 hover:underline transition-colors">
+                              {area}
+                            </Link>
+                          ) : area}
+                        </span>
+                      )
+                    })}
+                  </div>
+                ) : (
+                  <div className="border-t">
+                    <table className="w-full">
+                      <thead>
+                        <tr className="border-b text-xs text-muted-foreground">
+                          <th className="py-1.5 pl-3 text-left font-medium">
+                            {locale === "es" ? "Lugar" : "Location"}
+                          </th>
+                          <th className="py-1.5 text-center font-medium w-20">
+                            {locale === "es" ? "Nivel" : "Level"}
+                          </th>
+                          <th className="py-1.5 text-center font-medium pr-3 w-20">
+                            {locale === "es" ? "Aparición" : "Rate"}
+                          </th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {group.details.map((d, i) => {
+                          const url = resolveLocationUrl(d.area, currentLocale, currentGen)
+                          return (
+                            <tr
+                              key={d.area}
+                              className={cn(
+                                "border-b border-border/30 last:border-0 transition-colors hover:bg-muted/10",
+                                i % 2 === 0 ? "bg-transparent" : "bg-muted/5"
+                              )}
+                            >
+                              <td className="py-1.5 pl-3">
+                                {url ? (
+                                  <Link href={url} className="font-medium capitalize hover:text-primary transition-colors text-sm">
+                                    {d.area}
+                                  </Link>
+                                ) : (
+                                  <span className="font-medium capitalize text-sm">{d.area}</span>
+                                )}
+                              </td>
+                              <td className="py-1.5 text-center text-sm tabular-nums text-muted-foreground">
+                                {d.minLevel}{d.maxLevel !== d.minLevel ? `-${d.maxLevel}` : ""}
+                              </td>
+                              <td className="py-1.5 text-center text-sm tabular-nums text-muted-foreground pr-3">
+                                {d.chance}%
+                              </td>
+                            </tr>
+                          )
+                        })}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
               </div>
             )
           })}

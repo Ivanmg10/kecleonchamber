@@ -1,6 +1,6 @@
 "use client"
 
-import { useState, useMemo, useEffect, useCallback } from "react"
+import { useState, useMemo, useEffect, useCallback, useRef } from "react"
 import { useRouter } from "next/navigation"
 import { useTranslations } from "next-intl"
 import { motion, AnimatePresence } from "framer-motion"
@@ -25,20 +25,128 @@ interface Props {
   locale: string
   gen: number
   regionalEntries: Record<string, { slug: string; entryNumber: number }[]>
+  gameObtainable: Record<string, string[]>
 }
 
-export function PokedexContent({ locale, gen, regionalEntries }: Props) {
+export function PokedexContent({ locale, gen, regionalEntries, gameObtainable }: Props) {
   const router = useRouter()
   const t = useTranslations("pokedex")
   const { caught, toggleCaught } = useCaughtPokemon()
 
-  const [dexType, setDexType] = useState<DexType>("regional")
-  const [selectedGame, setSelectedGame] = useState<string | null>(null)
+  const storageKey = `pokewiki-pokedex-${gen}`
+
+  const [dexType, setDexType] = useState<DexType>(() => {
+    if (typeof window === "undefined") return "regional"
+    try {
+      const s = JSON.parse(localStorage.getItem(storageKey) ?? "{}")
+      return (s.dexType as DexType) ?? "regional"
+    } catch { return "regional" }
+  })
+
+  const [selectedGame, setSelectedGame] = useState<string | null>(() => {
+    if (typeof window === "undefined") return null
+    try {
+      const s = JSON.parse(localStorage.getItem(storageKey) ?? "{}")
+      return s.selectedGame ?? null
+    } catch { return null }
+  })
+
   const [navigating, setNavigating] = useState(false)
   const [searchQuery, setSearchQuery] = useState("")
 
   useEffect(() => {
+    try {
+      localStorage.setItem(storageKey, JSON.stringify({ dexType, selectedGame }))
+    } catch { /* noop */ }
+  }, [dexType, selectedGame, storageKey])
+
+  // Drag-to-select refs
+  const dragRef = useRef({
+    pointerDown: false,
+    dragActive: false,
+    mode: null as "catch" | "uncatch" | null,
+    processed: new Set<number>(),
+    startX: 0,
+    startY: 0,
+    startId: null as number | null,
+    suppressClick: false,
+  })
+  const caughtRef = useRef(caught)
+  const toggleRef = useRef(toggleCaught)
+  useEffect(() => {
+    caughtRef.current = caught
+    toggleRef.current = toggleCaught
+  })
+
+  const [dragging, setDragging] = useState(false)
+  const [hoverId, setHoverId] = useState<number | null>(null)
+
+  useEffect(() => {
     return () => setNavigating(false)
+  }, [])
+
+  // Global pointer handlers for drag-to-select
+  useEffect(() => {
+    const handlePointerMove = (e: PointerEvent) => {
+      const dr = dragRef.current
+      if (!dr.pointerDown) return
+
+      if (!dr.dragActive) {
+        const dx = e.clientX - dr.startX
+        const dy = e.clientY - dr.startY
+        if (Math.abs(dx) < 5 && Math.abs(dy) < 5) return
+
+        dr.dragActive = true
+        setDragging(true)
+
+        if (dr.startId !== null) {
+          const mode = caughtRef.current.has(dr.startId) ? "uncatch" : "catch"
+          dr.mode = mode
+          dr.processed.add(dr.startId)
+          toggleRef.current(dr.startId)
+        }
+      }
+
+      const hoverTarget = (e.target as HTMLElement)?.closest?.("[data-pokemon-id]") as HTMLElement | null
+      if (hoverTarget) {
+        const id = Number(hoverTarget.dataset.pokemonId)
+        if (!isNaN(id)) {
+          setHoverId(id)
+          if (!dr.processed.has(id) && dr.mode) {
+            dr.processed.add(id)
+            const isCaught = caughtRef.current.has(id)
+            if ((dr.mode === "catch" && !isCaught) || (dr.mode === "uncatch" && isCaught)) {
+              toggleRef.current(id)
+            }
+          }
+        }
+      } else {
+        setHoverId(null)
+      }
+    }
+
+    const endDrag = () => {
+      const dr = dragRef.current
+      if (dr.dragActive) {
+        dr.suppressClick = true
+      }
+      dr.pointerDown = false
+      dr.dragActive = false
+      dr.mode = null
+      dr.processed = new Set()
+      dr.startId = null
+      setDragging(false)
+      setHoverId(null)
+    }
+
+    document.addEventListener("pointermove", handlePointerMove)
+    document.addEventListener("pointerup", endDrag)
+    document.addEventListener("pointercancel", endDrag)
+    return () => {
+      document.removeEventListener("pointermove", handlePointerMove)
+      document.removeEventListener("pointerup", endDrag)
+      document.removeEventListener("pointercancel", endDrag)
+    }
   }, [])
 
   const genGames = useMemo(() => (gen >= 1 && gen <= 5 ? (GEN_GAMES[gen] ?? []) : []), [gen])
@@ -60,6 +168,15 @@ export function PokedexContent({ locale, gen, regionalEntries }: Props) {
     [defaultGameKey, gen, locale]
   )
 
+  const showObtainableFilter = Object.keys(gameObtainable).length > 0
+
+  // Reset to "national" if user navigates to a gen with no obtainable data
+  useEffect(() => {
+    if (dexType === "obtainable" && !showObtainableFilter) {
+      setDexType("national")
+    }
+  }, [dexType, showObtainableFilter])
+
   const pokemonList = useMemo(() => {
     if (dexType === "regional") {
       const gameKey = selectedGame ?? defaultGameKey
@@ -73,10 +190,17 @@ export function PokedexContent({ locale, gen, regionalEntries }: Props) {
         })
         .filter((p): p is PokemonSearchEntry & { entryNumber: number } => p != null)
     }
+    if (dexType === "obtainable") {
+      const gameKey = selectedGame ?? defaultGameKey
+      const obtainableSet = new Set(gameObtainable[gameKey] ?? [])
+      const maxId = NATIONAL_MAX[gen]
+      if (!maxId || obtainableSet.size === 0) return []
+      return typedIndex.filter((p) => p.id <= maxId && obtainableSet.has(p.slug))
+    }
     const maxId = NATIONAL_MAX[gen]
     if (!maxId) return []
     return typedIndex.filter((p) => p.id <= maxId)
-  }, [dexType, gen, selectedGame, regionalEntries, defaultGameKey])
+  }, [dexType, gen, selectedGame, regionalEntries, defaultGameKey, gameObtainable])
 
   const filteredList = useMemo(() => {
     const q = searchQuery.trim().toLowerCase()
@@ -104,9 +228,11 @@ export function PokedexContent({ locale, gen, regionalEntries }: Props) {
   const dexTitle =
     dexType === "regional"
       ? resolveRegionalName(selectedGame)
-      : locale === "es"
-        ? "Nacional"
-        : "National"
+      : dexType === "obtainable"
+        ? t("obtainable")
+        : locale === "es"
+          ? "Nacional"
+          : "National"
 
   const showGameFilter = genGames.length > 1
 
@@ -195,6 +321,28 @@ export function PokedexContent({ locale, gen, regionalEntries }: Props) {
                 {t("national")}
               </button>
             </span>
+            {showObtainableFilter && (
+              <span
+                className={cn(
+                  "inline-flex rounded-xl p-[2px] transition-all",
+                  dexType === "obtainable"
+                    ? "bg-gradient-to-r from-emerald-500 to-teal-500 shadow-sm"
+                    : "opacity-60 hover:opacity-100"
+                )}
+              >
+                <button
+                  onClick={() => setDexType("obtainable")}
+                  className={cn(
+                    "rounded-[10px] px-4 py-1.5 text-sm font-bold transition-all cursor-pointer",
+                    dexType === "obtainable"
+                      ? "bg-gradient-to-r from-emerald-500 to-teal-500 text-white"
+                      : "bg-muted/80 text-muted-foreground hover:bg-accent/60"
+                  )}
+                >
+                  {t("obtainable")}
+                </button>
+              </span>
+            )}
           </div>
         </div>
 
@@ -271,7 +419,10 @@ export function PokedexContent({ locale, gen, regionalEntries }: Props) {
       <AnimatePresence mode="wait">
         <motion.div
           key={gridKey}
-          className="grid grid-cols-3 gap-2 sm:grid-cols-4 sm:gap-3 md:grid-cols-6 lg:grid-cols-8"
+          className={cn(
+            "grid grid-cols-3 gap-2 sm:grid-cols-4 sm:gap-3 md:grid-cols-6 lg:grid-cols-8",
+            dragging && "select-none"
+          )}
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
@@ -284,14 +435,30 @@ export function PokedexContent({ locale, gen, regionalEntries }: Props) {
             return (
               <motion.div
                 key={pokemon.id}
+                data-pokemon-id={pokemon.id}
                 initial={{ opacity: 0, scale: 0.92 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true, margin: "-20px" }}
                 transition={{ duration: 0.2, ease: "easeOut" }}
-                className="group relative"
+                className={cn(
+                  "group relative rounded-xl",
+                  dragging && hoverId === pokemon.id && "ring-[3px] ring-emerald-500 ring-offset-1 ring-offset-background"
+                )}
+                onPointerDown={(e) => {
+                  dragRef.current.pointerDown = true
+                  dragRef.current.startX = e.clientX
+                  dragRef.current.startY = e.clientY
+                  dragRef.current.startId = pokemon.id
+                }}
               >
                 <button
-                  onClick={() => toggleCaught(pokemon.id)}
+                  onClick={() => {
+                    if (dragRef.current.suppressClick) {
+                      dragRef.current.suppressClick = false
+                      return
+                    }
+                    toggleCaught(pokemon.id)
+                  }}
                   className={cn(
                     "flex w-full flex-col items-center gap-1 rounded-xl border p-2 pt-8 transition-all cursor-pointer",
                     isCaught
@@ -303,6 +470,10 @@ export function PokedexContent({ locale, gen, regionalEntries }: Props) {
                     {spriteUrl ? (
                       <button
                         onClick={(e) => {
+                          if (dragRef.current.suppressClick) {
+                            dragRef.current.suppressClick = false
+                            return
+                          }
                           e.stopPropagation()
                           handlePokemonClick(pokemon)
                         }}
@@ -312,6 +483,7 @@ export function PokedexContent({ locale, gen, regionalEntries }: Props) {
                           src={spriteUrl}
                           alt={locale === "es" ? pokemon.nameEs : pokemon.nameEn}
                           loading="lazy"
+                          draggable={false}
                           onError={(e) => {
                             const fallback = getGenSpriteUrl(pokemon.id, gen)
                             if (fallback && e.currentTarget.src !== fallback) {

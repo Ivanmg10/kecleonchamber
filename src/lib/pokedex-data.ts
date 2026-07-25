@@ -48,4 +48,4 @@ export const NATIONAL_MAX: Record<number, number> = {
   9: 1025,
 }
 
-export type DexType = "regional" | "national"
+export type DexType = "regional" | "national" | "obtainable"

@@ -14,6 +14,11 @@
     "height": "Height",
     "weight": "Weight",
     "baseExp": "Base Exp.",
+    "growthRate": "Growth Rate",
+    "eggGroup": "Egg Group",
+    "generation": "Generation",
+    "catchRate": "Catch Rate",
+    "gender": "Gender",
     "abilities": "Abilities",
     "hidden": "hidden",
     "evolution": "Evolution",
@@ -68,7 +73,8 @@
   "header": {
     "gen": "Gen",
     "pokedex": "Pokédex",
-    "breeding": "Breeding"
+    "breeding": "Breeding",
+    "locations": "Locations"
   },
   "pokedex": {
     "title": "Pokédex",
@@ -81,6 +87,7 @@
     "markCaught": "Mark as caught",
     "removeCaught": "Unmark",
     "loading": "Loading...",
+    "obtainable": "Obtainable",
     "searchPlaceholder": "Search Pokémon...",
     "searchEmpty": "No results",
     "empty": "No Pokémon in this Pokédex"
@@ -92,5 +99,34 @@
   "common": {
     "close": "Close",
     "search": "Search"
+  },
+  "location": {
+    "regions": "Regions",
+    "backToRegions": "Back to regions",
+    "backToRegion": "Back to region",
+    "backToHome": "Back to home",
+    "notFound": "Location not found",
+    "locations": "locations",
+    "areas": "Areas",
+    "species": "Species",
+    "games": "Games",
+    "mainGeneration": "Main generation",
+    "cities": "Cities",
+    "towns": "Towns",
+    "routes": "Routes",
+    "caves": "Caves",
+    "forests": "Forests",
+    "water": "Water",
+    "mountains": "Mountains",
+    "encounterablePokemon": "Encounterable Pokémon",
+    "noEncounters": "No encounters available for this selection.",
+    "all": "All",
+    "pokemon": "Pokémon",
+    "method": "Method",
+    "level": "Level",
+    "version": "Version",
+    "currentGen": "Current gen",
+    "other": "Other",
+    "exploreRegions": "Explore the regions of the Pokémon world, their cities, routes and iconic locations."
   }
 }

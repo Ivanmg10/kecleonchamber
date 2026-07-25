@@ -63,9 +63,10 @@ export default async function PokemonPage({
     notFound()
   }
 
-  const chainId = extractEvolutionChainId(species.evolution_chain.url)
+  const chainUrl = species.evolution_chain?.url
+  const chainId = chainUrl ? extractEvolutionChainId(chainUrl) : null
   const [evolutionChain, encountersRaw] = await Promise.all([
-    getEvolutionChainById(chainId),
+    chainId ? getEvolutionChainById(chainId) : null,
     getEncounters(pokemon.location_area_encounters),
   ])
 
@@ -85,6 +86,14 @@ export default async function PokemonPage({
   const shinySpriteUrl = pokemon.sprites.other?.showdown?.front_shiny ?? ""
   const femaleSpriteUrl = pokemon.sprites.other?.showdown?.front_female ?? ""
   const femaleShinySpriteUrl = pokemon.sprites.other?.showdown?.front_shiny_female ?? ""
+
+  const backSpriteUrl =
+    pokemon.sprites.other?.showdown?.back_default ??
+    pokemon.sprites.back_default ??
+    ""
+  const backShinySpriteUrl = pokemon.sprites.other?.showdown?.back_shiny ?? ""
+  const backFemaleSpriteUrl = pokemon.sprites.other?.showdown?.back_female ?? ""
+  const backFemaleShinySpriteUrl = pokemon.sprites.other?.showdown?.back_shiny_female ?? ""
 
   const types = pokemon.types.map((t) => t.type.name)
 
@@ -151,6 +160,10 @@ export default async function PokemonPage({
     baseExp: t("baseExp"),
     moves: t("moves"),
     encounters: t("encounters"),
+    eggGroup: t("eggGroup"),
+    growthRate: t("growthRate"),
+    generation: t("generation"),
+    gender: t("gender"),
   }
 
   const obtMessages = await getMessages({ locale })
@@ -172,6 +185,9 @@ export default async function PokemonPage({
   const eggGroupNames = (species.egg_groups ?? []).map((g) => g.name)
   const hatchCounter = (species as { hatch_counter?: number }).hatch_counter ?? null
   const genderRate = (species as { gender_rate?: number }).gender_rate ?? -1
+  const growthRate = (species as { growth_rate?: { name: string } }).growth_rate?.name ?? null
+  const generationName = (species as { generation?: { name: string } }).generation?.name ?? null
+  const captureRate = (species as { capture_rate?: number }).capture_rate ?? null
   const genderName = genderRate === -1
     ? "genderless"
     : genderRate === 0
@@ -211,6 +227,10 @@ export default async function PokemonPage({
       shinySpriteUrl={shinySpriteUrl}
       femaleSpriteUrl={femaleSpriteUrl}
       femaleShinySpriteUrl={femaleShinySpriteUrl}
+      backSpriteUrl={backSpriteUrl}
+      backShinySpriteUrl={backShinySpriteUrl}
+      backFemaleSpriteUrl={backFemaleSpriteUrl}
+      backFemaleShinySpriteUrl={backFemaleShinySpriteUrl}
       pokemonId={pokemon.id}
       stats={stats}
       totalStats={totalStats}
@@ -226,6 +246,11 @@ export default async function PokemonPage({
       availableGens={availableGens}
       translations={translations}
       methodLabels={METHOD_LABELS}
+      growthRate={growthRate}
+      generationName={generationName}
+      genderRate={genderRate}
+      genderName={genderName}
+      eggGroupNames={eggGroupNames}
     />
   )
 }

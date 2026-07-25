@@ -4,6 +4,9 @@ import { GEN_GAMES, GEN_SPRITE_GAME } from "@/lib/generations"
 import { GAME_POKEDEX } from "@/lib/pokedex-data"
 import { getPokedexByName } from "@/lib/api/pokeapi"
 import type { PokedexEntry } from "@/lib/api/pokeapi"
+import gameObtainableRaw from "@/data/game-obtainable.json"
+
+const gameObtainableAll = gameObtainableRaw as Record<string, string[]>
 
 export interface RegionalEntry {
   slug: string
@@ -67,11 +70,21 @@ export default async function PokedexPage({
 
   const regionalEntries = await fetchRegionalDexes(gen)
 
+  // Slice only the game keys relevant to this gen (Gen 1-5 only)
+  const genGameKeys = gen >= 1 && gen <= 5
+    ? (GEN_GAMES[gen] ?? []).map(g => g.key)
+    : []
+  const gameObtainable: Record<string, string[]> = {}
+  for (const key of genGameKeys) {
+    if (key in gameObtainableAll) gameObtainable[key] = gameObtainableAll[key]
+  }
+
   return (
     <PokedexContent
       locale={locale}
       gen={gen}
       regionalEntries={regionalEntries}
+      gameObtainable={gameObtainable}
     />
   )
 }

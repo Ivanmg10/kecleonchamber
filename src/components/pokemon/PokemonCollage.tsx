@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useState, useEffect } from "react"
 
 function genMax(gen: number): number {
   const r: Record<number, number> = {
@@ -46,10 +46,12 @@ function generateSprites(gen: number, cellsX: number, cellsY: number): SpritePos
     const offset = row % 2 === 0 ? 0 : stepX / 2
     for (let col = 0; col < cellsX; col++) {
       if ((row + col) % 2 === 0) {
+        const x = parseFloat((col * stepX + offset + stepX / 2).toFixed(8))
+        const y = parseFloat((row * stepY + stepY / 2).toFixed(8))
         results.push({
           id: ids[results.length % ids.length],
-          x: col * stepX + offset + stepX / 2,
-          y: row * stepY + stepY / 2,
+          x,
+          y,
         })
       }
     }
@@ -61,7 +63,28 @@ function generateSprites(gen: number, cellsX: number, cellsY: number): SpritePos
 interface Props { gen: number }
 
 export function PokemonCollage({ gen }: Props) {
-  const [sprites] = useState(() => generateSprites(gen, 14, 10))
+  const [sprites, setSprites] = useState<SpritePos[]>([])
+  const [mounted, setMounted] = useState(false)
+
+  useEffect(() => {
+    setSprites(generateSprites(gen, 14, 10))
+    setMounted(true)
+  }, [gen])
+
+  if (!mounted) {
+    return (
+      <div className="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
+        <div className="absolute inset-0 bg-background/70 dark:bg-muted/30" />
+        <div
+          className="absolute inset-0"
+          style={{
+
+            background: "radial-gradient(ellipse at center, transparent 20%, rgba(0,0,0,0.15) 100%)",
+          }}
+        />
+      </div>
+    )
+  }
 
   return (
     <div className="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">

@@ -258,3 +258,33 @@ export function getGenGameSpriteUrl(
   }
   return `${SPRITE_BASE}/versions/${genKey}/${gameKey}/${id}.png`
 }
+
+export function getGenGameBackSpriteUrl(
+  id: number,
+  gen: number,
+  game: string,
+  shiny: boolean,
+  female: boolean
+): string | null {
+  const genKey = GEN_SPRITE_KEY[gen]
+  if (!genKey) return null
+
+  const gameKey = (game === "black-2" || game === "white-2") ? "black-white" : game
+
+  if (shiny && female) {
+    if (gen <= 3) return null
+    return `${SPRITE_BASE}/versions/${genKey}/${gameKey}/back/shiny/female/${id}.png`
+  }
+  if (shiny) {
+    if (gen <= 2) return null
+    return `${SPRITE_BASE}/versions/${genKey}/${gameKey}/back/shiny/${id}.png`
+  }
+  if (female) {
+    if (gen <= 3) return null
+    return `${SPRITE_BASE}/versions/${genKey}/${gameKey}/back/female/${id}.png`
+  }
+  if (gen <= 1) {
+    return `${SPRITE_BASE}/versions/${genKey}/${gameKey}/transparent/back/${id}.png`
+  }
+  return `${SPRITE_BASE}/versions/${genKey}/${gameKey}/back/${id}.png`
+}

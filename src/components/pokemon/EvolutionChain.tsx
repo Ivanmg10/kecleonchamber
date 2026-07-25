@@ -6,7 +6,9 @@ import { useTranslations } from "next-intl"
 import { ArrowRight } from "lucide-react"
 import { getGenSpriteUrl, getHomeSpriteUrl } from "@/lib/generations"
 import { cn } from "@/lib/utils"
+import { resolveLocationUrl } from "@/lib/api/pokeapi"
 import type { EvolutionStage, EvolutionDetail } from "@/lib/api/pokeapi"
+import { useParams } from "next/navigation"
 
 interface Props {
   stages: EvolutionStage[][]
@@ -76,8 +78,8 @@ interface EvoTranslations {
   shed: string
 }
 
-function evoCondition(d: EvolutionDetail, t: EvoTranslations): string | null {
-  const parts: string[] = []
+function evoCondition(d: EvolutionDetail, t: EvoTranslations, locale: string, gen: number): React.ReactNode {
+  const parts: React.ReactNode[] = []
   if (d.minLevel != null) parts.push(`${t.level} ${d.minLevel}`)
   if (d.happiness != null) parts.push(t.friendship)
   if (d.timeOfDay === "day") parts.push(t.day)
@@ -88,7 +90,15 @@ function evoCondition(d: EvolutionDetail, t: EvoTranslations): string | null {
   if (d.gender === 1) parts.push(t.female)
   if (d.gender === 2) parts.push(t.male)
   if (d.knownMove) parts.push(d.knownMove.replace(/-/g, " "))
-  if (d.location) parts.push(d.location.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()))
+  if (d.location) {
+    const locationUrl = resolveLocationUrl(d.location, locale, gen)
+    const displayName = d.location.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase())
+    if (locationUrl) {
+      parts.push(<Link key="location" href={locationUrl} className="hover:text-primary underline-offset-2 hover:underline">{displayName}</Link>)
+    } else {
+      parts.push(displayName)
+    }
+  }
   if (d.partySpecies) parts.push(d.partySpecies.replace(/-/g, " "))
   if (d.tradeSpecies) parts.push(`x ${d.tradeSpecies.replace(/-/g, " ")}`)
   if (d.statsCondition != null) {
@@ -125,7 +135,7 @@ function PokemonCard({
   selectedGen: number | null
 }) {
   const variants = sprites.get(pokemon.name)
-  const h = small ? "h-14 sm:h-16" : "h-20 sm:h-24"
+  const h = small ? "h-16 sm:h-20" : "h-24 sm:h-28"
   return (
     <Link
       href={`/${locale}/${selectedGen ?? 9}/pokemon/${pokemon.name}`}
@@ -153,10 +163,10 @@ function PokemonCard({
             )
           })
         ) : (
-          <div className={cn("rounded-full bg-muted", h, "w-14 sm:w-16")} />
+          <div className={cn("rounded-full bg-muted", h, "w-16 sm:w-20")} />
         )}
       </div>
-      <span className="mt-0.5 text-[11px] font-semibold capitalize group-hover:text-primary">
+      <span className="mt-1 text-xs font-semibold capitalize group-hover:text-primary">
         {pokemon.name.replace(/-/g, " ")}
       </span>
     </Link>
@@ -165,6 +175,8 @@ function PokemonCard({
 
 export function EvolutionChain({ stages, locale, selectedGen }: Props) {
   const t = useTranslations("evo")
+  const params = useParams()
+  const gen = selectedGen ?? (typeof params?.gen === "string" ? parseInt(params.gen) : 9)
   const isGen = selectedGen != null && selectedGen >= 1 && selectedGen <= 5
 
   const allSprites = useMemo(() => {
@@ -207,8 +219,8 @@ export function EvolutionChain({ stages, locale, selectedGen }: Props) {
   if (isCircle) {
     const center = stages[0][0]
     const evos = stages[1]
-    const radius = 180
-    const size = radius * 2 + 160
+    const radius = 200
+    const size = radius * 2 + 200
 
     return (
       <div className="flex justify-center overflow-visible py-4">
@@ -216,8 +228,8 @@ export function EvolutionChain({ stages, locale, selectedGen }: Props) {
           <svg className="pointer-events-none absolute inset-0 z-0" viewBox={`0 0 ${size} ${size}`} width={size} height={size}>
             {evos.map((_evo, i) => {
               const angle = (i / evos.length) * 2 * Math.PI - Math.PI / 2
-              const ex = size / 2 + Math.cos(angle) * (radius - 50)
-              const ey = size / 2 + Math.sin(angle) * (radius - 50)
+              const ex = size / 2 + Math.cos(angle) * (radius - 60)
+              const ey = size / 2 + Math.sin(angle) * (radius - 60)
               return (
                 <line
                   key={i}
@@ -226,8 +238,8 @@ export function EvolutionChain({ stages, locale, selectedGen }: Props) {
                   x2={ex}
                   y2={ey}
                   stroke="var(--muted-foreground)"
-                  strokeWidth={1.5}
-                  opacity={0.3}
+                  strokeWidth={2}
+                  opacity={0.35}
                 />
               )
             })}
@@ -242,7 +254,7 @@ export function EvolutionChain({ stages, locale, selectedGen }: Props) {
             const x = size / 2 + Math.cos(angle) * radius
             const y = size / 2 + Math.sin(angle) * radius
             const detail = pickDetail(evo.details, selectedGen)
-            const cond = detail ? evoCondition(detail, evoT) : null
+            const cond = detail ? evoCondition(detail, evoT, locale, gen) : null
 
             return (
               <div
@@ -253,14 +265,14 @@ export function EvolutionChain({ stages, locale, selectedGen }: Props) {
                 <PokemonCard pokemon={evo} small locale={locale} sprites={allSprites} isGen={isGen} selectedGen={selectedGen} />
                 {cond && (
                   <div className="mt-0.5 flex items-center gap-1">
-                    <span className="text-[9px] whitespace-nowrap text-muted-foreground">
+                    <span className="text-[10px] whitespace-nowrap text-muted-foreground">
                       {cond}
                     </span>
                     {detail?.item && (
                       <img
                         src={itemSpriteUrl(detail.item)}
                         alt=""
-                        className="size-3 object-contain"
+                        className="size-4 object-contain"
                       />
                     )}
                   </div>
@@ -275,7 +287,7 @@ export function EvolutionChain({ stages, locale, selectedGen }: Props) {
 
   return (
     <div className="overflow-x-auto pb-2">
-      <div className="mx-auto flex min-w-fit items-center justify-center gap-1">
+      <div className="mx-auto flex min-w-fit items-center justify-center gap-2">
         {stages.map((stage, depth) => {
           const nextStage = stages[depth + 1]
           const count = nextStage?.length ?? 0
@@ -283,33 +295,33 @@ export function EvolutionChain({ stages, locale, selectedGen }: Props) {
 
           return (
             <div key={depth} className="flex items-center shrink-0">
-              <div className="flex flex-col items-center gap-6">
+              <div className="flex flex-col items-center gap-8">
                 {stage.map((pokemon) => (
                   <PokemonCard key={pokemon.name} pokemon={pokemon} locale={locale} sprites={allSprites} isGen={isGen} selectedGen={selectedGen} />
                 ))}
               </div>
 
               {!isLast && count > 0 && (
-                <div className="flex flex-col items-center gap-6 px-4">
+                <div className="flex flex-col items-center gap-8 px-5">
                   {nextStage.map((next) => {
                     const detail = pickDetail(next.details, selectedGen)
-                    const cond = detail ? evoCondition(detail, evoT) : null
+                    const cond = detail ? evoCondition(detail, evoT, locale, gen) : null
                     return (
                       <div
                         key={next.name}
-                        className="flex h-20 flex-col items-center justify-center"
+                        className="flex h-24 flex-col items-center justify-center"
                       >
-                        <ArrowRight className="size-4 shrink-0 text-muted-foreground" />
+                        <ArrowRight className="size-5 shrink-0 text-muted-foreground" />
                         {cond && (
-                          <div className="mt-0.5 flex items-center gap-1">
-                            <span className="text-[10px] whitespace-nowrap text-muted-foreground">
+                          <div className="mt-1 flex items-center gap-1">
+                            <span className="text-[11px] whitespace-nowrap text-muted-foreground">
                               {cond}
                             </span>
                             {detail?.item && (
                               <img
                                 src={itemSpriteUrl(detail.item)}
                                 alt=""
-                                className="size-4 object-contain"
+                                className="size-5 object-contain"
                               />
                             )}
                           </div>

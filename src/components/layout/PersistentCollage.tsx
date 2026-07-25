@@ -48,10 +48,12 @@ function generateSprites(gen: number): SpritePos[] {
     const offset = row % 2 === 0 ? 0 : stepX / 2
     for (let col = 0; col < cellsX; col++) {
       if ((row + col) % 2 === 0) {
+        const x = parseFloat((col * stepX + offset + stepX / 2).toFixed(8))
+        const y = parseFloat((row * stepY + stepY / 2).toFixed(8))
         results.push({
           id: ids[results.length % ids.length],
-          x: col * stepX + offset + stepX / 2,
-          y: row * stepY + stepY / 2,
+          x,
+          y,
         })
       }
     }
@@ -94,12 +96,19 @@ export function PersistentCollage({ gen, locale }: Props) {
   const pathname = usePathname()
   const isHome = new RegExp(`^/${locale}/\\d+$`).test(pathname)
 
-  const [sprites, setSprites] = useState<SpritePos[]>(() => generateSprites(gen))
+  const [sprites, setSprites] = useState<SpritePos[]>([])
   const [displayGen, setDisplayGen] = useState(gen)
+  const [mounted, setMounted] = useState(false)
   const lastGen = useRef(gen)
 
   useEffect(() => {
-    if (lastGen.current === gen) return
+    setSprites(generateSprites(gen))
+    setMounted(true)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
+
+  useEffect(() => {
+    if (!mounted || lastGen.current === gen) return
     lastGen.current = gen
 
     const nextSprites = generateSprites(gen)
@@ -109,7 +118,7 @@ export function PersistentCollage({ gen, locale }: Props) {
       setSprites(nextSprites)
       setDisplayGen(gen)
     })
-  }, [gen])
+  }, [gen, mounted])
 
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -126,7 +135,7 @@ export function PersistentCollage({ gen, locale }: Props) {
     return () => clearTimeout(timer)
   }, [gen])
 
-  if (!isHome) return null
+  if (!isHome || !mounted) return null
 
   return (
     <div className="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">

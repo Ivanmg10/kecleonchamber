@@ -1,0 +1,4386 @@
+{
+  "canalave-city": {
+    "es": "Ciudad Canal",
+    "en": "Canalave City"
+  },
+  "eterna-city": {
+    "es": "Ciudad Vetusta",
+    "en": "Eterna City"
+  },
+  "pastoria-city": {
+    "es": "Ciudad Pradera",
+    "en": "Pastoria City"
+  },
+  "sunyshore-city": {
+    "es": "Ciudad Marina",
+    "en": "Sunyshore City"
+  },
+  "sinnoh-pokemon-league": {
+    "es": "Pokemon League",
+    "en": "Pokémon League"
+  },
+  "oreburgh-mine": {
+    "es": "Mina Pirita",
+    "en": "Oreburgh Mine"
+  },
+  "valley-windworks": {
+    "es": "Valle Eólico",
+    "en": "Valley Windworks"
+  },
+  "eterna-forest": {
+    "es": "Bosque Vetusta",
+    "en": "Eterna Forest"
+  },
+  "fuego-ironworks": {
+    "es": "Forja Fuego",
+    "en": "Fuego Ironworks"
+  },
+  "mt-coronet": {
+    "es": "Monte Corona",
+    "en": "Mt. Coronet"
+  },
+  "great-marsh": {
+    "es": "Gran Pantano",
+    "en": "Great Marsh"
+  },
+  "solaceon-ruins": {
+    "es": "Ruinas Sosiego",
+    "en": "Solaceon Ruins"
+  },
+  "sinnoh-victory-road": {
+    "es": "Calle Victoria Sinnoh",
+    "en": "Victory Road"
+  },
+  "ravaged-path": {
+    "es": "Sendero Escarpado",
+    "en": "Ravaged Path"
+  },
+  "oreburgh-gate": {
+    "es": "Puerta Pirita",
+    "en": "Oreburgh Gate"
+  },
+  "stark-mountain": {
+    "es": "Monte Stark",
+    "en": "Stark Mountain"
+  },
+  "spring-path": {
+    "es": "Sendero Spring",
+    "en": "Spring Path"
+  },
+  "turnback-cave": {
+    "es": "Cueva Turnback",
+    "en": "Turnback Cave"
+  },
+  "snowpoint-temple": {
+    "es": "Templo Puntaneva",
+    "en": "Snowpoint Temple"
+  },
+  "wayward-cave": {
+    "es": "Cueva Wayward",
+    "en": "Wayward Cave"
+  },
+  "ruin-maniac-cave": {
+    "es": "Cueva Ruin maniac",
+    "en": "Ruin Maniac Cave"
+  },
+  "trophy-garden": {
+    "es": "Jardín Trofeo",
+    "en": "Trophy Garden"
+  },
+  "iron-island": {
+    "es": "Isla Iron",
+    "en": "Iron Island"
+  },
+  "old-chateau": {
+    "es": "Vieja Mansión",
+    "en": "Old Chateau"
+  },
+  "lake-verity": {
+    "es": "Agua Lake verity",
+    "en": "Lake Verity"
+  },
+  "lake-valor": {
+    "es": "Agua Lake valor",
+    "en": "Lake Valor"
+  },
+  "lake-acuity": {
+    "es": "Agua Lake acuity",
+    "en": "Lake Acuity"
+  },
+  "valor-lakefront": {
+    "es": "Agua Valor lakefront",
+    "en": "Valor Lakefront"
+  },
+  "acuity-lakefront": {
+    "es": "Agua Acuity lakefront",
+    "en": "Acuity Lakefront"
+  },
+  "sinnoh-route-201": {
+    "es": "Ruta 201",
+    "en": "Route 201"
+  },
+  "sinnoh-route-202": {
+    "es": "Ruta 202",
+    "en": "Route 202"
+  },
+  "sinnoh-route-203": {
+    "es": "Ruta 203",
+    "en": "Route 203"
+  },
+  "sinnoh-route-204": {
+    "es": "Ruta 204",
+    "en": "Route 204"
+  },
+  "sinnoh-route-205": {
+    "es": "Ruta 205",
+    "en": "Route 205"
+  },
+  "sinnoh-route-206": {
+    "es": "Ruta 206",
+    "en": "Route 206"
+  },
+  "sinnoh-route-207": {
+    "es": "Ruta 207",
+    "en": "Route 207"
+  },
+  "sinnoh-route-208": {
+    "es": "Ruta 208",
+    "en": "Route 208"
+  },
+  "sinnoh-route-209": {
+    "es": "Ruta 209",
+    "en": "Route 209"
+  },
+  "lost-tower": {
+    "es": "Torre Lost",
+    "en": "Lost Tower"
+  },
+  "sinnoh-route-210": {
+    "es": "Ruta 210",
+    "en": "Route 210"
+  },
+  "sinnoh-route-211": {
+    "es": "Ruta 211",
+    "en": "Route 211"
+  },
+  "sinnoh-route-212": {
+    "es": "Ruta 212",
+    "en": "Route 212"
+  },
+  "sinnoh-route-213": {
+    "es": "Ruta 213",
+    "en": "Route 213"
+  },
+  "sinnoh-route-214": {
+    "es": "Ruta 214",
+    "en": "Route 214"
+  },
+  "sinnoh-route-215": {
+    "es": "Ruta 215",
+    "en": "Route 215"
+  },
+  "sinnoh-route-216": {
+    "es": "Ruta 216",
+    "en": "Route 216"
+  },
+  "sinnoh-route-217": {
+    "es": "Ruta 217",
+    "en": "Route 217"
+  },
+  "sinnoh-route-218": {
+    "es": "Ruta 218",
+    "en": "Route 218"
+  },
+  "sinnoh-route-219": {
+    "es": "Ruta 219",
+    "en": "Route 219"
+  },
+  "sinnoh-route-221": {
+    "es": "Ruta 221",
+    "en": "Route 221"
+  },
+  "sinnoh-route-222": {
+    "es": "Ruta 222",
+    "en": "Route 222"
+  },
+  "sinnoh-route-224": {
+    "es": "Ruta 224",
+    "en": "Route 224"
+  },
+  "sinnoh-route-225": {
+    "es": "Ruta 225",
+    "en": "Route 225"
+  },
+  "sinnoh-route-227": {
+    "es": "Ruta 227",
+    "en": "Route 227"
+  },
+  "sinnoh-route-228": {
+    "es": "Ruta 228",
+    "en": "Route 228"
+  },
+  "sinnoh-route-229": {
+    "es": "Ruta 229",
+    "en": "Route 229"
+  },
+  "twinleaf-town": {
+    "es": "Pueblo Hojaverde",
+    "en": "Twinleaf Town"
+  },
+  "celestic-town": {
+    "es": "Pueblo Caelestis",
+    "en": "Celestic Town"
+  },
+  "resort-area": {
+    "es": "Zona de Descanso",
+    "en": "Resort Area"
+  },
+  "sinnoh-sea-route-220": {
+    "es": "Ruta 220",
+    "en": "Sea Route 220"
+  },
+  "sinnoh-sea-route-223": {
+    "es": "Ruta 223",
+    "en": "Sea Route 223"
+  },
+  "sinnoh-sea-route-226": {
+    "es": "Ruta 226",
+    "en": "Sea Route 226"
+  },
+  "sinnoh-sea-route-230": {
+    "es": "Ruta 230",
+    "en": "Sea Route 230"
+  },
+  "blackthorn-city": {
+    "es": "Ciudad Endrino",
+    "en": "Blackthorn City"
+  },
+  "burned-tower": {
+    "es": "Torre Quemada",
+    "en": "Burned Tower"
+  },
+  "celadon-city": {
+    "es": "Ciudad Azulona",
+    "en": "Celadon City"
+  },
+  "cerulean-city": {
+    "es": "Ciudad Celeste",
+    "en": "Cerulean City"
+  },
+  "cherrygrove-city": {
+    "es": "Ciudad Cerezo",
+    "en": "Cherrygrove City"
+  },
+  "cianwood-city": {
+    "es": "Ciudad Orquídea",
+    "en": "Cianwood City"
+  },
+  "cinnabar-island": {
+    "es": "Isla Canela",
+    "en": "Cinnabar Island"
+  },
+  "dark-cave": {
+    "es": "Cueva Oscura",
+    "en": "Dark Cave"
+  },
+  "digletts-cave": {
+    "es": "Cueva Diglett",
+    "en": "Diglett's Cave"
+  },
+  "dragons-den": {
+    "es": "Guarida Dragón",
+    "en": "Dragon's Den"
+  },
+  "ecruteak-city": {
+    "es": "Ciudad Iris",
+    "en": "Ecruteak City"
+  },
+  "fuchsia-city": {
+    "es": "Ciudad Fucsia",
+    "en": "Fuchsia City"
+  },
+  "ice-path": {
+    "es": "Sendero Ice",
+    "en": "Ice Path"
+  },
+  "ilex-forest": {
+    "es": "Bosque Ilex",
+    "en": "Ilex Forest"
+  },
+  "lake-of-rage": {
+    "es": "Lago de la Furia",
+    "en": "Lake of Rage"
+  },
+  "mt-moon": {
+    "es": "Mt. Moon",
+    "en": "Mt. Moon"
+  },
+  "mt-mortar": {
+    "es": "Monte Mortero",
+    "en": "Mt. Mortar"
+  },
+  "mt-silver": {
+    "es": "Monte Plateado",
+    "en": "Mt. Silver"
+  },
+  "national-park": {
+    "es": "Parque Nacional",
+    "en": "National Park"
+  },
+  "new-bark-town": {
+    "es": "Pueblo Primavera",
+    "en": "New Bark Town"
+  },
+  "olivine-city": {
+    "es": "Ciudad Olivo",
+    "en": "Olivine City"
+  },
+  "pallet-town": {
+    "es": "Pueblo Paleta",
+    "en": "Pallet Town"
+  },
+  "rock-tunnel": {
+    "es": "Túnel Roca",
+    "en": "Rock Tunnel"
+  },
+  "kanto-route-1": {
+    "es": "Ruta 1",
+    "en": "Route 1"
+  },
+  "kanto-route-10": {
+    "es": "Ruta 10",
+    "en": "Route 10"
+  },
+  "kanto-route-11": {
+    "es": "Ruta 11",
+    "en": "Route 11"
+  },
+  "kanto-route-12": {
+    "es": "Ruta 12",
+    "en": "Route 12"
+  },
+  "kanto-route-13": {
+    "es": "Ruta 13",
+    "en": "Route 13"
+  },
+  "kanto-route-14": {
+    "es": "Ruta 14",
+    "en": "Route 14"
+  },
+  "kanto-route-15": {
+    "es": "Ruta 15",
+    "en": "Route 15"
+  },
+  "kanto-route-16": {
+    "es": "Ruta 16",
+    "en": "Route 16"
+  },
+  "kanto-route-17": {
+    "es": "Ruta 17",
+    "en": "Route 17"
+  },
+  "kanto-route-18": {
+    "es": "Ruta 18",
+    "en": "Route 18"
+  },
+  "kanto-sea-route-19": {
+    "es": "Ruta 19",
+    "en": "Sea Route 19"
+  },
+  "kanto-route-2": {
+    "es": "Ruta 2",
+    "en": "Route 2"
+  },
+  "kanto-sea-route-20": {
+    "es": "Ruta 20",
+    "en": "Sea Route 20"
+  },
+  "kanto-sea-route-21": {
+    "es": "Ruta 21",
+    "en": "Sea Route 21"
+  },
+  "kanto-route-22": {
+    "es": "Ruta 22",
+    "en": "Route 22"
+  },
+  "kanto-route-24": {
+    "es": "Ruta 24",
+    "en": "Route 24"
+  },
+  "kanto-route-25": {
+    "es": "Ruta 25",
+    "en": "Route 25"
+  },
+  "kanto-route-26": {
+    "es": "Ruta 26",
+    "en": "Route 26"
+  },
+  "kanto-route-27": {
+    "es": "Ruta 27",
+    "en": "Route 27"
+  },
+  "kanto-route-28": {
+    "es": "Ruta 28",
+    "en": "Route 28"
+  },
+  "johto-route-29": {
+    "es": "Ruta 29",
+    "en": "Route 29"
+  },
+  "kanto-route-3": {
+    "es": "Ruta 3",
+    "en": "Route 3"
+  },
+  "johto-route-30": {
+    "es": "Ruta 30",
+    "en": "Route 30"
+  },
+  "johto-route-31": {
+    "es": "Ruta 31",
+    "en": "Route 31"
+  },
+  "johto-route-32": {
+    "es": "Ruta 32",
+    "en": "Route 32"
+  },
+  "johto-route-33": {
+    "es": "Ruta 33",
+    "en": "Route 33"
+  },
+  "johto-route-34": {
+    "es": "Ruta 34",
+    "en": "Route 34"
+  },
+  "johto-route-35": {
+    "es": "Ruta 35",
+    "en": "Route 35"
+  },
+  "johto-route-36": {
+    "es": "Ruta 36",
+    "en": "Route 36"
+  },
+  "johto-route-37": {
+    "es": "Ruta 37",
+    "en": "Route 37"
+  },
+  "johto-route-38": {
+    "es": "Ruta 38",
+    "en": "Route 38"
+  },
+  "johto-route-39": {
+    "es": "Ruta 39",
+    "en": "Route 39"
+  },
+  "kanto-route-4": {
+    "es": "Ruta 4",
+    "en": "Route 4"
+  },
+  "johto-sea-route-40": {
+    "es": "Ruta 40",
+    "en": "Sea Route 40"
+  },
+  "johto-sea-route-41": {
+    "es": "Ruta 41",
+    "en": "Sea Route 41"
+  },
+  "johto-route-42": {
+    "es": "Ruta 42",
+    "en": "Route 42"
+  },
+  "johto-route-43": {
+    "es": "Ruta 43",
+    "en": "Route 43"
+  },
+  "johto-route-44": {
+    "es": "Ruta 44",
+    "en": "Route 44"
+  },
+  "johto-route-45": {
+    "es": "Ruta 45",
+    "en": "Route 45"
+  },
+  "johto-route-46": {
+    "es": "Ruta 46",
+    "en": "Route 46"
+  },
+  "johto-route-47": {
+    "es": "Ruta 47",
+    "en": "Route 47"
+  },
+  "johto-route-48": {
+    "es": "Ruta 48",
+    "en": "Route 48"
+  },
+  "kanto-route-5": {
+    "es": "Ruta 5",
+    "en": "Route 5"
+  },
+  "kanto-route-6": {
+    "es": "Ruta 6",
+    "en": "Route 6"
+  },
+  "kanto-route-7": {
+    "es": "Ruta 7",
+    "en": "Route 7"
+  },
+  "kanto-route-8": {
+    "es": "Ruta 8",
+    "en": "Route 8"
+  },
+  "kanto-route-9": {
+    "es": "Ruta 9",
+    "en": "Route 9"
+  },
+  "ruins-of-alph": {
+    "es": "Ruinas Alfa",
+    "en": "Ruins of Alph"
+  },
+  "seafoam-islands": {
+    "es": "Islas Espuma",
+    "en": "Seafoam Islands"
+  },
+  "slowpoke-well": {
+    "es": "Pozo Slowpoke",
+    "en": "Slowpoke Well"
+  },
+  "sprout-tower": {
+    "es": "Torre Bellsprout",
+    "en": "Sprout Tower"
+  },
+  "bell-tower": {
+    "es": "Torre Campana",
+    "en": "Bell Tower"
+  },
+  "tohjo-falls": {
+    "es": "Cataratas Tohjo",
+    "en": "Tohjo Falls"
+  },
+  "union-cave": {
+    "es": "Cueva Unión",
+    "en": "Union Cave"
+  },
+  "cerulean-cave": {
+    "es": "Cueva Celeste",
+    "en": "Cerulean Cave"
+  },
+  "unknown-all-poliwag": {
+    "es": "Unknown All Poliwag",
+    "en": "Unknown; all Poliwag"
+  },
+  "unknown-all-rattata": {
+    "es": "Unknown All Rattata",
+    "en": "Unknown; all Rattata"
+  },
+  "unknown-all-bugs": {
+    "es": "Unknown All Bugs",
+    "en": "Unknown; all bugs"
+  },
+  "vermilion-city": {
+    "es": "Ciudad Carmín",
+    "en": "Vermilion City"
+  },
+  "kanto-victory-road-1": {
+    "es": "Calle Victoria 1",
+    "en": "Victory Road"
+  },
+  "violet-city": {
+    "es": "Ciudad Malva",
+    "en": "Violet City"
+  },
+  "viridian-city": {
+    "es": "Ciudad Verde",
+    "en": "Viridian City"
+  },
+  "viridian-forest": {
+    "es": "Bosque Verde",
+    "en": "Viridian Forest"
+  },
+  "whirl-islands": {
+    "es": "Islas Remolino",
+    "en": "Whirl Islands"
+  },
+  "kanto-route-23": {
+    "es": "Ruta 23",
+    "en": "Route 23"
+  },
+  "kanto-power-plant": {
+    "es": "Central Energía",
+    "en": "Kanto Power Plant"
+  },
+  "kanto-victory-road-2": {
+    "es": "Calle Victoria 2",
+    "en": "Victory Road"
+  },
+  "pokemon-tower": {
+    "es": "Torre Pokémon",
+    "en": "Pokémon Tower"
+  },
+  "pokemon-mansion": {
+    "es": "Mansión Pokémon",
+    "en": "Pokémon Mansion"
+  },
+  "kanto-safari-zone": {
+    "es": "Zona Safari",
+    "en": "Safari Zone"
+  },
+  "sandgem-town": {
+    "es": "Pueblo Arena",
+    "en": "Sandgem Town"
+  },
+  "floaroma-town": {
+    "es": "Pueblo Aromaflor",
+    "en": "Floaroma Town"
+  },
+  "solaceon-town": {
+    "es": "Pueblo Sosiego",
+    "en": "Solaceon Town"
+  },
+  "jubilife-city": {
+    "es": "Ciudad Jubileo",
+    "en": "Jubilife City"
+  },
+  "oreburgh-city": {
+    "es": "Ciudad Pirita",
+    "en": "Oreburgh City"
+  },
+  "hearthome-city": {
+    "es": "Ciudad Corazón",
+    "en": "Hearthome City"
+  },
+  "veilstone-city": {
+    "es": "Ciudad Rocavelo",
+    "en": "Veilstone City"
+  },
+  "snowpoint-city": {
+    "es": "Ciudad Puntaneva",
+    "en": "Snowpoint City"
+  },
+  "spear-pillar": {
+    "es": "Spear Pillar",
+    "en": "Spear Pillar"
+  },
+  "pal-park": {
+    "es": "Pal Park",
+    "en": "Pal Park"
+  },
+  "amity-square": {
+    "es": "Amity Square",
+    "en": "Amity Square"
+  },
+  "floaroma-meadow": {
+    "es": "Pradera Aromaflor",
+    "en": "Floaroma Meadow"
+  },
+  "fullmoon-island": {
+    "es": "Isla Fullmoon",
+    "en": "Fullmoon Island"
+  },
+  "sendoff-spring": {
+    "es": "Manantial Sendoff",
+    "en": "Sendoff Spring"
+  },
+  "flower-paradise": {
+    "es": "Flower Paradise",
+    "en": "Flower Paradise"
+  },
+  "maniac-tunnel": {
+    "es": "Túnel Maniac",
+    "en": "Maniac Tunnel"
+  },
+  "galactic-hq": {
+    "es": "Galactic Hq",
+    "en": "Galactic HQ"
+  },
+  "verity-lakefront": {
+    "es": "Agua Verity lakefront",
+    "en": "Verity Lakefront"
+  },
+  "newmoon-island": {
+    "es": "Isla Newmoon",
+    "en": "Newmoon Island"
+  },
+  "sinnoh-battle-tower": {
+    "es": "Torre Battle",
+    "en": "Battle Tower"
+  },
+  "fight-area": {
+    "es": "Fight Area",
+    "en": "Fight Area"
+  },
+  "survival-area": {
+    "es": "Survival Area",
+    "en": "Survival Area"
+  },
+  "seabreak-path": {
+    "es": "Agua Seabreak path",
+    "en": "Seabreak Path"
+  },
+  "sinnoh-hall-of-origin-1": {
+    "es": "Hall Of Origin 1",
+    "en": "Hall of Origin"
+  },
+  "sinnoh-hall-of-origin-2": {
+    "es": "Hall Of Origin 2",
+    "en": "Hall of Origin"
+  },
+  "verity-cavern": {
+    "es": "Cueva Verity rn",
+    "en": "Verity Cavern"
+  },
+  "valor-cavern": {
+    "es": "Cueva Valor rn",
+    "en": "Valor Cavern"
+  },
+  "acuity-cavern": {
+    "es": "Cueva Acuity rn",
+    "en": "Acuity Cavern"
+  },
+  "jubilife-tv": {
+    "es": "Jubilife Tv",
+    "en": "Jubilife TV"
+  },
+  "poketch-co": {
+    "es": "Poketch Co",
+    "en": "Pokétch Co."
+  },
+  "gts": {
+    "es": "Gts",
+    "en": "GTS"
+  },
+  "trainers-school": {
+    "es": "Trainers School",
+    "en": "Trainers’ School"
+  },
+  "mining-museum": {
+    "es": "Mining Museum",
+    "en": "Mining Museum"
+  },
+  "sinnoh-flower-shop": {
+    "es": "Flower Shop",
+    "en": "Flower Shop"
+  },
+  "sinnoh-cycle-shop": {
+    "es": "Cycle Shop",
+    "en": "Cycle Shop"
+  },
+  "contest-hall": {
+    "es": "Contest Hall",
+    "en": "Contest Hall"
+  },
+  "poffin-house": {
+    "es": "Poffin House",
+    "en": "Poffin House"
+  },
+  "sinnoh-foreign-building": {
+    "es": "Foreign Building",
+    "en": "Foreign Building"
+  },
+  "pokemon-day-care": {
+    "es": "Pokemon Day Care",
+    "en": "Pokémon Day Care"
+  },
+  "veilstone-store": {
+    "es": "Veilstone Store",
+    "en": "Veilstone Store"
+  },
+  "sinnoh-game-corner": {
+    "es": "Game Corner",
+    "en": "Game Corner"
+  },
+  "canalave-library": {
+    "es": "Canalave Library",
+    "en": "Canalave Library"
+  },
+  "vista-lighthouse": {
+    "es": "Vista Lighthouse",
+    "en": "Vista Lighthouse"
+  },
+  "sunyshore-market": {
+    "es": "Sunyshore Market",
+    "en": "Sunyshore Market"
+  },
+  "footstep-house": {
+    "es": "Footstep House",
+    "en": "Footstep House"
+  },
+  "sinnoh-cafe": {
+    "es": "Cafe",
+    "en": "Café"
+  },
+  "grand-lake": {
+    "es": "Agua Grand lake",
+    "en": "Grand Lake"
+  },
+  "sinnoh-restaurant": {
+    "es": "Restaurant",
+    "en": "Restaurant"
+  },
+  "battle-park": {
+    "es": "Battle Park",
+    "en": "Battle Park"
+  },
+  "battle-frontier": {
+    "es": "Battle Frontier",
+    "en": "Battle Frontier"
+  },
+  "battle-factory": {
+    "es": "Fábrica Battle",
+    "en": "Battle Factory"
+  },
+  "battle-castle": {
+    "es": "Battle Castle",
+    "en": "Battle Castle"
+  },
+  "battle-arcade": {
+    "es": "Battle Arcade",
+    "en": "Battle Arcade"
+  },
+  "battle-hall": {
+    "es": "Battle Hall",
+    "en": "Battle Hall"
+  },
+  "distortion-world": {
+    "es": "Distortion World",
+    "en": "Distortion World"
+  },
+  "sinnoh-global-terminal": {
+    "es": "Global Terminal",
+    "en": "Global Terminal"
+  },
+  "sinnoh-villa": {
+    "es": "Villa",
+    "en": "Villa"
+  },
+  "battleground": {
+    "es": "Battleground",
+    "en": "Battleground"
+  },
+  "rotoms-room": {
+    "es": "Rotoms Room",
+    "en": "ROTOM's Room"
+  },
+  "tg-eterna-bldg": {
+    "es": "Tg Eterna Bldg",
+    "en": "T.G. Eterna Bldg"
+  },
+  "iron-ruins": {
+    "es": "Ruinas Iron",
+    "en": "Iron Ruins"
+  },
+  "iceberg-ruins": {
+    "es": "Ruinas Iceberg",
+    "en": "Iceberg Ruins"
+  },
+  "rock-peak-ruins": {
+    "es": "Ruinas Rock peak",
+    "en": "Rock Peak Ruins"
+  },
+  "azalea-town": {
+    "es": "Pueblo Azalea",
+    "en": "Azalea Town"
+  },
+  "goldenrod-city": {
+    "es": "Ciudad Trigal",
+    "en": "Goldenrod City"
+  },
+  "mahogany-town": {
+    "es": "Pueblo Caoba",
+    "en": "Mahogany Town"
+  },
+  "pewter-city": {
+    "es": "Ciudad Plateada",
+    "en": "Pewter City"
+  },
+  "lavender-town": {
+    "es": "Pueblo Lavanda",
+    "en": "Lavender Town"
+  },
+  "indigo-plateau": {
+    "es": "Meseta Añil",
+    "en": "Indigo Plateau"
+  },
+  "saffron-city": {
+    "es": "Ciudad Azafrán",
+    "en": "Saffron City"
+  },
+  "johto-lighthouse": {
+    "es": "Lighthouse",
+    "en": "Lighthouse"
+  },
+  "team-rocket-hq": {
+    "es": "Team Rocket Hq",
+    "en": "Team Rocket HQ"
+  },
+  "goldenrod-tunnel": {
+    "es": "Túnel Goldenrod",
+    "en": "Goldenrod Tunnel"
+  },
+  "mt-silver-cave": {
+    "es": "Cueva Mt silver",
+    "en": "Mt. Silver Cave"
+  },
+  "pokeathlon-dome": {
+    "es": "Pokeathlon Dome",
+    "en": "Pokéathlon Dome"
+  },
+  "ss-aqua": {
+    "es": "S.S. Aqua",
+    "en": "S.S. Aqua"
+  },
+  "safari-zone-gate": {
+    "es": "Safari Zone gate",
+    "en": "Safari Zone Gate"
+  },
+  "cliff-cave": {
+    "es": "Cueva Cliff",
+    "en": "Cliff Cave"
+  },
+  "frontier-access": {
+    "es": "Frontier Access",
+    "en": "Frontier Access"
+  },
+  "bellchime-trail": {
+    "es": "Bellchime Trail",
+    "en": "Bellchime Trail"
+  },
+  "sinjoh-ruins": {
+    "es": "Ruinas Sinjoh",
+    "en": "Sinjoh Ruins"
+  },
+  "embedded-tower": {
+    "es": "Torre Embedded",
+    "en": "Embedded Tower"
+  },
+  "pokewalker": {
+    "es": "Pokewalker",
+    "en": "Pokéwalker"
+  },
+  "cliff-edge-gate": {
+    "es": "Puerta Cliff edge",
+    "en": "Cliff Edge Gate"
+  },
+  "radio-tower": {
+    "es": "Torre Radio",
+    "en": "Radio Tower"
+  },
+  "day-care-couple": {
+    "es": "Day Care Couple",
+    "en": "Day-Care Couple"
+  },
+  "link-trade-arrive": {
+    "es": "Link Trade Arrive",
+    "en": "Link trade (arrive)"
+  },
+  "link-trade-met": {
+    "es": "Link Trade Met",
+    "en": "Link trade (met)"
+  },
+  "kanto": {
+    "es": "Kanto",
+    "en": "Kanto"
+  },
+  "johto": {
+    "es": "Johto",
+    "en": "Johto"
+  },
+  "hoenn": {
+    "es": "Hoenn",
+    "en": "Hoenn"
+  },
+  "sinnoh": {
+    "es": "Sinnoh",
+    "en": "Sinnoh"
+  },
+  "distant-land": {
+    "es": "Distant Land",
+    "en": "Distant land"
+  },
+  "traveling-man": {
+    "es": "Traveling Man",
+    "en": "Traveling Man"
+  },
+  "riley": {
+    "es": "Riley",
+    "en": "Riley"
+  },
+  "cynthia": {
+    "es": "Cynthia",
+    "en": "Cynthia"
+  },
+  "mystery-zone": {
+    "es": "Mystery Zone",
+    "en": "Mystery Zone"
+  },
+  "lovely-place": {
+    "es": "Lovely Place",
+    "en": "Lovely place"
+  },
+  "pokemon-ranger": {
+    "es": "Pokemon Ranger",
+    "en": "Pokémon Ranger"
+  },
+  "faraway-place": {
+    "es": "Faraway Place",
+    "en": "Faraway place"
+  },
+  "pokemon-movie": {
+    "es": "Pokemon Movie",
+    "en": "Pokémon Movie"
+  },
+  "pokemon-movie-06": {
+    "es": "Pokemon Movie 06",
+    "en": "Pokémon Movie 06"
+  },
+  "pokemon-movie-07": {
+    "es": "Pokemon Movie 07",
+    "en": "Pokémon Movie 07"
+  },
+  "pokemon-movie-08": {
+    "es": "Pokemon Movie 08",
+    "en": "Pokémon Movie 08"
+  },
+  "pokemon-movie-09": {
+    "es": "Pokemon Movie 09",
+    "en": "Pokémon Movie 09"
+  },
+  "pokemon-movie-10": {
+    "es": "Pokemon Movie 10",
+    "en": "Pokémon Movie 10"
+  },
+  "pokemon-movie-11": {
+    "es": "Pokemon Movie 11",
+    "en": "Pokémon Movie 11"
+  },
+  "pokemon-movie-12": {
+    "es": "Pokemon Movie 12",
+    "en": "Pokémon Movie 12"
+  },
+  "pokemon-movie-13": {
+    "es": "Pokemon Movie 13",
+    "en": "Pokémon Movie 13"
+  },
+  "pokemon-movie-14": {
+    "es": "Pokemon Movie 14",
+    "en": "Pokémon Movie 14"
+  },
+  "pokemon-movie-15": {
+    "es": "Pokemon Movie 15",
+    "en": "Pokémon Movie 15"
+  },
+  "pokemon-movie-16": {
+    "es": "Pokemon Movie 16",
+    "en": "Pokémon Movie 16"
+  },
+  "pokemon-cartoon": {
+    "es": "Pokemon Cartoon",
+    "en": "Pokémon Cartoon"
+  },
+  "space-world": {
+    "es": "Space World",
+    "en": "Space World"
+  },
+  "space-world-06": {
+    "es": "Space World 06",
+    "en": "Space World 06"
+  },
+  "space-world-07": {
+    "es": "Space World 07",
+    "en": "Space World 07"
+  },
+  "space-world-08": {
+    "es": "Space World 08",
+    "en": "Space World 08"
+  },
+  "space-world-09": {
+    "es": "Space World 09",
+    "en": "Space World 09"
+  },
+  "space-world-10": {
+    "es": "Space World 10",
+    "en": "Space World 10"
+  },
+  "space-world-11": {
+    "es": "Space World 11",
+    "en": "Space World 11"
+  },
+  "space-world-12": {
+    "es": "Space World 12",
+    "en": "Space World 12"
+  },
+  "space-world-13": {
+    "es": "Space World 13",
+    "en": "Space World 13"
+  },
+  "space-world-14": {
+    "es": "Space World 14",
+    "en": "Space World 14"
+  },
+  "space-world-15": {
+    "es": "Space World 15",
+    "en": "Space World 15"
+  },
+  "space-world-16": {
+    "es": "Space World 16",
+    "en": "Space World 16"
+  },
+  "pokemon-festa": {
+    "es": "Pokemon Festa",
+    "en": "Pokémon Festa"
+  },
+  "pokemon-festa-06": {
+    "es": "Pokemon Festa 06",
+    "en": "Pokémon Festa 06"
+  },
+  "pokemon-festa-07": {
+    "es": "Pokemon Festa 07",
+    "en": "Pokémon Festa 07"
+  },
+  "pokemon-festa-08": {
+    "es": "Pokemon Festa 08",
+    "en": "Pokémon Festa 08"
+  },
+  "pokemon-festa-09": {
+    "es": "Pokemon Festa 09",
+    "en": "Pokémon Festa 09"
+  },
+  "pokemon-festa-10": {
+    "es": "Pokemon Festa 10",
+    "en": "Pokémon Festa 10"
+  },
+  "pokemon-festa-11": {
+    "es": "Pokemon Festa 11",
+    "en": "Pokémon Festa 11"
+  },
+  "pokemon-festa-12": {
+    "es": "Pokemon Festa 12",
+    "en": "Pokémon Festa 12"
+  },
+  "pokemon-festa-13": {
+    "es": "Pokemon Festa 13",
+    "en": "Pokémon Festa 13"
+  },
+  "pokemon-festa-14": {
+    "es": "Pokemon Festa 14",
+    "en": "Pokémon Festa 14"
+  },
+  "pokemon-festa-15": {
+    "es": "Pokemon Festa 15",
+    "en": "Pokémon Festa 15"
+  },
+  "pokemon-festa-16": {
+    "es": "Pokemon Festa 16",
+    "en": "Pokémon Festa 16"
+  },
+  "pokepark": {
+    "es": "Pokepark",
+    "en": "POKéPARK"
+  },
+  "pokepark-06": {
+    "es": "Pokepark 06",
+    "en": "POKéPARK 06"
+  },
+  "pokepark-07": {
+    "es": "Pokepark 07",
+    "en": "POKéPARK 07"
+  },
+  "pokepark-08": {
+    "es": "Pokepark 08",
+    "en": "POKéPARK 08"
+  },
+  "pokepark-09": {
+    "es": "Pokepark 09",
+    "en": "POKéPARK 09"
+  },
+  "pokepark-10": {
+    "es": "Pokepark 10",
+    "en": "POKéPARK 10"
+  },
+  "pokepark-11": {
+    "es": "Pokepark 11",
+    "en": "POKéPARK 11"
+  },
+  "pokepark-12": {
+    "es": "Pokepark 12",
+    "en": "POKéPARK 12"
+  },
+  "pokepark-13": {
+    "es": "Pokepark 13",
+    "en": "POKéPARK 13"
+  },
+  "pokepark-14": {
+    "es": "Pokepark 14",
+    "en": "POKéPARK 14"
+  },
+  "pokepark-15": {
+    "es": "Pokepark 15",
+    "en": "POKéPARK 15"
+  },
+  "pokepark-16": {
+    "es": "Pokepark 16",
+    "en": "POKéPARK 16"
+  },
+  "pokemon-center": {
+    "es": "Pokemon Center",
+    "en": "Pokémon Center"
+  },
+  "pc-tokyo": {
+    "es": "Pc Tokyo",
+    "en": "PC Tokyo"
+  },
+  "pc-osaka": {
+    "es": "Pc Osaka",
+    "en": "PC Osaka"
+  },
+  "pc-fukuoka": {
+    "es": "Pc Fukuoka",
+    "en": "PC Fukuoka"
+  },
+  "pc-nagoya": {
+    "es": "Pc Nagoya",
+    "en": "PC Nagoya"
+  },
+  "pc-sapporo": {
+    "es": "Pc Sapporo",
+    "en": "PC Sapporo"
+  },
+  "pc-yokohama": {
+    "es": "Pc Yokohama",
+    "en": "PC Yokohama"
+  },
+  "nintendo-world": {
+    "es": "Nintendo World",
+    "en": "Nintendo World"
+  },
+  "pokemon-event": {
+    "es": "Pokemon Event",
+    "en": "Pokémon Event"
+  },
+  "pokemon-event-06": {
+    "es": "Pokemon Event 06",
+    "en": "Pokémon Event 06"
+  },
+  "pokemon-event-07": {
+    "es": "Pokemon Event 07",
+    "en": "Pokémon Event 07"
+  },
+  "pokemon-event-08": {
+    "es": "Pokemon Event 08",
+    "en": "Pokémon Event 08"
+  },
+  "pokemon-event-09": {
+    "es": "Pokemon Event 09",
+    "en": "Pokémon Event 09"
+  },
+  "pokemon-event-10": {
+    "es": "Pokemon Event 10",
+    "en": "Pokémon Event 10"
+  },
+  "pokemon-event-11": {
+    "es": "Pokemon Event 11",
+    "en": "Pokémon Event 11"
+  },
+  "pokemon-event-12": {
+    "es": "Pokemon Event 12",
+    "en": "Pokémon Event 12"
+  },
+  "pokemon-event-13": {
+    "es": "Pokemon Event 13",
+    "en": "Pokémon Event 13"
+  },
+  "pokemon-event-14": {
+    "es": "Pokemon Event 14",
+    "en": "Pokémon Event 14"
+  },
+  "pokemon-event-15": {
+    "es": "Pokemon Event 15",
+    "en": "Pokémon Event 15"
+  },
+  "pokemon-event-16": {
+    "es": "Pokemon Event 16",
+    "en": "Pokémon Event 16"
+  },
+  "wi-fi-event": {
+    "es": "Wi Fi Event",
+    "en": "Wi-Fi Event"
+  },
+  "wi-fi-gift": {
+    "es": "Wi Fi Gift",
+    "en": "Wi-Fi Gift"
+  },
+  "pokemon-fan-club": {
+    "es": "Pokemon Fan Club",
+    "en": "Pokémon Fan Club"
+  },
+  "event-site": {
+    "es": "Event Site",
+    "en": "Event Site"
+  },
+  "concert-event": {
+    "es": "Concert Event",
+    "en": "Concert Event"
+  },
+  "mr-pokemon": {
+    "es": "Mr Pokemon",
+    "en": "Mr. Pokémon"
+  },
+  "primo": {
+    "es": "Primo",
+    "en": "Primo"
+  },
+  "unova-mystery-zone": {
+    "es": "Mystery Zone",
+    "en": "Mystery Zone"
+  },
+  "unova-faraway-place": {
+    "es": "Faraway Place",
+    "en": "Faraway place"
+  },
+  "nuvema-town": {
+    "es": "Pueblo Teracrúa",
+    "en": "Nuvema Town"
+  },
+  "accumula-town": {
+    "es": "Pueblo Acumulativa",
+    "en": "Accumula Town"
+  },
+  "striaton-city": {
+    "es": "Ciudad Gres",
+    "en": "Striaton City"
+  },
+  "nacrene-city": {
+    "es": "Ciudad Esmalte",
+    "en": "Nacrene City"
+  },
+  "castelia-city": {
+    "es": "Ciudad Porcelana",
+    "en": "Castelia City"
+  },
+  "nimbasa-city": {
+    "es": "Ciudad Mayólica",
+    "en": "Nimbasa City"
+  },
+  "driftveil-city": {
+    "es": "Ciudad Fayenza",
+    "en": "Driftveil City"
+  },
+  "mistralton-city": {
+    "es": "Ciudad Teja",
+    "en": "Mistralton City"
+  },
+  "icirrus-city": {
+    "es": "Ciudad Caolín",
+    "en": "Icirrus City"
+  },
+  "opelucid-city": {
+    "es": "Ciudad Marga",
+    "en": "Opelucid City"
+  },
+  "unova-route-1": {
+    "es": "Ruta 1",
+    "en": "Route 1"
+  },
+  "unova-route-2": {
+    "es": "Ruta 2",
+    "en": "Route 2"
+  },
+  "unova-route-3": {
+    "es": "Ruta 3",
+    "en": "Route 3"
+  },
+  "unova-route-4": {
+    "es": "Ruta 4",
+    "en": "Route 4"
+  },
+  "unova-route-5": {
+    "es": "Ruta 5",
+    "en": "Route 5"
+  },
+  "unova-route-6": {
+    "es": "Ruta 6",
+    "en": "Route 6"
+  },
+  "unova-route-7": {
+    "es": "Ruta 7",
+    "en": "Route 7"
+  },
+  "unova-route-8": {
+    "es": "Ruta 8",
+    "en": "Route 8"
+  },
+  "unova-route-9": {
+    "es": "Ruta 9",
+    "en": "Route 9"
+  },
+  "unova-route-10": {
+    "es": "Ruta 10",
+    "en": "Route 10"
+  },
+  "unova-route-11": {
+    "es": "Ruta 11",
+    "en": "Route 11"
+  },
+  "unova-route-12": {
+    "es": "Ruta 12",
+    "en": "Route 12"
+  },
+  "unova-route-13": {
+    "es": "Ruta 13",
+    "en": "Route 13"
+  },
+  "unova-route-14": {
+    "es": "Ruta 14",
+    "en": "Route 14"
+  },
+  "unova-route-15": {
+    "es": "Ruta 15",
+    "en": "Route 15"
+  },
+  "unova-route-16": {
+    "es": "Ruta 16",
+    "en": "Route 16"
+  },
+  "unova-route-17": {
+    "es": "Ruta 17",
+    "en": "Route 17"
+  },
+  "unova-route-18": {
+    "es": "Ruta 18",
+    "en": "Route 18"
+  },
+  "dreamyard": {
+    "es": "Dreamyard",
+    "en": "Dreamyard"
+  },
+  "pinwheel-forest": {
+    "es": "Bosque Azulejo",
+    "en": "Pinwheel Forest"
+  },
+  "desert-resort": {
+    "es": "Resort Desierto",
+    "en": "Desert Resort"
+  },
+  "relic-castle": {
+    "es": "Castillo Ancestral",
+    "en": "Relic Castle"
+  },
+  "cold-storage": {
+    "es": "Cold Storage",
+    "en": "Cold Storage"
+  },
+  "chargestone-cave": {
+    "es": "Cueva Chargestone",
+    "en": "Chargestone Cave"
+  },
+  "twist-mountain": {
+    "es": "Monte Tuerca",
+    "en": "Twist Mountain"
+  },
+  "dragonspiral-tower": {
+    "es": "Torre Duodraco",
+    "en": "Dragonspiral Tower"
+  },
+  "unova-victory-road": {
+    "es": "Calle Victoria Unova",
+    "en": "Victory Road"
+  },
+  "lacunosa-town": {
+    "es": "Pueblo Laguna",
+    "en": "Lacunosa Town"
+  },
+  "undella-town": {
+    "es": "Pueblo Arenisca",
+    "en": "Undella Town"
+  },
+  "anville-town": {
+    "es": "Pueblo Reposia",
+    "en": "Anville Town"
+  },
+  "unova-pokemon-league": {
+    "es": "Pokemon League",
+    "en": "Pokémon League"
+  },
+  "ns-castle": {
+    "es": "Ns Castle",
+    "en": "N's Castle"
+  },
+  "royal-unova": {
+    "es": "Royal Unova",
+    "en": "Royal Unova"
+  },
+  "gear-station": {
+    "es": "Gear Station",
+    "en": "Gear Station"
+  },
+  "battle-subway": {
+    "es": "Battle Subway",
+    "en": "Battle Subway"
+  },
+  "musical-theater": {
+    "es": "Musical Theater",
+    "en": "Musical Theater"
+  },
+  "black-city": {
+    "es": "Ciudad Black",
+    "en": "Black City"
+  },
+  "white-forest": {
+    "es": "Bosque White",
+    "en": "White Forest"
+  },
+  "unity-tower": {
+    "es": "Torre Unity",
+    "en": "Unity Tower"
+  },
+  "wellspring-cave": {
+    "es": "Cueva Manantial",
+    "en": "Wellspring Cave"
+  },
+  "mistralton-cave": {
+    "es": "Cueva Mistralton",
+    "en": "Mistralton Cave"
+  },
+  "rumination-field": {
+    "es": "Rumination Field",
+    "en": "Rumination Field"
+  },
+  "celestial-tower": {
+    "es": "Torre Caelestis",
+    "en": "Celestial Tower"
+  },
+  "moor-of-icirrus": {
+    "es": "Pantano de Caolín",
+    "en": "Moor of Icirrus"
+  },
+  "unova-shopping-mall": {
+    "es": "Shopping Mall",
+    "en": "Shopping Mall"
+  },
+  "challengers-cave": {
+    "es": "Cueva Aspirante",
+    "en": "Challenger's Cave"
+  },
+  "poke-transfer-lab": {
+    "es": "Poke Transfer Lab",
+    "en": "Poké Transfer Lab"
+  },
+  "giant-chasm": {
+    "es": "Grieta Gigante",
+    "en": "Giant Chasm"
+  },
+  "liberty-garden": {
+    "es": "Jardín Liberty",
+    "en": "Liberty Garden"
+  },
+  "p2-laboratory": {
+    "es": "P2 Laboratory",
+    "en": "P2 Laboratory"
+  },
+  "skyarrow-bridge": {
+    "es": "Skyarrow Bridge",
+    "en": "Skyarrow Bridge"
+  },
+  "driftveil-drawbridge": {
+    "es": "Driftveil Drawbridge",
+    "en": "Driftveil Drawbridge"
+  },
+  "tubeline-bridge": {
+    "es": "Tubeline Bridge",
+    "en": "Tubeline Bridge"
+  },
+  "village-bridge": {
+    "es": "Village Bridge",
+    "en": "Village Bridge"
+  },
+  "marvelous-bridge": {
+    "es": "Marvelous Bridge",
+    "en": "Marvelous Bridge"
+  },
+  "entralink": {
+    "es": "Entralink",
+    "en": "Entralink"
+  },
+  "abundant-shrine": {
+    "es": "Abundant Shrine",
+    "en": "Abundant Shrine"
+  },
+  "undella-bay": {
+    "es": "Undella Bay",
+    "en": "Undella Bay"
+  },
+  "lostlorn-forest": {
+    "es": "Bosque Perdido",
+    "en": "Lostlorn Forest"
+  },
+  "trial-chamber": {
+    "es": "Cámara Trial",
+    "en": "Trial Chamber"
+  },
+  "guidance-chamber": {
+    "es": "Cámara Guidance",
+    "en": "Guidance Chamber"
+  },
+  "entree-forest": {
+    "es": "Bosque Entree",
+    "en": "Entree Forest"
+  },
+  "accumula-gate": {
+    "es": "Puerta Accumula",
+    "en": "Accumula Gate"
+  },
+  "undella-gate": {
+    "es": "Puerta Undella",
+    "en": "Undella Gate"
+  },
+  "nacrene-gate": {
+    "es": "Puerta Nacrene",
+    "en": "Nacrene Gate"
+  },
+  "castelia-gate": {
+    "es": "Puerta Castelia",
+    "en": "Castelia Gate"
+  },
+  "nimbasa-gate": {
+    "es": "Puerta Nimbasa",
+    "en": "Nimbasa Gate"
+  },
+  "opelucid-gate": {
+    "es": "Puerta Opelucid",
+    "en": "Opelucid Gate"
+  },
+  "black-gate": {
+    "es": "Puerta Black",
+    "en": "Black Gate"
+  },
+  "white-gate": {
+    "es": "Puerta White",
+    "en": "White Gate"
+  },
+  "bridge-gate": {
+    "es": "Puerta Bridge",
+    "en": "Bridge Gate"
+  },
+  "route-gate": {
+    "es": "Ruta gate",
+    "en": "Route Gate"
+  },
+  "abyssal-ruins": {
+    "es": "Ruinas Abyssal",
+    "en": "Abyssal Ruins"
+  },
+  "petalburg-city": {
+    "es": "Ciudad Petalia",
+    "en": "Petalburg City"
+  },
+  "slateport-city": {
+    "es": "Ciudad Portual",
+    "en": "Slateport City"
+  },
+  "lilycove-city": {
+    "es": "Ciudad Calagua",
+    "en": "Lilycove City"
+  },
+  "mossdeep-city": {
+    "es": "Ciudad Algaria",
+    "en": "Mossdeep City"
+  },
+  "sootopolis-city": {
+    "es": "Ciudad Arrecípolis",
+    "en": "Sootopolis City"
+  },
+  "ever-grande-city": {
+    "es": "Ciudad Colosalia",
+    "en": "Ever Grande City"
+  },
+  "meteor-falls": {
+    "es": "Cascadas Meteoro",
+    "en": "Meteor Falls"
+  },
+  "rusturf-tunnel": {
+    "es": "Túnel Vertuf",
+    "en": "Rusturf Tunnel"
+  },
+  "granite-cave": {
+    "es": "Cueva Granito",
+    "en": "Granite Cave"
+  },
+  "petalburg-woods": {
+    "es": "Bosque Petalia",
+    "en": "Petalburg Woods"
+  },
+  "jagged-pass": {
+    "es": "Jagged Pass",
+    "en": "Jagged Pass"
+  },
+  "fiery-path": {
+    "es": "Sendero Fiery",
+    "en": "Fiery Path"
+  },
+  "mt-pyre": {
+    "es": "Monte Pírico",
+    "en": "Mt. Pyre"
+  },
+  "seafloor-cavern": {
+    "es": "Caverna Abisal",
+    "en": "Seafloor Cavern"
+  },
+  "cave-of-origin": {
+    "es": "Cueva Origen",
+    "en": "Cave of Origin"
+  },
+  "hoenn-victory-road": {
+    "es": "Calle Victoria Hoenn",
+    "en": "Victory Road"
+  },
+  "shoal-cave": {
+    "es": "Cueva Cardumen",
+    "en": "Shoal Cave"
+  },
+  "new-mauville": {
+    "es": "New Mauville",
+    "en": "New Mauville"
+  },
+  "abandoned-ship": {
+    "es": "Abandoned Ship",
+    "en": "Abandoned Ship"
+  },
+  "sky-pillar": {
+    "es": "Pilar Celeste",
+    "en": "Sky Pillar"
+  },
+  "hoenn-route-101": {
+    "es": "Ruta 101",
+    "en": "Route 101"
+  },
+  "hoenn-route-102": {
+    "es": "Ruta 102",
+    "en": "Route 102"
+  },
+  "hoenn-route-103": {
+    "es": "Ruta 103",
+    "en": "Route 103"
+  },
+  "hoenn-route-104": {
+    "es": "Ruta 104",
+    "en": "Route 104"
+  },
+  "hoenn-route-105": {
+    "es": "Ruta 105",
+    "en": "Route 105"
+  },
+  "hoenn-route-106": {
+    "es": "Ruta 106",
+    "en": "Route 106"
+  },
+  "hoenn-route-107": {
+    "es": "Ruta 107",
+    "en": "Route 107"
+  },
+  "hoenn-route-108": {
+    "es": "Ruta 108",
+    "en": "Route 108"
+  },
+  "hoenn-route-109": {
+    "es": "Ruta 109",
+    "en": "Route 109"
+  },
+  "hoenn-route-110": {
+    "es": "Ruta 110",
+    "en": "Route 110"
+  },
+  "hoenn-route-111": {
+    "es": "Ruta 111",
+    "en": "Route 111"
+  },
+  "hoenn-route-112": {
+    "es": "Ruta 112",
+    "en": "Route 112"
+  },
+  "hoenn-route-113": {
+    "es": "Ruta 113",
+    "en": "Route 113"
+  },
+  "hoenn-route-114": {
+    "es": "Ruta 114",
+    "en": "Route 114"
+  },
+  "hoenn-route-115": {
+    "es": "Ruta 115",
+    "en": "Route 115"
+  },
+  "hoenn-route-116": {
+    "es": "Ruta 116",
+    "en": "Route 116"
+  },
+  "hoenn-route-117": {
+    "es": "Ruta 117",
+    "en": "Route 117"
+  },
+  "hoenn-route-118": {
+    "es": "Ruta 118",
+    "en": "Route 118"
+  },
+  "hoenn-route-119": {
+    "es": "Ruta 119",
+    "en": "Route 119"
+  },
+  "hoenn-route-120": {
+    "es": "Ruta 120",
+    "en": "Route 120"
+  },
+  "hoenn-route-121": {
+    "es": "Ruta 121",
+    "en": "Route 121"
+  },
+  "hoenn-route-122": {
+    "es": "Ruta 122",
+    "en": "Route 122"
+  },
+  "hoenn-route-123": {
+    "es": "Ruta 123",
+    "en": "Route 123"
+  },
+  "hoenn-route-124": {
+    "es": "Ruta 124",
+    "en": "Route 124"
+  },
+  "hoenn-route-125": {
+    "es": "Ruta 125",
+    "en": "Route 125"
+  },
+  "hoenn-route-126": {
+    "es": "Ruta 126",
+    "en": "Route 126"
+  },
+  "hoenn-route-127": {
+    "es": "Ruta 127",
+    "en": "Route 127"
+  },
+  "hoenn-route-128": {
+    "es": "Ruta 128",
+    "en": "Route 128"
+  },
+  "hoenn-route-129": {
+    "es": "Ruta 129",
+    "en": "Route 129"
+  },
+  "hoenn-route-130": {
+    "es": "Ruta 130",
+    "en": "Route 130"
+  },
+  "hoenn-route-131": {
+    "es": "Ruta 131",
+    "en": "Route 131"
+  },
+  "hoenn-route-132": {
+    "es": "Ruta 132",
+    "en": "Route 132"
+  },
+  "hoenn-route-133": {
+    "es": "Ruta 133",
+    "en": "Route 133"
+  },
+  "hoenn-route-134": {
+    "es": "Ruta 134",
+    "en": "Route 134"
+  },
+  "hoenn-safari-zone": {
+    "es": "Zona Safari Hoenn",
+    "en": "Safari Zone"
+  },
+  "dewford-town": {
+    "es": "Pueblo Azurita",
+    "en": "Dewford Town"
+  },
+  "pacifidlog-town": {
+    "es": "Pueblo Oromar Flotante",
+    "en": "Pacifidlog Town"
+  },
+  "magma-hideout": {
+    "es": "Magma Hideout",
+    "en": "Magma Hideout"
+  },
+  "mirage-tower": {
+    "es": "Torre Mirage",
+    "en": "Mirage Tower"
+  },
+  "desert-underpass": {
+    "es": "Pasadizo Desértico",
+    "en": "Desert Underpass"
+  },
+  "artisan-cave": {
+    "es": "Cueva Artisan",
+    "en": "Artisan Cave"
+  },
+  "hoenn-altering-cave": {
+    "es": "Cueva Altering",
+    "en": "Altering Cave"
+  },
+  "monean-chamber": {
+    "es": "Cámara Monean",
+    "en": "Monean Chamber"
+  },
+  "liptoo-chamber": {
+    "es": "Cámara Liptoo",
+    "en": "Liptoo Chamber"
+  },
+  "weepth-chamber": {
+    "es": "Cámara Weepth",
+    "en": "Weepth Chamber"
+  },
+  "dilford-chamber": {
+    "es": "Cámara Dilford",
+    "en": "Dilford Chamber"
+  },
+  "scufib-chamber": {
+    "es": "Cámara Scufib",
+    "en": "Scufib Chamber"
+  },
+  "rixy-chamber": {
+    "es": "Cámara Rixy",
+    "en": "Rixy Chamber"
+  },
+  "viapos-chamber": {
+    "es": "Cámara Viapos",
+    "en": "Viapos Chamber"
+  },
+  "ss-anne": {
+    "es": "S.S. Anne",
+    "en": "S.S. Anne"
+  },
+  "mt-ember": {
+    "es": "Monte Ascuas",
+    "en": "Mt. Ember"
+  },
+  "berry-forest": {
+    "es": "Bosque Baya",
+    "en": "Berry Forest"
+  },
+  "icefall-cave": {
+    "es": "Cueva Glaciar",
+    "en": "Icefall Cave"
+  },
+  "pattern-bush": {
+    "es": "Arbusto Patrón",
+    "en": "Pattern Bush"
+  },
+  "lost-cave": {
+    "es": "Cueva Perdida",
+    "en": "Lost Cave"
+  },
+  "kindle-road": {
+    "es": "Camino Candente",
+    "en": "Kindle Road"
+  },
+  "treasure-beach": {
+    "es": "Playa Tesoro",
+    "en": "Treasure Beach"
+  },
+  "cape-brink": {
+    "es": "Cabo Extremo",
+    "en": "Cape Brink"
+  },
+  "bond-bridge": {
+    "es": "Puente Unión",
+    "en": "Bond Bridge"
+  },
+  "three-isle-port": {
+    "es": "Puerto Tercera Isla",
+    "en": "Three Isle Port"
+  },
+  "resort-gorgeous": {
+    "es": "Complejo Magnífico",
+    "en": "Resort Gorgeous"
+  },
+  "water-labyrinth": {
+    "es": "Laberinto Acuático",
+    "en": "Water Labyrinth"
+  },
+  "five-isle-meadow": {
+    "es": "Pradera Quinta Isla",
+    "en": "Five Isle Meadow"
+  },
+  "memorial-pillar": {
+    "es": "Pilar Conmemorativo",
+    "en": "Memorial Pillar"
+  },
+  "outcast-island": {
+    "es": "Isla Intemperie",
+    "en": "Outcast Island"
+  },
+  "green-path": {
+    "es": "Vía Verde",
+    "en": "Green Path"
+  },
+  "water-path": {
+    "es": "Vía Acuática",
+    "en": "Water Path"
+  },
+  "ruin-valley": {
+    "es": "Valle Ruinas",
+    "en": "Ruin Valley"
+  },
+  "trainer-tower": {
+    "es": "Torre Entrenador",
+    "en": "Trainer Tower"
+  },
+  "canyon-entrance": {
+    "es": "Entrada Cañón",
+    "en": "Canyon Entrance"
+  },
+  "sevault-canyon": {
+    "es": "Cañón Sevault",
+    "en": "Sevault Canyon"
+  },
+  "tanoby-ruins": {
+    "es": "Ruinas Tanoby",
+    "en": "Tanoby Ruins"
+  },
+  "one-island": {
+    "es": "Primera Isla",
+    "en": "One Island"
+  },
+  "four-island": {
+    "es": "Cuarta Isla",
+    "en": "Four Island"
+  },
+  "five-island": {
+    "es": "Quinta Isla",
+    "en": "Five Island"
+  },
+  "kanto-altering-cave": {
+    "es": "Cueva Altering",
+    "en": "Altering Cave"
+  },
+  "aspertia-city": {
+    "es": "Ciudad Engobe",
+    "en": "Aspertia City"
+  },
+  "virbank-city": {
+    "es": "Ciudad Hormigón",
+    "en": "Virbank City"
+  },
+  "humilau-city": {
+    "es": "Ciudad Marga",
+    "en": "Humilau City"
+  },
+  "pokestar-studios": {
+    "es": "Pokestar Studios",
+    "en": "PokéStar Studios"
+  },
+  "join-avenue": {
+    "es": "Join Avenue",
+    "en": "Join Avenue"
+  },
+  "floccesy-town": {
+    "es": "Pueblo Terracota",
+    "en": "Floccesy Town"
+  },
+  "lentimas-town": {
+    "es": "Pueblo Ladrillo",
+    "en": "Lentimas Town"
+  },
+  "unova-route-19": {
+    "es": "Ruta 19",
+    "en": "Route 19"
+  },
+  "unova-route-20": {
+    "es": "Ruta 20",
+    "en": "Route 20"
+  },
+  "unova-route-21": {
+    "es": "Ruta 21",
+    "en": "Route 21"
+  },
+  "unova-route-22": {
+    "es": "Ruta 22",
+    "en": "Route 22"
+  },
+  "unova-route-23": {
+    "es": "Ruta 23",
+    "en": "Route 23"
+  },
+  "castelia-sewers": {
+    "es": "Castelia Sewers",
+    "en": "Castelia Sewers"
+  },
+  "floccesy-ranch": {
+    "es": "Rancho Floccesy",
+    "en": "Floccesy Ranch"
+  },
+  "virbank-complex": {
+    "es": "Virbank Complex",
+    "en": "Virbank Complex"
+  },
+  "reversal-mountain": {
+    "es": "Monte Reversible",
+    "en": "Reversal Mountain"
+  },
+  "strange-house": {
+    "es": "Strange House",
+    "en": "Strange House"
+  },
+  "unova-victory-road-2": {
+    "es": "Calle Victoria 2",
+    "en": "Victory Road"
+  },
+  "plasma-frigate": {
+    "es": "Puerta Plasma fri",
+    "en": "Plasma Frigate"
+  },
+  "relic-passage": {
+    "es": "Pasadizo Ruinas",
+    "en": "Relic Passage"
+  },
+  "clay-tunnel": {
+    "es": "Túnel Arcilla",
+    "en": "Clay Tunnel"
+  },
+  "white-treehollow": {
+    "es": "White Treehollow",
+    "en": "White Treehollow"
+  },
+  "black-tower": {
+    "es": "Torre Black",
+    "en": "Black Tower"
+  },
+  "seaside-cave": {
+    "es": "Cueva Seaside",
+    "en": "Seaside Cave"
+  },
+  "cave-of-being": {
+    "es": "Cueva Of being",
+    "en": "Cave of Being"
+  },
+  "hidden-grotto": {
+    "es": "Hidden Grotto",
+    "en": "Hidden Grotto"
+  },
+  "marine-tube": {
+    "es": "Marine Tube",
+    "en": "Marine Tube"
+  },
+  "virbank-gate": {
+    "es": "Puerta Virbank",
+    "en": "Virbank Gate"
+  },
+  "aspertia-gate": {
+    "es": "Puerta Aspertia",
+    "en": "Aspertia Gate"
+  },
+  "nature-sanctuary": {
+    "es": "Nature Sanctuary",
+    "en": "Nature Sanctuary"
+  },
+  "medal-secretariat": {
+    "es": "Medal Secretariat",
+    "en": "Medal Secretariat"
+  },
+  "underground-ruins": {
+    "es": "Ruinas Underground",
+    "en": "Underground Ruins"
+  },
+  "rocky-mountain-room": {
+    "es": "Monte Rocky  room",
+    "en": "Rocky Mountain Room"
+  },
+  "glacier-room": {
+    "es": "Glacier Room",
+    "en": "Glacier Room"
+  },
+  "iron-room": {
+    "es": "Iron Room",
+    "en": "Iron Room"
+  },
+  "pledge-grove": {
+    "es": "Pledge Grove",
+    "en": "Pledge Grove"
+  },
+  "littleroot-town": {
+    "es": "Pueblo Raíz",
+    "en": "Littleroot Town"
+  },
+  "oldale-town": {
+    "es": "Pueblo Escaso",
+    "en": "Oldale Town"
+  },
+  "lavaridge-town": {
+    "es": "Pueblo Lavacalda",
+    "en": "Lavaridge Town"
+  },
+  "fallarbor-town": {
+    "es": "Pueblo Oromar",
+    "en": "Fallarbor Town"
+  },
+  "verdanturf-town": {
+    "es": "Pueblo Verdegal",
+    "en": "Verdanturf Town"
+  },
+  "mauville-city": {
+    "es": "Ciudad Malvalona",
+    "en": "Mauville City"
+  },
+  "rustboro-city": {
+    "es": "Ciudad Ferrica",
+    "en": "Rustboro City"
+  },
+  "fortree-city": {
+    "es": "Ciudad Arborada",
+    "en": "Fortree City"
+  },
+  "underwater": {
+    "es": "Agua Under",
+    "en": "Underwater"
+  },
+  "mt-chimney": {
+    "es": "Monte Cenizo",
+    "en": "Mt. Chimney"
+  },
+  "mirage-spot-island": {
+    "es": "Isla Mirage spot",
+    "en": "Mirage Island"
+  },
+  "southern-island": {
+    "es": "Isla del Sur",
+    "en": "Southern Island"
+  },
+  "sealed-chamber": {
+    "es": "Agua Sealed chamber",
+    "en": "Sealed Chamber"
+  },
+  "scorched-slab": {
+    "es": "Scorched Slab",
+    "en": "Scorched Slab"
+  },
+  "island-cave": {
+    "es": "Cueva Island",
+    "en": "Island Cave"
+  },
+  "desert-ruins": {
+    "es": "Desierto Ruins",
+    "en": "Desert Ruins"
+  },
+  "ancient-tomb": {
+    "es": "Ancient Tomb",
+    "en": "Ancient Tomb"
+  },
+  "inside-of-truck": {
+    "es": "Inside Of Truck",
+    "en": "???"
+  },
+  "secret-base": {
+    "es": "Secret Base",
+    "en": "Secret Base"
+  },
+  "hoenn-battle-tower": {
+    "es": "Torre Battle",
+    "en": "Battle Tower"
+  },
+  "vaniville-town": {
+    "es": "Pueblo Boceto",
+    "en": "Vaniville Town"
+  },
+  "kalos-route-1": {
+    "es": "Ruta 1",
+    "en": "Route 1"
+  },
+  "vaniville-pathway": {
+    "es": "Sendero Vaniville way",
+    "en": "Vaniville Pathway"
+  },
+  "aquacorde-town": {
+    "es": "Pueblo Acuarela",
+    "en": "Aquacorde Town"
+  },
+  "kalos-route-2": {
+    "es": "Ruta 2",
+    "en": "Route 2"
+  },
+  "avance-trail": {
+    "es": "Avance Trail",
+    "en": "Avance Trail"
+  },
+  "santalune-forest": {
+    "es": "Bosque de Novarte",
+    "en": "Santalune Forest"
+  },
+  "kalos-route-3": {
+    "es": "Ruta 3",
+    "en": "Route 3"
+  },
+  "ouvert-way": {
+    "es": "Ouvert Way",
+    "en": "Ouvert Way"
+  },
+  "santalune-city": {
+    "es": "Ciudad Novarte",
+    "en": "Santalune City"
+  },
+  "kalos-route-4": {
+    "es": "Ruta 4",
+    "en": "Route 4"
+  },
+  "parterre-way": {
+    "es": "Parterre Way",
+    "en": "Parterre Way"
+  },
+  "lumiose-city": {
+    "es": "Ciudad Luminalia",
+    "en": "Lumiose City"
+  },
+  "prism-tower": {
+    "es": "Torre Prism",
+    "en": "Prism Tower"
+  },
+  "lysandre-labs": {
+    "es": "Lysandre Labs",
+    "en": "Lysandre Labs"
+  },
+  "kalos-route-5": {
+    "es": "Ruta 5",
+    "en": "Route 5"
+  },
+  "versant-road": {
+    "es": "Versant Road",
+    "en": "Versant Road"
+  },
+  "camphrier-town": {
+    "es": "Pueblo Trecendris",
+    "en": "Camphrier Town"
+  },
+  "shabboneau-castle": {
+    "es": "Shabboneau Castle",
+    "en": "Shabboneau Castle"
+  },
+  "kalos-route-6": {
+    "es": "Ruta 6",
+    "en": "Route 6"
+  },
+  "palais-lane": {
+    "es": "Palais Lane",
+    "en": "Palais Lane"
+  },
+  "parfum-palace": {
+    "es": "Parfum Palace",
+    "en": "Parfum Palace"
+  },
+  "kalos-route-7": {
+    "es": "Ruta 7",
+    "en": "Route 7"
+  },
+  "riviere-walk": {
+    "es": "Riviere Walk",
+    "en": "Rivière Walk"
+  },
+  "cyllage-city": {
+    "es": "Ciudad Relieve",
+    "en": "Cyllage City"
+  },
+  "kalos-route-8": {
+    "es": "Ruta 8",
+    "en": "Route 8"
+  },
+  "muraille-coast": {
+    "es": "Muraille Coast",
+    "en": "Muraille Coast"
+  },
+  "ambrette-town": {
+    "es": "Pueblo Petroglifo",
+    "en": "Ambrette Town"
+  },
+  "kalos-route-9": {
+    "es": "Ruta 9",
+    "en": "Route 9"
+  },
+  "spikes-passage": {
+    "es": "Spikes Passage",
+    "en": "Spikes Passage"
+  },
+  "battle-chateau": {
+    "es": "Battle Chateau",
+    "en": "Battle Chateau"
+  },
+  "kalos-route-10": {
+    "es": "Ruta 10",
+    "en": "Route 10"
+  },
+  "menhir-trail": {
+    "es": "Menhir Trail",
+    "en": "Menhir Trail"
+  },
+  "geosenge-town": {
+    "es": "Pueblo Crómlech",
+    "en": "Geosenge Town"
+  },
+  "kalos-route-11": {
+    "es": "Ruta 11",
+    "en": "Route 11"
+  },
+  "miroir-way": {
+    "es": "Miroir Way",
+    "en": "Miroir Way"
+  },
+  "reflection-cave": {
+    "es": "Cueva Reflection",
+    "en": "Reflection Cave"
+  },
+  "shalour-city": {
+    "es": "Ciudad Yantra",
+    "en": "Shalour City"
+  },
+  "tower-of-mastery": {
+    "es": "Torre Of mastery",
+    "en": "Tower of Mastery"
+  },
+  "kalos-route-12": {
+    "es": "Ruta 12",
+    "en": "Route 12"
+  },
+  "fourrage-road": {
+    "es": "Fourrage Road",
+    "en": "Fourrage Road"
+  },
+  "coumarine-city": {
+    "es": "Ciudad Témpera",
+    "en": "Coumarine City"
+  },
+  "kalos-route-13": {
+    "es": "Ruta 13",
+    "en": "Route 13"
+  },
+  "lumiose-badlands": {
+    "es": "Lumiose Badlands",
+    "en": "Lumiose Badlands"
+  },
+  "kalos-route-14": {
+    "es": "Ruta 14",
+    "en": "Route 14"
+  },
+  "laverre-nature-trail": {
+    "es": "Laverre Nature Trail",
+    "en": "Laverre Nature Trail"
+  },
+  "laverre-city": {
+    "es": "Ciudad Mosaico",
+    "en": "Laverre City"
+  },
+  "poke-ball-factory": {
+    "es": "Fábrica Poke ball",
+    "en": "Poké Ball Factory"
+  },
+  "kalos-route-15": {
+    "es": "Ruta 15",
+    "en": "Route 15"
+  },
+  "brun-way": {
+    "es": "Brun Way",
+    "en": "Brun Way"
+  },
+  "dendemille-town": {
+    "es": "Pueblo Dendemille",
+    "en": "Dendemille Town"
+  },
+  "kalos-route-16": {
+    "es": "Ruta 16",
+    "en": "Route 16"
+  },
+  "melancolie-path": {
+    "es": "Sendero Melancolie",
+    "en": "Mélancolie Path"
+  },
+  "frost-cavern": {
+    "es": "Cueva Frost rn",
+    "en": "Frost Cavern"
+  },
+  "kalos-route-17": {
+    "es": "Ruta 17",
+    "en": "Route 17"
+  },
+  "mamoswine-road": {
+    "es": "Mamoswine Road",
+    "en": "Mamoswine Road"
+  },
+  "anistar-city": {
+    "es": "Ciudad Fluxus",
+    "en": "Anistar City"
+  },
+  "kalos-route-18": {
+    "es": "Ruta 18",
+    "en": "Route 18"
+  },
+  "vallee-etroite-way": {
+    "es": "Vallee Etroite Way",
+    "en": "Vallée Étroite Way"
+  },
+  "couriway-town": {
+    "es": "Pueblo Desenlace",
+    "en": "Couriway Town"
+  },
+  "kalos-route-19": {
+    "es": "Ruta 19",
+    "en": "Route 19"
+  },
+  "grande-vallee-way": {
+    "es": "Grande Vallee Way",
+    "en": "Grande Vallée Way"
+  },
+  "snowbelle-city": {
+    "es": "Ciudad Fractal",
+    "en": "Snowbelle City"
+  },
+  "kalos-route-20": {
+    "es": "Ruta 20",
+    "en": "Route 20"
+  },
+  "winding-woods": {
+    "es": "Winding Woods",
+    "en": "Winding Woods"
+  },
+  "pokemon-village": {
+    "es": "Pokemon Village",
+    "en": "Pokémon Village"
+  },
+  "kalos-route-21": {
+    "es": "Ruta 21",
+    "en": "Route 21"
+  },
+  "derniere-way": {
+    "es": "Derniere Way",
+    "en": "Dernière Way"
+  },
+  "kalos-route-22": {
+    "es": "Ruta 22",
+    "en": "Route 22"
+  },
+  "detourner-way": {
+    "es": "Detourner Way",
+    "en": "Détourner Way"
+  },
+  "kalos-victory-road": {
+    "es": "Calle Victoria Kalos",
+    "en": "Victory Road"
+  },
+  "kalos-pokemon-league": {
+    "es": "Pokemon League",
+    "en": "Pokémon League"
+  },
+  "kiloude-city": {
+    "es": "Ciudad Kiloude",
+    "en": "Kiloude City"
+  },
+  "battle-maison": {
+    "es": "Battle Maison",
+    "en": "Battle Maison"
+  },
+  "azure-bay": {
+    "es": "Azure Bay",
+    "en": "Azure Bay"
+  },
+  "dendemille-gate": {
+    "es": "Puerta Dendemille",
+    "en": "Dendemille Gate"
+  },
+  "couriway-gate": {
+    "es": "Puerta Couriway",
+    "en": "Couriway Gate"
+  },
+  "ambrette-gate": {
+    "es": "Puerta Ambrette",
+    "en": "Ambrette Gate"
+  },
+  "lumiose-gate": {
+    "es": "Puerta Lumiose",
+    "en": "Lumiose Gate"
+  },
+  "shalour-gate": {
+    "es": "Puerta Shalour",
+    "en": "Shalour Gate"
+  },
+  "coumarine-gate": {
+    "es": "Puerta Coumarine",
+    "en": "Coumarine Gate"
+  },
+  "laverre-gate": {
+    "es": "Puerta Laverre",
+    "en": "Laverre Gate"
+  },
+  "anistar-gate": {
+    "es": "Puerta Anistar",
+    "en": "Anistar Gate"
+  },
+  "snowbelle-gate": {
+    "es": "Puerta Snowbelle",
+    "en": "Snowbelle Gate"
+  },
+  "glittering-cave": {
+    "es": "Cueva Glittering",
+    "en": "Glittering Cave"
+  },
+  "connecting-cave": {
+    "es": "Cueva Connecting",
+    "en": "Connecting Cave"
+  },
+  "zubat-roost": {
+    "es": "Zubat Roost",
+    "en": "Zubat Roost"
+  },
+  "kalos-power-plant": {
+    "es": "Central Energía Power Plant",
+    "en": "Kalos Power Plant"
+  },
+  "team-flare-secret-hq": {
+    "es": "Team Flare Secret Hq",
+    "en": "Team Flare Secret HQ"
+  },
+  "terminus-cave": {
+    "es": "Cueva Terminus",
+    "en": "Terminus Cave"
+  },
+  "lost-hotel": {
+    "es": "Hotel Perdido",
+    "en": "Lost Hotel"
+  },
+  "chamber-of-emptiness": {
+    "es": "Cámara Of emptiness",
+    "en": "Chamber of Emptiness"
+  },
+  "sea-spirits-den": {
+    "es": "Agua Sea spirits den",
+    "en": "Sea Spirit’s Den"
+  },
+  "friend-safari": {
+    "es": "Safari Friend",
+    "en": "Friend Safari"
+  },
+  "blazing-chamber": {
+    "es": "Cámara Blazing",
+    "en": "Blazing Chamber"
+  },
+  "flood-chamber": {
+    "es": "Cámara Flood",
+    "en": "Flood Chamber"
+  },
+  "ironworks-chamber": {
+    "es": "Cámara Ironworks",
+    "en": "Ironworks Chamber"
+  },
+  "dragonmark-chamber": {
+    "es": "Cámara Dragonmark",
+    "en": "Dragonmark Chamber"
+  },
+  "radiant-chamber": {
+    "es": "Cámara Radiant",
+    "en": "Radiant Chamber"
+  },
+  "pokemon-league-gate": {
+    "es": "Puerta Pokemon league",
+    "en": "Pokémon League Gate"
+  },
+  "lumiose-station": {
+    "es": "Lumiose Station",
+    "en": "Lumiose Station"
+  },
+  "kiloude-station": {
+    "es": "Kiloude Station",
+    "en": "Kiloude Station"
+  },
+  "ambrette-aquarium": {
+    "es": "Ambrette Aquarium",
+    "en": "Ambrette Aquarium"
+  },
+  "unknown-dungeon": {
+    "es": "Unknown Dungeon",
+    "en": "Unknown Dungeon"
+  },
+  "hoenn-pokemon-league": {
+    "es": "Pokemon League",
+    "en": "Pokémon League"
+  },
+  "team-aqua-hideout": {
+    "es": "Team Aqua Hideout",
+    "en": "Team Aqua Hideout"
+  },
+  "sea-mauville": {
+    "es": "Agua Sea mauville",
+    "en": "Sea Mauville"
+  },
+  "team-magma-hideout": {
+    "es": "Team Magma Hideout",
+    "en": "Team Magma Hideout"
+  },
+  "battle-resort": {
+    "es": "Battle Resort",
+    "en": "Battle Resort"
+  },
+  "ss-tidal": {
+    "es": "S.S. Tidal",
+    "en": "S.S. Tidal"
+  },
+  "mirage-spot-forest": {
+    "es": "Bosque Mirage spot",
+    "en": "Mirage Forest"
+  },
+  "mirage-spot-cave": {
+    "es": "Cueva Mirage spot",
+    "en": "Mirage Cave"
+  },
+  "mirage-spot-mountain": {
+    "es": "Monte Mirage spot",
+    "en": "Mirage Mountain"
+  },
+  "trackless-forest": {
+    "es": "Bosque Trackless",
+    "en": "Trackless Forest"
+  },
+  "pathless-plain": {
+    "es": "Sendero Less plain",
+    "en": "Pathless Plain"
+  },
+  "nameless-cavern": {
+    "es": "Cueva Nameless rn",
+    "en": "Nameless Cavern"
+  },
+  "fabled-cave": {
+    "es": "Cueva Fabled",
+    "en": "Fabled Cave"
+  },
+  "gnarled-den": {
+    "es": "Gnarled Den",
+    "en": "Gnarled Den"
+  },
+  "crescent-isle": {
+    "es": "Isla Crescent isle",
+    "en": "Crescent Isle"
+  },
+  "secret-islet": {
+    "es": "Isla Secret islet",
+    "en": "Secret Islet"
+  },
+  "soaring-in-the-sky": {
+    "es": "Soaring In The Sky",
+    "en": "Soaring in the sky"
+  },
+  "secret-shore": {
+    "es": "Secret Shore",
+    "en": "Secret Shore"
+  },
+  "secret-meadow": {
+    "es": "Pradera Secret",
+    "en": "Secret Meadow"
+  },
+  "alola-route-1--hauoli-outskirts": {
+    "es": "Ruta 1",
+    "en": "Route 1"
+  },
+  "alola-route-1": {
+    "es": "Ruta 1",
+    "en": "Route 1"
+  },
+  "alola-route-3": {
+    "es": "Ruta 3",
+    "en": "Route 3"
+  },
+  "alola-route-2": {
+    "es": "Ruta 2",
+    "en": "Route 2"
+  },
+  "kalae-bay": {
+    "es": "Kalae Bay",
+    "en": "Kala’e Bay"
+  },
+  "melemele-sea": {
+    "es": "Agua Melemele sea",
+    "en": "Melemele Sea"
+  },
+  "hauoli-city--beachfront": {
+    "es": "Ciudad Hauoli   beachfront",
+    "en": "Hau’oli City"
+  },
+  "hauoli-city--shopping-district": {
+    "es": "Ciudad Hauoli   shopping district",
+    "en": "Hau’oli City"
+  },
+  "hauoli-city--marina": {
+    "es": "Ciudad Hauoli   marina",
+    "en": "Hau’oli City"
+  },
+  "iki-town": {
+    "es": "Pueblo Iki",
+    "en": "Iki Town"
+  },
+  "mahalo-trail": {
+    "es": "Mahalo Trail",
+    "en": "Mahalo Trail"
+  },
+  "mahalo-trail--plank-bridge": {
+    "es": "Mahalo Trail  Plank Bridge",
+    "en": "Mahalo Trail"
+  },
+  "ruins-of-conflict": {
+    "es": "Ruinas del Conflicto",
+    "en": "Ruins of Conflict"
+  },
+  "ten-carat-hill": {
+    "es": "Colina Diez Quilates",
+    "en": "Ten Carat Hill"
+  },
+  "ten-carat-hill--farthest-hollow": {
+    "es": "Ten Carat Hill  Farthest Hollow",
+    "en": "Ten Carat Hill"
+  },
+  "hauoli-cemetery": {
+    "es": "Hauoli Cemetery",
+    "en": "Hau’oli Cemetery"
+  },
+  "melemele-meadow": {
+    "es": "Pradera Melemele",
+    "en": "Melemele Meadow"
+  },
+  "seaward-cave": {
+    "es": "Cueva Seaward",
+    "en": "Seaward Cave"
+  },
+  "berry-fields": {
+    "es": "Berry Fields",
+    "en": "Berry Fields"
+  },
+  "verdant-cavern--trial-site": {
+    "es": "Cueva Verdant rn  trial site",
+    "en": "Verdant Cavern"
+  },
+  "verdant-cavern--totems-den": {
+    "es": "Cueva Verdant rn  totems den",
+    "en": "Verdant Cavern"
+  },
+  "alola-route-4": {
+    "es": "Ruta 4",
+    "en": "Route 4"
+  },
+  "alola-route-5": {
+    "es": "Ruta 5",
+    "en": "Route 5"
+  },
+  "alola-route-6": {
+    "es": "Ruta 6",
+    "en": "Route 6"
+  },
+  "alola-route-7": {
+    "es": "Ruta 7",
+    "en": "Route 7"
+  },
+  "alola-route-8": {
+    "es": "Ruta 8",
+    "en": "Route 8"
+  },
+  "alola-route-9": {
+    "es": "Ruta 9",
+    "en": "Route 9"
+  },
+  "hano-grand-resort": {
+    "es": "Hano Grand Resort",
+    "en": "Hano Grand Resort"
+  },
+  "hano-beach": {
+    "es": "Hano Beach",
+    "en": "Hano Beach"
+  },
+  "akala-meadow": {
+    "es": "Pradera Akala",
+    "en": "Akala Meadow"
+  },
+  "paniola-town": {
+    "es": "Pueblo Paniola",
+    "en": "Paniola Town"
+  },
+  "heahea-city": {
+    "es": "Ciudad Heahea",
+    "en": "Heahea City"
+  },
+  "konikoni-city": {
+    "es": "Ciudad Konikoni",
+    "en": "Konikoni City"
+  },
+  "royal-avenue": {
+    "es": "Bulevar Real",
+    "en": "Royal Avenue"
+  },
+  "memorial-hill": {
+    "es": "Memorial Hill",
+    "en": "Memorial Hill"
+  },
+  "paniola-ranch": {
+    "es": "Rancho Paniola",
+    "en": "Paniola Ranch"
+  },
+  "wela-volcano-park": {
+    "es": "Parque Volcán Wela",
+    "en": "Wela Volcano Park"
+  },
+  "wela-volcano-park--totems-den": {
+    "es": "Volcán Wela  park  totems den",
+    "en": "Wela Volcano Park"
+  },
+  "brooklet-hill": {
+    "es": "Colina Saltagua",
+    "en": "Brooklet Hill"
+  },
+  "brooklet-hill--totems-den": {
+    "es": "Brooklet Hill  Totems Den",
+    "en": "Brooklet Hill"
+  },
+  "lush-jungle": {
+    "es": "Jungla Umbría",
+    "en": "Lush Jungle"
+  },
+  "ruins-of-life": {
+    "es": "Ruinas de la Vida",
+    "en": "Ruins of Life"
+  },
+  "akala-outskirts": {
+    "es": "Akala Outskirts",
+    "en": "Akala Outskirts"
+  },
+  "digletts-tunnel": {
+    "es": "Túnel Digletts",
+    "en": "Diglett’s Tunnel"
+  },
+  "battle-royal-dome": {
+    "es": "Battle Royal Dome",
+    "en": "Battle Royal Dome"
+  },
+  "alola-route-10": {
+    "es": "Ruta 10",
+    "en": "Route 10"
+  },
+  "alola-route-11": {
+    "es": "Ruta 11",
+    "en": "Route 11"
+  },
+  "secluded-shore": {
+    "es": "Secluded Shore",
+    "en": "Secluded Shore"
+  },
+  "alola-route-13": {
+    "es": "Ruta 13",
+    "en": "Route 13"
+  },
+  "tapu-village": {
+    "es": "Tapu Village",
+    "en": "Tapu Village"
+  },
+  "alola-route-15": {
+    "es": "Ruta 15",
+    "en": "Route 15"
+  },
+  "alola-route-16": {
+    "es": "Ruta 16",
+    "en": "Route 16"
+  },
+  "alola-route-17": {
+    "es": "Ruta 17",
+    "en": "Route 17"
+  },
+  "alola-route-12": {
+    "es": "Ruta 12",
+    "en": "Route 12"
+  },
+  "haina-desert": {
+    "es": "Desierto Haina",
+    "en": "Haina Desert"
+  },
+  "alola-route-14": {
+    "es": "Ruta 14",
+    "en": "Route 14"
+  },
+  "ulaula-meadow": {
+    "es": "Pradera Ulaula",
+    "en": "Ula’ula Meadow"
+  },
+  "po-town": {
+    "es": "Pueblo Po",
+    "en": "Po Town"
+  },
+  "malie-city-proper": {
+    "es": "Ciudad Malie  proper",
+    "en": "Malie City"
+  },
+  "malie-garden": {
+    "es": "Jardín Malie",
+    "en": "Malie Garden"
+  },
+  "mount-hokulani": {
+    "es": "Mount Hokulani",
+    "en": "Mount Hokulani"
+  },
+  "blush-mountain": {
+    "es": "Monte Blush",
+    "en": "Blush Mountain"
+  },
+  "ruins-of-abundance": {
+    "es": "Ruinas de la Abundancia",
+    "en": "Ruins of Abundance"
+  },
+  "lake-of-the-sunne": {
+    "es": "Agua Lake of the sunne",
+    "en": "Lake of the Sunne"
+  },
+  "lake-of-the-moone": {
+    "es": "Agua Lake of the moone",
+    "en": "Lake of the Moone"
+  },
+  "mount-lanakila": {
+    "es": "Monte Lanakila",
+    "en": "Mount Lanakila"
+  },
+  "shady-house": {
+    "es": "Shady House",
+    "en": "Shady House"
+  },
+  "thrifty-megamart--abandoned-site": {
+    "es": "Thrifty Megamart  Abandoned Site",
+    "en": "Thrifty Megamart"
+  },
+  "hokulani-observatory": {
+    "es": "Hokulani Observatory",
+    "en": "Hokulani Observatory"
+  },
+  "alola-pokemon-league": {
+    "es": "Pokemon League",
+    "en": "Pokémon League"
+  },
+  "poni-meadow": {
+    "es": "Pradera Poni",
+    "en": "Poni Meadow"
+  },
+  "poni-wilds": {
+    "es": "Poni Wilds",
+    "en": "Poni Wilds"
+  },
+  "ancient-poni-path": {
+    "es": "Sendero Ancient poni",
+    "en": "Ancient Poni Path"
+  },
+  "poni-breaker-coast": {
+    "es": "Poni Breaker Coast",
+    "en": "Poni Breaker Coast"
+  },
+  "poni-grove": {
+    "es": "Poni Grove",
+    "en": "Poni Grove"
+  },
+  "poni-plains": {
+    "es": "Poni Plains",
+    "en": "Poni Plains"
+  },
+  "poni-coast": {
+    "es": "Poni Coast",
+    "en": "Poni Coast"
+  },
+  "poni-gauntlet": {
+    "es": "Poni Gauntlet",
+    "en": "Poni Gauntlet"
+  },
+  "seafolk-village": {
+    "es": "Agua Seafolk village",
+    "en": "Seafolk Village"
+  },
+  "vast-poni-canyon": {
+    "es": "Cañón de Poni",
+    "en": "Vast Poni Canyon"
+  },
+  "altar-of-the-sunne": {
+    "es": "Altar del Sol",
+    "en": "Altar of the Sunne"
+  },
+  "altar-of-the-moone": {
+    "es": "Altar de la Luna",
+    "en": "Altar of the Moone"
+  },
+  "ruins-of-hope": {
+    "es": "Ruinas de la Esperanza",
+    "en": "Ruins of Hope"
+  },
+  "resolution-cave": {
+    "es": "Cueva Resolution",
+    "en": "Resolution Cave"
+  },
+  "exeggutor-island": {
+    "es": "Isla Exeggutor",
+    "en": "Exeggutor Island"
+  },
+  "battle-tree": {
+    "es": "Battle Tree",
+    "en": "Battle Tree"
+  },
+  "aether-paradise": {
+    "es": "Aether Paradise",
+    "en": "Aether Paradise"
+  },
+  "ultra-space": {
+    "es": "Ultra Space",
+    "en": "Ultra Space"
+  },
+  "malie-city--outer-cape": {
+    "es": "Ciudad Malie   outer cape",
+    "en": "Malie City"
+  },
+  "roaming-kanto": {
+    "es": "Roaming Kanto",
+    "en": "Roaming Kanto"
+  },
+  "roaming-johto": {
+    "es": "Roaming Johto",
+    "en": "Roaming Johto"
+  },
+  "roaming-hoenn": {
+    "es": "Roaming Hoenn",
+    "en": "Roaming Hoenn"
+  },
+  "roaming-sinnoh": {
+    "es": "Roaming Sinnoh",
+    "en": "Roaming Sinnoh"
+  },
+  "terra-cave": {
+    "es": "Cueva Terra",
+    "en": "Terra Cave"
+  },
+  "marine-cave": {
+    "es": "Cueva Marine",
+    "en": "Marine Cave"
+  },
+  "two-island": {
+    "es": "Segunda Isla",
+    "en": "Two Island"
+  },
+  "three-island": {
+    "es": "Tercera Isla",
+    "en": "Three Island"
+  },
+  "three-isle-path": {
+    "es": "Sendero Tercera Isla",
+    "en": "Three Isle Path"
+  },
+  "six-island": {
+    "es": "Sexta Isla",
+    "en": "Six Island"
+  },
+  "seven-island": {
+    "es": "Séptima Isla",
+    "en": "Seven Island"
+  },
+  "birth-island": {
+    "es": "Isla Origen",
+    "en": "Birth Island"
+  },
+  "navel-rock": {
+    "es": "Roca Ombligo",
+    "en": "Navel Rock"
+  },
+  "faraway-island": {
+    "es": "Isla Faraway",
+    "en": "Faraway Island"
+  },
+  "hoenn-battle-frontier": {
+    "es": "Battle Frontier",
+    "en": "Hoenn Battle Frontier"
+  },
+  "johto-safari-zone": {
+    "es": "Zona Safari Johto",
+    "en": "Johto Safari Zone"
+  },
+  "cabo-poco": {
+    "es": "Cabo Poco",
+    "en": "Cabo Poco"
+  },
+  "los-platos": {
+    "es": "Los Platos",
+    "en": "Los Platos"
+  },
+  "mesagoza": {
+    "es": "Meseta de Ciudad Meseta",
+    "en": "Mesagoza"
+  },
+  "cortondo": {
+    "es": "Pueblo Altamía",
+    "en": "Cortondo"
+  },
+  "alfornada": {
+    "es": "Pueblo Alforno",
+    "en": "Alfornada"
+  },
+  "pokemon-league": {
+    "es": "Pokemon League",
+    "en": "Pokémon League"
+  },
+  "artazon": {
+    "es": "Pueblo Artazon",
+    "en": "Artazon"
+  },
+  "levincia": {
+    "es": "Ciudad Leudalfa",
+    "en": "Levincia"
+  },
+  "zapapico": {
+    "es": "Pueblo Zapapico",
+    "en": "Zapapico"
+  },
+  "cascarrafa": {
+    "es": "Pueblo Cábala",
+    "en": "Cascarrafa"
+  },
+  "porto-marinada": {
+    "es": "Puerto Marinada",
+    "en": "Porto Marinada"
+  },
+  "medali": {
+    "es": "Pueblo Medali",
+    "en": "Medali"
+  },
+  "montenevera": {
+    "es": "Pueblo Hozkailu",
+    "en": "Montenevera"
+  },
+  "paldea-south-province-area-one": {
+    "es": "Área 1 (Sur)",
+    "en": "South Province (Area One)"
+  },
+  "paldea-south-province-area-two": {
+    "es": "Área 2 (Sur)",
+    "en": "South Province (Area Two)"
+  },
+  "paldea-south-province-area-three": {
+    "es": "Área 3 (Sur)",
+    "en": "South Province (Area Three)"
+  },
+  "paldea-south-province-area-four": {
+    "es": "Área 4 (Sur)",
+    "en": "South Province (Area Four)"
+  },
+  "paldea-south-province-area-five": {
+    "es": "Área 5 (Sur)",
+    "en": "South Province (Area Five)"
+  },
+  "paldea-south-province-area-six": {
+    "es": "Área 6 (Sur)",
+    "en": "South Province (Area Six)"
+  },
+  "south-paldean-sea": {
+    "es": "Agua South paldean sea",
+    "en": "South Paldean Sea"
+  },
+  "poco-path": {
+    "es": "Sendero Poco",
+    "en": "Poco Path"
+  },
+  "inlet-grotto": {
+    "es": "Inlet Grotto",
+    "en": "Inlet Grotto"
+  },
+  "naranja-academy": {
+    "es": "Naranja Academy",
+    "en": "Naranja Academy"
+  },
+  "alfornada-cavern": {
+    "es": "Cueva Alfornada rn",
+    "en": "Alfornada Cavern"
+  },
+  "grasswither-shrine": {
+    "es": "Grasswither Shrine",
+    "en": "Grasswither Shrine"
+  },
+  "paldea-east-province-area-one": {
+    "es": "Área 1 (Este)",
+    "en": "East Province (Area One)"
+  },
+  "paldea-east-province-area-two": {
+    "es": "Área 2 (Este)",
+    "en": "East Province (Area Two)"
+  },
+  "paldea-east-province-area-three": {
+    "es": "Área 3 (Este)",
+    "en": "East Province (Area Three)"
+  },
+  "east-paldean-sea": {
+    "es": "Agua East paldean sea",
+    "en": "East Paldean Sea"
+  },
+  "tagtree-thicket": {
+    "es": "Bosque Tagtree",
+    "en": "Tagtree Thicket"
+  },
+  "schedar-squads-base": {
+    "es": "Schedar Squads Base",
+    "en": "Schedar Squad's Base"
+  },
+  "navi-squads-base": {
+    "es": "Navi Squads Base",
+    "en": "Navi Squad's Base"
+  },
+  "paldea-west-province-area-one": {
+    "es": "Área 1 (Oeste)",
+    "en": "West Province (Area One)"
+  },
+  "paldea-west-province-area-two": {
+    "es": "Área 2 (Oeste)",
+    "en": "West Province (Area Two)"
+  },
+  "paldea-west-province-area-three": {
+    "es": "Área 3 (Oeste)",
+    "en": "West Province (Area Three)"
+  },
+  "asado-desert": {
+    "es": "Desierto Asado",
+    "en": "Asado Desert"
+  },
+  "west-paldean-sea": {
+    "es": "Agua West paldean sea",
+    "en": "West Paldean Sea"
+  },
+  "segin-squads-base": {
+    "es": "Segin Squads Base",
+    "en": "Segin Squad's Base"
+  },
+  "icerend-shrine": {
+    "es": "Icerend Shrine",
+    "en": "Icerend Shrine"
+  },
+  "paldea-north-province-area-one": {
+    "es": "Área 1 (Norte)",
+    "en": "North Province (Area One)"
+  },
+  "paldea-north-province-area-two": {
+    "es": "Área 2 (Norte)",
+    "en": "North Province (Area Two)"
+  },
+  "paldea-north-province-area-three": {
+    "es": "Área 3 (Norte)",
+    "en": "North Province (Area Three)"
+  },
+  "casseroya-lake": {
+    "es": "Lago Casseroya",
+    "en": "Casseroya Lake"
+  },
+  "dalizapa-passage": {
+    "es": "Dalizapa Passage",
+    "en": "Dalizapa Passage"
+  },
+  "glaseado-mountain": {
+    "es": "Montaña de Glaseado",
+    "en": "Glaseado Mountain"
+  },
+  "socarrat-trail": {
+    "es": "Sendero Socarrat",
+    "en": "Socarrat Trail"
+  },
+  "groundblight-shrine": {
+    "es": "Groundblight Shrine",
+    "en": "Groundblight Shrine"
+  },
+  "firescourge-shrine": {
+    "es": "Firescourge Shrine",
+    "en": "Firescourge Shrine"
+  },
+  "north-paldean-sea": {
+    "es": "Agua North paldean sea",
+    "en": "North Paldean Sea"
+  },
+  "ruchbah-squads-base": {
+    "es": "Ruchbah Squads Base",
+    "en": "Ruchbah Squad's Base"
+  },
+  "caph-squads-base": {
+    "es": "Caph Squads Base",
+    "en": "Caph Squad's Base"
+  },
+  "area-zero": {
+    "es": "Área Cero",
+    "en": "Area Zero"
+  },
+  "zero-lab": {
+    "es": "Zero Lab",
+    "en": "Zero Lab"
+  },
+  "galar-route-1": {
+    "es": "Ruta 1",
+    "en": "Route 1"
+  },
+  "galar-route-2": {
+    "es": "Ruta 2",
+    "en": "Route 2"
+  },
+  "galar-route-3": {
+    "es": "Ruta 3",
+    "en": "Route 3"
+  },
+  "galar-route-4": {
+    "es": "Ruta 4",
+    "en": "Route 4"
+  },
+  "galar-route-5": {
+    "es": "Ruta 5",
+    "en": "Route 5"
+  },
+  "galar-route-6": {
+    "es": "Ruta 6",
+    "en": "Route 6"
+  },
+  "galar-route-7": {
+    "es": "Ruta 7",
+    "en": "Route 7"
+  },
+  "galar-route-8": {
+    "es": "Ruta 8",
+    "en": "Route 8"
+  },
+  "galar-route-9": {
+    "es": "Ruta 9",
+    "en": "Route 9"
+  },
+  "galar-route-10": {
+    "es": "Ruta 10",
+    "en": "Route 10"
+  },
+  "axews-eye": {
+    "es": "Axews Eye",
+    "en": "Axew's Eye"
+  },
+  "ballimere-lake": {
+    "es": "Agua Ballimere lake",
+    "en": "Ballimere Lake"
+  },
+  "ballonlea": {
+    "es": "Pueblo Plié",
+    "en": "Ballonlea"
+  },
+  "battle-tower": {
+    "es": "Torre Battle",
+    "en": "Battle Tower"
+  },
+  "brawlers-cave": {
+    "es": "Cueva Brawlers",
+    "en": "Brawlers' Cave"
+  },
+  "bridge-field": {
+    "es": "Bridge Field",
+    "en": "Bridge Field"
+  },
+  "challenge-beach": {
+    "es": "Challenge Beach",
+    "en": "Challenge Beach"
+  },
+  "challenge-road": {
+    "es": "Challenge Road",
+    "en": "Challenge Road"
+  },
+  "circhester": {
+    "es": "Ciudad Auriga",
+    "en": "Circhester"
+  },
+  "courageous-cavern": {
+    "es": "Cueva Courageous rn",
+    "en": "Courageous Cavern"
+  },
+  "crown-shrine": {
+    "es": "Crown Shrine",
+    "en": "Crown Shrine"
+  },
+  "dappled-grove": {
+    "es": "Dappled Grove",
+    "en": "Dappled Grove"
+  },
+  "dusty-bowl": {
+    "es": "Dusty Bowl",
+    "en": "Dusty Bowl"
+  },
+  "dyna-tree-hill": {
+    "es": "Dyna Tree Hill",
+    "en": "Dyna Tree Hill"
+  },
+  "east-lake-axewell": {
+    "es": "Agua East lake axewell",
+    "en": "East Lake Axewell"
+  },
+  "fields-of-honor": {
+    "es": "Fields Of Honor",
+    "en": "Fields of Honor"
+  },
+  "forest-of-focus": {
+    "es": "Bosque Of focus",
+    "en": "Forest of Focus"
+  },
+  "freezington": {
+    "es": "Freezington",
+    "en": "Freezington"
+  },
+  "frigid-sea": {
+    "es": "Agua Frigid sea",
+    "en": "Frigid Sea"
+  },
+  "frostpoint-field": {
+    "es": "Frostpoint Field",
+    "en": "Frostpoint Field"
+  },
+  "galar-mine": {
+    "es": "Mina de Galar",
+    "en": "Galar Mine"
+  },
+  "galar-mine-no-2": {
+    "es": "Mina de Galar n.º 2",
+    "en": "Galar Mine No. 2"
+  },
+  "giants-bed": {
+    "es": "Giants Bed",
+    "en": "Giant's Bed"
+  },
+  "giants-foot": {
+    "es": "Giants Foot",
+    "en": "Giant's Foot"
+  },
+  "giants-mirror": {
+    "es": "Giants Mirror",
+    "en": "Giant's Mirror"
+  },
+  "giants-seat": {
+    "es": "Agua Giants seat",
+    "en": "Giant's Seat"
+  },
+  "glimwood-tangle": {
+    "es": "Bosque Lumirinto",
+    "en": "Glimwood Tangle"
+  },
+  "hammerlocke": {
+    "es": "Ciudad Artejo",
+    "en": "Hammerlocke"
+  },
+  "hammerlocke-hills": {
+    "es": "Hammerlocke Hills",
+    "en": "Hammerlocke Hills"
+  },
+  "honeycalm-island": {
+    "es": "Isla Honeycalm",
+    "en": "Honeycalm Island"
+  },
+  "honeycalm-sea": {
+    "es": "Agua Honeycalm sea",
+    "en": "Honeycalm Sea"
+  },
+  "hulbury": {
+    "es": "Pueblo Amura",
+    "en": "Hulbury"
+  },
+  "galar-iceberg-ruins": {
+    "es": "Ruinas Iceberg",
+    "en": "Iceberg Ruins"
+  },
+  "insular-sea": {
+    "es": "Agua Insular sea",
+    "en": "Insular Sea"
+  },
+  "galar-iron-ruins": {
+    "es": "Ruinas Iron",
+    "en": "Iron Ruins"
+  },
+  "lake-of-outrage": {
+    "es": "Agua Lake of outrage",
+    "en": "Lake of Outrage"
+  },
+  "lakeside-cave": {
+    "es": "Cueva Lakeside",
+    "en": "Lakeside Cave"
+  },
+  "loop-lagoon": {
+    "es": "Loop Lagoon",
+    "en": "Loop Lagoon"
+  },
+  "master-dojo": {
+    "es": "Master Dojo",
+    "en": "Master Dojo"
+  },
+  "max-lair": {
+    "es": "Max Lair",
+    "en": "Max Lair"
+  },
+  "motostoke": {
+    "es": "Ciudad Pistón",
+    "en": "Motostoke"
+  },
+  "motostoke-outskirts": {
+    "es": "Motostoke Outskirts",
+    "en": "Motostoke Outskirts"
+  },
+  "motostoke-riverbank": {
+    "es": "Río Motostoke bank",
+    "en": "Motostoke Riverbank"
+  },
+  "north-lake-miloch": {
+    "es": "Agua North lake miloch",
+    "en": "North Lake Miloch"
+  },
+  "old-cemetery": {
+    "es": "Old Cemetery",
+    "en": "Old Cemetery"
+  },
+  "path-to-the-peak": {
+    "es": "Sendero To the peak",
+    "en": "Path to the Peak"
+  },
+  "postwick": {
+    "es": "Pueblo Yarda",
+    "en": "Postwick"
+  },
+  "potbottom-desert": {
+    "es": "Desierto Potbottom",
+    "en": "Potbottom Desert"
+  },
+  "roaring-sea-caves": {
+    "es": "Cueva Roaring sea s",
+    "en": "Roaring-Sea Caves"
+  },
+  "galar-rock-peak-ruins": {
+    "es": "Ruinas Rock peak",
+    "en": "Rock Peak Ruins"
+  },
+  "rolling-fields": {
+    "es": "Rolling Fields",
+    "en": "Rolling Fields"
+  },
+  "slippery-slope": {
+    "es": "Slippery Slope",
+    "en": "Slippery Slope"
+  },
+  "slumbering-weald": {
+    "es": "Bosque Oniria",
+    "en": "Slumbering Weald"
+  },
+  "snowslide-slope": {
+    "es": "Snowslide Slope",
+    "en": "Snowslide Slope"
+  },
+  "soothing-wetlands": {
+    "es": "Soothing Wetlands",
+    "en": "Soothing Wetlands"
+  },
+  "south-lake-miloch": {
+    "es": "Agua South lake miloch",
+    "en": "South Lake Miloch"
+  },
+  "spikemuth": {
+    "es": "Pueblo Crampón",
+    "en": "Spikemuth"
+  },
+  "split-decision-ruins": {
+    "es": "Ruinas Split decision",
+    "en": "Split-Decision Ruins"
+  },
+  "steamdrift-way": {
+    "es": "Steamdrift Way",
+    "en": "Route 8"
+  },
+  "stepping-stone-sea": {
+    "es": "Agua Stepping stone sea",
+    "en": "Stepping-Stone Sea"
+  },
+  "stony-wilderness": {
+    "es": "Stony Wilderness",
+    "en": "Stony Wilderness"
+  },
+  "stow-on-side": {
+    "es": "Pueblo Ladrillo",
+    "en": "Stow-on-Side"
+  },
+  "three-point-pass": {
+    "es": "Three Point Pass",
+    "en": "Three-Point Pass"
+  },
+  "tower-of-darkness": {
+    "es": "Torre Of darkness",
+    "en": "Tower of Darkness"
+  },
+  "tower-of-waters": {
+    "es": "Torre Of waters",
+    "en": "Tower of Waters"
+  },
+  "training-lowlands": {
+    "es": "Training Lowlands",
+    "en": "Training Lowlands"
+  },
+  "tunnel-to-the-top": {
+    "es": "Túnel To the top",
+    "en": "Tunnel to the Top"
+  },
+  "turffield": {
+    "es": "Pueblo Hoyuelo",
+    "en": "Turffield"
+  },
+  "warm-up-tunnel": {
+    "es": "Túnel Warm up",
+    "en": "Warm-Up Tunnel"
+  },
+  "watchtower-ruins": {
+    "es": "Torre Watch ruins",
+    "en": "Watchtower Ruins"
+  },
+  "wedgehurst": {
+    "es": "Pueblo Ladera",
+    "en": "Wedgehurst"
+  },
+  "west-lake-axewell": {
+    "es": "Agua West lake axewell",
+    "en": "West Lake Axewell"
+  },
+  "workout-sea": {
+    "es": "Agua Workout sea",
+    "en": "Workout Sea"
+  },
+  "wyndon": {
+    "es": "Ciudad Puntera",
+    "en": "Wyndon"
+  },
+  "aipom-hill": {
+    "es": "Aipom Hill",
+    "en": "Aipom Hill"
+  },
+  "ancient-quarry": {
+    "es": "Ancient Quarry",
+    "en": "Ancient Quarry"
+  },
+  "arenas-approach": {
+    "es": "Arenas Approach",
+    "en": "Arena's Approach"
+  },
+  "aspiration-hill": {
+    "es": "Aspiration Hill",
+    "en": "Aspiration Hill"
+  },
+  "avalanche-slopes": {
+    "es": "Avalanche Slopes",
+    "en": "Avalanche Slopes"
+  },
+  "avaluggs-legacy": {
+    "es": "Avaluggs Legacy",
+    "en": "Avalugg's Legacy"
+  },
+  "bathers-lagoon": {
+    "es": "Bathers Lagoon",
+    "en": "Bathers' Lagoon"
+  },
+  "bolderoll-ravine": {
+    "es": "Bolderoll Ravine",
+    "en": "Bolderoll Ravine"
+  },
+  "bolderoll-slope": {
+    "es": "Bolderoll Slope",
+    "en": "Bolderoll Slope"
+  },
+  "bonechill-wastes": {
+    "es": "Bonechill Wastes",
+    "en": "Bonechill Wastes"
+  },
+  "brava-arena": {
+    "es": "Brava Arena",
+    "en": "Brava Arena"
+  },
+  "castaway-shore": {
+    "es": "Castaway Shore",
+    "en": "Castaway Shore"
+  },
+  "celestica-ruins": {
+    "es": "Ruinas Celestica",
+    "en": "Celestica Ruins"
+  },
+  "celestica-trail": {
+    "es": "Celestica Trail",
+    "en": "Celestica Trail"
+  },
+  "clamberclaw-cliffs": {
+    "es": "Clamberclaw Cliffs",
+    "en": "Clamberclaw Cliffs"
+  },
+  "cloudcap-pass": {
+    "es": "Cloudcap Pass",
+    "en": "Cloudcap Pass"
+  },
+  "cloudpool-ridge": {
+    "es": "Cloudpool Ridge",
+    "en": "Cloudpool Ridge"
+  },
+  "coastlands-camp": {
+    "es": "Coastlands Camp",
+    "en": "Coastlands Base Camp"
+  },
+  "cottonsedge-prairie": {
+    "es": "Cottonsedge Prairie",
+    "en": "Cottonsedge Prairie"
+  },
+  "crossing-slope": {
+    "es": "Crossing Slope",
+    "en": "Crossing Slope"
+  },
+  "deadwood-haunt": {
+    "es": "Deadwood Haunt",
+    "en": "Deadwood Haunt"
+  },
+  "deertrack-heights": {
+    "es": "Deertrack Heights",
+    "en": "Deertrack Heights"
+  },
+  "deertrack-path": {
+    "es": "Sendero Deertrack",
+    "en": "Deertrack Path"
+  },
+  "diamond-heath": {
+    "es": "Diamond Heath",
+    "en": "Diamond Heath"
+  },
+  "diamond-settlement": {
+    "es": "Diamond Settlement",
+    "en": "Diamond Settlement"
+  },
+  "droning-meadow": {
+    "es": "Pradera Droning",
+    "en": "Droning Meadow"
+  },
+  "fabled-spring": {
+    "es": "Manantial Fabled",
+    "en": "Fabled Spring"
+  },
+  "firespit-island": {
+    "es": "Isla Firespit",
+    "en": "Firespit Island"
+  },
+  "floaro-gardens": {
+    "es": "Jardín Floaro s",
+    "en": "Floaro Gardens"
+  },
+  "gapejaw-bog": {
+    "es": "Gapejaw Bog",
+    "en": "Gapejaw Bog"
+  },
+  "ginkgo-landing": {
+    "es": "Ginkgo Landing",
+    "en": "Ginkgo Landing"
+  },
+  "glacier-terrace": {
+    "es": "Glacier Terrace",
+    "en": "Glacier Terrace"
+  },
+  "golden-lowlands": {
+    "es": "Golden Lowlands",
+    "en": "Golden Lowlands"
+  },
+  "grandtree-arena": {
+    "es": "Grandtree Arena",
+    "en": "Grandtree Arena"
+  },
+  "grueling-grove": {
+    "es": "Grueling Grove",
+    "en": "Grueling Grove"
+  },
+  "hearts-crag": {
+    "es": "Hearts Crag",
+    "en": "Heart's Crag"
+  },
+  "heavenward-lookout": {
+    "es": "Heavenward Lookout",
+    "en": "Heavenward Lookout"
+  },
+  "heights-camp": {
+    "es": "Heights Camp",
+    "en": "Heights Base Camp"
+  },
+  "hideaway-bay": {
+    "es": "Hideaway Bay",
+    "en": "Hideaway Bay"
+  },
+  "holm-of-trials": {
+    "es": "Holm Of Trials",
+    "en": "Holm of Trials"
+  },
+  "horseshoe-plains": {
+    "es": "Horseshoe Plains",
+    "en": "Horseshoe Plains"
+  },
+  "ice-column-chamber": {
+    "es": "Cámara Ice column",
+    "en": "Ice Column Chamber"
+  },
+  "icebound-falls": {
+    "es": "Cataratas Icebound",
+    "en": "Icebound Falls"
+  },
+  "icepeak-arena": {
+    "es": "Icepeak Arena",
+    "en": "Icepeak Arena"
+  },
+  "icepeak-cavern": {
+    "es": "Cueva Icepeak rn",
+    "en": "Icepeak Cavern"
+  },
+  "islespy-shore": {
+    "es": "Isla Islespy shore",
+    "en": "Islespy Shore"
+  },
+  "jubilife-village": {
+    "es": "Jubilife Village",
+    "en": "Jubilife Village"
+  },
+  "hisui-lake-acuity": {
+    "es": "Agua Lake acuity",
+    "en": "Lake Acuity"
+  },
+  "hisui-lake-valor": {
+    "es": "Agua Lake valor",
+    "en": "Lake Valor"
+  },
+  "hisui-lake-verity": {
+    "es": "Agua Lake verity",
+    "en": "Lake Verity"
+  },
+  "lonely-spring": {
+    "es": "Manantial Lonely",
+    "en": "Lonely Spring"
+  },
+  "lunkers-lair": {
+    "es": "Lunkers Lair",
+    "en": "Lunker's Lair"
+  },
+  "molten-arena": {
+    "es": "Molten Arena",
+    "en": "Molten Arena"
+  },
+  "moonview-arena": {
+    "es": "Moonview Arena",
+    "en": "Moonview Arena"
+  },
+  "natures-pantry": {
+    "es": "Natures Pantry",
+    "en": "Nature's Pantry"
+  },
+  "obsidian-falls": {
+    "es": "Cataratas Obsidian",
+    "en": "Obsidian Falls"
+  },
+  "oreburrow-tunnel": {
+    "es": "Túnel Oreburrow",
+    "en": "Oreburrow Tunnel"
+  },
+  "pearl-settlement": {
+    "es": "Pearl Settlement",
+    "en": "Pearl Settlement"
+  },
+  "primeval-grotto": {
+    "es": "Primeval Grotto",
+    "en": "Primeval Grotto"
+  },
+  "ramanas-island": {
+    "es": "Isla Ramanas",
+    "en": "Ramanas Island"
+  },
+  "sacred-plaza": {
+    "es": "Sacred Plaza",
+    "en": "Sacred Plaza"
+  },
+  "sands-reach": {
+    "es": "Sands Reach",
+    "en": "Sand's Reach"
+  },
+  "sandgem-flats": {
+    "es": "Sandgem Flats",
+    "en": "Sandgem Flats"
+  },
+  "scarlet-bog": {
+    "es": "Scarlet Bog",
+    "en": "Scarlet Bog"
+  },
+  "seagrass-haven": {
+    "es": "Agua Seagrass haven",
+    "en": "Seagrass Haven"
+  },
+  "seaside-hollow": {
+    "es": "Agua Seaside hollow",
+    "en": "Seaside Hollow"
+  },
+  "shrouded-ruins": {
+    "es": "Ruinas Shrouded",
+    "en": "Shrouded Ruins"
+  },
+  "sludge-mound": {
+    "es": "Sludge Mound",
+    "en": "Sludge Mound"
+  },
+  "snowfall-hot-spring": {
+    "es": "Manantial Snowfall hot",
+    "en": "Snowfall Hot Spring"
+  },
+  "hisui-snowpoint-temple": {
+    "es": "Templo Puntaneva",
+    "en": "Snowpoint Temple"
+  },
+  "hisui-solaceon-ruins": {
+    "es": "Ruinas Sosiego",
+    "en": "Solaceon Ruins"
+  },
+  "sonorous-path": {
+    "es": "Sendero Sonorous",
+    "en": "Sonorous Path"
+  },
+  "space-time-distortion": {
+    "es": "Space Time Distortion",
+    "en": "Space-time distortion"
+  },
+  "hisui-spring-path": {
+    "es": "Sendero Spring",
+    "en": "Spring Path"
+  },
+  "stonetooth-rows": {
+    "es": "Stonetooth Rows",
+    "en": "Stonetooth Rows"
+  },
+  "temple-of-sinnoh": {
+    "es": "Templo Of sinnoh",
+    "en": "Temple of Sinnoh"
+  },
+  "the-heartwood": {
+    "es": "The Heartwood",
+    "en": "The Heartwood"
+  },
+  "tidewater-dam": {
+    "es": "Agua Tide dam",
+    "en": "Tidewater Dam"
+  },
+  "tombolo-walk": {
+    "es": "Tombolo Walk",
+    "en": "Tombolo Walk"
+  },
+  "tranquility-cove": {
+    "es": "Tranquility Cove",
+    "en": "Tranquility Cove"
+  },
+  "hisui-turnback-cave": {
+    "es": "Cueva Turnback",
+    "en": "Turnback Cave"
+  },
+  "ursas-ring": {
+    "es": "Ursas Ring",
+    "en": "Ursa's Ring"
+  },
+  "veilstone-cape": {
+    "es": "Veilstone Cape",
+    "en": "Veilstone Cape"
+  },
+  "hisui-wayward-cave": {
+    "es": "Cueva Wayward",
+    "en": "Wayward Cave"
+  },
+  "wayward-wood": {
+    "es": "Wayward Wood",
+    "en": "Wayward Wood"
+  },
+  "whiteout-valley": {
+    "es": "Whiteout Valley",
+    "en": "Whiteout Valley"
+  },
+  "windbreak-stand": {
+    "es": "Windbreak Stand",
+    "en": "Windbreak Stand"
+  },
+  "windswept-run": {
+    "es": "Windswept Run",
+    "en": "Windswept Run"
+  },
+  "worn-bridge": {
+    "es": "Worn Bridge",
+    "en": "Worn Bridge"
+  },
+  "giants-cap": {
+    "es": "Giants Cap",
+    "en": "Giant's Cap"
+  },
+  "hauoli-city": {
+    "es": "Ciudad Hauoli",
+    "en": "Hau'oli City"
+  },
+  "verdant-cavern": {
+    "es": "Cueva Verdant rn",
+    "en": "Verdant Cavern"
+  },
+  "thrifty-megamart": {
+    "es": "Thrifty Megamart",
+    "en": "Royal Avenue"
+  },
+  "malie-city": {
+    "es": "Ciudad Malíe",
+    "en": "Malie City"
+  },
+  "dividing-peak-tunnel": {
+    "es": "Túnel Dividing peak",
+    "en": "Dividing Peak Tunnel"
+  },
+  "heahea-beach": {
+    "es": "Heahea Beach",
+    "en": "Heahea Beach"
+  },
+  "sandy-cave": {
+    "es": "Cueva Sandy",
+    "en": "Sandy Cave"
+  },
+  "ulaula-beach": {
+    "es": "Ulaula Beach",
+    "en": "Ula'ula Beach"
+  },
+  "ultra-megalopolis": {
+    "es": "Ultra Megalopolis",
+    "en": "Ultra Megalopolis"
+  },
+  "ultra-space-wilds": {
+    "es": "Ultra Space Wilds",
+    "en": "Ultra Space Wilds"
+  },
+  "poke-pelago": {
+    "es": "Poke Pelago",
+    "en": "Poké Pelago"
+  },
+  "team-rockets-castle": {
+    "es": "Team Rockets Castle",
+    "en": "Team Rocket's Castle"
+  },
+  "roaming-unova": {
+    "es": "Roaming Unova",
+    "en": "Unova (Roaming)"
+  },
+  "mossdeep-space-center": {
+    "es": "Mossdeep Space Center",
+    "en": "Mossdeep Space Center"
+  },
+  "roaming-kalos": {
+    "es": "Roaming Kalos",
+    "en": "Kalos (Roaming)"
+  },
+  "uva-academy": {
+    "es": "Uva Academy",
+    "en": "Uva Academy"
+  },
+  "apple-hills": {
+    "es": "Apple Hills",
+    "en": "Apple Hills"
+  },
+  "chilling-waterhead": {
+    "es": "Agua Chilling head",
+    "en": "Chilling Waterhead"
+  },
+  "crystal-pool": {
+    "es": "Crystal Pool",
+    "en": "Crystal Pool"
+  },
+  "dreaded-den": {
+    "es": "Dreaded Den",
+    "en": "Dreaded Den"
+  },
+  "fellhorn-gorge": {
+    "es": "Fellhorn Gorge",
+    "en": "Fellhorn Gorge"
+  },
+  "infernal-pass": {
+    "es": "Infernal Pass",
+    "en": "Infernal Pass"
+  },
+  "kitakami-hall": {
+    "es": "Hall",
+    "en": "Kitakami Hall"
+  },
+  "kitakami-road": {
+    "es": "Road",
+    "en": "Kitakami Road"
+  },
+  "kitakami-wilds": {
+    "es": "Wilds",
+    "en": "Kitakami Wilds"
+  },
+  "loyalty-plaza": {
+    "es": "Loyalty Plaza",
+    "en": "Loyalty Plaza"
+  },
+  "mossfell-confluence": {
+    "es": "Mossfell Confluence",
+    "en": "Mossfell Confluence"
+  },
+  "mossui-town": {
+    "es": "Pueblo Mossui",
+    "en": "Mossui Town"
+  },
+  "oni-mountain": {
+    "es": "Monte Oni",
+    "en": "Oni Mountain"
+  },
+  "onis-maw": {
+    "es": "Onis Maw",
+    "en": "Oni's Maw"
+  },
+  "paradise-barrens": {
+    "es": "Paradise Barrens",
+    "en": "Paradise Barrens"
+  },
+  "revelers-road": {
+    "es": "Revelers Road",
+    "en": "Reveler's Road"
+  },
+  "timeless-woods": {
+    "es": "Timeless Woods",
+    "en": "Timeless Woods"
+  },
+  "wistful-fields": {
+    "es": "Wistful Fields",
+    "en": "Wistful Fields"
+  },
+  "canyon-biome": {
+    "es": "Cañón Biome",
+    "en": "Canyon Biome"
+  },
+  "canyon-plaza": {
+    "es": "Cañón Plaza",
+    "en": "Canyon Plaza"
+  },
+  "central-plaza": {
+    "es": "Central Plaza",
+    "en": "Central Plaza"
+  },
+  "chargestone-cavern": {
+    "es": "Cueva Chargestone rn",
+    "en": "Chargestone Cavern"
+  },
+  "coastal-biome": {
+    "es": "Coastal Biome",
+    "en": "Coastal Biome"
+  },
+  "coastal-plaza": {
+    "es": "Coastal Plaza",
+    "en": "Coastal Plaza"
+  },
+  "league-club-room": {
+    "es": "League Club Room",
+    "en": "League Club Room"
+  },
+  "polar-biome": {
+    "es": "Polar Biome",
+    "en": "Polar Biome"
+  },
+  "polar-plaza": {
+    "es": "Polar Plaza",
+    "en": "Polar Plaza"
+  },
+  "savanna-biome": {
+    "es": "Savanna Biome",
+    "en": "Savanna Biome"
+  },
+  "savanna-plaza": {
+    "es": "Savanna Plaza",
+    "en": "Savanna Plaza"
+  },
+  "torchlit-labyrinth": {
+    "es": "Torchlit Labyrinth",
+    "en": "Torchlit Labyrinth"
+  },
+  "hoenn-pokemart": {
+    "es": "Pokemart",
+    "en": "Pokemart"
+  },
+  "hoenn-pokecenter": {
+    "es": "Pokecenter",
+    "en": "Pokecenter"
+  },
+  "kanto-pokemart": {
+    "es": "Pokemart",
+    "en": "Pokemart"
+  },
+  "kanto-pokecenter": {
+    "es": "Pokecenter",
+    "en": "Pokecenter"
+  },
+  "sinnoh-pokemart": {
+    "es": "Pokemart",
+    "en": "Pokemart"
+  },
+  "johto-pokemart": {
+    "es": "Pokemart",
+    "en": "Pokemart"
+  },
+  "mirage-island": {
+    "es": "Isla Espejismo",
+    "en": "Mirage Island"
+  },
+  "outskirt-stand": {
+    "es": "Outskirt Stand",
+    "en": "Outskirt Stand"
+  },
+  "phenac-city": {
+    "es": "Ciudad Phenac",
+    "en": "Phenac City"
+  },
+  "snagem-hideout": {
+    "es": "Snagem Hideout",
+    "en": "Snagem Hideout"
+  },
+  "shadow-pokemon-lab": {
+    "es": "Shadow Pokemon Lab",
+    "en": "Shadow Pokémon Lab"
+  },
+  "pyrite-town": {
+    "es": "Pueblo Pyrite",
+    "en": "Pyrite Town"
+  },
+  "pyrite-bldg": {
+    "es": "Pyrite Bldg",
+    "en": "Pyrite Bldg"
+  },
+  "pyrite-cave": {
+    "es": "Cueva Pyrite",
+    "en": "Pyrite Cave"
+  },
+  "realgam-tower": {
+    "es": "Torre Realgam",
+    "en": "Realgam Tower"
+  },
+  "agate-village": {
+    "es": "Puerta A village",
+    "en": "Agate Village"
+  },
+  "the-under": {
+    "es": "The Under",
+    "en": "The Under"
+  },
+  "mt-battle": {
+    "es": "Monte Mt battle",
+    "en": "Mt. Battle"
+  },
+  "pokemon-hq-lab": {
+    "es": "Pokemon Hq Lab",
+    "en": "Pokemon Hq Lab"
+  },
+  "gateon-port": {
+    "es": "Puerta On port",
+    "en": "Gateon Port"
+  },
+  "cipher-lab": {
+    "es": "Cipher Lab",
+    "en": "Cipher Lab"
+  },
+  "pokespot": {
+    "es": "Pokespot",
+    "en": "Pokespot"
+  },
+  "onbs": {
+    "es": "Onbs",
+    "en": "ONBS"
+  },
+  "cipher-key-lair": {
+    "es": "Cipher Key Lair",
+    "en": "Cipher Key Lair"
+  },
+  "citadark-isle": {
+    "es": "Isla Citadark isle",
+    "en": "Citadark Isle"
+  },
+  "kanto-underground-path": {
+    "es": "Sendero Underground",
+    "en": "Kanto Underground Path"
+  }
+}

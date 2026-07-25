@@ -4,13 +4,19 @@ import { useState, useEffect, useCallback } from "react"
 import { useRouter, useParams, usePathname } from "next/navigation"
 import { useLocale, useTranslations } from "next-intl"
 import { motion } from "framer-motion"
-import { Search, ChevronDown, BookOpen, Egg } from "lucide-react"
+import { Search, ChevronDown, BookOpen, Egg, MapPin, Compass } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { ThemeToggle } from "@/components/theme/ThemeToggle"
 import { SpotlightSearch } from "@/components/search/SpotlightSearch"
 import { GEN_GRADIENT, GEN_LABEL } from "@/lib/generations"
 import { getDisabledGens } from "@/lib/gen-store"
 import Link from "next/link"
+
+const NAV_ITEMS = [
+  { href: "/pokedex", icon: BookOpen, label: "header.pokedex" },
+  { href: "/breeding", icon: Egg, label: "header.breeding" },
+  { href: "/location", icon: MapPin, label: "header.locations" },
+] as const
 
 export function Header() {
   const locale = useLocale()
@@ -21,6 +27,7 @@ export function Header() {
 
   const currentGen = typeof params?.gen === "string" ? parseInt(params.gen) : 9
   const [genOpen, setGenOpen] = useState(false)
+  const [navOpen, setNavOpen] = useState(false)
   const [spotlightOpen, setSpotlightOpen] = useState(false)
   const [spotlightQuery, setSpotlightQuery] = useState("")
   const disabledGens = getDisabledGens()
@@ -59,13 +66,16 @@ export function Header() {
 
   // Click outside gen dropdown
   useEffect(() => {
-    if (!genOpen) return
+    if (!genOpen && !navOpen) return
     const close = (e: MouseEvent) => {
-      if (!(e.target as HTMLElement).closest(".gen-dropdown")) setGenOpen(false)
+      if (!(e.target as HTMLElement).closest(".gen-dropdown") && !(e.target as HTMLElement).closest(".nav-dropdown")) {
+        setGenOpen(false)
+        setNavOpen(false)
+      }
     }
     document.addEventListener("click", close)
     return () => document.removeEventListener("click", close)
-  }, [genOpen])
+  }, [genOpen, navOpen])
 
   return (
     <>
@@ -143,23 +153,38 @@ export function Header() {
             )}
           </div>
 
-          {/* Pokedex link */}
-          <Link
-            href={`/${locale}/${currentGen}/pokedex`}
-            className="flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground hover:bg-muted/50"
-          >
-            <BookOpen className="size-4" />
-            <span className="hidden sm:inline">{t("header.pokedex")}</span>
-          </Link>
+          {/* Nav dropdown */}
+          <div className="relative shrink-0">
+            <button
+              onClick={() => setNavOpen(!navOpen)}
+              className="flex items-center gap-2 rounded-lg px-3.5 py-1.5 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground hover:bg-muted/50"
+            >
+              <Compass className="size-4" />
+              <span className="hidden sm:inline">{locale === "es" ? "Navegar" : "Browse"}</span>
+              <ChevronDown className={cn("size-3.5 transition-transform", navOpen && "rotate-180")} />
+            </button>
 
-          {/* Breeding link */}
-          <Link
-            href={`/${locale}/${currentGen}/breeding`}
-            className="flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground hover:bg-muted/50"
-          >
-            <Egg className="size-4" />
-            <span className="hidden sm:inline">{t("header.breeding")}</span>
-          </Link>
+            {navOpen && (
+              <div className="absolute left-0 top-full z-20 mt-1.5 rounded-xl border bg-popover p-2 shadow-lg nav-dropdown min-w-44">
+                <div className="flex flex-col gap-0.5">
+                  {NAV_ITEMS.map((item) => {
+                    const Icon = item.icon
+                    return (
+                      <Link
+                        key={item.href}
+                        href={`/${locale}/${currentGen}${item.href}`}
+                        onClick={() => setNavOpen(false)}
+                        className="flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground hover:bg-muted/50"
+                      >
+                        <Icon className="size-4" />
+                        {t(item.label)}
+                      </Link>
+                    )
+                  })}
+                </div>
+              </div>
+            )}
+          </div>
 
           {/* Search trigger button */}
           <button
