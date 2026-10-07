@@ -6,7 +6,7 @@ import { useTranslations } from "next-intl"
 import { ArrowRight } from "lucide-react"
 import { getGenSpriteUrl, getHomeSpriteUrl } from "@/lib/generations"
 import { cn } from "@/lib/utils"
-import { resolveLocationUrl } from "@/lib/api/pokeapi"
+import { resolveLocationUrl } from "@/lib/location-helpers"
 import type { EvolutionStage, EvolutionDetail } from "@/lib/api/pokeapi"
 import { useParams } from "next/navigation"
 

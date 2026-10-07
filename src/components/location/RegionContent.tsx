@@ -10,7 +10,7 @@ import {
   categorizeLocation,
   getLocationSpanishName,
   getLocationGen,
-} from "@/lib/api/pokeapi"
+} from "@/lib/location-helpers"
 import type { RegionData } from "@/lib/api/pokeapi"
 import { GEN_LABEL } from "@/lib/generations"
 

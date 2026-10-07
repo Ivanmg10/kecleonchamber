@@ -5,10 +5,12 @@ import {
   getLocationByName,
   getLocationAreaByName,
 } from "@/lib/api/pokeapi"
-import type { LocationAreaData, LocationDetails } from "@/lib/api/pokeapi"
+import type { LocationAreaData } from "@/lib/api/pokeapi"
+import type { LocationDetails } from "@/lib/location-helpers"
 import { GEN_LABEL } from "@/lib/generations"
 import { LocationContent } from "@/components/location/LocationContent"
 import locationDetailsJson from "@/data/location-details.json"
+import pokemonSearchJson from "@/data/pokemon-search.json"
 
 interface PageParams {
   locale: string
@@ -48,7 +50,21 @@ export default async function LocationDetailPage({
 
   const genLabel = GEN_LABEL[selectedGen] ? GEN_LABEL[selectedGen][locale as "es" | "en"] : `Gen ${selectedGen}`
 
-  const locationDetails = (locationDetailsJson as Record<string, unknown>)[slug] as LocationDetails | undefined ?? null
+  const locationDetails = (locationDetailsJson as unknown as Record<string, LocationDetails>)[slug] ?? null
+
+  // Resolve national-dex ids for the pokemon shown in encounters server-side,
+  // so LocationContent does not need pokemon-search.json (285KB) in its bundle.
+  const searchIndex = pokemonSearchJson as unknown as { id: number; slug: string }[]
+  const idBySlug = new Map(searchIndex.map((p) => [p.slug, p.id]))
+  const pokemonIds: Record<string, number> = {}
+  for (const area of areas) {
+    for (const pe of area.pokemonEncounters) {
+      const id = idBySlug.get(pe.pokemon.slug)
+      if (id !== undefined && pokemonIds[pe.pokemon.slug] === undefined) {
+        pokemonIds[pe.pokemon.slug] = id
+      }
+    }
+  }
 
   return (
     <LocationContent
@@ -58,6 +74,7 @@ export default async function LocationDetailPage({
       selectedGen={selectedGen}
       genLabel={genLabel}
       details={locationDetails}
+      pokemonIds={pokemonIds}
     />
   )
 }

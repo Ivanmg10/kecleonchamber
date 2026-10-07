@@ -42,3 +42,6 @@ next-env.d.ts
 scripts/.move-cache.json
 scripts/.egg-group-cache.json
 scripts/.move-learners-cache.json
+
+# playwright-cli artifacts
+.playwright-cli/

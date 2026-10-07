@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils"
 import { VERSION_GEN, VERSION_GRADIENT, GEN_ALL_GAMES } from "@/lib/generations"
 import type { ObtainMethods } from "@/lib/obtain"
 import { formatLocation, ENCOUNTER_METHODS } from "@/lib/obtain"
-import { resolveLocationUrl } from "@/lib/api/pokeapi"
+import { resolveLocationUrl } from "@/lib/location-helpers"
 import Link from "next/link"
 import { useParams } from "next/navigation"
 

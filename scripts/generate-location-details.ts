@@ -18,7 +18,7 @@ interface LocationDetails {
 // Map PokeAPI slug to Bulbapedia page title
 function slugToBulbapediaTitle(slug: string): string {
   // Strip region prefix
-  let clean = slug
+  const clean = slug
     .replace(/^(kanto|johto|hoenn|sinnoh|unova|kalos|alola|galar|paldea|hisui|kitakami|blueberry)-/, "")
   
   // Special prefixes: if we stripped the region, add it back as a prefix
@@ -135,7 +135,7 @@ function extractImages(html: string): { first: string | null; byGen: Record<stri
 
 function extractDescription(html: string): string | null {
   // Look for "Map description" section
-  let idx = html.indexOf("Map description")
+  const idx = html.indexOf("Map description")
   if (idx < 0) return null
   
   // Find the first td with text-align:left after the heading

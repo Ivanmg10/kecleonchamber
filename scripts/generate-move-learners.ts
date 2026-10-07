@@ -35,15 +35,10 @@ async function main() {
       batch.map(async (p) => {
         const slug = p.name
         try {
-          let data: { moves: { move: { name: string }; version_group_details: { move_learn_method: { name: string }; level_learned_at: number }[] }[] }
-
-          if (cache[slug]) {
-            // Rebuild from cache but need to re-fetch for levels
-            // Skip cache for now to get fresh level data
-          }
-          
+          // Rebuild from cache but need to re-fetch for levels
+          // Skip cache for now to get fresh level data
           const res = await fetch(p.url)
-          data = await res.json()
+          const data: { moves: { move: { name: string }; version_group_details: { move_learn_method: { name: string }; level_learned_at: number }[] }[] } = await res.json()
 
           const entry: Record<string, (string | { slug: string; minLevel: number })[]> = {}
 

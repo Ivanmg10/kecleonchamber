@@ -11,29 +11,12 @@ import {
   getLocationSpanishName,
   categorizeLocation,
   LOCATION_CATEGORY_LABELS,
-} from "@/lib/api/pokeapi"
-import type { LocationData, LocationAreaData, LocationDetails } from "@/lib/api/pokeapi"
+  type LocationDetails,
+} from "@/lib/location-helpers"
+import type { LocationData, LocationAreaData } from "@/lib/api/pokeapi"
 import { VERSION_GEN, VERSION_GRADIENT } from "@/lib/generations"
 
 const SPRITE_BASE = "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon"
-
-let slugIdCache: Record<string, number> | null = null
-function idFromSlug(slug: string): number | null {
-  if (!slugIdCache) {
-    try {
-      const data = require("@/data/pokemon-search.json") as { slug: string; id: number }[] | { default: { slug: string; id: number }[] }
-      const arr = Array.isArray(data) ? data : (data as { default: { slug: string; id: number }[] }).default
-      if (!arr) return null
-      slugIdCache = {}
-      for (const entry of arr) {
-        slugIdCache[entry.slug] = entry.id
-      }
-    } catch {
-      slugIdCache = {}
-    }
-  }
-  return slugIdCache?.[slug] ?? null
-}
 
 interface LocationContentProps {
   location: LocationData
@@ -42,6 +25,12 @@ interface LocationContentProps {
   selectedGen: number
   genLabel: string
   details: LocationDetails | null
+  /**
+   * National-dex ids per pokemon slug for the encounters shown in this page.
+   * Resolved server-side from pokemon-search.json so the (285KB) index does
+   * not have to enter the client bundle of location routes.
+   */
+  pokemonIds: Record<string, number>
 }
 
 function methodColor(method: string): string {
@@ -82,8 +71,12 @@ export function LocationContent({
   selectedGen,
   genLabel,
   details,
+  pokemonIds,
 }: LocationContentProps) {
   const [selectedArea, setSelectedArea] = useState<string>(locationAreas[0]?.name ?? "")
+  // Collapsible state for encounter-method groups. One state object keyed by
+  // method; must NOT live inside the .map() callback (Rules of Hooks).
+  const [expandedMethods, setExpandedMethods] = useState<Record<string, boolean>>({})
 
   const category = categorizeLocation(location.slug)
   const categoryLabel = LOCATION_CATEGORY_LABELS[category]?.[locale as "es" | "en"] ?? category
@@ -391,7 +384,6 @@ export function LocationContent({
                 const label = METHOD_LABELS[group.method]
                 const methodLabel = label?.[locale as "es" | "en"] ?? group.method.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase())
                 const groupKey = group.method
-                const [expanded, setExpanded] = useState<Record<string, boolean>>({})
 
                 return (
                   <div
@@ -399,7 +391,7 @@ export function LocationContent({
                     className="rounded-lg border bg-card overflow-hidden"
                   >
                     <button
-                      onClick={() => setExpanded((s) => ({ ...s, [groupKey]: !s[groupKey] }))}
+                      onClick={() => setExpandedMethods((s) => ({ ...s, [groupKey]: !s[groupKey] }))}
                       className="w-full flex items-center gap-3 px-3 py-2.5 hover:bg-muted/10 transition-colors"
                     >
                       <span className={cn("shrink-0 font-semibold text-sm", methodColor(group.method))}>
@@ -410,12 +402,12 @@ export function LocationContent({
                       </span>
                       <ChevronDown className={cn(
                         "h-4 w-4 ml-auto text-muted-foreground transition-transform duration-200",
-                        !expanded[groupKey] && "-rotate-90"
+                        !expandedMethods[groupKey] && "-rotate-90"
                       )} />
                     </button>
 
                     <AnimatePresence initial={false}>
-                      {expanded[groupKey] && (
+                      {expandedMethods[groupKey] && (
                         <motion.div
                           initial={{ height: 0, opacity: 0 }}
                           animate={{ height: "auto", opacity: 1 }}
@@ -440,7 +432,7 @@ export function LocationContent({
                           </thead>
                           <tbody>
                             {group.encounters.map((enc, i) => {
-                              const pokemonId = idFromSlug(enc.slug)
+                              const pokemonId = pokemonIds[enc.slug] ?? null
                               const spriteUrl = pokemonId
                                 ? `${SPRITE_BASE}/versions/generation-v/black-white/${pokemonId}.png`
                                 : ""

@@ -198,7 +198,7 @@ async function fetchFandom(pageName: string, wiki: string): Promise<{ image: str
 async function main() {
   console.log("Loading data...")
   const names = JSON.parse(fs.readFileSync(NAMES_PATH, "utf-8")) as Record<string, { es: string; en: string }>
-  let details = JSON.parse(fs.readFileSync(DETAILS_PATH, "utf-8")) as Record<string, Record<string, unknown>>
+  const details = JSON.parse(fs.readFileSync(DETAILS_PATH, "utf-8")) as Record<string, Record<string, unknown>>
 
   const slugs = Object.keys(names).filter((s) => {
     const low = s.toLowerCase()

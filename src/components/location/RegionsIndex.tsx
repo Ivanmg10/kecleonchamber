@@ -4,7 +4,7 @@ import { motion } from "framer-motion"
 import { MapPin } from "lucide-react"
 import Link from "next/link"
 import { fadeUp, staggerContainer, staggerItem } from "@/lib/animations"
-import { getLocationGen } from "@/lib/api/pokeapi"
+import { getLocationGen } from "@/lib/location-helpers"
 import type { RegionData } from "@/lib/api/pokeapi"
 import { GEN_GRADIENT, GEN_LABEL } from "@/lib/generations"
 
