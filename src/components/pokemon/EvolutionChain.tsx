@@ -4,7 +4,7 @@ import Link from "next/link"
 import { useMemo } from "react"
 import { useTranslations } from "next-intl"
 import { ArrowRight } from "lucide-react"
-import { getGenSpriteUrl, getHomeSpriteUrl } from "@/lib/generations"
+import { getGenSpriteUrl, getHomeSpriteUrl, DEFAULT_GEN } from "@/lib/generations"
 import { cn } from "@/lib/utils"
 import { resolveLocationUrl } from "@/lib/location-helpers"
 import type { EvolutionStage, EvolutionDetail } from "@/lib/api/pokeapi"
@@ -138,7 +138,7 @@ function PokemonCard({
   const h = small ? "h-16 sm:h-20" : "h-24 sm:h-28"
   return (
     <Link
-      href={`/${locale}/${selectedGen ?? 9}/pokemon/${pokemon.name}`}
+      href={`/${locale}/${selectedGen ?? DEFAULT_GEN}/pokemon/${pokemon.name}`}
       className="group flex flex-col items-center rounded-xl border-2 border-border bg-card p-2 transition-all hover:border-ring hover:shadow-md"
     >
       <div className="relative flex items-center justify-center">
@@ -176,7 +176,7 @@ function PokemonCard({
 export function EvolutionChain({ stages, locale, selectedGen }: Props) {
   const t = useTranslations("evo")
   const params = useParams()
-  const gen = selectedGen ?? (typeof params?.gen === "string" ? parseInt(params.gen) : 9)
+  const gen = selectedGen ?? (typeof params?.gen === "string" ? parseInt(params.gen) : DEFAULT_GEN)
   const isGen = selectedGen != null && selectedGen >= 1 && selectedGen <= 5
 
   const allSprites = useMemo(() => {

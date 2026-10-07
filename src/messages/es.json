@@ -128,5 +128,13 @@
     "currentGen": "Generación actual",
     "other": "Otros",
     "exploreRegions": "Explora las regiones del mundo Pokémon, sus ciudades, rutas y lugares emblemáticos."
+  },
+  "pageStatus": {
+    "notFoundTitle": "Página no encontrada",
+    "notFoundDesc": "La página que buscas no existe o ha cambiado de sitio.",
+    "errorTitle": "Algo ha ido mal",
+    "errorDesc": "Ha ocurrido un error inesperado al cargar esta página.",
+    "retry": "Reintentar",
+    "backHome": "Volver al inicio"
   }
 }

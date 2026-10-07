@@ -128,5 +128,13 @@
     "currentGen": "Current gen",
     "other": "Other",
     "exploreRegions": "Explore the regions of the Pokémon world, their cities, routes and iconic locations."
+  },
+  "pageStatus": {
+    "notFoundTitle": "Page not found",
+    "notFoundDesc": "The page you are looking for does not exist or has moved.",
+    "errorTitle": "Something went wrong",
+    "errorDesc": "An unexpected error occurred while loading this page.",
+    "retry": "Retry",
+    "backHome": "Back to home"
   }
 }

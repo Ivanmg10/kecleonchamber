@@ -2,6 +2,7 @@ import { notFound } from "next/navigation"
 import { GenProvider } from "@/components/context/GenContext"
 import { Header } from "@/components/layout/Header"
 import { PersistentCollage } from "@/components/layout/PersistentCollage"
+import { GENERATIONS } from "@/lib/generations"
 
 export default async function GenLayout({
   children,
@@ -12,7 +13,7 @@ export default async function GenLayout({
 }) {
   const { locale, gen: genStr } = await params
   const gen = parseInt(genStr)
-  if (isNaN(gen) || gen < 1 || gen > 9) {
+  if (isNaN(gen) || !(GENERATIONS as readonly number[]).includes(gen)) {
     notFound()
   }
 

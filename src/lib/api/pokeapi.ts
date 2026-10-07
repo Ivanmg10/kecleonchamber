@@ -1,5 +1,5 @@
 import Pokedex from "pokedex-promise-v2"
-import { unstable_cache } from "next/cache"
+import { ttlCache } from "./ttl-cache"
 import locationDetailsJson from "@/data/location-details.json"
 import {
   getLocationNames,
@@ -14,16 +14,13 @@ async function fetchPokemonByName(name: string) {
   return await P.getPokemonByName(name)
 }
 
-const cachedPokemonByName = unstable_cache(
-  fetchPokemonByName,
-  ["pkmn-by-name"],
-  { revalidate: 7200 }
-)
+const cachedPokemonByName = ttlCache("pkmn-by-name", fetchPokemonByName)
 
 export async function getPokemonByName(name: string) {
   try {
     return await cachedPokemonByName(name)
-  } catch {
+  } catch (err) {
+    console.error(`[pokeapi] getPokemonByName("${name}") failed`, err)
     return null
   }
 }
@@ -32,16 +29,13 @@ async function fetchPokemonSpeciesByName(name: string) {
   return await P.getPokemonSpeciesByName(name)
 }
 
-const cachedPokemonSpeciesByName = unstable_cache(
-  fetchPokemonSpeciesByName,
-  ["pkmn-species"],
-  { revalidate: 7200 }
-)
+const cachedPokemonSpeciesByName = ttlCache("pkmn-species", fetchPokemonSpeciesByName)
 
 export async function getPokemonSpeciesByName(name: string) {
   try {
     return await cachedPokemonSpeciesByName(name)
-  } catch {
+  } catch (err) {
+    console.error(`[pokeapi] getPokemonSpeciesByName("${name}") failed`, err)
     return null
   }
 }
@@ -50,16 +44,13 @@ async function fetchEvolutionChainById(id: number) {
   return await P.getEvolutionChainById(id)
 }
 
-const cachedEvolutionChainById = unstable_cache(
-  fetchEvolutionChainById,
-  ["pkmn-evo-chain"],
-  { revalidate: 7200 }
-)
+const cachedEvolutionChainById = ttlCache("pkmn-evo-chain", fetchEvolutionChainById)
 
 export async function getEvolutionChainById(id: number) {
   try {
     return await cachedEvolutionChainById(id)
-  } catch {
+  } catch (err) {
+    console.error(`[pokeapi] getEvolutionChainById(${id}) failed`, err)
     return null
   }
 }
@@ -272,7 +263,10 @@ export interface EncounterEntry {
 
 async function fetchEncounters(url: string): Promise<EncounterEntry[]> {
   const res = await fetch(url)
-  if (!res.ok) return []
+  if (!res.ok) {
+    console.error(`[pokeapi] fetchEncounters got HTTP ${res.status} for ${url}`)
+    return []
+  }
   const data = await res.json() as {
     location_area: { name: string }
     version_details: {
@@ -304,16 +298,13 @@ async function fetchEncounters(url: string): Promise<EncounterEntry[]> {
   return entries
 }
 
-const cachedEncounters = unstable_cache(
-  fetchEncounters,
-  ["pkmn-encounters"],
-  { revalidate: 7200 }
-)
+const cachedEncounters = ttlCache("pkmn-encounters", fetchEncounters)
 
 export async function getEncounters(url: string): Promise<EncounterEntry[]> {
   try {
     return await cachedEncounters(url)
-  } catch {
+  } catch (err) {
+    console.error(`[pokeapi] getEncounters("${url}") failed`, err)
     return []
   }
 }
@@ -325,7 +316,10 @@ export interface PokedexEntry {
 
 async function fetchPokedexByName(name: string): Promise<PokedexEntry[]> {
   const res = await fetch(`https://pokeapi.co/api/v2/pokedex/${name}`)
-  if (!res.ok) return []
+  if (!res.ok) {
+    console.error(`[pokeapi] fetchPokedexByName("${name}") got HTTP ${res.status}`)
+    return []
+  }
   const data = await res.json() as {
     pokemon_entries: {
       entry_number: number
@@ -338,16 +332,13 @@ async function fetchPokedexByName(name: string): Promise<PokedexEntry[]> {
   })).sort((a, b) => a.entryNumber - b.entryNumber)
 }
 
-const cachedPokedexByName = unstable_cache(
-  fetchPokedexByName,
-  ["pkmn-pokedex"],
-  { revalidate: 7200 }
-)
+const cachedPokedexByName = ttlCache("pkmn-pokedex", fetchPokedexByName)
 
 export async function getPokedexByName(name: string): Promise<PokedexEntry[]> {
   try {
     return await cachedPokedexByName(name)
-  } catch {
+  } catch (err) {
+    console.error(`[pokeapi] getPokedexByName("${name}") failed`, err)
     return []
   }
 }
@@ -415,16 +406,13 @@ async function fetchRegionByName(name: string): Promise<RegionData | null> {
   }
 }
 
-const cachedRegionByName = unstable_cache(
-  fetchRegionByName,
-  ["region-by-name"],
-  { revalidate: 7200 }
-)
+const cachedRegionByName = ttlCache("region-by-name", fetchRegionByName)
 
 export async function getRegionByName(name: string): Promise<RegionData | null> {
   try {
     return await cachedRegionByName(name)
-  } catch {
+  } catch (err) {
+    console.error(`[pokeapi] getRegionByName("${name}") failed`, err)
     return null
   }
 }
@@ -437,16 +425,13 @@ async function fetchAllRegions(): Promise<RegionData[]> {
   return results.filter((r): r is RegionData => r !== null)
 }
 
-const cachedAllRegions = unstable_cache(
-  fetchAllRegions,
-  ["all-regions"],
-  { revalidate: 7200 }
-)
+const cachedAllRegions = ttlCache("all-regions", fetchAllRegions)
 
 export async function getAllRegions(): Promise<RegionData[]> {
   try {
     return await cachedAllRegions()
-  } catch {
+  } catch (err) {
+    console.error("[pokeapi] getAllRegions failed", err)
     return []
   }
 }
@@ -472,16 +457,13 @@ async function fetchLocationByName(name: string): Promise<LocationData | null> {
   }
 }
 
-const cachedLocationByName = unstable_cache(
-  fetchLocationByName,
-  ["location-by-name"],
-  { revalidate: 7200 }
-)
+const cachedLocationByName = ttlCache("location-by-name", fetchLocationByName)
 
 export async function getLocationByName(name: string): Promise<LocationData | null> {
   try {
     return await cachedLocationByName(name)
-  } catch {
+  } catch (err) {
+    console.error(`[pokeapi] getLocationByName("${name}") failed`, err)
     return null
   }
 }
@@ -491,16 +473,13 @@ async function fetchAllLocations(): Promise<{ name: string; slug: string }[]> {
   return list.results.map((r) => ({ name: r.name, slug: r.name }))
 }
 
-const cachedAllLocations = unstable_cache(
-  fetchAllLocations,
-  ["all-locations"],
-  { revalidate: 7200 }
-)
+const cachedAllLocations = ttlCache("all-locations", fetchAllLocations)
 
 export async function getAllLocations(): Promise<{ name: string; slug: string }[]> {
   try {
     return await cachedAllLocations()
-  } catch {
+  } catch (err) {
+    console.error("[pokeapi] getAllLocations failed", err)
     return []
   }
 }
@@ -539,16 +518,13 @@ async function fetchLocationAreaByName(name: string): Promise<LocationAreaData |
   }
 }
 
-const cachedLocationAreaByName = unstable_cache(
-  fetchLocationAreaByName,
-  ["location-area-by-name"],
-  { revalidate: 7200 }
-)
+const cachedLocationAreaByName = ttlCache("location-area-by-name", fetchLocationAreaByName)
 
 export async function getLocationAreaByName(name: string): Promise<LocationAreaData | null> {
   try {
     return await cachedLocationAreaByName(name)
-  } catch {
+  } catch (err) {
+    console.error(`[pokeapi] getLocationAreaByName("${name}") failed`, err)
     return null
   }
 }

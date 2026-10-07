@@ -1,4 +1,5 @@
 import { redirect } from "next/navigation"
+import { resolveLastGen } from "@/lib/last-gen"
 
 export default async function HomeRedirect({
   params,
@@ -6,5 +7,6 @@ export default async function HomeRedirect({
   params: Promise<{ locale: string }>
 }) {
   const { locale } = await params
-  redirect(`/${locale}/9`)
+  const gen = await resolveLastGen()
+  redirect(`/${locale}/${gen}`)
 }

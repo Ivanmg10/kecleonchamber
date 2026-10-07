@@ -7,7 +7,7 @@ import { motion } from "framer-motion"
 import { Search } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { fadeUp, staggerGrid, staggerGridItem } from "@/lib/animations"
-import { getGenSpriteUrl, getHomeSpriteUrl } from "@/lib/generations"
+import { getGenSpriteUrl, getHomeSpriteUrl, DEFAULT_GEN } from "@/lib/generations"
 import { TYPE_COLORS } from "@/lib/pokemon-types"
 import type { PokemonSearchEntry } from "@/types/search"
 import searchIndex from "@/data/pokemon-search.json"
@@ -46,7 +46,7 @@ interface Props {
 export function BreedingContent({ locale, eggGroup }: Props) {
   const router = useRouter()
   const params = useParams()
-  const gen = typeof params?.gen === "string" ? parseInt(params.gen) : 9
+  const gen = typeof params?.gen === "string" ? parseInt(params.gen) : DEFAULT_GEN
   const [searchQuery, setSearchQuery] = useState("")
 
   const groupName = EGG_GROUP_NAMES[eggGroup]?.[locale as "es" | "en"] ?? eggGroup

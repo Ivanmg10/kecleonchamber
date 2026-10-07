@@ -3,7 +3,7 @@
 import { useState, useMemo } from "react"
 import { useTranslations } from "next-intl"
 import { cn } from "@/lib/utils"
-import { VERSION_GEN, VERSION_GRADIENT, GEN_ALL_GAMES } from "@/lib/generations"
+import { VERSION_GEN, VERSION_GRADIENT, GEN_ALL_GAMES, DEFAULT_GEN } from "@/lib/generations"
 import type { ObtainMethods } from "@/lib/obtain"
 import { formatLocation, ENCOUNTER_METHODS } from "@/lib/obtain"
 import { resolveLocationUrl } from "@/lib/location-helpers"
@@ -60,7 +60,7 @@ export function EncounterSection({ obtainMethods, selectedGen, encounters, local
   const [selectedGame, setSelectedGame] = useState<string | null>(null)
   const params = useParams()
   const currentLocale = typeof params?.locale === "string" ? params.locale : locale
-  const currentGen = typeof params?.gen === "string" ? parseInt(params.gen) : 9
+  const currentGen = typeof params?.gen === "string" ? parseInt(params.gen) : DEFAULT_GEN
 
   const { evolution, breeding, transfer, locations, gameNotes, giftDescriptions, eggGroups, hatchCounter, genderRate, genderName } = obtainMethods
 
@@ -156,7 +156,7 @@ export function EncounterSection({ obtainMethods, selectedGen, encounters, local
               <div className="mt-2 space-y-1 border-t border-pink-400/10 pt-2">
                 <div className="flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground">
                   <Link
-                    href={`/${currentLocale}/${typeof params?.gen === "string" ? params.gen : "9"}/breeding`}
+                    href={`/${currentLocale}/${typeof params?.gen === "string" ? params.gen : String(DEFAULT_GEN)}/breeding`}
                     className="font-medium text-foreground/70 transition-colors hover:text-pink-400"
                   >
                     {locale === "es" ? "Grupo" : "Group"}:
@@ -166,7 +166,7 @@ export function EncounterSection({ obtainMethods, selectedGen, encounters, local
                     return (
                       <Link
                         key={g}
-                        href={`/${currentLocale}/${typeof params?.gen === "string" ? params.gen : "9"}/breeding/${g}`}
+                        href={`/${currentLocale}/${typeof params?.gen === "string" ? params.gen : String(DEFAULT_GEN)}/breeding/${g}`}
                         className="rounded-md border border-border/50 bg-muted/30 px-1.5 py-0.5 transition-colors hover:border-pink-400/40 hover:bg-pink-400/5"
                       >
                         {label}

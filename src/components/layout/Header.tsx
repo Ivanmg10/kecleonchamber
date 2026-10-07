@@ -8,7 +8,7 @@ import { Search, ChevronDown, BookOpen, Egg, MapPin, Compass } from "lucide-reac
 import { cn } from "@/lib/utils"
 import { ThemeToggle } from "@/components/theme/ThemeToggle"
 import { SpotlightSearch } from "@/components/search/SpotlightSearch"
-import { GEN_GRADIENT, GEN_LABEL } from "@/lib/generations"
+import { GEN_GRADIENT, GEN_LABEL, DEFAULT_GEN } from "@/lib/generations"
 import { getDisabledGens } from "@/lib/gen-store"
 import Link from "next/link"
 
@@ -25,7 +25,7 @@ export function Header() {
   const params = useParams()
   const t = useTranslations()
 
-  const currentGen = typeof params?.gen === "string" ? parseInt(params.gen) : 9
+  const currentGen = typeof params?.gen === "string" ? parseInt(params.gen) : DEFAULT_GEN
   const [genOpen, setGenOpen] = useState(false)
   const [navOpen, setNavOpen] = useState(false)
   const [spotlightOpen, setSpotlightOpen] = useState(false)

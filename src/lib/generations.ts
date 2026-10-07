@@ -53,6 +53,11 @@ export const GEN_SPRITE_GAME: Record<number, string> = {
 export const GENERATIONS = [1, 2, 3, 4, 5, 6, 7, 8, 9] as const
 export type Generation = (typeof GENERATIONS)[number]
 
+// The owner plays up to Gen VI: anything that must pick a generation without
+// URL context (root redirects, fallbacks) lands here. When GENERATIONS is
+// trimmed, DEFAULT_GEN must stay inside it.
+export const DEFAULT_GEN = 6
+
 export const GEN_GRADIENT: Record<number, string> = {
   1: "from-red-500 to-blue-600",
   2: "from-amber-400 to-slate-400",

@@ -8,7 +8,7 @@ import { Search } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { searchPokemon } from "@/lib/fuse-search"
 import { TYPE_COLORS } from "@/lib/pokemon-types"
-import { getPokemonGen } from "@/lib/generations"
+import { getPokemonGen, DEFAULT_GEN } from "@/lib/generations"
 import type { PokemonSearchEntry } from "@/types/search"
 
 function searchSpriteUrl(id: number, gen: number): string {
@@ -33,7 +33,7 @@ export function SpotlightSearch({ onClose, initialQuery = "" }: Props) {
   const router = useRouter()
   const params = useParams()
   const t = useTranslations()
-  const currentGen = typeof params?.gen === "string" ? parseInt(params.gen) : 9
+  const currentGen = typeof params?.gen === "string" ? parseInt(params.gen) : DEFAULT_GEN
 
   const [query, setQuery] = useState(initialQuery)
   const [results, setResults] = useState<PokemonSearchEntry[]>(() =>

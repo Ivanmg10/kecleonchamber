@@ -6,7 +6,7 @@ import { ArrowLeft, ChevronRight, ArrowRightLeft } from "lucide-react"
 import Link from "next/link"
 import eggGroups from "@/data/egg-groups.json"
 import { cn } from "@/lib/utils"
-
+import { DEFAULT_GEN } from "@/lib/generations"
 const typedEggGroups = eggGroups as Record<string, string[]>
 
 const EGG_GROUP_NAMES: Record<string, { es: string; en: string }> = {
@@ -30,7 +30,7 @@ const EGG_GROUP_NAMES: Record<string, { es: string; en: string }> = {
 export default function BreedingIndexPage() {
   const params = useParams()
   const locale = typeof params?.locale === "string" ? params.locale : "es"
-  const gen = typeof params?.gen === "string" ? parseInt(params.gen) : 9
+  const gen = typeof params?.gen === "string" ? parseInt(params.gen) : DEFAULT_GEN
 
   const groups = Object.entries(typedEggGroups)
     .filter(([name]) => name !== "no-eggs")

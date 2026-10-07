@@ -6,7 +6,7 @@ import { motion, AnimatePresence } from "framer-motion"
 import { ArrowLeft, Search, ChevronDown, Lock, ArrowDown, X } from "lucide-react"
 import Link from "next/link"
 import { cn } from "@/lib/utils"
-import { getGenSpriteUrl, getHomeSpriteUrl, getPokemonGen } from "@/lib/generations"
+import { getGenSpriteUrl, getHomeSpriteUrl, getPokemonGen, DEFAULT_GEN } from "@/lib/generations"
 import moveLearners from "@/data/move-learners.json"
 import eggGroups from "@/data/egg-groups.json"
 import moveData from "@/data/move-data.json"
@@ -39,7 +39,7 @@ interface BreedParent {
 export default function EggMoveChainPage() {
   const params = useParams()
   const locale = typeof params?.locale === "string" ? params.locale : "es"
-  const gen = typeof params?.gen === "string" ? parseInt(params.gen) : 9
+  const gen = typeof params?.gen === "string" ? parseInt(params.gen) : DEFAULT_GEN
 
   const [stages, setStages] = useState<{ targetSlug: string; moveSlug: string }[]>([{ targetSlug: "", moveSlug: "" }])
 
