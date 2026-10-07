@@ -35,6 +35,37 @@ Wiki Pokémon personal para trackear playthroughs de **Gen I–VI** (incluidos s
 - **deprecation-and-migration:** para `middleware→proxy` y `unstable_cache→use cache` (construir el reemplazo, migrar, eliminar el viejo en el mismo PR).
 - **Regla de alcance:** nada de "ya que estoy aquí" — si una tarea revela otro problema, se anota, no se arregla.
 
+### Checkpoint F2: APROBADO (2026-10-07, cadena F2→F4 autorizada por el propietario)
+
+Desviaciones documentadas durante la ejecución:
+1. **proxy.ts en `src/`** — con `app/` bajo `src/`, Next 16.2.7 solo detecta
+   `src/proxy.ts` (en la raíz del proyecto no se detecta; el `middleware.ts`
+   legacy sí).
+2. **`use cache` descartado → TTL cache propio** (`src/lib/api/ttl-cache.ts`,
+   mismo TTL 2h que `revalidate: 7200` + dedupe concurrente). `cacheComponents`
+   implicaría Suspense en toda la app (riesgo R5) sin beneficio para uso local.
+3. **`generateStaticParams` NO se añade** (T3.4): con datos vía fetch por
+   petición, prerenderizar ~721 fichas × 2 locales alargaría el build y lo haría
+   dependiente de red. El TTL cache ya resuelve el coste en local.
+4. **Cookie "última gen" (P1) se escribe desde el proxy**, no desde render
+   (Next prohíbe `cookies().set` en render).
+
+### Checkpoint F2: EJECUTADO (2026-10-07) — desviaciones documentadas
+
+1. **`proxy.ts` debe vivir en `src/proxy.ts`**, no en la raíz. Con `app/` dentro
+   de `src/`, Next 16.2.7 solo detecta el proxy en el directorio hermano de
+   `app/` (verificado: con `proxy.ts` en raíz el resumen del build no mostraba
+   `ƒ Proxy` y `middleware-manifest.json` salía vacío).
+2. **`'use cache'` → descartado; TTL cache propio** (`src/lib/api/ttl-cache.ts`,
+   mismo TTL 2h + dedupe de peticiones concurrentes). Habilitar
+   `cacheComponents` obligaría a reestructurar toda la app con Suspense (R5) sin
+   beneficio real para una wiki personal servida en local.
+3. **`generateStaticParams` NO se añade** (T3.4): con fetch por petición,
+   prerenderizar ~721 fichas × 2 locales alargaría el build y lo acoplaría a la
+   red. El TTL cache cubre el caso local.
+4. **Cookie "última gen" (P1) se escribe desde el proxy** — Next prohíbe
+   `cookies().set()` durante render.
+
 ### Grafo de dependencias
 
 ```
