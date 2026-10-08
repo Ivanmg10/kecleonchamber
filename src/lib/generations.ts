@@ -5,25 +5,19 @@ export const VERSION_GROUP_GEN: Record<string, number> = {
   "diamond-pearl": 4, platinum: 4, "heartgold-soulsilver": 4,
   "black-white": 5, "black-2-white-2": 5,
   "x-y": 6, "omega-ruby-alpha-sapphire": 6,
-  "sun-moon": 7, "ultra-sun-ultra-moon": 7,
-  "lets-go-pikachu-lets-go-eevee": 7,
-  "sword-shield": 8, "brilliant-diamond-and-shining-pearl": 8,
-  "legends-arceus": 8,
-  "scarlet-violet": 9,
 }
 
 export const VERSION_GEN: Record<string, number> = {
   red: 1, blue: 1, yellow: 1,
   gold: 2, silver: 2, crystal: 2,
-  ruby: 3, sapphire: 3, emerald: 3, firered: 3, leafgreen: 3, colosseum: 3, xd: 3,
+  ruby: 3, sapphire: 3, emerald: 3, firered: 3, leafgreen: 3,
+  // Spin-offs de GameCube (región Orre): sin encuentros salvajes por diseño.
+  // Se mapean a Gen III para etiquetas de juego; NUNCA deben entrar en
+  // GEN_ALL_GAMES (ver plan T5.3, datos curados de spin-offs).
+  colosseum: 3, xd: 3,
   diamond: 4, pearl: 4, platinum: 4, heartgold: 4, soulsilver: 4,
   black: 5, white: 5, "black-2": 5, "white-2": 5,
   x: 6, y: 6, "omega-ruby": 6, "alpha-sapphire": 6,
-  sun: 7, moon: 7, "ultra-sun": 7, "ultra-moon": 7,
-  "lets-go-pikachu": 7, "lets-go-eevee": 7,
-  sword: 8, shield: 8, "brilliant-diamond": 8, "shining-pearl": 8,
-  "legends-arceus": 8, "the-isle-of-armor": 8, "the-crown-tundra": 8,
-  scarlet: 9, violet: 9, "the-teal-mask": 9, "the-indigo-disk": 9,
 }
 
 export const GEN_SPRITE_KEY: Record<number, string> = {
@@ -33,9 +27,6 @@ export const GEN_SPRITE_KEY: Record<number, string> = {
   4: "generation-iv",
   5: "generation-v",
   6: "generation-vi",
-  7: "generation-vii",
-  8: "generation-viii",
-  9: "generation-ix",
 }
 
 export const GEN_SPRITE_GAME: Record<number, string> = {
@@ -45,13 +36,14 @@ export const GEN_SPRITE_GAME: Record<number, string> = {
   4: "platinum",
   5: "black-white",
   6: "x-y",
-  7: "sun-moon",
-  8: "sword-shield",
-  9: "scarlet-violet",
 }
 
-export const GENERATIONS = [1, 2, 3, 4, 5, 6, 7, 8, 9] as const
+// Escala de la wiki del propietario: Gen I–VI.
+export const GENERATIONS = [1, 2, 3, 4, 5, 6] as const
 export type Generation = (typeof GENERATIONS)[number]
+
+export const MIN_GEN = GENERATIONS[0]
+export const MAX_GEN = GENERATIONS[GENERATIONS.length - 1]
 
 // The owner plays up to Gen VI: anything that must pick a generation without
 // URL context (root redirects, fallbacks) lands here. When GENERATIONS is
@@ -65,9 +57,6 @@ export const GEN_GRADIENT: Record<number, string> = {
   4: "from-indigo-400 to-pink-500",
   5: "from-slate-800 to-gray-200",
   6: "from-blue-600 to-red-500",
-  7: "from-orange-400 to-purple-500",
-  8: "from-cyan-500 to-rose-500",
-  9: "from-orange-600 to-violet-500",
 }
 
 export const GEN_BORDER: Record<number, string> = {
@@ -77,9 +66,6 @@ export const GEN_BORDER: Record<number, string> = {
   4: "border-indigo-600",
   5: "border-slate-700",
   6: "border-blue-700",
-  7: "border-orange-500",
-  8: "border-cyan-600",
-  9: "border-violet-600",
 }
 
 export const GEN_TEXT: Record<number, string> = {
@@ -89,9 +75,6 @@ export const GEN_TEXT: Record<number, string> = {
   4: "text-white",
   5: "text-white",
   6: "text-white",
-  7: "text-white",
-  8: "text-white",
-  9: "text-white",
 }
 
 export const GEN_LABEL: Record<number, { es: string; en: string }> = {
@@ -101,9 +84,6 @@ export const GEN_LABEL: Record<number, { es: string; en: string }> = {
   4: { es: "Gen IV", en: "Gen IV" },
   5: { es: "Gen V", en: "Gen V" },
   6: { es: "Gen VI", en: "Gen VI" },
-  7: { es: "Gen VII", en: "Gen VII" },
-  8: { es: "Gen VIII", en: "Gen VIII" },
-  9: { es: "Gen IX", en: "Gen IX" },
 }
 
 export const VERSION_GRADIENT: Record<string, string> = {
@@ -131,19 +111,6 @@ export const VERSION_GRADIENT: Record<string, string> = {
   y: "from-red-500 to-red-600",
   "omega-ruby": "from-red-500 to-red-600",
   "alpha-sapphire": "from-blue-500 to-blue-600",
-  sun: "from-orange-400 to-orange-500",
-  moon: "from-purple-500 to-purple-600",
-  "ultra-sun": "from-orange-500 to-orange-600",
-  "ultra-moon": "from-purple-600 to-purple-700",
-  "lets-go-pikachu": "from-yellow-400 to-yellow-500",
-  "lets-go-eevee": "from-amber-400 to-amber-500",
-  sword: "from-cyan-400 to-cyan-500",
-  shield: "from-rose-500 to-rose-600",
-  "brilliant-diamond": "from-indigo-400 to-indigo-500",
-  "shining-pearl": "from-pink-300 to-pink-400",
-  "legends-arceus": "from-teal-500 to-teal-600",
-  scarlet: "from-orange-600 to-orange-700",
-  violet: "from-violet-500 to-violet-600",
   colosseum: "from-purple-500 to-purple-700",
   xd: "from-slate-600 to-slate-800",
 }
@@ -162,22 +129,20 @@ export function getPokemonGen(id: number): number {
   if (id <= 386) return 3
   if (id <= 493) return 4
   if (id <= 649) return 5
-  if (id <= 721) return 6
-  if (id <= 809) return 7
-  if (id <= 905) return 8
-  return 9
+  // La wiki cubre Gen I-VI; cualquier id superior se limita a VI.
+  return 6
 }
 
+// Juegos CANONINOS por generación para el listado de encuentros/obtainable.
+// Nota: Colosseum y XD (spin-offs de GameCube) se gestionan aparte (plan T5.3)
+// y NO entran aquí porque PokeAPI no tiene datos de encuentros para ellos.
 export const GEN_ALL_GAMES: Record<number, string[]> = {
   1: ["red", "blue", "yellow"],
   2: ["gold", "silver", "crystal"],
-  3: ["ruby", "sapphire", "emerald", "firered", "leafgreen", "colosseum", "xd"],
+  3: ["ruby", "sapphire", "emerald", "firered", "leafgreen"],
   4: ["diamond", "pearl", "platinum", "heartgold", "soulsilver"],
   5: ["black", "white", "black-2", "white-2"],
   6: ["x", "y", "omega-ruby", "alpha-sapphire"],
-  7: ["sun", "moon", "ultra-sun", "ultra-moon", "lets-go-pikachu", "lets-go-eevee"],
-  8: ["sword", "shield", "brilliant-diamond", "shining-pearl", "legends-arceus"],
-  9: ["scarlet", "violet"],
 }
 
 export function getAvailableGens(
@@ -199,6 +164,7 @@ export function getGenSpriteUrl(id: number, gen: number): string | null {
   if (gen === 3) return `${SPRITE_BASE}/versions/generation-iii/emerald/${id}.png`
   if (gen === 4) return `${SPRITE_BASE}/versions/generation-iv/platinum/${id}.png`
   if (gen === 5) return `${SPRITE_BASE}/versions/generation-v/black-white/${id}.png`
+  if (gen === 6) return `${SPRITE_BASE}/versions/generation-vi/x-y/${id}.png`
   return null
 }
 
@@ -230,6 +196,10 @@ export const GEN_GAMES: Record<number, { key: string; label: string; hasShiny: b
     { key: "black-white", label: "N/B", hasShiny: true, gradient: "from-gray-800 to-gray-100" },
     { key: "black-2", label: "N2", hasShiny: true, gradient: "from-blue-600 to-gray-900" },
     { key: "white-2", label: "B2", hasShiny: true, gradient: "from-red-500 to-gray-100" },
+  ],
+  6: [
+    { key: "x-y", label: "X/Y", hasShiny: true, gradient: "from-blue-600 to-red-500" },
+    { key: "omega-ruby-alpha-sapphire", label: "ROSA/AZUL", hasShiny: true, gradient: "from-red-500 to-blue-600" },
   ],
 }
 

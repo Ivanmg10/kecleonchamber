@@ -102,7 +102,7 @@ export function BreedingContent({ locale, eggGroup }: Props) {
 
       <div className="mt-6 grid grid-cols-3 gap-2 sm:grid-cols-4 sm:gap-3 md:grid-cols-6 lg:grid-cols-8">
         {filtered.map((pokemon) => {
-          const spriteUrl = gen <= 5 ? getGenSpriteUrl(pokemon.id, gen) : getHomeSpriteUrl(pokemon.id)
+          const spriteUrl = getGenSpriteUrl(pokemon.id, gen) ?? getHomeSpriteUrl(pokemon.id)
           return (
             <motion.button
               key={pokemon.id}

@@ -4,7 +4,7 @@ import Link from "next/link"
 import { useMemo } from "react"
 import { useTranslations } from "next-intl"
 import { ArrowRight } from "lucide-react"
-import { getGenSpriteUrl, getHomeSpriteUrl, DEFAULT_GEN } from "@/lib/generations"
+import { getGenSpriteUrl, getHomeSpriteUrl, DEFAULT_GEN, MAX_GEN } from "@/lib/generations"
 import { cn } from "@/lib/utils"
 import { resolveLocationUrl } from "@/lib/location-helpers"
 import type { EvolutionStage, EvolutionDetail } from "@/lib/api/pokeapi"
@@ -16,6 +16,10 @@ interface Props {
   selectedGen: number | null
 }
 
+// Nota: las entradas con gen 7-8 (leaf-stone, ice-stone, etc.) se CONSERVAN a
+// propósito: pickDetail usa "minGen" para NO elegir condiciones introducidas
+// en gens posteriores al estar la wiki acotada a I-VI. No es contaminación de
+// datos 7-9, es metadatos de compatibilidad.
 const LOCATION_GEN: Record<string, number> = {
   "eterna-forest": 4, "sinnoh-route-217": 4,
   "pinwheel-forest": 5, "twist-mountain": 5,
@@ -157,7 +161,7 @@ function PokemonCard({
                 src={url}
                 alt=""
                 className={cn("w-auto object-contain", h, "max-w-full", active ? "inline" : "hidden")}
-                style={{ imageRendering: isGenVariant ? "pixelated" : "auto" }}
+                style={{ imageRendering: isGenVariant && genNum <= 5 ? "pixelated" : "auto" }}
                 loading="lazy"
               />
             )
@@ -177,7 +181,8 @@ export function EvolutionChain({ stages, locale, selectedGen }: Props) {
   const t = useTranslations("evo")
   const params = useParams()
   const gen = selectedGen ?? (typeof params?.gen === "string" ? parseInt(params.gen) : DEFAULT_GEN)
-  const isGen = selectedGen != null && selectedGen >= 1 && selectedGen <= 5
+  // Gen 6 también tiene sprites por juego (x-y / ORAS).
+  const isGen = selectedGen != null && selectedGen >= 1 && selectedGen <= MAX_GEN
 
   const allSprites = useMemo(() => {
     const spritesByPokemon = new Map<string, Map<string, string | null>>()
@@ -185,7 +190,7 @@ export function EvolutionChain({ stages, locale, selectedGen }: Props) {
       for (const pokemon of stage) {
         const variants = new Map<string, string | null>()
         variants.set("home", getHomeSpriteUrl(pokemon.id))
-        for (let gen = 1; gen <= 5; gen++) {
+        for (let gen = 1; gen <= MAX_GEN; gen++) {
           variants.set(`gen-${gen}`, getGenSpriteUrl(pokemon.id, gen))
         }
         spritesByPokemon.set(pokemon.name, variants)

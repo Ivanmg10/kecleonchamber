@@ -40,6 +40,31 @@ export async function getPokemonSpeciesByName(name: string) {
   }
 }
 
+// A Pokemon (form) resource is NOT always addressable by its species slug:
+// national-dex #386 is the species "deoxys" but the Pokemon resource is
+// "deoxys-normal". Resolving one from the other is required so no dex entry
+// 404s. Returns {pokemon, species} regardless of which slug is passed.
+export async function getPokemonBundle(slug: string): Promise<{
+  pokemon: NonNullable<Awaited<ReturnType<typeof getPokemonByName>>>
+  species: NonNullable<Awaited<ReturnType<typeof getPokemonSpeciesByName>>>
+} | null> {
+  const species = await getPokemonSpeciesByName(slug)
+  if (species) {
+    const varieties = (species as unknown as {
+      varieties?: { is_default: boolean; pokemon: { name: string } }[]
+    }).varieties
+    const def = varieties?.find((v) => v.is_default) ?? varieties?.[0]
+    const pokemon = await getPokemonByName(def?.pokemon.name ?? slug)
+    if (pokemon) return { pokemon, species }
+  }
+  const byForm = await getPokemonByName(slug)
+  if (byForm) {
+    const sp = await getPokemonSpeciesByName(byForm.species.name)
+    if (sp) return { pokemon: byForm, species: sp }
+  }
+  return null
+}
+
 async function fetchEvolutionChainById(id: number) {
   return await P.getEvolutionChainById(id)
 }
@@ -555,14 +580,30 @@ export const ENCOUNTER_METHOD_LABELS: Record<string, { es: string; en: string }>
 
 const allLocationDetails = locationDetailsJson as unknown as Record<string, LocationDetails>
 
+function decodeHtmlEntities(s: string): string {
+  return s
+    .replace(/&#39;/g, "'")
+    .replace(/&#x27;/gi, "'")
+    .replace(/&apos;/g, "'")
+    .replace(/&quot;/g, '"')
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&nbsp;/g, " ")
+}
+
 export function getLocationDetails(slug: string): LocationDetails | null {
   const details = allLocationDetails[slug]
   if (!details) return null
 
-  // Filter out template/generic connection names
-  const validConnections = (details.connections ?? []).filter(
-    (c) => !["Location", "Region", "Route", "City", "Town"].includes(c.name)
-  )
+  // Filter out template/generic connection names and decode HTML entities
+  const validConnections = (details.connections ?? [])
+    .filter(
+      (c) =>
+        !["Location", "Region", "Route", "City", "Town"].includes(c.name) &&
+        c.slug !== "region"
+    )
+    .map((c) => ({ ...c, name: decodeHtmlEntities(c.name), slug: decodeHtmlEntities(c.slug) }))
 
   return {
     ...details,

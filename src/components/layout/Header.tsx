@@ -8,8 +8,7 @@ import { Search, ChevronDown, BookOpen, Egg, MapPin, Compass } from "lucide-reac
 import { cn } from "@/lib/utils"
 import { ThemeToggle } from "@/components/theme/ThemeToggle"
 import { SpotlightSearch } from "@/components/search/SpotlightSearch"
-import { GEN_GRADIENT, GEN_LABEL, DEFAULT_GEN } from "@/lib/generations"
-import { getDisabledGens } from "@/lib/gen-store"
+import { GEN_GRADIENT, GEN_LABEL, GENERATIONS, DEFAULT_GEN } from "@/lib/generations"
 import Link from "next/link"
 
 const NAV_ITEMS = [
@@ -30,7 +29,6 @@ export function Header() {
   const [navOpen, setNavOpen] = useState(false)
   const [spotlightOpen, setSpotlightOpen] = useState(false)
   const [spotlightQuery, setSpotlightQuery] = useState("")
-  const disabledGens = getDisabledGens()
   const isHome = /^\/[a-z]{2}\/\d+$/.test(pathname)
 
   const navigateToGen = useCallback(
@@ -116,31 +114,27 @@ export function Header() {
             {genOpen && (
               <div className="absolute left-0 top-full z-20 mt-1.5 rounded-xl border bg-popover p-2 shadow-lg gen-dropdown">
                 <div className="flex flex-col gap-1 min-w-32">
-                  {[1, 2, 3, 4, 5, 6, 7, 8, 9].map((gen) => {
+                  {GENERATIONS.map((gen) => {
                     const isSel = currentGen === gen
-                    const isDisabled = disabledGens.includes(gen)
                     return (
                       <span
                         key={gen}
                         className={cn(
                           "inline-flex rounded-lg bg-gradient-to-r p-[1.5px] transition-all",
                           GEN_GRADIENT[gen],
-                          isDisabled ? "opacity-30 pointer-events-none" : isSel ? "shadow-sm" : "opacity-60 hover:opacity-100"
+                          isSel ? "shadow-sm" : "opacity-60 hover:opacity-100"
                         )}
                       >
                         <button
                           onClick={() => {
-                            if (isDisabled) return
                             navigateToGen(gen)
                             setGenOpen(false)
                           }}
-                          disabled={isDisabled}
                           className={cn(
                             "w-full rounded-[7px] px-3.5 py-1.5 text-sm font-bold transition-all",
                             isSel
                               ? `bg-gradient-to-r ${GEN_GRADIENT[gen]} text-white`
-                              : "bg-muted/80 text-muted-foreground hover:bg-accent/60",
-                            isDisabled && "cursor-not-allowed"
+                              : "bg-muted/80 text-muted-foreground hover:bg-accent/60"
                           )}
                         >
                           {GEN_LABEL[gen]?.[locale as "es" | "en"] ?? `${t("header.gen")} ${gen}`}

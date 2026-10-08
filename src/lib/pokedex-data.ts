@@ -15,13 +15,6 @@ export const GAME_POKEDEX: Record<string, { name: string; pokedexNames: string[]
   "white-2": { name: "Unova", pokedexNames: ["updated-unova"] },
   "x-y": { name: "Kalos", pokedexNames: ["kalos-central", "kalos-coastal", "kalos-mountain"] },
   "omega-ruby-alpha-sapphire": { name: "Hoenn", pokedexNames: ["updated-hoenn"] },
-  "sun-moon": { name: "Alola", pokedexNames: ["original-alola"] },
-  "ultra-sun-ultra-moon": { name: "Alola", pokedexNames: ["extended-alola"] },
-  "lets-go-pikachu-lets-go-eevee": { name: "Kanto", pokedexNames: ["updated-kanto"] },
-  "sword-shield": { name: "Galar", pokedexNames: ["galar"] },
-  "brilliant-diamond-and-shining-pearl": { name: "Sinnoh", pokedexNames: ["original-sinnoh"] },
-  "legends-arceus": { name: "Hisui", pokedexNames: ["hisui"] },
-  "scarlet-violet": { name: "Paldea", pokedexNames: ["paldea"] },
 }
 
 export const REGIONAL_DEX_NAMES: Record<number, { es: string; en: string }> = {
@@ -31,9 +24,6 @@ export const REGIONAL_DEX_NAMES: Record<number, { es: string; en: string }> = {
   4: { es: "Sinnoh", en: "Sinnoh" },
   5: { es: "Unova", en: "Unova" },
   6: { es: "Kalos", en: "Kalos" },
-  7: { es: "Alola", en: "Alola" },
-  8: { es: "Galar", en: "Galar" },
-  9: { es: "Paldea", en: "Paldea" },
 }
 
 export const NATIONAL_MAX: Record<number, number> = {
@@ -43,9 +33,6 @@ export const NATIONAL_MAX: Record<number, number> = {
   4: 493,
   5: 649,
   6: 721,
-  7: 809,
-  8: 905,
-  9: 1025,
 }
 
 export type DexType = "regional" | "national" | "obtainable"

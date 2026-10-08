@@ -6,6 +6,7 @@ import { motion, AnimatePresence } from "framer-motion"
 import { ArrowLeft, Search, ChevronDown, Lock, ArrowDown, X } from "lucide-react"
 import Link from "next/link"
 import { cn } from "@/lib/utils"
+import { TYPE_COLORS } from "@/lib/pokemon-types"
 import { getGenSpriteUrl, getHomeSpriteUrl, getPokemonGen, DEFAULT_GEN } from "@/lib/generations"
 import moveLearners from "@/data/move-learners.json"
 import eggGroups from "@/data/egg-groups.json"
@@ -26,7 +27,8 @@ function getBaseForm(slug: string): string { return typedBaseForms[slug] ?? slug
 function spriteUrl(slug: string, gen: number): string | null {
   const p = bySlug.get(slug)
   if (!p) return null
-  if (gen <= 5) return getGenSpriteUrl(p.id, gen)
+  const genSprite = getGenSpriteUrl(p.id, gen)
+  if (genSprite) return genSprite
   return getHomeSpriteUrl(p.id)
 }
 const spriteStyle = (gen: number) => ({ imageRendering: (gen <= 5 ? "pixelated" : "auto") as "pixelated" | "auto" })
@@ -238,7 +240,7 @@ export default function EggMoveChainPage() {
                   onMouseDown={() => selectMove(m.name)}>
                   <span className="font-medium capitalize">{m.name.replace(/-/g, " ")}</span>
                   {typedMoveData[m.name] && (
-                    <span className={cn("rounded px-1.5 py-px text-[10px] font-semibold uppercase", typedMoveData[m.name].type)}>
+                    <span className={cn("rounded px-1.5 py-px text-[10px] font-semibold uppercase", TYPE_COLORS[typedMoveData[m.name].type] ?? "bg-muted text-muted-foreground")}>
                       {typedMoveData[m.name].type}
                     </span>
                   )}

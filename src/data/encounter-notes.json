@@ -35,8 +35,7 @@
     "crystal": "Elegir como inicial en el laboratorio del Profesor Elm en Pueblo Primavera (solo uno, nivel 5)",
     "heartgold": "Elegir como inicial en el laboratorio del Profesor Elm en Pueblo Primavera (solo uno, nivel 5)",
     "soulsilver": "Elegir como inicial en el laboratorio del Profesor Elm en Pueblo Primavera (solo uno, nivel 5)",
-    "emerald": "Completar la Pokédex de Hoenn y hablar con el Profesor Birch en Villa Raíz (solo uno)",
-    "legends-arceus": "Elegir como inicial al inicio del juego en Villa Jubileo (solo uno, nivel 5)"
+    "emerald": "Completar la Pokédex de Hoenn y hablar con el Profesor Birch en Villa Raíz (solo uno)"
   },
   "totodile": {
     "gold": "Elegir como inicial en el laboratorio del Profesor Elm en Pueblo Primavera (solo uno, nivel 5)",
@@ -70,23 +69,17 @@
   "turtwig": {
     "diamond": "Elegir como inicial en el laboratorio del Profesor Serbal en Pueblo Arena (solo uno, nivel 5)",
     "pearl": "Elegir como inicial en el laboratorio del Profesor Serbal en Pueblo Arena (solo uno, nivel 5)",
-    "platinum": "Elegir como inicial en el laboratorio del Profesor Serbal en Pueblo Arena (solo uno, nivel 5)",
-    "brilliant-diamond": "Elegir como inicial en el laboratorio del Profesor Serbal en Pueblo Arena (solo uno, nivel 5)",
-    "shining-pearl": "Elegir como inicial en el laboratorio del Profesor Serbal en Pueblo Arena (solo uno, nivel 5)"
+    "platinum": "Elegir como inicial en el laboratorio del Profesor Serbal en Pueblo Arena (solo uno, nivel 5)"
   },
   "chimchar": {
     "diamond": "Elegir como inicial en el laboratorio del Profesor Serbal en Pueblo Arena (solo uno, nivel 5)",
     "pearl": "Elegir como inicial en el laboratorio del Profesor Serbal en Pueblo Arena (solo uno, nivel 5)",
-    "platinum": "Elegir como inicial en el laboratorio del Profesor Serbal en Pueblo Arena (solo uno, nivel 5)",
-    "brilliant-diamond": "Elegir como inicial en el laboratorio del Profesor Serbal en Pueblo Arena (solo uno, nivel 5)",
-    "shining-pearl": "Elegir como inicial en el laboratorio del Profesor Serbal en Pueblo Arena (solo uno, nivel 5)"
+    "platinum": "Elegir como inicial en el laboratorio del Profesor Serbal en Pueblo Arena (solo uno, nivel 5)"
   },
   "piplup": {
     "diamond": "Elegir como inicial en el laboratorio del Profesor Serbal en Pueblo Arena (solo uno, nivel 5)",
     "pearl": "Elegir como inicial en el laboratorio del Profesor Serbal en Pueblo Arena (solo uno, nivel 5)",
-    "platinum": "Elegir como inicial en el laboratorio del Profesor Serbal en Pueblo Arena (solo uno, nivel 5)",
-    "brilliant-diamond": "Elegir como inicial en el laboratorio del Profesor Serbal en Pueblo Arena (solo uno, nivel 5)",
-    "shining-pearl": "Elegir como inicial en el laboratorio del Profesor Serbal en Pueblo Arena (solo uno, nivel 5)"
+    "platinum": "Elegir como inicial en el laboratorio del Profesor Serbal en Pueblo Arena (solo uno, nivel 5)"
   },
   "snivy": {
     "black": "Elegir como inicial en el laboratorio de la Profesora Encina en Pueblo Terracota (solo uno, nivel 5)",
@@ -98,21 +91,14 @@
   },
   "oshawott": {
     "black": "Elegir como inicial en el laboratorio de la Profesora Encina en Pueblo Terracota (solo uno, nivel 5)",
-    "white": "Elegir como inicial en el laboratorio de la Profesora Encina en Pueblo Terracota (solo uno, nivel 5)",
-    "legends-arceus": "Elegir como inicial al inicio del juego en Villa Jubileo (solo uno, nivel 5)"
+    "white": "Elegir como inicial en el laboratorio de la Profesora Encina en Pueblo Terracota (solo uno, nivel 5)"
   },
   "rotom": {
     "diamond": "Interactuar con la TV en el segundo piso del Edificio del Equipo Galaxia en Ciudad Vetusta (noche, nivel 15). Solo disponible tras conseguir la Pokédex Nacional",
     "pearl": "Interactuar con la TV en el segundo piso del Edificio del Equipo Galaxia en Ciudad Vetusta (noche, nivel 15). Solo disponible tras conseguir la Pokédex Nacional",
     "platinum": "Interactuar con la TV en el segundo piso del Edificio del Equipo Galaxia en Ciudad Vetusta (noche, nivel 20). Usar Llave Secreta (evento) para acceder a la sala de electrodomésticos y cambiar su forma",
-    "brilliant-diamond": "Interactuar con la TV en el segundo piso del Edificio del Equipo Galaxia en Ciudad Vetusta (noche, nivel 15)",
-    "shining-pearl": "Interactuar con la TV en el segundo piso del Edificio del Equipo Galaxia en Ciudad Vetusta (noche, nivel 15)",
     "x": "Aparece en los Cubos de Basura del Hotel Rincón Perdido los martes (nivel 38)",
-    "y": "Aparece en los Cubos de Basura del Hotel Rincón Perdido los martes (nivel 38)",
-    "sword": "Aparece en el Lago del Enfado durante tormentas eléctricas o nieve, dentro de los electrodomésticos esparcidos por la zona (nivel 60)",
-    "shield": "Aparece en el Lago del Enfado durante tormentas eléctricas o nieve, dentro de los electrodomésticos esparcidos por la zona (nivel 60)",
-    "scarlet": "Aparece cerca de farolas y postes de luz en Pueblo Cábana y sus alrededores (nivel 25-30)",
-    "violet": "Aparece cerca de farolas y postes de luz en Pueblo Cábana y sus alrededores (nivel 25-30)"
+    "y": "Aparece en los Cubos de Basura del Hotel Rincón Perdido los martes (nivel 38)"
   },
   "eevee": {
     "red": "Recibir de un chico en la azotea de los grandes almacenes de Ciudad Azulona (nivel 25)",
@@ -128,15 +114,11 @@
     "diamond": "Recibir de Belina en Ciudad Corazón tras conseguir la Pokédex Nacional (nivel 20)",
     "pearl": "Recibir de Belina en Ciudad Corazón tras conseguir la Pokédex Nacional (nivel 20)",
     "platinum": "Recibir de Belina en Ciudad Corazón (nivel 20)",
-    "brilliant-diamond": "Recibir de Belina en Ciudad Corazón tras conseguir la Pokédex Nacional (nivel 20)",
-    "shining-pearl": "Recibir de Belina en Ciudad Corazón tras conseguir la Pokédex Nacional (nivel 20)",
     "black": "Intercambio en Ciudad Fayenza (por cualquier Pokémon, nivel 20)",
     "white": "Intercambio en Ciudad Fayenza (por cualquier Pokémon, nivel 20)",
     "black-2": "Aparecer en los Jardines de Ciudad Porcelana tras obtener la Pokédex Nacional",
     "white-2": "Aparecer en los Jardines de Ciudad Porcelana tras obtener la Pokédex Nacional",
     "x": "Capturar en Ruta 10 (hierba, nivel 19-20)",
-    "y": "Capturar en Ruta 10 (hierba, nivel 19-20)",
-    "sword": "Aparece en la Ruta 4 durante cualquier clima (nivel 14-16)",
-    "shield": "Aparece en la Ruta 4 durante cualquier clima (nivel 14-16)"
+    "y": "Capturar en Ruta 10 (hierba, nivel 19-20)"
   }
 }

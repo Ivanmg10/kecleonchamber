@@ -94,7 +94,7 @@ export function LocationContent({
       if (imgs[String(g)]) return imgs[String(g)]
     }
     // Fallback: search forwards (gen+1, gen+2...)
-    for (let g = selectedGen + 1; g <= 9; g++) {
+    for (let g = selectedGen + 1; g <= 6; g++) {
       if (imgs[String(g)]) return imgs[String(g)]
     }
     return details.image

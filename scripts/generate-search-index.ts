@@ -15,8 +15,9 @@ interface SearchEntry {
 }
 
 async function fetchPokemonList(): Promise<SearchEntry[]> {
+  // Wiki scope: Gen I-VI only (national dex 1-721).
   console.log("Fetching Pokemon species list from PokeAPI...")
-  const response = await P.getPokemonsList({ limit: 1302, offset: 0 })
+  const response = await P.getPokemonsList({ limit: 721, offset: 0 })
 
   const entries: SearchEntry[] = []
 
@@ -30,10 +31,12 @@ async function fetchPokemonList(): Promise<SearchEntry[]> {
       const slug = p.name
 
       try {
-        const [pokemon, species] = await Promise.all([
-          P.getPokemonByName(slug),
-          P.getPokemonSpeciesByName(slug),
-        ])
+        const pokemon = await P.getPokemonByName(slug)
+        // 19 de los primeros 721 ids son formas por defecto cuyo species vive
+        // bajo otro slug ("deoxys-normal" -> species "deoxys"). Usar SIEMPRE
+        // el species real para la ficha; si no, la ruta /pokemon/<slug> 404.
+        const speciesSlug = pokemon.species?.name ?? slug
+        const species = await P.getPokemonSpeciesByName(speciesSlug)
 
         const nameEs =
           species.names.find((n) => n.language.name === "es")?.name ??
@@ -57,9 +60,10 @@ async function fetchPokemonList(): Promise<SearchEntry[]> {
           nationalNumber: `#${String(id).padStart(3, "0")}`,
           types,
           spriteUrl,
-          slug,
+          slug: speciesSlug,
         } satisfies SearchEntry
       } catch (err) {
+        console.error(`  ! failed to fetch "${slug}":`, (err as Error).message)
         return null
       }
     })

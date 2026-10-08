@@ -1,5 +1,4 @@
 import { notFound } from "next/navigation"
-import { GenProvider } from "@/components/context/GenContext"
 import { Header } from "@/components/layout/Header"
 import { PersistentCollage } from "@/components/layout/PersistentCollage"
 import { GENERATIONS } from "@/lib/generations"
@@ -18,10 +17,10 @@ export default async function GenLayout({
   }
 
   return (
-    <GenProvider gen={gen}>
+    <>
       <PersistentCollage gen={gen} locale={locale} />
       <Header />
       {children}
-    </GenProvider>
+    </>
   )
 }

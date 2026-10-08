@@ -7,7 +7,8 @@ const CACHE = path.join(__dirname, ".egg-group-cache.json")
 async function main() {
   console.log("Fetching all Pokemon species...")
 
-  const res = await fetch("https://pokeapi.co/api/v2/pokemon-species?limit=2000")
+  // Wiki scope: Gen I-VI (species 1-721; formes live beyond the 721 first ids)
+  const res = await fetch("https://pokeapi.co/api/v2/pokemon-species?limit=721")
   const data = await res.json() as { results: { name: string; url: string }[] }
 
   console.log(`Processing ${data.results.length} species...`)

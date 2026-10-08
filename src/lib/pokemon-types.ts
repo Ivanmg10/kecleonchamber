@@ -17,7 +17,6 @@ export const TYPE_COLORS: Record<string, string> = {
   dark: "bg-stone-700 text-white",
   steel: "bg-zinc-400 text-zinc-900",
   fairy: "bg-pink-300 text-zinc-900",
-  stellar: "bg-gradient-to-r from-cyan-400 to-pink-400 text-white",
 }
 
 export const TYPE_NAMES_ES: Record<string, string> = {
@@ -39,6 +38,6 @@ export const TYPE_NAMES_ES: Record<string, string> = {
   steel: "Acero",
   dark: "Siniestro",
   fairy: "Hada",
-  stellar: "Astral",
+  // "shadow" (Sombra) se usa en los spin-offs Colosseum/XD (región Orre).
   shadow: "Sombra",
 }

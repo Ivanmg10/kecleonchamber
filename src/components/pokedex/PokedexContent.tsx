@@ -9,6 +9,7 @@ import {
   getGenSpriteUrl,
   getGenGameSpriteUrl,
   GEN_GAMES,
+  MAX_GEN,
 } from "@/lib/generations"
 import { REGIONAL_DEX_NAMES, GAME_POKEDEX, NATIONAL_MAX, type DexType } from "@/lib/pokedex-data"
 import { GEN_SPRITE_GAME } from "@/lib/generations"
@@ -149,7 +150,7 @@ export function PokedexContent({ locale, gen, regionalEntries, gameObtainable }:
     }
   }, [])
 
-  const genGames = useMemo(() => (gen >= 1 && gen <= 5 ? (GEN_GAMES[gen] ?? []) : []), [gen])
+  const genGames = useMemo(() => (gen >= 1 && gen <= MAX_GEN ? (GEN_GAMES[gen] ?? []) : []), [gen])
 
   const defaultGameKey = useMemo(
     () => genGames[0]?.key ?? GEN_SPRITE_GAME[gen] ?? "",
@@ -214,7 +215,7 @@ export function PokedexContent({ locale, gen, regionalEntries, gameObtainable }:
   }, [pokemonList, searchQuery])
 
   const getSpriteUrl = (id: number): string | null => {
-    if (gen >= 1 && gen <= 5) {
+    if (gen >= 1 && gen <= MAX_GEN) {
       const game = selectedGame
       if (game) {
         return getGenGameSpriteUrl(id, gen, game, false, false)

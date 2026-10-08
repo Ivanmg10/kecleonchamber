@@ -14,7 +14,8 @@ interface MoveByMethod {
 
 async function main() {
   console.log("Fetching Pokemon list...")
-  const listRes = await fetch("https://pokeapi.co/api/v2/pokemon?limit=1300")
+  // Wiki scope: Gen I-VI (base species live in the first 721 pokemon ids)
+  const listRes = await fetch("https://pokeapi.co/api/v2/pokemon?limit=721")
   const listData = await listRes.json() as { results: { name: string; url: string }[] }
 
   // Clear cache to get fresh data with levels

@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation"
 import { motion, AnimatePresence } from "framer-motion"
 
 function genMax(gen: number): number {
-  const r: Record<number, number> = { 1: 151, 2: 251, 3: 386, 4: 493, 5: 649, 6: 721, 7: 809, 8: 905, 9: 1025 }
+  const r: Record<number, number> = { 1: 151, 2: 251, 3: 386, 4: 493, 5: 649, 6: 721 }
   return r[gen] ?? 151
 }
 
@@ -123,7 +123,7 @@ export function PersistentCollage({ gen, locale }: Props) {
   useEffect(() => {
     const timer = setTimeout(() => {
       const urls: string[] = []
-      for (let g = 1; g <= 9; g++) {
+      for (let g = 1; g <= 6; g++) {
         if (g === gen) continue
         const max = genMax(g)
         for (let id = 1; id <= max; id++) {

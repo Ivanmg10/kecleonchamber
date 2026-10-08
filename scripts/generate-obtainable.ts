@@ -1,7 +1,7 @@
 #!/usr/bin/env tsx
 /**
  * Generates src/data/game-obtainable.json
- * Maps each Gen 1-5 game key to slugs obtainable without external trading or events.
+ * Maps each Gen 1-6 game key to slugs obtainable without external trading or events.
  *
  * Includes: wild encounters, gift Pokémon, starters, fossils, in-game NPC trades,
  *           breeding base forms, and non-trade evolutions of any of the above.
@@ -27,7 +27,7 @@ interface ChainLink {
 // ── Constants ──────────────────────────────────────────────────────────────
 
 const NATIONAL_MAX: Record<number, number> = {
-  1: 151, 2: 251, 3: 386, 4: 493, 5: 649,
+  1: 151, 2: 251, 3: 386, 4: 493, 5: 649, 6: 721,
 }
 
 const GAME_VERSIONS: Record<string, string[]> = {
@@ -45,6 +45,8 @@ const GAME_VERSIONS: Record<string, string[]> = {
   "black-white":          ["black", "white"],
   "black-2":              ["black-2"],
   "white-2":              ["white-2"],
+  "x-y":                  ["x", "y"],
+  "omega-ruby-alpha-sapphire": ["omega-ruby", "alpha-sapphire"],
 }
 
 const GAME_GEN: Record<string, number> = {
@@ -53,6 +55,7 @@ const GAME_GEN: Record<string, number> = {
   "ruby-sapphire": 3, "emerald": 3, "firered-leafgreen": 3,
   "diamond-pearl": 4, "platinum": 4, "heartgold-soulsilver": 4,
   "black-white": 5, "black-2": 5, "white-2": 5,
+  "x-y": 6, "omega-ruby-alpha-sapphire": 6,
 }
 
 // Starters, gift Pokémon, fossils, and key NPC trades not in wild encounter data
@@ -97,6 +100,10 @@ const SUPPLEMENT: Record<string, string[]> = {
   "black-white": ["snivy", "tepig", "oshawott", "tirtouga", "archen", "larvesta"],
   "black-2":     ["snivy", "tepig", "oshawott", "tirtouga", "archen", "larvesta"],
   "white-2":     ["snivy", "tepig", "oshawott", "tirtouga", "archen", "larvesta"],
+  // X/Y: iniciales (regalo del prof. Sycamore) + Eevee (regalo de Lysle en Ciudad Luminalia)
+  "x-y": ["chespin", "fennekin", "froakie", "eevee"],
+  // ORAS: iniciales (elección al inicio con el prof. Sycamore)
+  "omega-ruby-alpha-sapphire": ["treecko", "torchic", "mudkip"],
 }
 
 // Pokémon only obtainable via expired events, separate games (Pokémon Ranger),
@@ -259,18 +266,18 @@ async function main() {
     readFileSync(join(process.cwd(), "src/data/pokemon-search.json"), "utf-8"),
   ) as SearchEntry[]
 
-  // Keep only base-form entries (id 1–649), one per national dex number
+  // Keep only base-form entries (id 1–721), one per national dex number
   const seenIds = new Set<number>()
   const baseSlugs: SearchEntry[] = []
   for (const entry of searchIndex) {
-    if (entry.id <= NATIONAL_MAX[5] && !seenIds.has(entry.id)) {
+    if (entry.id <= NATIONAL_MAX[6] && !seenIds.has(entry.id)) {
       seenIds.add(entry.id)
       baseSlugs.push(entry)
     }
   }
   baseSlugs.sort((a, b) => a.id - b.id)
 
-  // Fetch encounter versions for every Pokémon in Gen 1-5
+  // Fetch encounter versions for every Pokémon in Gen 1-6
   console.log(`Fetching encounter data for ${baseSlugs.length} Pokémon...`)
   const allEncounters = new Map<string, string[]>()
   for (let i = 0; i < baseSlugs.length; i += 20) {

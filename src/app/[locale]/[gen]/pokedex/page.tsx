@@ -14,7 +14,7 @@ export interface RegionalEntry {
 }
 
 async function fetchRegionalDexes(gen: number): Promise<Record<string, RegionalEntry[]>> {
-  const games = gen >= 1 && gen <= 5
+  const games = gen >= 1 && gen <= 6
     ? (GEN_GAMES[gen] ?? []).map((g) => g.key)
     : [GEN_SPRITE_GAME[gen]].filter(Boolean)
 
@@ -30,7 +30,7 @@ async function fetchRegionalDexes(gen: number): Promise<Record<string, RegionalE
 
     dexFetches.push(
       Promise.all(
-        pokedexNames.map((name) => getPokedexByName(name))
+        filtered.map((name) => getPokedexByName(name))
       ).then((results) => {
         const seen = new Set<string>()
         const entries: RegionalEntry[] = []
@@ -64,14 +64,14 @@ export default async function PokedexPage({
 }) {
   const { locale, gen: genStr } = await params
   const gen = parseInt(genStr)
-  if (isNaN(gen) || gen < 1 || gen > 9) {
+  if (isNaN(gen) || gen < 1 || gen > 6) {
     notFound()
   }
 
   const regionalEntries = await fetchRegionalDexes(gen)
 
-  // Slice only the game keys relevant to this gen (Gen 1-5 only)
-  const genGameKeys = gen >= 1 && gen <= 5
+  // Slice only the game keys relevant to this gen (Gen 1-6)
+  const genGameKeys = gen >= 1 && gen <= 6
     ? (GEN_GAMES[gen] ?? []).map(g => g.key)
     : []
   const gameObtainable: Record<string, string[]> = {}

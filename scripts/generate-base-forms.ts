@@ -5,7 +5,8 @@ const OUTPUT = path.join(__dirname, "..", "src", "data", "species-base-form.json
 
 async function main() {
   console.log("Fetching species data...")
-  const res = await fetch("https://pokeapi.co/api/v2/pokemon-species?limit=2000")
+  // Wiki scope: Gen I-VI (species 1-721)
+  const res = await fetch("https://pokeapi.co/api/v2/pokemon-species?limit=721")
   const data = await res.json() as { results: { name: string; url: string }[] }
 
   const evolvesFrom = new Map<string, string | null>()

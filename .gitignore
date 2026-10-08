@@ -45,3 +45,7 @@ scripts/.move-learners-cache.json
 
 # playwright-cli artifacts
 .playwright-cli/
+# caches de generacion de datos (regenerables)
+.obtainable-cache.json
+.scratch-*.cjs
+scripts/.item-cache.json

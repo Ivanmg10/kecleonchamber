@@ -426,6 +426,7 @@ function autoGenerateSpanishName(slug: string): string {
 interface LocationNameEntry {
   es: string
   en: string
+  region: string | null
 }
 
 async function main() {
@@ -456,22 +457,24 @@ async function main() {
       
       // Get English name from API or auto-generate
       let enName: string
+      let regionName: string | null = null
       if (detail) {
         const enEntry = detail.names.find((n) => n.language.name === "en")
         enName = enEntry?.name ?? beautifyName(cleanSlug)
+        regionName = detail.region?.name ?? null
       } else {
         enName = beautifyName(cleanSlug)
       }
 
       // Check manual Spanish translation
       if (MANUAL_ES[slug]) {
-        names[slug] = { es: MANUAL_ES[slug], en: enName }
+        names[slug] = { es: MANUAL_ES[slug], en: enName, region: regionName }
         manualCount++
       } else if (MANUAL_ES[cleanSlug]) {
-        names[slug] = { es: MANUAL_ES[cleanSlug], en: enName }
+        names[slug] = { es: MANUAL_ES[cleanSlug], en: enName, region: regionName }
         manualCount++
       } else {
-        names[slug] = { es: autoGenerateSpanishName(slug), en: enName }
+        names[slug] = { es: autoGenerateSpanishName(slug), en: enName, region: regionName }
         autoCount++
       }
     }

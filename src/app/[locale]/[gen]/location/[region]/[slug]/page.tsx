@@ -4,12 +4,11 @@ import { getTranslations } from "next-intl/server"
 import {
   getLocationByName,
   getLocationAreaByName,
+  getLocationDetails,
 } from "@/lib/api/pokeapi"
 import type { LocationAreaData } from "@/lib/api/pokeapi"
-import type { LocationDetails } from "@/lib/location-helpers"
 import { GEN_LABEL } from "@/lib/generations"
 import { LocationContent } from "@/components/location/LocationContent"
-import locationDetailsJson from "@/data/location-details.json"
 import pokemonSearchJson from "@/data/pokemon-search.json"
 
 interface PageParams {
@@ -50,7 +49,7 @@ export default async function LocationDetailPage({
 
   const genLabel = GEN_LABEL[selectedGen] ? GEN_LABEL[selectedGen][locale as "es" | "en"] : `Gen ${selectedGen}`
 
-  const locationDetails = (locationDetailsJson as unknown as Record<string, LocationDetails>)[slug] ?? null
+  const locationDetails = getLocationDetails(slug)
 
   // Resolve national-dex ids for the pokemon shown in encounters server-side,
   // so LocationContent does not need pokemon-search.json (285KB) in its bundle.

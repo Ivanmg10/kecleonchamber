@@ -1,6 +1,6 @@
 "use client"
 
-import { useState, useMemo, useEffect } from "react"
+import { useState, useMemo } from "react"
 import { useTranslations } from "next-intl"
 import { motion, AnimatePresence } from "framer-motion"
 import { cn } from "@/lib/utils"
@@ -10,6 +10,7 @@ import {
   getGenGameSpriteUrl,
   getGenGameBackSpriteUrl,
   getPokemonGen,
+  MAX_GEN,
 } from "@/lib/generations"
 import { StatTable } from "@/components/pokemon/StatBar"
 import { TypeBadge } from "@/components/pokemon/TypeBadge"
@@ -18,9 +19,8 @@ import { MovesSection } from "@/components/pokemon/MovesSection"
 import { EncounterSection } from "@/components/pokemon/EncounterSection"
 import type { RawMove, EvolutionStage } from "@/lib/api/pokeapi"
 import type { ObtainMethods } from "@/lib/obtain"
-import { setDisabledGens } from "@/lib/gen-store"
 import { fadeUp, scaleIn, staggerContainer, staggerItem } from "@/lib/animations"
-import { ArrowLeft, Ruler, Weight, Zap, ChevronDown, Egg, TrendingUp, Globe, VenusAndMars } from "lucide-react"
+import { ArrowLeft, Ruler, Weight, Zap, ChevronDown, Egg, TrendingUp, Globe, VenusAndMars, Target } from "lucide-react"
 import Link from "next/link"
 
 interface FlavorTextEntry {
@@ -88,13 +88,13 @@ interface Props {
   heightM: string
   weightKg: string
   baseExp: number | null
+  captureRate: number | null
   abilities: { name: string; isHidden: boolean }[]
   evolutionStages: EvolutionStage[][]
   rawMoves: RawMove[]
   encounters: { game: string; location: string; method: string; minLevel: number; maxLevel: number; chance: number }[]
   obtainMethods: ObtainMethods
   selectedGen: number
-  availableGens: number[]
   translations: Record<string, string>
   methodLabels: Record<string, { es: string; en: string }>
   growthRate: string | null
@@ -125,13 +125,13 @@ export function PokemonContent({
   heightM,
   weightKg,
   baseExp,
+  captureRate,
   abilities,
   evolutionStages,
   rawMoves,
   encounters,
   obtainMethods,
   selectedGen,
-  availableGens,
   translations,
   methodLabels,
   growthRate,
@@ -159,20 +159,10 @@ export function PokemonContent({
   const toggleFemale = () => setGameState({ gen: selectedGen, game: selectedGame, shiny: isShiny, female: !isFemale, back: isBack })
   const toggleBack = () => setGameState({ gen: selectedGen, game: selectedGame, shiny: isShiny, female: isFemale, back: !isBack })
 
-  useEffect(() => {
-    const all = [1, 2, 3, 4, 5, 6, 7, 8, 9]
-    const disabled = all.filter((g) => !availableGens.includes(g))
-    setDisabledGens(disabled)
-    return () => setDisabledGens([])
-  }, [availableGens])
-
   const [movesOpen, setMovesOpen] = useState(false)
   const [encountersOpen, setEncountersOpen] = useState(false)
 
-  const genGames = useMemo(
-    () => (selectedGen >= 1 && selectedGen <= 5 ? (GEN_GAMES[selectedGen] ?? []) : []),
-    [selectedGen]
-  )
+  const genGames = useMemo(() => GEN_GAMES[selectedGen] ?? [], [selectedGen])
 
   const filteredEvolutionStages = useMemo(() => {
     if (selectedGen === 0) return evolutionStages
@@ -188,7 +178,7 @@ export function PokemonContent({
     const add = (key: string, url: string | null) => {
       if (url) urls.set(key, url)
     }
-    if (selectedGen >= 1 && selectedGen <= 5) {
+    if (genGames.length > 0) {
       const gen = selectedGen
       for (const game of genGames) {
         add(`normal-${game.key}`, getGenGameSpriteUrl(pokemonId, gen, game.key, false, false))
@@ -218,7 +208,7 @@ export function PokemonContent({
   }, [selectedGen, pokemonId, spriteUrl, shinySpriteUrl, femaleSpriteUrl, femaleShinySpriteUrl, backSpriteUrl, backShinySpriteUrl, backFemaleSpriteUrl, backFemaleShinySpriteUrl, genGames])
 
   const resolvedSpriteUrl = useMemo(() => {
-    if (selectedGen >= 1 && selectedGen <= 5) {
+    if (selectedGen >= 1 && selectedGen <= MAX_GEN) {
       const game = selectedGame ?? genGames[0]?.key
       const prefix = isBack ? "back-" : ""
       if (isShiny && isFemale) return spriteUrls.get(`${prefix}female-shiny-${game}`) ?? spriteUrls.get(`female-shiny-${game}`) ?? spriteUrls.get(`${prefix}normal-${game}`) ?? ""
@@ -267,7 +257,7 @@ export function PokemonContent({
               <div className="relative flex items-center justify-center">
                 {Array.from(spriteUrls.entries()).map(([key, url]) => {
                   if (!url) return null
-                  const isGen = selectedGen >= 1 && selectedGen <= 5
+                  const isGen = selectedGen >= 1 && selectedGen <= MAX_GEN
                   const game = selectedGame ?? genGames[0]?.key ?? ""
                   const prefix = isBack ? "back-" : ""
                   const variant = isFemale ? (isShiny ? "female-shiny" : "female") : (isShiny ? "shiny" : "normal")
@@ -292,7 +282,7 @@ export function PokemonContent({
                           : "h-20 max-w-full sm:h-24",
                         isActive ? "inline" : "hidden"
                       )}
-                      style={{ imageRendering: isGen ? "pixelated" : "auto" }}
+                      style={{ imageRendering: isGen && selectedGen <= 5 ? "pixelated" : "auto" }}
                     />
                   )
                 })}
@@ -538,6 +528,17 @@ export function PokemonContent({
                   <div className="text-xs text-muted-foreground">{translations.generation}</div>
                   <div className="text-sm font-semibold">
                     {GEN_NAME_LABELS[generationName]?.[locale as "es" | "en"] ?? generationName}
+                  </div>
+                </div>
+              </div>
+            )}
+            {captureRate != null && (
+              <div className="flex items-center gap-2 rounded-lg border bg-card p-3">
+                <Target className="size-4 text-muted-foreground" />
+                <div>
+                  <div className="text-xs text-muted-foreground">{translations.catchRate}</div>
+                  <div className="text-sm font-semibold" title={locale === "es" ? "Ratio de captura (0-255)" : "Capture rate (0-255)"}>
+                    {captureRate}/255
                   </div>
                 </div>
               </div>
