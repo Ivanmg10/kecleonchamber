@@ -58,6 +58,7 @@ interface ObtainTranslations {
   transferFromGen: string
   transferFromHome: string
   tradeFrom: string
+  noEncounterData: string
   breedingIncense: string
   breedingWith: string
   itsEvolution: string
@@ -121,12 +122,7 @@ function getTransferMethod(
   if (selectedGen === 6) {
     return t.transferFromGen.replace("{source}", "Gen V (Pokémon Bank)")
   }
-  if (selectedGen === 7) {
-    return t.transferFromGen.replace("{source}", "Gen VI (Pokémon Bank)")
-  }
-  if (selectedGen >= 8) {
-    return t.transferFromHome
-  }
+  // La wiki no supera Gen VI: nada de HOME/Bank VII+.
   return null
 }
 
@@ -225,29 +221,15 @@ export function computeObtainMethods(
 
   const gameNotes: { game: string; note: string }[] = []
 
+  // T4.1/A1: los juegos de esta generación sin datos de encuentros en PokeAPI
+  // se marcan con un estado honesto en lugar de inventar notas de intercambio/
+  // transferencia. Las transferencias reales entre generaciones ya las cubre
+  // la caja `transfer` de arriba (getTransferMethod).
   const allGamesThisGen = GEN_ALL_GAMES[selectedGen] ?? []
   const gamesWithEncounters = new Set(filtered.map((e) => e.game))
   const gamesWithoutEncounters = allGamesThisGen.filter((g) => !gamesWithEncounters.has(g))
-
-  if (gamesWithoutEncounters.length > 0) {
-    const prevGen = availableGens.filter((g) => g < selectedGen).pop()
-
-    for (const game of gamesWithoutEncounters) {
-      if (gamesWithEncounters.size > 0) {
-        const sourceNames = Array.from(gamesWithEncounters)
-          .map((g) => g.replace(/-/g, " "))
-          .map((g) => g.charAt(0).toUpperCase() + g.slice(1))
-        gameNotes.push({
-          game,
-          note: t.tradeFrom.replace("{source}", sourceNames.join(", ")),
-        })
-      } else if (prevGen != null) {
-        gameNotes.push({
-          game,
-          note: t.transferFromGen.replace("{source}", `Gen ${romanNum(prevGen)}`),
-        })
-      }
-    }
+  for (const game of gamesWithoutEncounters) {
+    gameNotes.push({ game, note: t.noEncounterData })
   }
 
   return { evolution, breeding, transfer, locations, giftDescriptions, gameNotes, eggGroups: params.eggGroups, hatchCounter: params.hatchCounter, genderRate: params.genderRate, genderName: params.genderName }

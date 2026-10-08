@@ -58,6 +58,7 @@
     "noTransferGen1_2": "Not transferable from Gen I-II (hardware incompatibility)",
     "transferFromGen": "Transfer from {source}",
     "transferFromHome": "Transfer from Pokémon HOME",
+    "noEncounterData": "No encounter data in PokeAPI for this game",
     "tradeFrom": "Trade from {source}",
     "breedingIncense": "Breed: breed {parent} with incense",
     "breedingWith": "Breed: with {line}",

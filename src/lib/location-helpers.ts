@@ -3,12 +3,12 @@
 // dependency-free prevents server-only code from leaking into the client bundle.
 
 import locationNamesJson from "@/data/location-names.json"
-
-// ── Types ──
+// ���� Types ����
 
 export interface LocationNameEntry {
   es: string
   en: string
+  region?: string | null
 }
 
 export interface LocationDetails {
@@ -24,7 +24,7 @@ export interface LocationDetails {
 
 const locationNames = locationNamesJson as unknown as Record<string, LocationNameEntry>
 
-// ── Names ──
+// ���� Names ����
 
 export function getLocationNames(): Record<string, LocationNameEntry> {
   return locationNames
@@ -47,7 +47,7 @@ export function getLocationEnglishName(slug: string): string {
   return locationNames[slug]?.en ?? getLocationSpanishName(slug, "en")
 }
 
-// ── Generation / category ──
+// ���� Generation / category ����
 
 export function getLocationGen(mainGenerationName: string): number {
   const match = mainGenerationName.match(/generation-([ivxlcdm]+)/i)
@@ -154,55 +154,90 @@ export const LOCATION_CATEGORY_LABELS: Record<string, { es: string; en: string }
   other: { es: "Otros", en: "Other" },
 }
 
-// ── Slug resolution ──
+// ���� Slug resolution ����
 
-let _reverseSlugLookup: Map<string, string> | null = null
+let _reverseSlugLookup: Map<string, string[]> | null = null
 
-function reverseSlugLookup(): Map<string, string> {
+function reverseSlugLookup(): Map<string, string[]> {
   if (_reverseSlugLookup) return _reverseSlugLookup
-  const slugs = new Map<string, string>()
+  const slugs = new Map<string, string[]>()
+  const add = (key: string, slug: string) => {
+    if (!slugs.has(key)) slugs.set(key, [])
+    const arr = slugs.get(key)!
+    if (!arr.includes(slug)) arr.push(slug)
+  }
   for (const [slug, entry] of Object.entries(locationNames)) {
-    const key = entry.es.toLowerCase()
-    slugs.set(key, slug)
+    add(entry.es.toLowerCase(), slug)
     if (entry.en !== entry.es) {
-      slugs.set(entry.en.toLowerCase(), slug)
+      add(entry.en.toLowerCase(), slug)
     }
   }
   _reverseSlugLookup = slugs
   return slugs
 }
 
-export function areaNameToLocationSlug(areaName: string): string | null {
+// All location slugs whose ES/EN display name matches the given (possibly
+// beautified) area name, using the same fallback ladder as before.
+export function areaNameToLocationCandidates(areaName: string): string[] {
   const slugs = reverseSlugLookup()
 
-  const key = areaName.toLowerCase()
-  // Exact match first
-  if (slugs.has(key)) return slugs.get(key) ?? null
+  const exact = slugs.get(areaName.toLowerCase())
+  if (exact && exact.length > 0) return exact
 
-  // Try removing common suffixes
-  const withoutRegion = key.replace(/^(kanto|johto|hoenn|sinnoh|unova|kalos|alola|galar|paldea|hisui|kitakami|blueberry) /, "")
-  if (slugs.has(withoutRegion)) return slugs.get(withoutRegion) ?? null
+  // Try removing common region prefixes from the NAME
+  const withoutRegion = areaName.toLowerCase().replace(/^(kanto|johto|hoenn|sinnoh|unova|kalos|alola|galar|paldea|hisui|kitakami|blueberry) /, "")
+  const byRegionless = slugs.get(withoutRegion)
+  if (byRegionless && byRegionless.length > 0) return byRegionless
 
   // Reverse the format: "Canalave City" -> "canalave-city"
-  const slugified = key.replace(/\s+/g, "-")
-  if (slugs.has(slugified)) return slugs.get(slugified) ?? null
+  const slugified = areaName.toLowerCase().replace(/\s+/g, "-")
+  const bySlug = slugs.get(slugified)
+  if (bySlug && bySlug.length > 0) return bySlug
 
-  // Try stripping region from slug
+  // Strip the region prefix from the KEY slugs (routes shared by several
+  // regions produce several candidates, e.g. "ruta 1" -> kanto/unova/kalos).
+  const out: string[] = []
   for (const slug of Object.keys(locationNames)) {
     const stripped = slug.replace(/^(kanto|johto|hoenn|sinnoh|unova|kalos|alola|galar|paldea|hisui|kitakami|blueberry)-/, "")
-    if (stripped === slugified) return slug
+    if (stripped === slugified) out.push(slug)
   }
+  return out
+}
 
-  return null
+export function areaNameToLocationSlug(areaName: string): string | null {
+  const candidates = areaNameToLocationCandidates(areaName)
+  return candidates[0] ?? null
+}
+
+// Which region "belongs" to a generation (canonical dex progression I-VI).
+const GEN_REGION: Record<number, string> = {
+  1: "kanto", 2: "johto", 3: "hoenn", 4: "sinnoh", 5: "unova", 6: "kalos",
+}
+
+export function resolveLocationSlug(locationName: string, gen?: number): string | null {
+  const candidates = areaNameToLocationCandidates(locationName)
+  if (candidates.length === 0) return null
+  if (candidates.length === 1 || gen == null) return candidates[0]
+  // Prefer the candidate whose region matches the current generation
+  const wanted = GEN_REGION[gen]
+  if (wanted) {
+    const hit = candidates.find((c) => regionOfSlug(c) === wanted)
+    if (hit) return hit
+  }
+  return candidates[0]
+}
+
+// Region of a slug: stored region (authoritative, from PokeAPI) or its prefix.
+function regionOfSlug(slug: string): string | null {
+  return locationNames[slug]?.region ?? slug.match(/^(kanto|johto|hoenn|sinnoh|unova|kalos|alola|galar|paldea|hisui|kitakami|blueberry)-/)?.[1] ?? null
 }
 
 export function resolveLocationUrl(locationName: string, locale: string, gen: number): string | null {
-  const slug = areaNameToLocationSlug(locationName)
+  const slug = resolveLocationSlug(locationName, gen)
   if (!slug) return null
 
-  // Get the region from the slug
-  const regionMatch = slug.match(/^(kanto|johto|hoenn|sinnoh|unova|kalos|alola|galar|paldea|hisui|kitakami|blueberry)-/)
-  const region = regionMatch ? regionMatch[1] : "kanto" // default to kanto if no prefix
+  // Region: real prefix or stored region; default kanto only as last resort.
+  const region = regionOfSlug(slug) ?? "kanto"
 
   return `/${locale}/${gen}/location/${region}/${slug}`
 }
