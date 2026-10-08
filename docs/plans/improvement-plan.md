@@ -50,7 +50,43 @@ Desviaciones documentadas durante la ejecución:
 4. **Cookie "última gen" (P1) se escribe desde el proxy**, no desde render
    (Next prohíbe `cookies().set` en render).
 
-### Checkpoint F2: EJECUTADO (2026-10-07) — desviaciones documentadas
+### Checkpoint F3: EJECUTADO (2026-10-08) — commit 3605e4a
+
+- GENERATIONS=[1..6] y TODO el modelo recortado; dropdown I-VI; validación de
+  ruta con 404 para `/es/7+`.
+- **Hallazgo importante**: los 9 datasets se regeneraron y revelaron que el
+  índice viejo tenía **702 en vez de 721 especies** (19 con slug de forma —
+  Deoxys, Basculin, Aegislash, Wormadam… — fallaban en silencio por 404 en
+  `pokemon-species/{forma}`). Corregido: `generate-search-index` ahora resuelve
+  pokemon→species y `getPokemonSpeciesByName`, y la ficha usa
+  `getPokemonBundle` (tolera ambos slugs). Ahora 721/721 exactas.
+- game-obtainable incluye **x-y y omega-ruby-alpha-sapphire** (A8): toggle
+  Obtenibles funcional en Gen VI.
+- `location-names.json` regenerado desde PokeAPI con campo `region` (647/738):
+  `resolveLocationUrl` desambigua rutas por la región de la gen activa
+  (kalos-route-2 en Gen VI) y slugs sin prefijo (santalune-forest→kalos).
+- Validación de datos como script reproducible: `npm run validate:data` (OK).
+- Desviación: NO se añadió `generateStaticParams` (fetch por petición + TTL;
+  prerenderizar 721 fichas alargaría el build y lo acoplaría a la red).
+
+### Checkpoint F4: EJECUTADO (2026-10-08) — commits de090a3 (+ imágenes)
+
+- A1/T4.1: eliminadas las notas sintéticas; juegos sin datos → estado honesto
+  `obtain.noEncounterData` (es+en). Colosseum/XD fuera de GEN_ALL_GAMES.
+- M5: `capture_rate` visible en la ficha (ratio N/255, ej. Bulbasaur 45/255).
+- B1: dedupe de dexes en `/pokedex`. B2: badge de tipo con `TYPE_COLORS`.
+- M2: detalle de localización usa `getLocationDetails` (conexiones basura y
+  entidades HTML filtradas/decodificadas también en el propio JSON).
+- A2: `scripts/download-location-images.ts` (`npm run data:images`) descarga
+  las imágenes a `public/locations/` y reescribe el JSON a rutas locales; lo que
+  falla (Fandom 403 sin navegador-referer, rotos) queda null → placeholder
+  "Sin imagen" en la UI. Nota de ejecución: Fandom requiere Referer de
+  es.pokemon.fandom.com (los reintentos con ese header recuperan más imágenes).
+- Incidente menor durante la fase: un `.Replace()` de PowerShell sobre
+  location-helpers.ts corrompió acentos (doble-codificación); reparado
+  byte-reversible y verificado (tsc + validate + runtime).
+
+
 
 1. **`proxy.ts` debe vivir en `src/proxy.ts`**, no en la raíz. Con `app/` dentro
    de `src/`, Next 16.2.7 solo detecta el proxy en el directorio hermano de
