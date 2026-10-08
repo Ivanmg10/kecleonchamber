@@ -2,8 +2,7 @@ import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { getMessages, getTranslations } from "next-intl/server"
 import {
-  getPokemonByName,
-  getPokemonSpeciesByName,
+  getPokemonBundle,
   getEvolutionChainById,
   getLocaleName,
   getFlavorText,
@@ -36,13 +35,13 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale, slug } = await params
   const t = await getTranslations({ locale, namespace: "pokemon" })
-  const species = await getPokemonSpeciesByName(slug)
-  if (!species) return { title: t("notFound") }
+  const bundle = await getPokemonBundle(slug)
+  if (!bundle) return { title: t("notFound") }
 
-  const name = getLocaleName(species.names, locale)
+  const name = getLocaleName(bundle.species.names, locale)
   return {
     title: name,
-    description: getFlavorText(species.flavor_text_entries, locale),
+    description: getFlavorText(bundle.species.flavor_text_entries, locale),
   }
 }
 
@@ -54,14 +53,13 @@ export default async function PokemonPage({
   const { locale, slug, gen: genStr } = await params
   const selectedGen = parseInt(genStr)
 
-  const [pokemon, species] = await Promise.all([
-    getPokemonByName(slug),
-    getPokemonSpeciesByName(slug),
-  ])
-
-  if (!pokemon || !species) {
+  // Slug puede ser species ("deoxys") o forma ("deoxys-normal"); el bundle
+  // resuelve ambos sin 404 (los primeros 721 ids mezlan formas y species).
+  const bundle = await getPokemonBundle(slug)
+  if (!bundle) {
     notFound()
   }
+  const { pokemon, species } = bundle
 
   const chainUrl = species.evolution_chain?.url
   const chainId = chainUrl ? extractEvolutionChainId(chainUrl) : null
@@ -163,6 +161,7 @@ export default async function PokemonPage({
     eggGroup: t("eggGroup"),
     growthRate: t("growthRate"),
     generation: t("generation"),
+    catchRate: t("catchRate"),
     gender: t("gender"),
   }
 
@@ -177,6 +176,7 @@ export default async function PokemonPage({
     transferFromGen: obt.transferFromGen ?? "Transfer from {source}",
     transferFromHome: obt.transferFromHome ?? "Transfer from Pokémon HOME",
     tradeFrom: obt.tradeFrom ?? "Trade from {source}",
+    noEncounterData: obt.noEncounterData ?? "No encounter data in PokeAPI for this game",
     breedingIncense: obt.breedingIncense ?? "Breed {parent} with incense",
     breedingWith: obt.breedingWith ?? "Breed: with {line}",
     itsEvolution: obt.itsEvolution ?? "its evolution",
@@ -237,13 +237,13 @@ export default async function PokemonPage({
       heightM={heightM}
       weightKg={weightKg}
       baseExp={baseExp}
+      captureRate={captureRate}
       abilities={abilities}
       evolutionStages={evolutionStages}
       rawMoves={rawMoves}
       encounters={encounters}
       obtainMethods={obtainMethods}
       selectedGen={selectedGen}
-      availableGens={availableGens}
       translations={translations}
       methodLabels={METHOD_LABELS}
       growthRate={growthRate}

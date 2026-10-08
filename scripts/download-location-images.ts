@@ -44,6 +44,12 @@ async function download(url: string, dest: string): Promise<boolean> {
       headers: {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
         Accept: "image/avif,image/webp,image/png,image/*,*/*;q=0.8",
+        "Accept-Language": "es-ES,es;q=0.9,en;q=0.8",
+        // Fandom (static.wikia.nocookie.net) responde 403 sin cabeceras de
+        // navegador real; con Sec-Fetch-* + Accept-Language responde 200.
+        "Sec-Fetch-Dest": "image",
+        "Sec-Fetch-Mode": "no-cors",
+        "Sec-Fetch-Site": "cross-site",
         Referer: new URL(url).origin + "/",
       },
       signal: AbortSignal.timeout(TIMEOUT_MS),
