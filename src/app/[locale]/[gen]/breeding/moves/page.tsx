@@ -3,7 +3,7 @@
 import { useState, useMemo, useEffect } from "react"
 import { useParams } from "next/navigation"
 import { motion, AnimatePresence } from "framer-motion"
-import { ArrowLeft, Search, ChevronDown, Lock, ArrowDown, X } from "lucide-react"
+import { ArrowLeft, ChevronDown, ArrowDown, X } from "lucide-react"
 import Link from "next/link"
 import { cn } from "@/lib/utils"
 import { TYPE_COLORS } from "@/lib/pokemon-types"

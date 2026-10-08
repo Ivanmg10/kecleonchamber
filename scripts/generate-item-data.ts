@@ -138,7 +138,7 @@ async function main() {
   // Resolve machine items -> moves (only for the ones kept)
   console.log("Resolviendo MT/MO -> movimiento...")
   let machineResolved = 0
-  for (const [slug, data] of Object.entries(cache)) {
+  for (const data of Object.values(cache)) {
     const pending = (data as ItemData & { _pending?: { url: string; vg: string }[] })._pending
     if (!pending?.length) continue
     const resolved = await Promise.all(pending.map(async (p) => {

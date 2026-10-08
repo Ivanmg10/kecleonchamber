@@ -4,21 +4,16 @@ import { useMemo, useState } from "react"
 import { useRouter } from "next/navigation"
 import { useParams } from "next/navigation"
 import { motion } from "framer-motion"
-import { Search } from "lucide-react"
-import { cn } from "@/lib/utils"
-import { fadeUp, staggerGrid, staggerGridItem } from "@/lib/animations"
+import { ArrowLeft, Search } from "lucide-react"
+import { fadeUp, staggerGridItem } from "@/lib/animations"
 import { getGenSpriteUrl, getHomeSpriteUrl, DEFAULT_GEN } from "@/lib/generations"
-import { TYPE_COLORS } from "@/lib/pokemon-types"
 import type { PokemonSearchEntry } from "@/types/search"
 import searchIndex from "@/data/pokemon-search.json"
 import eggGroups from "@/data/egg-groups.json"
-import moveData from "@/data/move-data.json"
-import { ArrowLeft } from "lucide-react"
 import Link from "next/link"
 
 const typedIndex = searchIndex as PokemonSearchEntry[]
 const typedEggGroups = eggGroups as Record<string, string[]>
-const typedMoveData = moveData as Record<string, { type: string; category: string; power: number | null; accuracy: number | null }>
 
 const EGG_GROUP_NAMES: Record<string, { es: string; en: string }> = {
   monster: { es: "Monstruo", en: "Monster" },

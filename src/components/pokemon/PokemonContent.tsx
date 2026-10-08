@@ -20,7 +20,7 @@ import { EncounterSection } from "@/components/pokemon/EncounterSection"
 import type { RawMove, EvolutionStage } from "@/lib/api/pokeapi"
 import type { ObtainMethods } from "@/lib/obtain"
 import { fadeUp, scaleIn, staggerContainer, staggerItem } from "@/lib/animations"
-import { ArrowLeft, Ruler, Weight, Zap, ChevronDown, Egg, TrendingUp, Globe, VenusAndMars, Target } from "lucide-react"
+import { ArrowLeft, Ruler, Weight, Zap, ChevronDown, Egg, Globe, VenusAndMars, Target } from "lucide-react"
 import Link from "next/link"
 
 interface FlavorTextEntry {

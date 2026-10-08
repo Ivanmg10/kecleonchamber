@@ -23,7 +23,6 @@ interface LocationContentProps {
   locationAreas: LocationAreaData[]
   locale: string
   selectedGen: number
-  genLabel: string
   details: LocationDetails | null
   /**
    * National-dex ids per pokemon slug for the encounters shown in this page.
@@ -69,7 +68,6 @@ export function LocationContent({
   locationAreas,
   locale,
   selectedGen,
-  genLabel,
   details,
   pokemonIds,
 }: LocationContentProps) {

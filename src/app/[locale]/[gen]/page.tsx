@@ -1,11 +1,9 @@
 "use client"
 
-import { useParams } from "next/navigation"
 import { useTranslations } from "next-intl"
 import { motion } from "framer-motion"
 
 export default function HomePage() {
-  const params = useParams()
   const t = useTranslations("home")
 
   return (

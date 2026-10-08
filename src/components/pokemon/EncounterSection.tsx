@@ -1,9 +1,8 @@
 "use client"
 
 import { useState, useMemo } from "react"
-import { useTranslations } from "next-intl"
 import { cn } from "@/lib/utils"
-import { VERSION_GEN, VERSION_GRADIENT, GEN_ALL_GAMES, DEFAULT_GEN } from "@/lib/generations"
+import { VERSION_GRADIENT, GEN_ALL_GAMES, DEFAULT_GEN } from "@/lib/generations"
 import type { ObtainMethods } from "@/lib/obtain"
 import { formatLocation, ENCOUNTER_METHODS } from "@/lib/obtain"
 import { resolveLocationUrl } from "@/lib/location-helpers"

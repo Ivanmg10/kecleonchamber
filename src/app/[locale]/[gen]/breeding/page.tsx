@@ -5,7 +5,6 @@ import { motion } from "framer-motion"
 import { ArrowLeft, ChevronRight, ArrowRightLeft } from "lucide-react"
 import Link from "next/link"
 import eggGroups from "@/data/egg-groups.json"
-import { cn } from "@/lib/utils"
 import { DEFAULT_GEN } from "@/lib/generations"
 const typedEggGroups = eggGroups as Record<string, string[]>
 

@@ -72,11 +72,6 @@ const TYPE_BORDER: Record<string, string> = {
   stellar: "border-cyan-400 dark:border-cyan-400",
 }
 
-const CATEGORY_LABELS: Record<string, { es: string; en: string }> = {
-  physical: { es: "Físico", en: "Physical" },
-  special: { es: "Especial", en: "Special" },
-  status: { es: "Estado", en: "Status" },
-}
 
 function CategoryIcon({ category }: { category: string }) {
   switch (category) {

@@ -1,9 +1,9 @@
 import { notFound } from "next/navigation"
+import { getTranslations } from "next-intl/server"
 import { PokedexContent } from "@/components/pokedex/PokedexContent"
 import { GEN_GAMES, GEN_SPRITE_GAME } from "@/lib/generations"
 import { GAME_POKEDEX } from "@/lib/pokedex-data"
 import { getPokedexByName } from "@/lib/api/pokeapi"
-import type { PokedexEntry } from "@/lib/api/pokeapi"
 import gameObtainableRaw from "@/data/game-obtainable.json"
 
 const gameObtainableAll = gameObtainableRaw as Record<string, string[]>
@@ -89,12 +89,14 @@ export default async function PokedexPage({
   )
 }
 
-export function generateMetadata({
+export async function generateMetadata({
   params,
 }: {
-  params: Promise<{ locale: string; gen: string }>
+  params: Promise<{ locale: string }>
 }) {
+  const { locale } = await params
+  const t = await getTranslations({ locale, namespace: "pokedex" })
   return {
-    title: "Pokédex",
+    title: t("title"),
   }
 }

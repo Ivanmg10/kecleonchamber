@@ -17,7 +17,6 @@ const warnings: string[] = []
 const fail = (m: string) => errors.push(m)
 const warn = (m: string) => warnings.push(m)
 
-const GEN16_REGION_PREFIXES = ["kanto", "johto", "hoenn", "sinnoh", "unova", "kalos"]
 const LATER_PREFIXES = ["alola", "galar", "paldea", "hisui", "kitakami", "blueberry", "melemei", "akala", "ula-ula", "poni"]
 const GAMES_16 = new Set([
   "red", "blue", "yellow", "gold", "silver", "crystal", "ruby", "sapphire",

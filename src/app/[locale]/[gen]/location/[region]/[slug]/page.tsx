@@ -7,7 +7,6 @@ import {
   getLocationDetails,
 } from "@/lib/api/pokeapi"
 import type { LocationAreaData } from "@/lib/api/pokeapi"
-import { GEN_LABEL } from "@/lib/generations"
 import { LocationContent } from "@/components/location/LocationContent"
 import pokemonSearchJson from "@/data/pokemon-search.json"
 
@@ -47,8 +46,6 @@ export default async function LocationDetailPage({
     (a): a is LocationAreaData => a !== null
   )
 
-  const genLabel = GEN_LABEL[selectedGen] ? GEN_LABEL[selectedGen][locale as "es" | "en"] : `Gen ${selectedGen}`
-
   const locationDetails = getLocationDetails(slug)
 
   // Resolve national-dex ids for the pokemon shown in encounters server-side,
@@ -71,7 +68,6 @@ export default async function LocationDetailPage({
       locationAreas={areas}
       locale={locale}
       selectedGen={selectedGen}
-      genLabel={genLabel}
       details={locationDetails}
       pokemonIds={pokemonIds}
     />

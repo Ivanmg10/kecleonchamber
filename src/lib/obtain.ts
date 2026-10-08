@@ -12,11 +12,6 @@ export function formatLocation(raw: string): string {
   return name
 }
 
-function romanNum(n: number): string {
-  const r = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"]
-  return r[n] ?? String(n)
-}
-
 export interface ObtainMethods {
   evolution: string | null
   breeding: string | null
