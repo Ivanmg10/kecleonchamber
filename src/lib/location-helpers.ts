@@ -3,7 +3,7 @@
 // dependency-free prevents server-only code from leaking into the client bundle.
 
 import locationNamesJson from "@/data/location-names.json"
-// ���� Types ����
+// ── Types ──
 
 export interface LocationNameEntry {
   es: string
@@ -24,7 +24,7 @@ export interface LocationDetails {
 
 const locationNames = locationNamesJson as unknown as Record<string, LocationNameEntry>
 
-// ���� Names ����
+// ── Names ──
 
 export function getLocationNames(): Record<string, LocationNameEntry> {
   return locationNames
@@ -47,7 +47,7 @@ export function getLocationEnglishName(slug: string): string {
   return locationNames[slug]?.en ?? getLocationSpanishName(slug, "en")
 }
 
-// ���� Generation / category ����
+// ── Generation / category ──
 
 export function getLocationGen(mainGenerationName: string): number {
   const match = mainGenerationName.match(/generation-([ivxlcdm]+)/i)
@@ -154,7 +154,7 @@ export const LOCATION_CATEGORY_LABELS: Record<string, { es: string; en: string }
   other: { es: "Otros", en: "Other" },
 }
 
-// ���� Slug resolution ����
+// ── Slug resolution ──
 
 let _reverseSlugLookup: Map<string, string[]> | null = null
 

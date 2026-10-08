@@ -12,7 +12,7 @@ export default function proxy(request: NextRequest) {
   const response: NextResponse = intlMiddleware(request)
 
   const segments = request.nextUrl.pathname.split("/")
-  // Expected shapes: /:locale/:gen/... (gen is 1-9 for now; trimmed in F3)
+  // Expected shapes: /:locale/:gen/... (gen is 1-6: wiki scope)
   const gen = /^\d$/.test(segments[2] ?? "") ? segments[2] : null
   if (gen) {
     response.cookies.set("pokewiki-last-gen", gen, {

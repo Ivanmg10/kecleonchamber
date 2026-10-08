@@ -49,7 +49,7 @@ export default async function LocationDetailPage({
   const locationDetails = getLocationDetails(slug)
 
   // Resolve national-dex ids for the pokemon shown in encounters server-side,
-  // so LocationContent does not need pokemon-search.json (285KB) in its bundle.
+  // so LocationContent does not need pokemon-search.json (204KB) in its bundle.
   const searchIndex = pokemonSearchJson as unknown as { id: number; slug: string }[]
   const idBySlug = new Map(searchIndex.map((p) => [p.slug, p.id]))
   const pokemonIds: Record<string, number> = {}

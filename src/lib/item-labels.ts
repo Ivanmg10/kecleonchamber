@@ -60,7 +60,7 @@ export const VERSION_GROUP_LABEL: Record<string, { es: string; en: string }> = {
   "black-white": { es: "Negro/Blanco", en: "Black/White" },
   "black-2-white-2": { es: "Negro 2/Blanco 2", en: "Black 2/White 2" },
   "x-y": { es: "X/Y", en: "X/Y" },
-  "omega-ruby-alpha-sapphire": { es: "Rosas/Azules", en: "Omega Ruby/Alpha Sapphire" },
+  "omega-ruby-alpha-sapphire": { es: "Rubí Omega/Zafiro Alpha", en: "Omega Ruby/Alpha Sapphire" },
 }
 
 export const MOVE_CATEGORY_LABEL: Record<string, { es: string; en: string }> = {

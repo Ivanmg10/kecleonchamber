@@ -175,7 +175,7 @@ export function EncounterSection({ obtainMethods, selectedGen, encounters, local
                 </div>
                 {hatchCounter != null && (
                   <p className="text-xs text-muted-foreground/70">
-                    {locale === "es" ? "Eclosión" : "Hatch"}: {hatchCounter} {locale === "es" ? "ciclos" : "cycles"} (~{hatchCounter * 257} {locale === "es" ? "pasos" : "steps"})
+                    {locale === "es" ? "Eclosión" : "Hatch"}: {hatchCounter} {locale === "es" ? "ciclos" : "cycles"}
                   </p>
                 )}
                 <p className="text-xs text-muted-foreground/70">
