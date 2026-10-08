@@ -13,6 +13,7 @@ interface MoveInfo {
   category: string
   power: number | null
   accuracy: number | null
+  nameEs: string
 }
 
 const MOVES: Record<string, MoveInfo> = moveData
@@ -161,7 +162,7 @@ export function MovesSection({ moves, methodLabels, locale, selectedGen }: Props
                   {/* Move name */}
                   <span className="min-w-0 flex-1">
                     <span className="text-sm font-semibold capitalize">
-                      {move.name.replace(/-/g, " ")}
+                      {(isEs && info?.nameEs ? info.nameEs : move.name.replace(/-/g, " "))}
                     </span>
                   </span>
 

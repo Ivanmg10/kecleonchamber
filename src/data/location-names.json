@@ -1204,41 +1204,6 @@
     "en": "Radio Tower",
     "region": "johto"
   },
-  "day-care-couple": {
-    "es": "Day Care Couple",
-    "en": "Day-Care Couple",
-    "region": null
-  },
-  "link-trade-arrive": {
-    "es": "Link Trade Arrive",
-    "en": "Link trade (arrive)",
-    "region": null
-  },
-  "link-trade-met": {
-    "es": "Link Trade Met",
-    "en": "Link trade (met)",
-    "region": null
-  },
-  "kanto": {
-    "es": "Kanto",
-    "en": "Kanto",
-    "region": null
-  },
-  "johto": {
-    "es": "Johto",
-    "en": "Johto",
-    "region": null
-  },
-  "hoenn": {
-    "es": "Hoenn",
-    "en": "Hoenn",
-    "region": null
-  },
-  "sinnoh": {
-    "es": "Sinnoh",
-    "en": "Sinnoh",
-    "region": null
-  },
   "distant-land": {
     "es": "Distant Land",
     "en": "Distant land",

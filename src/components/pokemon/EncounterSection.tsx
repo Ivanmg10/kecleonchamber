@@ -191,7 +191,7 @@ export function EncounterSection({ obtainMethods, selectedGen, encounters, local
         )}
       </div>
 
-      {(((evolution || breeding) && (transfer || (!specialNote && filteredLocations.length > 0) || activeNote || specialNote)) || transfer || activeNote || specialNote || (!specialNote && filteredLocations.length > 0)) && (
+      {(((evolution || breeding) && (transfer || filteredLocations.length > 0 || activeNote || specialNote)) || transfer || activeNote || specialNote || filteredLocations.length > 0) && (
         <hr className="border-border/40" />
       )}
 
@@ -217,7 +217,8 @@ export function EncounterSection({ obtainMethods, selectedGen, encounters, local
       )}
 
       {/* Locations grouped by method — always open */}
-      {!specialNote && filteredLocations.length > 0 && (
+      {/* A2: la nota curada se suma (arriba) pero NO oculta la tabla real */}
+      {filteredLocations.length > 0 && (
         <div className="space-y-1.5">
           {filteredLocations.map((group) => {
             const rawMethod = group.method

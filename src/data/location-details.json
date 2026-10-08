@@ -48,13 +48,7 @@
     "images": {
       "4": "/locations/sunyshore-city/gen-4.png"
     },
-    "connections": [
-      {
-        "direction": "north",
-        "name": "Route 223",
-        "slug": "sinnoh-route-223"
-      }
-    ],
+    "connections": [],
     "maps": [],
     "hms": [],
     "pageTitle": "Sunyshore City"
@@ -486,7 +480,7 @@
       {
         "direction": "north",
         "name": "Mount Coronet",
-        "slug": "mount-coronet"
+        "slug": "mt-coronet"
       }
     ],
     "maps": [],
@@ -905,7 +899,7 @@
       {
         "direction": "north",
         "name": "Route 21",
-        "slug": "kanto-route-21"
+        "slug": "kanto-sea-route-21"
       }
     ],
     "maps": [],
@@ -1015,7 +1009,7 @@
       {
         "direction": "north",
         "name": "Mt. Silver Cave",
-        "slug": "mt.-silver-cave"
+        "slug": "mt-silver-cave"
       }
     ],
     "maps": [],
@@ -1145,7 +1139,7 @@
       {
         "direction": "north",
         "name": "Diglett's Cave",
-        "slug": "diglett's-cave"
+        "slug": "digletts-cave"
       }
     ],
     "maps": [],
@@ -1291,13 +1285,7 @@
     "text": "Route 22 (Japanese: ２２番道路 Route 22) is a route located in western Kanto. It connects Viridian City in the east to the Pokémon League Reception Gate in the west.",
     "image": "/locations/kanto-route-22/image.jpg",
     "images": {},
-    "connections": [
-      {
-        "direction": "north",
-        "name": "Pokémon League Front Gate*",
-        "slug": "pokémon-league-reception-gate"
-      }
-    ],
+    "connections": [],
     "maps": [],
     "hms": [
       "Cut"
@@ -1339,13 +1327,7 @@
     "text": "Route 26 (Japanese: ２６ばんどうろ Route 26) is a route located in western Kanto. It connects the Pokémon League Reception Gate in the north to Route 27 in the south.",
     "image": "/locations/kanto-route-26/image.png",
     "images": {},
-    "connections": [
-      {
-        "direction": "north",
-        "name": "Pokémon League Reception Gate",
-        "slug": "pokémon-league-reception-gate"
-      }
-    ],
+    "connections": [],
     "maps": [],
     "hms": [
       "Cut"
@@ -1628,7 +1610,7 @@
       {
         "direction": "north",
         "name": "Mt. Moon",
-        "slug": "mt.-moon"
+        "slug": "mt-moon"
       }
     ],
     "maps": [],
@@ -1649,7 +1631,7 @@
       {
         "direction": "north",
         "name": "Mt. Mortar",
-        "slug": "mt.-mortar"
+        "slug": "mt-mortar"
       }
     ],
     "maps": [],
@@ -2639,7 +2621,7 @@
       {
         "direction": "north",
         "name": "Battle Frontier",
-        "slug": "battle-frontier-(generation-iv)"
+        "slug": "battle-frontier"
       }
     ],
     "maps": [],
@@ -3087,7 +3069,7 @@
       {
         "direction": "north",
         "name": "Victory Road",
-        "slug": "victory-road-(black-and-white)"
+        "slug": "unova-victory-road"
       }
     ],
     "maps": [],
@@ -3652,7 +3634,7 @@
       {
         "direction": "north",
         "name": "Victory Road",
-        "slug": "victory-road-(hoenn)"
+        "slug": "hoenn-victory-road"
       }
     ],
     "maps": [],
@@ -3714,7 +3696,7 @@
       {
         "direction": "north",
         "name": "Mt. Chimney",
-        "slug": "mt.-chimney"
+        "slug": "mt-chimney"
       }
     ],
     "maps": [],
@@ -3856,13 +3838,7 @@
       "3": "/locations/hoenn-route-103/gen-3.png",
       "6": "/locations/hoenn-route-103/gen-6.png"
     },
-    "connections": [
-      {
-        "direction": "north",
-        "name": "Altering Cave*",
-        "slug": "altering-cave"
-      }
-    ],
+    "connections": [],
     "maps": [],
     "hms": [
       "Cut"
@@ -4031,7 +4007,7 @@
       {
         "direction": "north",
         "name": "Mt. Chimney",
-        "slug": "mt.-chimney"
+        "slug": "mt-chimney"
       }
     ],
     "maps": [],
@@ -4584,7 +4560,7 @@
       {
         "direction": "north",
         "name": "Mt. Ember",
-        "slug": "mt.-ember"
+        "slug": "mt-ember"
       }
     ],
     "maps": [],
@@ -4602,7 +4578,7 @@
       {
         "direction": "north",
         "name": "One Island",
-        "slug": "one-island-(town)"
+        "slug": "one-island"
       }
     ],
     "maps": [],
@@ -4694,13 +4670,7 @@
     "text": "Outcast Island (Japanese: はずれのしま Outcast Island) is a small water route on Six Island in the Sevii Islands. It is named after the island that lies at its northern terminus, the farthest of the small islets from the main Six Island.",
     "image": null,
     "images": {},
-    "connections": [
-      {
-        "direction": "north",
-        "name": "Altering Cave",
-        "slug": "altering-cave"
-      }
-    ],
+    "connections": [],
     "maps": [],
     "hms": [
       "Cut"
@@ -4768,7 +4738,7 @@
       {
         "direction": "north",
         "name": "Seven Island",
-        "slug": "seven-island-(town)"
+        "slug": "seven-island"
       }
     ],
     "maps": [],
@@ -4862,7 +4832,7 @@
       {
         "direction": "north",
         "name": "Pokéstar Studios",
-        "slug": "pokéstar-studios"
+        "slug": "pokestar-studios"
       }
     ],
     "maps": [],
@@ -4986,7 +4956,7 @@
       {
         "direction": "north",
         "name": "Victory Road",
-        "slug": "victory-road-(black-2-and-white-2)"
+        "slug": "unova-victory-road"
       }
     ],
     "maps": [],
@@ -5869,7 +5839,7 @@
       {
         "direction": "north",
         "name": "Poké Ball Factory",
-        "slug": "poké-ball-factory"
+        "slug": "poke-ball-factory"
       }
     ],
     "maps": [],
@@ -6519,13 +6489,7 @@
     "text": "Agate Village (Japanese: アゲトビレッジ Aget Village) is a small, lush, forest village located in north-central Orre. A large river runs past the town, accounting for its abundance of flora in an area that is primarily desert. The terrain in the village is also fairly mountainous as it is located near the westernmost edge of Mt. Battle.",
     "image": null,
     "images": {},
-    "connections": [
-      {
-        "direction": "north",
-        "name": "Relic Cave",
-        "slug": "relic-cave"
-      }
-    ],
+    "connections": [],
     "maps": [],
     "hms": [],
     "pageTitle": "Agate Village"

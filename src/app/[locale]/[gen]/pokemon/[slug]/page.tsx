@@ -118,7 +118,10 @@ export default async function PokemonPage({
     ? parseEvolutionChain(evolutionChain)
     : []
 
-  const rawMoves = extractMoves(pokemon)
+  // availableGens necesita TODAS las versiones (transfer logico entre gens);
+  // la lista de movimientos visible se extrae SOLO con la gen activa (C3:
+  // nivel/metodo de ESA generacion, no el min historico / ultimo global).
+  const rawMovesForScope = extractMoves(pokemon)
   const encounters = encountersRaw
 
   const flavorTextEntries = species.flavor_text_entries.map((e) => ({
@@ -128,7 +131,7 @@ export default async function PokemonPage({
 
   const availableGens: number[] = []
   const seenGens = new Set<number>()
-  for (const m of rawMoves) {
+  for (const m of rawMovesForScope) {
     for (const vg of m.versionGroups) {
       const g = getGenFromVersionGroup(vg)
       if (g != null && !seenGens.has(g)) {
@@ -145,6 +148,9 @@ export default async function PokemonPage({
     }
   }
   availableGens.sort((a, b) => a - b)
+
+  // Lista visible: nivel/metodo de la generacion activa (C3)
+  const rawMoves = extractMoves(pokemon, selectedGen)
 
   const translations: Record<string, string> = {
     backToHome: t("backToHome"),

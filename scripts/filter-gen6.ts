@@ -13,6 +13,8 @@
  */
 import fs from "fs"
 import path from "path"
+import { normalizeConnectionSlug, LOCATION_NOISE } from "./lib/scope"
+import { normalizeConnectionSlug, LOCATION_NOISE } from "./lib/scope"
 
 const DATA_DIR = path.join(__dirname, "..", "src", "data")
 const read = (f: string) => JSON.parse(fs.readFileSync(path.join(DATA_DIR, f), "utf-8"))
@@ -175,10 +177,12 @@ async function main() {
     console.log(`move-data.json: ${Object.keys(moveData).length} -> ${Object.keys(keptMoveData).length} moves`)
   }
 
-  // ── location-names.json ──
+  // ── location-names.json (regions I-VI, sin ruido de mecánicas/regiones) ──
   {
     const data = read("location-names.json") as Record<string, { es: string; en: string }>
-    const entries = Object.entries(data).filter(([slug]) => isGen16Location(slug))
+    const entries = Object.entries(data).filter(
+      ([slug]) => isGen16Location(slug) && !LOCATION_NOISE.has(slug)
+    )
     write("location-names.json", Object.fromEntries(entries))
     console.log(`location-names.json: ${Object.keys(data).length} -> ${entries.length}`)
   }
@@ -198,12 +202,20 @@ async function main() {
         pageTitle: string | null
       }
     >
+    const knownLocationSlugs = new Set(Object.keys(read("location-names.json") as Record<string, unknown>))
+    let droppedConnections = 0
     const out: typeof data = {}
     for (const [slug, details] of Object.entries(data)) {
       if (!isGen16Location(slug)) continue
       const connections = (details.connections ?? [])
         .filter((c) => !GENERIC_CONNECTION_NAMES.includes(c.name) && c.slug !== "region")
         .map((c) => ({ direction: c.direction, name: decodeEntities(c.name), slug: decodeEntities(c.slug) }))
+        .map((c) => {
+          const target = normalizeConnectionSlug(c.slug, knownLocationSlugs)
+          if (target === null) { droppedConnections++; return null }
+          return { ...c, slug: target }
+        })
+        .filter((c): c is NonNullable<typeof c> => c !== null)
       const images: Record<string, string> = {}
       for (const [gen, url] of Object.entries(details.images ?? {})) {
         if (Number(gen) >= 1 && Number(gen) <= 6) images[gen] = url

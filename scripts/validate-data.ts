@@ -8,6 +8,7 @@
  */
 import fs from "fs"
 import path from "path"
+import { POST_VI_MOVE_PROBES } from "./lib/scope"
 
 const DATA = (f: string) => path.join(__dirname, "..", "src", "data", f)
 const read = <T>(f: string): T => JSON.parse(fs.readFileSync(DATA(f), "utf-8")) as T
@@ -168,14 +169,7 @@ function checkLocationSlug(prefix: string, slug: string) {
 {
   const learners = read<Record<string, unknown>>("move-learners.json")
   const moveData = read<Record<string, { nameEs?: string }>>("move-data.json")
-  const LEAKS = [
-    "gear-up", "terra-blast", "tera-blast", "solar-blade", "psychic-fangs",
-    "darkest-lariat", "first-impression", "doodle", "burning-jealousy",
-    "laser-focus", "clanging-box", "make-it-faller", "mortar-roller",
-    "trump-card", "gigantic-hammer", "magical-lariat", "raging-bull",
-    "last-happy-days", "wicked-blow", "surging-strike",
-  ]
-  for (const probe of LEAKS) {
+  for (const probe of POST_VI_MOVE_PROBES) {
     if (probe in learners || probe in moveData) {
       fail(`movimiento introducido en Gen VII+ presente: "${probe}" (falta recorte por version groups: TD.2)`)
     }

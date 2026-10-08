@@ -1,6 +1,7 @@
 import Pokedex from "pokedex-promise-v2"
 import { ttlCache } from "./ttl-cache"
 import locationDetailsJson from "@/data/location-details.json"
+import { VERSION_GROUP_GEN } from "@/lib/generations"
 import {
   getLocationNames,
   getLocationSpanishName,
@@ -106,6 +107,9 @@ export interface EvolutionStage {
   name: string
   id: number
   details: EvolutionDetail[]
+  /** Species that evolves INTO this stage (null for the root). Needed to
+   * name the correct parent in branched chains (Wurmple/Burmy) - M5. */
+  parent: string | null
 }
 interface EvolutionChainLink {
   species: { name: string; url: string }
@@ -142,7 +146,8 @@ export function parseEvolutionChain(chain: EvolutionChainResponse): EvolutionSta
   function walk(
     node: EvolutionChainLink,
     depth: number,
-    evoDetailsList: EvolutionChainLink["evolution_details"]
+    evoDetailsList: EvolutionChainLink["evolution_details"],
+    parentName: string | null
   ) {
     if (!stages[depth]) stages[depth] = []
 
@@ -165,14 +170,14 @@ export function parseEvolutionChain(chain: EvolutionChainResponse): EvolutionSta
       statsCondition: d.relative_physical_stats ?? null,
     }))
 
-    stages[depth].push({ name: node.species.name, id, details })
+    stages[depth].push({ name: node.species.name, id, details, parent: parentName })
 
     for (const ev of node.evolves_to) {
-      walk(ev, depth + 1, ev.evolution_details)
+      walk(ev, depth + 1, ev.evolution_details, node.species.name)
     }
   }
 
-  walk(chain.chain, 0, [])
+  walk(chain.chain, 0, [], null)
 
   return stages
 }
@@ -195,26 +200,37 @@ interface PokemonMoves {
   }[]
 }
 
-export function extractMoves(pokemon: PokemonMoves): RawMove[] {
+export interface RawMove {
+  name: string
+  level: number | null
+  method: string
+  versionGroups: string[]
+}
+
+/**
+ * If `gen` is given, ONLY the version groups of that generation contribute:
+ * level and method are the ones of that gen (fixes C3: previously level came
+ * from the oldest group and method from the newest, so Gen VI cards showed
+ * "MT" for level-up moves and vice versa). Without `gen` returns every group.
+ */
+export function extractMoves(pokemon: PokemonMoves, gen?: number | null): RawMove[] {
   const seen = new Set<string>()
   const moves: RawMove[] = []
 
   for (const m of pokemon.moves) {
     if (seen.has(m.move.name)) continue
+
+    const details =
+      gen == null
+        ? m.version_group_details
+        : m.version_group_details.filter((d) => VERSION_GROUP_GEN[d.version_group.name] === gen)
+    if (details.length === 0) continue
     seen.add(m.move.name)
 
+    const levelUp = details.find((d) => d.move_learn_method.name === "level-up")
+    const latest = details.at(-1)
     const versionGroups: string[] = []
-
-    for (const d of m.version_group_details) {
-      if (d.version_group) {
-        versionGroups.push(d.version_group.name)
-      }
-    }
-
-    const levelUp = m.version_group_details.find(
-      (d) => d.move_learn_method.name === "level-up"
-    )
-    const latest = m.version_group_details.at(-1)
+    for (const d of details) versionGroups.push(d.version_group.name)
 
     moves.push({
       name: m.move.name,

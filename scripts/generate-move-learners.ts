@@ -4,6 +4,14 @@ import path from "path"
 const OUTPUT = path.join(__dirname, "..", "src", "data", "move-learners.json")
 const CACHE = path.join(__dirname, ".move-learners-cache.json")
 
+// Wiki scope Gen I-VI: solo estos version groups aportan learnsets (evita que
+// especies I-VI arrastren movimientos introducidos en VII+ via juegos modernos).
+const GEN16_GROUPS = new Set([
+  "red-blue", "yellow", "gold-silver", "crystal", "ruby-sapphire", "emerald",
+  "firered-leafgreen", "diamond-pearl", "platinum", "heartgold-soulsilver",
+  "black-white", "black-2-white-2", "x-y", "omega-ruby-alpha-sapphire",
+])
+
 interface MoveByMethod {
   egg: string[]
   "level-up": string[]
@@ -36,10 +44,8 @@ async function main() {
       batch.map(async (p) => {
         const slug = p.name
         try {
-          // Rebuild from cache but need to re-fetch for levels
-          // Skip cache for now to get fresh level data
           const res = await fetch(p.url)
-          const data: { moves: { move: { name: string }; version_group_details: { move_learn_method: { name: string }; level_learned_at: number }[] }[] } = await res.json()
+          const data: { moves: { move: { name: string }; version_group_details: { move_learn_method: { name: string }; level_learned_at: number; version_group: { name: string } }[] }[] } = await res.json()
 
           const entry: Record<string, (string | { slug: string; minLevel: number })[]> = {}
 
@@ -47,6 +53,7 @@ async function main() {
             const seen = new Set<string>()
             const entries: (string | { slug: string; minLevel: number })[] = []
             for (const d of m.version_group_details) {
+              if (!GEN16_GROUPS.has(d.version_group.name)) continue
               const method = d.move_learn_method.name
               if (!seen.has(method)) {
                 seen.add(method)
@@ -71,7 +78,9 @@ async function main() {
     for (const r of results) {
       if (!r) continue
       for (const m of r.moves) {
-        const methods = [...new Set(m.version_group_details.map((d) => d.move_learn_method.name))]
+        const scoped = m.version_group_details.filter((d) => GEN16_GROUPS.has(d.version_group.name))
+        if (scoped.length === 0) continue
+        const methods = [...new Set(scoped.map((d) => d.move_learn_method.name))]
         for (const method of methods) {
           if (!byMove.has(m.move.name)) {
             byMove.set(m.move.name, {
@@ -84,7 +93,7 @@ async function main() {
           if (method === "egg") entry.egg.push(r.slug)
           else if (method === "level-up") {
             entry["level-up"].push(r.slug)
-            const minLvl = Math.min(...m.version_group_details.filter((d) => d.move_learn_method.name === "level-up").map((d) => d.level_learned_at))
+            const minLvl = Math.min(...scoped.filter((d) => d.move_learn_method.name === "level-up").map((d) => d.level_learned_at))
             const existing = entry.levelDetails.get(r.slug)
             if (existing == null || minLvl < existing) {
               entry.levelDetails.set(r.slug, minLvl)

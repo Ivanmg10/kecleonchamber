@@ -575,7 +575,10 @@ export function PokemonContent({
       </motion.div>
 
       {/* ===== Glass container 2: Encounters ===== */}
-      {encounters.length > 0 && selectedGen >= 1 && obtainMethods && (
+      {/* A3: la seccion de obtencion debe existir tambien cuando PokeAPI no
+          tiene encuentros (iniciales, regalados, legendarios): evolution/
+          breeding/transfer/notas las genera obtain.ts igualmente */}
+      {selectedGen >= 1 && obtainMethods && (
         <motion.div
           className="mt-6 rounded-2xl border border-border/30 bg-muted/30 p-4 backdrop-blur-md sm:p-6"
           variants={fadeUp}
