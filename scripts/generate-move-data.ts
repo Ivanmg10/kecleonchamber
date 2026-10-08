@@ -4,6 +4,7 @@ import path from "path"
 const MOVES_URL = "https://pokeapi.co/api/v2/move?limit=1000"
 const CACHE_FILE = path.join(__dirname, ".move-cache.json")
 const OUTPUT_FILE = path.join(__dirname, "..", "src", "data", "move-data.json")
+const LEARNERS_FILE = path.join(__dirname, "..", "src", "data", "move-learners.json")
 
 interface MoveData {
   type: string
@@ -11,6 +12,7 @@ interface MoveData {
   power: number | null
   accuracy: number | null
   pp: number | null
+  nameEs: string
 }
 
 interface MoveCache {
@@ -40,6 +42,7 @@ async function fetchMoveData(name: string): Promise<MoveData | null> {
       power: number | null
       accuracy: number | null
       pp: number | null
+      names: { name: string; language: { name: string } }[]
     }
     return {
       type: data.type.name,
@@ -47,6 +50,10 @@ async function fetchMoveData(name: string): Promise<MoveData | null> {
       power: data.power,
       accuracy: data.accuracy,
       pp: data.pp,
+      // Nombre ES de la comunidad de PokeAPI; fallback al slug humanizado
+      // (visible y nunca inventado).
+      nameEs: data.names.find((n) => n.language.name === "es")?.name
+        ?? name.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()),
     }
   } catch {
     return null
@@ -70,7 +77,7 @@ async function main() {
   for (let i = 0; i < allMoves.length; i += batchSize) {
     const batch = allMoves.slice(i, i + batchSize)
     const promises = batch.map(async (name) => {
-      if (cache[name]) {
+      if (cache[name] && cache[name].nameEs) {
         cached++
         return
       }
@@ -86,8 +93,17 @@ async function main() {
   }
 
   const ordered: MoveCache = {}
+  // Output only the moves learnable by Gen I-VI species (move-learners keys),
+  // so the wiki never lists Gen VII+ moves.
+  let usedMoves: Set<string> | null = null
+  try {
+    const learners = JSON.parse(fs.readFileSync(LEARNERS_FILE, "utf-8")) as Record<string, unknown>
+    usedMoves = new Set(Object.keys(learners))
+  } catch {
+    console.warn("move-learners.json not found - writing all moves")
+  }
   for (const name of Object.keys(cache).sort()) {
-    ordered[name] = cache[name]
+    if (!usedMoves || usedMoves.has(name)) ordered[name] = cache[name]
   }
 
   const dir = path.dirname(OUTPUT_FILE)

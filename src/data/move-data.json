@@ -4,4892 +4,5591 @@
     "category": "special",
     "power": 20,
     "accuracy": 100,
-    "pp": 25
+    "pp": 25,
+    "nameEs": "Absorber"
   },
   "acid": {
     "type": "poison",
     "category": "special",
     "power": 40,
     "accuracy": 100,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Ácido"
   },
   "acid-armor": {
     "type": "poison",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Armadura Ácida"
   },
   "acid-spray": {
     "type": "poison",
     "category": "special",
     "power": 40,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Bomba Ácida"
   },
   "acrobatics": {
     "type": "flying",
     "category": "physical",
     "power": 55,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Acróbata"
   },
   "acupressure": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Acupresión"
   },
   "aerial-ace": {
     "type": "flying",
     "category": "physical",
     "power": 60,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Golpe Aéreo"
   },
   "aeroblast": {
     "type": "flying",
     "category": "special",
     "power": 100,
     "accuracy": 95,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Aerochorro"
   },
   "after-you": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Cede Paso"
   },
   "agility": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Agilidad"
   },
   "air-cutter": {
     "type": "flying",
     "category": "special",
     "power": 60,
     "accuracy": 95,
-    "pp": 25
+    "pp": 25,
+    "nameEs": "Aire Afilado"
   },
   "air-slash": {
     "type": "flying",
     "category": "special",
     "power": 75,
     "accuracy": 95,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Tajo Aéreo"
   },
   "alluring-voice": {
     "type": "fairy",
     "category": "special",
     "power": 80,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Canto Encantador"
   },
   "ally-switch": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Cambio de Banda"
   },
   "amnesia": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Amnesia"
   },
   "ancient-power": {
     "type": "rock",
     "category": "special",
     "power": 60,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Poder Pasado"
   },
   "aqua-cutter": {
     "type": "water",
     "category": "physical",
     "power": 70,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Tajo Acuático"
   },
   "aqua-jet": {
     "type": "water",
     "category": "physical",
     "power": 40,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Acua Jet"
   },
   "aqua-ring": {
     "type": "water",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Acua Aro"
   },
   "aqua-tail": {
     "type": "water",
     "category": "physical",
     "power": 90,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Acua Cola"
   },
   "arm-thrust": {
     "type": "fighting",
     "category": "physical",
     "power": 15,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Empujón"
   },
   "aromatherapy": {
     "type": "grass",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Aromaterapia"
   },
   "aromatic-mist": {
     "type": "fairy",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Niebla Aromática"
   },
   "assist": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Ayuda"
   },
   "assurance": {
     "type": "dark",
     "category": "physical",
     "power": 60,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Buena Baza"
   },
   "astonish": {
     "type": "ghost",
     "category": "physical",
     "power": 30,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Impresionar"
   },
   "attack-order": {
     "type": "bug",
     "category": "physical",
     "power": 90,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Al Ataque"
   },
   "attract": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Atracción"
   },
   "aura-sphere": {
     "type": "fighting",
     "category": "special",
     "power": 80,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Esfera Aural"
   },
   "aurora-beam": {
     "type": "ice",
     "category": "special",
     "power": 65,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Rayo Aurora"
   },
   "aurora-veil": {
     "type": "ice",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Velo Aurora"
   },
   "autotomize": {
     "type": "steel",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Aligerar"
   },
   "avalanche": {
     "type": "ice",
     "category": "physical",
     "power": 60,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Alud"
   },
   "axe-kick": {
     "type": "fighting",
     "category": "physical",
     "power": 120,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Patada Hacha"
   },
   "baby-doll-eyes": {
     "type": "fairy",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Ojitos Tiernos"
   },
   "barb-barrage": {
     "type": "poison",
     "category": "physical",
     "power": 60,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Mil Púas Tóxicas"
   },
   "barrage": {
     "type": "normal",
     "category": "physical",
     "power": 15,
     "accuracy": 85,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Bombardeo"
   },
   "barrier": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Barrera"
   },
   "baton-pass": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 40
+    "pp": 40,
+    "nameEs": "Relevo"
   },
   "beat-up": {
     "type": "dark",
     "category": "physical",
     "power": null,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Paliza"
   },
   "belch": {
     "type": "poison",
     "category": "special",
     "power": 120,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Eructo"
   },
   "belly-drum": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Tambor"
   },
   "bestow": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Ofrenda"
   },
   "bide": {
     "type": "normal",
     "category": "physical",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Venganza"
   },
   "bind": {
     "type": "normal",
     "category": "physical",
     "power": 15,
     "accuracy": 85,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Atadura"
   },
   "bite": {
     "type": "dark",
     "category": "physical",
     "power": 60,
     "accuracy": 100,
-    "pp": 25
+    "pp": 25,
+    "nameEs": "Mordisco"
   },
   "blast-burn": {
     "type": "fire",
     "category": "special",
     "power": 150,
     "accuracy": 90,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Anillo Ígneo"
   },
   "blaze-kick": {
     "type": "fire",
     "category": "physical",
     "power": 85,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Patada Ígnea"
   },
   "bleakwind-storm": {
     "type": "flying",
     "category": "special",
     "power": 100,
     "accuracy": 80,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Vendaval Gélido"
   },
   "blizzard": {
     "type": "ice",
     "category": "special",
     "power": 110,
     "accuracy": 70,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Ventisca"
   },
   "block": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Bloqueo"
   },
   "blue-flare": {
     "type": "fire",
     "category": "special",
     "power": 130,
     "accuracy": 85,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Llama Azul"
   },
   "body-press": {
     "type": "fighting",
     "category": "physical",
     "power": 80,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Plancha Corporal"
   },
   "body-slam": {
     "type": "normal",
     "category": "physical",
     "power": 85,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Golpe Cuerpo"
   },
   "bolt-strike": {
     "type": "electric",
     "category": "physical",
     "power": 130,
     "accuracy": 85,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Ataque Fulgor"
   },
   "bone-club": {
     "type": "ground",
     "category": "physical",
     "power": 65,
     "accuracy": 85,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Hueso Palo"
   },
   "bone-rush": {
     "type": "ground",
     "category": "physical",
     "power": 25,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Ataque Óseo"
   },
   "bonemerang": {
     "type": "ground",
     "category": "physical",
     "power": 50,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Huesomerang"
   },
   "boomburst": {
     "type": "normal",
     "category": "special",
     "power": 140,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Estruendo"
   },
   "bounce": {
     "type": "flying",
     "category": "physical",
     "power": 85,
     "accuracy": 85,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Bote"
   },
   "branch-poke": {
     "type": "grass",
     "category": "physical",
     "power": 40,
     "accuracy": 100,
-    "pp": 40
+    "pp": 40,
+    "nameEs": "Punzada Rama"
   },
   "brave-bird": {
     "type": "flying",
     "category": "physical",
     "power": 120,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Pájaro Osado"
   },
   "breaking-swipe": {
     "type": "dragon",
     "category": "physical",
     "power": 60,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Vasto Impacto"
   },
   "brick-break": {
     "type": "fighting",
     "category": "physical",
     "power": 75,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Demolición"
   },
   "brine": {
     "type": "water",
     "category": "special",
     "power": 65,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Salmuera"
   },
   "brutal-swing": {
     "type": "dark",
     "category": "physical",
     "power": 60,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Giro Vil"
   },
   "bubble": {
     "type": "water",
     "category": "special",
     "power": 40,
     "accuracy": 100,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Burbuja"
   },
   "bubble-beam": {
     "type": "water",
     "category": "special",
     "power": 65,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Rayo Burbuja"
   },
   "bug-bite": {
     "type": "bug",
     "category": "physical",
     "power": 60,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Picadura"
   },
   "bug-buzz": {
     "type": "bug",
     "category": "special",
     "power": 90,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Zumbido"
   },
   "bulk-up": {
     "type": "fighting",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Corpulencia"
   },
   "bulldoze": {
     "type": "ground",
     "category": "physical",
     "power": 60,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Terratemblor"
   },
   "bullet-punch": {
     "type": "steel",
     "category": "physical",
     "power": 40,
     "accuracy": 100,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Puño Bala"
   },
   "bullet-seed": {
     "type": "grass",
     "category": "physical",
     "power": 25,
     "accuracy": 100,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Semilladora"
   },
   "burn-up": {
     "type": "fire",
     "category": "special",
     "power": 130,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Llama Final"
   },
   "burning-jealousy": {
     "type": "fire",
     "category": "special",
     "power": 70,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Envidia Ardiente"
   },
   "calm-mind": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Paz Mental"
   },
   "camouflage": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Camuflaje"
   },
   "captivate": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Seducción"
   },
   "charge": {
     "type": "electric",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Carga"
   },
   "charge-beam": {
     "type": "electric",
     "category": "special",
     "power": 50,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Rayo Carga"
   },
   "charm": {
     "type": "fairy",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Encanto"
   },
   "chatter": {
     "type": "flying",
     "category": "special",
     "power": 65,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Cháchara"
   },
   "chilling-water": {
     "type": "water",
     "category": "special",
     "power": 50,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Agua Fría"
   },
   "chilly-reception": {
     "type": "ice",
     "category": "status",
     "power": 0,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Fría Acogida"
   },
   "chip-away": {
     "type": "normal",
     "category": "physical",
     "power": 70,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Guardia Baja"
   },
   "circle-throw": {
     "type": "fighting",
     "category": "physical",
     "power": 60,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Llave Giro"
   },
   "clamp": {
     "type": "water",
     "category": "physical",
     "power": 35,
     "accuracy": 85,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Tenaza"
   },
   "clear-smog": {
     "type": "poison",
     "category": "special",
     "power": 50,
     "accuracy": null,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Niebla Clara"
   },
   "close-combat": {
     "type": "fighting",
     "category": "physical",
     "power": 120,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "A Bocajarro"
   },
   "coaching": {
     "type": "fighting",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Motivación"
   },
   "coil": {
     "type": "poison",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Enrosque"
   },
   "comet-punch": {
     "type": "normal",
     "category": "physical",
     "power": 18,
     "accuracy": 85,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Puño Cometa"
   },
   "comeuppance": {
     "type": "dark",
     "category": "physical",
     "power": 1,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Resarcimiento"
   },
   "confide": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Confidencia"
   },
   "confuse-ray": {
     "type": "ghost",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Rayo Confuso"
   },
   "confusion": {
     "type": "psychic",
     "category": "special",
     "power": 50,
     "accuracy": 100,
-    "pp": 25
+    "pp": 25,
+    "nameEs": "Confusión"
   },
   "constrict": {
     "type": "normal",
     "category": "physical",
     "power": 10,
     "accuracy": 100,
-    "pp": 35
+    "pp": 35,
+    "nameEs": "Restricción"
   },
   "conversion": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Conversión"
   },
   "conversion-2": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Conversión 2"
   },
   "copycat": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Copión"
   },
   "core-enforcer": {
     "type": "dragon",
     "category": "special",
     "power": 100,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Núcleo Castigo"
   },
   "corrosive-gas": {
     "type": "poison",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 40
+    "pp": 40,
+    "nameEs": "Gas Corrosivo"
   },
   "cosmic-power": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Masa Cósmica"
   },
   "cotton-guard": {
     "type": "grass",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Rizo Algodón"
   },
   "cotton-spore": {
     "type": "grass",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 40
+    "pp": 40,
+    "nameEs": "Esporagodón"
   },
   "counter": {
     "type": "fighting",
     "category": "physical",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Contraataque"
   },
   "covet": {
     "type": "normal",
     "category": "physical",
     "power": 60,
     "accuracy": 100,
-    "pp": 25
+    "pp": 25,
+    "nameEs": "Antojo"
   },
   "crabhammer": {
     "type": "water",
     "category": "physical",
     "power": 100,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Martillazo"
   },
   "crafty-shield": {
     "type": "fairy",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Truco Defensa"
   },
   "cross-chop": {
     "type": "fighting",
     "category": "physical",
     "power": 100,
     "accuracy": 80,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Tajo Cruzado"
   },
   "cross-poison": {
     "type": "poison",
     "category": "physical",
     "power": 70,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Veneno X"
   },
   "crunch": {
     "type": "dark",
     "category": "physical",
     "power": 80,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Triturar"
   },
   "crush-claw": {
     "type": "normal",
     "category": "physical",
     "power": 75,
     "accuracy": 95,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Garra Brutal"
   },
   "crush-grip": {
     "type": "normal",
     "category": "physical",
     "power": null,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Agarrón"
   },
   "curse": {
     "type": "ghost",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Maldición"
   },
   "cut": {
     "type": "normal",
     "category": "physical",
     "power": 50,
     "accuracy": 95,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Corte"
   },
   "dark-pulse": {
     "type": "dark",
     "category": "special",
     "power": 80,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Pulso Umbrío"
   },
   "dark-void": {
     "type": "dark",
     "category": "status",
     "power": null,
     "accuracy": 50,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Brecha Negra"
   },
   "darkest-lariat": {
     "type": "dark",
     "category": "physical",
     "power": 85,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Lariat Oscuro"
   },
   "dazzling-gleam": {
     "type": "fairy",
     "category": "special",
     "power": 80,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Brillo Mágico"
   },
   "defend-order": {
     "type": "bug",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "A Defender"
   },
   "defense-curl": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 40
+    "pp": 40,
+    "nameEs": "Rizo Defensa"
   },
   "defog": {
     "type": "flying",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Despejar"
   },
   "destiny-bond": {
     "type": "ghost",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Mismo Destino"
   },
   "detect": {
     "type": "fighting",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Detección"
   },
   "diamond-storm": {
     "type": "rock",
     "category": "physical",
     "power": 100,
     "accuracy": 95,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Tormenta de Diamantes"
   },
   "dig": {
     "type": "ground",
     "category": "physical",
     "power": 80,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Excavar"
   },
   "disable": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Anulación"
   },
   "disarming-voice": {
     "type": "fairy",
     "category": "special",
     "power": 40,
     "accuracy": null,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Voz Cautivadora"
   },
   "discharge": {
     "type": "electric",
     "category": "special",
     "power": 80,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Chispazo"
   },
   "dive": {
     "type": "water",
     "category": "physical",
     "power": 80,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Buceo"
   },
   "dizzy-punch": {
     "type": "normal",
     "category": "physical",
     "power": 70,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Puño Mareo"
   },
   "doom-desire": {
     "type": "steel",
     "category": "special",
     "power": 140,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Deseo Oculto"
   },
   "double-edge": {
     "type": "normal",
     "category": "physical",
     "power": 120,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Doble Filo"
   },
   "double-hit": {
     "type": "normal",
     "category": "physical",
     "power": 35,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Doble Golpe"
   },
   "double-kick": {
     "type": "fighting",
     "category": "physical",
     "power": 30,
     "accuracy": 100,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Doble Patada"
   },
   "double-slap": {
     "type": "normal",
     "category": "physical",
     "power": 15,
     "accuracy": 85,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Doble Bofetón"
   },
   "double-team": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Doble Equipo"
   },
   "draco-meteor": {
     "type": "dragon",
     "category": "special",
     "power": 130,
     "accuracy": 90,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Cometa Draco"
   },
   "dragon-ascent": {
     "type": "flying",
     "category": "physical",
     "power": 120,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Ascenso Draco"
   },
   "dragon-breath": {
     "type": "dragon",
     "category": "special",
     "power": 60,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Dragoaliento"
   },
   "dragon-cheer": {
     "type": "dragon",
     "category": "status",
     "power": 0,
     "accuracy": 0,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Bramido Dragón"
   },
   "dragon-claw": {
     "type": "dragon",
     "category": "physical",
     "power": 80,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Garra Dragón"
   },
   "dragon-dance": {
     "type": "dragon",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Danza Dragón"
   },
   "dragon-hammer": {
     "type": "dragon",
     "category": "physical",
     "power": 90,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Martillo Dragón"
   },
   "dragon-pulse": {
     "type": "dragon",
     "category": "special",
     "power": 85,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Pulso Dragón"
   },
   "dragon-rage": {
     "type": "dragon",
     "category": "special",
     "power": null,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Furia Dragón"
   },
   "dragon-rush": {
     "type": "dragon",
     "category": "physical",
     "power": 100,
     "accuracy": 75,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Carga Dragón"
   },
   "dragon-tail": {
     "type": "dragon",
     "category": "physical",
     "power": 60,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Cola Dragón"
   },
   "drain-punch": {
     "type": "fighting",
     "category": "physical",
     "power": 75,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Puño Drenaje"
   },
   "draining-kiss": {
     "type": "fairy",
     "category": "special",
     "power": 50,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Beso Drenaje"
   },
   "dream-eater": {
     "type": "psychic",
     "category": "special",
     "power": 100,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Comesueños"
   },
   "drill-peck": {
     "type": "flying",
     "category": "physical",
     "power": 80,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Pico Taladro"
   },
   "drill-run": {
     "type": "ground",
     "category": "physical",
     "power": 80,
     "accuracy": 95,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Taladradora"
   },
   "dual-chop": {
     "type": "dragon",
     "category": "physical",
     "power": 40,
     "accuracy": 90,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Golpe Bis"
   },
   "dual-wingbeat": {
     "type": "flying",
     "category": "physical",
     "power": 40,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Ala Bis"
   },
   "dynamic-punch": {
     "type": "fighting",
     "category": "physical",
     "power": 100,
     "accuracy": 50,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Puño Dinámico"
   },
   "earth-power": {
     "type": "ground",
     "category": "special",
     "power": 90,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Tierra Viva"
   },
   "earthquake": {
     "type": "ground",
     "category": "physical",
     "power": 100,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Terremoto"
   },
   "echoed-voice": {
     "type": "normal",
     "category": "special",
     "power": 40,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Eco Voz"
   },
   "eerie-impulse": {
     "type": "electric",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Onda Anómala"
   },
   "egg-bomb": {
     "type": "normal",
     "category": "physical",
     "power": 100,
     "accuracy": 75,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Bomba Huevo"
   },
   "electric-terrain": {
     "type": "electric",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Campo Eléctrico"
   },
   "electrify": {
     "type": "electric",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Electrificación"
   },
   "electro-ball": {
     "type": "electric",
     "category": "special",
     "power": null,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Bola Voltio"
   },
   "electroweb": {
     "type": "electric",
     "category": "special",
     "power": 55,
     "accuracy": 95,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Electrotela"
   },
   "embargo": {
     "type": "dark",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Embargo"
   },
   "ember": {
     "type": "fire",
     "category": "special",
     "power": 40,
     "accuracy": 100,
-    "pp": 25
+    "pp": 25,
+    "nameEs": "Ascuas"
   },
   "encore": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Otra Vez"
   },
   "endeavor": {
     "type": "normal",
     "category": "physical",
     "power": null,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Esfuerzo"
   },
   "endure": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Aguante"
   },
   "energy-ball": {
     "type": "grass",
     "category": "special",
     "power": 90,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Energibola"
   },
   "entrainment": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Danza Amiga"
   },
   "eruption": {
     "type": "fire",
     "category": "special",
     "power": 150,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Estallido"
   },
   "expanding-force": {
     "type": "psychic",
     "category": "special",
     "power": 80,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Vasta Fuerza"
   },
   "explosion": {
     "type": "normal",
     "category": "physical",
     "power": 250,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Explosión"
   },
   "extrasensory": {
     "type": "psychic",
     "category": "special",
     "power": 80,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Paranormal"
   },
   "extreme-speed": {
     "type": "normal",
     "category": "physical",
     "power": 80,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Velocidad Extrema"
   },
   "facade": {
     "type": "normal",
     "category": "physical",
     "power": 70,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Fachada"
   },
   "fairy-lock": {
     "type": "fairy",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Cerrojo Feérico"
   },
   "fairy-wind": {
     "type": "fairy",
     "category": "special",
     "power": 40,
     "accuracy": 100,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Viento Feérico"
   },
   "fake-out": {
     "type": "normal",
     "category": "physical",
     "power": 40,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Sorpresa"
   },
   "fake-tears": {
     "type": "dark",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Llanto Falso"
   },
   "false-swipe": {
     "type": "normal",
     "category": "physical",
     "power": 40,
     "accuracy": 100,
-    "pp": 40
+    "pp": 40,
+    "nameEs": "Falso Tortazo"
   },
   "feather-dance": {
     "type": "flying",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Danza Pluma"
   },
   "feint": {
     "type": "normal",
     "category": "physical",
     "power": 30,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Amago"
   },
   "feint-attack": {
     "type": "dark",
     "category": "physical",
     "power": 60,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Finta"
   },
   "fell-stinger": {
     "type": "bug",
     "category": "physical",
     "power": 50,
     "accuracy": 100,
-    "pp": 25
+    "pp": 25,
+    "nameEs": "Aguijón Letal"
   },
   "fiery-dance": {
     "type": "fire",
     "category": "special",
     "power": 80,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Danza Llama"
   },
   "final-gambit": {
     "type": "fighting",
     "category": "special",
     "power": null,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Sacrificio"
   },
   "fire-blast": {
     "type": "fire",
     "category": "special",
     "power": 110,
     "accuracy": 85,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Llamarada"
   },
   "fire-fang": {
     "type": "fire",
     "category": "physical",
     "power": 65,
     "accuracy": 95,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Colmillo Ígneo"
   },
   "fire-lash": {
     "type": "fire",
     "category": "physical",
     "power": 80,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Látigo Ígneo"
   },
   "fire-pledge": {
     "type": "fire",
     "category": "special",
     "power": 80,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Voto Fuego"
   },
   "fire-punch": {
     "type": "fire",
     "category": "physical",
     "power": 75,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Puño Fuego"
   },
   "fire-spin": {
     "type": "fire",
     "category": "special",
     "power": 35,
     "accuracy": 85,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Giro Fuego"
   },
   "first-impression": {
     "type": "bug",
     "category": "physical",
     "power": 90,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Escaramuza"
   },
   "fissure": {
     "type": "ground",
     "category": "physical",
     "power": null,
     "accuracy": 30,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Fisura"
   },
   "flail": {
     "type": "normal",
     "category": "physical",
     "power": null,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Azote"
   },
   "flame-burst": {
     "type": "fire",
     "category": "special",
     "power": 70,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Pirotecnia"
   },
   "flame-charge": {
     "type": "fire",
     "category": "physical",
     "power": 50,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Nitrocarga"
   },
   "flame-wheel": {
     "type": "fire",
     "category": "physical",
     "power": 60,
     "accuracy": 100,
-    "pp": 25
+    "pp": 25,
+    "nameEs": "Rueda Fuego"
   },
   "flamethrower": {
     "type": "fire",
     "category": "special",
     "power": 90,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Lanzallamas"
   },
   "flare-blitz": {
     "type": "fire",
     "category": "physical",
     "power": 120,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Envite Ígneo"
   },
   "flash": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Destello"
   },
   "flash-cannon": {
     "type": "steel",
     "category": "special",
     "power": 80,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Cañón Resplandor"
   },
   "flatter": {
     "type": "dark",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Camelo"
   },
   "fling": {
     "type": "dark",
     "category": "physical",
     "power": null,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Lanzamiento"
   },
   "flip-turn": {
     "type": "water",
     "category": "physical",
     "power": 60,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Viraje"
   },
   "flower-shield": {
     "type": "fairy",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Defensa Floral"
   },
   "fly": {
     "type": "flying",
     "category": "physical",
     "power": 90,
     "accuracy": 95,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Vuelo"
   },
   "flying-press": {
     "type": "fighting",
     "category": "physical",
     "power": 100,
     "accuracy": 95,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Plancha Voladora"
   },
   "focus-blast": {
     "type": "fighting",
     "category": "special",
     "power": 120,
     "accuracy": 70,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Onda Certera"
   },
   "focus-energy": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Foco Energía"
   },
   "focus-punch": {
     "type": "fighting",
     "category": "physical",
     "power": 150,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Puño Certero"
   },
   "follow-me": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Señuelo"
   },
   "force-palm": {
     "type": "fighting",
     "category": "physical",
     "power": 60,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Palmeo"
   },
   "foresight": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 40
+    "pp": 40,
+    "nameEs": "Profecía"
   },
   "forests-curse": {
     "type": "grass",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Condena Silvana"
   },
   "foul-play": {
     "type": "dark",
     "category": "physical",
     "power": 95,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Juego Sucio"
   },
   "freeze-dry": {
     "type": "ice",
     "category": "special",
     "power": 70,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Liofilización"
   },
   "frenzy-plant": {
     "type": "grass",
     "category": "special",
     "power": 150,
     "accuracy": 90,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Planta Feroz"
   },
   "frost-breath": {
     "type": "ice",
     "category": "special",
     "power": 60,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Vaho Gélido"
   },
   "frustration": {
     "type": "normal",
     "category": "physical",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Frustración"
   },
   "fury-attack": {
     "type": "normal",
     "category": "physical",
     "power": 15,
     "accuracy": 85,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Ataque Furia"
   },
   "fury-cutter": {
     "type": "bug",
     "category": "physical",
     "power": 40,
     "accuracy": 95,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Corte Furia"
   },
   "fury-swipes": {
     "type": "normal",
     "category": "physical",
     "power": 18,
     "accuracy": 80,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Golpes Furia"
   },
   "fusion-bolt": {
     "type": "electric",
     "category": "physical",
     "power": 100,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Rayo Fusión"
   },
   "fusion-flare": {
     "type": "fire",
     "category": "special",
     "power": 100,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Llama Fusión"
   },
   "future-sight": {
     "type": "psychic",
     "category": "special",
     "power": 120,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Premonición"
   },
   "gastro-acid": {
     "type": "poison",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Bilis"
   },
   "gear-grind": {
     "type": "steel",
     "category": "physical",
     "power": 50,
     "accuracy": 85,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Rueda Doble"
   },
   "gear-up": {
     "type": "steel",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Piñón Auxiliar"
   },
   "geomancy": {
     "type": "fairy",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Geocontrol"
   },
   "giga-drain": {
     "type": "grass",
     "category": "special",
     "power": 75,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Gigadrenado"
   },
   "giga-impact": {
     "type": "normal",
     "category": "physical",
     "power": 150,
     "accuracy": 90,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Gigaimpacto"
   },
   "glaciate": {
     "type": "ice",
     "category": "special",
     "power": 65,
     "accuracy": 95,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Mundo Gélido"
   },
   "glare": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Deslumbrar"
   },
   "grass-knot": {
     "type": "grass",
     "category": "special",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Hierba Lazo"
   },
   "grass-pledge": {
     "type": "grass",
     "category": "special",
     "power": 80,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Voto Planta"
   },
   "grass-whistle": {
     "type": "grass",
     "category": "status",
     "power": null,
     "accuracy": 55,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Silbato"
   },
   "grassy-glide": {
     "type": "grass",
     "category": "physical",
     "power": 55,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Fitoimpulso"
   },
   "grassy-terrain": {
     "type": "grass",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Campo de Hierba"
   },
   "gravity": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Gravedad"
   },
   "growl": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 40
+    "pp": 40,
+    "nameEs": "Gruñido"
   },
   "growth": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Desarrollo"
   },
   "grudge": {
     "type": "ghost",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Rabia"
   },
   "guard-split": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Isoguardia"
   },
   "guard-swap": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Cambiadefensa"
   },
   "guillotine": {
     "type": "normal",
     "category": "physical",
     "power": null,
     "accuracy": 30,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Guillotina"
   },
   "gunk-shot": {
     "type": "poison",
     "category": "physical",
     "power": 120,
     "accuracy": 80,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Lanzamugre"
   },
   "gust": {
     "type": "flying",
     "category": "special",
     "power": 40,
     "accuracy": 100,
-    "pp": 35
+    "pp": 35,
+    "nameEs": "Tornado"
   },
   "gyro-ball": {
     "type": "steel",
     "category": "physical",
     "power": null,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Giro Bola"
   },
   "hail": {
     "type": "ice",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Granizo"
   },
   "hammer-arm": {
     "type": "fighting",
     "category": "physical",
     "power": 100,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Machada"
   },
   "hard-press": {
     "type": "steel",
     "category": "physical",
     "power": 0,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Prensa Metálica"
   },
   "harden": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Fortaleza"
   },
   "haze": {
     "type": "ice",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Niebla"
   },
   "head-charge": {
     "type": "normal",
     "category": "physical",
     "power": 120,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Ariete"
   },
   "head-smash": {
     "type": "rock",
     "category": "physical",
     "power": 150,
     "accuracy": 80,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Testarazo"
   },
   "headbutt": {
     "type": "normal",
     "category": "physical",
     "power": 70,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Golpe Cabeza"
   },
   "headlong-rush": {
     "type": "ground",
     "category": "physical",
     "power": 120,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Arremetida"
   },
   "heal-bell": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Cascabel Cura"
   },
   "heal-block": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Anticura"
   },
   "heal-order": {
     "type": "bug",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Auxilio"
   },
   "heal-pulse": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Pulso Cura"
   },
   "healing-wish": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Deseo Cura"
   },
   "heart-stamp": {
     "type": "psychic",
     "category": "physical",
     "power": 60,
     "accuracy": 100,
-    "pp": 25
+    "pp": 25,
+    "nameEs": "Arrumaco"
   },
   "heart-swap": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Cambiaalmas"
   },
   "heat-crash": {
     "type": "fire",
     "category": "physical",
     "power": null,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Golpe Calor"
   },
   "heat-wave": {
     "type": "fire",
     "category": "special",
     "power": 95,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Onda Ígnea"
   },
   "heavy-slam": {
     "type": "steel",
     "category": "physical",
     "power": null,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Cuerpo Pesado"
   },
   "helping-hand": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Refuerzo"
   },
   "hex": {
     "type": "ghost",
     "category": "special",
     "power": 65,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Infortunio"
   },
   "hidden-power": {
     "type": "normal",
     "category": "special",
     "power": 60,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Poder Oculto"
   },
   "high-horsepower": {
     "type": "ground",
     "category": "physical",
     "power": 95,
     "accuracy": 95,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Fuerza Equina"
   },
   "high-jump-kick": {
     "type": "fighting",
     "category": "physical",
     "power": 130,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Patada Salto Alta"
   },
   "hone-claws": {
     "type": "dark",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Afilagarras"
   },
   "horn-attack": {
     "type": "normal",
     "category": "physical",
     "power": 65,
     "accuracy": 100,
-    "pp": 25
+    "pp": 25,
+    "nameEs": "Cornada"
   },
   "horn-drill": {
     "type": "normal",
     "category": "physical",
     "power": null,
     "accuracy": 30,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Perforador"
   },
   "horn-leech": {
     "type": "grass",
     "category": "physical",
     "power": 75,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Asta Drenaje"
   },
   "howl": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 40
+    "pp": 40,
+    "nameEs": "Aullido"
   },
   "hurricane": {
     "type": "flying",
     "category": "special",
     "power": 110,
     "accuracy": 70,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Vendaval"
   },
   "hydro-cannon": {
     "type": "water",
     "category": "special",
     "power": 150,
     "accuracy": 90,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Hidrocañón"
   },
   "hydro-pump": {
     "type": "water",
     "category": "special",
     "power": 110,
     "accuracy": 80,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Hidrobomba"
   },
   "hyper-beam": {
     "type": "normal",
     "category": "special",
     "power": 150,
     "accuracy": 90,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Hiperrayo"
   },
   "hyper-drill": {
     "type": "normal",
     "category": "physical",
     "power": 100,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Hipertaladro"
   },
   "hyper-fang": {
     "type": "normal",
     "category": "physical",
     "power": 80,
     "accuracy": 90,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Hipercolmillo"
   },
   "hyper-voice": {
     "type": "normal",
     "category": "special",
     "power": 90,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Vozarrón"
   },
   "hyperspace-hole": {
     "type": "psychic",
     "category": "special",
     "power": 80,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Paso Dimensional"
   },
   "hypnosis": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": 60,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Hipnosis"
   },
   "ice-ball": {
     "type": "ice",
     "category": "physical",
     "power": 30,
     "accuracy": 90,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Bola Hielo"
   },
   "ice-beam": {
     "type": "ice",
     "category": "special",
     "power": 90,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Rayo Hielo"
   },
   "ice-fang": {
     "type": "ice",
     "category": "physical",
     "power": 65,
     "accuracy": 95,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Colmillo Hielo"
   },
   "ice-punch": {
     "type": "ice",
     "category": "physical",
     "power": 75,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Puño Hielo"
   },
   "ice-shard": {
     "type": "ice",
     "category": "physical",
     "power": 40,
     "accuracy": 100,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Esquirla Helada"
   },
   "ice-spinner": {
     "type": "ice",
     "category": "physical",
     "power": 80,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Pirueta Helada"
   },
   "icicle-crash": {
     "type": "ice",
     "category": "physical",
     "power": 85,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Chuzos"
   },
   "icicle-spear": {
     "type": "ice",
     "category": "physical",
     "power": 25,
     "accuracy": 100,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Carámbano"
   },
   "icy-wind": {
     "type": "ice",
     "category": "special",
     "power": 55,
     "accuracy": 95,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Viento Hielo"
   },
   "imprison": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Sellar"
   },
   "incinerate": {
     "type": "fire",
     "category": "special",
     "power": 60,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Calcinación"
   },
   "inferno": {
     "type": "fire",
     "category": "special",
     "power": 100,
     "accuracy": 50,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Infierno"
   },
   "infestation": {
     "type": "bug",
     "category": "special",
     "power": 20,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Acoso"
   },
   "ingrain": {
     "type": "grass",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Arraigo"
   },
   "ion-deluge": {
     "type": "electric",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 25
+    "pp": 25,
+    "nameEs": "Cortina Plasma"
   },
   "iron-defense": {
     "type": "steel",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Defensa Férrea"
   },
   "iron-head": {
     "type": "steel",
     "category": "physical",
     "power": 80,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Cabeza de Hierro"
   },
   "iron-tail": {
     "type": "steel",
     "category": "physical",
     "power": 100,
     "accuracy": 75,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Cola Férrea"
   },
   "judgment": {
     "type": "normal",
     "category": "special",
     "power": 100,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Sentencia"
   },
   "jump-kick": {
     "type": "fighting",
     "category": "physical",
     "power": 100,
     "accuracy": 95,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Patada Salto"
   },
   "karate-chop": {
     "type": "fighting",
     "category": "physical",
     "power": 50,
     "accuracy": 100,
-    "pp": 25
+    "pp": 25,
+    "nameEs": "Golpe Kárate"
   },
   "kinesis": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": 80,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Kinético"
   },
   "kings-shield": {
     "type": "steel",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Escudo Real"
   },
   "knock-off": {
     "type": "dark",
     "category": "physical",
     "power": 65,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Desarme"
   },
   "lands-wrath": {
     "type": "ground",
     "category": "physical",
     "power": 90,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Fuerza Telúrica"
   },
   "laser-focus": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Aguzar"
   },
   "lash-out": {
     "type": "dark",
     "category": "physical",
     "power": 75,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Desahogo"
   },
   "last-resort": {
     "type": "normal",
     "category": "physical",
     "power": 140,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Última Baza"
   },
   "lava-plume": {
     "type": "fire",
     "category": "special",
     "power": 80,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Humareda"
   },
   "leaf-blade": {
     "type": "grass",
     "category": "physical",
     "power": 90,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Hoja Aguda"
   },
   "leaf-storm": {
     "type": "grass",
     "category": "special",
     "power": 130,
     "accuracy": 90,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Lluevehojas"
   },
   "leaf-tornado": {
     "type": "grass",
     "category": "special",
     "power": 65,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Ciclón de Hojas"
   },
   "leafage": {
     "type": "grass",
     "category": "physical",
     "power": 40,
     "accuracy": 100,
-    "pp": 40
+    "pp": 40,
+    "nameEs": "Follaje"
   },
   "leech-life": {
     "type": "bug",
     "category": "physical",
     "power": 80,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Chupavidas"
   },
   "leech-seed": {
     "type": "grass",
     "category": "status",
     "power": null,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Drenadoras"
   },
   "leer": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Malicioso"
   },
   "lick": {
     "type": "ghost",
     "category": "physical",
     "power": 30,
     "accuracy": 100,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Lengüetazo"
   },
   "life-dew": {
     "type": "water",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Gota Vital"
   },
   "light-screen": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Pantalla de Luz"
   },
   "liquidation": {
     "type": "water",
     "category": "physical",
     "power": 85,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Hidroariete"
   },
   "lock-on": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Fijar Blanco"
   },
   "lovely-kiss": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": 75,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Beso Amoroso"
   },
   "low-kick": {
     "type": "fighting",
     "category": "physical",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Patada Baja"
   },
   "low-sweep": {
     "type": "fighting",
     "category": "physical",
     "power": 65,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Puntapié"
   },
   "lucky-chant": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Conjuro"
   },
   "lunar-blessing": {
     "type": "psychic",
     "category": "status",
     "power": 0,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Plegaria Lunar"
   },
   "lunar-dance": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Danza Lunar"
   },
   "lunge": {
     "type": "bug",
     "category": "physical",
     "power": 80,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Plancha"
   },
   "luster-purge": {
     "type": "psychic",
     "category": "special",
     "power": 95,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Resplandor"
   },
   "mach-punch": {
     "type": "fighting",
     "category": "physical",
     "power": 40,
     "accuracy": 100,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Ultrapuño"
   },
   "magic-coat": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Capa Mágica"
   },
   "magic-room": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Zona Mágica"
   },
   "magical-leaf": {
     "type": "grass",
     "category": "special",
     "power": 60,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Hoja Mágica"
   },
   "magma-storm": {
     "type": "fire",
     "category": "special",
     "power": 100,
     "accuracy": 75,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Lluvia Ígnea"
   },
   "magnet-bomb": {
     "type": "steel",
     "category": "physical",
     "power": 60,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Bomba Imán"
   },
   "magnet-rise": {
     "type": "electric",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Levitón"
   },
   "magnetic-flux": {
     "type": "electric",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Aura Magnética"
   },
   "magnitude": {
     "type": "ground",
     "category": "physical",
     "power": null,
     "accuracy": 100,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Magnitud"
   },
   "mat-block": {
     "type": "fighting",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Escudo Tatami"
   },
   "me-first": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Yo Primero"
   },
   "mean-look": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Mal de Ojo"
   },
   "meditate": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 40
+    "pp": 40,
+    "nameEs": "Meditación"
   },
   "mega-drain": {
     "type": "grass",
     "category": "special",
     "power": 40,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Megaagotar"
   },
   "mega-kick": {
     "type": "normal",
     "category": "physical",
     "power": 120,
     "accuracy": 75,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Megapatada"
   },
   "mega-punch": {
     "type": "normal",
     "category": "physical",
     "power": 80,
     "accuracy": 85,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Megapuño"
   },
   "megahorn": {
     "type": "bug",
     "category": "physical",
     "power": 120,
     "accuracy": 85,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Megacuerno"
   },
   "memento": {
     "type": "dark",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Legado"
   },
   "metal-burst": {
     "type": "steel",
     "category": "physical",
     "power": null,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Represión Metal"
   },
   "metal-claw": {
     "type": "steel",
     "category": "physical",
     "power": 50,
     "accuracy": 95,
-    "pp": 35
+    "pp": 35,
+    "nameEs": "Garra Metal"
   },
   "metal-sound": {
     "type": "steel",
     "category": "status",
     "power": null,
     "accuracy": 85,
-    "pp": 40
+    "pp": 40,
+    "nameEs": "Eco Metálico"
   },
   "meteor-beam": {
     "type": "rock",
     "category": "special",
     "power": 120,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Rayo Meteórico"
   },
   "meteor-mash": {
     "type": "steel",
     "category": "physical",
     "power": 90,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Puño Meteoro"
   },
   "metronome": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Metrónomo"
   },
   "milk-drink": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Batido"
   },
   "mimic": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Mimético"
   },
   "mind-reader": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Telépata"
   },
   "minimize": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Reducción"
   },
   "miracle-eye": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 40
+    "pp": 40,
+    "nameEs": "Gran Ojo"
   },
   "mirror-coat": {
     "type": "psychic",
     "category": "special",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Manto Espejo"
   },
   "mirror-move": {
     "type": "flying",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Espejo"
   },
   "mirror-shot": {
     "type": "steel",
     "category": "special",
     "power": 65,
     "accuracy": 85,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Disparo Espejo"
   },
   "mist": {
     "type": "ice",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Neblina"
   },
   "mist-ball": {
     "type": "psychic",
     "category": "special",
     "power": 95,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Bola Neblina"
   },
   "misty-explosion": {
     "type": "fairy",
     "category": "special",
     "power": 100,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Bruma Explosiva"
   },
   "misty-terrain": {
     "type": "fairy",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Campo de Niebla"
   },
   "moonblast": {
     "type": "fairy",
     "category": "special",
     "power": 95,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Fuerza Lunar"
   },
   "moonlight": {
     "type": "fairy",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Luz Lunar"
   },
   "morning-sun": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Sol Matinal"
   },
   "mud-bomb": {
     "type": "ground",
     "category": "special",
     "power": 65,
     "accuracy": 85,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Bomba Fango"
   },
   "mud-shot": {
     "type": "ground",
     "category": "special",
     "power": 55,
     "accuracy": 95,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Disparo Lodo"
   },
   "mud-slap": {
     "type": "ground",
     "category": "special",
     "power": 20,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Bofetón Lodo"
   },
   "mud-sport": {
     "type": "ground",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Chapoteo Lodo"
   },
   "muddy-water": {
     "type": "water",
     "category": "special",
     "power": 90,
     "accuracy": 85,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Agua Lodosa"
   },
   "mystical-fire": {
     "type": "fire",
     "category": "special",
     "power": 75,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Llama Embrujada"
   },
   "mystical-power": {
     "type": "psychic",
     "category": "special",
     "power": 70,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Poder Místico"
   },
   "nasty-plot": {
     "type": "dark",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Maquinación"
   },
   "natural-gift": {
     "type": "normal",
     "category": "physical",
     "power": null,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Don Natural"
   },
   "nature-power": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Adaptación"
   },
   "needle-arm": {
     "type": "grass",
     "category": "physical",
     "power": 60,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Brazo Pincho"
   },
   "night-daze": {
     "type": "dark",
     "category": "special",
     "power": 85,
     "accuracy": 95,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Pulso Noche"
   },
   "night-shade": {
     "type": "ghost",
     "category": "special",
     "power": null,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Tinieblas"
   },
   "night-slash": {
     "type": "dark",
     "category": "physical",
     "power": 70,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Tajo Umbrío"
   },
   "nightmare": {
     "type": "ghost",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Pesadilla"
   },
   "noble-roar": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Rugido de Guerra"
   },
   "nuzzle": {
     "type": "electric",
     "category": "physical",
     "power": 20,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Moflete Estático"
   },
   "oblivion-wing": {
     "type": "flying",
     "category": "special",
     "power": 80,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Ala Mortífera"
   },
   "octazooka": {
     "type": "water",
     "category": "special",
     "power": 65,
     "accuracy": 85,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Pulpocañón"
   },
   "odor-sleuth": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 40
+    "pp": 40,
+    "nameEs": "Rastreo"
   },
   "ominous-wind": {
     "type": "ghost",
     "category": "special",
     "power": 60,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Viento Aciago"
   },
   "origin-pulse": {
     "type": "water",
     "category": "special",
     "power": 110,
     "accuracy": 85,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Pulso Primigenio"
   },
   "outrage": {
     "type": "dragon",
     "category": "physical",
     "power": 120,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Enfado"
   },
   "overheat": {
     "type": "fire",
     "category": "special",
     "power": 130,
     "accuracy": 90,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Sofoco"
   },
   "pain-split": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Divide Dolor"
   },
   "parabolic-charge": {
     "type": "electric",
     "category": "special",
     "power": 65,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Carga Parábola"
   },
   "parting-shot": {
     "type": "dark",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Última Palabra"
   },
   "pay-day": {
     "type": "normal",
     "category": "physical",
     "power": 40,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Día de Pago"
   },
   "payback": {
     "type": "dark",
     "category": "physical",
     "power": 50,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Vendetta"
   },
   "peck": {
     "type": "flying",
     "category": "physical",
     "power": 35,
     "accuracy": 100,
-    "pp": 35
+    "pp": 35,
+    "nameEs": "Picotazo"
   },
   "perish-song": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Canto Mortal"
   },
   "petal-blizzard": {
     "type": "grass",
     "category": "physical",
     "power": 90,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Tormenta Floral"
   },
   "petal-dance": {
     "type": "grass",
     "category": "special",
     "power": 120,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Danza Pétalo"
   },
   "phantom-force": {
     "type": "ghost",
     "category": "physical",
     "power": 90,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Golpe Fantasma"
   },
   "pin-missile": {
     "type": "bug",
     "category": "physical",
     "power": 25,
     "accuracy": 95,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Pin Misil"
   },
   "play-nice": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Camaradería"
   },
   "play-rough": {
     "type": "fairy",
     "category": "physical",
     "power": 90,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Carantoña"
   },
   "pluck": {
     "type": "flying",
     "category": "physical",
     "power": 60,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Picoteo"
   },
   "poison-fang": {
     "type": "poison",
     "category": "physical",
     "power": 50,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Colmillo Veneno"
   },
   "poison-gas": {
     "type": "poison",
     "category": "status",
     "power": null,
     "accuracy": 90,
-    "pp": 40
+    "pp": 40,
+    "nameEs": "Gas Venenoso"
   },
   "poison-jab": {
     "type": "poison",
     "category": "physical",
     "power": 80,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Puya Nociva"
   },
   "poison-powder": {
     "type": "poison",
     "category": "status",
     "power": null,
     "accuracy": 75,
-    "pp": 35
+    "pp": 35,
+    "nameEs": "Polvo Veneno"
   },
   "poison-sting": {
     "type": "poison",
     "category": "physical",
     "power": 15,
     "accuracy": 100,
-    "pp": 35
+    "pp": 35,
+    "nameEs": "Picotazo Veneno"
   },
   "poison-tail": {
     "type": "poison",
     "category": "physical",
     "power": 50,
     "accuracy": 100,
-    "pp": 25
+    "pp": 25,
+    "nameEs": "Cola Veneno"
   },
   "pollen-puff": {
     "type": "bug",
     "category": "special",
     "power": 90,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Bola de Polen"
   },
   "poltergeist": {
     "type": "ghost",
     "category": "physical",
     "power": 110,
     "accuracy": 90,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Poltergeist"
   },
   "pounce": {
     "type": "bug",
     "category": "physical",
     "power": 50,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Brinco"
   },
   "pound": {
     "type": "normal",
     "category": "physical",
     "power": 40,
     "accuracy": 100,
-    "pp": 35
+    "pp": 35,
+    "nameEs": "Destructor"
   },
   "powder": {
     "type": "bug",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Polvo Explosivo"
   },
   "powder-snow": {
     "type": "ice",
     "category": "special",
     "power": 40,
     "accuracy": 100,
-    "pp": 25
+    "pp": 25,
+    "nameEs": "Nieve Polvo"
   },
   "power-gem": {
     "type": "rock",
     "category": "special",
     "power": 80,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Joya de Luz"
   },
   "power-split": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Isofuerza"
   },
   "power-swap": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Cambiafuerza"
   },
   "power-trick": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Truco Fuerza"
   },
   "power-trip": {
     "type": "dark",
     "category": "physical",
     "power": 20,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Chulería"
   },
   "power-up-punch": {
     "type": "fighting",
     "category": "physical",
     "power": 40,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Puño Incremento"
   },
   "power-whip": {
     "type": "grass",
     "category": "physical",
     "power": 120,
     "accuracy": 85,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Latigazo"
   },
   "precipice-blades": {
     "type": "ground",
     "category": "physical",
     "power": 120,
     "accuracy": 85,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Filo del Abismo"
   },
   "present": {
     "type": "normal",
     "category": "physical",
     "power": null,
     "accuracy": 90,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Presente"
   },
   "protect": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Protección"
   },
   "psybeam": {
     "type": "psychic",
     "category": "special",
     "power": 65,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Psicorrayo"
   },
   "psych-up": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Autosugestión"
   },
   "psychic": {
     "type": "psychic",
     "category": "special",
     "power": 90,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Psíquico"
   },
   "psychic-fangs": {
     "type": "psychic",
     "category": "physical",
     "power": 85,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Psicocolmillo"
   },
   "psychic-noise": {
     "type": "psychic",
     "category": "special",
     "power": 75,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Psicorruido"
   },
   "psychic-terrain": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Campo Psíquico"
   },
   "psycho-boost": {
     "type": "psychic",
     "category": "special",
     "power": 140,
     "accuracy": 90,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Psicoataque"
   },
   "psycho-cut": {
     "type": "psychic",
     "category": "physical",
     "power": 70,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Psicocorte"
   },
   "psycho-shift": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Psicocambio"
   },
   "psyshield-bash": {
     "type": "psychic",
     "category": "physical",
     "power": 70,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Asalto Barrera"
   },
   "psyshock": {
     "type": "psychic",
     "category": "special",
     "power": 80,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Psicocarga"
   },
   "psystrike": {
     "type": "psychic",
     "category": "special",
     "power": 100,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Onda Mental"
   },
   "psywave": {
     "type": "psychic",
     "category": "special",
     "power": null,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Psicoonda"
   },
   "punishment": {
     "type": "dark",
     "category": "physical",
     "power": null,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Castigo"
   },
   "pursuit": {
     "type": "dark",
     "category": "physical",
     "power": 40,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Persecución"
   },
   "quash": {
     "type": "dark",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Último Lugar"
   },
   "quick-attack": {
     "type": "normal",
     "category": "physical",
     "power": 40,
     "accuracy": 100,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Ataque Rápido"
   },
   "quick-guard": {
     "type": "fighting",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Anticipo"
   },
   "quiver-dance": {
     "type": "bug",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Danza Aleteo"
   },
   "rage": {
     "type": "normal",
     "category": "physical",
     "power": 20,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Furia"
   },
   "rage-fist": {
     "type": "ghost",
     "category": "physical",
     "power": 50,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Puño Furia"
   },
   "rage-powder": {
     "type": "bug",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Polvo Ira"
   },
   "raging-bull": {
     "type": "normal",
     "category": "physical",
     "power": 90,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Furia Taurina"
   },
   "raging-fury": {
     "type": "fire",
     "category": "physical",
     "power": 120,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Erupción de Ira"
   },
   "rain-dance": {
     "type": "water",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Danza Lluvia"
   },
   "rapid-spin": {
     "type": "normal",
     "category": "physical",
     "power": 50,
     "accuracy": 100,
-    "pp": 40
+    "pp": 40,
+    "nameEs": "Giro Rápido"
   },
   "razor-leaf": {
     "type": "grass",
     "category": "physical",
     "power": 55,
     "accuracy": 95,
-    "pp": 25
+    "pp": 25,
+    "nameEs": "Hoja Afilada"
   },
   "razor-shell": {
     "type": "water",
     "category": "physical",
     "power": 75,
     "accuracy": 95,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Concha Filo"
   },
   "razor-wind": {
     "type": "normal",
     "category": "special",
     "power": 80,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Viento Cortante"
   },
   "recover": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Recuperación"
   },
   "recycle": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Reciclaje"
   },
   "reflect": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Reflejo"
   },
   "reflect-type": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Clonatipo"
   },
   "refresh": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Alivio"
   },
   "relic-song": {
     "type": "normal",
     "category": "special",
     "power": 75,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Canto Arcaico"
   },
   "rest": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Descanso"
   },
   "retaliate": {
     "type": "normal",
     "category": "physical",
     "power": 70,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Represalia"
   },
   "return": {
     "type": "normal",
     "category": "physical",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Retribución"
   },
   "revenge": {
     "type": "fighting",
     "category": "physical",
     "power": 60,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Desquite"
   },
   "reversal": {
     "type": "fighting",
     "category": "physical",
     "power": null,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Inversión"
   },
   "rising-voltage": {
     "type": "electric",
     "category": "special",
     "power": 70,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Alto Voltaje"
   },
   "roar": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Rugido"
   },
   "roar-of-time": {
     "type": "dragon",
     "category": "special",
     "power": 150,
     "accuracy": 90,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Distorsión"
   },
   "rock-blast": {
     "type": "rock",
     "category": "physical",
     "power": 25,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Pedrada"
   },
   "rock-climb": {
     "type": "normal",
     "category": "physical",
     "power": 90,
     "accuracy": 85,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Treparrocas"
   },
   "rock-polish": {
     "type": "rock",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Pulimento"
   },
   "rock-slide": {
     "type": "rock",
     "category": "physical",
     "power": 75,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Avalancha"
   },
   "rock-smash": {
     "type": "fighting",
     "category": "physical",
     "power": 40,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Golpe Roca"
   },
   "rock-throw": {
     "type": "rock",
     "category": "physical",
     "power": 50,
     "accuracy": 90,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Lanzarrocas"
   },
   "rock-tomb": {
     "type": "rock",
     "category": "physical",
     "power": 60,
     "accuracy": 95,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Tumba Rocas"
   },
   "rock-wrecker": {
     "type": "rock",
     "category": "physical",
     "power": 150,
     "accuracy": 90,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Romperrocas"
   },
   "role-play": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Imitación"
   },
   "rolling-kick": {
     "type": "fighting",
     "category": "physical",
     "power": 60,
     "accuracy": 85,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Patada Giro"
   },
   "rollout": {
     "type": "rock",
     "category": "physical",
     "power": 30,
     "accuracy": 90,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Rodar"
   },
   "roost": {
     "type": "flying",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Respiro"
   },
   "rototiller": {
     "type": "ground",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Fertilizante"
   },
   "round": {
     "type": "normal",
     "category": "special",
     "power": 60,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Canon"
   },
   "sacred-fire": {
     "type": "fire",
     "category": "physical",
     "power": 100,
     "accuracy": 95,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Fuego Sagrado"
   },
   "sacred-sword": {
     "type": "fighting",
     "category": "physical",
     "power": 90,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Espada Santa"
   },
   "safeguard": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 25
+    "pp": 25,
+    "nameEs": "Velo Sagrado"
   },
   "sand-attack": {
     "type": "ground",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Ataque Arena"
   },
   "sand-tomb": {
     "type": "ground",
     "category": "physical",
     "power": 35,
     "accuracy": 85,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Bucle Arena"
   },
   "sandsear-storm": {
     "type": "ground",
     "category": "special",
     "power": 100,
     "accuracy": 80,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Simún de Arena"
   },
   "sandstorm": {
     "type": "rock",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Tormenta de Arena"
   },
   "scald": {
     "type": "water",
     "category": "special",
     "power": 80,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Escaldar"
   },
   "scale-shot": {
     "type": "dragon",
     "category": "physical",
     "power": 25,
     "accuracy": 90,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Ráfaga Escamas"
   },
   "scary-face": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Cara Susto"
   },
   "scorching-sands": {
     "type": "ground",
     "category": "special",
     "power": 70,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Arenas Ardientes"
   },
   "scratch": {
     "type": "normal",
     "category": "physical",
     "power": 40,
     "accuracy": 100,
-    "pp": 35
+    "pp": 35,
+    "nameEs": "Arañazo"
   },
   "screech": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": 85,
-    "pp": 40
+    "pp": 40,
+    "nameEs": "Chirrido"
   },
   "searing-shot": {
     "type": "fire",
     "category": "special",
     "power": 100,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Bomba Ígnea"
   },
   "secret-power": {
     "type": "normal",
     "category": "physical",
     "power": 70,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Daño Secreto"
   },
   "secret-sword": {
     "type": "fighting",
     "category": "special",
     "power": 85,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Sable Místico"
   },
   "seed-bomb": {
     "type": "grass",
     "category": "physical",
     "power": 80,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Bomba Germen"
   },
   "seed-flare": {
     "type": "grass",
     "category": "special",
     "power": 120,
     "accuracy": 85,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Fulgor Semilla"
   },
   "seismic-toss": {
     "type": "fighting",
     "category": "physical",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Sísmico"
   },
   "self-destruct": {
     "type": "normal",
     "category": "physical",
     "power": 200,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Autodestrucción"
   },
   "shadow-ball": {
     "type": "ghost",
     "category": "special",
     "power": 80,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Bola Sombra"
   },
   "shadow-claw": {
     "type": "ghost",
     "category": "physical",
     "power": 70,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Garra Umbría"
   },
   "shadow-force": {
     "type": "ghost",
     "category": "physical",
     "power": 120,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Golpe Umbrío"
   },
   "shadow-punch": {
     "type": "ghost",
     "category": "physical",
     "power": 60,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Puño Sombra"
   },
   "shadow-sneak": {
     "type": "ghost",
     "category": "physical",
     "power": 40,
     "accuracy": 100,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Sombra Vil"
   },
   "sharpen": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Afilar"
   },
   "shed-tail": {
     "type": "normal",
     "category": "status",
     "power": 0,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Autotomía"
   },
   "sheer-cold": {
     "type": "ice",
     "category": "special",
     "power": null,
     "accuracy": 30,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Frío Polar"
   },
   "shell-smash": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Rompecoraza"
   },
   "shelter": {
     "type": "steel",
     "category": "status",
     "power": 0,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Retracción"
   },
   "shift-gear": {
     "type": "steel",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Cambio de Marcha"
   },
   "shock-wave": {
     "type": "electric",
     "category": "special",
     "power": 60,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Onda Voltio"
   },
   "signal-beam": {
     "type": "bug",
     "category": "special",
     "power": 75,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Rayo Señal"
   },
   "silver-wind": {
     "type": "bug",
     "category": "special",
     "power": 60,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Viento Plata"
   },
   "simple-beam": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Onda Simple"
   },
   "sing": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": 55,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Canto"
   },
   "sketch": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 1
+    "pp": 1,
+    "nameEs": "Esquema"
   },
   "skill-swap": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Intercambio"
   },
   "skitter-smack": {
     "type": "bug",
     "category": "physical",
     "power": 70,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Golpe Rastrero"
   },
   "skull-bash": {
     "type": "normal",
     "category": "physical",
     "power": 130,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Cabezazo"
   },
   "sky-attack": {
     "type": "flying",
     "category": "physical",
     "power": 140,
     "accuracy": 90,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Ataque Aéreo"
   },
   "sky-drop": {
     "type": "flying",
     "category": "physical",
     "power": 60,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Caída Libre"
   },
   "sky-uppercut": {
     "type": "fighting",
     "category": "physical",
     "power": 85,
     "accuracy": 90,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Gancho Alto"
   },
   "slack-off": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Relajo"
   },
   "slam": {
     "type": "normal",
     "category": "physical",
     "power": 80,
     "accuracy": 75,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Atizar"
   },
   "slash": {
     "type": "normal",
     "category": "physical",
     "power": 70,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Cuchillada"
   },
   "sleep-powder": {
     "type": "grass",
     "category": "status",
     "power": null,
     "accuracy": 75,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Somnífero"
   },
   "sleep-talk": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Sonámbulo"
   },
   "sludge": {
     "type": "poison",
     "category": "special",
     "power": 65,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Residuos"
   },
   "sludge-bomb": {
     "type": "poison",
     "category": "special",
     "power": 90,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Bomba Lodo"
   },
   "sludge-wave": {
     "type": "poison",
     "category": "special",
     "power": 95,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Onda Tóxica"
   },
   "smack-down": {
     "type": "rock",
     "category": "physical",
     "power": 50,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Antiaéreo"
   },
   "smart-strike": {
     "type": "steel",
     "category": "physical",
     "power": 70,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Cuerno Certero"
   },
   "smelling-salts": {
     "type": "normal",
     "category": "physical",
     "power": 70,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Estímulo"
   },
   "smog": {
     "type": "poison",
     "category": "special",
     "power": 30,
     "accuracy": 70,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Polución"
   },
   "smokescreen": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Pantalla de Humo"
   },
   "snarl": {
     "type": "dark",
     "category": "special",
     "power": 55,
     "accuracy": 95,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Alarido"
   },
   "snatch": {
     "type": "dark",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Robo"
   },
   "snore": {
     "type": "normal",
     "category": "special",
     "power": 50,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Ronquido"
   },
   "snowscape": {
     "type": "ice",
     "category": "status",
     "power": 0,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Paisaje Nevado"
   },
   "soak": {
     "type": "water",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Empapar"
   },
   "soft-boiled": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Ovocuración"
   },
   "solar-beam": {
     "type": "grass",
     "category": "special",
     "power": 120,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Rayo Solar"
   },
   "solar-blade": {
     "type": "grass",
     "category": "physical",
     "power": 125,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Cuchilla Solar"
   },
   "sonic-boom": {
     "type": "normal",
     "category": "special",
     "power": null,
     "accuracy": 90,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Bomba Sónica"
   },
   "spacial-rend": {
     "type": "dragon",
     "category": "special",
     "power": 100,
     "accuracy": 95,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Corte Vacío"
   },
   "spark": {
     "type": "electric",
     "category": "physical",
     "power": 65,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Chispa"
   },
   "sparkling-aria": {
     "type": "water",
     "category": "special",
     "power": 90,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Aria Burbuja"
   },
   "speed-swap": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Cambiavelocidad"
   },
   "spider-web": {
     "type": "bug",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Telaraña"
   },
   "spike-cannon": {
     "type": "normal",
     "category": "physical",
     "power": 20,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Clavo Cañón"
   },
   "spikes": {
     "type": "ground",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Púas"
   },
   "spiky-shield": {
     "type": "grass",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Barrera Espinosa"
   },
   "spit-up": {
     "type": "normal",
     "category": "special",
     "power": null,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Escupir"
   },
   "spite": {
     "type": "ghost",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Rencor"
   },
   "splash": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 40
+    "pp": 40,
+    "nameEs": "Salpicadura"
   },
   "spore": {
     "type": "grass",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Espora"
   },
   "spotlight": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Foco"
   },
   "stealth-rock": {
     "type": "rock",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Trampa Rocas"
   },
   "steam-eruption": {
     "type": "water",
     "category": "special",
     "power": 110,
     "accuracy": 95,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Chorro de Vapor"
   },
   "steamroller": {
     "type": "bug",
     "category": "physical",
     "power": 65,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Rodillo de Púas"
   },
   "steel-beam": {
     "type": "steel",
     "category": "special",
     "power": 140,
     "accuracy": 95,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Metaláser"
   },
   "steel-roller": {
     "type": "steel",
     "category": "physical",
     "power": 130,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Allanador Férreo"
   },
   "steel-wing": {
     "type": "steel",
     "category": "physical",
     "power": 70,
     "accuracy": 90,
-    "pp": 25
+    "pp": 25,
+    "nameEs": "Ala de Acero"
   },
   "sticky-web": {
     "type": "bug",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Red Viscosa"
   },
   "stockpile": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Reserva"
   },
   "stomp": {
     "type": "normal",
     "category": "physical",
     "power": 65,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Pisotón"
   },
   "stomping-tantrum": {
     "type": "ground",
     "category": "physical",
     "power": 75,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Pataleta"
   },
   "stone-edge": {
     "type": "rock",
     "category": "physical",
     "power": 100,
     "accuracy": 80,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Roca Afilada"
   },
   "stored-power": {
     "type": "psychic",
     "category": "special",
     "power": 20,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Poder Reserva"
   },
   "storm-throw": {
     "type": "fighting",
     "category": "physical",
     "power": 60,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Llave Corsé"
   },
   "strength": {
     "type": "normal",
     "category": "physical",
     "power": 80,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Fuerza"
   },
   "strength-sap": {
     "type": "grass",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Absorbefuerza"
   },
   "string-shot": {
     "type": "bug",
     "category": "status",
     "power": null,
     "accuracy": 95,
-    "pp": 40
+    "pp": 40,
+    "nameEs": "Disparo Demora"
   },
   "struggle-bug": {
     "type": "bug",
     "category": "special",
     "power": 50,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Estoicismo"
   },
   "stuff-cheeks": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Atiborramiento"
   },
   "stun-spore": {
     "type": "grass",
     "category": "status",
     "power": null,
     "accuracy": 75,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Paralizador"
   },
   "submission": {
     "type": "fighting",
     "category": "physical",
     "power": 80,
     "accuracy": 80,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Sumisión"
   },
   "substitute": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Sustituto"
   },
   "sucker-punch": {
     "type": "dark",
     "category": "physical",
     "power": 70,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Golpe Bajo"
   },
   "sunny-day": {
     "type": "fire",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Día Soleado"
   },
   "super-fang": {
     "type": "normal",
     "category": "physical",
     "power": null,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Superdiente"
   },
   "supercell-slam": {
     "type": "electric",
     "category": "physical",
     "power": 100,
     "accuracy": 95,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Plancha Voltaica"
   },
   "superpower": {
     "type": "fighting",
     "category": "physical",
     "power": 120,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Fuerza Bruta"
   },
   "supersonic": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": 55,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Supersónico"
   },
   "surf": {
     "type": "water",
     "category": "special",
     "power": 90,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Surf"
   },
   "swagger": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": 85,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Fanfarronear"
   },
   "swallow": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Tragar"
   },
   "sweet-kiss": {
     "type": "fairy",
     "category": "status",
     "power": null,
     "accuracy": 75,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Beso Dulce"
   },
   "sweet-scent": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Dulce Aroma"
   },
   "swift": {
     "type": "normal",
     "category": "special",
     "power": 60,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Meteoros"
   },
   "switcheroo": {
     "type": "dark",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Trapicheo"
   },
   "swords-dance": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Danza Espada"
   },
   "synchronoise": {
     "type": "psychic",
     "category": "special",
     "power": 120,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Sincrorruido"
   },
   "synthesis": {
     "type": "grass",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Fotosíntesis"
   },
   "tackle": {
     "type": "normal",
     "category": "physical",
     "power": 40,
     "accuracy": 100,
-    "pp": 35
+    "pp": 35,
+    "nameEs": "Placaje"
   },
   "tail-glow": {
     "type": "bug",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Luminicola"
   },
   "tail-slap": {
     "type": "normal",
     "category": "physical",
     "power": 25,
     "accuracy": 85,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Plumerazo"
   },
   "tail-whip": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Agitacola"
   },
   "tailwind": {
     "type": "flying",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Viento Afín"
   },
   "take-down": {
     "type": "normal",
     "category": "physical",
     "power": 90,
     "accuracy": 85,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Derribo"
   },
   "take-heart": {
     "type": "psychic",
     "category": "status",
     "power": 0,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Bálsamo Osado"
   },
   "taunt": {
     "type": "dark",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Mofa"
   },
   "tearful-look": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Ojos Llorosos"
   },
   "techno-blast": {
     "type": "normal",
     "category": "special",
     "power": 120,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Tecno Shock"
   },
   "teeter-dance": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Danza Caos"
   },
   "telekinesis": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Telequinesis"
   },
   "teleport": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Teletransporte"
   },
   "temper-flare": {
     "type": "fire",
     "category": "physical",
     "power": 75,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Cólera Ardiente"
   },
   "tera-blast": {
     "type": "normal",
     "category": "special",
     "power": 80,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Teraexplosión"
   },
   "terrain-pulse": {
     "type": "normal",
     "category": "special",
     "power": 50,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Pulso de Campo"
   },
   "thief": {
     "type": "dark",
     "category": "physical",
     "power": 60,
     "accuracy": 100,
-    "pp": 25
+    "pp": 25,
+    "nameEs": "Ladrón"
   },
   "thousand-arrows": {
     "type": "ground",
     "category": "physical",
     "power": 90,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Mil Flechas"
   },
   "thousand-waves": {
     "type": "ground",
     "category": "physical",
     "power": 90,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Mil Temblores"
   },
   "thrash": {
     "type": "normal",
     "category": "physical",
     "power": 120,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Saña"
   },
   "throat-chop": {
     "type": "dark",
     "category": "physical",
     "power": 80,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Golpe Mordaza"
   },
   "thunder": {
     "type": "electric",
     "category": "special",
     "power": 110,
     "accuracy": 70,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Trueno"
   },
   "thunder-fang": {
     "type": "electric",
     "category": "physical",
     "power": 65,
     "accuracy": 95,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Colmillo Rayo"
   },
   "thunder-punch": {
     "type": "electric",
     "category": "physical",
     "power": 75,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Puño Trueno"
   },
   "thunder-shock": {
     "type": "electric",
     "category": "special",
     "power": 40,
     "accuracy": 100,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Impactrueno"
   },
   "thunder-wave": {
     "type": "electric",
     "category": "status",
     "power": null,
     "accuracy": 90,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Onda Trueno"
   },
   "thunderbolt": {
     "type": "electric",
     "category": "special",
     "power": 90,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Rayo"
   },
   "tickle": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Cosquillas"
   },
   "tidy-up": {
     "type": "normal",
     "category": "status",
     "power": 0,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Limpieza General"
   },
   "topsy-turvy": {
     "type": "dark",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Reversión"
   },
   "torment": {
     "type": "dark",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Tormento"
   },
   "toxic": {
     "type": "poison",
     "category": "status",
     "power": null,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Tóxico"
   },
   "toxic-spikes": {
     "type": "poison",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Púas Tóxicas"
   },
   "toxic-thread": {
     "type": "poison",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Hilo Venenoso"
   },
   "trailblaze": {
     "type": "grass",
     "category": "physical",
     "power": 50,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Abrecaminos"
   },
   "transform": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Transformación"
   },
   "tri-attack": {
     "type": "normal",
     "category": "special",
     "power": 80,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Triataque"
   },
   "trick": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Truco"
   },
   "trick-or-treat": {
     "type": "ghost",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Halloween"
   },
   "trick-room": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Espacio Raro"
   },
   "triple-axel": {
     "type": "ice",
     "category": "physical",
     "power": 20,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Triple Axel"
   },
   "triple-kick": {
     "type": "fighting",
     "category": "physical",
     "power": 10,
     "accuracy": 90,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Triple Patada"
   },
   "trump-card": {
     "type": "normal",
     "category": "special",
     "power": null,
     "accuracy": null,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "As Oculto"
   },
   "twin-beam": {
     "type": "psychic",
     "category": "special",
     "power": 40,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Láser Doble"
   },
   "twineedle": {
     "type": "bug",
     "category": "physical",
     "power": 25,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Doble Ataque"
   },
   "twister": {
     "type": "dragon",
     "category": "special",
     "power": 40,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Ciclón"
   },
   "u-turn": {
     "type": "bug",
     "category": "physical",
     "power": 70,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Ida y Vuelta"
   },
   "upper-hand": {
     "type": "fighting",
     "category": "physical",
     "power": 65,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Palma Rauda"
   },
   "uproar": {
     "type": "normal",
     "category": "special",
     "power": 90,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Alboroto"
   },
   "v-create": {
     "type": "fire",
     "category": "physical",
     "power": 180,
     "accuracy": 95,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "V de Fuego"
   },
   "vacuum-wave": {
     "type": "fighting",
     "category": "special",
     "power": 40,
     "accuracy": 100,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Onda Vacío"
   },
   "venom-drench": {
     "type": "poison",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Trampa Venenosa"
   },
   "venoshock": {
     "type": "poison",
     "category": "special",
     "power": 65,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Carga Tóxica"
   },
   "vice-grip": {
     "type": "normal",
     "category": "physical",
     "power": 55,
     "accuracy": 100,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Agarre"
   },
   "vine-whip": {
     "type": "grass",
     "category": "physical",
     "power": 45,
     "accuracy": 100,
-    "pp": 25
+    "pp": 25,
+    "nameEs": "Látigo Cepa"
   },
   "vital-throw": {
     "type": "fighting",
     "category": "physical",
     "power": 70,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Llave Vital"
   },
   "volt-switch": {
     "type": "electric",
     "category": "special",
     "power": 70,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Voltiocambio"
   },
   "volt-tackle": {
     "type": "electric",
     "category": "physical",
     "power": 120,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Placaje Eléctrico"
   },
   "wake-up-slap": {
     "type": "fighting",
     "category": "physical",
     "power": 70,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Espabila"
   },
   "water-gun": {
     "type": "water",
     "category": "special",
     "power": 40,
     "accuracy": 100,
-    "pp": 25
+    "pp": 25,
+    "nameEs": "Pistola Agua"
   },
   "water-pledge": {
     "type": "water",
     "category": "special",
     "power": 80,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Voto Agua"
   },
   "water-pulse": {
     "type": "water",
     "category": "special",
     "power": 60,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Hidropulso"
   },
   "water-shuriken": {
     "type": "water",
     "category": "special",
     "power": 15,
     "accuracy": 100,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Shuriken de Agua"
   },
   "water-sport": {
     "type": "water",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Hidrochorro"
   },
   "water-spout": {
     "type": "water",
     "category": "special",
     "power": 150,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Salpicar"
   },
   "waterfall": {
     "type": "water",
     "category": "physical",
     "power": 80,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Cascada"
   },
   "wave-crash": {
     "type": "water",
     "category": "physical",
     "power": 120,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Envite Acuático"
   },
   "weather-ball": {
     "type": "normal",
     "category": "special",
     "power": 50,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Meteorobola"
   },
   "whirlpool": {
     "type": "water",
     "category": "special",
     "power": 35,
     "accuracy": 85,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Torbellino"
   },
   "whirlwind": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Remolino"
   },
   "wide-guard": {
     "type": "rock",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Vasta Guardia"
   },
   "wild-charge": {
     "type": "electric",
     "category": "physical",
     "power": 90,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Voltio Cruel"
   },
   "wildbolt-storm": {
     "type": "electric",
     "category": "special",
     "power": 100,
     "accuracy": 80,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Electormenta"
   },
   "will-o-wisp": {
     "type": "fire",
     "category": "status",
     "power": null,
     "accuracy": 85,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Fuego Fatuo"
   },
   "wing-attack": {
     "type": "flying",
     "category": "physical",
     "power": 60,
     "accuracy": 100,
-    "pp": 35
+    "pp": 35,
+    "nameEs": "Ataque Ala"
   },
   "wish": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Deseo"
   },
   "withdraw": {
     "type": "water",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 40
+    "pp": 40,
+    "nameEs": "Refugio"
   },
   "wonder-room": {
     "type": "psychic",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Zona Extraña"
   },
   "wood-hammer": {
     "type": "grass",
     "category": "physical",
     "power": 120,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Mazazo"
   },
   "work-up": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 30
+    "pp": 30,
+    "nameEs": "Avivar"
   },
   "worry-seed": {
     "type": "grass",
     "category": "status",
     "power": null,
     "accuracy": 100,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Abatidoras"
   },
   "wrap": {
     "type": "normal",
     "category": "physical",
     "power": 15,
     "accuracy": 90,
-    "pp": 20
+    "pp": 20,
+    "nameEs": "Constricción"
   },
   "wring-out": {
     "type": "normal",
     "category": "special",
     "power": null,
     "accuracy": 100,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Estrujón"
   },
   "x-scissor": {
     "type": "bug",
     "category": "physical",
     "power": 80,
     "accuracy": 100,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Tijera X"
   },
   "yawn": {
     "type": "normal",
     "category": "status",
     "power": null,
     "accuracy": null,
-    "pp": 10
+    "pp": 10,
+    "nameEs": "Bostezo"
   },
   "zap-cannon": {
     "type": "electric",
     "category": "special",
     "power": 120,
     "accuracy": 50,
-    "pp": 5
+    "pp": 5,
+    "nameEs": "Electrocañón"
   },
   "zen-headbutt": {
     "type": "psychic",
     "category": "physical",
     "power": 80,
     "accuracy": 90,
-    "pp": 15
+    "pp": 15,
+    "nameEs": "Cabezazo Zen"
   }
 }

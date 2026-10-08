@@ -1,466 +1,511 @@
-# Plan de mejora — Pokewiki (Gen I–VI)
+# Plan de mejora — Pokewiki (Gen I–VI) — v2 post-revisión
 
-> **Fecha:** 2026-10-07 · **Autor:** improvement-planner (subagente) · **Estado:** PENDIENTE DE APROBACIÓN
-> **Proyecto:** `C:\Users\Ivan\pokewiki` · **Stack verificado:** Next.js 16.2.7 (App Router) + React 19.2.4 + TS5 + Tailwind 4 + shadcn/@base-ui + next-intl 4 (es/en) + framer-motion 12 + fuse.js + pokedex-promise-v2 + cmdk (sin usar)
-> **Skills cargadas para este plan:** planning-and-task-breakdown, incremental-implementation, deprecation-and-migration, source-driven-development, design-taste-frontend, improve-animations, performance-optimization
+> **Fecha:** 2026-10-08 · **Autor:** improvement-planner (subagente) · **Versión:** v2 (sustituye a v1 de 2026-10-07; v1 queda en el historial git)
+> **Estado:** APROBADO (2026-10-08) — ejecución en cadena Q→G→D→P→F5→F6 con checkpoints en D/F5/F6. Confirmación del propietario: "el juego de la Wii" = **Pokémon Battle Revolution** (2006) → TN.3 lo trata como tercer spin-off.
+> **Proyecto:** `C:\Users\Ivan\pokewiki` · **Stack verificado:** Next.js 16.2.7 (App Router) + React 19.2.4 + TS5 + Tailwind 4 + shadcn/@base-ui + next-intl 4 (es/en) + framer-motion 12 + fuse.js + pokedex-promise-v2 + cmdk (se elimina en TQ.1, decisión P3)
+> **Skills cargadas para este plan:** performance-optimization, improve-animations, debugging-and-error-recovery, incremental-implementation, code-simplification, web-design-guidelines, design-taste-frontend, source-driven-development
 
 ---
 
-## 1. Resumen y objetivos
+## 0. Cómo leer este plan
 
-Wiki Pokémon personal para trackear playthroughs de **Gen I–VI** (incluidos spin-offs: Colosseum, XD y Battle Revolution). La revisión detectó 4 problemas sistémicos, confirmados por verificación directa sobre el código:
+### 0.1 Etiquetas de procedencia (qué es cada cosa)
 
-1. **Fugas servidor→cliente que rompen build/páginas** (`src/lib/api/pokeapi.ts:1-14` importa `Pokedex` y `unstable_cache` a nivel de módulo y componentes `"use client"` importan helpers de ese módulo; `useState` dentro de `.map()` en `LocationContent.tsx:394`).
-2. **Contaminación de gens 7–9** en código y datos, cuando el usuario solo juega hasta Gen 6.
-3. **Datos falsos/inventados** (notas de intercambio para Colosseum/XD en `obtain.ts:232-251`) y **rutas sin fotos** (hotlinks remotos en `location-details.json`, `public/` casi vacío).
-4. **Huecos de wiki** (no existe página de Ítems ni de movimientos/tipos) **y de UX** (landing vacía con preload de ~1000 sprites, sin error boundaries, redirecciones forzadas a Gen 9).
+- **[F5-F6]** — trabajo nuevo ya aprobado por el propietario (ítems, movimientos, spin-offs, landing, a11y, i18n).
+- **[DEUDA]** — deuda nueva descubierta por la revisión integral del 2026-10-08; no estaba prevista en ninguna fase anterior.
+- **[ARRASTRE]** — regresión o resto de fases anteriores (F1–F4) o del trabajo F5 en curso sin commitear.
 
-**Prioridad fijada por el propietario (en su propio orden):**
-(a) datos fiables / obtención de datos → (b) recorte a Gen I–VI → (c) páginas que faltan (Ítems primero) + spin-offs → (d) pulida visual/landing/UX → (e) logros retro (**futuro, fuera de este plan**).
+### 0.2 Definición de "hecho" (todas las tareas)
 
-### Convenciones de Next 16 (verificadas contra documentación oficial)
+`npm run lint` ✓ · `npx tsc --noEmit` ✓ · `npm run build` ✓ · `npm run validate:data` ✓ (desde la fase G) · criterio de aceptación específico de la tarea ✓ · commit atómico con mensaje descriptivo y cifras antes/después cuando sea una tarea de rendimiento ✓.
 
-`node_modules/` **no está instalado** en el repo, por lo que las guías de `node_modules/next/dist/docs/` no se pudieron leer directamente; se verificó contra la documentación oficial de Next.js v16.2.x vía context7:
+### 0.3 Convenciones de Next 16 — re-verificadas contra las docs LOCALES (AGENTS.md)
 
-- **`middleware.ts` está deprecado → `proxy.ts`.** Renombrar archivo y export (`export default function proxy` / `export function proxy`). Existe codemod oficial: `npx @next/codemod@latest middleware-to-proxy .`
-  Fuente: `https://github.com/vercel/next.js/blob/v16.2.9/docs/01-app/02-guides/upgrading/version-16.mdx` y `.../upgrading/codemods.mdx`
-- **`unstable_cache` está reemplazado por la directiva `'use cache'` + `cacheLife()`** (importadas las funciones de configuración de `next/cache`; el flag `cacheComponents` en `next.config.ts` habilita el modelo completo de Cache Components).
-  Fuente: `https://github.com/vercel/next.js/blob/v16.2.9/docs/01-app/01-getting-started/08-caching.mdx` y `.../03-api-reference/04-functions/unstable_cache.mdx` ("This API has been replaced by `use cache` in Next.js 16")
-- ⚠️ **Obligatorio (AGENTS.md del proyecto):** antes de escribir código que toque Next, el ejecutor debe re-leer la guía correspondiente en `node_modules/next/dist/docs/` (disponible tras la Fase 0) y confirmar estas convenciones para 16.2.7. **NUNCA editar código de memoria sobre APIs de Next.**
+`node_modules/` ya está instalado (la v1 no pudo leerlas y citó context7; se corrige). Guías leídas en `node_modules/next/dist/docs/01-app/`:
 
-### Metodología
+1. **`01-getting-started/05-server-and-client-components.md`** — *"Once a file is marked with `'use client'`, all of its imports … are included in the client bundle"*. Patrón correcto (base de TP.2/TN.2/TN.4): la página servidor resuelve los datos y pasa **props serializables** al componente cliente. Plantilla interna ya existente: `src/app/[locale]/[gen]/location/[region]/[slug]/page.tsx:54-66`.
+2. **`01-getting-started/10-error-handling.md`** — `notFound()` solo para ausencia real de datos; los fallos inesperados (red, 429, 5xx) se **lanzan** y los captura el boundary `error.tsx`, que en Next 16 recibe `{ error, unstable_retry }`. Base de TP.4.
+3. **`02-guides/preventing-flash-before-hydration.md`** — script inline (`dangerouslySetInnerHTML`) + `suppressHydrationWarning` para corregir tema/lang antes del primer paint. Base de T6.D.
+4. **`01-getting-started/16-proxy.md`** — F2 ya migró a `src/proxy.ts`; sin cambios pendientes.
 
-- **incremental-implementation:** cada tarea es una rebanada vertical que deja el sistema compilando (`npm run lint` + `npx tsc --noEmit` + `npm run build` verdes al final de cada tarea). Un commit por tarea.
-- **planning-and-task-breakdown:** cada tarea tiene criterio de aceptación verificable; checkpoints entre fases.
-- **deprecation-and-migration:** para `middleware→proxy` y `unstable_cache→use cache` (construir el reemplazo, migrar, eliminar el viejo en el mismo PR).
-- **Regla de alcance:** nada de "ya que estoy aquí" — si una tarea revela otro problema, se anota, no se arregla.
+Regla permanente: el ejecutor re-lee la guía concreta antes de tocar una API de Next. Nunca codificar Next de memoria.
 
-### Checkpoint F2: APROBADO (2026-10-07, cadena F2→F4 autorizada por el propietario)
+### 0.4 Metodología
 
-Desviaciones documentadas durante la ejecución:
-1. **proxy.ts en `src/`** — con `app/` bajo `src/`, Next 16.2.7 solo detecta
-   `src/proxy.ts` (en la raíz del proyecto no se detecta; el `middleware.ts`
-   legacy sí).
-2. **`use cache` descartado → TTL cache propio** (`src/lib/api/ttl-cache.ts`,
-   mismo TTL 2h que `revalidate: 7200` + dedupe concurrente). `cacheComponents`
-   implicaría Suspense en toda la app (riesgo R5) sin beneficio para uso local.
-3. **`generateStaticParams` NO se añade** (T3.4): con datos vía fetch por
-   petición, prerenderizar ~721 fichas × 2 locales alargaría el build y lo haría
-   dependiente de red. El TTL cache ya resuelve el coste en local.
-4. **Cookie "última gen" (P1) se escribe desde el proxy**, no desde render
-   (Next prohíbe `cookies().set` en render).
+- **incremental-implementation:** rebanadas verticales, un commit por tarea, sistema compilando entre rebanadas, nada de "ya que estoy aquí".
+- **debugging-and-error-recovery:** cada bug de datos sigue el ciclo: reproducir (evidencia) → arreglar la **causa raíz** (generador/API servidor, no el render) → **guardar** (check en `validate-data.ts` que falla sin el arreglo).
+- **performance-optimization:** medir antes/después (Lighthouse, Network tab, salida de `next build`); lo que no supera la base se revierte; cifras en el commit.
+- **source-driven-development:** campos reales de PokeAPI verificados antes de asumir (p. ej. versiones `colosseum`/`xd` en TN.1).
 
-### Checkpoint F3: EJECUTADO (2026-10-08) — commit 3605e4a
+---
 
-- GENERATIONS=[1..6] y TODO el modelo recortado; dropdown I-VI; validación de
-  ruta con 404 para `/es/7+`.
-- **Hallazgo importante**: los 9 datasets se regeneraron y revelaron que el
-  índice viejo tenía **702 en vez de 721 especies** (19 con slug de forma —
-  Deoxys, Basculin, Aegislash, Wormadam… — fallaban en silencio por 404 en
-  `pokemon-species/{forma}`). Corregido: `generate-search-index` ahora resuelve
-  pokemon→species y `getPokemonSpeciesByName`, y la ficha usa
-  `getPokemonBundle` (tolera ambos slugs). Ahora 721/721 exactas.
-- game-obtainable incluye **x-y y omega-ruby-alpha-sapphire** (A8): toggle
-  Obtenibles funcional en Gen VI.
-- `location-names.json` regenerado desde PokeAPI con campo `region` (647/738):
-  `resolveLocationUrl` desambigua rutas por la región de la gen activa
-  (kalos-route-2 en Gen VI) y slugs sin prefijo (santalune-forest→kalos).
-- Validación de datos como script reproducible: `npm run validate:data` (OK).
-- Desviación: NO se añadió `generateStaticParams` (fetch por petición + TTL;
-  prerenderizar 721 fichas alargaría el build y lo acoplaría a la red).
+## 1. Historial — checkpoints ejecutados (F0–F4)
 
-### Checkpoint F4: EJECUTADO (2026-10-08) — commits de090a3 (+ imágenes)
+> Se conservan los registros de checkpoints. El bloque de desviaciones duplicado de la v1 (:38-51 vs :91-104, formato roto) queda deduplicado aquí → **B5 resuelto**. El detalle de tareas ejecutadas (T0.1–T4.4 de v1) vive en el historial git.
 
-- A1/T4.1: eliminadas las notas sintéticas; juegos sin datos → estado honesto
-  `obtain.noEncounterData` (es+en). Colosseum/XD fuera de GEN_ALL_GAMES.
-- M5: `capture_rate` visible en la ficha (ratio N/255, ej. Bulbasaur 45/255).
-- B1: dedupe de dexes en `/pokedex`. B2: badge de tipo con `TYPE_COLORS`.
-- M2: detalle de localización usa `getLocationDetails` (conexiones basura y
-  entidades HTML filtradas/decodificadas también en el propio JSON).
-- A2: `scripts/download-location-images.ts` (`npm run data:images`) descarga
-  las imágenes a `public/locations/` y reescribe el JSON a rutas locales; lo que
-  falla (Fandom 403 sin navegador-referer, rotos) queda null → placeholder
-  "Sin imagen" en la UI. Nota de ejecución: Fandom requiere Referer de
-  es.pokemon.fandom.com (los reintentos con ese header recuperan más imágenes).
-- Incidente menor durante la fase: un `.Replace()` de PowerShell sobre
-  location-helpers.ts corrompió acentos (doble-codificación); reparado
-  byte-reversible y verificado (tsc + validate + runtime).
+### ✅ Checkpoint F0+F1: EJECUTADOS (commits de baseline + fixes de build/runtime)
 
+- F0: `npm install`, línea base lint/tsc/build registrada, docs de Next 16 leídas.
+- F1: fugas servidor→cliente corregidas (helpers puros extraídos a `src/lib/location-helpers.ts`), `useState` dentro de `.map()` en `LocationContent.tsx` corregido, `require()` de JSON eliminado (imports estáticos ES).
 
+### ✅ Checkpoint F2: APROBADO + EJECUTADO (2026-10-07)
 
-1. **`proxy.ts` debe vivir en `src/proxy.ts`**, no en la raíz. Con `app/` dentro
-   de `src/`, Next 16.2.7 solo detecta el proxy en el directorio hermano de
-   `app/` (verificado: con `proxy.ts` en raíz el resumen del build no mostraba
-   `ƒ Proxy` y `middleware-manifest.json` salía vacío).
-2. **`'use cache'` → descartado; TTL cache propio** (`src/lib/api/ttl-cache.ts`,
-   mismo TTL 2h + dedupe de peticiones concurrentes). Habilitar
-   `cacheComponents` obligaría a reestructurar toda la app con Suspense (R5) sin
-   beneficio real para una wiki personal servida en local.
-3. **`generateStaticParams` NO se añade** (T3.4): con fetch por petición,
-   prerenderizar ~721 fichas × 2 locales alargaría el build y lo acoplaría a la
-   red. El TTL cache cubre el caso local.
-4. **Cookie "última gen" (P1) se escribe desde el proxy** — Next prohíbe
-   `cookies().set()` durante render.
+Desviaciones documentadas (decisión P1 incluida):
+1. **`proxy.ts` en `src/`** — con `app/` bajo `src/`, Next 16.2.7 solo detecta `src/proxy.ts` (verificado: en la raíz no aparecía `ƒ Proxy` en el build ni en `middleware-manifest.json`).
+2. **`'use cache'` descartado → TTL cache propio** (`src/lib/api/ttl-cache.ts`, TTL 2h + dedupe de peticiones concurrentes). `cacheComponents` obligaría a reestructurar toda la app con Suspense sin beneficio para una wiki personal en local.
+3. **`generateStaticParams` NO se añade**: fetch por petición + TTL; prerenderizar ~721 fichas × 2 locales alargaría el build y lo acoplaría a la red.
+4. **Cookie "última gen" (P1)** escrita desde el proxy (Next prohíbe `cookies().set()` en render); `resolveLastGen` la lee con fallback Gen 6.
+5. Error boundaries + `DEFAULT_GEN=6` en todos los defaults.
 
-### Grafo de dependencias
+### ✅ Checkpoint F3: EJECUTADO (2026-10-08) — commit 3605e4a
+
+- `GENERATIONS=[1..6]`, todo el modelo recortado, dropdown I–VI, 404 para `/es/7+`.
+- **Hallazgo:** los 9 datasets regenerados revelaron que el índice viejo tenía 702 especies en vez de 721 (19 con slug de forma fallaban en silencio por 404 en `pokemon-species/{forma}`). Corregido → 721/721 exactas.
+- `game-obtainable.json` incluye x-y y omega-ruby-alpha-sapphire; toggle "Obtenibles" funcional en Gen VI.
+- `location-names.json` con campo `region` (647/738); `resolveLocationUrl` desambigua rutas por región.
+- Gate reproducible: `npm run validate:data`.
+- Sistema "deshabilitar gens" eliminado (decisión P2: código muerto).
+
+### ✅ Checkpoint F4: EJECUTADO (2026-10-08) — commit de090a3 (+ imágenes)
+
+- Notas sintéticas de trade/transfer eliminadas; juegos sin datos → estado honesto `obtain.noEncounterData`. Colosseum/XD fuera de `GEN_ALL_GAMES`.
+- `capture_rate` visible (ratio N/255); dedupe de dexes en `/pokedex`; badges de tipo con `TYPE_COLORS`.
+- `scripts/download-location-images.ts` (`npm run data:images`): 579 imágenes en `public/locations/`, fallos → `null` + placeholder honesto "Sin imagen" (Fandom requiere Referer de es.pokemon.fandom.com).
+- Incidente: un `.Replace()` de PowerShell corrompió acentos en `location-helpers.ts`; reparado, **quedan 4 líneas con bytes residuales → B1, se cierra en TQ.2**.
+
+### Trabajo en curso SIN commitear (F5 inicial, en el árbol de trabajo)
+
+| Artefacto | Estado | Destino en este plan |
+|---|---|---|
+| `scripts/generate-move-data.ts` (emite `nameEs`) + `move-data.json` regenerado (699 moves, 100% nameEs) | ✓ hecho | TD.2 (falta campo `generation` + filtro version group) y TN.4 (consumo) |
+| `scripts/generate-item-data.ts` | nuevo, **nunca ejecutado** (no existe `item-data.json` ni `public/items`) | TN.1 |
+| `src/lib/item-labels.ts` | nuevo, **huérfano** (0 consumidores) | TN.2/TN.3 (+ errata B3 en TQ.2) |
+| `src/data/spinoff-data.json` | nuevo, curado con `sources` (Colosseum, XD, Battle Revolution), **0 consumidores** | TN.3 |
+
+**Decisión:** este material es la base de las fases D y F5; no se revierte. Primera acción de la fase Q: commitear este trabajo en curso tal cual (verificado por la revisión) para trabajar sobre árbol limpio.
+
+---
+
+## 2. Diagnóstico tras la revisión integral (2026-10-08)
+
+Hallazgos: **4 críticos** (C1–C4), **8 altos** (A1–A8), **16 medios** (M1–M16), **14 bajos** (B1–B14). Verificados textualmente contra el código durante la planificación (muestra): C1 (`PersistentCollage.tsx:123-136`), C3 (`pokeapi.ts:198-228`), C4 (ausencia de `item-data.json`), A2 (`EncounterSection.tsx:221`), A3 (`PokemonContent.tsx:578`), A5 (`useCaughtPokemon.ts`), A7 (`generate-move-learners.ts:49-59,87`), M6 (`EncounterSection.tsx:179` ×257), M10 (`src/app/page.tsx`), M11 (ciegas de `validate-data.ts`), M12 (`Header.tsx:47-63`), B3 (`item-labels.ts:63`), B14 (`generate-item-data.ts:108,158`). B10: migración Next 16 correcta ✓ (sin acción).
+
+**Top 5 de impacto (revisor):** 1) C1 preload masivo · 2) C3+M3+A7 movimientos de la ficha · 3) C2 bundle cliente 2,43MB · 4) C4+A6 terminar F5 · 5) A2+A3+A1 reabrir obtención + extender el gate (M11).
+
+**Estado real de F5:** movimientos 70% · ítems 25% · spin-offs 60% datos / 0% UI.
+
+**Cobertura:** los 42 hallazgos tienen tarea asignada (mapa finding→tarea en §9).
+
+---
+
+## 3. Orden de ejecución óptimo y dependencias
 
 ```
-F0 (línea base)
- └─→ F1 (críticos de build/runtime: C1, C2, A3)
-      └─→ F2 (migración Next 16 + defaults: A5, A4, A6-parcial, M8)
-           └─→ F3 (recorte Gen I–VI: A7, A8, M3, B7 + regenerar JSON)
-                └─→ F4 (datos fiables: A1, A2, M1, M2, M5, B1, B2)
-                     └─→ F5 (páginas nuevas: Ítems, movimientos, spin-offs)
-                          └─→ F6 (UX/landing/visual/i18n/a11y/animación)
-                               └─→ F7 (logros retro — FUTURO, no planificado aquí)
+Q (quick wins) ─→ G (gate de datos) ─→ D (datos fiables II) ─→ P (rendimiento) ─→ F5 (contenido nuevo) ─→ F6 (UX) ─→ F7 (futuro)
 ```
 
-F2 y F3 son parcialmente paralelizables (F3 no depende del caché de F2), pero comparten `pokeapi.ts` y `generations.ts`; se recomienda secuencial para evitar conflictos.
+**Por qué este orden (impacto ÷ esfuerzo):**
+1. **Q primero** (todo S, riesgo ~0): elimina código muerto y ruido (menos superficie que refactorizar después), cierra deuda de docs (README/atribución) y commitea el trabajo en curso.
+2. **G antes que D:** el gate extendido convierte los bugs de datos (A1, A7) en **fallos verificables** — nace ROJO en esas secciones como evidencia documentada y se pone verde al arreglarlas en D (debugging: guardar contra recurrencia).
+3. **D antes que P y F5:** lo que más "chirría" al propietario son los datos (C3 es el bug sistémico más grave: 721 fichas × 6 gens con nivel/método falsos; A2/A3 ocultan obtención real; A1 rompe la navegación ruta→ruta, corazón del playthrough). No se construye contenido nuevo sobre datos no fiables.
+4. **P antes que F5:** las páginas nuevas (ítems/movimientos) deben nacer ya con el patrón servidor+props (TP.2) en vez de heredar el bundle de 2,43MB. **Excepción:** TP.1 (preload C1) es independiente y puede adelantarse justo tras Q si se quiere la victoria inmediata de landing (top-1 del revisor, esfuerzo S).
+5. **F5** (contenido aprobado) sobre datos corregidos y patrón establecido.
+6. **F6** al final, salvo lo que bloquea a otros: i18n (T6.C) y Header (T6.D) tocan archivos que D/F5 modifican → hacerlos antes genera conflictos evitables. T6.A (capturas por juego) bloquea T6.B (landing) y F7.
+
+**Dependencias clave (qué bloquea qué):**
+- TG.1 → TD.2, TD.5 (checks que verifican el arreglo); TG.2 → todas las regeneraciones.
+- TD.2 (campo `generation` en move-data) → sección movimientos de TG.1 exigible, TP.2 (filtro gen servidor), TN.4 (/moves por gen).
+- TP.2 (patrón servidor+props) → TN.2, TN.4, TN.5.
+- TN.1 → TN.2 → TN.5; TG.1 (sección spinoffs) → TN.3; TD.2 → TN.4.
+- TP.1 + T6.A → T6.B (landing); D+F5 terminados → T6.C, T6.D, T6.F; TP.1+TP.3 → T6.E.
+- T6.A → F7 (logros retro).
 
 ---
 
-## FASE 0 — Línea base (DEBE · bloquea todo)
+## 4. FASE Q — Quick wins mecánicos (lote barato · ~1 jornada · 4 commits)
 
-El revisor no pudo ejecutar nada porque falta `node_modules/`. Sin línea base no se puede distinguir "lo rompí yo" de "ya estaba roto".
+### TQ.0 — Commitear el trabajo F5 en curso [ARRASTRE]
+- **Problema:** 4 artefactos sin commitear (§1) mezclados con cualquier cambio nuevo → diffs imposibles de revisar.
+- **Cambio:** commit único `wip(f5): move-data nameEs + scripts de items y spinoff-data (sin cablear)` con el estado actual verificado.
+- **Archivos:** `scripts/generate-move-data.ts`, `scripts/generate-item-data.ts`, `src/data/move-data.json`, `src/lib/item-labels.ts`, `src/data/spinoff-data.json`.
+- **Skills:** git-workflow-and-versioning.
+- **Esfuerzo:** S · **Riesgo:** nulo.
+- **Verificación:** `git status` limpio al empezar TQ.1.
 
-### T0.1 — Instalar dependencias y capturar el estado actual
-- **Problema:** `node_modules/` ausente; se desconoce si `next build` pasa hoy (sospecha: NO, por C1).
-- **Cambio:** `npm install` (usar el `package-lock.json` existente, Node ≥ 20). Ejecutar y **guardar la salida** de: `npm run lint`, `npx tsc --noEmit`, `npm run build`. Crear tag/rama git `baseline-pre-mejoras` antes de tocar nada.
-- **Archivos:** ninguno (solo comandos). Leer `node_modules/next/dist/docs/` (guías de `proxy`, caching/`use cache`, App Router) y anotar diferencias con lo citado en este plan.
-- **Skills:** source-driven-development, debugging-and-error-recovery.
-- **Esfuerzo:** S · **Riesgo:** bajo (salvo que el build falle por C1 → queda documentado como "roto de partida", no se arregla aquí).
-- **Criterio de aceptación:** existe un registro escrito (p. ej. `docs/plans/baseline.md` o en el commit) con el resultado exacto de los 3 comandos; las docs de Next 16 locales están leídas.
-- **Bloquea a:** todas las fases.
+### TQ.1 — Dead code + cmdk + 404 de grupo huevo [DEUDA] (P3 aprobado; M15-parcial, M10, B13, B4-parcial)
+- **Problema:** componentes/dep con 0 consumidores: `src/components/search/SearchBar.tsx`, `PokemonCollage.tsx`, `Reveal.tsx`, `ui/command.tsx`+`dialog`+`input-group`+`input`+`textarea`, dep `cmdk` (P3 reconfirmado); `src/app/page.tsx:4-11` código muerto con lógica rota (`includes("en")` sobre accept-language — el proxy de next-intl intercepta "/" antes); imports sin uso (`EncounterSection.tsx:3-6` —incl. `useTranslations`—, `BreedingContent.tsx:8,11,21`, `PokemonContent.tsx:5-23`, páginas de breeding); `breeding/[eggGroup]/page.tsx:13` importa `notFound` sin usarlo → grupo huevo inventado renderiza vacío en vez de 404; `next.config.ts` `remotePatterns` muerto (0 usos de next/image).
+- **Cambio:** borrar archivos precedido de `grep` = 0 por nombre; `npm uninstall cmdk`; quitar `remotePatterns`; efectivar `notFound()` en `[eggGroup]` (grupo inválido → 404).
+- **Archivos:** los citados + `package.json`, `next.config.ts`.
+- **Skills:** code-simplification, deprecation-and-migration.
+- **Esfuerzo:** S · **Riesgo:** bajo (mecánico; tsc destapa consumidores ocultos).
+- **Verificación:** lint+tsc+build verdes; `grep -rn "cmdk\|SearchBar\|PokemonCollage\|Reveal" src/` = 0; `/es/6/breeding/no-existe` → 404.
 
-### ✅ Checkpoint F0
-- [ ] `npm install` OK · salida de lint/tsc/build registrada · docs de Next leídas.
+### TQ.2 — Cosmética de datos y UI [ARRASTRE] (B1, B2, B3, M6, B4-metadata)
+- **Problema:** bytes corruptos en comentarios de `location-helpers.ts:6,27,50,157` (reparación del incidente F4 incompleta); comentarios obsoletos con tamaños/rangos en `pokeapi.ts:577`, `LocationContent.tsx:30-31`, `location/[region]/[slug]/page.tsx:55`, `proxy.ts:15` ("1-9"); `item-labels.ts:63` errata "Rosas/Azules" → "Rubí Omega/Zafiro Alpha"; `EncounterSection.tsx:179` número inventado `hatchCounter * 257` pasos (ni 255 ni 256 — viola la política de no-inventar de F4); `pokedex/page.tsx:92-100` `generateMetadata` con params sin usar + título fijo "Pokédex" sin i18n.
+- **Cambio:** reescribir los 4 comentarios corruptos; actualizar obsoletos; errata; **eliminar** la conversión a pasos (mostrar solo "N ciclos" — si se quiere fórmula de pasos, verificarla contra fuente y documentarla, nunca estimarla); metadata con `getTranslations` y params consumidos.
+- **Archivos:** `src/lib/location-helpers.ts`, `src/lib/api/pokeapi.ts`, `src/components/location/LocationContent.tsx`, `src/app/[locale]/[gen]/location/[region]/[slug]/page.tsx`, `src/proxy.ts`, `src/lib/item-labels.ts`, `src/components/pokemon/EncounterSection.tsx`, `src/app/[locale]/[gen]/pokedex/page.tsx`.
+- **Skills:** code-simplification, source-driven-development (solo si se conserva una fórmula de pasos).
+- **Esfuerzo:** S · **Riesgo:** bajo.
+- **Verificación:** `grep "257" src/` = 0; sin bytes doble-codificados en location-helpers; `<title>` de `/en/6/pokedex` en inglés.
+
+### TQ.3 — Documentación del repo [DEUDA] (B6, M14, B5)
+- **Problema:** `README.md` sigue siendo boilerplate de create-next-app (no documenta alcance Gen I–VI + spin-offs, ni los 15 scripts, ni cómo regenerar datos); texto scrapeado de Bulbapedia (CC BY-NC-SA) y 579 imágenes Serebii/Fandom en el repo **sin archivo de atribución** (deuda R2 de v1); plan v1 con estado obsoleto y desviaciones duplicadas (B5).
+- **Cambio:** README real: proyecto, alcance, arquitectura servidor/cliente, tabla de los 15 scripts con sus `npm run data:*` (TG.2), flujo de regeneración + gate `validate:data`, limitaciones conocidas (~56% de rutas sin foto, etc.). `ATTRIBUTION.md` nuevo: origen y licencia por familia de assets (PokeAPI/sprites, textos Bulbapedia CC BY-NC-SA, imágenes Serebii/Fandom — uso personal, procedimiento de retirada). B5 queda cerrado por esta reescritura v2.
+- **Archivos:** `README.md`, `ATTRIBUTION.md` (nuevo), `docs/plans/improvement-plan.md` (este archivo).
+- **Skills:** documentation-and-adrs.
+- **Esfuerzo:** S · **Riesgo:** nulo.
+- **Verificación:** README lista los 15 scripts y el alcance; ATTRIBUTION.md cubre las 3 familias de assets.
+
+### ✅ Checkpoint Q
+- [ ] Árbol limpio (TQ.0) · 4 commits · lint/tsc/build verdes · cmdk fuera · README+ATTRIBUTION en su sitio.
 
 ---
 
-## FASE 1 — Críticos que rompen build y render (DEBE · prioridad absoluta)
+## 5. FASE G — Gate de datos vigía (M11 · 2 commits) [DEUDA]
 
-Sin esto, nada más se puede verificar. Son los hallazgos C1, C2 y A3 del revisor, confirmados textualmente en el código.
+### TG.1 — Extender `scripts/validate-data.ts` [DEUDA]
+- **Problema:** el gate actual (155 líneas) valida alcance Gen I–VI pero es **ciego** a: conexiones que apuntan a slugs inexistentes (A1: 20 enlaces 404 seguro —"mt.-moon", "diglett's-cave" con apóstrofo, "victory-road-(hoenn)", "kanto-route-21"…— pasan porque `:115-119` solo filtra plantillas/entidades HTML, no existencia); generación de movimientos (A7: tera-blast/aurora-veil/thousand-arrows pasan); ítems (aún no existen); spin-offs; existencia de imágenes en disco; slugs de `location-names` sin `region` (B12: 91 caen en "kanto" vía `location-helpers.ts:240`) y slugs ruido (B11: regiones como slugs, `day-care-couple`, `link-trade-*`).
+- **Cambio:** añadir checks: (1) toda `connection.slug` de `location-details` existe como clave en `location-names`; (2) todo slug de `location-names` tiene `region` ∈ prefijos Gen16 + denylist de slugs ruido; (3) movimientos: si `move-data` tiene campo `generation` (lo añade TD.2), exigir ≤ generation-vi en move-data y move-learners — hasta entonces, FAIL con mensaje "ejecuta npm run data:moves"; (4) imágenes: todo valor de `location-details.images` apunta a `/locations/...` **y el archivo existe** en `public/locations` (o es null); (5) ítems (condicional a que exista `item-data.json`): versions ⊆ GEN16_VERSIONS, `machines[].move` presente en move-data, sprite declarado → archivo en `public/items` o null; (6) spin-offs: `notableShadow[].slug` ⊆ slugs de pokemon-search, `sources` no vacío por juego, slugs de localizaciones únicos.
+- **Archivos:** `scripts/validate-data.ts`.
+- **Skills:** debugging-and-error-recovery (guard against recurrence), incremental-implementation.
+- **Esfuerzo:** M · **Riesgo:** bajo (script, no toca la app).
+- **Criterio de aceptación:** `npm run validate:data` sale con exit ≠ 0 listando ~20 conexiones rotas + movimientos Gen VII+ + slugs sin región. Ese ROJO es la evidencia documentada de la deuda; se pone verde en D/F5.
+- **Verificación:** salida del gate guardada en el mensaje de commit.
 
-### T1.1 — Extraer helpers puros de localización fuera del módulo servidor (C1)
-- **Problema:** `src/lib/api/pokeapi.ts:1-4` ejecuta `new Pokedex()` y `unstable_cache(...)` a nivel de módulo; componentes `"use client"` importan funciones de valor de ese archivo → `next/cache` y `pokedex-promise-v2` entran en el grafo cliente: `EncounterSection.tsx:9` (`resolveLocationUrl`), `EvolutionChain.tsx:9`, `location/RegionsIndex.tsx:7` (`getLocationGen`), `location/RegionContent.tsx:9-13` (`categorizeLocation`, `getLocationSpanishName`, `getLocationGen`), `location/LocationContent.tsx:9-14` (`getLocationEnglishName`, `getLocationSpanishName`, `categorizeLocation`, `LOCATION_CATEGORY_LABELS`).
-- **Cambio:** crear `src/lib/location-helpers.ts` **sin ninguna dependencia de servidor** (solo tipos + JSON de `src/data/` con `import` estático, nunca `require`) y mover allí todos los helpers puros. Los componentes cliente importan SOLO de `location-helpers.ts`. `pokeapi.ts` queda como módulo estrictamente servidor (añadir `import "server-only"` si la dep está disponible, o comentario + convención).
-- **Archivos:** `src/lib/api/pokeapi.ts`, `src/lib/location-helpers.ts` (nuevo), los 5 componentes cliente listados.
-- **Skills:** debugging-and-error-recovery, incremental-implementation.
-- **Esfuerzo:** M · **Riesgo:** medio (mover código entre módulos; mitigación: cambio mecánico, build tras cada archivo migrado).
-- **Criterio de aceptación:** `npm run build` pasa (o mejora respecto a la línea base); `grep -r "from \"@/lib/api/pokeapi\"" src/components/` devuelve 0 resultados en componentes `"use client"`; las páginas `/es/6/location/kanto` y un detalle de ruta renderizan con sus enlaces y nombres ES correctos.
-- **Verificación:** `npm run build` + `npx tsc --noEmit` + navegación manual por localizaciones.
-- **Bloquea a:** T1.3, T2.2 (ambas tocan `pokeapi.ts`).
+### TG.2 — npm scripts para los 12 generadores [DEUDA]
+- **Problema:** `package.json` solo expone `validate:data`, `data:gen6`, `data:images`; los 12 generadores se ejecutan de memoria con `npx tsx` (indescubribles, inconsistentes).
+- **Cambio:** añadir `data:search`, `data:learners`, `data:moves`, `data:eggs`, `data:obtainable`, `data:base-forms`, `data:notes`, `data:loc-names`, `data:loc-details`, `data:items`, `data:fandom`, `data:all-images`; documentar orden de ejecución en README (TQ.3). Sin orquestador único: cada script contra PokeAPI con su propio ritmo (R3/R7).
+- **Archivos:** `package.json`, `README.md`.
+- **Skills:** ci-cd-and-automation.
+- **Esfuerzo:** S · **Riesgo:** nulo.
+- **Verificación:** `npm run` lista 15 scripts `data:*`/`validate:*`; cada uno apunta a un archivo existente.
 
-### T1.2 — Arreglar `useState` dentro de `.map()` (C2)
-- **Problema:** `src/components/location/LocationContent.tsx:394`: hook dentro del callback de `encountersByMethod.map(...)` → viola Rules of Hooks; crashea ("Rendered more hooks than during the previous render") al cambiar de área o versión.
-- **Cambio:** subir a UN único `useState<Record<string, boolean>>` declarado en el componente padre, con clave por `group.method` (el código ya usa `groupKey = group.method`, solo hay que mover la declaración del hook fuera del map, ~línea 380).
+### ✅ Checkpoint G
+- [ ] Gate extendido (rojo en A1/A7 = evidencia esperada, guardada en commit) · 15 scripts · 2 commits.
+
+---
+
+## 6. FASE D — Datos fiables II: movimientos y obtención (~6 commits) [ARRASTRE+DEUDA]
+
+El núcleo de lo que "chirría": nivel/método falsos en 721×6 fichas (C3), obtención oculta (A2/A3), conexiones rotas (A1). Causa raíz en generadores y API servidor, con el gate TG.1 de guardián.
+
+### TD.1 — `extractMoves` consciente de la gen (C3) [ARRASTRE — F3 recortó el modelo pero no esta función]
+- **Problema:** `src/lib/api/pokeapi.ts:198-228`: `level` toma el **primer** registro level-up de cualquier version group (gen antigua) con `.find()`, `method` toma el **último** (Gen IX) con `.at(-1)` — en Gen VI un movimiento de nivel 37 aparece como "MT/MO" o con nivel 1. `MovesSection.tsx:159` lo pinta; su filtro de gen (`:93-98`) solo decide disponibilidad, no nivel/método. El bug de "datos falsos" más sistémico: 721 fichas × 6 gens.
+- **Cambio:** `extractMoves(pokemon, gen)`: filtrar `version_group_details` a los version groups de la gen activa (mapeo ya existente en `generations.ts`); `level`, `method` **y `pp`** (viven en el mismo registro) salen de un grupo coherente; sin registro en la gen → level/method null (la UI ya agrupa por método y filtra disponibilidad). El server page `pokemon/[slug]/page.tsx` pasa la gen. Ampliar `MoveInfo` (`MovesSection.tsx:11-16`) con `nameEs?`/`pp?` — coordinar con TN.4.
+- **Archivos:** `src/lib/api/pokeapi.ts`, `src/app/[locale]/[gen]/pokemon/[slug]/page.tsx`, `src/components/pokemon/MovesSection.tsx`.
+- **Skills:** debugging-and-error-recovery, source-driven-development (shape real de PokeAPI `/pokemon`).
+- **Esfuerzo:** M · **Riesgo:** medio (721×6 páginas; mitigación: spot-check de 5 Pokémon × 2 gens contra Bulbapedia/Wikidex **antes** de commitear).
+- **Criterio de aceptación:** Bulbasaur en `/es/1` muestra niveles/métodos de Rojo/Azul; el mismo en `/es/6` los de X/Y; ningún método de Gen VII+ visible en ninguna gen.
+- **Verificación:** spot-check documentado en el commit + tsc/build.
+
+### TD.2 — `move-learners`/`move-data` recortados por version group + campo `generation` (A7) [ARRASTRE — F3 regeneró sin filtro]
+- **Problema:** `scripts/generate-move-learners.ts:49-59` recorre TODOS los `version_group_details` (entran movimientos/métodos VII–IX); `:87-91` `minLevel = Math.min` histórico, no de la gen activa. `generate-move-data.ts:95-107` filtra por especie pero no por version group. Resultado: `tera-blast` (IX), `thousand-arrows`, `aurora-veil` (VII) en datasets; la UI (`breeding/moves/page.tsx:71-74`) propone cualquier movimiento con lista egg sin filtro de gen.
+- **Cambio:** crear `scripts/lib/scope.ts` compartido (NATIONAL_MAX=721, GEN16_GROUPS, GEN16_VERSIONS — hoy duplicados en varios generadores, p. ej. `generate-item-data.ts:24-35`); filtrar `d.version_group.name ∈ GEN16_GROUPS` en ambos generadores; `minLevel` calculado solo sobre grupos del ámbito; `move-data` emite `generation` ("generation-i"…"generation-vi", campo real de PokeAPI `/move`); regenerar con `npm run data:learners` + `data:moves`; commitear JSON.
+- **Archivos:** `scripts/generate-move-learners.ts`, `scripts/generate-move-data.ts`, `scripts/lib/scope.ts` (nuevo), `src/data/move-learners.json`, `src/data/move-data.json`.
+- **Skills:** source-driven-development, incremental-implementation.
+- **Esfuerzo:** M · **Riesgo:** medio (regeneración larga, R3/R7: cache del script, fuera de pico, no paralelar ambos).
+- **Criterio de aceptación:** `grep -c "tera-blast\|aurora-veil\|thousand-arrows" src/data/*.json` = 0; move-data 100% con `generation` ≤ VI y `nameEs`; sección movimientos del gate en verde.
+- **Depende de:** TG.1 (check que lo verifica), TG.2 (scripts).
+
+### TD.3 — Sección de obtención siempre visible (A3) [ARRASTRE]
+- **Problema:** `PokemonContent.tsx:578` `encounters.length > 0 && ...` oculta TODO el contenedor de obtención (evolution/breeding/transfer/gameNotes que `obtain.ts:236` sí genera con encuentros vacíos). Bulbasaur en X/Y no dice cómo conseguirlo.
+- **Cambio:** la puerta pasa a ser solo `obtainMethods` (eliminar `encounters.length > 0`); las secciones internas ya tienen sus propias condiciones.
+- **Archivos:** `src/components/pokemon/PokemonContent.tsx`.
+- **Skills:** debugging-and-error-recovery.
+- **Esfuerzo:** S · **Riesgo:** bajo.
+- **Criterio de aceptación:** `/es/6/pokemon/bulbasaur` muestra obtención (transferencia/cría/evolución) sin encuentros salvajes; legendario sin encuentros muestra estado honesto.
+
+### TD.4 — La nota curada no oculta los encuentros (A2) [ARRASTRE — integración F4 de encounter-notes]
+- **Problema:** `EncounterSection.tsx:221` `!specialNote && filteredLocations.length > 0` (y el `hr` de `:195`): la nota curada de `encounter-notes.json` (17 especies, sobreescrita en `pokemon/[slug]/page.tsx:212-216`) **borra la tabla de encuentros reales** — desaparece justo donde hay dato bueno.
+- **Cambio:** la nota suma, no sustituye: eliminar `!specialNote` de `:221` (la nota ya se renderiza encima, `:207-211`); ajustar la condición del `hr`.
+- **Archivos:** `src/components/pokemon/EncounterSection.tsx`.
+- **Skills:** debugging-and-error-recovery.
+- **Esfuerzo:** S · **Riesgo:** bajo.
+- **Criterio de aceptación:** una de las 17 especies con nota muestra nota Y tabla de encuentros completa a la vez.
+- **Nota:** TD.3+TD.4 pueden ir en un solo commit ("fix: obtención siempre visible").
+
+### TD.5 — Conexiones validadas + location-names limpio (A1+B11+B12) [ARRASTRE — F4 filtró basura pero no existencia]
+- **Problema:** `location-details.json` emite 20 conexiones a slugs inexistentes ("mt.-moon", "diglett's-cave", "victory-road-(hoenn)", "kanto-route-21"…) → 404 seguro al navegar ruta→ruta (`LocationContent.tsx:276-288` las enlaza); `pokeapi.ts:600-606` filtra basura pero no valida existencia; 91 slugs sin `region` caen en "kanto" por defecto (`location-helpers.ts:240`); slugs ruido (B11). Rompe el corazón del playthrough.
+- **Cambio:** `generate-location-details.ts`: normalizar slugs (puntos/apóstrofos/paréntesis → slug canónico de PokeAPI) y **validar cada conexión contra location-names (o PokeAPI `/location`) antes de emitirla**; no resoluble → se descarta (nunca un enlace inventado). `generate-location-names.ts`: emitir `region` en el 100% de entradas (inferir de la cadena area→location→region de PokeAPI) y descartar ruido (B11). Regenerar ambos (`data:loc-names`, `data:loc-details`) + `data:images` para entradas nuevas (las existentes se conservan por cache).
+- **Archivos:** `scripts/generate-location-details.ts`, `scripts/generate-location-names.ts`, `src/data/location-names.json`, `src/data/location-details.json`, `scripts/lib/scope.ts`.
+- **Skills:** debugging-and-error-recovery, source-driven-development.
+- **Esfuerzo:** M · **Riesgo:** medio (regeneración + descargas R3/R7; mitigación: caches, script a script).
+- **Criterio de aceptación:** gate verde (0 conexiones rotas, 0 slugs sin región); muestreo de 10 conexiones en 3 regiones → todas navegan; `mt-moon` y `digletts-cave` alcanzables desde sus vecinas.
+- **Depende de:** TG.1.
+
+### TD.6 — Pre-evolución correcta en cadenas ramificadas (M5) [DEUDA]
+- **Problema:** `obtain.ts:150-156` usa `evolutionStages[depth-1][0]` (primer Pokémon de la profundidad anterior): Dustox dice "evoluciona de Silcoon". Afecta a líneas Wurmple, Burmy y Tyrogue.
+- **Cambio:** mapa padre real: el servidor ya recorre el árbol de evolución para construir `evolutionStages` — exponer la pre-evolución directa por nodo (arista from→to del árbol) y consumirla en `obtain.ts` en vez del índice por profundidad.
+- **Archivos:** `src/lib/api/pokeapi.ts` (getEvolutionChain), `src/lib/obtain.ts`, `src/app/[locale]/[gen]/pokemon/[slug]/page.tsx`.
+- **Skills:** debugging-and-error-recovery.
+- **Esfuerzo:** S · **Riesgo:** bajo-medio (lógica de cadenas; verificar los 3 casos ramificados).
+- **Criterio de aceptación:** Dustox ← Cascoon, Beautifly ← Silcoon, y las 3 ramas de Tyrogue (Hitmonlee/Hitmonchan/Hitmontop) correctas.
+
+### TD.7 — Habilidades en español (M4) [DEUDA]
+- **Problema:** `pokemon/[slug]/page.tsx:112-115` guarda solo `ability.name` (slug inglés); PokeAPI `/ability` tiene `names.es` sin usar.
+- **Cambio:** resolver en servidor `names[es]` por habilidad (cache TTL — +1 petición cacheada por habilidad) y pasar `{name, nameEs}`; la UI muestra `nameEs` en `/es`.
+- **Archivos:** `src/lib/api/pokeapi.ts`, `src/app/[locale]/[gen]/pokemon/[slug]/page.tsx`, `src/components/pokemon/PokemonContent.tsx`.
+- **Skills:** source-driven-development.
+- **Esfuerzo:** S · **Riesgo:** bajo.
+- **Criterio de aceptación:** Pikachu en `/es` muestra "Estática"/"Pararrayos"; `/en` sin cambios.
+
+### TD.8 — Estado de versión y sprites por gen en localizaciones (M8) [DEUDA]
+- **Problema:** `LocationContent.tsx:117-118` no invalida `selectedVersion` al cambiar de área → `:320` muestra "No hay encuentros" falso; `:437` usa siempre sprites gen-v (`black-white`) ignorando la gen activa.
+- **Cambio:** resetear `selectedVersion` al cambiar de área (o validar que la versión sigue en la lista del área); sprites vía `GEN_SPRITE_KEY` de la gen activa (helper ya existe en `generations.ts`).
 - **Archivos:** `src/components/location/LocationContent.tsx`.
 - **Skills:** debugging-and-error-recovery.
 - **Esfuerzo:** S · **Riesgo:** bajo.
-- **Criterio de aceptación:** cambiar de versión/área en una página de localización con varios métodos de encuentro no produce error de React; expandir/colapsar un grupo no resetea los demás.
-- **Verificación:** `npm run lint` (regla react-hooks limpia) + prueba manual en `/es/3/location/hoenn/<ruta>`.
+- **Criterio de aceptación:** cambiar entre áreas con listas de versión distintas no muestra vacío falso; área de Gen 3 muestra sprites de Gen 3.
 
-### T1.3 — Eliminar `require()` de JSON en código cliente/servidor (A3)
-- **Problema:** `LocationContent.tsx:24` usa `require("@/data/pokemon-search.json")` en `"use client"`; `pokeapi.ts:398-404, 723-727` usa `require(...)` de `location-names.json`. En ESM/navegador `require` no existe → el try/catch devuelve `{}` en silencio → `idFromSlug` null (tabla de encuentros sin sprites, `LocationContent.tsx:443-466`) y `areaNameToLocationSlug` (`pokeapi.ts:743-757`) no resuelve → enlaces de localización rotos.
-- **Cambio:** sustituir por `import` estático ES (`import pokemonSearch from "@/data/pokemon-search.json"`), que Next/turbopack empaqueta correctamente en ambos entornos. Quitar los try/catch que enmascaraban el fallo.
-- **Archivos:** `src/components/location/LocationContent.tsx`, `src/lib/api/pokeapi.ts`.
+### ✅ Checkpoint D
+- [ ] `npm run validate:data` 100% verde (salvo sección ítems, aún inexistente) · spot-check 5 fichas × 2 gens vs Bulbapedia · ~6 commits.
+- [ ] **Revisión con el propietario** (JSON regenerados = cambio destructivo de datos).
+
+---
+
+## 7. FASE P — Rendimiento cliente y resiliencia (4 commits) [DEUDA]
+
+### TP.1 — Fin del preload de ~1.930 sprites (C1+B7) [ARRASTRE — previsto en T6.1 de v1, nunca ejecutado]
+- **Problema:** `PersistentCollage.tsx:123-136`: efecto en el layout de `[gen]` que, tras 1s, pre-carga TODOS los sprites de las otras 5 gens (~1.930 peticiones a raw.githubusercontent.com) y corre en **todas** las páginas aunque el collage no se renderice (`:138` devuelve null fuera de home); `spriteUrl :19` usa `other/home` para gen 6 en vez de `x-y`; `imgCache :64` sin límite (B7: eslint-disable + flash). Principal causa de la landing no óptima (LCP, ancho de banda, rate-limit de GitHub).
+- **Cambio:** eliminar el efecto `:123-136`; precargar solo los ~70 sprites visibles y solo cuando `isHome`, en el cambio de gen (el efecto `:110-121` ya lo hace — conservarlo) y con `requestIdleCallback`; gen 6 → `versions/generation-vi/x-y`; `imgCache` con tope LRU (~300 entradas).
+- **Archivos:** `src/components/layout/PersistentCollage.tsx`.
+- **Skills:** performance-optimization (measure→fix→verify→guard), improve-animations (crossfade de gen sin flash).
+- **Esfuerzo:** S · **Riesgo:** bajo.
+- **Criterio de aceptación:** Network tab en `/es/6`: <100 peticiones de sprites en la carga; navegar a `/pokedex` y fichas: 0 peticiones de preload; Lighthouse Performance de `/es/6` antes/después anotado en el commit.
+- **Depende de:** nada — **puede adelantarse justo tras Q** (victoria inmediata, top-1 del revisor).
+
+### TP.2 — JSON pesados fuera del bundle cliente (C2 + A7-UI) [DEUDA]
+- **Problema:** páginas/componentes `"use client"` importan datasets completos (docs Next 16 §0.3.1: todo import de un módulo cliente va al bundle): `breeding/moves/page.tsx:11-15` (move-learners 2,43MB + move-data + egg-groups + pokemon-search + base-forms ≈ **2,76MB** a la ruta); `MovesSection.tsx:9` (move-data 106KB en **cada** ficha); `PokedexContent.tsx:19` (pokemon-search 204KB); `BreedingContent.tsx:13-15` (~325KB); location-names (74KB) vía `location-helpers` importado por 4 componentes cliente. Además la UI de breeding/moves (`:71-74`) no filtra movimientos por gen.
+- **Cambio** (patrón de la docs + plantilla interna `location/[region]/[slug]/page.tsx:54-66`): (1) `breeding/moves` → página **servidor** que resuelve los 5 JSON y pasa props serializables mínimas, con **filtro de gen servidor** (movimientos con `generation` ≤ gen activa — cierra A7-UI) y componente cliente nuevo `MovesBrowser`; (2) ficha: el server page fusiona el subconjunto de move-data (nameEs/type/pp) en la prop `moves` — `MovesSection` deja de importar JSON; (3) `PokedexContent`: `import()` dinámico de fuse-search+pokemon-search al abrir el spotlight (code-splitting sin perder UX); (4) `BreedingContent`: egg-groups+índice resueltos en `breeding/page.tsx` servidor; (5) `location-helpers`: partir en módulo puro (sin JSON, cliente-seguro) y módulo con JSON (servidor) — los nombres ya resueltos viajan como props.
+- **Archivos:** `src/app/[locale]/[gen]/breeding/moves/page.tsx` (+ `MovesBrowser.tsx` nuevo), `src/app/[locale]/[gen]/pokemon/[slug]/page.tsx`, `src/components/pokemon/MovesSection.tsx`, `src/components/pokedex/PokedexContent.tsx`, `src/components/search/SpotlightSearch.tsx`, `src/app/[locale]/[gen]/breeding/page.tsx`, `src/components/pokemon/BreedingContent.tsx`, `src/lib/location-helpers.ts` (partición), 4 componentes cliente consumidores.
+- **Skills:** performance-optimization, source-driven-development (props serializables, docs citadas §0.3.1).
+- **Esfuerzo:** L · **Riesgo:** medio (refactor servidor/cliente por página; mitigación: **una página por commit** + build intermedio + navegación manual).
+- **Criterio de aceptación:** salida de `npm run build`: First Load JS de `/breeding/moves` baja de ~2,76MB a <300KB (cifras antes/después en commit); `grep` de `@/data/*.json` en módulos `"use client"` = 0 para JSON >100KB; breeding/moves solo ofrece movimientos de la gen; el spotlight abre sin latencia perceptible.
+- **Depende de:** TD.2 (campo `generation` para el filtro servidor).
+
+### TP.3 — Grid de Pokédex sin remontar 721 nodos por tecla (B8) [DEUDA]
+- **Problema:** `PokedexContent.tsx:245` `gridKey` incluye `searchQuery` → cada tecla del filtro remonta hasta 721 `motion.div`; `:85-87` efecto sin efecto.
+- **Cambio:** `gridKey` solo con dimensiones que cambian la estructura (gen/vista/filtros no-texto); el filtrado anima con `AnimatePresence`/`layout` sobre los ítems existentes; borrar el efecto muerto.
+- **Archivos:** `src/components/pokedex/PokedexContent.tsx`.
+- **Skills:** improve-animations, performance-optimization.
+- **Esfuerzo:** S · **Riesgo:** bajo.
+- **Criterio de aceptación:** teclear en el filtro de `/es/6/pokedex`: sin long tasks >200ms por tecla (Performance tab); el grid no parpadea; INP <200ms.
+
+### TP.4 — Error upstream ≠ 404 + TTL con tope (M1) [DEUDA]
+- **Problema:** los catch de `pokeapi.ts` devuelven `null`/`[]` ante fallo de red/429/5xx → las páginas lo convierten en `notFound()` (`pokemon/[slug]/page.tsx:59-61`, `location/[region]/[slug]/page.tsx:42`): un corte de PokeAPI se parece a "no existe". `ttl-cache.ts:18-34`: `Map` sin eviction (las entradas caducadas no se borran nunca) → crecimiento no acotado.
+- **Cambio** (docs §0.3.2): distinguir en el fetch: HTTP 404 → `null` (→ `notFound()`, legítimo); red/5xx/429 → **throw** `UpstreamError` con contexto (qué se pedía) → lo captura el `error.tsx` existente (F2), que en Next 16 recibe `{ error, unstable_retry }` → mensaje i18n "Fallo al contactar con PokeAPI" + botón reintentar. `ttl-cache`: borrar entradas caducadas en cada `set` + tope ~5000 (LRU simple por orden de inserción). Los fallos no se cachean (ya es el caso — conservar).
+- **Archivos:** `src/lib/api/pokeapi.ts`, `src/lib/api/ttl-cache.ts`, `src/app/[locale]/[gen]/pokemon/[slug]/page.tsx`, `src/app/[locale]/[gen]/location/[region]/[slug]/page.tsx`, `src/app/[locale]/error.tsx`.
 - **Skills:** debugging-and-error-recovery, source-driven-development.
-- **Esfuerzo:** S · **Riesgo:** bajo (los JSON ya existen; vigilar tamaño del bundle cliente de `pokemon-search.json` — si pesa >100 KB, mover la resolución id↔slug al servidor y pasarla como prop).
-- **Criterio de aceptación:** la tabla de encuentros de una ruta muestra sprites; los enlaces "ver localización" de la sección de encuentros navegan a una página existente (no 404); ningún `require(` queda en `src/`.
-- **Verificación:** `npx tsc --noEmit`, `npm run build`, comprobación manual de una ruta de Gen 3.
+- **Esfuerzo:** M · **Riesgo:** medio (cambia la semántica de error de todas las páginas; probar ambos caminos).
+- **Criterio de aceptación:** slug inexistente → 404; red apagada + caché fría → boundary de error con reintento (no 404); `console.error` con contexto en el servidor; sesión larga con navegación no hace crecer RSS sin límite (comprobación manual).
 
-### ✅ Checkpoint F1
-- [ ] `npm run lint` + `npx tsc --noEmit` + `npm run build` verdes.
-- [ ] Flujo clave manual: home → Pokédex → ficha Pokémon → encuentros → localización → detalle de ruta, sin errores de consola.
-- [ ] **Revisión con el propietario antes de continuar.**
+### ✅ Checkpoint P
+- [ ] Cifras de First Load JS antes/después por ruta + Lighthouse `/es/6` registrados (commit o `docs/plans/perf-log.md`) · 4 commits.
 
 ---
 
-## FASE 2 — Migración a convenciones de Next 16 + resiliencia (DEBE)
+## 8. FASE F5 — Contenido nuevo: ítems · movimientos · spin-offs (5 commits) [F5 aprobado]
 
-### T2.1 — `middleware.ts` → `proxy.ts` (A5)
-- **Problema:** `middleware.ts:1` usa `createMiddleware` de next-intl sobre la convención deprecada en Next 16.
-- **Cambio:** ejecutar `npx @next/codemod@latest middleware-to-proxy .` (codemod oficial) o renombrar manualmente `middleware.ts` → `proxy.ts` ajustando el export. Verificar en `node_modules/next/dist/docs/` la forma soportada de integrar next-intl 4 con `proxy.ts` (next-intl puede requerir `export default` adaptado; comprobar su doc oficial — source-driven-development).
-- **Archivos:** `middleware.ts` → `proxy.ts`, posiblemente `src/i18n/routing.ts`.
-- **Skills:** deprecation-and-migration, source-driven-development.
-- **Esfuerzo:** S · **Riesgo:** medio (i18n routing; mitigación: probar `/`, `/es`, `/en` y un deep-link con y sin prefijo de locale).
-- **Criterio de aceptación:** el i18n sigue redirigiendo correctamente (`/` → locale por defecto), no queda `middleware.ts`, el build no emite warning de convención deprecada.
-- **Verificación:** `npm run build` + pruebas de navegación de locales.
+### TN.1 — Pipeline de ítems: endurecer + primera ejecución (C4+B14) [F5 en curso]
+- **Problema:** `scripts/generate-item-data.ts` existe pero **nunca se ejecutó** (no hay `src/data/item-data.json`, ni `public/items`, ni `.item-cache.json`); el gate no sabe de ítems. Debilidades del script (B14): `item-data.json` solo se escribe al final (`:158` — interrupción = trabajo perdido, aunque el cache `:133` sí es incremental); precio `Math.max` cross-gen sin documentar (`:108`); fallback ES→inglés silencioso (`:100-102`) sin marcar; asume versiones `colosseum`/`xd` en PokeAPI (`:34-35`) sin verificar; `sprite` siempre emite `/items/slug.png` (`:111`) aunque la descarga falle después (`:163-172`) → JSON apuntando a archivos inexistentes.
+- **Cambio:** (1) verificar contra PokeAPI que `colosseum`/`xd` aparecen en `game_indices` (p. ej. `/item/poke-ball`) — si no, ajustar el filtro (source-driven); (2) escritura incremental de OUT (cada ~200 ítems); (3) `sprite` solo si la descarga se confirma, si no `null` (la UI ya prevé fallback, `:173`); (4) `nameEs === nameEn` → marcar `esFallback: true` (la UI muestra el nombre EN sin disfrazarlo); (5) precio: mantener `max` documentado en el tipo como "precio orientativo (máx. entre versiones)" o precio por gen si resulta trivial — decidir en ejecución, nunca inventar; (6) `npm run data:items`; (7) sección ítems del gate en verde; (8) commit de `item-data.json` + `public/items/**` + script.
+- **Archivos:** `scripts/generate-item-data.ts`, `src/data/item-data.json` (nuevo), `public/items/**` (nuevo).
+- **Skills:** source-driven-development, api-and-interface-design (contrato `ItemData` ya esbozado), incremental-implementation.
+- **Esfuerzo:** M · **Riesgo:** medio (2400 ítems × fetch: R3/R7 — `.item-cache.json` lo hace idempotente; fuera de pico; R11 mitigado por el cambio 2).
+- **Criterio de aceptación:** `item-data.json` con los ítems Gen I–VI, 100% `nameEn`, `nameEs` con flag cuando sea fallback; sprites en disco o `null`; gate verde; spot-check de 5 ítems contra Bulbapedia (Poké Ball, Superpoción, MT01, Master Ball, Baya Lum).
+- **Depende de:** TG.1 (sección ítems), TG.2 (`data:items`).
 
-### T2.2 — `unstable_cache` → `'use cache'` + trazabilidad de errores (A4)
-- **Problema:** 10 usos de `unstable_cache` en `pokeapi.ts` (líneas 10, 28, 46, 300, 334, 443, 465, 500, 519, 567) con `{ revalidate: 7200 }` sin tags; los try/catch devuelven `null`/`[]` en silencio (`pokeapi.ts:17-22, 34-40`…) → datos "que fallan sin avisar", parte del "chirrido" de obtención de datos que reporta el usuario.
-- **Cambio:** reescribir las funciones de fetch con la directiva `'use cache'` + `cacheLife` según la guía de caching de Next 16 (leer antes `node_modules/next/dist/docs/`; decidir si se activa `cacheComponents` en `next.config.ts`). Añadir `cacheTag` donde haya invalidación futura. En los catch: log con `console.error` (contexto: qué se pedía) y devolver `null` tipado — nunca tragar el error en silencio.
-- **Archivos:** `src/lib/api/pokeapi.ts`, `next.config.ts`.
-- **Skills:** deprecation-and-migration, source-driven-development, debugging-and-error-recovery.
-- **Esfuerzo:** M · **Riesgo:** medio (semántica de caché distinta; mitigación: migrar función a función con build intermedio, comparar renders antes/después en 3 fichas de Pokémon).
-- **Criterio de aceptación:** `grep -c unstable_cache src/` = 0; el build pasa; una petición fallida a PokeAPI produce un log visible en el servidor; las páginas siguen renderizando con datos cacheados en la segunda visita.
-- **Depende de:** T1.1, T1.3 (mismo archivo).
+### TN.2 — Páginas `/items` + primer consumidor de item-labels [F5] (v1 T5.1)
+- **Problema:** no existe ninguna ruta de ítems (ausencia confirmada por el propietario); `src/lib/item-labels.ts` huérfano (0 consumidores); sin claves `items` en `es.json`/`en.json`.
+- **Cambio:** (1) `[locale]/[gen]/items/page.tsx`: página **servidor** que resuelve `item-data` (filtro por categorías útiles para playthrough: balls, curación, machines, bayas, key-items, equipables — categorías REALES de PokeAPI, verificar nombres exactos) y pasa props a un cliente con filtros + búsqueda (patrón TP.2; si el JSON resultante < ~300KB es aceptable un `import()` dinámico cliente como en PokedexContent); (2) `items/[slug]/page.tsx` servidor: nameEs/nameEn, categoría, precio (etiqueta honesta), flavor, versiones por gen con `gameLabel()`, `machines` (MT → enlace a `/moves/[slug]` cuando TN.4 exista), sprite local `/items/*.png` con `<img>` (el proyecto no usa next/image; no añadir remotePatterns); (3) Header: nav item "header.items" + claves i18n es/en; (4) `item-labels.ts` consume `gameLabel`/`categoryLabel`; **deduplicar** `GAMES_BY_GEN` (`:85-92`) contra `generations.ts:139-146` — una sola fuente; (5) ficha Pokémon: enlazar MT/MO y piedras evolutivas a `/items/[slug]` cuando item-data lo permita (vía `machines` y categoría real — nunca inventar la relación).
+- **Archivos:** 3-4 nuevos bajo `src/app/[locale]/[gen]/items/`, `src/lib/item-labels.ts`, `src/lib/generations.ts`, `Header.tsx`, `es.json`/`en.json`, `src/components/pokemon/MovesSection.tsx` (enlaces).
+- **Skills:** frontend-ui-engineering, design-taste-frontend (consistencia con el sistema existente — dial "redesign-preserve", no inventar lenguaje visual), api-and-interface-design.
+- **Esfuerzo:** L · **Riesgo:** bajo-medio (superficie nueva sin regresiones; vigilar serialización de props).
+- **Criterio de aceptación:** `/es/6/items` lista con sprite, nombre ES y filtro por categoría; el detalle muestra disponibilidad por juego real; Header navega; 0 campos inventados; `item-labels` con ≥1 consumidor.
+- **Depende de:** TN.1; patrón TP.2.
 
-### T2.3 — Error boundaries, not-found y metadata base (M8, parcial)
-- **Problema:** cero `error.tsx` / `not-found.tsx` / `global-error.tsx` en todo el App Router → cualquier fallo de PokeAPI o ruta inexistente revienta la página en blanco.
-- **Cambio:** añadir `src/app/[locale]/error.tsx`, `src/app/[locale]/not-found.tsx` y `src/app/global-error.tsx` (client components mínimos, con estilo consistente y mensaje en ambos idiomas vía next-intl). No añadir aún `generateStaticParams`/`sitemap` (ver T3.4 y fuera-de-alcance).
-- **Archivos:** 3 archivos nuevos bajo `src/app/`.
-- **Skills:** frontend-ui-engineering, incremental-implementation.
-- **Esfuerzo:** S · **Riesgo:** bajo.
-- **Criterio de aceptación:** visitar `/es/9/pokemon/no-existe` muestra el not-found con navegación de vuelta; forzar un error (p. ej. desconectar red + caché fría) muestra el boundary, no una página en blanco.
+### TN.3 — Spin-offs visibles: Orre + bloque en ficha (A6) [F5 en curso]
+- **Problema:** `src/data/spinoff-data.json` curado (Colosseum, XD, Battle Revolution; `sources` por entrada) con **0 consumidores**: `grep "spinoff"` = 0 en `src/`; `location/page.tsx:31` excluye `["hisui","orre"]`; `VERSION_GAME_LABEL` (`item-labels.ts:72-83`) sin `colosseum`/`xd`/`battle-revolution` → `gameLabel` devuelve el slug crudo. El deseo explícito del propietario es hoy 10KB invisibles.
+- **Cambio:** (1) `location/page.tsx`: excluir solo "hisui" — Orre aparece en el índice de localizaciones alimentado por `spinoff-data.json` (página servidor: resumen es/en, juegos con plataforma/año/mecánicas, localizaciones por `kind`, `notableShadow` → enlaces a fichas, **sources citadas visiblemente**); (2) bloque spin-off en ficha: `pokemon/[slug]/page.tsx` (servidor) busca la especie en `notableShadow` por juego → prop; `EncounterSection` (o sección dedicada) renderiza "Spin-offs: Colosseum — Pokémon Sombra (Miror B.)" etc.; (3) `VERSION_GAME_LABEL` += colosseum/xd/battle-revolution; (4) Battle Revolution: declaración explícita "sin datos de encuentros (almacenamiento y minijuegos)" — nunca inventar; (5) sección spinoffs del gate en verde. (6) En el checkpoint, confirmar con el propietario que "el de la Wii" = Battle Revolution (los datos curados ya lo asumen; si no, se ajusta el JSON con sus fuentes).
+- **Archivos:** `src/app/[locale]/[gen]/location/page.tsx` (+ RegionsIndex/RegionContent si filtran), componente nuevo de detalle Orre/spin-off, `src/app/[locale]/[gen]/pokemon/[slug]/page.tsx`, `src/components/pokemon/EncounterSection.tsx`, `src/lib/item-labels.ts`, `es.json`/`en.json`.
+- **Skills:** frontend-ui-engineering, source-driven-development (las sources ya viven en el JSON).
+- **Esfuerzo:** M · **Riesgo:** bajo (los datos existen; UI aditiva).
+- **Criterio de aceptación:** Orre navegable desde `/es/6/location` con sus juegos y sources citadas; la ficha de Espeon muestra el bloque de Colosseum ("inicial"); BR sin datos inventados; `grep "spinoff" src/` > 0.
+- **Depende de:** TG.1 (sección spinoffs).
 
-### T2.4 — Defaults y redirecciones: fuera Gen 9 (A6, primera parte)
-- **Problema:** `src/app/[locale]/page.tsx:9` redirige a `/9`; `src/app/[locale]/pokemon/[slug]/page.tsx:9` a `/9/pokemon/...`; defaults `= 9` en `Header.tsx:28`, `SpotlightSearch.tsx:36`, `EncounterSection.tsx:63,159,169`, `EvolutionChain.tsx:19,141`, `BreedingContent.tsx:49`, `breeding/page.tsx:33`, `breeding/moves/page.tsx:42`. El usuario juega hasta Gen 6.
-- **Cambio:** crear una constante única `DEFAULT_GEN` (valor **6**, o mejor: "última gen seleccionada por el usuario en localStorage con fallback 6") en `src/lib/generations.ts` y usarla en todos los sitios anteriores. Validar `[gen]` ∈ 1..6 en los layouts/páginas (fuera de rango → not-found o redirect a DEFAULT_GEN).
-- **Archivos:** los 9 archivos citados + `src/lib/generations.ts`.
-- **Skills:** code-simplification, incremental-implementation.
-- **Esfuerzo:** S · **Riesgo:** bajo.
-- **Criterio de aceptación:** entrar en `/es` aterriza en `/es/6`; ningún default `= 9` queda en el código; `/es/9/...` responde redirect/not-found coherente (la eliminación completa de rutas 7-9 llega en F3).
-- **Nota:** la decisión "gen 6 fija vs. recordar última selección" es **pregunta abierta P1** — por defecto se implementa "recordar última selección con fallback 6".
-
-### ✅ Checkpoint F2
-- [ ] Build/lint/tsc verdes · i18n OK · error boundaries visibles · `/es` → `/es/6`.
-
----
-
-## FASE 3 — Recorte a Gen I–VI (DEBE · intención (b) del usuario)
-
-### T3.1 — Recortar el modelo de generaciones en código (A7)
-- **Problema:** `src/lib/generations.ts:53` `GENERATIONS=[1..9]`, `:56-102` gradientes/etiquetas hasta IX; `GEN_ALL_GAMES`/`VERSION_GEN`/`GEN_SPRITE_KEY` con entradas 7–9; `src/lib/pokedex-data.ts:7-24` dexes Alola/Galar/Paldea y `NATIONAL_MAX:47-48`; `src/lib/pokemon-types.ts:20,42` tipo `stellar`; dropdown `[1..9]` en `Header.tsx:119`.
-- **Cambio:** limitar `GENERATIONS` a `[1..6]`, `NATIONAL_MAX` a 721, eliminar gradientes/etiquetas/dexes/keys 7–9 y el tipo `stellar` (no existe en Gen 1–6), dropdown del Header con `[1..6]`. Añadir `GEN_GAMES[6]` (x/y/omega-ruby/alpha-sapphire) — esto además resuelve **M6** (Gen 6 sin selector de sprites por juego, `generations.ts:204-229`, `PokemonContent.tsx:172-175`, `PokedexContent.tsx:152`).
-- **Archivos:** `src/lib/generations.ts`, `src/lib/pokedex-data.ts`, `src/lib/pokemon-types.ts`, `src/components/layout/Header.tsx`, `src/components/pokemon/PokemonContent.tsx`, `src/components/pokedex/PokedexContent.tsx`.
-- **Skills:** code-simplification, incremental-implementation.
-- **Esfuerzo:** M · **Riesgo:** medio (muchos consumidores de estas constantes; mitigación: `npx tsc --noEmit` tras cada archivo — los tipos destaparán usos restantes).
-- **Criterio de aceptación:** `grep -rn "\b[789]\b" src/lib/generations.ts` sin referencias a gens 7-9; el selector del Header solo ofrece I–VI; una ficha en `/es/6/pokemon/...` muestra selector de sprites por juego X/Y/OR/AS.
-- **Bloquea a:** T3.2, T3.3, T5.x.
-
-### T3.2 — Regenerar TODOS los datasets acotados a id ≤ 721 (A7 datos)
-- **Problema:** todos los `src/data/*.json` indexan hasta id 1025+ y formas de gens 7-9 (poltchageist, wo-chien, appletun en egg-groups/move-learners); el buscador indexa 1302 especies.
-- **Cambio:** parametrizar los 11 scripts de `scripts/generate-*.ts` con un `NATIONAL_MAX = 721` compartido (importar de un módulo común, no duplicar la constante) y regenerar: `pokemon-search.json`, `move-learners.json`, `move-data.json`, `egg-groups.json`, `game-obtainable.json`, `species-base-form.json`, `encounter-notes.json`, `location-names.json`, `location-details.json`. Commit de los JSON regenerados.
-- **Archivos:** `scripts/generate-*.ts` (11) + `src/data/*.json` (9).
-- **Skills:** incremental-implementation, source-driven-development.
-- **Esfuerzo:** M · **Riesgo:** medio (los scripts pegan contra PokeAPI: rate limits y tiempo; mitigación: ejecutar script a script con validación de salida — tamaño, id máximo, muestreo manual — y commit por dataset).
-- **Criterio de aceptación:** ningún JSON contiene id > 721 ni slugs de especies gens 7-9 (script de verificación ad-hoc o `grep` de nombres sonda: `poltchageist`, `wo-chien`, `miraidon`); el buscador (`SpotlightSearch`) no devuelve resultados de gens 7-9 (resuelve también **B7**).
-- **Depende de:** T3.1.
-
-### T3.3 — Extender el filtro "obtenibles" a Gen 6 (A8)
-- **Problema:** `scripts/generate-obtainable.ts:29-31` solo calcula hasta gen 5; `:33-48` `GAME_VERSIONS` sin x/y/oras; `:50-56` `GAME_GEN` sin gen 6; `[gen]/pokedex/page.tsx:74-77` corta claves 1–5 → el toggle "Obtenibles" NO aparece en Gen 6, la gen que el usuario está jugando.
-- **Cambio:** añadir versiones y mapeo de gen 6 al script, regenerar `game-obtainable.json` (ya parametrizado por T3.2) y quitar el corte 1–5 en la página de Pokédex.
-- **Archivos:** `scripts/generate-obtainable.ts`, `src/data/game-obtainable.json`, `src/app/[locale]/[gen]/pokedex/page.tsx`.
-- **Skills:** debugging-and-error-recovery, incremental-implementation.
-- **Esfuerzo:** S · **Riesgo:** bajo.
-- **Criterio de aceptación:** en `/es/6/pokedex` aparece el toggle "Obtenibles" y filtra correctamente (verificar con 3 Pokémon conocidos: uno capturable en X, uno solo por transferencia, uno de evento).
-- **Depende de:** T3.1, T3.2.
-
-### T3.4 — Arreglar o eliminar el estado de "gens deshabilitadas" (M3) + `generateStaticParams`
-- **Problema:** `src/lib/gen-store.ts` es un mutable global no reactivo; `Header.tsx:33` lo lee una vez; `PokemonContent.tsx:162-167` lo actualiza sin efecto visible; `GenContext.tsx`/`useSelectedGen()` es contexto muerto; `GenProvider` en `[gen]/layout.tsx:20` nunca recibe `disabledGens`.
-- **Cambio (decisión propuesta):** **eliminar** el sistema de gens deshabilitadas (dead code + UX confusa): borrar `gen-store.ts`, `GenContext.tsx`, el provider de `[gen]/layout.tsx` y las lecturas/escrituras asociadas. La "restricción" real ya la da el recorte a 1–6 (T3.1/T2.4). Alternativamente, si el usuario quiere la feature, rehacerla con el contexto existente consumido de verdad — **pregunta abierta P2**; por defecto: eliminar (deprecation-and-migration: sin consumidores → se quita). Aprovechar para añadir `generateStaticParams` de `[gen]` (1..6) y `[locale]` (es/en) en los layouts correspondientes, reduciendo SSR por petición.
-- **Archivos:** `src/lib/gen-store.ts` (borrar), `src/components/context/GenContext.tsx` (borrar), `src/app/[locale]/[gen]/layout.tsx`, `src/components/layout/Header.tsx`, `src/components/pokemon/PokemonContent.tsx`.
-- **Skills:** deprecation-and-migration, code-simplification.
-- **Esfuerzo:** S · **Riesgo:** bajo.
-- **Criterio de aceptación:** `grep -rn "gen-store\|GenContext" src/` = 0; build con rutas `[gen]` pre-renderizadas (salida de `next build` muestra los 6×2 params estáticos).
-- **Depende de:** T3.1.
-
-### ✅ Checkpoint F3
-- [ ] Solo gens 1–6 navegables en toda la UI · "Obtenibles" funciona en Gen 6 · build/lint/tsc verdes · datasets regenerados commiteados.
-- [ ] **Revisión con el propietario** (el recorte es destructivo en datos: confirmar antes de seguir).
-
----
-
-## FASE 4 — Datos fiables: obtención, notas, imágenes y nombres (DEBE · intención (a), la que más "chirría")
-
-### T4.1 — Eliminar las notas falsas de intercambio/transferencia (A1)
-- **Problema:** `src/lib/obtain.ts:232-251` inventa notas "intercambia desde X / transfiere de Gen N" para todo juego de `GEN_ALL_GAMES[selectedGen]` sin encuentros en PokeAPI — incluidos `colosseum` y `xd` (`generations.ts:169`), que **no tienen Pokémon salvajes** (se purifican). Consejo erróneo visible para el usuario.
-- **Cambio:** eliminar el generador de notas sintéticas. Regla nueva: si un juego no tiene datos de encuentros, mostrar un estado explícito y honesto — "Sin datos de encuentros en PokeAPI" — o, para spin-offs, un texto curado (ver T5.3). Las notas reales ya existentes en `encounter-notes.json` se conservan.
-- **Archivos:** `src/lib/obtain.ts`, `src/components/pokemon/EncounterSection.tsx` (render del estado vacío).
-- **Skills:** debugging-and-error-recovery, source-driven-development (contrastar 3-4 casos contra PokeAPI/Bulbapedia antes de fijar la regla).
-- **Esfuerzo:** S · **Riesgo:** bajo.
-- **Criterio de aceptación:** ninguna ficha muestra notas de trade/transfer generadas sintéticamente; los juegos sin datos muestran el estado honesto; verificado en un Pokémon de Colosseum/XD y uno de gen 6 con transferencia.
-- **Bloquea a:** T5.3 (los textos curados de spin-off reemplazan a estos).
-
-### T4.2 — Imágenes de localización: de hotlinks remotos a assets locales (A2)
-- **Problema:** `location-details.json` guarda URLs de Serebii/Bulbapedia/Fandom (p. ej. líneas 5, 20, 1425-1430) sin descargar; `public/` casi vacío; `<img>` crudo en todo el proyecto (nunca `next/image`); `remotePatterns` de `next.config.ts:8-14` es config muerta. **Causa directa de "muchas rutas no tienen fotos"** y riesgo de pudrición de enlaces + problema de licencias por hotlinking.
-- **Cambio:** (1) Auditar `scripts/generate-fandom-images.ts` y `generate-all-images.ts` (ya existen) y completarlos para **descargar** las imágenes a `public/locations/…` durante la generación, con fallback declarado cuando la licencia/origen no lo permita. (2) Sustituir `<img>` por `next/image` con `width/height` (o `fill` + contenedor) en las vistas de localización; configurar `remotePatterns` solo si queda algún origen remoto legítimo (sprites de PokeAPI en raw.githubusercontent.com). (3) Para rutas sin imagen: placeholder digno (patrón SVG del terreno/categoría), no hueco roto.
-- **Archivos:** `scripts/generate-fandom-images.ts`, `scripts/generate-all-images.ts`, `scripts/generate-location-details.ts`, `src/data/location-details.json`, componentes de localización (`LocationContent.tsx`, `RegionContent.tsx`, `[slug]/page.tsx`), `next.config.ts`.
-- **Skills:** performance-optimization (imágenes/LCP), source-driven-development, frontend-ui-engineering.
-- **Esfuerzo:** L · **Riesgo:** medio-alto (volumen de descargas, licencias de imágenes de terceros — **ver riesgo R2**; mitigación: descargar solo orígenes con licencia permisiva/uso personal, documentar atribución, y el placeholder cubre el resto).
-- **Criterio de aceptación:** ninguna URL de Serebii/Bulbapedia/Fandom queda en `location-details.json`; las imágenes de ruta sirven desde `/locations/...` vía `next/image`; ≥ X% (medir y fijar en la tarea) de rutas de Gen 1–6 con foto o placeholder explícito; Lighthouse de una página de ruta no regresa.
-- **Depende de:** F3 (datasets ya acotados a 1–6: menos descargas).
-
-### T4.3 — Unificar nombres ES y limpiar datos de localizaciones (M1 + M2)
-- **Problema:** dos fuentes contradictorias de nombres ES: `scripts/generate-location-names.ts:8-79` vs `scripts/generate-encounter-notes.ts:12-79` (`littleroot` "Pueblo Raíz" vs "Villa Raíz", `ever-grande`, `verdanturf`, `fortree` difieren); duplicados que rompen la búsqueda inversa (`opelucid-city`/`humilau-city` → ambas "Ciudad Marga", líneas 170/175; colisión "Pueblo Arena"). Además `location-details.json` trae basura (`{"direction":"south","name":"Location","slug":"region"}`, líneas 1438-1442) y slugs con entidades HTML (`diglett&#39;s-cave`, línea 1496); la página de detalle `[gen]/location/[region]/[slug]/page.tsx:51` lee el JSON crudo saltándose el filtro existente en `pokeapi.ts:733-735` → enlaces a `/location/kanto/region` (404).
-- **Cambio:** (1) Una única fuente de verdad de nombres ES: un mapa compartido (o la API oficial de PokeAPI `names[es]` como primaria y el mapa manual solo como override documentado, contrastado con Wikidex). Regenerar ambos datasets con ella. (2) Sanear `generate-location-details.ts`: filtrar conexiones `slug==="region"`/`name==="Location"`, decodificar entidades HTML de slugs, y hacer que la página de detalle use el helper filtrado (T1.1) en vez del JSON crudo. (3) Para colisiones legítimas de nombre ES (dos ciudades = "Ciudad Marga"), la búsqueda inversa debe ir por slug, no por nombre.
-- **Archivos:** `scripts/generate-location-names.ts`, `scripts/generate-encounter-notes.ts`, `scripts/generate-location-details.ts`, `src/data/location-names.json`, `src/data/location-details.json`, `src/app/[locale]/[gen]/location/[region]/[slug]/page.tsx`, `src/lib/location-helpers.ts`, `src/lib/api/pokeapi.ts` (`areaNameToLocationSlug`).
-- **Skills:** debugging-and-error-recovery, code-simplification, source-driven-development.
-- **Esfuerzo:** M · **Riesgo:** medio (datos; mitigación: script de validación que liste duplicados/entidades HTML/slugs inválidos y se ejecuta al final de la generación).
-- **Criterio de aceptación:** 0 discrepancias de nombre ES entre `location-names.json` y `encounter-notes.json`; 0 conexiones con `slug:"region"`; 0 entidades HTML en slugs; ningún enlace de "conexiones" da 404 (muestrear 10 rutas de Kanto/Hoenn/Sinnoh).
-- **Depende de:** T1.1 (helpers), T3.2 (regeneración).
-
-### T4.4 — Aprovechar `capture_rate` + arreglos menores de datos (M5, B1, B2, B8)
-- **Problema:** `[gen]/pokemon/[slug]/page.tsx:190` calcula `capture_rate` y lo descarta (útil para wiki y logros retro); `pokedex/page.tsx:28-33` calcula `filtered` con dedupe pero usa `pokedexNames` → peticiones duplicadas; `breeding/moves/page.tsx:241` usa el nombre del tipo como `className` de Tailwind → badge roto; `pokeapi.ts:112` `baseExp` nullable sin manejar y casts `locale as "es"|"en"` sin validar.
-- **Cambio:** mostrar `capture_rate` en la ficha (sección de datos base, con su % de probabilidad o etiqueta cualitativa); usar `filtered` en la página de Pokédex; badge de movimiento con `TYPE_COLORS[type]`; tipado estricto de locale (helper `asLocale()` que valida y cae a "es").
-- **Archivos:** `src/app/[locale]/[gen]/pokemon/[slug]/page.tsx`, `src/app/[locale]/[gen]/pokedex/page.tsx`, `src/app/[locale]/[gen]/breeding/moves/page.tsx`, `src/lib/api/pokeapi.ts`, `src/components/pokemon/PokemonContent.tsx`.
-- **Skills:** code-simplification, frontend-ui-engineering.
-- **Esfuerzo:** S · **Riesgo:** bajo.
-- **Criterio de aceptación:** la ficha muestra ratio de captura coherente con PokeAPI (spot-check Pikachu=190, Mewtwo=3); la Pokédex no duplica peticiones (Network tab); los badges de tipo en cría/movimientos se ven con su color.
-
-### ✅ Checkpoint F4
-- [ ] Cero notas falsas · imágenes locales o placeholder · nombres ES únicos y coherentes · build/lint/tsc verdes.
-- [ ] Muestreo de calidad de datos: 10 Pokémon y 10 rutas revisados contra Bulbapedia/Wikidex sin discrepancias.
-
----
-
-## FASE 5 — Páginas que faltan: Ítems, movimientos y spin-offs (DEBE · intención (c))
-
-### T5.1 — Sección de Ítems/Objetos (la ausencia confirmada)
-- **Problema:** no existe ninguna ruta de ítems (inventario de rutas del revisor). El usuario la echa en falta explícitamente.
-- **Cambio:** pipeline nuevo siguiendo el patrón existente (script `tsx` → JSON seed + PokeAPI runtime):
-  1. `scripts/generate-item-data.ts`: categorías relevantes para playthrough (Poké Balls, curación, MT/MO gen 1-6, objetos clave, bayas, objetos equipables), nombres es/en, sprites (`raw.githubusercontent.com/PokeAPI/sprites` — mismo origen que los sprites actuales), y **disponibilidad por juego gen 1–6** cuando PokeAPI la exponga (`version_groups`); lo que no exista, se omite con estado honesto (lección de T4.1: nada de datos inventados).
-  2. Rutas `src/app/[locale]/[gen]/items/page.tsx` (lista con filtros por categoría + buscador fuse.js reutilizando el patrón de Pokédex) e `[slug]/page.tsx` (detalle: descripción, categoría, disponibilidad por juego, Pokémon que lo pueden llevar si aplica).
-  3. Entrada en el Header/nav y en la landing.
-- **Archivos:** `scripts/generate-item-data.ts` (nuevo), `src/data/item-data.json` (nuevo), 2-3 páginas nuevas, `Header.tsx`, i18n `es.json`/`en.json`.
-- **Skills:** planning-and-task-breakdown (descomponer en 3 rebanadas: script+seed → lista → detalle), frontend-ui-engineering, api-and-interface-design (contrato del JSON), source-driven-development (campos reales de PokeAPI `/item`).
-- **Esfuerzo:** L · **Riesgo:** medio (alcance: acotar a categorías útiles para playthrough, no los ~2000 ítems de PokeAPI; mitigación: filtro de categorías desde el script).
-- **Criterio de aceptación:** `/es/6/items` lista ítems con sprite, nombre ES y filtro por categoría; el detalle muestra disponibilidad por juego cuando existe; cero campos inventados (spot-check de 5 ítems contra Bulbapedia).
-- **Depende de:** F3 (alcance gen 1–6), F4 (patrón de datos fiables).
-
-### T5.2 — Lista general de movimientos `/moves` (nice-to-have fuerte)
-- **Problema:** solo existe `/breeding/moves`; no hay índice general de movimientos (hueco vs. Bulbapedia/Wikidex).
-- **Cambio:** página `[gen]/moves/page.tsx` reutilizando `move-data.json` (ya generado) + filtros por tipo/categoría (físico/especial/estado)/gen de introducción; enlazar desde fichas de Pokémon y desde `breeding/moves`. Corregir de paso el badge roto (ya en T4.4).
-- **Archivos:** `src/app/[locale]/[gen]/moves/page.tsx` (nuevo), `MovesSection.tsx` (enlaces), `Header.tsx`.
+### TN.4 — `/moves`: índice + detalle + consumo de nameEs (M3) [F5] (v1 T5.2)
+- **Problema:** no hay índice de movimientos (hueco vs Bulbapedia/Wikidex); `nameEs` calculado al 100% en `move-data.json` y **sin usar**: `MovesSection.tsx:169` pinta el slug inglés; `MoveInfo :11-16` ni declara `nameEs`/`pp`; breeding/moves usa slugs.
+- **Cambio:** (1) `[locale]/[gen]/moves/page.tsx`: servidor resuelve move-data (filtro `generation` ≤ gen, campo de TD.2) → cliente con filtros tipo/categoría/gen + búsqueda por nameEs; (2) `moves/[slug]/page.tsx`: detalle servidor (tipo, categoría, potencia, precisión, pp si existe, generación) + Pokémon que lo aprenden (**solo las listas de ese movimiento** desde move-learners — subconjunto pequeño como prop, nunca los 2,43MB); (3) `MovesSection`: pinta `nameEs` (locale es) y `pp` declarados en `MoveInfo`; (4) `MovesBrowser` (TP.2) y breeding/moves usan `nameEs`; (5) enlaces: movimientos de la ficha → `/moves/[slug]`; (6) Header nav "header.moves" + i18n.
+- **Archivos:** 2-3 nuevos bajo `src/app/[locale]/[gen]/moves/`, `src/components/pokemon/MovesSection.tsx`, componente de breeding/moves, `Header.tsx`, `es.json`/`en.json`.
 - **Skills:** frontend-ui-engineering, code-simplification.
-- **Esfuerzo:** M · **Riesgo:** bajo (los datos ya existen).
-- **Criterio de aceptación:** lista filtrable de movimientos de gen 1–6 con tipo, potencia, precisión; los movimientos de una ficha enlazan a su entrada.
+- **Esfuerzo:** M · **Riesgo:** bajo (los datos existen; patrón TP.2).
+- **Criterio de aceptación:** `/es/6/moves` lista SOLO movimientos Gen I–VI con nombre en español y filtros operativos; el detalle de "lanzallamas" muestra quiénes lo aprenden (subconjunto por método); los movimientos de una ficha enlazan y muestran `nameEs`.
+- **Depende de:** TD.2 (`generation`), TP.2 (patrón).
 
-### T5.3 — Estructura para spin-offs: Colosseum, XD y Battle Revolution (DEBE, alcance acotado)
-- **Problema:** `location/page.tsx:31` excluye explícitamente "orre" (región de Colosseum/XD); no hay claves de juego para spin-offs en `GAME_POKEDEX`; PokeAPI tiene datos muy limitados de estos juegos (sin encuentros salvajes; Battle Revolution ni aparece) → no se puede depender solo del pipeline automático.
-- **Cambio (por capas, de menos a más):**
-  1. **Datos curados:** crear `src/data/spinoff-data.json` (fuente: Wikidex/Bulbapedia, referenciada en el archivo) con: zonas de Orre (Colosseum/XD) y sus Pokémon purificables/salvajes de XD, objetos clave, y el rol de Battle Revolution (almacenamiento/minijuegos, sin encuentros). Estructura revisable, con `source` por entrada.
-  2. **UI:** las regiones de spin-off aparecen en el índice de localizaciones (quitar la exclusión de "orre"), con plantilla de detalle que soporta "sin encuentros: Pokémon por purificación" en vez del estado genérico.
-  3. **Fichas de Pokémon:** bloque "Spin-offs" en `EncounterSection` cuando haya datos curados (p. ej. Espeon/Umbreon de Colosseum, Pokémon oscuros de XD).
-- **Archivos:** `src/data/spinoff-data.json` (nuevo), `src/app/[locale]/[gen]/location/page.tsx`, `src/lib/location-helpers.ts`, `src/components/pokemon/EncounterSection.tsx`, i18n.
-- **Skills:** api-and-interface-design (esquema del JSON curado), source-driven-development (contrastar con Wikidex), frontend-ui-engineering.
-- **Esfuerzo:** L · **Riesgo:** alto en contenido (curar datos a mano es propenso a errores; mitigación: cada entrada lleva `source`, y la primera iteración cubre SOLO lo esencial —zonas + cómo obtener a los Pokémon iniciales/legendarios— dejando el long-tail para después).
-- **Criterio de aceptación:** "Orre" navegable en localizaciones con sus zonas; una ficha con datos de spin-off (p. ej. Espeon de Colosseum) muestra el bloque correcto; nada de Battle Revolution inventado (solo lo verificable).
-- **Depende de:** T4.1 (eliminar notas falsas primero), T4.3 (helpers de localización saneados).
+### TN.5 — Búsqueda multi-índice + cría filtrada por gen (M7+M16) [DEUDA+F5]
+- **Problema:** `fuse-search.ts:5-14` solo indexa Pokémon (3 claves) — no cubrirá ítems/movimientos; `BreedingContent.tsx:54-59` lista el grupo huevo con las 721 especies sin filtro `getPokemonGen <= gen`; `:15` importa move-data (106KB) sin usar.
+- **Cambio:** fuse-search multi-índice (Pokémon + ítems + movimientos, con los índices ya existentes tras TN.1/TN.4), resultados tipados `{type: "pokemon"|"item"|"move"}` y secciones en `SpotlightSearch`; `BreedingContent`: filtro de gen en la lista + eliminar el import sin uso.
+- **Archivos:** `src/lib/fuse-search.ts`, `src/components/search/SpotlightSearch.tsx`, `src/components/pokemon/BreedingContent.tsx`.
+- **Skills:** frontend-ui-engineering, code-simplification.
+- **Esfuerzo:** M · **Riesgo:** bajo.
+- **Criterio de aceptación:** buscar "poción"/"lanzallamas"/"pikachu" en el spotlight devuelve los 3 tipos con secciones; `/es/3/breeding/monster` no lista especies de Gen IV+.
+- **Depende de:** TN.1, TN.4, TP.2 (import dinámico de índices).
 
 ### ✅ Checkpoint F5
-- [ ] Ítems, movimientos y spin-offs navegables · build/lint/tsc verdes · spot-check de datos contra Wikidex.
-- [ ] **Revisión con el propietario** (validar contenidos curados de spin-offs).
+- [ ] `/items`, `/moves` y Orre navegables · `validate:data` verde con ítems+spinoffs · build/lint/tsc verdes · 5 commits.
+- [ ] **Revisión con el propietario:** contenidos curados de spin-offs + confirmación "el de la Wii" = Battle Revolution.
 
 ---
 
-## FASE 6 — Pulida visual, landing y UX para playthroughs (intención (d) · mezcla DEBE/nice-to-have)
+## 9. FASE F6 — UX, landing, a11y, i18n, animación (8 commits) [F6 aprobado + DEUDA]
 
-### T6.1 — Landing útil + fin del preload masivo (M4) (DEBE)
-- **Problema:** `src/app/[locale]/[gen]/page.tsx:7-31` es un `<h1>`+`<p>` en cliente; `PersistentCollage.tsx:123-136` pre-carga ~1000 sprites tras 1s (bucle `g=1..9` × todas las ids) → desastre de LCP/ancho de banda.
-- **Cambio:** (1) Eliminar el preload global; si se conserva el collage, precargar solo los sprites visibles (~30-60) y del gen actual, con `requestIdleCallback`. (2) Rediseñar la landing como **panel de playthrough**: acceso rápido a Pokédex/Localizaciones/Ítems/Movimientos/Cría de la gen activa, estado de "capturados" (localStorage ya existe en `useCaughtPokemon`), y progreso de la dex de la gen. Dirección estética: rediseño "preserve" (al usuario le gusta más o menos lo que tiene) — respetar tokens actuales, mejorar jerarquía y densidad, no reinventar.
-- **Archivos:** `src/app/[locale]/[gen]/page.tsx`, `src/components/layout/PersistentCollage.tsx`, `src/hooks/useCaughtPokemon.ts`.
-- **Skills:** design-taste-frontend (dial "redesign-preserve": VARIANCE=match, MOTION=match+1), performance-optimization (medir LCP antes/después con Lighthouse), frontend-ui-engineering.
-- **Esfuerzo:** M · **Riesgo:** bajo-medio.
-- **Criterio de aceptación:** Lighthouse Performance de `/es/6` mejora vs. medición de F0 (documentar números antes/después); < 100 requests de sprites en carga inicial; la landing muestra progreso de captura real y accesos a todas las secciones.
-- **Depende de:** F3 (gens 1–6), F5 (secciones nuevas que enlazar).
+### T6.A — Esquema de capturas por juego + botones de tarjeta (A5+A4+B9) [DEUDA] — antesala de T6.B y F7
+- **Problema:** `useCaughtPokemon.ts:5` clave global única `pokewiki-caught` (sin dimensión juego/gen) → `PokedexContent.tsx:266-279` muestra `caught.size` global sobre la lista filtrada de la gen ("312 / 151"); `:32` escribe `localStorage` **dentro del updater** de `setState` (doble escritura en StrictMode); `:24-35` sin protección de cuota; sin sync entre pestañas (B9); sin reset/export. A4: `PokedexContent.tsx:455` botón (marcar capturado) **contiene** botón `:472` (navegar a la ficha) — anidamiento inválido; `:508-530` sin `aria-pressed`/`role="switch"`.
+- **Cambio:** (1) esquema por dimensión: `pokewiki-caught:v1:<gameKey>` (gameKey = juego activo del selector de versión, fallback clave de gen); migración **no destructiva** de la clave global antigua (leer una vez → ofrecer importar al juego activo → conservarla como legacy sin borrar); (2) `setItem` fuera del updater + try/catch de cuota con `console.warn`; (3) sync entre pestañas con evento `storage`; (4) reset + export/import JSON (base de F7); (5) contador = |caught ∩ filteredList|; (6) A4: reestructurar la tarjeta a `article` con `Link` a la ficha + botón de captura **hermano** con `aria-pressed` (o `role="switch"`) y label accesible ("Marcar Pikachu como capturado").
+- **Archivos:** `src/hooks/useCaughtPokemon.ts`, `src/components/pokedex/PokedexContent.tsx`.
+- **Skills:** frontend-ui-engineering, web-design-guidelines (a11y), incremental-implementation.
+- **Esfuerzo:** M · **Riesgo:** medio (datos de usuario existentes: migración con backup, nunca borrado; probar en StrictMode).
+- **Criterio de aceptación:** marcar capturados en `/es/6` con juego X: contador ≤ 721 y coherente; cambiar a gen 3 muestra otro contador; sin doble escritura en consola; DOM: 0 botones anidados; `aria-pressed` cambia al pulsar; cerrar/reabrir pestaña conserva; export descarga JSON válido; importar en otra pestaña sincroniza.
 
-### T6.2 — Completar i18n (M7) (DEBE)
-- **Problema:** ternarios `locale==="es"` y español hardcodeado en `obtain.ts:219-221`, `EncounterSection.tsx`, `breeding/page.tsx`, `breeding/moves/page.tsx`, `RegionsIndex.tsx`, `RegionContent.tsx`, `LocationContent.tsx`; `generateMetadata` de `breeding/[eggGroup]/page.tsx:18` fijo "Cría Pokémon".
-- **Cambio:** mover todas las cadenas a `es.json`/`en.json` (que ya son coherentes) y consumir con `useTranslations`/`getTranslations`. Metadata traducida.
-- **Archivos:** los 7 componentes + 2 archivos de mensajes.
+### T6.B — Landing = panel de playthrough (v1 T6.1) [F5-F6]
+- **Problema:** `src/app/[locale]/[gen]/page.tsx` es una página cliente de 12 líneas (h1+p); el propietario: "la landing no es la más óptima".
+- **Cambio:** página **servidor** con islas cliente: panel de la gen activa (progreso de capturas con el esquema de T6.A, % de dex de la gen), accesos rápidos a TODAS las secciones (Pokédex, Localizaciones, Ítems, Movimientos, Cría, Spin-offs), y `PersistentCollage` como fondo solo en home (ya acotado por TP.1). Dirección estética: design-taste-frontend dial **"redesign-preserve"** (VARIANCE=match, MOTION=match+1, DENSITY=match) — al propietario le gusta lo que tiene; mejorar jerarquía/densidad, no reinventar; sin datos inventados ni números fake.
+- **Archivos:** `src/app/[locale]/[gen]/page.tsx` (+ islas cliente nuevas), `PersistentCollage.tsx` (ajustes), `es.json`/`en.json`.
+- **Skills:** design-taste-frontend, frontend-ui-engineering, performance-optimization.
+- **Esfuerzo:** M · **Riesgo:** bajo.
+- **Criterio de aceptación:** Lighthouse `/es/6` ≥ baseline de P (cifras en commit); la landing muestra progreso real de capturas y accesos a las 6 secciones; <100 peticiones de sprites en carga.
+- **Depende de:** TP.1, T6.A, F5 (secciones que enlazar).
+
+### T6.C — i18n completo (A8, v1 T6.2) [DEUDA]
+- **Problema:** 58 ocurrencias `locale === "es" ?` en 13 archivos (EncounterSection:162-269, breeding/moves ≈16 sitios, RegionContent, RegionsIndex, LocationContent, PokedexContent, PokemonContent:348,540,553, Header:157…); `obtain.ts:215-217` genera español hardcodeado **en servidor** ("Recibir como regalo…") visible en `/en`; catálogo OK (119 claves es/en) — falta uso.
+- **Cambio:** migrar todos los ternarios a `useTranslations`/`getTranslations` (servidor: `obtain.ts` y page.tsx) con claves nuevas es/en; metadata traducida; eliminar imports de i18n sin uso que queden.
+- **Archivos:** los 13 componentes/lib + `es.json`/`en.json` + `src/lib/obtain.ts`.
 - **Skills:** code-simplification, incremental-implementation.
+- **Esfuerzo:** M · **Riesgo:** bajo (mecánico pero extenso; un commit por grupo de archivos).
+- **Criterio de aceptación:** `grep -rn 'locale === "es"' src/` = 0 (salvo utilidades legítimas); recorrido manual por 8 páginas en `/en` sin cadenas en español.
+- **Depende de:** D y F5 terminados (EncounterSection/obtain/Header en flujo) — hacerlo antes genera conflictos.
+
+### T6.D — lang correcto, tema sin flash, Header accesible (M9+M12, v1 T6.3) [DEUDA]
+- **Problema:** `<html lang="es">` fijo en root layout + parche cliente (`HtmlLangSetter`) → lang erróneo en `/en`; `ThemeProvider` lee localStorage en el initializer → flash (docs §0.3.3: script inline + `suppressHydrationWarning`); `Header.tsx:47-63` abre el buscador con **cualquier tecla imprimible** + preventDefault (lo correcto: "/" y/o Ctrl+K); dropdowns sin `aria-expanded`/Escape/gestión de foco; `NAV_ITEMS :14-18` sin Ítems/Movimientos/Spin-offs; `:157` hardcodeado.
+- **Cambio:** `lang` servidor desde `[locale]/layout` (borrar `HtmlLangSetter`); tema unificado en un único script inline (`theme-script.tsx` ya existe — una sola fuente con `ThemeProvider`) + `suppressHydrationWarning` en `<html>`; Header: atajo solo "/" y Ctrl/Cmd+K ignorando inputs enfocados; dropdowns con `aria-expanded`/`aria-haspopup`, cierre con Escape y foco gestionado; `NAV_ITEMS` con las secciones nuevas + labels i18n (coordinar con T6.C).
+- **Archivos:** `src/app/layout.tsx`, `src/app/[locale]/layout.tsx`, `HtmlLangSetter.tsx` (borrar), `theme-script.tsx`, `ThemeProvider.tsx`, `Header.tsx`, `es.json`/`en.json`.
+- **Skills:** web-design-guidelines, source-driven-development (docs locales citadas §0.3.3).
+- **Esfuerzo:** M · **Riesgo:** bajo-medio (tema/hidratación; probar recarga en oscuro sin flash).
+- **Criterio de aceptación:** view-source de `/en` → `lang="en"`; recarga en dark sin flash; escribir en un input no abre el buscador; "/" y Ctrl+K sí; Escape cierra dropdowns; nav con las 6 secciones.
+- **Depende de:** F5 (nav items existen).
+
+### T6.E — reduced-motion + auditoría de animación (M13, v1 T6.4) [DEUDA]
+- **Problema:** 0 soporte de `prefers-reduced-motion` en todo el sitio (`animations.ts` 8 variantes, 721 nodos motion en PokedexContent, collage, reveals) — requisito WCAG 2.3.3 y de la v1 T6.4, nunca ejecutado.
+- **Cambio:** (1) base global: `useReducedMotion` (framer-motion 12, ya instalado — **no migrar a `motion`** sin pedirlo) en los consumidores de las variantes de `animations.ts` → degradar a estático (`initial={false}`); CSS: bloque `@media (prefers-reduced-motion: reduce)` que desactiva transiciones/animaciones de tailwind/tw-animate-css; (2) auditoría **improve-animations** (esfuerzo `standard`) sobre componentes de alta frecuencia (Header/spotlight, tarjetas de Pokédex, transiciones de ficha, collage) → hallazgos en tabla + planes `plans/NNN-*.md` autocontenidos según la skill; ejecutar los 3-5 de mayor leverage. Reglas: solo animar transform/opacity, nada de `window.addEventListener("scroll")`, nada de animación en acciones de teclado.
+- **Archivos:** `src/lib/animations.ts`, componentes con motion (PokedexContent, PersistentCollage, PokemonContent, EncounterSection…), `globals.css`, `plans/` (nuevo).
+- **Skills:** improve-animations (flujo completo), performance-optimization.
 - **Esfuerzo:** M · **Riesgo:** bajo.
-- **Criterio de aceptación:** `grep -rn 'locale === "es"\|locale==="es"' src/` = 0 (salvo utilidades legítimas); cambiar a `/en/...` no muestra cadenas en español (recorrido manual por 6 páginas).
+- **Criterio de aceptación:** con reduced-motion activado (OS o DevTools): Pokédex y landing estáticas sin reveals; `grep "useReducedMotion\|prefers-reduced-motion" src/` > 0; informe de auditoría + planes ejecutados en `plans/`.
+- **Depende de:** TP.1, TP.3 (no re-animar dos veces collage/grid).
 
-### T6.3 — Accesibilidad y detalles de interacción (B4, B3, B6) (DEBE, barato)
-- **Problema:** `PokedexContent.tsx:454` button dentro de button (`:471`); `Header.tsx:49-65` captura cualquier tecla imprimible global para abrir el buscador; `HtmlLangSetter.tsx:9-14` muta `<html lang>` en cliente con root `layout.tsx:33` fijo en `lang="es"` → flash; `app/page.tsx:4-11` reimplementa detección de locale ignorando next-intl; `theme-script.tsx:3-6` duplica `ThemeProvider.tsx:17-23`.
-- **Cambio:** restructuring del botón anidado (div + enlace, o botón hermano); el atajo del buscador solo con teclas seguras (p. ej. `/` o `Ctrl+K`, ignorando inputs enfocados); `lang` correcto desde el servidor en el layout de `[locale]` (eliminar `HtmlLangSetter`); redirect de raíz usando el routing de next-intl; unificar lógica de tema.
-- **Archivos:** `PokedexContent.tsx`, `Header.tsx`, `HtmlLangSetter.tsx` (borrar), `src/app/[locale]/layout.tsx`, `src/app/page.tsx`, `theme-script.tsx`, `ThemeProvider.tsx`.
-- **Skills:** web-design-guidelines (auditoría de interfaz), frontend-ui-engineering.
-- **Esfuerzo:** S · **Riesgo:** bajo.
-- **Criterio de aceptación:** 0 botones anidados (inspección DOM); escribir en cualquier input no abre el buscador; `<html lang>` correcto sin flash (ver en vista fuente); `/` redirige vía next-intl.
+### T6.F — Deduplicación de etiquetas y mapas (M15 resto) [DEUDA]
+- **Problema:** mapa de métodos de encuentro ×3 (`pokeapi.ts:557-574`, `obtain.ts:33-50`, `LocationContent.tsx:48-65`); `EGG_GROUP_LABELS` ×3 (`PokemonContent:40-56`, `EncounterSection:13-29`, `BreedingContent:23-39`); `item-labels.ts:85-92` duplica `generations.ts:139-146`; `PokemonContent.tsx:65-67` entradas Gen VII-IX residuales; `pokemon/[slug]/page.tsx:177-178` claves i18n inexistentes.
+- **Cambio:** módulo único cliente-seguro `src/lib/labels.ts` (o extender existente) con `ENCOUNTER_METHODS` y `EGG_GROUP_LABELS`; fuente única de `GAMES_BY_GEN`; eliminar restos VII-IX; arreglar/quitar claves inexistentes.
+- **Archivos:** los citados.
+- **Skills:** code-simplification (preservar comportamiento exacto).
+- **Esfuerzo:** M · **Riesgo:** bajo (refactor puro; tsc de guardián).
+- **Criterio de aceptación:** `grep -c "EGG_GROUP_LABELS = " src/` = 1; sin cambio de comportamiento (navegación por breeding/ficha/localizaciones idéntica).
 
-### T6.4 — Auditoría y mejora de animaciones (nice-to-have)
-- **Problema:** el proyecto usa framer-motion 12 con `src/lib/animations.ts`; no hay auditoría de motion (easings, duraciones, reduced-motion, interrupciones).
-- **Cambio:** ejecutar el flujo completo de la skill **improve-animations** (recon → audit → planes en `plans/NNN-*.md`), priorizando componentes de alta frecuencia (Header/buscador, tarjetas de Pokédex, transiciones de ficha). Reglas mínimas obligatorias: honrar `prefers-reduced-motion`, animar solo `transform`/`opacity`, nada de `window.addEventListener("scroll")`. Considerar migrar imports a `motion/react` solo si se decide adoptar el paquete `motion` (hoy framer-motion 12 funciona — no cambiar dependencias sin pedirlo).
-- **Archivos:** componentes con motion, `src/lib/animations.ts`.
-- **Skills:** improve-animations, design-taste-frontend (sección motion), performance-optimization.
-- **Esfuerzo:** M · **Riesgo:** bajo.
-- **Criterio de aceptación:** informe de auditoría con tabla de hallazgos + planes ejecutados de los 3-5 de mayor leverage; reduced-motion respetado en todo el sitio.
-- **Depende de:** T6.1 (para no animar dos veces la landing).
-
-### T6.5 — Limpieza de dead code y dependencias (M9) (nice-to-have, barato)
-- **Problema:** `SearchBar.tsx`, `PokemonCollage.tsx`, `Reveal.tsx` sin usar; cadena `ui/command.tsx`+`input-group`+`input`+`textarea`+`dialog` huérfana → dep `cmdk` sin usar; `remotePatterns` muerto si T4.2 localiza todo.
-- **Cambio (decisión):** borrar componentes muertos y la cadena de `command.tsx`, y **desinstalar `cmdk`** — salvo que el propietario quiera un command palette `Ctrl+K` (sinergia con T6.3), en cuyo caso se mantiene y se implementa sobre `SpotlightSearch`. **Pregunta abierta P3.** Limpiar `next.config.ts` según resultado de T4.2.
-- **Archivos:** los citados + `package.json`, `next.config.ts`.
-- **Skills:** deprecation-and-migration, code-simplification.
-- **Esfuerzo:** S · **Riesgo:** bajo (verificar cero imports antes de borrar).
-- **Criterio de aceptación:** `npm run build` verde sin los archivos; `package.json` sin `cmdk` (o con palette funcional); `grep` de cada nombre borrado = 0.
-
-### T6.6 — Pase final de calidad visual (nice-to-have)
-- **Problema:** "visualmente no me parece la más óptima" (usuario), sin detalle específico.
-- **Cambio:** pase de auditoría con **web-design-guidelines** sobre las 5 vistas principales (landing, Pokédex, ficha, localizaciones, ítems): contraste WCAG AA, estados vacíos/error/carga consistentes (esqueletos en vez de spinners genéricos), jerarquía tipográfica, consistencia de radios/sombras, dark mode completo. Corregir lo encontrado en rebanadas pequeñas.
-- **Archivos:** transversal (componentes de las 5 vistas).
+### T6.G — Pase visual final (v1 T6.6) [F5-F6]
+- **Problema:** "visualmente no me parece la más óptima" (propietario), sin detalle específico.
+- **Cambio:** auditoría **web-design-guidelines** (fetch de las guías antes, según skill) sobre las 6 vistas (landing, Pokédex, ficha, localizaciones, ítems, movimientos): contraste WCAG AA, estados vacío/carga/error consistentes (esqueletos con la forma final, nunca spinner genérico), jerarquía tipográfica, consistencia de radios/sombras, dark mode completo. Corregir en rebanadas pequeñas.
+- **Archivos:** transversal (componentes de las 6 vistas).
 - **Skills:** web-design-guidelines, design-taste-frontend, frontend-design.
 - **Esfuerzo:** M · **Riesgo:** bajo.
-- **Criterio de aceptación:** checklist de la auditoría resuelto o con excepciones justificadas; ambas temas (claro/oscuro) revisados en las 5 vistas.
+- **Criterio de aceptación:** checklist de la auditoría resuelto o con excepciones justificadas; 6 vistas × 2 temas revisadas.
+
+### T6.H — Cobertura de fotos de localizaciones (M2) — OPCIONAL [ARRASTRE]
+- **Problema:** ~56% sin imagen: 225 slugs de `location-names` sin entrada en `location-details` + 191 con `image:null` (~415/738 páginas con placeholder honesto). 0 rutas rotas (garantizado por F4+TG.1). `"maps"` vacío en las 514 → bloque de mapas muerto (`LocationContent.tsx:242-264`).
+- **Cambio:** (1) eliminar el bloque muerto de mapas (o alimentarlo SOLO si existe fuente real licenciada — nunca inventar); (2) intento de mejora de cobertura: re-ejecutar `data:images` con Referer de Fandom (nota F4) sobre los slugs pendientes; fuentes adicionales solo con licencia compatible y entrada en ATTRIBUTION.md (TQ.3). Sin fuente → el placeholder honesto se queda (ya es correcto).
+- **Archivos:** `src/components/location/LocationContent.tsx`, `scripts/download-location-images.ts`.
+- **Skills:** performance-optimization (imágenes), source-driven-development (licencias).
+- **Esfuerzo:** L · **Riesgo:** medio (R2 licencias, R3 rate limits). **OPCIONAL:** no bloquea ningún checkpoint ni F7.
+- **Criterio de aceptación:** bloque de mapas muerto fuera; cifra de cobertura antes/después en el commit o "sin fuentes licenciadas disponibles" documentado.
 
 ### ✅ Checkpoint F6
-- [ ] Lighthouse de `/es/6` documentado antes/después · i18n completo · a11y básica pasada · dead code fuera · build/lint/tsc verdes.
+- [ ] Lighthouse `/es/6` antes/después documentado · i18n completo (grep = 0) · a11y (botones, lang, reduced-motion, atajos) · capturas por juego · 8 commits.
 - [ ] **Revisión final con el propietario.**
 
 ---
 
-## FASE 7 — Sección de logros/retro-achievements (FUERA DE ALCANCE AHORA)
+## 10. FASE F7 — Logros retro / retro-achievements (FUTURO, no planificado en detalle)
 
-El usuario la marca como opcional/futura. **No se planifica en detalle.** Se deja anotada la semilla para no bloquearla después:
-- La infraestructura de "capturados" en localStorage (`useCaughtPokemon`) y el progreso de dex de T6.1 son la base natural.
-- Cuando se aborde: decidir persistencia (solo local vs. export/import JSON), catálogo de logros por juego gen 1–6, y si se apoya en `capture_rate` (T4.4) y en datos de spin-offs (T5.3).
-
----
-
-## Fuera de alcance explícito
-
-- **Gens 7–9:** se eliminan, no se mantienen "por si acaso" (deprecation-and-migration: sin consumidores, fuera).
-- **Páginas de /types, /abilities, /natures, líderes de gimnasio, estadísticas:** huecos señalados por el revisor, pero el usuario priorizó Ítems; se proponen para una siguiente ronda (el patrón de T5.1/T5.2 las hace baratas de añadir después).
-- **Logros retro (F7):** futuro.
-- **`sitemap.ts`/`robots.ts`/SEO avanzado:** wiki de uso personal; sin valor ahora.
-- **Migrar framer-motion → paquete `motion`, o añadir GSAP:** no se cambian dependencias sin pedirlo (regla global del usuario).
-- **Tests automatizados (Vitest/Playwright):** el repo no tiene suite; se propone verificar con lint/tsc/build + muestreo manual. Añadir tests es candidata a fase propia si el propietario lo desea (**pregunta abierta P4**).
-
-## Marcado DEBE vs nice-to-have
-
-| Debe | Nice-to-have | Futuro |
-|---|---|---|
-| F0 completa, F1 completa, F2 completa, F3 completa, F4 completa, T5.1, T5.3, T6.1, T6.2, T6.3 | T5.2 (muy recomendado), T6.4, T6.5, T6.6 | F7 (logros), /types, /abilities, /natures, tests |
+Opcional/futuro según el propietario. Semilla actualizada:
+- **Base lista tras T6.A:** esquema de capturas por juego + export/import JSON + sync entre pestañas — este es el motivo por el que T6.A es antesala obligatoria.
+- Cuando se aborde: catálogo de logros por juego Gen I–VI (completar dex real del juego, capturas específicas, gimnasios si hay datos con fuente), apoyo en `capture_rate` (visible desde F4) y datos de spin-offs (TN.3). Decidir persistencia (solo local vs. export ya existe).
 
 ---
 
-## Riesgos globales y mitigaciones
+## 11. Fuera de alcance explícito
+
+- **Gens 7–9:** eliminadas en F3; el gate TG.1 impide regresiones.
+- **Páginas índice /types, /abilities, /natures, líderes, stats:** TD.7 arregla los nombres de habilidades en la ficha; las páginas índice quedan para una siguiente ronda (el patrón TN.2/TN.4 las hace baratas).
+- **Migrar framer-motion → paquete `motion`, añadir GSAP o cualquier dependencia nueva:** no sin pedirlo (regla global).
+- **Tests automatizados (Vitest/Playwright):** P4 resuelto — `validate:data` es el gate de datos; UI se verifica con lint/tsc/build + muestreo manual. Añadir suite sigue siendo candidata a fase propia si el propietario lo pide.
+- **`generateStaticParams`:** desviación F2 documentada y mantenida.
+- **sitemap/robots/SEO avanzado:** wiki de uso personal.
+
+---
+
+## 12. Riesgos globales y mitigaciones
 
 | # | Riesgo | Impacto | Mitigación |
 |---|---|---|---|
-| R1 | El build de partida ya falla (C1) y enmascara otros errores | Alto | F0 documenta el estado real; F1 se verifica incrementalmente con build tras cada archivo |
-| R2 | Licencias de imágenes de Serebii/Bulbapedia/Fandom al descargarlas (T4.2) | Medio | Uso personal; atribución en el repo; preferir sprites oficiales de PokeAPI; placeholder para lo no permitido |
-| R3 | Rate limits de PokeAPI al regenerar 9 datasets (T3.2) | Medio | Ejecutar script a script con pausas; commitear JSON para no regenerar en cada build; reintentos con backoff en los scripts |
-| R4 | Datos curados de spin-offs con errores (T5.3) | Medio | Campo `source` por entrada; primera iteración mínima; revisión del propietario en el checkpoint F5 |
-| R5 | `'use cache'`/Cache Components cambia semántica de renderizado (T2.2) | Medio | Leer `node_modules/next/dist/docs/` antes; migrar función a función; comparar 3 fichas antes/después |
-| R6 | next-intl 4 + `proxy.ts`: integración no documentada igual que con middleware (T2.1) | Bajo-medio | Verificar docs de next-intl para Next 16; fallback: mantener compatibilidad hasta confirmar |
+| R2 | Licencias de imágenes/textos de terceros (M14, T6.H) | Medio | ATTRIBUTION.md (TQ.3); uso personal; no añadir fuentes sin licencia compatible |
+| R3/R7 | Rate limits de PokeAPI en regeneraciones (TD.2, TD.5, TN.1) | Medio | Caches por script (`.item-cache`, caches de learners); un script cada vez; fuera de pico; JSON commiteados (no se regeneran en build) |
+| R4 | Datos curados de spin-offs con errores (TN.3) | Medio | `sources` por entrada (ya existen); gate cruza con pokemon-search; revisión del propietario en checkpoint F5 |
+| R8 | Migración de capturas existentes del usuario (T6.A) | Medio | No destructiva: leer legacy + backup + importar al juego activo; probar en StrictMode |
+| R9 | Refactor servidor/cliente rompe interactividad (TP.2) | Medio | Una página por commit; build intermedio; navegación manual por ruta; props serializables (docs §0.3.1) |
+| R10 | TD.1 (extractMoves) altera 721×6 fichas | Medio | Spot-check 5×2 contra Bulbapedia antes de commitear; el filtro de disponibilidad de la UI ya existe y no cambia |
+| R11 | Regeneración larga interrumpida (TN.1) | Bajo | Escritura incremental de OUT (cambio 2 de TN.1) + caches idempotentes |
 
-## Preguntas abiertas (para el propietario)
+(R1, R5, R6 de la v1: cerrados — build verde, `'use cache'` descartado con criterio documentado, next-intl+proxy funcionando.)
 
-- **P1 (T2.4):** ¿La página raíz debe caer siempre en Gen 6, o recordar la última gen visitada (fallback 6)? *Propuesta: recordar última, fallback 6.*
-- **P2 (T3.4):** ¿Quieres conservar la feature de "deshabilitar gens" (rehaciéndola bien) o la eliminamos? *Propuesta: eliminar.*
-- **P3 (T6.5):** ¿Command palette `Ctrl+K` con cmdk (mantener la dep) o se borra? *Propuesta: borrar ahora; añadirla después si se echa en falta.*
-- **P4:** ¿Te interesa añadir tests automatizados (Vitest/Playwright) como fase propia, o seguimos con verificación manual? *Propuesta: manual por ahora.*
+## 13. Preguntas abiertas
+
+Ninguna nueva: **P1** (cookie última gen) ✓ F2 · **P2** (deshabilitar gens) eliminado ✓ F3 · **P3** (cmdk) → TQ.1 · **P4** (tests) → `validate:data` como gate.
+Única confirmación pendiente, en el checkpoint F5: **"el de la Wii" = Battle Revolution** (los datos curados ya lo asumen; si el propietario se refería a otro, se ajusta `spinoff-data.json` con sus fuentes).
 
 ---
 
-## Tabla resumen de esfuerzo por fase
+## 14. Tabla resumen
 
-| Fase | Contenido | Tareas | Esfuerzo total | Riesgo | Prioridad |
-|---|---|---|---|---|---|
-| **F0** | Línea base (install, build, docs Next) | 1 | **S** | Bajo | 🔴 Bloqueante |
-| **F1** | Críticos de build/runtime (C1, C2, A3) | 3 | **M** (1×M + 2×S) | Medio | 🔴 Máxima |
-| **F2** | Migración Next 16 + boundaries + defaults | 4 | **M** (2×M + 2×S) | Medio | 🔴 Alta |
-| **F3** | Recorte Gen I–VI + obtenibles + static params | 4 | **M-L** (2×M + 2×S) | Medio | 🔴 Alta (intención b) |
-| **F4** | Datos fiables (notas, imágenes, nombres) | 4 | **L** (1×L + 1×M + 2×S) | Medio-alto | 🔴 Máxima (intención a) |
-| **F5** | Ítems + movimientos + spin-offs | 3 | **L-XL** (2×L + 1×M) | Medio-alto | 🟠 Alta (intención c) |
-| **F6** | Landing/UX/i18n/a11y/animación/limpieza | 6 | **L** (4×M + 2×S) | Bajo | 🟡 Media (intención d) |
-| **F7** | Logros retro | — | No planificado | — | ⚪ Futuro (intención e) |
+| Fase | Contenido [etiqueta] | Tareas | Esfuerzo total | Commits que debe producir |
+|---|---|---|---|---|
+| **Q** | Quick wins mecánicos: commit del WIP, dead code+cmdk (P3), cosmética (B1-B4, M6), README+ATTRIBUTION (B5, B6, M14) [DEUDA/ARRASTRE] | 4 (4×S) | **S** | 4: `wip(f5): material en curso verificado` · `chore: dead code + cmdk (P3, M10, M15-parcial, B13)` · `fix: cosmética de datos y UI (B1, B2, B3, M6, B4)` · `docs: README, ATTRIBUTION, plan v2 (B5, B6, M14)` |
+| **G** | Gate de datos vigía + npm scripts (M11) [DEUDA] | 2 (1×M, 1×S) | **M** | 2: `feat(data): extender gate validate-data (nace rojo = evidencia A1/A7)` · `build: npm scripts data:* para los 12 generadores` |
+| **D** | Datos fiables II: movimientos (C3, A7) y obtención (A1, A2, A3, M4, M5, M8) [ARRASTRE+DEUDA] | 8 (3×M, 5×S) | **L** | ~6: `fix(moves): extractMoves por gen (C3)` · `fix(data): move-learners/move-data Gen I-VI + generation (A7)` · `fix(pokemon): obtención siempre visible (A2, A3)` · `fix(data): conexiones validadas + regiones (A1, B11, B12)` · `fix(evolution): pre-evolución ramificada (M5)` · `fix(ui): habilidades ES + estado de versión/sprites (M4, M8)` → **validate:data verde** |
+| **P** | Rendimiento cliente y resiliencia (C1, C2, M1, B7, B8) [DEUDA] | 4 (1×L, 1×M, 2×S) | **L** | 4: `perf(collage): fin del preload de ~1930 sprites (C1, B7)` · `perf(bundle): JSON pesados al servidor (C2, A7-UI)` · `perf(pokedex): gridKey sin remount por tecla (B8)` · `fix(resiliencia): error upstream ≠ 404 + TTL LRU (M1)` |
+| **F5** | Contenido nuevo: ítems (C4), spin-offs (A6), /moves (M3), búsqueda+cría (M7, M16) [F5 aprobado + en curso] | 5 (1×L, 4×M) | **L-XL** | 5: `feat(items): pipeline endurecido + item-data.json (C4, B14)` · `feat(items): páginas /items + nav + item-labels` · `feat(spinoffs): Orre + bloque en ficha (A6)` · `feat(moves): índice + detalle + nameEs (M3)` · `feat(search): multi-índice + cría por gen (M7, M16)` |
+| **F6** | Capturas por juego (A5, A4, B9), landing (T6.1 v1), i18n (A8), lang/tema/Header (M9, M12), reduced-motion (M13), dedupe (M15), pase visual, fotos (M2, opcional) [F6 aprobado+DEUDA] | 8 (7×M, 1×L opcional) | **L** | 8: uno por tarea (T6.A … T6.H) |
+| **F7** | Logros retro | — | No planificado | — (depende de T6.A) |
 
-**Estimación global:** ~30 tareas · 2 L-XL, 8-9 M, resto S. Orden de ejecución estricto F0→F6 con checkpoints y revisión del propietario al final de F1, F3 y F5 (puntos destructivos o de contenido curado).
+**Estimación global:** ~31 tareas · 2 L + 1 L-opcional, ~16 M, ~13 S. Orden estricto Q→G→D→P→F5→F6 con revisiones del propietario en los checkpoints D (datos regenerados), F5 (contenido curado) y F6 (final). TP.1 adelantable tras Q.
 
-**Verificación estándar de cada tarea (definición de "hecho"):** `npm run lint` ✓ · `npx tsc --noEmit` ✓ · `npm run build` ✓ · criterio de aceptación específico de la tarea ✓ · commit atómico con mensaje descriptivo ✓.
+---
+
+## 15. Mapa hallazgo → tarea (cobertura completa de la revisión)
+
+| Hallazgo | Tarea | | Hallazgo | Tarea | | Hallazgo | Tarea |
+|---|---|---|---|---|---|---|---|
+| C1 | TP.1 | | A1 | TD.5 | | M9 | T6.D |
+| C2 | TP.2 | | A2 | TD.4 | | M10 | TQ.1 |
+| C3 | TD.1 | | A3 | TD.3 | | M11 | TG.1 |
+| C4 | TN.1+TN.2 | | A4 | T6.A | | M12 | T6.D |
+| A5 | T6.A | | A6 | TN.3 | | M13 | T6.E |
+| A7 | TD.2 (+TP.2 UI, TN.4) | | A8 | T6.C | | M14 | TQ.3 |
+| M1 | TP.4 | | B1 | TQ.2 | | M15 | TQ.1+T6.F |
+| M2 | T6.H (opcional) | | B2 | TQ.2 | | M16 | TN.5 |
+| M3 | TN.4 | | B3 | TQ.2 | | B9 | T6.A |
+| M4 | TD.7 | | B4 | TQ.1+TQ.2 | | B11, B12 | TD.5 (+TG.1) |
+| M5 | TD.6 | | B5 | esta v2 | | B14 | TN.1 |
+| M6 | TQ.2 | | B6 | TQ.3 | | B7 | TP.1 |
+| M7 | TN.5 | | B8 | TP.3 | | B10 | ✓ sin acción |
+| M8 | TD.8 | | B13 | TQ.1 | | | |
+
+**Verificación estándar de cada tarea (definición de "hecho"):** `npm run lint` ✓ · `npx tsc --noEmit` ✓ · `npm run build` ✓ · `npm run validate:data` ✓ (desde G) · criterio de aceptación específico ✓ · commit atómico con cifras antes/después si es de rendimiento ✓.

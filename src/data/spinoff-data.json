@@ -1,0 +1,191 @@
+{
+  "region": {
+    "slug": "orre",
+    "name": "Orre",
+    "summary": {
+      "es": "Región desértica que solo aparece en los spin-offs de GameCube/Wii. No tiene rutas de la saga principal ni gimnasios clásicos: Cipher crea Pokémon Sombra y el equipo Snagem las roba.",
+      "en": "A desert region that only appears in the GameCube/Wii spin-offs. It has no main-series routes or classic gyms: Cipher creates Shadow Pokémon and Team Snagem steals them."
+    },
+    "sources": [
+      "https://bulbapedia.bulbagarden.net/wiki/Orre",
+      "https://www.serebii.net/xd/orre.shtml"
+    ]
+  },
+  "games": [
+    {
+      "slug": "colosseum",
+      "name": "Pokémon Colosseum",
+      "platform": "Nintendo GameCube",
+      "year": 2003,
+      "gen": 3,
+      "summary": {
+        "es": "Tu primer Pokémon es Espeon o Umbreon. No hay Pokémon salvajes: robas (snag) Pokémon Sombra a los entrenadores de Snagem/Cipher y los purificas.",
+        "en": "Your first Pokémon is Espeon or Umbreon. There are no wild Pokémon: you snag Shadow Pokémon from Snagem/Cipher trainers and purify them."
+      },
+      "mechanics": [
+        { "id": "snag", "es": "Snag: robar el Pokémon Sombra del entrenador rival con la Snagem Machine.", "en": "Snag: steal the rival trainer's Shadow Pokémon with the Snag Machine." },
+        { "id": "shadow", "es": "Pokémon Sombra: corazones cerrados, ataque oscuro y Hyper Mode.", "en": "Shadow Pokémon: closed hearts, Shadow Rush and Hyper Mode." },
+        { "id": "purification", "es": "Purificación con Scents y el altar de Celebi (Time Flute).", "en": "Purification with Scents and Celebi's shrine (Time Flute)." }
+      ],
+      "locations": [
+        { "slug": "outskirt-stand", "name": "Outskirt Stand", "kind": "settlement" },
+        { "slug": "phenac-city", "name": "Phenac City", "kind": "settlement" },
+        { "slug": "pyrite-town", "name": "Pyrite Town", "kind": "settlement" },
+        { "slug": "the-under", "name": "The Under", "kind": "settlement" },
+        { "slug": "agate-village", "name": "Agate Village", "kind": "settlement" },
+        { "slug": "pyrite-cave", "name": "Pyrite Cave", "kind": "landmark" },
+        { "slug": "eclo-canyon", "name": "Eclo Canyon", "kind": "landmark" },
+        { "slug": "mt-battle", "name": "Mt. Battle", "kind": "landmark" },
+        { "slug": "pokemon-hq-lab", "name": "Pokémon HQ Lab", "kind": "landmark" },
+        { "slug": "kaminkos-house", "name": "Kaminko's House", "kind": "landmark" },
+        { "slug": "onbs", "name": "ONBS", "kind": "landmark" },
+        { "slug": "snagem-hideout", "name": "Snagem Hideout", "kind": "landmark" },
+        { "slug": "mirors-hideout", "name": "Miror B.'s Hideout", "kind": "landmark" },
+        { "slug": "shadow-pokemon-lab", "name": "Shadow Pokémon Laboratory", "kind": "landmark" },
+        { "slug": "realgam-tower", "name": "Realgam Tower", "kind": "landmark" },
+        { "slug": "phenac-stadium", "name": "Phenac Stadium", "kind": "colosseum" },
+        { "slug": "pyrite-colosseum", "name": "Pyrite Colosseum", "kind": "colosseum" },
+        { "slug": "under-colosseum", "name": "Under Colosseum", "kind": "colosseum" },
+        { "slug": "tower-colosseum", "name": "Tower Colosseum", "kind": "colosseum" },
+        { "slug": "deep-colosseum", "name": "Deep Colosseum", "kind": "colosseum" },
+        { "slug": "orre-colosseum", "name": "Orre Colosseum", "kind": "colosseum" }
+      ],
+      "notableShadow": [
+        { "slug": "espeon", "note": "inicial" },
+        { "slug": "umbreon", "note": "inicial" },
+        { "slug": "sudowoodo", "note": "Miror B." },
+        { "slug": "entei", "note": "Dakim (Mt. Battle)" },
+        { "slug": "suicune", "note": "Venus (The Under)" },
+        { "slug": "ledian", "note": "The Under" },
+        { "slug": "gligar", "note": "The Under" },
+        { "slug": "stantler", "note": "The Under" },
+        { "slug": "piloswine", "note": "The Under" },
+        { "slug": "sneasel", "note": "The Under" },
+        { "slug": "hitmontop", "note": "Celebi Shrine (Agate)" },
+        { "slug": "misdreavus", "note": "Pyrite Town" },
+        { "slug": "noctowl", "note": "Pyrite Town" },
+        { "slug": "quagsire", "note": "Pyrite Town" }
+      ],
+      "transfer": {
+        "es": "Los Pokémon purificados se transfieren a juegos GBA de Gen III (Ruby/Sapphire/Emerald, FireRed/LeafGreen) mediante el Game Boy Player.",
+        "en": "Purified Pokémon transfer to Gen III GBA games via the Game Boy Player."
+      },
+      "sources": [
+        "https://bulbapedia.bulbagarden.net/wiki/List_of_locations_by_index_number_in_Pokémon_Colosseum_and_Pokémon_XD",
+        "https://www.serebii.net/colosseum/pokemon.shtml",
+        "https://www.serebii.net/colosseum/walkthrough/index.shtml",
+        "https://pokemon.fandom.com/wiki/The_Under"
+      ]
+    },
+    {
+      "slug": "xd",
+      "name": "Pokémon XD: Gale of Darkness",
+      "platform": "Nintendo GameCube",
+      "year": 2005,
+      "gen": 3,
+      "summary": {
+        "es": "Secuela de Colosseum (5 años después). Robas hasta 48 Pokémon Sombra, incluyendo a Lugia XD001. Es el único juego con Pokémon salvajes en Orre: los 3 Poké Spots.",
+        "en": "Sequel to Colosseum (5 years later). You snag up to 48 Shadow Pokémon, including Lugia XD001. The only Orre game with wild Pokémon: the 3 Poké Spots."
+      },
+      "mechanics": [
+        { "id": "dark-lugia", "es": "XD001: un Lugia Sombra creado por Cipher.", "en": "XD001: a Shadow Lugia created by Cipher." },
+        { "id": "purification", "es": "Purificación con Dark/Rainy weather, Scents y el Relic Stone.", "en": "Purification with Dark/Rainy weather, Scents and the Relic Stone." },
+        { "id": "pokespots", "es": "Poké Spots: atraes Pokémon salvajes con Poké Snacks.", "en": "Poké Spots: attract wild Pokémon with Poké Snacks." }
+      ],
+      "locations": [
+        { "slug": "agate-village", "name": "Agate Village", "kind": "settlement" },
+        { "slug": "gateon-port", "name": "Gateon Port", "kind": "settlement" },
+        { "slug": "pyrite-town", "name": "Pyrite Town", "kind": "settlement" },
+        { "slug": "phenac-city", "name": "Phenac City", "kind": "settlement" },
+        { "slug": "outskirt-stand", "name": "Outskirt Stand", "kind": "settlement" },
+        { "slug": "cipher-lab", "name": "Cipher Lab", "kind": "landmark" },
+        { "slug": "kaminkos-house", "name": "Kaminko's House", "kind": "landmark" },
+        { "slug": "relic-stone", "name": "Relic Stone", "kind": "landmark" },
+        { "slug": "snagem-hideout", "name": "Snagem Hideout", "kind": "landmark" },
+        { "slug": "cipher-key-lair", "name": "Cipher Key Lair", "kind": "landmark" },
+        { "slug": "ss-libra", "name": "S.S. Libra", "kind": "landmark" },
+        { "slug": "citadark-isle", "name": "Citadark Isle", "kind": "landmark" },
+        { "slug": "mt-battle", "name": "Mt. Battle", "kind": "landmark" },
+        { "slug": "realgam-tower", "name": "Realgam Tower", "kind": "landmark" },
+        { "slug": "pyrite-colosseum", "name": "Pyrite Colosseum", "kind": "colosseum" },
+        { "slug": "realgam-colosseum", "name": "Realgam Colosseum", "kind": "colosseum" },
+        { "slug": "orre-colosseum", "name": "Orre Colosseum", "kind": "colosseum" }
+      ],
+      "pokespots": [
+        {
+          "slug": "rock-poke-spot",
+          "name": "Rock Poké Spot",
+          "encounters": [
+            { "slug": "sandshrew", "minLevel": 10, "maxLevel": 23, "rate": 50 },
+            { "slug": "gligar", "minLevel": 10, "maxLevel": 20, "rate": 35 },
+            { "slug": "trapinch", "minLevel": 10, "maxLevel": 20, "rate": 15 }
+          ]
+        },
+        {
+          "slug": "oasis-poke-spot",
+          "name": "Oasis Poké Spot",
+          "encounters": [
+            { "slug": "hoppip", "minLevel": 10, "maxLevel": 20, "rate": 50 },
+            { "slug": "phanpy", "minLevel": 10, "maxLevel": 20, "rate": 35 },
+            { "slug": "surskit", "minLevel": 10, "maxLevel": 20, "rate": 15 }
+          ]
+        },
+        {
+          "slug": "cave-poke-spot",
+          "name": "Cave Poké Spot",
+          "encounters": [
+            { "slug": "zubat", "minLevel": 10, "maxLevel": 21, "rate": 50 },
+            { "slug": "aron", "minLevel": 10, "maxLevel": 21, "rate": 35 },
+            { "slug": "wooper", "minLevel": 10, "maxLevel": 21, "rate": 15 }
+          ]
+        }
+      ],
+      "notableShadow": [
+        { "slug": "eevee", "note": "inicial" },
+        { "slug": "lugia", "note": "XD001 (Citadark Isle)" },
+        { "slug": "raikou", "note": "Cipher admin" },
+        { "slug": "articuno", "note": "Cipher admin" },
+        { "slug": "zapdos", "note": "Cipher admin" },
+        { "slug": "moltres", "note": "Cipher admin" },
+        { "slug": "voltorb", "note": "Cave Poké Spot" }
+      ],
+      "transfer": {
+        "es": "Compatible con GBA Gen III (Rojo Fuego/Verde Hoja/Rubi/Zafiro/Esmeralda): intercambio y batalla vía Game Boy Player.",
+        "en": "GBA Gen III compatible (FRLG/RSE): trading and battling via Game Boy Player."
+      },
+      "sources": [
+        "https://bulbapedia.bulbagarden.net/wiki/List_of_locations_by_index_number_in_Pokémon_Colosseum_and_Pokémon_XD",
+        "https://www.serebii.net/xd/orre.shtml",
+        "https://www.pokemon.com/us/pokemon-video-games/pokemon-xd-gale-of-darkness/",
+        "https://en.wikipedia.org/wiki/Pokémon_XD:_Gale_of_Darkness"
+      ]
+    },
+    {
+      "slug": "battle-revolution",
+      "name": "Pokémon Battle Revolution",
+      "platform": "Nintendo Wii",
+      "year": 2006,
+      "gen": 4,
+      "summary": {
+        "es": "Juego de batallas en el Colosseum de la Wii. No se capturan Pokémon salvajes: luchas con Pokémon alquilados o transfieres los tuyos desde GBA (adaptador DS / Wi-Fi).",
+        "en": "Battle game in the Wii Colosseum. No wild captures: battle with rental Pokémon or bring your own from GBA (DS adapter / Wi-Fi)."
+      },
+      "mechanics": [
+        { "id": "colosseum", "es": "Cupones y copas temáticas (Rhyme, Prime, Rainbow…) con efectos de escenario en 3D.", "en": "Coupons and themed cups (Rhyme, Prime, Rainbow…) with 3D stage effects." },
+        { "id": "rental", "es": "Pokémon alquilados para jugar sin cartuchos GBA.", "en": "Rental Pokémon let you play without GBA cartridges." }
+      ],
+      "locations": [
+        { "slug": "the-colosseum", "name": "The Colosseum", "kind": "landmark" }
+      ],
+      "notableShadow": [],
+      "transfer": {
+        "es": "Los ganadores pueden pasar a los juegos GBA de Gen IV (D/P/HGSS). Sin Pokémon Sombra.",
+        "en": "Won Pokémon can transfer to Gen IV GBA games (D/P/HGSS). No Shadow Pokémon."
+      },
+      "sources": [
+        "https://bulbapedia.bulbagarden.net/wiki/Pokémon_Battle_Revolution",
+        "https://www.serebii.net/battlerevolution/index.shtml"
+      ]
+    }
+  ]
+}
