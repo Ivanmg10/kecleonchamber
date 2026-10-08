@@ -9,7 +9,17 @@
     "lint": "eslint",
     "validate:data": "tsx scripts/validate-data.ts",
     "data:gen6": "tsx scripts/filter-gen6.ts",
-    "data:images": "tsx scripts/download-location-images.ts"
+    "data:images": "tsx scripts/download-location-images.ts",
+    "data:search": "tsx scripts/generate-search-index.ts",
+    "data:obtainable": "tsx scripts/generate-obtainable.ts",
+    "data:eggs": "tsx scripts/generate-egg-group-data.ts",
+    "data:base-forms": "tsx scripts/generate-base-forms.ts",
+    "data:learners": "tsx scripts/generate-move-learners.ts",
+    "data:moves": "tsx scripts/generate-move-data.ts",
+    "data:items": "tsx scripts/generate-item-data.ts",
+    "data:loc-names": "tsx scripts/generate-location-names.ts",
+    "data:loc-details": "tsx scripts/generate-location-details.ts",
+    "data:notes": "tsx scripts/generate-encounter-notes.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.5.0",

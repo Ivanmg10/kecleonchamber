@@ -127,6 +127,87 @@ function checkLocationSlug(prefix: string, slug: string) {
   }
 }
 
+// ── 6b. conexiones: los slugs enlazados deben existir (A1) ──
+{
+  const names = read<Record<string, unknown>>("location-names.json")
+  const details = read<Record<string, { connections?: { name: string; slug: string }[] }>>("location-details.json")
+  const known = new Set(Object.keys(names))
+  const LATER_PREFIX_RE = /^(alola|galar|paldea|hisui|kitakami|blueberry)-/
+  let bad = 0
+  for (const [slug, d] of Object.entries(details)) {
+    for (const c of d.connections ?? []) {
+      const target = c.slug
+      if (!known.has(target) || LATER_PREFIX_RE.test(target)) {
+        bad++
+        if (bad <= 10) fail(`location-details["${slug}"] conecta a "${target}" que no existe en location-names (enlace 404)`)
+      }
+    }
+  }
+  if (bad > 10) fail(`location-details: ${bad} conexiones rotas en total (TD.5)`)
+}
+
+// ── 6c. imagenes declaradas existen en disco (A2) ──
+{
+  const details = read<Record<string, { image: string | null; images: Record<string, string> }>>("location-details.json")
+  for (const [slug, d] of Object.entries(details)) {
+    const urls = [d.image, ...Object.values(d.images ?? {})].filter((u): u is string => !!u)
+    for (const u of urls) {
+      if (!u.startsWith("/locations/")) continue
+      if (!fs.existsSync(path.join(__dirname, "..", "public", u))) {
+        fail(`location-details["${slug}"] apunta a "${u}" que no existe en public/`)
+      }
+    }
+  }
+}
+
+// ── 6d. movimientos: solo Gen I-VI (A7) ──
+// Ojo: las especies I-VI aprenden movimientos de gens posteriores via los
+// videojuegos modernos (p.ej. Venusaur > tera-blast por TM de ESC), por eso el
+// generador de move-learners debe filtrar version groups (TD.2). Estas sondas
+// son movimientos INTODUCIDOS en VII+: si aparecen, hay fuga.
+{
+  const learners = read<Record<string, unknown>>("move-learners.json")
+  const moveData = read<Record<string, { nameEs?: string }>>("move-data.json")
+  const LEAKS = [
+    "gear-up", "terra-blast", "tera-blast", "solar-blade", "psychic-fangs",
+    "darkest-lariat", "first-impression", "doodle", "burning-jealousy",
+    "laser-focus", "clanging-box", "make-it-faller", "mortar-roller",
+    "trump-card", "gigantic-hammer", "magical-lariat", "raging-bull",
+    "last-happy-days", "wicked-blow", "surging-strike",
+  ]
+  for (const probe of LEAKS) {
+    if (probe in learners || probe in moveData) {
+      fail(`movimiento introducido en Gen VII+ presente: "${probe}" (falta recorte por version groups: TD.2)`)
+    }
+  }
+  // nameEs obligatorio en move-data (TN.4)
+  const noNameEs = Object.keys(moveData).filter((m) => !moveData[m].nameEs)
+  if (noNameEs.length > 0) fail(`move-data sin nameEs: ${noNameEs.length} movimientos (ej: ${noNameEs.slice(0, 5).join(", ")})`)
+}
+
+// ── 6e. spin-offs: notableShadow ⊆ pokemon-search + sources no vacios (A6) ──
+{
+  const data = read<{ games: { slug: string; notableShadow?: { slug: string }[]; sources?: string[]; locations?: unknown[] }[] }>("spinoff-data.json")
+  for (const game of data.games) {
+    if (!game.sources || game.sources.length === 0) fail(`spinoff "${game.slug}" sin 'sources' (politica: todo curado necesita fuente)`)
+    for (const s of game.notableShadow ?? []) {
+      if (!keep.has(s.slug)) fail(`spinoff "${game.slug}" notableShadow "${s.slug}" no existe en pokemon-search (Gen I-VI)`)
+    }
+    if (!game.locations || game.locations.length === 0) fail(`spinoff "${game.slug}" sin locations`)
+  }
+}
+
+// ── 6f. items (si ya fue generado el dataset: TN.1) ──
+if (fs.existsSync(DATA("item-data.json"))) {
+  const items = read<Record<string, { nameEs: string; versions: string[]; sprite: string | null; machines?: { vg: string; move: string }[] }>>("item-data.json")
+  for (const [slug, it] of Object.entries(items)) {
+    if (!it.nameEs) fail(`item-data["${slug}"] sin nameEs`)
+    for (const v of it.versions ?? []) if (!GAMES_16.has(v)) fail(`item-data["${slug}"] version fuera de alcance: "${v}"`)
+    if (it.sprite && !it.sprite.startsWith("/items/")) fail(`item-data["${slug}"] sprite no local: ${it.sprite}`)
+    if (it.sprite && !fs.existsSync(path.join(__dirname, "..", "public", it.sprite))) fail(`item-data["${slug}"] sprite no existe en public/items/`)
+  }
+}
+
 // ── 7. game-obtainable: keys in scope, Gen VI present, values in scope ──
 {
   const data = read<Record<string, string[]>>("game-obtainable.json")
