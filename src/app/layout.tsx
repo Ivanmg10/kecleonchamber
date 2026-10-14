@@ -2,9 +2,9 @@ import type { Metadata } from "next"
 import { Geist, Geist_Mono } from "next/font/google"
 import { NextIntlClientProvider } from "next-intl"
 import { getLocale } from "next-intl/server"
+import { MotionConfig } from "framer-motion"
 import { ThemeScript } from "@/components/theme/theme-script"
 import { ThemeProvider } from "@/components/theme/ThemeProvider"
-import { HtmlLangSetter } from "@/components/layout/HtmlLangSetter"
 import "./globals.css"
 
 const geistSans = Geist({
@@ -36,8 +36,10 @@ export default async function RootLayout({
   const locale = await getLocale()
 
   return (
+    // T6.D: lang se renderiza en el servidor (antes un cliente
+    // HtmlLangSetter lo tocaba tras hidratar, con flash).
     <html
-      lang="es"
+      lang={locale}
       className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       suppressHydrationWarning
     >
@@ -45,10 +47,10 @@ export default async function RootLayout({
         <ThemeScript />
       </head>
       <body className="min-h-dvh bg-background text-foreground">
+        {/* T6.E: respeta prefers-reduced-motion en toda la app (framer) */}
         <ThemeProvider>
           <NextIntlClientProvider locale={locale}>
-            <HtmlLangSetter />
-            {children}
+            <MotionConfig reducedMotion="user">{children}</MotionConfig>
           </NextIntlClientProvider>
         </ThemeProvider>
       </body>

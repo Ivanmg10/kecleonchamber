@@ -214,6 +214,11 @@ const GEN_REGION: Record<number, string> = {
   1: "kanto", 2: "johto", 3: "hoenn", 4: "sinnoh", 5: "unova", 6: "kalos",
 }
 
+/** Region for a generation (1-6); null outside the wiki's scope. */
+export function regionForGen(gen: number): string | null {
+  return GEN_REGION[gen] ?? null
+}
+
 export function resolveLocationSlug(locationName: string, gen?: number): string | null {
   const candidates = areaNameToLocationCandidates(locationName)
   if (candidates.length === 0) return null

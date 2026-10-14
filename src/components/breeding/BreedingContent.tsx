@@ -7,6 +7,7 @@ import { motion } from "framer-motion"
 import { ArrowLeft, Search } from "lucide-react"
 import { fadeUp, staggerGridItem } from "@/lib/animations"
 import { getGenSpriteUrl, getHomeSpriteUrl, DEFAULT_GEN } from "@/lib/generations"
+import { NATIONAL_MAX } from "@/lib/pokedex-data"
 import type { PokemonSearchEntry } from "@/types/search"
 import searchIndex from "@/data/pokemon-search.json"
 import eggGroups from "@/data/egg-groups.json"
@@ -50,8 +51,10 @@ export function BreedingContent({ locale, eggGroup }: Props) {
     const slugs = typedEggGroups[eggGroup]
     if (!slugs) return []
     const slugSet = new Set(slugs)
-    return typedIndex.filter((p) => slugSet.has(p.slug))
-  }, [eggGroup])
+    // M7: only species that exist in the selected generation's dex
+    const maxId = NATIONAL_MAX[gen] ?? 721
+    return typedIndex.filter((p) => slugSet.has(p.slug) && p.id <= maxId)
+  }, [eggGroup, gen])
 
   const filtered = useMemo(() => {
     const q = searchQuery.trim().toLowerCase()

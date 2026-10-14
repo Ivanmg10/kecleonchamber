@@ -32,7 +32,7 @@ interface Props {
 export function PokedexContent({ locale, gen, regionalEntries, gameObtainable }: Props) {
   const router = useRouter()
   const t = useTranslations("pokedex")
-  const { caught, toggleCaught } = useCaughtPokemon()
+  const { caught, toggleCaught } = useCaughtPokemon(gen)
 
   const storageKey = `pokewiki-pokedex-${gen}`
 
@@ -266,14 +266,14 @@ export function PokedexContent({ locale, gen, regionalEntries, gameObtainable }:
             <div className="mt-1 flex items-baseline gap-1 text-sm text-muted-foreground">
               <AnimatePresence mode="wait">
                 <motion.span
-                  key={caught.size}
+                  key={filteredList.reduce((acc, p) => (caught.has(p.id) ? acc + 1 : acc), 0)}
                   initial={{ opacity: 0, y: 4 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -4 }}
                   transition={{ duration: 0.15 }}
                   className="font-semibold text-emerald-500 tabular-nums"
                 >
-                  {caught.size}
+                  {filteredList.reduce((acc, p) => (caught.has(p.id) ? acc + 1 : acc), 0)}
                 </motion.span>
               </AnimatePresence>
               <span>{t("caught")} / {filteredList.length} {t("total")}</span>
@@ -452,31 +452,38 @@ export function PokedexContent({ locale, gen, regionalEntries, gameObtainable }:
                   dragRef.current.startId = pokemon.id
                 }}
               >
-                <button
-                  onClick={() => {
-                    if (dragRef.current.suppressClick) {
-                      dragRef.current.suppressClick = false
-                      return
-                    }
-                    toggleCaught(pokemon.id)
-                  }}
+                <div
                   className={cn(
-                    "flex w-full flex-col items-center gap-1 rounded-xl border p-2 pt-8 transition-all cursor-pointer",
+                    "relative flex w-full flex-col items-center gap-1 rounded-xl border p-2 pt-8 transition-all",
                     isCaught
                       ? "border-emerald-500/60 bg-emerald-500/10 hover:bg-emerald-500/20"
                       : "border-border/50 bg-muted/20 hover:bg-muted/40"
                   )}
                 >
-                  <div className="flex items-center justify-center">
+                  {/* A4: botón de captura como hermano del enlace (sin button
+                      anidado); cubre la tarjeta entera bajo el sprite. */}
+                  <button
+                    onClick={() => {
+                      if (dragRef.current.suppressClick) {
+                        dragRef.current.suppressClick = false
+                        return
+                      }
+                      toggleCaught(pokemon.id)
+                    }}
+                    aria-pressed={isCaught}
+                    aria-label={isCaught ? t("removeCaught") : t("markCaught")}
+                    title={isCaught ? t("removeCaught") : t("markCaught")}
+                    className="absolute inset-0 z-0 cursor-pointer rounded-xl"
+                  />
+                  <div className="relative z-10 flex items-center justify-center">
                     {spriteUrl ? (
-                      <button
+                      <Link
+                        href={`/${locale}/${gen}/pokemon/${pokemon.slug}`}
                         onClick={(e) => {
                           if (dragRef.current.suppressClick) {
                             dragRef.current.suppressClick = false
-                            return
+                            e.preventDefault()
                           }
-                          e.stopPropagation()
-                          handlePokemonClick(pokemon)
                         }}
                         className="cursor-pointer rounded-lg transition-transform hover:scale-110"
                       >
@@ -497,7 +504,7 @@ export function PokedexContent({ locale, gen, regionalEntries, gameObtainable }:
                           )}
                           style={{ imageRendering: gen <= 5 ? "pixelated" : "auto" }}
                         />
-                      </button>
+                      </Link>
                     ) : (
                       <div className={cn("flex items-center justify-center text-muted-foreground", gen <= 5 ? "h-16 w-16" : "h-14 w-14")}>
                         <span className="text-lg font-bold">?</span>
@@ -506,8 +513,9 @@ export function PokedexContent({ locale, gen, regionalEntries, gameObtainable }:
                   </div>
 
                   <motion.div
+                    aria-hidden="true"
                     className={cn(
-                      "absolute right-1 top-1 z-10 flex size-6 items-center justify-center rounded-full border-2 transition-all",
+                      "pointer-events-none absolute right-1 top-1 z-10 flex size-6 items-center justify-center rounded-full border-2 transition-all",
                       isCaught
                         ? "border-emerald-500 bg-emerald-500 text-white"
                         : "border-muted-foreground/30 bg-background/60 text-transparent group-hover:text-muted-foreground/40"
@@ -529,15 +537,15 @@ export function PokedexContent({ locale, gen, regionalEntries, gameObtainable }:
                     </svg>
                   </motion.div>
 
-                  <span className="text-[11px] font-medium text-muted-foreground">
+                  <span className="pointer-events-none relative z-10 text-[11px] font-medium text-muted-foreground">
                     {dexType === "regional" && "entryNumber" in pokemon
                       ? `#${String(pokemon.entryNumber).padStart(3, "0")}`
                       : pokemon.nationalNumber}
                   </span>
-                  <span className="line-clamp-1 text-xs font-semibold">
+                  <span className="pointer-events-none relative z-10 line-clamp-1 text-xs font-semibold">
                     {locale === "es" ? pokemon.nameEs : pokemon.nameEn}
                   </span>
-                </button>
+                </div>
               </motion.div>
             )
           })}

@@ -3,7 +3,10 @@
     "title": "PokéWiki",
     "searchPlaceholder": "Search Pokémon...",
     "searchEmpty": "No results found",
-    "searchByNumber": "Search by name or national number"
+    "searchByNumber": "Search by name or national number",
+    "tagline": "A personal wiki for Generations I–VI: Pokédex, items, moves, breeding, routes and the Orre spin-offs.",
+    "quickAccess": "Sections",
+    "progress": "Capture progress"
   },
   "pokemon": {
     "nationalNumber": "#{number}",

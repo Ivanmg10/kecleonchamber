@@ -3,7 +3,10 @@
     "title": "PokéWiki",
     "searchPlaceholder": "Buscar Pokémon...",
     "searchEmpty": "No se encontraron resultados",
-    "searchByNumber": "Busca por nombre o número nacional"
+    "searchByNumber": "Busca por nombre o número nacional",
+    "tagline": "Wiki personal de las generaciones I–VI: Pokédex, objetos, movimientos, crianza, rutas y spin-offs de Orre.",
+    "quickAccess": "Secciones",
+    "progress": "Progreso de captura"
   },
   "pokemon": {
     "nationalNumber": "#{number}",

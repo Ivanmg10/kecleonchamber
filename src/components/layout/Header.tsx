@@ -7,9 +7,16 @@ import { motion } from "framer-motion"
 import { Search, ChevronDown, BookOpen, Egg, MapPin, Compass, Package, Swords, Gamepad2 } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { ThemeToggle } from "@/components/theme/ThemeToggle"
-import { SpotlightSearch } from "@/components/search/SpotlightSearch"
+import dynamic from "next/dynamic"
 import { GEN_GRADIENT, GEN_LABEL, GENERATIONS, DEFAULT_GEN } from "@/lib/generations"
 import Link from "next/link"
+
+// C2: el spotlight (y su índice de búsqueda) solo se carga al abrirse,
+// no en el chunk de cada página.
+const SpotlightSearch = dynamic(
+  () => import("@/components/search/SpotlightSearch").then((m) => m.SpotlightSearch),
+  { ssr: false }
+)
 
 const NAV_ITEMS = [
   { href: "/pokedex", icon: BookOpen, label: "header.pokedex" },
@@ -46,18 +53,17 @@ export function Header() {
     [pathname, locale, router]
   )
 
-  // Global key: type anywhere to open spotlight
+  // T6.D: el spotlight se abre solo con "/" o Ctrl/Cmd+K, no con cualquier tecla
   useEffect(() => {
     const handleGlobalKey = (e: KeyboardEvent) => {
       if (spotlightOpen) return
-      if (
-        e.key === "/" ||
-        (e.key.length === 1 &&
-          !e.ctrlKey && !e.metaKey && !e.altKey &&
-          !["INPUT", "TEXTAREA", "SELECT"].includes((e.target as HTMLElement).tagName))
-      ) {
+      const el = e.target as HTMLElement | null
+      const inField =
+        ["INPUT", "TEXTAREA", "SELECT"].includes(el?.tagName ?? "") || el?.isContentEditable
+      const openCombo = e.key === "/" || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k")
+      if (openCombo && !inField) {
         e.preventDefault()
-        setSpotlightQuery(e.key === "/" ? "" : e.key)
+        setSpotlightQuery("")
         setSpotlightOpen(true)
       }
     }
@@ -65,7 +71,7 @@ export function Header() {
     return () => document.removeEventListener("keydown", handleGlobalKey)
   }, [spotlightOpen])
 
-  // Click outside gen dropdown
+  // Click outside o Escape cierran los dropdowns de gen/nav
   useEffect(() => {
     if (!genOpen && !navOpen) return
     const close = (e: MouseEvent) => {
@@ -74,8 +80,18 @@ export function Header() {
         setNavOpen(false)
       }
     }
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setGenOpen(false)
+        setNavOpen(false)
+      }
+    }
     document.addEventListener("click", close)
-    return () => document.removeEventListener("click", close)
+    document.addEventListener("keydown", onKey)
+    return () => {
+      document.removeEventListener("click", close)
+      document.removeEventListener("keydown", onKey)
+    }
   }, [genOpen, navOpen])
 
   return (
@@ -105,6 +121,8 @@ export function Header() {
           <div className="relative shrink-0">
             <button
               onClick={() => setGenOpen(!genOpen)}
+              aria-expanded={genOpen}
+              aria-haspopup="true"
               className={cn(
                 "flex items-center gap-2 rounded-lg bg-gradient-to-r px-3.5 py-1.5 text-sm font-bold text-white",
                 GEN_GRADIENT[currentGen]
@@ -154,6 +172,8 @@ export function Header() {
           <div className="relative shrink-0">
             <button
               onClick={() => setNavOpen(!navOpen)}
+              aria-expanded={navOpen}
+              aria-haspopup="true"
               className="flex items-center gap-2 rounded-lg px-3.5 py-1.5 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground hover:bg-muted/50"
             >
               <Compass className="size-4" />

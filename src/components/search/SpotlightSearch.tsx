@@ -13,10 +13,10 @@ import type { PokemonSearchEntry } from "@/types/search"
 
 function searchSpriteUrl(id: number, gen: number): string {
   const base = "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon"
-  const games: Record<number, string> = { 1: "red-blue", 2: "gold", 3: "emerald", 4: "platinum", 5: "black-white" }
-  const romans = ["i", "ii", "iii", "iv", "v"]
+  const games: Record<number, string> = { 1: "red-blue", 2: "gold", 3: "emerald", 4: "platinum", 5: "black-white", 6: "x-y" }
+  const romans = ["i", "ii", "iii", "iv", "v", "vi"]
   const game = games[gen]
-  if (game && gen <= 5) {
+  if (game && gen <= 6) {
     const prefix = gen <= 2 ? "transparent/" : ""
     return `${base}/versions/generation-${romans[gen - 1]}/${game}/${prefix}${id}.png`
   }
