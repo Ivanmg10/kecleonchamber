@@ -161,7 +161,10 @@
     "count": "items",
     "empty": "No results",
     "noEsName": "untranslated name",
-    "backToItems": "Back to items"
+    "backToItems": "Back to items",
+    "evolves": "Evolves with this item",
+    "holders": "Naturally held by",
+    "source": "Source"
   },
   "moves": {
     "title": "Moves",

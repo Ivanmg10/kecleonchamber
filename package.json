@@ -17,6 +17,7 @@
     "data:learners": "tsx scripts/generate-move-learners.ts",
     "data:moves": "tsx scripts/generate-move-data.ts",
     "data:items": "tsx scripts/generate-item-data.ts",
+    "data:item-links": "tsx scripts/enrich-item-links.ts",
     "data:spotlight": "tsx scripts/generate-spotlight-index.ts",
     "data:loc-names": "tsx scripts/generate-location-names.ts",
     "data:loc-details": "tsx scripts/generate-location-details.ts",

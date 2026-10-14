@@ -161,7 +161,10 @@
     "count": "objetos",
     "empty": "Sin resultados",
     "noEsName": "nombre sin traducir",
-    "backToItems": "Volver a objetos"
+    "backToItems": "Volver a objetos",
+    "evolves": "Evoluciona con este objeto",
+    "holders": "Llevan este objeto de forma natural",
+    "source": "Fuente"
   },
   "moves": {
     "title": "Movimientos",

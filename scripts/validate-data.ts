@@ -193,7 +193,7 @@ function checkLocationSlug(prefix: string, slug: string) {
 
 // ── 6f. items (si ya fue generado el dataset: TN.1) ──
 if (fs.existsSync(DATA("item-data.json"))) {
-  const items = read<Record<string, { nameEs: string; gens: number[]; sprite: string | null; machines?: { vg: string; move: string }[] }>>("item-data.json")
+  const items = read<Record<string, { nameEs: string; gens: number[]; sprite: string | null; machines?: { vg: string; move: string }[]; evolves?: { from: string; to: string }[]; holders?: string[] }>>("item-data.json")
   for (const [slug, it] of Object.entries(items)) {
     if (!it.nameEs) fail(`item-data["${slug}"] sin nameEs`)
     for (const g of it.gens ?? []) if (!(g >= 1 && g <= 6)) fail(`item-data["${slug}"] gen fuera de alcance: "${g}"`)
@@ -202,6 +202,20 @@ if (fs.existsSync(DATA("item-data.json"))) {
     for (const mm of it.machines ?? []) {
       if (!mm.move) fail(`item-data["${slug}"] machine sin move (vg ${mm.vg})`)
       if (!GEN16_GROUPS.has(mm.vg)) fail(`item-data["${slug}"] machine vg fuera de alcance: "${mm.vg}"`)
+    }
+    // enriquecimiento evolve/holders (enrich-item-links.ts): slugs I-VI, sin duplicados
+    const seen = new Set<string>()
+    for (const e of it.evolves ?? []) {
+      if (!keep.has(e.from) || !keep.has(e.to)) fail(`item-data["${slug}"] evolves fuera de alcance: ${e.from}->${e.to}`)
+      const k = `${e.from}>${e.to}`
+      if (seen.has(k)) fail(`item-data["${slug}"] evolves duplicado: ${k}`)
+      seen.add(k)
+    }
+    const hSeen = new Set<string>()
+    for (const s of it.holders ?? []) {
+      if (!keep.has(s)) fail(`item-data["${slug}"] holder fuera de alcance: "${s}"`)
+      if (hSeen.has(s)) fail(`item-data["${slug}"] holder duplicado: "${s}"`)
+      hSeen.add(s)
     }
   }
 } else {

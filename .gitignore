@@ -49,3 +49,5 @@ scripts/.move-learners-cache.json
 .obtainable-cache.json
 .scratch-*.cjs
 scripts/.item-cache.json
+scripts/.item-holders-cache.json
+scripts/.item-evolves-cache.json

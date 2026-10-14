@@ -2,11 +2,14 @@ import { notFound } from "next/navigation"
 import { getTranslations } from "next-intl/server"
 import Link from "next/link"
 import { ArrowLeft } from "lucide-react"
-import { GENERATIONS, GEN_LABEL } from "@/lib/generations"
+import { GENERATIONS, GEN_LABEL, getGenSpriteUrl } from "@/lib/generations"
 import { categoryLabel, gameLabel, VERSION_GROUP_LABEL } from "@/lib/item-labels"
 import { TYPE_COLORS } from "@/lib/pokemon-types"
+import { NATIONAL_MAX } from "@/lib/pokedex-data"
 import itemData from "@/data/item-data.json"
 import moveData from "@/data/move-data.json"
+import dexIndex from "@/data/pokemon-search.json"
+import type { PokemonSearchEntry } from "@/types/search"
 import type { Metadata } from "next"
 
 interface RawItem {
@@ -20,10 +23,14 @@ interface RawItem {
   sprite: string | null
   gens: number[]
   machines: { vg: string; move: string }[]
+  // Enriquecidos desde PokéAPI (evolution-chains / held_items), 2026-10-14
+  evolves?: { from: string; to: string }[]
+  holders?: string[]
 }
 
 const ITEMS = itemData as unknown as Record<string, RawItem>
 const MOVES_DB = moveData as unknown as Record<string, { type: string; category: string; power: number | null; accuracy: number | null; nameEs: string }>
+const DEX = new Map((dexIndex as unknown as PokemonSearchEntry[]).map((p) => [p.slug, p]))
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params
@@ -118,6 +125,63 @@ export default async function ItemDetailPage({
           </div>
         </section>
       )}
+
+      {(() => {
+        const maxId = NATIONAL_MAX[gen] ?? 721
+        const evolves = (it.evolves ?? []).filter((e) => {
+          const f = DEX.get(e.from)
+          const t2 = DEX.get(e.to)
+          return f && t2 && f.id <= maxId && t2.id <= maxId
+        })
+        if (evolves.length === 0) return null
+        return (
+          <section className="mt-6">
+            <h2 className="text-sm font-semibold text-muted-foreground">{t("evolves")}</h2>
+            <div className="mt-2 flex flex-wrap gap-2">
+              {evolves.map((e) => {
+                const f = DEX.get(e.from)!
+                const t2 = DEX.get(e.to)!
+                return (
+                  <div key={`${e.from}-${e.to}`} className="flex items-center gap-1.5 rounded-xl border bg-card px-3 py-1.5 text-sm">
+                    <Link href={`/${locale}/${gen}/pokemon/${f.slug}`} className="flex items-center gap-1.5 hover:text-primary">
+                      <img src={getGenSpriteUrl(f.id, gen) ?? ""} alt="" className="size-8 object-contain" style={{ imageRendering: gen <= 5 ? "pixelated" : "auto" }} />
+                      <span className="font-medium">{isEs ? f.nameEs : f.nameEn}</span>
+                    </Link>
+                    <ArrowLeft className="size-3.5 rotate-180 text-muted-foreground" />
+                    <Link href={`/${locale}/${gen}/pokemon/${t2.slug}`} className="flex items-center gap-1.5 font-semibold hover:text-primary">
+                      <img src={getGenSpriteUrl(t2.id, gen) ?? ""} alt="" className="size-8 object-contain" style={{ imageRendering: gen <= 5 ? "pixelated" : "auto" }} />
+                      {isEs ? t2.nameEs : t2.nameEn}
+                    </Link>
+                  </div>
+                )
+              })}
+            </div>
+          </section>
+        )
+      })()}
+
+      {(() => {
+        const maxId = NATIONAL_MAX[gen] ?? 721
+        const holders = (it.holders ?? []).map((s) => DEX.get(s)).filter((p): p is PokemonSearchEntry => !!p && p.id <= maxId)
+        if (holders.length === 0) return null
+        return (
+          <section className="mt-6">
+            <h2 className="text-sm font-semibold text-muted-foreground">{t("holders")}</h2>
+            <div className="mt-2 flex flex-wrap gap-1.5">
+              {holders.map((p) => (
+                <Link
+                  key={p.slug}
+                  href={`/${locale}/${gen}/pokemon/${p.slug}`}
+                  className="flex items-center gap-1.5 rounded-full border bg-card px-2.5 py-1 text-xs font-medium hover:border-primary/40 hover:text-primary"
+                >
+                  <img src={getGenSpriteUrl(p.id, gen) ?? ""} alt="" className="size-6 object-contain" style={{ imageRendering: gen <= 5 ? "pixelated" : "auto" }} />
+                  {isEs ? p.nameEs : p.nameEn}
+                </Link>
+              ))}
+            </div>
+          </section>
+        )
+      })()}
     </div>
   )
 }
