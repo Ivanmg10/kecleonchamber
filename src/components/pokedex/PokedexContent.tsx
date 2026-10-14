@@ -242,7 +242,7 @@ export function PokedexContent({ locale, gen, regionalEntries, gameObtainable }:
     router.push(`/${locale}/${gen}/pokemon/${pokemon.slug}`)
   }
 
-  const gridKey = `${dexType}-${selectedGame ?? defaultGameKey}-${searchQuery}`
+  const gridKey = `${dexType}-${selectedGame ?? defaultGameKey}`
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-8">

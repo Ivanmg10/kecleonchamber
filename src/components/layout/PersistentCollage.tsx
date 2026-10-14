@@ -16,6 +16,7 @@ function spriteUrl(id: number, gen: number): string {
   if (gen === 3) return `${base}/versions/generation-iii/emerald/${id}.png`
   if (gen === 4) return `${base}/versions/generation-iv/platinum/${id}.png`
   if (gen === 5) return `${base}/versions/generation-v/black-white/${id}.png`
+  if (gen === 6) return `${base}/versions/generation-vi/x-y/${id}.png`
   return `${base}/other/home/${id}.png`
 }
 
@@ -120,20 +121,8 @@ export function PersistentCollage({ gen, locale }: Props) {
     })
   }, [gen, mounted])
 
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      const urls: string[] = []
-      for (let g = 1; g <= 6; g++) {
-        if (g === gen) continue
-        const max = genMax(g)
-        for (let id = 1; id <= max; id++) {
-          urls.push(spriteUrl(id, g))
-        }
-      }
-      preload(urls)
-    }, 1000)
-    return () => clearTimeout(timer)
-  }, [gen])
+  // C1 FIXED: the old ~1,900-sprite global preload across all other gens was
+  // removed; the collage now only preloads the ~70 sprites it actually paints.
 
   if (!isHome || !mounted) return null
 
