@@ -27,6 +27,7 @@ excluyen activamente), SEO/sitemap, y soporte multi-usuario. Ver
 | `npx tsc --noEmit` | Typecheck (debe salir 0) |
 | `npm run validate:data` | **Gate de datos**: las invariantes Gen I–VI (721 especies exactas, sin Gen VII+, conexiones válidas, imágenes locales, ítems/spin-offs cuando existan). Debe salir OK. |
 | `npm run data:gen6` | Re-aplica el recorte Gen I–VI sobre los JSON existentes (offline, idempotente) |
+| `npm run data:spotlight` | Regenera `spotlight-index.json` (búsqueda ligera de objetos+movimientos para el spotlight `/`), offline desde los datasets |
 | `npm run data:images` | Descarga imágenes de localizaciones (Serebii/Bulbapedia/Fandom) a `public/locations/` y reescribe `location-details.json` a rutas locales |
 | `npx tsx scripts/generate-search-index.ts` | pokemon-search.json (721 especies, slugs=SPECIE) |
 | `npx tsx scripts/generate-obtainable.ts` | game-obtainable.json (obtenibles por juego, cache en `.obtainable-cache.json`) |

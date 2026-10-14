@@ -4,12 +4,13 @@ import { useState, useCallback, useEffect, useRef } from "react"
 import { useRouter, useParams } from "next/navigation"
 import { useLocale, useTranslations } from "next-intl"
 import { motion, AnimatePresence } from "framer-motion"
-import { Search } from "lucide-react"
+import { Search, Package, Swords } from "lucide-react"
 import { cn } from "@/lib/utils"
-import { searchPokemon } from "@/lib/fuse-search"
+import { searchSpotlight } from "@/lib/fuse-search"
 import { TYPE_COLORS } from "@/lib/pokemon-types"
-import { getPokemonGen, DEFAULT_GEN } from "@/lib/generations"
-import type { PokemonSearchEntry } from "@/types/search"
+import { TYPE_NAMES_ES } from "@/lib/pokemon-types"
+import { DEFAULT_GEN } from "@/lib/generations"
+import type { SpotlightHit } from "@/types/search"
 
 function searchSpriteUrl(id: number, gen: number): string {
   const base = "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon"
@@ -36,10 +37,8 @@ export function SpotlightSearch({ onClose, initialQuery = "" }: Props) {
   const currentGen = typeof params?.gen === "string" ? parseInt(params.gen) : DEFAULT_GEN
 
   const [query, setQuery] = useState(initialQuery)
-  const [results, setResults] = useState<PokemonSearchEntry[]>(() =>
-    initialQuery.trim()
-      ? searchPokemon(initialQuery).filter((p) => getPokemonGen(p.id) <= currentGen)
-      : []
+  const [results, setResults] = useState<SpotlightHit[]>(() =>
+    initialQuery.trim() ? searchSpotlight(initialQuery, currentGen) : []
   )
   const [activeIndex, setActiveIndex] = useState(
     initialQuery.trim() ? 0 : -1
@@ -73,7 +72,7 @@ export function SpotlightSearch({ onClose, initialQuery = "" }: Props) {
       setSearching(true)
       if (debounceRef.current) clearTimeout(debounceRef.current)
       debounceRef.current = setTimeout(() => {
-        const data = searchPokemon(q).filter((p) => getPokemonGen(p.id) <= currentGen)
+        const data = searchSpotlight(q, currentGen)
         setResults(data)
         setActiveIndex(data.length > 0 ? 0 : -1)
         setSearching(false)
@@ -82,14 +81,21 @@ export function SpotlightSearch({ onClose, initialQuery = "" }: Props) {
     [currentGen]
   )
 
-  const navigateToPokemon = useCallback(
-    (pokemon: PokemonSearchEntry) => {
-      onClose()
-      setQuery("")
-      setResults([])
-      router.push(`/${locale}/${currentGen}/pokemon/${pokemon.slug}`)
+  const closeAndReset = useCallback(() => {
+    onClose()
+    setQuery("")
+    setResults([])
+  }, [onClose])
+
+  // TN.5: navegar segun el tipo de resultado
+  const navigate = useCallback(
+    (hit: SpotlightHit) => {
+      closeAndReset()
+      if (hit.kind === "pokemon") router.push(`/${locale}/${currentGen}/pokemon/${hit.data.slug}`)
+      else if (hit.kind === "item") router.push(`/${locale}/${currentGen}/items/${hit.slug}`)
+      else router.push(`/${locale}/${currentGen}/moves?q=${encodeURIComponent(hit.slug)}`)
     },
-    [locale, currentGen, router, onClose]
+    [closeAndReset, router, locale, currentGen]
   )
 
   useEffect(() => {
@@ -124,14 +130,15 @@ export function SpotlightSearch({ onClose, initialQuery = "" }: Props) {
           break
         case "Enter":
           e.preventDefault()
-          if (results.length > 0) {
-            navigateToPokemon(results[activeIndex >= 0 ? activeIndex : 0])
-          }
+          navigate(results[activeIndex >= 0 ? activeIndex : 0])
           break
       }
     },
-    [results, activeIndex, navigateToPokemon]
+    [results, activeIndex, navigate]
   )
+
+  const sectionLabel = (kind: SpotlightHit["kind"]) =>
+    kind === "pokemon" ? t("home.sectionPokemon") : kind === "item" ? t("home.sectionItems") : t("home.sectionMoves")
 
   return (
     <div className="fixed inset-0 z-50 flex items-start justify-center pt-[15vh]">
@@ -181,57 +188,112 @@ export function SpotlightSearch({ onClose, initialQuery = "" }: Props) {
               exit={{ opacity: 0, y: -4 }}
               transition={{ duration: 0.15 }}
               className="max-h-96 overflow-auto rounded-2xl border bg-card p-2 shadow-lg"
+              role="listbox"
+              aria-label={t("home.searchPlaceholder")}
             >
-            {results.map((pokemon, i) => (
-              <button
-                key={pokemon.id}
-                className={cn(
-                  "flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left transition-colors",
-                  i === activeIndex
-                    ? "bg-muted"
-                    : "hover:bg-muted/50"
-                )}
-                onClick={() => navigateToPokemon(pokemon)}
-                onPointerMove={() => setActiveIndex(i)}
-              >
-                {pokemon.spriteUrl ? (
-                  <img
-                    src={searchSpriteUrl(pokemon.id, currentGen)}
-                    alt=""
-                    className="size-10 shrink-0 object-contain"
-                    style={{ imageRendering: currentGen <= 5 ? "pixelated" : undefined }}
-                    loading="lazy"
-                    onError={(e) => {
-                      if (e.currentTarget.src !== pokemon.spriteUrl) {
-                        e.currentTarget.src = pokemon.spriteUrl
-                      }
-                    }}
-                  />
-                ) : (
-                  <div className="size-10 shrink-0 rounded-full bg-muted" />
-                )}
-                <div className="min-w-0 flex-1">
-                  <div className="flex items-center gap-2">
-                    <span className="truncate text-sm font-semibold">
-                      {locale === "es" ? pokemon.nameEs : pokemon.nameEn}
-                    </span>
-                    <span className="shrink-0 text-xs text-muted-foreground">
-                      {pokemon.nationalNumber}
-                    </span>
-                  </div>
-                  <div className="mt-0.5 flex gap-1">
-                    {pokemon.types.map((type) => (
-                      <span
-                        key={type}
-                        className={cn("rounded px-1.5 py-px text-[10px] font-semibold uppercase", TYPE_COLORS[type] ?? "bg-muted")}
+              {results.map((hit, i) => {
+                const prevKind = i > 0 ? results[i - 1].kind : null
+                return (
+                  <div key={`${hit.kind}:${hit.kind === "pokemon" ? hit.data.slug : hit.slug}`}>
+                    {hit.kind !== prevKind && (
+                      <p className="px-3 pb-1 pt-2 text-[10px] font-bold uppercase tracking-wider text-muted-foreground/70">
+                        {sectionLabel(hit.kind)}
+                      </p>
+                    )}
+                    {hit.kind === "pokemon" ? (
+                      <button
+                        className={cn(
+                          "flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left transition-colors",
+                          i === activeIndex ? "bg-muted" : "hover:bg-muted/50"
+                        )}
+                        onClick={() => navigate(hit)}
+                        onPointerMove={() => setActiveIndex(i)}
+                        role="option"
+                        aria-selected={i === activeIndex}
                       >
-                        {type}
-                      </span>
-                    ))}
+                        {hit.data.spriteUrl ? (
+                          <img
+                            src={searchSpriteUrl(hit.data.id, currentGen)}
+                            alt=""
+                            className="size-10 shrink-0 object-contain"
+                            style={{ imageRendering: currentGen <= 5 ? "pixelated" : undefined }}
+                            loading="lazy"
+                            onError={(e) => {
+                              if (e.currentTarget.src !== hit.data.spriteUrl) {
+                                e.currentTarget.src = hit.data.spriteUrl
+                              }
+                            }}
+                          />
+                        ) : (
+                          <div className="size-10 shrink-0 rounded-full bg-muted" />
+                        )}
+                        <div className="min-w-0 flex-1">
+                          <div className="flex items-center gap-2">
+                            <span className="truncate text-sm font-semibold">
+                              {locale === "es" ? hit.data.nameEs : hit.data.nameEn}
+                            </span>
+                            <span className="shrink-0 text-xs text-muted-foreground">
+                              {hit.data.nationalNumber}
+                            </span>
+                          </div>
+                          <div className="mt-0.5 flex gap-1">
+                            {hit.data.types.map((type) => (
+                              <span
+                                key={type}
+                                className={cn("rounded px-1.5 py-px text-[10px] font-semibold uppercase", TYPE_COLORS[type] ?? "bg-muted")}
+                              >
+                                {type}
+                              </span>
+                            ))}
+                          </div>
+                        </div>
+                      </button>
+                    ) : hit.kind === "item" ? (
+                      <button
+                        className={cn(
+                          "flex w-full items-center gap-3 rounded-xl px-3 py-2 text-left transition-colors",
+                          i === activeIndex ? "bg-muted" : "hover:bg-muted/50"
+                        )}
+                        onClick={() => navigate(hit)}
+                        onPointerMove={() => setActiveIndex(i)}
+                        role="option"
+                        aria-selected={i === activeIndex}
+                      >
+                        {hit.sprite ? (
+                          <img src={hit.sprite} alt="" className="size-8 shrink-0 object-contain" loading="lazy" />
+                        ) : (
+                          <Package className="size-8 shrink-0 p-1.5 text-muted-foreground" />
+                        )}
+                        <span className="truncate text-sm font-semibold">
+                          {locale === "es" ? hit.nameEs : hit.nameEn}
+                        </span>
+                      </button>
+                    ) : (
+                      <button
+                        className={cn(
+                          "flex w-full items-center gap-3 rounded-xl px-3 py-2 text-left transition-colors",
+                          i === activeIndex ? "bg-muted" : "hover:bg-muted/50"
+                        )}
+                        onClick={() => navigate(hit)}
+                        onPointerMove={() => setActiveIndex(i)}
+                        role="option"
+                        aria-selected={i === activeIndex}
+                      >
+                        <Swords className="size-8 shrink-0 p-1.5 text-muted-foreground" />
+                        <span className="truncate text-sm font-semibold">{hit.nameEs}</span>
+                        <span
+                          className={cn(
+                            "shrink-0 rounded px-1.5 py-px text-[10px] font-semibold uppercase",
+                            TYPE_COLORS[hit.type] ?? "bg-muted"
+                          )}
+                        >
+                          {locale === "es" ? (TYPE_NAMES_ES[hit.type] ?? hit.type) : hit.type}
+                        </span>
+                      </button>
+                    )}
                   </div>
-                </div>
-              </button>
-            ))}
+                )
+              })}
             </motion.div>
           )}
         </AnimatePresence>

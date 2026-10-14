@@ -28,10 +28,13 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 export default async function MovesPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ locale: string; gen: string }>
+  searchParams: Promise<{ q?: string }>
 }) {
   const { gen: genStr } = await params
+  const { q } = await searchParams
   const gen = parseInt(genStr)
   if (isNaN(gen) || !(GENERATIONS as readonly number[]).includes(gen)) notFound()
   const maxId = NATIONAL_MAX[gen] ?? 721
@@ -65,5 +68,5 @@ export default async function MovesPage({
   }
   moves.sort((a, b) => a.nameEs.localeCompare(b.nameEs, "es"))
 
-  return <MovesContent moves={moves} />
+  return <MovesContent moves={moves} initialQ={q} />
 }

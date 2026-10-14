@@ -440,6 +440,10 @@ El núcleo de lo que "chirría": nivel/método falsos en 721×6 fichas (C3), obt
 - ⏳ **Diferidos (deuda consciente, no bloquean):** T6.C i18n completo (58 ternarios `locale === "es"` → mensajes), T6.F dedupe de mapas de etiquetas, T6.G pase visual, TN.5 multi-índice objetos/movimientos en spotlight (requiere índice slim precomputado), P.2b extraer move-learners del chunk de `/breeding/moves`, Lighthouse.
 - Gate `validate:data` verde; build verde; runtime 0 errores de consola.
 
+**Ronda extra post-F6 (2026-10-14) — TN.5 + P.2b: ✅ EJECUTADAS**
+- **TN.5**: `spotlight-index.json` (138 KB, offline desde datasets, `npm run data:spotlight`) + `searchSpotlight(q, gen)` en fuse-search. El spotlight `/` busca ahora **Pokémon + objetos + movimientos** por secciones, filtrado por gen, con navegación a la ficha del objeto y a `/moves?q=<slug>`. Gate cubre el índice (sección 8). Verificado: "caramelo" → Caramelo Raro → `/es/6/items/rare-candy`; "llamarada" → `/es/6/moves?q=fire-blast` filtrado.
+- **P.2b**: `/breeding/moves` ya NO importa `move-learners.json` (2.43 MB) ni move-data en cliente: página servidor + componente `EggMoveChain` que pide la rebanada visible a `/api/move-chain` (cálculo servidor, mismo gate de datos). HTML de la página: 35 KB; cadena verificada end-to-end (Gastly+Anulación → 7 padres, 0 errores consola).
+
 ---
 
 ## 10. FASE F7 — Logros retro / retro-achievements (FUTURO, no planificado en detalle)

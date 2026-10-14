@@ -22,11 +22,11 @@ export interface MoveRow {
 
 const CATS = ["physical", "special", "status"] as const
 
-export default function MovesContent({ moves }: { moves: MoveRow[] }) {
+export default function MovesContent({ moves, initialQ }: { moves: MoveRow[]; initialQ?: string }) {
   const t = useTranslations("moves")
   const locale = useLocale()
   const isEs = locale === "es"
-  const [q, setQ] = useState("")
+  const [q, setQ] = useState(initialQ ?? "")
   const [type, setType] = useState<string | null>(null)
   const [cat, setCat] = useState<string | null>(null)
 

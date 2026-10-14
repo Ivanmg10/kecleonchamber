@@ -6,7 +6,10 @@
     "searchByNumber": "Search by name or national number",
     "tagline": "A personal wiki for Generations I–VI: Pokédex, items, moves, breeding, routes and the Orre spin-offs.",
     "quickAccess": "Sections",
-    "progress": "Capture progress"
+    "progress": "Capture progress",
+    "sectionPokemon": "Pokémon",
+    "sectionItems": "Items",
+    "sectionMoves": "Moves"
   },
   "pokemon": {
     "nationalNumber": "#{number}",

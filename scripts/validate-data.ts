@@ -222,6 +222,31 @@ if (fs.existsSync(DATA("item-data.json"))) {
   }
 }
 
+// ── 8. spotlight-index (TN.5): proyeccion ligera, coherente con sus fuentes ──
+{
+  const idx = read<
+    (
+      | { kind: "item"; slug: string; gens: number[]; sprite: string | null }
+      | { kind: "move"; slug: string; firstGen: number }
+    )[]
+  >("spotlight-index.json")
+  const items = idx.filter((e) => e.kind === "item")
+  const moves = idx.filter((e) => e.kind === "move")
+  if (items.length < 500) fail(`spotlight-index solo tiene ${items.length} objetos (se esperan ~800: regenerar data:spotlight)`)
+  if (moves.length < 500) fail(`spotlight-index solo tiene ${moves.length} movimientos (se esperan ~600: regenerar data:spotlight)`)
+  const itemSlugs = new Set(Object.keys(read<Record<string, unknown>>("item-data.json")))
+  const moveSlugs = new Set(Object.keys(read<Record<string, unknown>>("move-data.json")))
+  for (const e of items) {
+    if (!itemSlugs.has(e.slug)) fail(`spotlight-index item "${e.slug}" no existe en item-data`)
+    for (const g of e.gens) if (!(g >= 1 && g <= 6)) fail(`spotlight-index item "${e.slug}" gen fuera de alcance: ${g}`)
+    if (e.sprite && !e.sprite.startsWith("/items/")) fail(`spotlight-index item "${e.slug}" sprite no local: ${e.sprite}`)
+  }
+  for (const e of moves) {
+    if (!moveSlugs.has(e.slug)) fail(`spotlight-index move "${e.slug}" no existe en move-data`)
+    if (!(e.firstGen >= 1 && e.firstGen <= 6)) fail(`spotlight-index move "${e.slug}" firstGen fuera de alcance: ${e.firstGen}`)
+  }
+}
+
 // ── report ──
 if (warnings.length > 0) {
   console.log(`WARNINGS (${warnings.length}):`)
