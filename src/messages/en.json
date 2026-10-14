@@ -75,7 +75,10 @@
     "gen": "Gen",
     "pokedex": "Pokédex",
     "breeding": "Breeding",
-    "locations": "Locations"
+    "locations": "Locations",
+    "items": "Items",
+    "moves": "Moves",
+    "spinoffs": "Spin-offs"
   },
   "pokedex": {
     "title": "Pokédex",
@@ -137,5 +140,54 @@
     "errorDesc": "An unexpected error occurred while loading this page.",
     "retry": "Retry",
     "backHome": "Back to home"
+  },
+  "items": {
+    "title": "Items",
+    "subtitle": "Wiki inventory, filtered by generation.",
+    "search": "Search item...",
+    "all": "All",
+    "category": "Category",
+    "price": "Price",
+    "priceUpTo": "up to",
+    "effect": "Effect",
+    "availableGens": "Available in gens",
+    "teaches": "TM / HM teaches",
+    "count": "items",
+    "empty": "No results",
+    "noEsName": "untranslated name",
+    "backToItems": "Back to items"
+  },
+  "moves": {
+    "title": "Moves",
+    "subtitle": "Moves learnable by Pokémon of this generation.",
+    "search": "Search move...",
+    "all": "All",
+    "type": "Type",
+    "category": "Category",
+    "power": "Power",
+    "accuracy": "Accuracy",
+    "pp": "PP",
+    "learners": "Learners",
+    "count": "moves",
+    "empty": "No results"
+  },
+  "spinoffs": {
+    "title": "Spin-offs",
+    "subtitle": "Games outside the main series: Orre region (Colosseum, XD) and Wii (Battle Revolution).",
+    "platform": "Platform",
+    "year": "Year",
+    "mechanics": "Mechanics",
+    "locations": "Locations",
+    "kindSettlement": "Settlements",
+    "kindLandmark": "Places of interest",
+    "kindColosseum": "Colosseums",
+    "shadowPokemon": "Notable Shadow Pokémon",
+    "pokeSpots": "Poké Spots (the only wild captures)",
+    "transfer": "GBA link",
+    "sources": "Sources",
+    "curationNote": "Hand-curated content: PokeAPI has no data for these games. Anything without a verified source is marked as no data.",
+    "method": "Method",
+    "levelRange": "Levels",
+    "rate": "Rate"
   }
 }

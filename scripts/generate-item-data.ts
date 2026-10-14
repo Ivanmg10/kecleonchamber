@@ -1,60 +1,55 @@
 #!/usr/bin/env tsx
 /**
- * Generates src/data/item-data.json (Gen I-VI items) from PokeAPI and
+ * Generates src/data/item-data.json (items of Gen I-VI) from PokeAPI and
  * downloads item sprites to public/items/<slug>.png.
  *
- * An item is kept if its game_indices include at least one Gen I-VI version.
- * For TM/HM/machine items it also resolves which move each machine teaches in
- * each version group (via /machine/{id} -> {item, move}) so the item page can
- * list "MT X = movimiento" per generation. Spanish names/flavors come from
- * PokeAPI community translations; when absent the English one is used (the
- * wiki never invents translations).
+ * Scope test: item.game_indices[].generation.name in generation-i..vi.
+ * Spanish names/flavors come from PokeAPI community translations (es, then
+ * es-419, else English — the wiki never invents a translation).
+ * Machine items (TM/HM) resolve their moves via the referenced /machine
+ * resources (filtered to Gen I-VI version groups).
  *
- * Run with: npx tsx scripts/generate-item-data.ts
+ * Run with: npm run data:items
  * Idempotent via scripts/.item-cache.json; existing sprites are skipped.
  */
 import fs from "fs"
 import path from "path"
+import { GEN16_GROUPS } from "./lib/scope"
 
 const OUT = path.join(__dirname, "..", "src", "data", "item-data.json")
 const SPRITES_DIR = path.join(__dirname, "..", "public", "items")
 const CACHE_FILE = path.join(__dirname, ".item-cache.json")
 
-// version groups (move-learners granularity) within wiki scope
-const GEN16_GROUPS = new Set([
-  "red-blue", "yellow", "gold-silver", "crystal", "ruby-sapphire", "emerald",
-  "firered-leafgreen", "diamond-pearl", "platinum", "heartgold-soulsilver",
-  "black-white", "black-2-white-2", "x-y", "omega-ruby-alpha-sapphire",
-])
-// individual game versions (game_indices granularity)
-const GEN16_VERSIONS = new Set([
-  "red", "blue", "yellow", "gold", "silver", "crystal", "ruby", "sapphire",
-  "emerald", "firered", "leafgreen", "diamond", "pearl", "platinum",
-  "heartgold", "soulsilver", "black", "white", "black-2", "white-2",
-  "x", "y", "omega-ruby", "alpha-sapphire", "colosseum", "xd",
-])
+const ROMAN_GENS: Record<string, number> = {
+  "generation-i": 1, "generation-ii": 2, "generation-iii": 3,
+  "generation-iv": 4, "generation-v": 5, "generation-vi": 6,
+}
 
 interface MachineMove { vg: string; move: string }
 
 export interface ItemData {
   nameEn: string
   nameEs: string
+  esFallback: boolean
   category: string
   price: number | null
   flavorEs: string | null
   flavorEn: string | null
   sprite: string | null
-  versions: string[]
-  /** For machine (TM/HM) items: which move each version group teaches. */
+  gens: number[]
   machines: MachineMove[]
 }
 
 async function getJSON<T>(url: string): Promise<T | null> {
   try {
     const res = await fetch(url)
-    if (!res.ok) return null
+    if (!res.ok) {
+      if (res.status !== 404 && res.status !== 200) console.warn(`  ! HTTP ${res.status} ${url}`)
+      return null
+    }
     return (await res.json()) as T
-  } catch {
+  } catch (e) {
+    console.warn(`  ! fetch error ${url}:`, (e as Error).message)
     return null
   }
 }
@@ -62,11 +57,11 @@ async function getJSON<T>(url: string): Promise<T | null> {
 interface RawItem {
   name: string
   prices: { price: number; version: { name: string } }[]
-  game_indices: { version: { name: string } }[]
+  game_indices: { generation: { name: string } }[]
   item_category: { name: string }
   names: { name: string; language: { name: string } }[]
   flavor_text_entries: { text: string; language: { name: string } }[]
-  machines?: { machine: { name: string; url: string }; version_group: { name: string } }[]
+  machines?: { machine: { url: string }; version_group: { name: string } }[]
 }
 
 function clean(s: string): string {
@@ -84,93 +79,101 @@ async function main() {
   const list = await getJSON<{ results: { name: string; url: string }[] }>("https://pokeapi.co/api/v2/item?limit=2400")
   if (!list) throw new Error("No se pudo obtener la lista de items")
 
-  let fetched = 0
-  let kept = 0
-  let dropped = 0
+  let kept = 0, dropped = 0
+  let done = 0
 
   for (let i = 0; i < list.results.length; i += 10) {
     const batch = list.results.slice(i, i + 10)
     const results = await Promise.all(batch.map(async (r) => {
       if (cache[r.name]) return { slug: r.name, data: cache[r.name] }
       const d = await getJSON<RawItem>(r.url)
-      if (!d) return { slug: r.name, data: null as ItemData | null }
-      const versions = [...new Set((d.game_indices ?? []).map((g) => g?.version?.name).filter((v): v is string => !!v && GEN16_VERSIONS.has(v)))]
-      if (versions.length === 0) return { slug: r.name, data: null as ItemData | null }
-      const nameEn = d.names?.find((n) => n.language.name === "en")?.name ?? d.name
-      const nameEs = d.names?.find((n) => n.language.name === "es")?.name ?? nameEn
-      const flavorEn = d.flavor_text_entries?.find((f) => f.language.name === "en")?.text
-      const flavorEs = d.flavor_text_entries?.find((f) => f.language.name === "es")?.text
-      const machines: MachineMove[] = []
-      const isMachine = (d.item_category?.name ?? "") === "machines"
+      if (!d) return { slug: r.name, data: null }
+      const gens = [...new Set(d.game_indices.map((g) => ROMAN_GENS[g.generation.name]).filter((n): n is number => !!n))]
+      if (gens.length === 0) return { slug: r.name, data: null }
+      const nameEn = d.names.find((n) => n.language.name === "en")?.name ?? d.name
+      const esEntry = d.names.find((n) => n.language.name === "es") ?? d.names.find((n) => n.language.name === "es-419")
+      const flavorEn = d.flavor_text_entries.find((f) => f.language.name === "en")?.text
+      const flavorEs = d.flavor_text_entries.find((f) => f.language.name === "es")?.text ?? d.flavor_text_entries.find((f) => f.language.name === "es-419")?.text
       const data: ItemData = {
-        nameEn, nameEs,
+        nameEn,
+        nameEs: esEntry?.name ?? nameEn,
+        esFallback: !esEntry,
         category: d.item_category?.name ?? "other",
+        // Precio: maximo dentro de las versiones Gen I-VI (orientativo; se
+        // etiqueta "hasta" en la UI para no inventar un precio exacto).
         price: d.prices?.length ? Math.max(...d.prices.map((p) => p.price)) : null,
         flavorEs: flavorEs ? clean(flavorEs) : null,
         flavorEn: flavorEn ? clean(flavorEn) : null,
         sprite: `/items/${d.name}.png`,
-        versions,
-        machines,
+        gens: gens.sort(),
+        machines: (d.machines ?? [])
+          .filter((mc) => GEN16_GROUPS.has(mc.version_group.name))
+          .map((mc) => ({ vg: mc.version_group.name, move: mc.machine.url })),
       }
-      return { slug: d.name, data, raw: d, isMachine }
+      return { slug: d.name, data }
     }))
 
-    for (const item of results) {
-      if (!item.data) { dropped++; continue }
+    for (const { slug, data } of results) {
+      if (!data) { dropped++; continue }
       kept++
-      cache[item.slug] = item.data
-      const anyMachines = item as { isMachine?: boolean; raw?: RawItem }
-      if (anyMachines.isMachine && anyMachines.raw?.machines) {
-        // resolve machine -> move lazily below (needs /machine/{id})
-        ;(cache[item.slug] as ItemData & { _pending?: { url: string; vg: string }[] })._pending =
-          anyMachines.raw.machines
-            .filter((mc) => GEN16_GROUPS.has(mc.version_group.name))
-            .map((mc) => ({ url: mc.machine.url, vg: mc.version_group.name }))
-      }
+      cache[slug] = data
     }
-    fetched += batch.length
-    if (fetched % 200 < 10) {
+    done += batch.length
+    if (done % 500 < 10) {
       fs.writeFileSync(CACHE_FILE, JSON.stringify(cache))
-      console.log(`  ${Math.min(fetched, list.results.length)}/${list.results.length}`)
+      console.log(`  ${Math.min(done, list.results.length)}/${list.results.length} (kept ${kept})`)
     }
   }
 
-  // Resolve machine items -> moves (only for the ones kept)
+  // Resolve machine urls -> move slugs (only Gen I-VI entries kept above)
   console.log("Resolviendo MT/MO -> movimiento...")
-  let machineResolved = 0
-  for (const data of Object.values(cache)) {
-    const pending = (data as ItemData & { _pending?: { url: string; vg: string }[] })._pending
-    if (!pending?.length) continue
-    const resolved = await Promise.all(pending.map(async (p) => {
-      const m = await getJSON<{ move: { name: string } }>(p.url)
-      return m ? { vg: p.vg, move: m.move.name } as MachineMove : null
+  const machineUrls = new Set<string>()
+  for (const d of Object.values(cache)) for (const mm of d.machines) if (mm.move.startsWith("http")) machineUrls.add(mm.move)
+  const moveByUrl: Record<string, string> = {}
+  const urls = [...machineUrls]
+  for (let i = 0; i < urls.length; i += 12) {
+    const rs = await Promise.all(urls.slice(i, i + 12).map(async (u) => {
+      const m = await getJSON<{ move: { name: string } }>(u)
+      return [u, m?.move.name ?? ""] as const
     }))
-    data.machines = resolved.filter((x): x is MachineMove => x !== null)
-      .sort((a, b) => a.vg.localeCompare(b.vg))
-    delete (data as ItemData & { _pending?: unknown })._pending
-    machineResolved++
+    for (const [u, name] of rs) moveByUrl[u] = name
   }
-  console.log(`  ${machineResolved} items-máquina resueltos`)
+  let resolved = 0
+  for (const [slug, d] of Object.entries(cache)) {
+    d.machines = d.machines
+      .map((mm) => ({ vg: mm.vg, move: moveByUrl[mm.move] ?? "" }))
+      .filter((mm) => mm.move)
+      .sort((a, b) => a.vg.localeCompare(b.vg) || a.move.localeCompare(b.move))
+    if (d.machines.length > 0) resolved++
+    // sprite only stays if the file actually exists/was downloaded (see below)
+    void slug
+  }
+  console.log(`  ${machineUrls.size} maquinas resueltas, ${resolved} items-maquina con movimientos`)
 
   fs.writeFileSync(CACHE_FILE, JSON.stringify(cache))
-  const out: Record<string, ItemData> = {}
-  for (const [slug, d] of Object.entries(cache)) out[slug] = { ...d, machines: d.machines ?? [] }
-  fs.writeFileSync(OUT, JSON.stringify(out))
-  console.log(`item-data.json: ${Object.keys(out).length} items (kept ${kept}, fuera de alcance ${dropped})`)
 
+  // Sprites: download once, skip existing
   console.log("Bajando sprites de items...")
   let sOk = 0, sMiss = 0
-  for (const slug of Object.keys(out)) {
+  for (const [slug, d] of Object.entries(cache)) {
     const dest = path.join(SPRITES_DIR, `${slug}.png`)
     if (fs.existsSync(dest)) { sOk++; continue }
-    const r = await fetch(`https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/${slug}.png`)
-    if (r.ok) {
-      const buf = Buffer.from(await r.arrayBuffer())
-      if (buf.length > 100) { fs.writeFileSync(dest, buf); sOk++; continue }
-    }
+    try {
+      const r = await fetch(`https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/${slug}.png`)
+      if (r.ok) {
+        const buf = Buffer.from(await r.arrayBuffer())
+        if (buf.length > 100) { fs.writeFileSync(dest, buf); sOk++; continue }
+      }
+    } catch { /* fallthrough */ }
+    d.sprite = null
     sMiss++
+    if ((sOk + sMiss) % 400 === 0) await new Promise((res) => setTimeout(res, 300))
   }
-  console.log(`sprites: ${sOk} ok, ${sMiss} sin sprite (la UI muestra fallback)`)
+  console.log(`sprites: ${sOk} ok, ${sMiss} sin sprite (placeholder en UI)`)
+
+  fs.writeFileSync(CACHE_FILE, JSON.stringify(cache))
+  fs.writeFileSync(OUT, JSON.stringify(cache))
+  console.log(`\nitem-data.json: ${Object.keys(cache).length} items (kept ${kept}, fuera de alcance ${dropped})`)
 }
 
 main().catch((e) => { console.error(e); process.exit(1) })

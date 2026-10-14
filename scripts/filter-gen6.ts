@@ -261,6 +261,22 @@ async function main() {
     console.log(`game-obtainable.json: ${Object.keys(data).length} -> ${Object.keys(out).length} games`)
   }
 
+  // ── item-data.json (si existe: TN.1) — scope de gens + sprites reales ──
+  if (fs.existsSync(path.join(DATA_DIR, "item-data.json"))) {
+    const data = read("item-data.json") as Record<string, { gens: number[]; sprite: string | null }>
+    const out: typeof data = {}
+    let spriteNull = 0
+    for (const [slug, it] of Object.entries(data)) {
+      const gens = (it.gens ?? []).filter((g) => g >= 1 && g <= 6)
+      if (gens.length === 0) continue
+      let sprite = it.sprite
+      if (sprite && !fs.existsSync(path.join(__dirname, "..", "public", sprite))) { sprite = null; spriteNull++ }
+      out[slug] = { ...it, gens, sprite }
+    }
+    write("item-data.json", out)
+    console.log(`item-data.json: ${Object.entries(data).length} -> ${Object.keys(out).length} items${spriteNull ? ` (${spriteNull} sprites rotos a null)` : ""}`)
+  }
+
   console.log("\nDone. All datasets trimmed to Gen I-VI.")
 }
 

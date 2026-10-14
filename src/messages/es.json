@@ -75,7 +75,10 @@
     "gen": "Gen",
     "pokedex": "Pokédex",
     "breeding": "Cría",
-    "locations": "Ubicaciones"
+    "locations": "Ubicaciones",
+    "items": "Objetos",
+    "moves": "Movimientos",
+    "spinoffs": "Spin-offs"
   },
   "pokedex": {
     "title": "Pokédex",
@@ -137,5 +140,54 @@
     "errorDesc": "Ha ocurrido un error inesperado al cargar esta página.",
     "retry": "Reintentar",
     "backHome": "Volver al inicio"
+  },
+  "items": {
+    "title": "Objetos",
+    "subtitle": "Inventario de la wiki, filtrado por generación.",
+    "search": "Buscar objeto...",
+    "all": "Todos",
+    "category": "Categoría",
+    "price": "Precio",
+    "priceUpTo": "hasta",
+    "effect": "Efecto",
+    "availableGens": "Disponible en gens",
+    "teaches": "MT / MO enseñan",
+    "count": "objetos",
+    "empty": "Sin resultados",
+    "noEsName": "nombre sin traducir",
+    "backToItems": "Volver a objetos"
+  },
+  "moves": {
+    "title": "Movimientos",
+    "subtitle": "Movimientos aprendibles por Pokémon de esta generación.",
+    "search": "Buscar movimiento...",
+    "all": "Todos",
+    "type": "Tipo",
+    "category": "Categoría",
+    "power": "Potencia",
+    "accuracy": "Precisión",
+    "pp": "PP",
+    "learners": "Aprenden",
+    "count": "movimientos",
+    "empty": "Sin resultados"
+  },
+  "spinoffs": {
+    "title": "Spin-offs",
+    "subtitle": "Juegos fuera de la saga principal: región de Orre (Colosseum, XD) y Wii (Battle Revolution).",
+    "platform": "Plataforma",
+    "year": "Año",
+    "mechanics": "Mecánicas",
+    "locations": "Localizaciones",
+    "kindSettlement": "Asentamientos",
+    "kindLandmark": "Lugares de interés",
+    "kindColosseum": "Coliseos",
+    "shadowPokemon": "Pokémon Sombra destacados",
+    "pokeSpots": "Poké Spots (única captura salvaje)",
+    "transfer": "Conexión con GBA",
+    "sources": "Fuentes",
+    "curationNote": "Contenido curado a mano: PokeAPI no tiene datos de estos juegos. Lo que no tiene fuente verificada se marca como «sin datos».",
+    "method": "Método",
+    "levelRange": "Niveles",
+    "rate": "Tasa"
   }
 }

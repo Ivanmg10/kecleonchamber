@@ -8,7 +8,7 @@
  */
 import fs from "fs"
 import path from "path"
-import { POST_VI_MOVE_PROBES } from "./lib/scope"
+import { POST_VI_MOVE_PROBES, GEN16_GROUPS } from "./lib/scope"
 
 const DATA = (f: string) => path.join(__dirname, "..", "src", "data", f)
 const read = <T>(f: string): T => JSON.parse(fs.readFileSync(DATA(f), "utf-8")) as T
@@ -193,13 +193,19 @@ function checkLocationSlug(prefix: string, slug: string) {
 
 // ── 6f. items (si ya fue generado el dataset: TN.1) ──
 if (fs.existsSync(DATA("item-data.json"))) {
-  const items = read<Record<string, { nameEs: string; versions: string[]; sprite: string | null; machines?: { vg: string; move: string }[] }>>("item-data.json")
+  const items = read<Record<string, { nameEs: string; gens: number[]; sprite: string | null; machines?: { vg: string; move: string }[] }>>("item-data.json")
   for (const [slug, it] of Object.entries(items)) {
     if (!it.nameEs) fail(`item-data["${slug}"] sin nameEs`)
-    for (const v of it.versions ?? []) if (!GAMES_16.has(v)) fail(`item-data["${slug}"] version fuera de alcance: "${v}"`)
+    for (const g of it.gens ?? []) if (!(g >= 1 && g <= 6)) fail(`item-data["${slug}"] gen fuera de alcance: "${g}"`)
     if (it.sprite && !it.sprite.startsWith("/items/")) fail(`item-data["${slug}"] sprite no local: ${it.sprite}`)
     if (it.sprite && !fs.existsSync(path.join(__dirname, "..", "public", it.sprite))) fail(`item-data["${slug}"] sprite no existe en public/items/`)
+    for (const mm of it.machines ?? []) {
+      if (!mm.move) fail(`item-data["${slug}"] machine sin move (vg ${mm.vg})`)
+      if (!GEN16_GROUPS.has(mm.vg)) fail(`item-data["${slug}"] machine vg fuera de alcance: "${mm.vg}"`)
+    }
   }
+} else {
+  warn("item-data.json no existe aun (TN.1 pendiente): el gate no cubre items")
 }
 
 // ── 7. game-obtainable: keys in scope, Gen VI present, values in scope ──

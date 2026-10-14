@@ -4,7 +4,7 @@ import { useState, useEffect, useCallback } from "react"
 import { useRouter, useParams, usePathname } from "next/navigation"
 import { useLocale, useTranslations } from "next-intl"
 import { motion } from "framer-motion"
-import { Search, ChevronDown, BookOpen, Egg, MapPin, Compass } from "lucide-react"
+import { Search, ChevronDown, BookOpen, Egg, MapPin, Compass, Package, Swords, Gamepad2 } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { ThemeToggle } from "@/components/theme/ThemeToggle"
 import { SpotlightSearch } from "@/components/search/SpotlightSearch"
@@ -13,8 +13,11 @@ import Link from "next/link"
 
 const NAV_ITEMS = [
   { href: "/pokedex", icon: BookOpen, label: "header.pokedex" },
+  { href: "/items", icon: Package, label: "header.items" },
+  { href: "/moves", icon: Swords, label: "header.moves" },
   { href: "/breeding", icon: Egg, label: "header.breeding" },
   { href: "/location", icon: MapPin, label: "header.locations" },
+  { href: "/spinoffs", icon: Gamepad2, label: "header.spinoffs" },
 ] as const
 
 export function Header() {
