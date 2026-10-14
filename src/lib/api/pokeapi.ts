@@ -2,6 +2,8 @@ import Pokedex from "pokedex-promise-v2"
 import { ttlCache } from "./ttl-cache"
 import locationDetailsJson from "@/data/location-details.json"
 import { VERSION_GROUP_GEN } from "@/lib/generations"
+import { UpstreamError, isNotFound, statusOf } from "./upstream-error"
+import moveDataJson from "@/data/move-data.json"
 import {
   getLocationNames,
   getLocationSpanishName,
@@ -21,8 +23,9 @@ export async function getPokemonByName(name: string) {
   try {
     return await cachedPokemonByName(name)
   } catch (err) {
+    if (isNotFound(err)) return null
     console.error(`[pokeapi] getPokemonByName("${name}") failed`, err)
-    return null
+    throw new UpstreamError((err as Error)?.message ?? "PokeAPI upstream failure", statusOf(err))
   }
 }
 
@@ -36,8 +39,9 @@ export async function getPokemonSpeciesByName(name: string) {
   try {
     return await cachedPokemonSpeciesByName(name)
   } catch (err) {
+    if (isNotFound(err)) return null
     console.error(`[pokeapi] getPokemonSpeciesByName("${name}") failed`, err)
-    return null
+    throw new UpstreamError((err as Error)?.message ?? "PokeAPI upstream failure", statusOf(err))
   }
 }
 
@@ -76,8 +80,9 @@ export async function getEvolutionChainById(id: number) {
   try {
     return await cachedEvolutionChainById(id)
   } catch (err) {
+    if (isNotFound(err)) return null
     console.error(`[pokeapi] getEvolutionChainById(${id}) failed`, err)
-    return null
+    throw new UpstreamError((err as Error)?.message ?? "PokeAPI upstream failure", statusOf(err))
   }
 }
 
@@ -202,11 +207,18 @@ export function parseEvolutionChain(chain: EvolutionChainResponse): EvolutionSta
   return stages
 }
 
-export interface RawMove {
-  name: string
-  level: number | null
-  method: string
-  versionGroups: string[]
+// C2: move metadata served as props instead of bundling move-data.json client-side
+const MOVE_DB = moveDataJson as unknown as Record<
+  string,
+  { type: string; category: string; power: number | null; accuracy: number | null; nameEs: string }
+>
+
+interface MoveDbEntry {
+  type: string
+  category: string
+  power: number | null
+  accuracy: number | null
+  nameEs: string
 }
 
 interface PokemonMoves {
@@ -225,6 +237,9 @@ export interface RawMove {
   level: number | null
   method: string
   versionGroups: string[]
+  /** C2: move metadata embedded server-side so the card does not bundle
+   * move-data.json (104KB) in the client. */
+  info?: { type: string; category: string; power: number | null; accuracy: number | null; nameEs: string }
 }
 
 /**
@@ -257,6 +272,7 @@ export function extractMoves(pokemon: PokemonMoves, gen?: number | null): RawMov
       level: levelUp?.level_learned_at ?? null,
       method: latest?.move_learn_method.name ?? "level-up",
       versionGroups: [...new Set(versionGroups)],
+      info: MOVE_DB[m.move.name],
     })
   }
 
@@ -326,7 +342,8 @@ async function fetchEncounters(url: string): Promise<EncounterEntry[]> {
   const res = await fetch(url)
   if (!res.ok) {
     console.error(`[pokeapi] fetchEncounters got HTTP ${res.status} for ${url}`)
-    return []
+    if (res.status === 404) return []
+    throw new UpstreamError(`PokeAPI HTTP ${res.status}`, res.status)
   }
   const data = await res.json() as {
     location_area: { name: string }
@@ -365,8 +382,9 @@ export async function getEncounters(url: string): Promise<EncounterEntry[]> {
   try {
     return await cachedEncounters(url)
   } catch (err) {
+    if (isNotFound(err)) return []
     console.error(`[pokeapi] getEncounters("${url}") failed`, err)
-    return []
+    throw new UpstreamError((err as Error)?.message ?? "PokeAPI upstream failure", statusOf(err))
   }
 }
 
@@ -379,7 +397,8 @@ async function fetchPokedexByName(name: string): Promise<PokedexEntry[]> {
   const res = await fetch(`https://pokeapi.co/api/v2/pokedex/${name}`)
   if (!res.ok) {
     console.error(`[pokeapi] fetchPokedexByName("${name}") got HTTP ${res.status}`)
-    return []
+    if (res.status === 404) return []
+    throw new UpstreamError(`PokeAPI HTTP ${res.status}`, res.status)
   }
   const data = await res.json() as {
     pokemon_entries: {
@@ -399,8 +418,9 @@ export async function getPokedexByName(name: string): Promise<PokedexEntry[]> {
   try {
     return await cachedPokedexByName(name)
   } catch (err) {
+    if (isNotFound(err)) return []
     console.error(`[pokeapi] getPokedexByName("${name}") failed`, err)
-    return []
+    throw new UpstreamError((err as Error)?.message ?? "PokeAPI upstream failure", statusOf(err))
   }
 }
 
@@ -473,8 +493,9 @@ export async function getRegionByName(name: string): Promise<RegionData | null> 
   try {
     return await cachedRegionByName(name)
   } catch (err) {
+    if (isNotFound(err)) return null
     console.error(`[pokeapi] getRegionByName("${name}") failed`, err)
-    return null
+    throw new UpstreamError((err as Error)?.message ?? "PokeAPI upstream failure", statusOf(err))
   }
 }
 
@@ -492,8 +513,9 @@ export async function getAllRegions(): Promise<RegionData[]> {
   try {
     return await cachedAllRegions()
   } catch (err) {
+    if (isNotFound(err)) return []
     console.error("[pokeapi] getAllRegions failed", err)
-    return []
+    throw new UpstreamError((err as Error)?.message ?? "PokeAPI upstream failure", statusOf(err))
   }
 }
 
@@ -524,8 +546,9 @@ export async function getLocationByName(name: string): Promise<LocationData | nu
   try {
     return await cachedLocationByName(name)
   } catch (err) {
+    if (isNotFound(err)) return null
     console.error(`[pokeapi] getLocationByName("${name}") failed`, err)
-    return null
+    throw new UpstreamError((err as Error)?.message ?? "PokeAPI upstream failure", statusOf(err))
   }
 }
 
@@ -540,8 +563,9 @@ export async function getAllLocations(): Promise<{ name: string; slug: string }[
   try {
     return await cachedAllLocations()
   } catch (err) {
+    if (isNotFound(err)) return []
     console.error("[pokeapi] getAllLocations failed", err)
-    return []
+    throw new UpstreamError((err as Error)?.message ?? "PokeAPI upstream failure", statusOf(err))
   }
 }
 
@@ -585,8 +609,9 @@ export async function getLocationAreaByName(name: string): Promise<LocationAreaD
   try {
     return await cachedLocationAreaByName(name)
   } catch (err) {
+    if (isNotFound(err)) return null
     console.error(`[pokeapi] getLocationAreaByName("${name}") failed`, err)
-    return null
+    throw new UpstreamError((err as Error)?.message ?? "PokeAPI upstream failure", statusOf(err))
   }
 }
 

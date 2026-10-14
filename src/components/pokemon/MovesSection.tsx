@@ -6,17 +6,6 @@ import { cn } from "@/lib/utils"
 import { getGenFromVersionGroup } from "@/lib/generations"
 import { TYPE_COLORS, TYPE_NAMES_ES } from "@/lib/pokemon-types"
 import type { RawMove } from "@/lib/api/pokeapi"
-import moveData from "@/data/move-data.json"
-
-interface MoveInfo {
-  type: string
-  category: string
-  power: number | null
-  accuracy: number | null
-  nameEs: string
-}
-
-const MOVES: Record<string, MoveInfo> = moveData
 
 interface Props {
   moves: RawMove[]
@@ -132,7 +121,7 @@ export function MovesSection({ moves, methodLabels, locale, selectedGen }: Props
 
           <div className="space-y-1.5 overflow-visible">
             {grouped[method].map((move) => {
-              const info = MOVES[move.name]
+              const info = move.info
               const type = info?.type ?? "normal"
               const category = info?.category ?? "status"
               const typeColor = TYPE_COLORS[type] ?? ""

@@ -7,6 +7,9 @@
 // previous semantics (2h revalidation) without deprecated APIs.
 
 const DEFAULT_TTL_MS = 2 * 60 * 60 * 1000 // 2 hours, as the old revalidate: 7200
+// M1: bound the per-process cache (a long-lived `next start` used to
+// grow without limit). Oldest entries are evicted past the cap.
+const MAX_ENTRIES = 5000
 
 type Entry<T> = { value: T; expires: number }
 
@@ -23,7 +26,10 @@ export function ttlCache<TArgs extends unknown[], TReturn>(
     const now = Date.now()
 
     const hit = store.get(key)
-    if (hit && hit.expires > now) return hit.value
+    if (hit) {
+      if (hit.expires > now) return hit.value
+      store.delete(key) // expired: purge
+    }
 
     // De-duplicate concurrent identical fetches (the old cache did this too).
     const pending = inflight.get(key)
@@ -32,6 +38,14 @@ export function ttlCache<TArgs extends unknown[], TReturn>(
     const promise = fn(...args)
       .then((value) => {
         store.set(key, { value, expires: Date.now() + ttlMs })
+        if (store.size > MAX_ENTRIES) {
+          // Map preserves insertion order: drop the oldest entries.
+          const excess = store.size - MAX_ENTRIES
+          for (const oldestKey of store.keys()) {
+            if (excess <= 0) break
+            store.delete(oldestKey)
+          }
+        }
         return value
       })
       .finally(() => {
