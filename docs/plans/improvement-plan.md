@@ -431,6 +431,15 @@ El núcleo de lo que "chirría": nivel/método falsos en 721×6 fichas (C3), obt
 - [ ] Lighthouse `/es/6` antes/después documentado · i18n completo (grep = 0) · a11y (botones, lang, reduced-motion, atajos) · capturas por juego · 8 commits.
 - [ ] **Revisión final con el propietario.**
 
+**Estado de ejecución F6 (2026-10-14, commit `7a190bd`):**
+- ✅ **T6.A** capturas: buckets `pokewiki-caught:v2:<gen>` (por **generación**, no por juego — desviación documentada; un playthrough ≈ una era y la UI ya filtra por gen), migración legacy no destructiva, persistencia fuera del updater, sync entre pestañas, `exportAllCaught/importAllCaught` (base F7). A5: contador = capturas **visibles** (verificado 2/151 Kanto con ids fuera de gen excluidos). A4: tarjetas sin `button` anidado, toggle con `aria-pressed`.
+- ✅ **T6.B** landing SSR de playthrough: región por gen, tagline, isla de progreso de captura (verificado 3/721), 6 accesos directos.
+- ✅ **T6.D** (parcial): spotlight solo `/` y Ctrl/Cmd+K (verificado: "a" ya no secuestra), Escape cierra dropdowns, `aria-expanded/haspopup`, `<html lang={locale}>` nativo (HtmlLangSetter borrado), SpotlightSearch dynamic-import (saca el índice de búsqueda del chunk base). ⏳ pendiente: ThemeToggle setState-in-effect.
+- ✅ **T6.E** reduced-motion: `MotionConfig reducedMotion="user"` + `@media (prefers-reduced-motion)` global.
+- ✅ **M7** grupos huevo filtrados por gen (monster: 19 en gen I vs 160 en gen VI) + sprites gen6 en spotlight.
+- ⏳ **Diferidos (deuda consciente, no bloquean):** T6.C i18n completo (58 ternarios `locale === "es"` → mensajes), T6.F dedupe de mapas de etiquetas, T6.G pase visual, TN.5 multi-índice objetos/movimientos en spotlight (requiere índice slim precomputado), P.2b extraer move-learners del chunk de `/breeding/moves`, Lighthouse.
+- Gate `validate:data` verde; build verde; runtime 0 errores de consola.
+
 ---
 
 ## 10. FASE F7 — Logros retro / retro-achievements (FUTURO, no planificado en detalle)
