@@ -14,9 +14,7 @@ import {
   type LocationDetails,
 } from "@/lib/location-helpers"
 import type { LocationData, LocationAreaData } from "@/lib/api/pokeapi"
-import { VERSION_GEN, VERSION_GRADIENT } from "@/lib/generations"
-
-const SPRITE_BASE = "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon"
+import { VERSION_GEN, VERSION_GRADIENT, getGenSpriteUrl, getHomeSpriteUrl } from "@/lib/generations"
 
 interface LocationContentProps {
   location: LocationData
@@ -117,9 +115,27 @@ export function LocationContent({
 
   const currentArea = locationAreas.find((a) => a.name === selectedArea)
 
+  // M8: versiones realmente presentes en el AREA actual. selectedVersion solo
+  // vale si el area la contiene; al cambiar de area se cae a la primera de la
+  // propia area en vez de mostrar "no hay encuentros" falso.
+  const areaVersions = useMemo(() => {
+    if (!currentArea) return [] as string[]
+    const versions = new Set<string>()
+    for (const pe of currentArea.pokemonEncounters) {
+      for (const v of pe.versions) {
+        if (VERSION_GEN[v.version] !== selectedGen) continue
+        versions.add(v.version)
+      }
+    }
+    return Array.from(versions).sort((a, b) => a.localeCompare(b))
+  }, [currentArea, selectedGen])
+
+  const effectiveVersion = areaVersions.includes(selectedVersion)
+    ? selectedVersion
+    : areaVersions[0] ?? ""
+
   // Encounters filtered by selected version
   const filteredEncounters = useMemo(() => {
-    const effectiveVersion = selectedVersion || activeVersion
     if (!currentArea || !effectiveVersion) return []
     return currentArea.pokemonEncounters
       .map((pe) => {
@@ -128,7 +144,7 @@ export function LocationContent({
         return { ...pe, versions: filteredVersions }
       })
       .filter((e): e is NonNullable<typeof e> => e !== null)
-  }, [currentArea, selectedVersion, activeVersion])
+  }, [currentArea, effectiveVersion])
 
   // Group by method
   const encountersByMethod = useMemo(() => {
@@ -333,12 +349,12 @@ export function LocationContent({
         )}
 
         {/* Version filter */}
-        {allVersions.length > 1 && (
+        {areaVersions.length > 1 && (
           <div className="mb-4">
             <div className="flex flex-wrap gap-1.5">
-              {allVersions.map((v) => {
+              {areaVersions.map((v) => {
                 const grad = VERSION_GRADIENT[v] ?? "from-muted to-muted"
-                const isActive = (selectedVersion || activeVersion) === v
+                const isActive = effectiveVersion === v
                 return (
                   <span
                     key={v}
@@ -431,8 +447,9 @@ export function LocationContent({
                           <tbody>
                             {group.encounters.map((enc, i) => {
                               const pokemonId = pokemonIds[enc.slug] ?? null
+                              // TD.8: sprite de la generacion activa (antes fijo black-white)
                               const spriteUrl = pokemonId
-                                ? `${SPRITE_BASE}/versions/generation-v/black-white/${pokemonId}.png`
+                                ? getGenSpriteUrl(pokemonId, selectedGen) ?? getHomeSpriteUrl(pokemonId)
                                 : ""
 
                               return (

@@ -10,6 +10,7 @@ import {
   extractEvolutionChainId,
   parseEvolutionChain,
   extractMoves,
+  getAbilityEsName,
   getEncounters,
   STAT_LABELS,
   STAT_COLORS,
@@ -109,10 +110,11 @@ export default async function PokemonPage({
   const weightKg = (pokemon.weight / 10).toFixed(1)
   const baseExp = pokemon.base_experience
 
-  const abilities = pokemon.abilities.map((a) => ({
+  const abilities = await Promise.all(pokemon.abilities.map(async (a) => ({
     name: a.ability.name,
+    nameEs: await getAbilityEsName(a.ability.name),
     isHidden: a.is_hidden,
-  }))
+  })))
 
   const evolutionStages = evolutionChain
     ? parseEvolutionChain(evolutionChain)

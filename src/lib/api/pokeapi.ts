@@ -81,6 +81,26 @@ export async function getEvolutionChainById(id: number) {
   }
 }
 
+async function fetchAbilityByName(name: string) {
+  return await P.getAbilityByName(name)
+}
+const cachedAbilityByName = ttlCache("ability-by-name", fetchAbilityByName)
+
+/** Nombre ES de una habilidad (translations comunitarias de PokeAPI).
+ *  Fallback honesto: slug original si PokeAPI no trae ES. */
+export async function getAbilityEsName(name: string): Promise<string> {
+  try {
+    const a = await cachedAbilityByName(name)
+    const es = (a as unknown as {
+      names?: { name: string; language: { name: string } }[]
+    }).names?.find((n) => n.language.name === "es")?.name
+    return es ?? a.name
+  } catch (err) {
+    console.error(`[pokeapi] getAbilityEsName("${name}") failed`, err)
+    return name
+  }
+}
+
 export function extractEvolutionChainId(url: string): number {
   const parts = url.split("/").filter(Boolean)
   return Number(parts.pop())

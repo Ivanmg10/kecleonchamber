@@ -89,7 +89,7 @@ interface Props {
   weightKg: string
   baseExp: number | null
   captureRate: number | null
-  abilities: { name: string; isHidden: boolean }[]
+  abilities: { name: string; isHidden: boolean; nameEs?: string }[]
   evolutionStages: EvolutionStage[][]
   rawMoves: RawMove[]
   encounters: { game: string; location: string; method: string; minLevel: number; maxLevel: number; chance: number }[]
@@ -438,7 +438,7 @@ export function PokemonContent({
                     key={a.name}
                     className="inline-flex items-center rounded-lg border bg-card px-3 py-1.5 text-sm"
                   >
-                    <span className="capitalize">{a.name.replace("-", " ")}</span>
+                    <span className="capitalize">{locale === "es" && a.nameEs ? a.nameEs : a.name.replace(/-/g, " ")}</span>
                     {a.isHidden && (
                       <span className="ml-1.5 text-xs text-muted-foreground">
                         ({translations.hidden})

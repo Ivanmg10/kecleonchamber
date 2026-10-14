@@ -14,7 +14,6 @@
 import fs from "fs"
 import path from "path"
 import { normalizeConnectionSlug, LOCATION_NOISE } from "./lib/scope"
-import { normalizeConnectionSlug, LOCATION_NOISE } from "./lib/scope"
 
 const DATA_DIR = path.join(__dirname, "..", "src", "data")
 const read = (f: string) => JSON.parse(fs.readFileSync(path.join(DATA_DIR, f), "utf-8"))

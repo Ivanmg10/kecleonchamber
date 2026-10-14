@@ -144,8 +144,11 @@ export function computeObtainMethods(
   const ownStage = findOwnStage(evolutionStages, name)
   if (ownStage && ownStage.depth > 0) {
     const prevStage = evolutionStages[ownStage.depth - 1]
-    if (prevStage && prevStage.length > 0) {
-      const fromName = prevStage[0].name.replace(/-/g, " ")
+    // M5: en cadenas ramificadas (Wurmple/Burmy) el padre real es el que
+    // registro al parsear el arbol; stages[depth-1][0] podia ser el hermano.
+    const parentName = ownStage.pokemon.parent ?? prevStage?.[0]?.name
+    if (parentName) {
+      const fromName = parentName.replace(/-/g, " ")
       const detail = ownStage.pokemon.details[0]
       if (detail) evolution = formatEvoMethod(fromName, detail, t)
     }
