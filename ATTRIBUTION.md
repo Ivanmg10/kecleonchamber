@@ -4,6 +4,15 @@ Proyecto de uso personal. El contenido derivado de terceros se lista aquí para
 respetar sus condiciones. No es un proyecto oficial ni está afiliado a Nintendo,
 Game Freak, Creatures Inc. ni The Pokémon Company.
 
+## Fuente principal: WikiDex
+
+- **WikiDex** (www.wikidex.net) — fuente del dataset de `data/` (Pokémon, movimientos,
+  localizaciones, objetos, eventos y Orre, por juego), extraído con `scripts/wikidex/`
+  desde la API de MediaWiki. Licencia **CC BY-SA 3.0** (Reconocimiento-CompartirIgual):
+  el contenido derivado se comparte con la misma licencia. Cada entidad guarda el título
+  de su página de origen y el id de revisión. Los archivos de `scripts/wikidex/fixtures/`
+  son copias literales de páginas de WikiDex, con la misma licencia.
+
 ## Datos estructurados
 
 - **PokeAPI** (pokeapi.co) — fuente principal de datos Pokémon, movimientos,

@@ -1,0 +1,3505 @@
+{{Ciudad o Pueblo Incompleto}}
+{{otros usos|modo = Confusión|Ciudad Pirita}}
+{{Ciudad
+| Ciudad o Pueblo = Pueblo Pirita
+| nombreinglés = Pyrite Town 
+| japonés = パイラタウン
+| nombrejapo = Pueblo Pyra
+| imagen = Pueblo Pirita.jpg
+| región = Aura
+| población
+| lugares = 
+| clima = {{Clima despejado}}
+| rutas = 
+| mapa = 
+}}
+
+'''Pueblo Pirita''' ('''''Pyrite Town''''' en inglés; '''{{ja|パイラタウン|Paira Taun}} ''Pueblo Pyra''''' en japonés) es un pueblo situado en el suroeste de la región del [[Aura (región)|Aura]].
+
+==Descripción==
+
+Este pueblo se sitúa en una zona de cañones geológicos, por tanto no tiene mucha vegetación. Es bastante conocido por su mala reputación, puesto que a pesar de que el residente [[Germán]] o el cuerpo de policía hacen lo que pueden, muchos de los habitantes de Pueblo Pirita son gente conflictiva o incluso delincuentes a favor de usar [[Pokémon oscuros]]. Sus edificios hacen juego con la marginalidad de la ciudad, puesto que muchos parecen estar hechos de la chatarra que hay tirada por el pueblo.
+
+En el centro de la ciudad se ubica la plaza Liza, un lugar donde los entrenadores conflictivos libran combates Pokémon. El nombre de la plaza proviene del hecho de que "todo el que se acerque se lleva una paliza". Más al norte se halla un desfiladero en cuyas profundidades de ubica la aún mas marginal ciudad de [[Básix]], mientras que en la montaña del este hay una red de túneles conocida como [[cueva de Pirita]].
+
+==Lugares de interés==
+===Coliseo Pirita===
+{{AP|Coliseo Pirita}}
+Se halla al norte de la ciudad, en la gran cúpula destartalada que hay cruzando el puente. Aquí se pueden participar en diferentes torneos para obtener recompensas, además cuenta con un terminal de [[centro Pokémon]] y con un [[PC]]. El promedio de nivel de los Pokémon de los entrenadores es 50 y la recompensa por ganar es de 6000 {{PM}} o más y una MT. Sin embargo, la primera vez el nivel de dificultad es menor.
+
+=== Gran Hotel de Pirita ===
+Un hotel cercano a la plaza Liza donde se puede descansar para curar a los Pokémon, puesto que el pueblo carece de un [[centro Pokémon]]. La estancia son 100 {{PM}}.
+
+=== Casa de Germán ===
+Lugar donde reside [[Germán]], un ciudadano que procura mantener el orden en la ciudad. En Pokémon Colosseum, con él viven también unos niños en una habitación oculta detrás de una estantería, donde manejan junto con los niños de [[Básix]] la Ciber-red infantil, una red social enfocada en la lucha contra [[Cífer]]. El edificio se distingue por la G blanca de la fachada.
+
+=== Casa de Fortunata ===
+Ubicado justo a la entrada del pueblo, es el lugar donde reside la adivina Fortunata. Al hablar con ella, dice pistas sobre lo siguiente que debe hacerse para progresar en el juego.
+
+=== Comisaría ===
+Lugar de trabajo del comisario Plácido y su ayudante Roque. Aquí es donde retienen entre rejas a los criminales del pueblo por sus delitos.
+
+=== Plaza Liza ===
+[[Archivo:Plaza Liza en Colosseum y XD.jpg|thumb|Plaza Liza en Pokémon Colosseum.]]
+Una zona de paso bastante adornada que frecuentan gran cantidad de entrenadores de mala reputación. Se podría considerar el centro del pueblo.
+
+=== Edificio Pirita ===
+{{AP|Edificio de Televisión ONBS}}
+Un enorme edificio ubicado al noreste del pueblo, justo antes del precipicio. Dependiendo del juego, el edificio ha tenido diversas funciones.
+
+En [[Pokémon Colosseum]], el Edificio Pirita tiene pinta de ser un lugar abandonado, siendo en realidad una base de [[Cífer]] dirigida por [[Discal]] llena de maleantes con [[Pokémon oscuro]]s. En su interior se halla un ascensor que conecta con la ciudad subterránea de [[Básix]], mientras que en el ático se halla la entrada a la [[cueva de Pirita]].
+
+En [[Pokémon XD: Tempestad oscura]], el edificio se encuentra totalmente reformado con un diseño que contrasta con el resto del pueblo, pasando a ser el edificio de televisión ONBS, fundado por los niños que manejaban la Ciber-red infantil. Con esta reforma, los accesos a Básix y a la cueva de Pirita quedaron innacesibles.
+
+=== Cueva Pirita ===
+{{AP|Cueva de Pirita}}
+Una red de túneles ubicados en el interior de la montaña al noreste del pueblo, sirviendo como guarida de [[Discal]]. La entrada se halla en la azotea del Edificio Pirita, quedando bloqueada tras su reforma en [[Pokémon XD: Tempestad oscura]].
+
+===Molino===
+Un molino de viento en el lado contrario al Edificio Pirita. En [[Pokémon Colosseum]], debe repararse con un engranaje que está en el sitio de construcción. Además, a través del Ovni de [[Básix]], puede accederse al lugar donde se halla una [[Flauta del tiempo]].
+
+== Pokémon ==
+En [[Pokémon XD: Tempestad oscura]], podemos intercambiar un [[Trapinch]], [[Surskit]] o [[Wooper]] que capturemos en los [[Poké espacio]]s por [[Meditite]], [[Shuckle]] o [[Larvitar]] respectivamente si hablamos con [[Germán]].
+
+{{Equipo
+| generación = 3
+| EdPok = Colosseum
+|-
+| P1 = Meditite
+| T1P1 = Lucha
+| T2P1 = Psíquico
+| NvP1 = 20
+| SP1 = aleatorio
+| HabP1 = [[Energía pura]]
+| ObjP1 = 
+| M1P1 = [[Puñodinámico]]
+| M2P1 = [[Confusión]]
+| M3P1 = [[Bola sombra]]
+| M4P1 = [[Detección]]
+|-
+| P2 = Shuckle
+| T1P2 = Bicho
+| T2P2 = Roca
+| NvP2 = 20
+| SP2 = aleatorio
+| HabP2 = [[Robustez]]
+| ObjP2 = 
+| M1P2 = [[Tóxico]]
+| M2P2 = [[Sustituto]]
+| M3P2 = [[Bomba lodo]]
+| M4P2 = [[Otra vez]]
+|-
+| P3 = Larvitar
+| T1P3 = Roca
+| T2P3 = Tierra
+| NvP3 = 20
+| SP3 = aleatorio
+| HabP3 = [[Agallas]]
+| ObjP3 = 
+| M1P3 = [[Torm. arena]]
+| M2P3 = [[Danza dragón]]
+| M3P3 = [[Mordisco]]
+| M4P3 = [[Enfado]]
+}}
+
+=== Oscuros ===
+==== En Pokémon Colosseum ====
+{| class="lista" style="width:100%;"
+|- class="encabezado"
+! &nbsp;
+! Pokémon
+! Movimientos
+! Entrenador
+! Localización
+|-
+| {{S|Furret|Ed = Icono}} || [[Furret]] || [[Ataque oscuro]], [[Refuerzo]], [[Ataque rápido]], [[Fuerza]] || Cail || Pueblo Pirita
+|-
+| {{S|Skiploom|Ed = Icono}} || [[Skiploom]] || [[Ataque oscuro]], [[Esporagodón]], [[Síntesis]] || Motorista Arrate || Plaza Liza
+|-
+| {{S|Noctowl|Ed = Icono}} || [[Noctowl]] || [[Ataque oscuro]], [[Vuelo]], [[Hipnosis]] || Motorista Santiago || Plaza Liza
+|-
+| {{S|Flaaffy|Ed = Icono}} || [[Flaaffy]] || [[Ataque oscuro]], [[Rayo]], [[Esporagodón]] || Artista Carmen || Plaza Liza
+|-
+| {{S|Quagsire|Ed = Icono}} || [[Quagsire]] || [[Ataque oscuro]], [[Amnesia]], [[Portazo]], [[Surf]] || Chico banda Ariel || Plaza Liza
+|-
+| {{S|Misdreavus|Ed = Icono}} || [[Misdreavus]] || [[Ataque oscuro]], [[Rayo confuso]], [[Bola sombra]] || Motorista Nino || Plaza Liza
+|-
+| {{S|Slugma|Ed = Icono}} || [[Slugma]] || [[Ataque oscuro]], [[Lanzallamas]] || Patinador Basilio || Plaza Liza
+|}
+
+==== En Pokémon XD ====
+*Vulpix (en la segunda planta Nivel 18 arrebatado a Mesina)
+*Makuhita (en la segunda planta Nivel 18 arrebatado a Torkin)
+*Duskull (en la tercera planta de ONBS)
+*Ralts (en el tejado de ONBS)
+*Mawile (en el enfrentamiento final en el edificio de ONBS)
+Enfrentándote a [[Discal]] dentro del [[Coliseo Pirita]] puedes conseguir cualquier [[Pokémon Oscuro]] que no hayas podido capturar anteriormente.
+
+== Objetos ==
+=== En Pokémon Colosseum ===
+{{TP/Encabezado/Objeto}}
+{{TP/Objeto|Llave Celdas|En la mesa de la comisaría|Objeto clave = Sí}}
+{{TP/Objeto|MT46|Bajo la cama del prisionero de la celda|[[Ladrón]]|MT = siniestro}}
+{{TP/Objeto|Llave Ascensor (Colosseum)|En la comisaría, al inspeccionar a Rena en su cama de la celda diciendo que sí, después de recibir un mensaje de Germán y visitar el laboratorio de Pokémon oscuros|Objeto clave = Sí}}
+{{TP/Objeto|Flauta tiempo|Accediendo desde el ovni de Básix usando el Disco S|Último = Sí}}
+{{TP/Fin}}
+
+=== En Pokémon XD: Tempestad Oscura ===
+*[[Disco de combate]] 40 (en la segunda casa a la derecha según entras al pueblo).
+*[[Disco de combate]] 24 (en la primera planta).
+*[[Disco de combate]] 21 (en la segunda planta).
+*[[Disco de combate]] 38 (en la tercera planta).
+*[[Disco de combate]] 36 (en la parte superior del edificio, cuando te roban el [[Cepo Ball]]).
+*[[Disco de combate]] 22 (en la segunda casa a la izquierda según entras al pueblo).
+*[[MT31]]
+*[[MT12]]
+*[[MT41]]
+*[[MT05]]
+
+== Entrenadores ==
+=== En Pokémon Colosseum ===
+{{TE/Encabezado}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Asaltante (hombre)
+| GenEntr = Colosseum
+| Nombre = Ricky
+| Desafío = {{Cita 2|Eh, ¿de qué se supone que vais disfrazados? Tenéis una pinta muy rara, pero tú eres entrenador también, ¿no? (…) Ah, vale, entonces no pasa nada. Te voy a enseñar una de las pocas normas que tenemos. Aquí, en lugar de saludarnos, nos ponemos a luchar.}}
+| Perder = {{Cita 2|¡Ufff! ¡Eres mucho mejor que yo!}}
+| Después = {{Cita 2|Yo no he estado muy allá, pero la verdad es que eres bueno. Y tus POKéMON son geniales también. No hay más que verte para saber que eres uno de los nuestros. No hay duda.}}
+| Ganancias = 520
+|-
+| P1 = Sentret
+| T1P1 = Normal
+| NvP1 = 25
+| HabP1 = Vista lince
+| GP1 = ♂
+| ObjP1 = 
+| M1P1 = Arañazo
+| M2P1 = Rizo defensa
+| M3P1 = Ladrón
+| M4P1 = 
+|-
+| P2 = Taillow
+| T1P2 = Normal
+| T2P2 = Volador
+| NvP2 = 25
+| GP2 = ♀
+| HabP2 = Agallas
+| ObjP2 = 
+| M1P2 = Picotazo
+| M2P2 = Gruñido
+| M3P2 = Ataque rápido
+| M4P2 = 
+|-
+| P3 = Slakoth
+| T1P3 = Normal
+| NvP3 = 26
+| GP3 = ♂
+| HabP3 = Ausente
+| ObjP3 = 
+| M1P3 = Arañazo
+| M2P3 = Amnesia
+| M3P3 = Persecución
+| M4P3 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Asaltante (mujer 1)
+| GenEntr = Colosseum
+| Nombre = Blanca
+| Desafío = {{Cita 2|Anda, mira lo que tenemos aquí… No estás nada mal… ¿Por qué no dejas a la de las coletas y te quedas aquí conmigo? (…) ¡Ja, ja, ja! ¡Mírala, lo en serio que se lo ha tomado! Pobrecita… Estoy de broma, niña, el chico no es mi tipo. (…) "¡Haz algo, haz algo!"… ¡Ja, ja, ja! Haces que me carcajee. Bueno, ya estoy harta de tonterías. ¡A lo que vamos!}}
+| Perder = {{Cita 2|¡Sí que te lo has tomado en serio!}}
+| Después = {{Cita 2|¿Qué clase de hombre trata así a una delicada chica como yo?… Lo llevas claro, majo.}}
+| Ganancias = 540
+|-
+| P1 = Gulpin
+| T1P1 = Veneno
+| NvP1 = 27
+| HabP1 = Lodo líquido
+| GP1 = ♂
+| ObjP1 = 
+| M1P1 = Residuos
+| M2P1 = Bostezo
+| M3P1 = Armadura ácida
+| M4P1 = Ladrón
+|-
+| P2 = Zubat
+| T1P2 = Veneno
+| T2P2 = Volador
+| NvP2 = 27
+| GP2 = ♀
+| HabP2 = Foco interno
+| ObjP2 = 
+| M1P2 = Tornado (tipo volador){{!}}{{NombreHaEs|Ráfaga de aire|Tornado}}
+| M2P2 = Impresionar
+| M3P2 = Chupavidas
+| M4P2 = Ladrón
+}}
+<tabber>Con oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista (hombre)
+| GenEntr = Colosseum
+| Nombre = Nino
+| Desafío = {{Cita 2|¡Eh, tú! ¿Quieres pelea? (…) ¡Vamos allá! ¡Lucha como nunca lo has hecho!}}
+| Perder = {{Cita 2|¡Agggg!}}
+| Después = {{Cita 2|¡Para ti ha sido pan comido! ¡Me has dejado alucinado! Oye, ¿sabías que cuando un POKéMON entra en HIPERESTADO, hay que llamarlo por su nombre para que vuelva en sí?}}
+| Ganancias = 300
+|-
+| P1 = Zigzagoon
+| T1P1 = Normal
+| NvP1 = 28
+| HabP1 = Recogida
+| GP1 = ♂
+| ObjP1 = 
+| M1P1 = Cosquillas
+| M2P1 = Látigo
+| M3P1 = Golpe cabeza
+| M4P1 = 
+|-
+| P2 = Skitty
+| T1P2 = Normal
+| NvP2 = 28
+| GP2 = ♀
+| HabP2 = Gran encanto
+| ObjP2 = 
+| M1P2 = Cosquillas
+| M2P2 = Gruñido
+| M3P2 = Placaje
+| M4P2 = 
+|-
+| P3 = Misdreavus
+| T1P3 = Fantasma
+| OscuroP3 = Sí
+| NvP3 = 30
+| GP3 = ?
+| HabP3 = Levitación
+| ObjP3 = Hechizo
+| M1P3 = Ataque oscuro
+| M2P3 = Rayo confuso
+| M3P3 = Bola sombra
+| M4P3 = Mal de ojo
+}}|-|Sin oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista (hombre)
+| GenEntr = Colosseum
+| Nombre = Nino
+| Desafío = {{Cita 2|¡Eh, tú! ¿Quieres pelea? (…) ¡Vamos allá! ¡Lucha como nunca lo has hecho!}}
+| Perder = {{Cita 2|¡Agggg!}}
+| Después = {{Cita 2|¡Para ti ha sido pan comido! ¡Me has dejado alucinado! Oye, ¿sabías que cuando un POKéMON entra en HIPERESTADO, hay que llamarlo por su nombre para que vuelva en sí?}}
+| Ganancias = 290
+|-
+| P1 = Zigzagoon
+| T1P1 = Normal
+| NvP1 = 28
+| HabP1 = Recogida
+| GP1 = ♂
+| ObjP1 = 
+| M1P1 = Cosquillas
+| M2P1 = Látigo
+| M3P1 = Golpe cabeza
+| M4P1 = 
+|-
+| P2 = Skitty
+| ImagenP2 = Skitty Colosseum.png
+| T1P2 = Normal
+| NvP2 = 28
+| GP2 = ♀
+| HabP2 = Gran encanto
+| ObjP2 = 
+| M1P2 = Cosquillas
+| M2P2 = Gruñido
+| M3P2 = Placaje
+| M4P2 = 
+|-
+| P3 = Shuppet
+| T1P3 = Fantasma
+| NvP3 = 25
+| GP3 = ♂
+| HabP3 = Insomnio
+| ObjP3 = 
+| M1P3 = Mofa
+| M2P3 = Profecía
+| M3P3 = Impresionar
+| M4P3 = 
+}}</tabber>
+<tabber>Con oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Patinador
+| GenEntr = Colosseum
+| Nombre = Basilio
+| Desafío = {{Cita 2|¡Para ganar hay que luchar! ¡Ponte en guardia si quieres pelear! ¡El combate POKéMON va a comenzar!}}
+| Perder = {{Cita 2|¡Aunque me hayas machacado, el combate me ha gustado!}}
+| Después = {{Cita 2|Bueno, ya nos veremos. Antes o después nos encontraremos.}}
+| Ganancias = 180
+|-
+| P1 = Azurill
+| T1P1 = Normal
+| NvP1 = 27
+| HabP1 = Potencia
+| GP1 = ♀
+| ObjP1 = 
+| M1P1 = Canto
+| M2P1 = Látigo
+| M3P1 = Pistola agua
+| M4P1 = 
+|-
+| P2 = Igglybuff
+| T1P2 = Normal
+| NvP2 = 28
+| GP2 = ♀
+| HabP2 = Gran encanto
+| ObjP2 = 
+| M1P2 = Canto
+| M2P2 = Encanto
+| M3P2 = Destructor
+| M4P2 = 
+|-
+| P3 = Swablu
+| T1P3 = Normal
+| T2P3 = Volador
+| NvP3 = 27
+| GP3 = ♂
+| HabP3 = Cura natural
+| ObjP3 = 
+| M1P3 = Canto
+| M2P3 = Gruñido
+| M3P3 = Picotazo
+| M4P3 = 
+|-
+| P4 = Slugma
+| T1P4 = Fuego
+| OscuroP4 = Sí
+| NvP4 = 30
+| GP4 = ?
+| HabP4 = 
+| ObjP4 = 
+| M1P4 = Ataque oscuro
+| M2P4 = Lanzallamas
+| M3P4 = Bostezo
+| M4P4 = Lanzarrocas
+}}|-|Sin oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Patinador
+| GenEntr = Colosseum
+| Nombre = Basilio
+| Desafío = {{Cita 2|¡Para ganar hay que luchar! ¡Ponte en guardia si quieres pelear! ¡El combate POKéMON va a comenzar!}}
+| Perder = {{Cita 2|¡Aunque me hayas machacado, el combate me ha gustado!}}
+| Después = {{Cita 2|Bueno, ya nos veremos. Antes o después nos encontraremos.}}
+| Ganancias = 168
+|-
+| P1 = Azurill
+| T1P1 = Normal
+| NvP1 = 27
+| HabP1 = Potencia
+| GP1 = ♀
+| ObjP1 = 
+| M1P1 = Canto
+| M2P1 = Látigo
+| M3P1 = Pistola agua
+| M4P1 = 
+|-
+| P2 = Igglybuff
+| T1P2 = Normal
+| NvP2 = 28
+| GP2 = ♀
+| HabP2 = Gran encanto
+| ObjP2 = 
+| M1P2 = Canto
+| M2P2 = Encanto
+| M3P2 = Destructor
+| M4P2 = 
+|-
+| P3 = Swablu
+| T1P3 = Normal
+| T2P3 = Volador
+| NvP3 = 27
+| GP3 = ♂
+| HabP3 = Cura natural
+| ObjP3 = 
+| M1P3 = Canto
+| M2P3 = Gruñido
+| M3P3 = Picotazo
+| M4P3 = 
+|-
+| P4 = Numel
+| T1P4 = Fuego
+| T2P4 = Tierra
+| NvP4 = 25
+| GP4 = ♂
+| HabP4 = Despiste
+| ObjP4 = 
+| M1P4 = Gruñido
+| M2P4 = Ascuas
+| M3P4 = Golpe roca
+| M4P4 = Pisotón
+}}</tabber>
+<tabber>Con oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista (hombre)
+| GenEntr = Colosseum
+| Nombre = Santiago
+| Desafío = {{Cita 2|Ésta es la PLAZA LIZA. Aquí más vale estarse muy calladito. Es el punto de encuentro de lo peor del pueblo. Bueno, ya que estamos, ¿echamos un combate? (…) ¡Estupendo! Así me gusta, con decisión. ¡Vamos allá!}}
+| Perder = {{Cita 2|¿Que he perdido?}}
+| Después = {{Cita 2|En fin, ¿qué le vamos a hacer? Me ha gustado tu estilo, voy a contarte algo. Si un POKéMON entra en HIPERESTADO, aumenta la posibilidad de que dé golpes críticos. No te los esperabas, ¿eh?}}
+| Ganancias = 270
+|-
+| P1 = Ledyba
+| T1P1 = Bicho
+| T2P1 = Volador
+| NvP1 = 27
+| HabP1 = Enjambre
+| GP1 = ♀
+| ObjP1 = 
+| M1P1 = Placaje
+| M2P1 = Velo sagrado
+| M3P1 = Puño cometa
+| M4P1 = 
+|-
+| P2 = Wingull
+| T1P2 = Agua
+| T2P2 = Volador
+| NvP2 = 27
+| GP2 = ♂
+| HabP2 = Vista lince
+| ObjP2 = 
+| M1P2 = Tornado (tipo volador){{!}}{{NombreHaEs|Ráfaga de aire|Tornado}}
+| M2P2 = Pistola agua
+| M3P2 = Gruñido
+| M4P2 = 
+|-
+| P3 = Noctowl
+| T1P3 = Normal
+| T2P3 = Volador
+| OscuroP3 = Sí
+| NvP3 = 30
+| GP3 = ?
+| HabP3 = 
+| ObjP3 = 
+| M1P3 = Ataque oscuro
+| M2P3 = Vuelo
+| M3P3 = Hipnosis
+| M4P3 = Reflejo
+}}|-|Sin oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista (hombre)
+| GenEntr = Colosseum
+| Nombre = Santiago
+| Desafío = {{Cita 2|Ésta es la PLAZA LIZA. Aquí más vale estarse muy calladito. Es el punto de encuentro de lo peor del pueblo. Bueno, ya que estamos, ¿echamos un combate? (…) ¡Estupendo! Así me gusta, con decisión. ¡Vamos allá!}}
+| Perder = {{Cita 2|¿Que he perdido?}}
+| Después = {{Cita 2|En fin, ¿qué le vamos a hacer? Me ha gustado tu estilo, voy a contarte algo. Si un POKéMON entra en HIPERESTADO, aumenta la posibilidad de que dé golpes críticos. No te los esperabas, ¿eh?}}
+| Ganancias = 270
+|-
+| P1 = Ledyba
+| T1P1 = Bicho
+| T2P1 = Volador
+| NvP1 = 27
+| HabP1 = Enjambre
+| GP1 = ♀
+| ObjP1 = 
+| M1P1 = Placaje
+| M2P1 = Velo sagrado
+| M3P1 = Puño cometa
+| M4P1 = 
+|-
+| P2 = Wingull
+| T1P2 = Agua
+| T2P2 = Volador
+| NvP2 = 27
+| GP2 = ♂
+| HabP2 = Vista lince
+| ObjP2 = 
+| M1P2 = Tornado (tipo volador){{!}}{{NombreHaEs|Ráfaga de aire|Tornado}}
+| M2P2 = Pistola agua
+| M3P2 = Gruñido
+| M4P2 = 
+|-
+| P3 = Doduo
+| T1P3 = Normal
+| T2P3 = Volador
+| NvP3 = 26
+| GP3 = ♂
+| HabP3 = Madrugar
+| ObjP3 = 
+| M1P3 = Picotazo
+| M2P3 = Gruñido
+| M3P3 = 
+| M4P3 = 
+}}</tabber>
+<tabber>Con oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Artista
+| GenEntr = Colosseum
+| Nombre = Carmen
+| Desafío = {{Cita 2|¡Eh! ¿Te apetece que te enseñe los movimientos de mis POKéMON? (…) Muy bien, muy bien. Esa es la actitud que hay que tener. ¡Presta atención!}}
+| Perder = {{Cita 2|¡Me has dejado fuera de juego!}}
+| Después = {{Cita 2|Eres increíblemente bueno. Te mereces que te cuente algo sobre un movimiento de los POKéMON. El ATAQUE OSCURO causa daño a cualquier POKéMON, independientemente del tipo que sean. La cantidad de daño no varía en función del tipo de POKéMON que lo recibe, así que es fácil de usar.}}
+| Ganancias = 480
+|-
+| P1 = Shroomish
+| T1P1 = Planta
+| NvP1 = 26
+| HabP1 = Efecto espora
+| GP1 = ♀
+| ObjP1 = 
+| M1P1 = Placaje
+| M2P1 = Paralizador
+| M3P1 = Absorber
+| M4P1 = 
+|-
+| P2 = Flaaffy
+| T1P2 = Eléctrico
+| OscuroP2 = Sí
+| NvP2 = 30
+| GP2 = ?
+| HabP2 = Electricidad estática
+| ObjP2 = 
+| M1P2 = Ataque oscuro
+| M2P2 = Rayo
+| M3P2 = Esporagodón
+| M4P2 = Onda trueno
+}}|-|Sin oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Artista
+| GenEntr = Colosseum
+| Nombre = Carmen
+| Desafío = {{Cita 2|¡Eh! ¿Te apetece que te enseñe los movimientos de mis POKéMON? (…) Muy bien, muy bien. Esa es la actitud que hay que tener. ¡Presta atención!}}
+| Perder = {{Cita 2|¡Me has dejado fuera de juego!}}
+| Después = {{Cita 2|Eres increíblemente bueno. Te mereces que te cuente algo sobre un movimiento de los POKéMON. El ATAQUE OSCURO causa daño a cualquier POKéMON, independientemente del tipo que sean. La cantidad de daño no varía en función del tipo de POKéMON que lo recibe, así que es fácil de usar.}}
+| Ganancias = 432
+|-
+| P1 = Shroomish
+| T1P1 = Planta
+| NvP1 = 26
+| HabP1 = Efecto espora
+| GP1 = ♀
+| ObjP1 = 
+| M1P1 = Placaje
+| M2P1 = Paralizador
+| M3P1 = Absorber
+| M4P1 = 
+|-
+| P2 = Pichu
+| T1P2 = Eléctrico
+| NvP2 = 27
+| GP2 = ♂
+| HabP2 = Electricidad estática
+| ObjP2 = 
+| M1P2 = Impactrueno
+| M2P2 = Onda trueno
+| M3P2 = Encanto
+| M4P2 = Doblebofetón
+}}</tabber>
+<tabber>Con oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista (mujer)
+| GenEntr = Colosseum
+| Nombre = Arrate
+| Desafío = {{Cita 2|¡Hables con quien hables en la PLAZA LIZA , siempre te encontrarás la misma respuesta!}}
+| Perder = {{Cita 2|¡Oh, vaya! ¿Por qué habré perdido?}}
+| Después = {{Cita 2|¡Qué combate tan increíble! Me encantan los tipos fuertes. ¡ME EN-CAN-TAN! Cuando te apetezca luchar de nuevo, ya sabes donde estoy.}}
+| Ganancias = 300
+|-
+| P1 = Oddish
+| T1P1 = Planta
+| T2P1 = Veneno
+| NvP1 = 26
+| HabP1 = Clorofila
+| GP1 = ♀
+| ObjP1 = 
+| M1P1 = Absorber
+| M2P1 = Somnífero
+| M3P1 = Dulce aroma
+| M4P1 = Ácido
+|-
+| P2 = Dustox
+| T1P2 = Bicho
+| T2P2 = Veneno
+| NvP2 = 26
+| GP2 = ♂
+| HabP2 = Polvo escudo
+| ObjP2 = 
+| M1P2 = Placaje
+| M2P2 = Confusión
+| M3P2 = Picotazo veneno
+| M4P2 = Tornado (tipo volador){{!}}{{NombreHaEs|Ráfaga de aire|Tornado}}
+|-
+| P3 = Skiploom
+| T1P3 = Planta
+| T2P3 = Volador
+| OscuroP3 = Sí
+| NvP3 = 30
+| GP3 = ?
+| HabP3 = Clorofila
+| ObjP3 = 
+| M1P3 = Ataque oscuro
+| M2P3 = Esporagodón
+| M3P3 = Megaagotar
+| M4P3 = Somnífero
+}}|-|Sin oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista (mujer)
+| GenEntr = Colosseum
+| Nombre = Arrate
+| Desafío = {{Cita 2|¡Hables con quien hables en la PLAZA LIZA , siempre te encontrarás la misma respuesta!}}
+| Perder = {{Cita 2|¡Oh, vaya! ¿Por qué habré perdido?}}
+| Después = {{Cita 2|¡Qué combate tan increíble! Me encantan los tipos fuertes. ¡ME EN-CAN-TAN! Cuando te apetezca luchar de nuevo, ya sabes donde estoy.}}
+| Ganancias = 280
+|-
+| P1 = Oddish
+| T1P1 = Planta
+| T2P1 = Veneno
+| NvP1 = 26
+| HabP1 = Clorofila
+| GP1 = ♀
+| ObjP1 = 
+| M1P1 = Absorber
+| M2P1 = Somnífero
+| M3P1 = Dulce aroma
+| M4P1 = Ácido
+|-
+| P2 = Dustox
+| T1P2 = Bicho
+| T2P2 = Veneno
+| NvP2 = 26
+| GP2 = ♂
+| HabP2 = Polvo escudo
+| ObjP2 = 
+| M1P2 = Placaje
+| M2P2 = Confusión
+| M3P2 = Picotazo veneno
+| M4P2 = Tornado (tipo volador){{!}}{{NombreHaEs|Ráfaga de aire|Tornado}}
+|-
+| P3 = Sunkern
+| T1P3 = Planta
+| NvP3 = 28
+| GP3 = ♂
+| HabP3 = Clorofila
+| ObjP3 = 
+| M1P3 = Absorber
+| M2P3 = Silbato
+| M3P3 = Desarrollo
+| M4P3 = 
+}}</tabber>
+<tabber>Con oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Chico banda
+| GenEntr = Colosseum
+| Nombre = Ariel
+| Desafío = {{Cita 2|¿Luchamos? (…) ¡Eso está hecho! ¡Nadie dice que no a una pelea!}}
+| Perder = {{Cita 2|¡Aaaah! ¡Uffff!}}
+| Después = {{Cita 2|¡Eres más que fuerte! ¡Tenemos que repetirlo!}}
+| Ganancias = 480
+|-
+| P1 = Psyduck
+| T1P1 = Agua
+| NvP1 = 29
+| HabP1 = Humedad
+| GP1 = ♂
+| ObjP1 = 
+| M1P1 = Confusión
+| M2P1 = Látigo
+| M3P1 = Anulación
+| M4P1 = Arañazo
+|-
+| P2 = Quagsire
+| T1P2 = Agua
+| T2P2 = Tierra
+| OscuroP2 = Sí
+| NvP2 = 30
+| GP2 = ?
+| HabP2 = 
+| ObjP2 = 
+| M1P2 = Ataque oscuro
+| M2P2 = Amnesia
+| M3P2 = Portazo
+| M4P2 = Surf
+}}|-|Sin oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Chico banda
+| GenEntr = Colosseum
+| Nombre = Ariel
+| Desafío = {{Cita 2|¿Luchamos? (…) ¡Eso está hecho! ¡Nadie dice que no a una pelea!}}
+| Perder = {{Cita 2|¡Aaaah! ¡Uffff!}}
+| Después = {{Cita 2|¡Eres más que fuerte! ¡Tenemos que repetirlo!}}
+| Ganancias = 480
+|-
+| P1 = Psyduck
+| T1P1 = Agua
+| NvP1 = 29
+| HabP1 = Humedad
+| GP1 = ♂
+| ObjP1 = 
+| M1P1 = Confusión
+| M2P1 = Látigo
+| M3P1 = Anulación
+| M4P1 = Arañazo
+|-
+| P2 = Horsea
+| T1P2 = Agua
+| NvP2 = 30
+| GP2 = ♀
+| HabP2 = Nado rápido
+| ObjP2 = 
+| M1P2 = Pistola agua
+| M2P2 = Agilidad
+| M3P2 = Anulación
+| M4P2 = Ciclón
+}}</tabber>
+<tabber>Con oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Granuja Cail
+| GenEntr = Colosseum
+| Nombre = 
+| Desafío = {{Cita 2|¿Cómo? ¿Perdonad? ¿Que queréis que os diga si tengo un POKéMON raro? ¡Ja, ja, ja! ¡Pues si queréis saberlo, tendréis que comprobarlo en vivo y en directo!}}
+| Perder = {{Cita 2|¡Mi POKéMON OSCURO!}}
+| Después = {{Cita 2|¡Bah! ¿Eso ha sido todo? ¡Será mentiroso el DISCAL ese! ¡Mucho POKéMON OSCURO, mucho POKéMON OSCURO, pero le quitas el nombre y se te queda en nada! Más vale que os andéis con ojo, que no os tomen el pelo. ¡Para que veáis lo que os dan si ganáis en el COLISEO!}}
+| Ganancias = 528
+|-
+| P1 = Ralts
+| T1P1 = Psíquico
+| NvP1 = 29
+| HabP1 = Rastro
+| GP1 = ♀
+| ObjP1 =
+| M1P1 = Confusión
+| M2P1 = Cerca
+| M3P1 = 
+| M4P1 = 
+|-
+| P2 = Seedot
+| T1P2 = Planta
+| NvP2 = 29
+| GP2 = ♂
+| HabP2 = Madrugar
+| ObjP2 =
+| M1P2 = Golpe roca
+| M2P2 = Venganza
+| M3P2 = 
+| M4P2 = 
+|-
+| P3 = Machop
+| T1P3 = Lucha
+| NvP3 = 29
+| GP3 = ♂
+| HabP3 = Agallas
+| ObjP3 =
+| M1P3 = Golpe kárate
+| M2P3 = Foco energía
+| M3P3 = Fuerza
+| M4P3 = 
+|-
+| P4 = Furret
+| T1P4 = Normal
+| OscuroP4 = Sí
+| NvP4 = 33
+| GP4 = ?
+| HabP4 = 
+| ObjP4 =
+| M1P4 = Ataque oscuro
+| M2P4 = Refuerzo
+| M3P4 = Ataque rápido
+| M4P4 = Fuerza
+}}|-|Sin oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Granuja Cail
+| GenEntr = Colosseum
+| Nombre = 
+| Desafío = {{Cita 2|¿Cómo? ¿Perdonad? ¿Que queréis que os diga si tengo un POKéMON raro? ¡Ja, ja, ja! ¡Pues si queréis saberlo, tendréis que comprobarlo en vivo y en directo!}}
+| Perder = {{Cita 2|¿Como es posible? ¡No puede ser! ¡Has derrotado a mi POKéMON OSCURO!}}
+| Después = {{Cita 2|¡Bah! ¿Eso ha sido todo? ¡Será mentiroso el DISCAL ese! ¡Mucho POKéMON OSCURO, mucho POKéMON OSCURO, pero le quitas el nombre y se te queda en nada! Más vale que os andéis con ojo, que no os tomen el pelo. ¡Para que veáis lo que os dan si ganáis en el COLISEO!}}
+| Ganancias = 464
+|-
+| P1 = Ralts
+| T1P1 = Psíquico
+| NvP1 = 29
+| HabP1 = Rastro
+| GP1 = ♀
+| ObjP1 =
+| M1P1 = Confusión
+| M2P1 = Cerca
+| M3P1 = 
+| M4P1 = 
+|-
+| P2 = Seedot
+| T1P2 = Planta
+| NvP2 = 29
+| GP2 = ♂
+| HabP2 = Madrugar
+| ObjP2 =
+| M1P2 = Golpe roca
+| M2P2 = Venganza
+| M3P2 = 
+| M4P2 = 
+|-
+| P3 = Machop
+| T1P3 = Lucha
+| NvP3 = 29
+| GP3 = ♂
+| HabP3 = Agallas
+| ObjP3 =
+| M1P3 = Golpe kárate
+| M2P3 = Foco energía
+| M3P3 = Fuerza
+| M4P3 = 
+|-
+| P4 = Snubbull
+| T1P4 = Normal
+| NvP4 = 29
+| GP4 = ♂
+| HabP4 = Intimidación
+| ObjP4 =
+| M1P4 = Placaje
+| M2P4 = Lengüetazo
+| M3P4 = Furia
+| M4P4 = 
+}}</tabber>
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Culturista (hombre)
+| GenEntr = Colosseum
+| Nombre = Derha<ref name="flauta>Tras recibir la Flauta del tiempo en el Monte batalla.</ref>
+| Desafío = {{Cita 2|He ido a ver a FORTUNATA, la MADRE de PIRITA, para que me leyera el futuro. ¡Y me ha dicho que luchar hoy traería buena suerte!}}
+| Perder = {{Cita 2|¡Se acabó! ¡No me vuelvo a creer lo que me diga una pitonisa!}}
+| Después = {{Cita 2|"Que traería suerte luchar hoy…" ¿A quién, a mi oponente, no? Grrrrr…!}}
+| Ganancias = 840
+|-
+| P1 = Beldum
+| NvP1 = 34
+| T1P1 = Acero
+| T2P1 = Psíquico
+| ObjP1 = 
+| HabP1 = Cuerpo puro
+| M1P1 = Derribo
+| M2P1 = 
+| M3P1 = 
+| M4P1 = 
+|-
+| P2 = Aron
+| GP2 = ♂
+| NvP2 = 35
+| T1P2 = Acero
+| T2P2 = Roca
+| ObjP2 = 
+| HabP2 = Robustez
+| M1P2 = Golpe cabeza
+| M2P2 = Eco metálico
+| M3P2 = 
+| M4P2 = 
+}}
+
+==== Revanchas ====
+{{TE/Encabezado}}
+<tabber>Con oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Granuja Cail
+| GenEntr = Colosseum
+| Nombre = <ref name="Discal">Después de vencer a Discal.</ref>
+| Desafío = {{Cita 2|¿Cómo dices? ¿Que has conseguido echar a DISCAL? Anda, me llama la atención… De todas formas da igual que el payaso ese esté aquí o no. PIRITA va a seguir siendo siempre el pueblo de las peleas, así que ¡en guardia!}}
+| Perder = {{Cita 2|¡Has vuelto a ganarme!}}
+| Después = {{Cita 2|Ufff… He vuelto a ver lo duro que es combatir contra ti. ¡Es increíble!}}
+| Ganancias = 560
+|-
+| P1 = Furret
+| T1P1 = Normal
+| OscuroP1 = Sí
+| NvP1 = 33
+| GP1 = ?
+| HabP1 = 
+| ObjP1 = 
+| M1P1 = Ataque oscuro
+| M2P1 = Refuerzo
+| M3P1 = Ataque rápido
+| M4P1 = Fuerza
+|-
+| P2 = Kirlia
+| GP2 = ♀
+| NvP2 = 35
+| T1P2 = Psíquico
+| ObjP2 = 
+| HabP2 = Rastro
+| M1P2 = Confusión
+| M2P2 = Cerca
+| M3P2 = Pantalla luz
+| M4P2 = Anulación
+|-
+| P3 = Nuzleaf
+| GP3 = ♂
+| NvP3 = 35
+| T1P3 = Planta
+| T2P3 = Siniestro
+| ObjP3 = 
+| HabP3 = Madrugar
+| M1P3 = Recurrente
+| M2P3 = Venganza
+| M3P3 = Excavar
+| M4P3 = Fortaleza
+|-
+| P4 = Machop
+| GP4 = ♂
+| NvP4 = 35
+| T1P4 = Lucha
+| ObjP4 = 
+| HabP4 = Agallas
+| M1P4 = Movimiento sísmico
+| M2P4 = Excavar
+| M3P4 = Contador
+| M4P4 = Profecía
+}}|-|Sin oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Granuja Cail
+| GenEntr = Colosseum
+| Nombre = <ref name="Discal"/>
+| Desafío = {{Cita 2|¿Cómo dices? ¿Que has conseguido echar a DISCAL? Anda, me llama la atención… De todas formas da igual que el payaso ese esté aquí o no. PIRITA va a seguir siendo siempre el pueblo de las peleas, así que ¡en guardia!}}
+| Perder = {{Cita 2|¡Has vuelto a ganarme!}}
+| Después = {{Cita 2|Ufff… He vuelto a ver lo duro que es combatir contra ti. ¡Es increíble!}}
+| Ganancias = 560
+|-
+| P1 = Snubbull
+| T1P1 = Normal
+| NvP1 = 35
+| GP1 = ♂
+| HabP1 = Intimidación
+| ObjP1 = 
+| M1P1 = Fuerza
+| M2P1 = Lengüetazo
+| M3P1 = Furia
+| M4P1 = Cara susto
+|-
+| P2 = Kirlia
+| GP2 = ♀
+| NvP2 = 35
+| T1P2 = Psíquico
+| ObjP2 = 
+| HabP2 = Rastro
+| M1P2 = Confusión
+| M2P2 = Cerca
+| M3P2 = Pantalla luz
+| M4P2 = Anulación
+|-
+| P3 = Nuzleaf
+| GP3 = ♂
+| NvP3 = 35
+| T1P3 = Planta
+| T2P3 = Siniestro
+| ObjP3 = 
+| HabP3 = Madrugar
+| M1P3 = Recurrente
+| M2P3 = Venganza
+| M3P3 = Excavar
+| M4P3 = Fortaleza
+|-
+| P4 = Machop
+| GP4 = ♂
+| NvP4 = 35
+| T1P4 = Lucha
+| ObjP4 = 
+| HabP4 = Agallas
+| M1P4 = Movimiento sísmico
+| M2P4 = Excavar
+| M3P4 = Contador
+| M4P4 = Profecía
+}}</tabber>
+<tabber>Con oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Granuja Cail
+| GenEntr = Colosseum
+| Nombre = <ref name="flauta"/>
+| Desafío = {{Cita 2|¡Anda, volvemos a encontrarnos! ¿Qué tal lo llevas? ¡Vamos a verlo!}}
+| Perder = {{Cita 2|¡Has vuelto a ganarme!}}
+| Después = {{Cita 2|Ufff… He vuelto a ver lo duro que es combatir contra ti. ¡Es increíble!}}
+| Ganancias = 640
+|-
+| P1 = Furret
+| T1P1 = Normal
+| OscuroP1 = Sí
+| NvP1 = 33
+| GP1 = ?
+| HabP1 = 
+| ObjP1 =
+| M1P1 = Ataque oscuro
+| M2P1 = Refuerzo
+| M3P1 = Ataque rápido
+| M4P1 = Fuerza
+|-
+| P2 = Kirlia
+| GP2 = ♀
+| NvP2 = 40
+| T1P2 = Psíquico
+| ObjP2 = 
+| HabP2 = Rastro
+| M1P2 = Psíquico
+| M2P2 = Daño secreto
+| M3P2 = Pantalla luz
+| M4P2 = Velo sagrado
+|-
+| P3 = Nuzleaf
+| GP3 = ♂
+| NvP3 = 40
+| T1P3 = Planta
+| T2P3 = Siniestro
+| ObjP3 = 
+| HabP3 = Madrugar
+| M1P3 = Finta
+| M2P3 = Excavar
+| M3P3 = Desarrollo
+| M4P3 = Corte
+|-
+| P4 = Machoke
+| GP4 = ♂
+| NvP4 = 40
+| T1P4 = Lucha
+| ObjP4 = 
+| HabP4 = Agallas
+| M1P4 = Sumisión
+| M2P4 = Excavar
+| M3P4 = Fuerza
+| M4P4 = Profecía
+}}|-|Sin oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Granuja Cail
+| GenEntr = Colosseum
+| Nombre = <ref name="flauta"/>
+| Desafío = {{Cita 2|¡Anda, volvemos a encontrarnos! ¿Qué tal lo llevas? ¡Vamos a verlo!}}
+| Perder = {{Cita 2|¡Has vuelto a ganarme!}}
+| Después = {{Cita 2|Ufff… He vuelto a ver lo duro que es combatir contra ti. ¡Es increíble!}}
+| Ganancias = 640
+|-
+| P1 = Granbull
+| T1P1 = Normal
+| NvP1 = 40
+| GP1 = ♂
+| HabP1 = Intimidación
+| ObjP1 =
+| M1P1 = Fuerza
+| M2P1 = Lengüetazo
+| M3P1 = Mordisco
+| M4P1 = Golpe roca
+|-
+| P2 = Kirlia
+| GP2 = ♀
+| NvP2 = 40
+| T1P2 = Psíquico
+| ObjP2 = 
+| HabP2 = Rastro
+| M1P2 = Psíquico
+| M2P2 = Daño secreto
+| M3P2 = Pantalla luz
+| M4P2 = Velo sagrado
+|-
+| P3 = Nuzleaf
+| GP3 = ♂
+| NvP3 = 40
+| T1P3 = Planta
+| T2P3 = Siniestro
+| ObjP3 = 
+| HabP3 = Madrugar
+| M1P3 = Finta
+| M2P3 = Excavar
+| M3P3 = Desarrollo
+| M4P3 = Corte
+|-
+| P4 = Machoke
+| GP4 = ♂
+| NvP4 = 40
+| T1P4 = Lucha
+| ObjP4 = 
+| HabP4 = Agallas
+| M1P4 = Sumisión
+| M2P4 = Excavar
+| M3P4 = Fuerza
+| M4P4 = Profecía
+}}</tabber>
+<tabber>Con oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Granuja Cail
+| GenEntr = Colosseum
+| Nombre = <ref>Después de derrotar a Néfiro y hablar con Secc.</ref>
+| Desafío = {{Cita 2|Hola, ¿qué pasa? ¿POKéMON OSCUROS? Sí, luché contra uno por lo menos. Si quieres, te puedo dar más detalles, pero antes tendrás que ganarme. ¿Estás listo?}}
+| Perder = {{Cita 2|¡Aaaaaaaah! ¡He estado luchando para nada!}}
+| Después = {{Cita 2|El entrenador con el que luché tenía un<br>'''Si no derrotamos a Verte en Ciudad Oasis''': BAYLEEF OSCURO.<br>'''Si no derrotamos a Rosso en Ciudad Oasis''': QUILAVA OSCURO.<br>'''Si no derrotamos a Bluno en Oasis''': CROCONAW OSCURO.<br>¿Cómo se llamaba?… Uff, no me acuerdo, pero dijo algo de la GUARIDA del EQUIPO CEPO.}}
+| Ganancias = 912
+|-
+| P1 = Furret
+| GP1 = ?
+| NvP1 = 33
+| T1P1 = Normal
+| OscuroP1 = Sí
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Ataque oscuro
+| M2P1 = Refuerzo
+| M3P1 = Ataque rápido
+| M4P1 = Fuerza
+|-
+| P2 = Gardevoir
+| GP2 = ♀
+| NvP2 = 57
+| T1P2 = Psíquico
+| ObjP2 = 
+| HabP2 = Rastro
+| M1P2 = Psíquico
+| M2P2 = Rayo
+| M3P2 = Pantalla luz
+| M4P2 = Reflejo
+|-
+| P3 = Machamp
+| GP3 = ♂
+| NvP3 = 57
+| T1P3 = Lucha
+| ObjP3 = 
+| HabP3 = Agallas
+| M1P3 = Tajo cruzado
+| M2P3 = Terremoto
+| M3P3 = Fuerza
+| M4P3 = Avalancha
+|-
+| P4 = Shiftry
+| GP4 = ♂
+| NvP4 = 56
+| T1P4 = Planta
+| T2P4 = Siniestro
+| ObjP4 = 
+| HabP4 = Madrugar
+| M1P4 = Gigadrenado
+| M2P4 = Finta
+| M3P4 = Paranormal
+| M4P4 = Adaptación
+}}|-|Sin oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Granuja Cail
+| GenEntr = Colosseum
+| Nombre = <ref>Después de derrotar a Néfiro y hablar con Secc.</ref>
+| Desafío = {{Cita 2|Hola, ¿qué pasa? ¿POKéMON OSCUROS? Sí, luché contra uno por lo menos. Si quieres, te puedo dar más detalles, pero antes tendrás que ganarme. ¿Estás listo?}}
+| Perder = {{Cita 2|¡Aaaaaaaah! ¡He estado luchando para nada!}}
+| Después = {{Cita 2|El entrenador con el que luché tenía un<br>'''Si no derrotamos a Verte en Ciudad Oasis''': BAYLEEF OSCURO.<br>'''Si no derrotamos a Rosso en Ciudad Oasis''': QUILAVA OSCURO.<br>'''Si no derrotamos a Bluno en Oasis''': CROCONAW OSCURO.<br>¿Cómo se llamaba?… Uff, no me acuerdo, pero dijo algo de la GUARIDA del EQUIPO CEPO.}}
+| Ganancias = 912
+|-
+| P1 = Granbull
+| GP1 = ♂
+| NvP1 = 56
+| T1P1 = Normal
+| ObjP1 = 
+| HabP1 = Intimidación
+| M1P1 = Derribo
+| M2P1 = Bola sombra
+| M3P1 = Triturar
+| M4P1 = Bomba lodo
+|-
+| P2 = Gardevoir
+| GP2 = ♀
+| NvP2 = 57
+| T1P2 = Psíquico
+| ObjP2 = 
+| HabP2 = Rastro
+| M1P2 = Psíquico
+| M2P2 = Rayo
+| M3P2 = Pantalla luz
+| M4P2 = Reflejo
+|-
+| P3 = Machamp
+| GP3 = ♂
+| NvP3 = 57
+| T1P3 = Lucha
+| ObjP3 = 
+| HabP3 = Agallas
+| M1P3 = Tajo cruzado
+| M2P3 = Terremoto
+| M3P3 = Fuerza
+| M4P3 = Avalancha
+|-
+| P4 = Shiftry
+| GP4 = ♂
+| NvP4 = 56
+| T1P4 = Planta
+| T2P4 = Siniestro
+| ObjP4 = 
+| HabP4 = Madrugar
+| M1P4 = Gigadrenado
+| M2P4 = Finta
+| M3P4 = Paranormal
+| M4P4 = Adaptación
+}}</tabber>
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Asaltante (hombre)
+| GenEntr = Colosseum
+| Nombre = Ricky<ref name="flauta"/>
+| Desafío = {{Cita 2|¡Eh, cuidado! ¡Un WAILORD justo detrás de vosotros! Vaya… ¡Ésa no se la traga nadie!}}
+| Perder = {{Cita 2|¡Era una broma!}}
+| Después = {{Cita 2|Oye, ¿no pasa nada últimamente? Desde que DISCAL se marchó, esto es un aburrimiento…}}
+| Ganancias = 700
+|-
+| P1 = Furret
+| GP1 = ♀
+| NvP1 = 35
+| T1P1 = Normal
+| ObjP1 = 
+| HabP1 = Vista lince
+| M1P1 = Portazo
+| M2P1 = Rizo defensa
+| M3P1 = Golpe roca
+| M4P1 = Ladrón
+|-
+| P2 = Taillow
+| GP2 = ♂
+| NvP2 = 32
+| T1P2 = Normal
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = Agallas
+| M1P2 = Ataque ala
+| M2P2 = Foco energía
+| M3P2 = Ataque rápido
+| M4P2 = Esfuerzo
+|-
+| P3 = Slakoth
+| GP3 = ♂
+| NvP3 = 21
+| T1P3 = Normal
+| ObjP3 = 
+| HabP3 = Ausente
+| M1P3 = Golpe cuerpo
+| M2P3 = Finta
+| M3P3 = Relajo
+| M4P3 = Azote
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Asaltante (mujer 1)
+| GenEntr = Colosseum
+| Nombre = Blanca<ref name="flauta"/>
+| Desafío = {{Cita 2|¡Eh, tú! ¿No eres el tipo tan guay del que habla todo el mundo? Pues vamos a ver si es verdad. ¡Venga!}}
+| Perder = {{Cita 2|¡Sí que te los has tomado en serio!}}
+| Después = {{Cita 2|¿Qué clase de hombre trata así a una delicada chica como yo?… Lo llevas claro, majo.}}
+| Ganancias = 720
+|-
+| P1 = Gulpin
+| GP1 = ♀
+| NvP1 = 36
+| T1P1 = Veneno
+| ObjP1 = 
+| HabP1 = Lodo líquido
+| M1P1 = Residuos
+| M2P1 = Bostezo
+| M3P1 = Armadura ácida
+| M4P1 = Ladrón
+|-
+| P2 = Golbat
+| GP2 = ♀
+| NvP2 = 36
+| T1P2 = Veneno
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = Foco interno
+| M1P2 = Ataque ala
+| M2P2 = Impresionar
+| M3P2 = Chupavidas
+| M4P2 = Ladrón
+}}
+<tabber>Con oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista (hombre)
+| GenEntr = Colosseum
+| Nombre = Santiago<ref name="flauta"/>
+| Desafío = {{Cita 2|Ésta es la PLAZA LIZA. Aquí más vale estarse muy calladito. Es el punto de encuentro de lo peor del pueblo. Bueno, ya que estamos, ¿echamos un combate? (…) ¡Estupendo! Así me gusta, ocn decisión. ¡Vamos allá!}}
+| Perder = {{Cita 2|¿Que he perdido?}}
+| Después = {{Cita 2|Realmente eres muy bueno, ¡pero la próxima vez te amaso!}}
+| Ganancias = 360
+|-
+| P1 = Noctowl
+| GP1 = ?
+| NvP1 = 30
+| T1P1 = Normal
+| T2P1 = Volador
+| OscuroP1 = Sí
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Ataque oscuro
+| M2P1 = Vuelo
+| M3P1 = Hipnosis
+| M4P1 = Reflejo
+|-
+| P2 = Ledian
+| GP2 = ♀
+| NvP2 = 35
+| T1P2 = Bicho
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = Madrugar
+| M1P2 = Rapidez
+| M2P2 = Velo sagrado
+| M3P2 = Puño cometa
+| M4P2 = 
+|-
+| P3 = Wingull
+| GP3 = ♂
+| NvP3 = 36
+| T1P3 = Agua
+| T2P3 = Volador
+| ObjP3 = 
+| HabP3 = Vista lince
+| M1P3 = Pistola agua
+| M2P3 = Gruñido
+| M3P3 = Ataque ala
+| M4P3 = Neblina
+}}|-|Sin oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista (hombre)
+| GenEntr = Colosseum
+| Nombre = Santiago<ref name="flauta"/>
+| Desafío = {{Cita 2|Ésta es la PLAZA LIZA. Aquí más vale estarse muy calladito. Es el punto de encuentro de lo peor del pueblo. Bueno, ya que estamos, ¿echamos un combate? (…) ¡Estupendo! Así me gusta, ocn decisión. ¡Vamos allá!}}
+| Perder = {{Cita 2|¿Que he perdido?}}
+| Después = {{Cita 2|Realmente eres muy bueno, ¡pero la próxima vez te amaso!}}
+| Ganancias = 360
+|-
+| P1 = Doduo
+| GP1 = ♂
+| NvP1 = 36
+| T1P1 = Normal
+| T2P1 = Volador
+| ObjP1 = 
+| HabP1 = Madrugar
+| M1P1 = Vuelo
+| M2P1 = Gruñido
+| M3P1 = Ataque furia
+| M4P1 = 
+|-
+| P2 = Ledian
+| GP2 = ♀
+| NvP2 = 35
+| T1P2 = Bicho
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = Madrugar
+| M1P2 = Rapidez
+| M2P2 = Velo sagrado
+| M3P2 = Puño cometa
+| M4P2 = 
+|-
+| P3 = Wingull
+| GP3 = ♂
+| NvP3 = 36
+| T1P3 = Agua
+| T2P3 = Volador
+| ObjP3 = 
+| HabP3 = Vista lince
+| M1P3 = Pistola agua
+| M2P3 = Gruñido
+| M3P3 = Ataque ala
+| M4P3 = Neblina
+}}</tabber>
+<tabber>Con oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Artista
+| GenEntr = Colosseum
+| Nombre = Carmen<ref name="flauta"/>
+| Desafío = {{Cita 2|¡Eh! ¿Te apetece que te enseñe los movimientos de mis POKéMON? (…) Muy bien, muy bien. Ésa es la actitud que hay que tener. ¡Presta atención!}}
+| Perder = {{Cita 2|¡Me has dejado fuera de juego!}}
+| Después = {{Cita 2|¡Mis adorados POKéMON no han estado a la altura de los tuyos! ¡Pero la próxima vez cambiarán las cosas!}}
+| Ganancias = 592
+|-
+| P1 = Flaaffy
+| GP1 = ?
+| NvP1 = 30
+| T1P1 = Eléctrico
+| OscuroP1 = Sí
+| ObjP1 = 
+| HabP1 = Electricidad estática
+| M1P1 = Ataque oscuro
+| M2P1 = Onda trueno
+| M3P1 = Esporagodón
+| M4P1 = Impactrueno
+|-
+| P2 = Shroomish
+| GP2 = ♀
+| NvP2 = 37
+| T1P2 = Planta
+| ObjP2 = 
+| HabP2 = Efecto espora
+| M1P2 = Megaagotar
+| M2P2 = Paralizador
+| M3P2 = Placaje
+| M4P2 = Desarrollo
+}}|-|Sin oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Artista
+| GenEntr = Colosseum
+| Nombre = Carmen<ref name="flauta"/>
+| Desafío = {{Cita 2|¡Eh! ¿Te apetece que te enseñe los movimientos de mis POKéMON? (…) Muy bien, muy bien. Ésa es la actitud que hay que tener. ¡Presta atención!}}
+| Perder = {{Cita 2|¡Me has dejado fuera de juego!}}
+| Después = {{Cita 2|¡Mis adorados POKéMON no han estado a la altura de los tuyos! ¡Pero la próxima vez cambiarán las cosas!}}
+| Ganancias = 592
+|-
+| P1 = Pikachu
+| GP1 = ♂
+| NvP1 = 35
+| T1P1 = Eléctrico
+| ObjP1 = 
+| HabP1 = Electricidad estática
+| M1P1 = Onda voltio
+| M2P1 = Trueno
+| M3P1 = Gruñido
+| M4P1 = Ataque rápido
+|-
+| P2 = Shroomish
+| GP2 = ♀
+| NvP2 = 37
+| T1P2 = Planta
+| ObjP2 = 
+| HabP2 = Efecto espora
+| M1P2 = Megaagotar
+| M2P2 = Paralizador
+| M3P2 = Placaje
+| M4P2 = Desarrollo
+}}</tabber>
+<tabber>Con oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista (mujer)
+| GenEntr = Colosseum
+| Nombre = Arrate<ref name="flauta"/>
+| Desafío = {{Cita 2|¡Hables con quien hables en la PLAZA LIZA, siempre te encontrarás la misma respuesta!}}
+| Perder = {{Cita 2|¡Oh, vaya! ¿Por qué habré perdido?}}
+| Después = {{Cita 2|¡Qué combate más increíble! Me encantan los tipos fuertes. ¡ME EN-CAN-TAN! Cuando te apetezca luchar de nuevo, ya sabes donde estoy.}}
+| Ganancias = 380
+|-
+| P1 = Skiploom
+| GP1 = ?
+| NvP1 = 30
+| T1P1 = Planta
+| T2P1 = Volador
+| OscuroP1 = Sí
+| ObjP1 = 
+| HabP1 = Clorofila
+| M1P1 = Ataque oscuro
+| M2P1 = Esporagodón
+| M3P1 = Megaagotar
+| M4P1 = Somnífero
+|-
+| P2 = Oddish
+| GP2 = ♀
+| NvP2 = 37
+| T1P2 = Planta
+| T2P2 = Veneno
+| ObjP2 = 
+| HabP2 = Clorofila
+| M1P2 = Hoja afilada
+| M2P2 = Somnífero
+| M3P2 = Dulce aroma
+| M4P2 = Ácido
+|-
+| P3 = Dustox
+| GP3 = ♂
+| NvP3 = 38
+| T1P3 = Bicho
+| T2P3 = Veneno
+| ObjP3 = 
+| HabP3 = Polvo escudo
+| M1P3 = Golpe aéreo
+| M2P3 = Psicorrayo
+| M3P3 = Destello
+| M4P3 = Tornado (tipo volador){{!}}{{NombreHaEs|Ráfaga de aire|Tornado}}
+}}|-|Sin oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista (mujer)
+| GenEntr = Colosseum
+| Nombre = Arrate<ref name="flauta"/>
+| Desafío = {{Cita 2|¡Hables con quien hables en la PLAZA LIZA, siempre te encontrarás la misma respuesta!}}
+| Perder = {{Cita 2|¡Oh, vaya! ¿Por qué habré perdido?}}
+| Después = {{Cita 2|¡Qué combate más increíble! Me encantan los tipos fuertes. ¡ME EN-CAN-TAN! Cuando te apetezca luchar de nuevo, ya sabes donde estoy.}}
+| Ganancias = 380
+|-
+| P1 = Sunflora
+| GP1 = ♂
+| NvP1 = 36
+| T1P1 = Planta
+| ObjP1 = 
+| HabP1 = Clorofila
+| M1P1 = Hoja afilada
+| M2P1 = Silbato
+| M3P1 = Corte
+| M4P1 = 
+|-
+| P2 = Oddish
+| GP2 = ♀
+| NvP2 = 37
+| T1P2 = Planta
+| T2P2 = Veneno
+| ObjP2 = 
+| HabP2 = Clorofila
+| M1P2 = Hoja afilada
+| M2P2 = Somnífero
+| M3P2 = Dulce aroma
+| M4P2 = Ácido
+|-
+| P3 = Dustox
+| GP3 = ♂
+| NvP3 = 38
+| T1P3 = Bicho
+| T2P3 = Veneno
+| ObjP3 = 
+| HabP3 = Polvo escudo
+| M1P3 = Golpe aéreo
+| M2P3 = Psicorrayo
+| M3P3 = Destello
+| M4P3 = Tornado (tipo volador){{!}}{{NombreHaEs|Ráfaga de aire|Tornado}}
+}}</tabber>
+<tabber>Con oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Chico banda
+| GenEntr = Colosseum
+| Nombre = Ariel<ref name="flauta"/>
+| Desafío = {{Cita 2|¿Luchamos? (…) ¡Eso está hecho! ¡Aquí nadie dice que no a una pelea!}}
+| Perder = {{Cita 2|¡Aaaah! ¡Uffff!}}
+| Después = {{Cita 2|¡Eres más que fuerte! ¡Tenemos que repetirlo!}}
+| Ganancias = 608
+|-
+| P1 = Psyduck
+| GP1 = ♂
+| NvP1 = 38
+| T1P1 = Agua
+| ObjP1 = 
+| HabP1 = Humedad
+| M1P1 = Surf
+| M2P1 = Psicorrayo
+| M3P1 = Anulación
+| M4P1 = Golpes furia
+|-
+| P2 = Quagsire
+| GP2 = ?
+| NvP2 = 30
+| T1P2 = Agua
+| T2P2 = Tierra
+| OscuroP2 = Sí
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Ataque oscuro
+| M2P2 = Amnesia
+| M3P2 = Portazo
+| M4P2 = Surf
+}}|-|Sin oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Chico banda
+| GenEntr = Colosseum
+| Nombre = Ariel<ref name="flauta"/>
+| Desafío = {{Cita 2|¿Luchamos? (…) ¡Eso está hecho! ¡Aquí nadie dice que no a una pelea!}}
+| Perder = {{Cita 2|¡Aaaah! ¡Uffff!}}
+| Después = {{Cita 2|¡Eres más que fuerte! ¡Tenemos que repetirlo!}}
+| Ganancias = 624
+|-
+| P1 = Psyduck
+| GP1 = ♂
+| NvP1 = 38
+| T1P1 = Agua
+| ObjP1 = 
+| HabP1 = Humedad
+| M1P1 = Surf
+| M2P1 = Psicorrayo
+| M3P1 = Anulación
+| M4P1 = Golpes furia
+|-
+| P2 = Seadra
+| GP2 = ♂
+| NvP2 = 39
+| T1P2 = Agua
+| ObjP2 = 
+| HabP2 = Punto tóxico
+| M1P2 = Cascada
+| M2P2 = Agilidad
+| M3P2 = Anulación
+| M4P2 = Ciclón
+}}</tabber>
+<tabber>Con oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista (hombre)
+| GenEntr = Colosseum
+| Nombre = Nino<ref name="flauta"/>
+| Desafío = {{Cita 2|¡Eh, tú ¿Quieres pelea? (…) ¡Vamos allá! ¡Lucha como nunca lo has hecho!}}
+| Perder = {{Cita 2|¡Agggg!}}
+| Después = {{Cita 2|¡La próxima vez te ganaré! ¡Quien ríe último, ríe mejor!}}
+| Ganancias = 350
+|-
+| P1 = Misdreavus
+| GP1 = ?
+| NvP1 = 30
+| T1P1 = Fantasma
+| OscuroP1 = Sí
+| HabP1 = Levitación
+| ObjP1 = Hechizo
+| M1P1 = Ataque oscuro
+| M2P1 = Rayo confuso
+| M3P1 = Bola sombra
+| M4P1 = Mal de ojo
+|-
+| P2 = Linoone
+| GP2 = ♂
+| NvP2 = 35
+| T1P2 = Normal
+| ObjP2 = 
+| HabP2 = Recogida
+| M1P2 = Cosquillas
+| M2P2 = Látigo
+| M3P2 = Corte
+| M4P2 = Golpe roca
+|-
+| P3 = Skitty
+| GP3 = ♀
+| NvP3 = 35
+| T1P3 = Normal
+| ObjP3 = 
+| HabP3 = Gran encanto
+| M1P3 = Cosquillas
+| M2P3 = Gruñido
+| M3P3 = Placaje
+| M4P3 = Finta
+}}|-|Sin oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista (hombre)
+| GenEntr = Colosseum
+| Nombre = Nino<ref name="flauta"/>
+| Desafío = {{Cita 2|¡Eh, tú ¿Quieres pelea? (…) ¡Vamos allá! ¡Lucha como nunca lo has hecho!}}
+| Perder = {{Cita 2|¡Agggg!}}
+| Después = {{Cita 2|¡La próxima vez te ganaré! ¡Quien ríe último, ríe mejor!}}
+| Ganancias = 350
+|-
+| P1 = Shuppet
+| GP1 = ♂
+| NvP1 = 34
+| T1P1 = Fantasma
+| HabP1 = Insomnio
+| ObjP1 = 
+| M1P1 = Mofa
+| M2P1 = Profecía
+| M3P1 = Tinieblas
+| M4P1 = 
+|-
+| P2 = Linoone
+| GP2 = ♂
+| NvP2 = 35
+| T1P2 = Normal
+| ObjP2 = 
+| HabP2 = Recogida
+| M1P2 = Cosquillas
+| M2P2 = Látigo
+| M3P2 = Corte
+| M4P2 = Golpe roca
+|-
+| P3 = Skitty
+| GP3 = ♀
+| NvP3 = 35
+| T1P3 = Normal
+| ObjP3 = 
+| HabP3 = Gran encanto
+| M1P3 = Cosquillas
+| M2P3 = Gruñido
+| M3P3 = Placaje
+| M4P3 = Finta
+}}</tabber>
+<tabber>Con oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Patinador
+| GenEntr = Colosseum
+| Nombre = Basilio<ref name="flauta"/>
+| Desafío = {{Cita 2|¡Para ganar, hay que luchar! ¡Ponte en guardia si quieres pelear! ¡El combate POKéMON va a comenzar!}}
+| Perder = {{Cita 2|¡Aunque me hayas machacado, el combate me ha gustado!}}
+| Después = {{Cita 2|Bueno, ya nos veremos. Antes o después, nos encontraremos.}}
+| Ganancias = 210
+|-
+| P1 = Slugma
+| GP1 = ?
+| NvP1 = 30
+| T1P1 = Fuego
+| OscuroP1 = Sí
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Ataque oscuro
+| M2P1 = Lanzallamas
+| M3P1 = Lanzarrocas
+| M4P1 = Bostezo
+|-
+| P2 = Marill
+| GP2 = ♀
+| NvP2 = 34 
+| T1P2 = Agua
+| ObjP2 = 
+| HabP2 = Potencia
+| M1P2 = Canto
+| M2P2 = Portazo
+| M3P2 = Rayo burbuja
+| M4P2 = 
+|-
+| P3 = Jigglypuff
+| GP3 = ♀
+| NvP3 = 35
+| T1P3 = Normal
+| ObjP3 = 
+| HabP3 = Gran encanto
+| M1P3 = Canto
+| M2P3 = Mimético
+| M3P3 = Doblebofetón
+| M4P3 = 
+|-
+| P4 = Swablu
+| GP4 = ♂
+| NvP4 = 34
+| T1P4 = Normal
+| T2P4 = Volador
+| ObjP4 = 
+| HabP4 = Cura natural
+| M1P4 = Canto
+| M2P4 = Movimiento espejo
+| M3P4 = Derribo
+| M4P4 = 
+}}|-|Sin oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Patinador
+| GenEntr = Colosseum
+| Nombre = Basilio<ref name="flauta"/>
+| Desafío = {{Cita 2|¡Para ganar, hay que luchar! ¡Ponte en guardia si quieres pelear! ¡El combate POKéMON va a comenzar!}}
+| Perder = {{Cita 2|¡Aunque me hayas machacado, el combate me ha gustado!}}
+| Después = {{Cita 2|Bueno, ya nos veremos. Antes o después, nos encontraremos.}}
+| Ganancias = 210
+|-
+| P1 = Numel
+| GP1 = ♂
+| NvP1 = 33
+| T1P1 = Fuego
+| T2P1 = Tierra
+| ObjP1 = 
+| HabP1 = Despiste
+| M1P1 = Gruñido
+| M2P1 = Magnitud
+| M3P1 = Golpe roca
+| M4P1 = Pisotón
+|-
+| P2 = Marill
+| GP2 = ♀
+| NvP2 = 34 
+| T1P2 = Agua
+| ObjP2 = 
+| HabP2 = Potencia
+| M1P2 = Canto
+| M2P2 = Portazo
+| M3P2 = Rayo burbuja
+| M4P2 = 
+|-
+| P3 = Jigglypuff
+| GP3 = ♀
+| NvP3 = 35
+| T1P3 = Normal
+| ObjP3 = 
+| HabP3 = Gran encanto
+| M1P3 = Canto
+| M2P3 = Mimético
+| M3P3 = Doblebofetón
+| M4P3 = 
+|-
+| P4 = Swablu
+| GP4 = ♂
+| NvP4 = 34
+| T1P4 = Normal
+| T2P4 = Volador
+| ObjP4 = 
+| HabP4 = Cura natural
+| M1P4 = Canto
+| M2P4 = Movimiento espejo
+| M3P4 = Derribo
+| M4P4 = 
+}}</tabber>
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Asaltante (hombre)
+| GenEntr = Colosseum
+| Nombre = Ricky<ref name="postgame">Después de vencer a Néfiro.</ref>
+| Desafío = {{Cita 2|¡Eh, cuidado! ¡Un WAILORD justo detrás de vosotros! Vaya… ¡Ésa no se la traga nadie!}}
+| Perder = {{Cita 2|Val, vale, lo reconozco. No era muy creíble, no.}}
+| Después = {{Cita 2|Oye, ¿no pasa nada últimamente? Desde que DISCAL se marchó, esto es un aburrimiento…}}
+| Ganancias = 1020
+|-
+| P1 = Furret
+| GP1 = ♀
+| NvP1 = 50
+| T1P1 = Normal
+| ObjP1 = 
+| HabP1 = Vista lince
+| M1P1 = Cuchillada
+| M2P1 = Refuerzo
+| M3P1 = Excavar
+| M4P1 = Ladrón
+|-
+| P2 = Swellow
+| GP2 = ♂
+| NvP2 = 51
+| T1P2 = Normal
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = Agallas
+| M1P2 = Vuelo
+| M2P2 = Movimiento espejo
+| M3P2 = Daño secreto
+| M4P2 = Esfuerzo
+|-
+| P3 = Vigoroth
+| GP3 = ♂
+| NvP3 = 50
+| T1P3 = Normal
+| ObjP3 = 
+| HabP3 = Espíritu vital
+| M1P3 = Golpe cuerpo
+| M2P3 = Contador
+| M3P3 = Terremoto
+| M4P3 = Bola sombra
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Asaltante (mujer 1)
+| GenEntr = Colosseum
+| Nombre = Blanca<ref name="postgame"/>
+| Desafío = {{Cita 2|¡Eh, tú! ¿No eres el tipo tan guay del que habla todo el mundo? Pues vamos a ver si es verdad. ¡Venga!}}
+| Perder = {{Cita 2|Sí que te lo has tomado en serio!}}
+| Después = {{Cita 2|¿Qué clase de hombre trata así a una delicada chica como yo?… Lo llevas claro, majo.}}
+| Ganancias = 1080
+|-
+| P1 = Swalot
+| GP1 = ♀
+| NvP1 = 54
+| T1P1 = Veneno
+| ObjP1 = 
+| HabP1 = Lodo líquido
+| M1P1 = Bomba lodo
+| M2P1 = Bostezo
+| M3P1 = Bola sombra
+| M4P1 = Ladrón
+|-
+| P2 = Golbat
+| GP2 = ♀
+| NvP2 = 54
+| T1P2 = Veneno
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = Foco interno
+| M1P2 = Ataque ala
+| M2P2 = Mordisco
+| M3P2 = Colmillo veneno
+| M4P2 = Ladrón
+}}
+<tabber>Con oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista (hombre)
+| GenEntr = Colosseum
+| Nombre = Santiago<ref name="postgame"/>
+| Desafío = {{Cita 2|Ésta es la PLAZA LIZA. Aquí más vale estarse muy calladito. Es el punto de encuentro de lo peor del pueblo. Bueno, ya que estamos, ¿echamos un combate? (…) ¡Estupendo! Así me gusta, ocn decisión. ¡Vamos allá!}}
+| Perder = {{Cita 2|¿Que he perdido?}}
+| Después = {{Cita 2|Realmente eres muy bueno, ¡pero la próxima vez te amaso!}}
+| Ganancias = 550
+|-
+| P1 = Noctowl
+| GP1 = ?
+| NvP1 = 30
+| T1P1 = Normal
+| T2P1 = Volador
+| OscuroP1 = Sí
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Ataque oscuro
+| M2P1 = Hipnosis
+| M3P1 = Reflejo
+| M4P1 = Vuelo
+|-
+| P2 = Ledian
+| GP2 = ♀
+| NvP2 = 54
+| T1P2 = Bicho
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = Madrugar
+| M1P2 = Viento plata
+| M2P2 = Velo sagrado
+| M3P2 = Golpe aéreo
+| M4P2 = 
+|-
+| P3 = Pelipper
+| GP3 = ♂
+| NvP3 = 55
+| T1P3 = Agua
+| T2P3 = Volador
+| ObjP3 = 
+| HabP3 = Vista lince
+| M1P3 = Surf
+| M2P3 = Gruñido
+| M3P3 = Vuelo
+| M4P3 = 
+}}|-|Sin oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista (hombre)
+| GenEntr = Colosseum
+| Nombre = Santiago<ref name="postgame"/>
+| Desafío = {{Cita 2|Ésta es la PLAZA LIZA. Aquí más vale estarse muy calladito. Es el punto de encuentro de lo peor del pueblo. Bueno, ya que estamos, ¿echamos un combate? (…) ¡Estupendo! Así me gusta, ocn decisión. ¡Vamos allá!}}
+| Perder = {{Cita 2|¿Que he perdido?}}
+| Después = {{Cita 2|Realmente eres muy bueno, ¡pero la próxima vez te amaso!}}
+| Ganancias = 550
+|-
+| P1 = Dodrio
+| GP1 = ♂
+| NvP1 = 53
+| T1P1 = Normal
+| T2P1 = Volador
+| ObjP1 = 
+| HabP1 = Madrugar
+| M1P1 = Pico taladro
+| M2P1 = Gruñido
+| M3P1 = Ataque furia
+| M4P1 = 
+|-
+| P2 = Ledian
+| GP2 = ♀
+| NvP2 = 54
+| T1P2 = Bicho
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = Madrugar
+| M1P2 = Viento plata
+| M2P2 = Velo sagrado
+| M3P2 = Golpe aéreo
+| M4P2 = 
+|-
+| P3 = Pelipper
+| GP3 = ♂
+| NvP3 = 55
+| T1P3 = Agua
+| T2P3 = Volador
+| ObjP3 = 
+| HabP3 = Vista lince
+| M1P3 = Surf
+| M2P3 = Gruñido
+| M3P3 = Vuelo
+| M4P3 = 
+}}</tabber>
+<tabber>Con oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Artista
+| GenEntr = Colosseum
+| Nombre = Carmen<ref name="postgame"/>
+| Desafío = {{Cita 2|¡Eh! ¿Te apetece que te enseñe los movimientos de mis POKéMON? (…) Muy bien, muy bien. Ésa es la actitud que hay que tener. ¡Presta atención!}}
+| Perder = {{Cita 2|¡Me has dejado fuera de juego!}}
+| Después = {{Cita 2|¡Mis adorados POKéMON no han estado a la altura de los tuyos! ¡Pero la próxima vez cambiarán las cosas!}}
+| Ganancias = 848
+|-
+| P1 = Flaaffy
+| GP1 = ?
+| NvP1 = 30
+| T1P1 = Eléctrico
+| OscuroP1 = Sí
+| ObjP1 = 
+| HabP1 = Electricidad estática
+| M1P1 = Ataque oscuro
+| M2P1 = Onda trueno
+| M3P1 = Esporagodón
+| M4P1 = Impactrueno
+|-
+| P2 = Breloom
+| GP2 = ♀
+| NvP2 = 53
+| T1P2 = Planta
+| T2P2 = Lucha
+| ObjP2 = 
+| HabP2 = Efecto espora
+| M1P2 = Gigadrenado
+| M2P2 = Paralizador
+| M3P2 = Ultrapuño
+| M4P2 = Desarrollo
+}}|-|Sin oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Artista
+| GenEntr = Colosseum
+| Nombre = Carmen<ref name="postgame"/>
+| Desafío = {{Cita 2|¡Eh! ¿Te apetece que te enseñe los movimientos de mis POKéMON? (…) Muy bien, muy bien. Ésa es la actitud que hay que tener. ¡Presta atención!}}
+| Perder = {{Cita 2|¡Me has dejado fuera de juego!}}
+| Después = {{Cita 2|¡Mis adorados POKéMON no han estado a la altura de los tuyos! ¡Pero la próxima vez cambiarán las cosas!}}
+| Ganancias = 848
+|-
+| P1 = Raichu
+| GP1 = ♂
+| NvP1 = 52
+| T1P1 = Eléctrico
+| ObjP1 = 
+| HabP1 = Electricidad estática
+| M1P1 = Rayo
+| M2P1 = Onda trueno
+| M3P1 = Gruñido
+| M4P1 = Portazo
+|-
+| P2 = Breloom
+| GP2 = ♀
+| NvP2 = 53
+| T1P2 = Planta
+| T2P2 = Lucha
+| ObjP2 = 
+| HabP2 = Efecto espora
+| M1P2 = Gigadrenado
+| M2P2 = Paralizador
+| M3P2 = Ultrapuño
+| M4P2 = Desarrollo
+}}</tabber>
+<tabber>Con oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista (mujer)
+| GenEntr = Colosseum
+| Nombre = Arrate<ref name="postgame"/>
+| Desafío = {{Cita 2|¡Hables con quien hables en la PLAZA LIZA, siempre te encontrarás la misma respuesta!}}
+| Perder = {{Cita 2|¡Oh, vaya! ¿Por qué habré perdido?}}
+| Después = {{Cita 2|¡Qué combate más increíble! Me encantan los tipos fuertes. ¡ME EN-CAN-TAN! Cuando te apetezca luchar de nuevo, ya sabes donde estoy.}}
+| Ganancias = 530
+|-
+| P1 = Skiploom
+| GP1 = ?
+| NvP1 = 30
+| T1P1 = Planta
+| T2P1 = Volador
+| OscuroP1 = Sí
+| ObjP1 = 
+| HabP1 = Clorofila
+| M1P1 = Ataque oscuro
+| M2P1 = Somnífero
+| M3P1 = Esporagodón
+| M4P1 = Megaagotar
+|-
+| P2 = Gloom
+| GP2 = ♀
+| NvP2 = 52
+| T1P2 = Planta
+| T2P2 = Veneno
+| ObjP2 = 
+| HabP2 = Clorofila
+| M1P2 = Gigadrenado
+| M2P2 = Somnífero
+| M3P2 = Dulce aroma
+| M4P2 = Ácido
+|-
+| P3 = Dustox
+| GP3 = ♂
+| NvP3 = 53
+| T1P3 = Bicho
+| T2P3 = Veneno
+| ObjP3 = 
+| HabP3 = Polvo escudo
+| M1P3 = Viento plata
+| M2P3 = Psíquico
+| M3P3 = Destello
+| M4P3 = Tornado (tipo volador){{!}}{{NombreHaEs|Ráfaga de aire|Tornado}}
+}}|-|Sin oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista (mujer)
+| GenEntr = Colosseum
+| Nombre = Arrate<ref name="postgame"/>
+| Desafío = {{Cita 2|¡Hables con quien hables en la PLAZA LIZA, siempre te encontrarás la misma respuesta!}}
+| Perder = {{Cita 2|¡Oh, vaya! ¿Por qué habré perdido?}}
+| Después = {{Cita 2|¡Qué combate más increíble! Me encantan los tipos fuertes. ¡ME EN-CAN-TAN! Cuando te apetezca luchar de nuevo, ya sabes donde estoy.}}
+| Ganancias = 540
+|-
+| P1 = Sunflora
+| GP1 = ♂
+| NvP1 = 54
+| T1P1 = Planta
+| ObjP1 = 
+| HabP1 = Clorofila
+| M1P1 = Gigadrenado
+| M2P1 = Silbato
+| M3P1 = Corte
+| M4P1 = 
+|-
+| P2 = Gloom
+| GP2 = ♀
+| NvP2 = 52
+| T1P2 = Planta
+| T2P2 = Veneno
+| ObjP2 = 
+| HabP2 = Clorofila
+| M1P2 = Gigadrenado
+| M2P2 = Somnífero
+| M3P2 = Dulce aroma
+| M4P2 = Ácido
+|-
+| P3 = Dustox
+| GP3 = ♂
+| NvP3 = 53
+| T1P3 = Bicho
+| T2P3 = Veneno
+| ObjP3 = 
+| HabP3 = Polvo escudo
+| M1P3 = Viento plata
+| M2P3 = Psíquico
+| M3P3 = Destello
+| M4P3 = Tornado (tipo volador){{!}}{{NombreHaEs|Ráfaga de aire|Tornado}}
+}}</tabber>
+<tabber>Con oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Chico banda
+| GenEntr = Colosseum
+| Nombre = Ariel<ref name="postgame"/>
+| Desafío = {{Cita 2|¿Luchamos? (…) ¡Eso está hecho! ¡Aquí nadie dice que no a una pelea!}}
+| Perder = {{Cita 2|¡Aaaah! ¡Uffff!}}
+| Después = {{Cita 2|¡Eres más que fuerte! ¡Tenemos que repetirlo!}}
+| Ganancias = 896
+|-
+| P1 = Golduck
+| GP1 = ♂
+| NvP1 = 56
+| T1P1 = Agua
+| ObjP1 = 
+| HabP1 = Humedad
+| M1P1 = Hidrobomba
+| M2P1 = Psíquico
+| M3P1 = Anulación
+| M4P1 = Golpe aéreo
+|-
+| P2 = Quagsire
+| GP2 = ?
+| NvP2 = 30
+| T1P2 = Agua
+| T2P2 = Tierra
+| OscuroP2 = Sí
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Ataque oscuro
+| M2P2 = Amnesia
+| M3P2 = Portazo
+| M4P2 = Surf
+}}|-|Sin oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Chico banda
+| GenEntr = Colosseum
+| Nombre = Ariel<ref name="postgame"/>
+| Desafío = {{Cita 2|¿Luchamos? (…) ¡Eso está hecho! ¡Aquí nadie dice que no a una pelea!}}
+| Perder = {{Cita 2|¡Aaaah! ¡Uffff!}}
+| Después = {{Cita 2|¡Eres más que fuerte! ¡Tenemos que repetirlo!}}
+| Ganancias = 896
+|-
+| P1 = Golduck
+| GP1 = ♂
+| NvP1 = 56
+| T1P1 = Agua
+| ObjP1 = 
+| HabP1 = Humedad
+| M1P1 = Hidrobomba
+| M2P1 = Psíquico
+| M3P1 = Anulación
+| M4P1 = Golpe aéreo
+|-
+| P2 = Seadra
+| GP2 = ♂
+| NvP2 = 55
+| T1P2 = Agua
+| ObjP2 = 
+| HabP2 = Punto tóxico
+| M1P2 = Hidrobomba
+| M2P2 = Agilidad
+| M3P2 = Anulación
+| M4P2 = Ciclón
+}}</tabber>
+<tabber>Con oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista (hombre)
+| GenEntr = Colosseum
+| Nombre = Nino<ref name="postgame"/>
+| Desafío = {{Cita 2|¡Eh, tú ¿Quieres pelea? (…) ¡Vamos allá! ¡Lucha como nunca lo has hecho!}}
+| Perder = {{Cita 2|¡Agggg!}}
+| Después = {{Cita 2|¡La próxima vez te ganaré! ¡Quien ríe último, ríe mejor!}}
+| Ganancias = 510
+|-
+| P1 = Misdreavus
+| GP1 = ?
+| NvP1 = 30
+| T1P1 = Fantasma
+| OscuroP1 = Sí
+| ObjP1 = Hechizo
+| HabP1 = Levitación
+| M1P1 = Ataque oscuro
+| M2P1 = Rayo confuso
+| M3P1 = Mal de ojo
+| M4P1 = Bola sombra
+|-
+| P2 = Linoone
+| GP2 = ♂
+| NvP2 = 51
+| T1P2 = Normal
+| ObjP2 = 
+| HabP2 = Recogida
+| M1P2 = Cosquillas
+| M2P2 = Látigo
+| M3P2 = Golpes furia
+| M4P2 = Golpe roca
+|-
+| P3 = Delcatty
+| GP3 = ♀
+| NvP3 = 51
+| T1P3 = Normal
+| ObjP3 = 
+| HabP3 = Gran encanto
+| M1P3 = Cosquillas
+| M2P3 = Gruñido
+| M3P3 = Doble filo
+| M4P3 = Finta
+}}|-|Sin oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista (hombre)
+| GenEntr = Colosseum
+| Nombre = Nino<ref name="postgame"/>
+| Desafío = {{Cita 2|¡Eh, tú ¿Quieres pelea? (…) ¡Vamos allá! ¡Lucha como nunca lo has hecho!}}
+| Perder = {{Cita 2|¡Agggg!}}
+| Después = {{Cita 2|¡La próxima vez te ganaré! ¡Quien ríe último, ríe mejor!}}
+| Ganancias = 510
+|-
+| P1 = Banette
+| GP1 = ♂
+| NvP1 = 50
+| T1P1 = Fantasma
+| ObjP1 = 
+| HabP1 = Insomnio
+| M1P1 = Mofa
+| M2P1 = Rencor
+| M3P1 = Profecía
+| M4P1 = Bola sombra
+|-
+| P2 = Linoone
+| GP2 = ♂
+| NvP2 = 51
+| T1P2 = Normal
+| ObjP2 = 
+| HabP2 = Recogida
+| M1P2 = Cosquillas
+| M2P2 = Látigo
+| M3P2 = Golpes furia
+| M4P2 = Golpe roca
+|-
+| P3 = Delcatty
+| GP3 = ♀
+| NvP3 = 51
+| T1P3 = Normal
+| ObjP3 = 
+| HabP3 = Gran encanto
+| M1P3 = Cosquillas
+| M2P3 = Gruñido
+| M3P3 = Doble filo
+| M4P3 = Finta
+}}</tabber>
+<tabber>Con oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Patinador
+| GenEntr = Colosseum
+| Nombre = Basilio<ref name="postgame"/>
+| Desafío = {{Cita 2|¡Para ganar, hay que luchar! ¡Ponte en guardia si quieres pelear! ¡El combate POKéMON va a comenzar!}}
+| Perder = {{Cita 2|¡Aunque me hayas machacado, el combate me ha gustado}}
+| Después = {{Cita 2|Bueno, ya nos veremos. Antes o después, nos encontraremos.}}
+| Ganancias = 306
+|-
+| P1 = Slugma
+| GP1 = ?
+| NvP1 = 30
+| T1P1 = Fuego
+| OscuroP1 = Sí
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Ataque oscuro
+| M2P1 = Lanzarrocas
+| M3P1 = Bostezo
+| M4P1 = Lanzallamas
+|-
+| P2 = Azumarill
+| GP2 = ♀
+| NvP2 = 50
+| T1P2 = Agua
+| ObjP2 = 
+| HabP2 = Potencia
+| M1P2 = Canto
+| M2P2 = Doble filo
+| M3P2 = Surf
+| M4P2 = 
+|-
+| P3 = Wigglytuff
+| GP3 = ♀
+| NvP3 = 51
+| T1P3 = Normal
+| ObjP3 = 
+| HabP3 = Gran encanto
+| M1P3 = Canto
+| M2P3 = Mimético
+| M3P3 = Doblebofetón
+| M4P3 = Vozarrón
+|-
+| P4 = Altaria
+| GP4 = ♂
+| NvP4 = 50
+| T1P4 = Dragón
+| T2P4 = Volador
+| ObjP4 = 
+| HabP4 = Cura natural
+| M1P4 = Canto
+| M2P4 = Movimiento espejo
+| M3P4 = Derribo
+| M4P4 = Canto mortal
+}}|-|Sin oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Patinador
+| GenEntr = Colosseum
+| Nombre = Basilio<ref name="postgame"/>
+| Desafío = {{Cita 2|¡Para ganar, hay que luchar! ¡Ponte en guardia si quieres pelear! ¡El combate POKéMON va a comenzar!}}
+| Perder = {{Cita 2|¡Aunque me hayas machacado, el combate me ha gustado}}
+| Después = {{Cita 2|Bueno, ya nos veremos. Antes o después, nos encontraremos.}}
+| Ganancias = 306
+|-
+| P1 = Camerupt
+| GP1 = ♂
+| NvP1 = 49
+| T1P1 = Fuego
+| T2P1 = Tierra
+| ObjP1 = 
+| HabP1 = Escudo magma
+| M1P1 = Gruñido
+| M2P1 = Estallido
+| M3P1 = Golpe roca
+| M4P1 = Derribo
+|-
+| P2 = Azumarill
+| GP2 = ♀
+| NvP2 = 50
+| T1P2 = Agua
+| ObjP2 = 
+| HabP2 = Potencia
+| M1P2 = Canto
+| M2P2 = Doble filo
+| M3P2 = Surf
+| M4P2 = 
+|-
+| P3 = Wigglytuff
+| GP3 = ♀
+| NvP3 = 51
+| T1P3 = Normal
+| ObjP3 = 
+| HabP3 = Gran encanto
+| M1P3 = Canto
+| M2P3 = Mimético
+| M3P3 = Doblebofetón
+| M4P3 = Vozarrón
+|-
+| P4 = Altaria
+| GP4 = ♂
+| NvP4 = 50
+| T1P4 = Dragón
+| T2P4 = Volador
+| ObjP4 = 
+| HabP4 = Cura natural
+| M1P4 = Canto
+| M2P4 = Movimiento espejo
+| M3P4 = Derribo
+| M4P4 = Canto mortal
+}}</tabber>
+
+=== En Pokémon XD: Tempestad Oscura ===
+{{TE/Encabezado}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Cail
+| GenEntr = XD
+| Nombre = 
+| Desafío = {{Cita 2|Ahí va la CAROL como una exhalación. Siempre en busca de la última noticia. ¿Eh? ¿Qué te pasa a ti, chaval? ¿Es que no sabes quien soy? Soy CAIL. ¡Me llaman el guardián de PIRITA! ¡Je, je! El brillo de esa mirada tuya me dice que estás deseando enfrentarte a mí. ¡Si lo que quieres es luchar, aquí estoy yo! '''Al responder "Sí"''': ¡Muy bien, ahora comprenderás por qué me llaman CAIL, el guardián de PIRITA!}}
+| Perder = {{Cita 2|¡Buoooo!}}
+| Después = {{Cita 2|¡Sí, debo reconocerlo, chico! Hay que ser bueno para vencer a CAIL, el guardián de PIRITA.}}
+| Ganancias = 480
+|-
+| P1 = Ralts
+| GP1 = ♀
+| NvP1 = 16
+| T1P1 = Psíquico
+| ObjP1 = 
+| HabP1 = Rastro
+| M1P1 = Gruñido
+| M2P1 = Confusión
+| M3P1 = Pantalla luz
+| M4P1 = 
+|-
+| P2 = Snubbull
+| GP2 = ♂
+| NvP2 = 16
+| T1P2 = Normal
+| ObjP2 = 
+| HabP2 = Fuga
+| M1P2 = Mordisco
+| M2P2 = Placaje
+| M3P2 = Rugido
+| M4P2 = Cara susto
+|-
+| P3 = Houndour
+| GP3 = ♀
+| NvP3 = 16
+| T1P3 = Siniestro
+| T2P3 = Fuego
+| ObjP3 = 
+| HabP3 = Absor. fuego
+| M1P3 = Mordisco
+| M2P3 = Ascuas
+| M3P3 = Rugido
+| M4P3 = Malicioso
+|-
+| P4 = Seedot
+| GP4 = ♂
+| NvP4 = 16
+| T1P4 = Planta
+| ObjP4 = 
+| HabP4 = Clorofila
+| M1P4 = Venganza
+| M2P4 = Recurrente
+| M3P4 = Desarrollo
+| M4P4 = Fortaleza
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Trabajador
+| GenEntr = XD
+| Nombre = Buqueo
+| Desafío = {{Cita 2|Bueno, será mejor que me vuelva al hotel a descansar un poco. Aunque antes quizás me venga bien un poco de ejercicio. Así se duerme mejor. Dime, chaval, ¿un combate rápidito? '''Al responder "Sí"''': ¡Bien, bien! ¡Vamos a sudar un poquito!}}
+| Perder = {{Cita 2|He perdido… ¡Con tanta araña, se me han caído las mallas!}}
+| Después = {{Cita 2|Eres más duro de lo que pensaba. Me he llevado una sorpresa. Deberías acercarte a la PLAZA LIZA que hay más adelante. Allí vas a sudar aunque no quieras.}}
+| Ganancias = 320
+|-
+| P1 = Spoink
+| GP1 = ♂
+| NvP1 = 16
+| T1P1 = Psíquico
+| ObjP1 = 
+| HabP1 = Sebo
+| M1P1 = Salpicadura
+| M2P1 = Rastreo
+| M3P1 = Psicoonda
+| M4P1 = Reflejo
+|-
+| P2 = Magnemite
+| NvP2 = 16
+| T1P2 = Eléctrico
+| T2P2 = Acero
+| ObjP2 = 
+| HabP2 = Robustez
+| M1P2 = Impactrueno
+| M2P2 = Bomba sónica
+| M3P2 = Eco metálico
+| M4P2 = Placaje
+|-
+| P3 = Numel
+| GP3 = ♂
+| NvP3 = 16
+| T1P3 = Fuego
+| T2P3 = Tierra
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Ascuas
+| M2P3 = Placaje
+| M3P3 = Gruñido
+| M4P3 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista
+| GenEntr = XD
+| Nombre = Margo
+| Desafío = {{Cita 2|¡Yo nunca tengo en cuenta contra quién lucho! ¡Me da igual si son niños! ¡Yo lucho con todas mis ganas!}}
+| Perder = {{Cita 2|Vale, me has ganado. ¡Pero yo no me callo!}}
+| Después = {{Cita 2|Eh, tú… ¿Quién te crees que eres? ¡No pienses que vas a ganarme siempre, chaval!}}
+| Ganancias = 160
+|-
+| P1 = Slugma
+| GP1 = ♀
+| NvP1 = 16
+| T1P1 = Fuego
+| ObjP1 = 
+| HabP1 = Cuerpo llama
+| M1P1 = Lanzarrocas
+| M2P1 = Ascuas
+| M3P1 = Polución
+| M4P1 = Bostezo
+|-
+| P2 = Natu
+| GP2 = ♀
+| NvP2 = 16
+| T1P2 = Psíquico
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = Sincronía
+| M1P2 = Pantalla luz
+| M2P2 = Malicioso
+| M3P2 = Picotazo
+| M4P2 = 
+|-
+| P3 = Oddish
+| GP3 = ♀
+| NvP3 = 16
+| T1P3 = Planta
+| T2P3 = Veneno
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Absorber
+| M2P3 = Paralizador
+| M3P3 = Dulce aroma
+| M4P3 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Asaltante (mujer) (1)
+| GenEntr = XD
+| Nombre = Carmen
+| Desafío = {{Cita 2|Ésta es la PLAZA LIZA, el mejor lugar para una paliza. No te quejes si de repente alguien te reta a un combate. }}
+| Perder = {{Cita 2|No me gusta que me ignoren. ¡Quítate los cascos!}}
+| Después = {{Cita 2|Si de repente te entran ganas de luchar, ya sabes donde estamos. ¡Estamos siempre aquí!}}
+| Ganancias = 340
+|-
+| P1 = Shuppet
+| GP1 = ♀
+| NvP1 = 16
+| T1P1 = Fantasma
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Tinieblas
+| M2P1 = Chirrido
+| M3P1 = Desarme
+| M4P1 = 
+|-
+| P2 = Ledyba
+| GP2 = ♀
+| NvP2 = 16
+| T1P2 = Bicho
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = Madrugar
+| M1P2 = Puño cometa
+| M2P2 = Supersónico
+| M3P2 = Placaje
+| M4P2 = Pantalla luz
+|-
+| P3 = Remoraid
+| GP3 = ♂
+| NvP3 = 16
+| T1P3 = Agua
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Fijar blanco
+| M2P3 = Pistola agua
+| M3P3 = 
+| M4P3 = 
+|-
+| P4 = Togepi
+| GP4 = ♀
+| NvP4 = 17
+| T1P4 = Normal
+| ObjP4 = 
+| HabP4 = Dicha
+| M1P4 = Picotazo
+| M2P4 = Beso dulce
+| M3P4 = Encanto
+| M4P4 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Cazador
+| GenEntr = XD
+| Nombre = Luis
+| Desafío = {{Cita 2|¡Ésta es la PLAZA LIZA! Aquí se respeta la tradición. ¡Saludos breves y combates duros!}}
+| Perder = {{Cita 2|¡He perdido por paquete! La próxima vez traigo mis rodilleras.}}
+| Después = {{Cita 2|Si alguien te reta a un combate aquí en la PLAZA LIZA, tienes que apechugar. Ésa es la regla. ¡Y si no, no haber venido!}}
+| Ganancias = 272
+|-
+| P1 = Zigzagoon
+| GP1 = ♀
+| NvP1 = 17
+| T1P1 = Normal
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Rastreo
+| M2P1 = Ataque arena
+| M3P1 = Placaje
+| M4P1 = Látigo
+|-
+| P2 = Whismur
+| GP2 = ♂
+| NvP2 = 17
+| T1P2 = Normal
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Alboroto
+| M2P2 = Aullido
+| M3P2 = Impresionar
+| M4P2 = 
+|-
+| P3 = Aipom
+| GP3 = ♂
+| NvP3 = 17
+| T1P3 = Normal
+| ObjP3 = 
+| HabP3 = Fuga
+| M1P3 = Arañazo
+| M2P3 = Impresionar
+| M3P3 = Ataque arena
+| M4P3 = Látigo
+|-
+| P4 = Dunsparce
+| GP4 = ♀
+| NvP4 = 17
+| T1P4 = Normal
+| ObjP4 = 
+| HabP4 = Dicha
+| M1P4 = Golpe roca
+| M2P4 = Ladrón
+| M3P4 = Rizo defensa
+| M4P4 = Furia
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Asaltante (hombre)
+| GenEntr = XD
+| Nombre = Miguel
+| Desafío = {{Cita 2|¿Quieres luchar conmigo? Lo sé. Yo también lo estoy deseando.}}
+| Perder = {{Cita 2|¡Qué fuerte, quillo! Me has ganado… porque tú lo vales.}}
+| Después = {{Cita 2|¡No está mal! ¡Pero la próxima vez cambiarán las tornas!}}
+| Ganancias = 340
+|-
+| P1 = Swinub
+| GP1 = ♀
+| NvP1 = 17
+| T1P1 = Hielo
+| T2P1 = Tierra
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Nieve polvo
+| M2P1 = Rastreo
+| M3P1 = Placaje
+| M4P1 = 
+|-
+| P2 = Bagon
+| GP2 = ♀
+| NvP2 = 17
+| T1P2 = Dragón
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Golpe cabeza
+| M2P2 = Malicioso
+| M3P2 = Mordisco
+| M4P2 = Furia
+|-
+| P3 = Murkrow
+| GP3 = ♂
+| NvP3 = 17
+| T1P3 = Siniestro
+| T2P3 = Volador
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Persecución
+| M2P3 = Impresionar
+| M3P3 = Picotazo
+| M4P3 = 
+|-
+| P4 = Clamperl
+| GP4 = ♀
+| NvP4 = 17
+| T1P4 = Agua
+| ObjP4 = 
+| HabP4 = 
+| M1P4 = Def. férrea
+| M2P4 = Torbellino (tipo agua){{!}}{{NombreHaEs|Remolino|Torbellino}}
+| M3P4 = Pistola agua
+| M4P4 = Tenaza
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Culturista (hombre)
+| GenEntr = XD
+| Nombre = David
+| Desafío = {{Cita 2|¡Bonjour! ¿No lo sabías? ¡Mis POKéMON y yo nos llevamos muy bien! ¡Dudo que alguien pueda ganarnos! ¡Vamos!}}
+| Perder = {{Cita 2|Me han dicho que tengo que pensar en mi futuro… ¡Pero con estos pelos a quién le importa!}}
+| Después = {{Cita 2|Hay algo que falla aquí. La pitonisa FORTUNATA tiene reputación de no fallar nunca.}}
+| Ganancias = 708
+|-
+| P1 = Machop
+| GP1 = ♂
+| NvP1 = 17
+| T1P1 = Lucha
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Golpe karate
+| M2P1 = Foco energía
+| M3P1 = Pantalla luz
+| M4P1 = Patada baja
+|-
+| P2 = Tentacool
+| GP2 = ♂
+| NvP2 = 17
+| T1P2 = Agua
+| T2P2 = Veneno
+| ObjP2 = 
+| HabP2 = Lodo líquido
+| M1P2 = Restricción
+| M2P2 = Supersónico
+| M3P2 = Picotazo ven
+| M4P2 = 
+}}
+
+==== Revanchas ====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Cail
+| GenEntr = XD
+| Nombre = <ref name="Oasis">Después de rescatar a todos los habitantes de [[Ciudad Oasis]].</ref>
+| Desafío = {{Cita 2|¡Je, je! El brillo de esa mirada tuya me dice que estás deseando enfrentarte a mí. ¡Si lo que quieres es luchar, aquí estoy yo! '''Al responder "Sí"''': ¡Muy bien! ¡Ahora comprenderás por qué me llaman CAIL el guardián de PIRITA!}}
+| Perder = {{Cita 2|¡Guaauu! ¡Pensaba que mi equipo estaba lo suficientemente preparado!}}
+| Después = {{Cita 2|¡Sí, debo reconocerlo, chico! Hay que ser muy bueno para ganara a CAIL, el guardián de PIRITA.}}
+| Ganancias = 600
+|-
+| P1 = Kirlia
+| GP1 = ♀
+| NvP1 = 20
+| T1P1 = Psíquico
+| ObjP1 = 
+| HabP1 = Rastro
+| M1P1 = Gruñido
+| M2P1 = Confusión
+| M3P1 = Pantalla luz
+| M4P1 = 
+|-
+| P2 = Snubbull
+| GP2 = ♂
+| NvP2 = 20
+| T1P2 = Normal
+| ObjP2 = 
+| HabP2 = Intimidación
+| M1P2 = Mordisco
+| M2P2 = Placaje
+| M3P2 = Rugido
+| M4P2 = Cara susto
+|-
+| P3 = Houndour
+| GP3 = ♀
+| NvP3 = 20
+| T1P3 = Siniestro
+| T2P3 = Fuego
+| ObjP3 = 
+| HabP3 = Absor. fuego
+| M1P3 = Mordisco
+| M2P3 = Ascuas
+| M3P3 = Rugido
+| M4P3 = Malicioso
+|-
+| P4 = Nuzleaf
+| GP4 = ♂
+| NvP4 = 20
+| T1P4 = Planta
+| T2P4 = Siniestro
+| ObjP4 = 
+| HabP4 = Clorofila
+| M1P4 = Venganza
+| M2P4 = Recurrente
+| M3P4 = Desarrollo
+| M4P4 = Fortaleza
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista
+| GenEntr = XD
+| Nombre = Margo<ref name="Oasis"/>
+| Desafío = {{Cita 2|¡Yo nunca tengo en cuenta contra quién lucho! ¡Me da igual si son niños! ¡Yo lucho con todas mis ganas!}}
+| Perder = {{Cita 2|Vale, me has ganado. ¡Pero yo no me callo!}}
+| Después = {{Cita 2|Eh, tú… ¿Quién te crees que eres? ¡No pienses que vas a ganarme siempre, chaval!}}
+| Ganancias = 230
+|-
+| P1 = Slugma
+| GP1 = ♀
+| NvP1 = 23
+| T1P1 = Fuego
+| ObjP1 = 
+| HabP1 = Cuerpo llama
+| M1P1 = Lanzarrocas
+| M2P1 = Ascuas
+| M3P1 = Polución
+| M4P1 = Bostezo
+|-
+| P2 = Natu
+| GP2 = ♀
+| NvP2 = 23
+| T1P2 = Psíquico
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = Sincronía
+| M1P2 = Picotazo
+| M2P2 = Pantalla luz
+| M3P2 = Malicioso
+| M4P2 = Picotazo
+|-
+| P3 = Gloom
+| GP3 = ♀
+| NvP3 = 23
+| T1P3 = Planta
+| T2P3 = Veneno
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Absorber
+| M2P3 = Paralizador
+| M3P3 = Dulce aroma
+| M4P3 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Asaltante (mujer) (1)
+| GenEntr = XD
+| Nombre = Carmen<ref name="Oasis"/>
+| Desafío = {{Cita 2|Ésta es la PLAZA LIZA, el mejor lugar para una paliza. No te quejes si de repente alguien te reta a un combate.}}
+| Perder = {{Cita 2|No me gusta que me ignoren. ¡Quítate los cascos!}}
+| Después = {{Cita 2|Si de repente te entran ganas de luchar, ya sabes dónde estamos. ¡Estamos siempre aquí!}}
+| Ganancias = 460
+|-
+| P1 = Shuppet
+| GP1 = ♀
+| NvP1 = 23
+| T1P1 = Fantasma
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Tinieblas
+| M2P1 = Chirrido
+| M3P1 = Desarme
+| M4P1 = 
+|-
+| P2 = Ledyba
+| GP2 = ♀
+| NvP2 = 23
+| T1P2 = Bicho
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = Madrugar
+| M1P2 = Puño cometa
+| M2P2 = Supersónico
+| M3P2 = Placaje
+| M4P2 = Pantalla luz
+|-
+| P3 = Remoraid
+| GP3 = ♂
+| NvP3 = 23
+| T1P3 = Agua
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Fijar blanco
+| M2P3 = Pistola agua
+| M3P3 = 
+| M4P3 = 
+|-
+| P4 = Togetic
+| GP4 = ♀
+| NvP4 = 23
+| T1P4 = Normal
+| T2P4 = Volador
+| ObjP4 = 
+| HabP4 = Dicha
+| M1P4 = Picotazo
+| M2P4 = Beso dulce
+| M3P4 = Encanto
+| M4P4 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Culturista (hombre)
+| GenEntr = XD
+| Nombre = David<ref name="Oasis"/>
+| Desafío = {{Cita 2|¡Bonjour! ¿No lo sabías? ¡Mis POKéMON y yo nos llevamos muy bien! ¡Dudo que alguien pueda ganarnos!}}
+| Perder = {{Cita 2|Me han dicho que tengo que pensar en mi futuro… ¡Pero con estos pelos a quién le importa!}}
+| Después = {{Cita 2|Hay algo que falla aquí. La pitonisa FORTUNATA tiene reputación de no fallar nunca.}}
+| Ganancias = 552
+|-
+| P1 = Machop
+| GP1 = ♂
+| NvP1 = 23
+| T1P1 = Lucha
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Golpe karate
+| M2P1 = Foco energía
+| M3P1 = Pantalla luz
+| M4P1 = Patada baja
+|-
+| P2 = Tentacool
+| GP2 = ♂
+| NvP2 = 23
+| T1P2 = Agua
+| T2P2 = Veneno
+| ObjP2 = 
+| HabP2 = Lodo líquido
+| M1P2 = Restricción
+| M2P2 = Supersónico
+| M3P2 = Picotazo ven
+| M4P2 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Asaltante (hombre)
+| GenEntr = XD
+| Nombre = Miguel<ref name="Oasis"/>
+| Desafío = {{Cita 2|¿Quieres luchar conmigo? Lo sé. Yo también lo estoy deseando.}}
+| Perder = {{Cita 2|¡Qué fuerte, quillo! Me has ganado… Porque tú lo vales.}}
+| Después = {{Cita 2|¡No está mal! ¡Pero la próxima vez cambiarán las tornas!}}
+| Ganancias = 460
+|-
+| P1 = Swinub
+| GP1 = ♀
+| NvP1 = 23
+| T1P1 = Hielo
+| T2P1 = Tierra
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Aguante
+| M2P1 = Nieve polvo
+| M3P1 = Rastreo
+| M4P1 = Placaje
+|-
+| P2 = Bagon
+| GP2 = ♀
+| NvP2 = 23
+| T1P2 = Dragón
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Foco energía
+| M2P2 = Golpe cabeza
+| M3P2 = Malicioso
+| M4P2 = Mordisco
+|-
+| P3 = Murkrow
+| GP3 = ♂
+| NvP3 = 23
+| T1P3 = Siniestro
+| T2P3 = Volador
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Niebla
+| M2P3 = Persecución
+| M3P3 = Impresionar
+| M4P3 = Picotazo
+|-
+| P4 = Clamperl
+| GP4 = ♀
+| NvP4 = 23
+| T1P4 = Agua
+| ObjP4 = 
+| HabP4 = 
+| M1P4 = Def. férrea
+| M2P4 = Torbellino (tipo agua){{!}}{{NombreHaEs|Remolino|Torbellino}}
+| M3P4 = Pistola agua
+| M4P4 = Tenaza
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Cazador
+| GenEntr = XD
+| Nombre = Luis<ref name="Oasis"/>
+| Desafío = {{Cita 2|¡Ésta es la PLAZA LIZA! Aquí se respeta la tradición. ¡Saludos breves y combates duros!}}
+| Perder = {{Cita 2|¡He perdido por paquete! La próxima vez me traigo mis rodilleras.}}
+| Después = {{Cita 2|Si alguien te reta a un combate aquí en la PLAZA LIZA, tienes que apechugar. Ésa es la regla. ¡Y si no, no haber venido!}}
+| Ganancias = 368
+|-
+| P1 = Linoone
+| GP1 = ♀
+| NvP1 = 23
+| T1P1 = Normal
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Chapoteolodo
+| M2P1 = Rastreo
+| M3P1 = Ataque arena
+| M4P1 = Golpe cabeza
+|-
+| P2 = Loudred
+| GP2 = ♂
+| NvP2 = 23
+| T1P2 = Normal
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Supersónico
+| M2P2 = Aullido
+| M3P2 = Impresionar
+| M4P2 = Alboroto
+|-
+| P3 = Aipom
+| GP3 = ♂
+| NvP3 = 23
+| T1P3 = Normal
+| ObjP3 = 
+| HabP3 = Fuga
+| M1P3 = Arañazo
+| M2P3 = Impresionar
+| M3P3 = Ataque arena
+| M4P3 = Látigo
+|-
+| P4 = Dunsparce
+| GP4 = ♀
+| NvP4 = 23
+| T1P4 = Normal
+| ObjP4 = 
+| HabP4 = Dicha
+| M1P4 = Golpe roca
+| M2P4 = Rencor
+| M3P4 = Rizo defensa
+| M4P4 = Furia
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Cail
+| GenEntr = XD
+| Nombre = <ref>Después de recuperar a [[Bonsly]].</ref>
+| Desafío = {{Cita 2|¡Eh, chico! ¡Parece que andas con prisas otra vez! ¡Pero déjame decirte que, porque me ganaras ayer, no me vas a ganar hoy! Me he replanteado mi manera de entrenarme. ¿Qué tal un combate y la probamos? '''Al decir "Sí"''': ¡Muy bien! ¡Yo, CAIL, te mostraré hasta dónde llega mi habilidad!}}
+| Perder = {{Cita 2|¡Guaauu! ¡Pensaba que mi equipo estaba lo suficientemente preparado!}}
+| Después = {{Cita 2|¡Chico! ¡Eres muy bueno! ¡Tienes que serlo para haber ganado a CAIL, con todo lo que me he estado entrenando!}}
+| Ganancias = 780
+|-
+| P1 = Kirlia
+| GP1 = ♀
+| NvP1 = 26
+| T1P1 = Psíquico
+| ObjP1 = 
+| HabP1 = Rastro
+| M1P1 = Gruñido
+| M2P1 = Confusión
+| M3P1 = Pantalla luz
+| M4P1 = 
+|-
+| P2 = Granbull
+| GP2 = ♂
+| NvP2 = 26
+| T1P2 = Normal
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Mordisco
+| M2P2 = Placaje
+| M3P2 = Rugido
+| M4P2 = Cara susto
+|-
+| P3 = Houndoom
+| GP3 = ♀
+| NvP3 = 26
+| T1P3 = Siniestro
+| T2P3 = Fuego
+| ObjP3 = 
+| HabP3 = Absor. fuego
+| M1P3 = Mordisco
+| M2P3 = Ascuas
+| M3P3 = Rugido
+| M4P3 = Malicioso
+|-
+| P4 = Nuzleaf
+| GP4 = ♂
+| NvP4 = 26
+| T1P4 = Planta
+| T2P4 = Siniestro
+| ObjP4 = 
+| HabP4 = Clorofila
+| M1P4 = Venganza
+| M2P4 = Recurrente
+| M3P4 = Desarrollo
+| M4P4 = Fortaleza
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Cail
+| GenEntr = XD
+| Nombre = <ref name="final">Después de derrotar al [[Maestro Avavil]] por primera vez y ver los créditos.</ref>
+| Desafío = {{Cita 2|Me he replanteado mi manera de entrenarme. ¿Qué tal un combate y la probamos? '''Al responder "Sí"''': ¡Muy bien! ¡Yo, CAIL, te mostraré hasta dónde llega mi habilidad!}}
+| Perder = {{Cita 2|¡Buoooo!}}
+| Después = {{Cita 2|¡Chico! ¡Eres muy bueno! ¡Tienes que serlo para haber ganado a CAIL, con todo lo que me he estado entrenando!}}
+| Ganancias = 1500
+|-
+| P1 = Gardevoir
+| GP1 = ♀
+| NvP1 = 50
+| T1P1 = Psíquico
+| ObjP1 = 
+| HabP1 = Rastro
+| M1P1 = Puño fuego
+| M2P1 = Psíquico
+| M3P1 = Puño trueno
+| M4P1 = Puño hielo
+|-
+| P2 = Granbull
+| GP2 = ♂
+| NvP2 = 50
+| T1P2 = Normal
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Mordisco
+| M2P2 = Bola sombra
+| M3P2 = Demolición
+| M4P2 = Cara susto
+|-
+| P3 = Shiftry
+| GP3 = ♂
+| NvP3 = 50
+| T1P3 = Planta
+| T2P3 = Siniestro
+| ObjP3 = 
+| HabP3 = Clorofila
+| M1P3 = Día soleado
+| M2P3 = Bola sombra
+| M3P3 = Golpe aéreo
+| M4P3 = Rayo solar
+|-
+| P4 = Houndoom
+| GP4 = ♀
+| NvP4 = 50
+| T1P4 = Siniestro
+| T2P4 = Fuego
+| ObjP4 = 
+| HabP4 = Absor. fuego
+| M1P4 = Mordisco
+| M2P4 = Lanzallamas
+| M3P4 = Bomba lodo
+| M4P4 = Rayo solar
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Trabajador
+| GenEntr = XD
+| Nombre = Buqueo<ref name="final"/>
+| Desafío = {{Cita 2|Bueno, será mejor que me vuelva al hotel a descansar un poco. Aunque antes quizás me venga bien un poco de ejercicio. Así se duerme mejor. Dime, chaval, ¿un combate rapidito? '''Al responder "Sí"''': ¡Bien, bien! ¡Vamos a sudar un poquito!}}
+| Perder = {{Cita 2|He perdido… ¡Con tanta araña, se me han caído las mallas!}}
+| Después = {{Cita 2|Eres más bueno de lo que pensaba. Me he llevado una sorpresa. Deberías acercarte a la PLAZA LIZA que hay más adelante. Allí vas a sudar aunque no quieras.}}
+| Ganancias = 1000
+|-
+| P1 = Grumpig
+| GP1 = ♂
+| NvP1 = 50
+| T1P1 = Psíquico
+| ObjP1 = 
+| HabP1 = Sebo
+| M1P1 = Ronquido
+| M2P1 = Descanso
+| M3P1 = Psíquico
+| M4P1 = Capa mágica
+|-
+| P2 = Magneton
+| NvP2 = 50
+| T1P2 = Eléctrico
+| T2P2 = Acero
+| ObjP2 = 
+| HabP2 = Robustez
+| M1P2 = Triataque
+| M2P2 = Fijar blanco
+| M3P2 = Trueno
+| M4P2 = Onda trueno
+|-
+| P3 = Numel
+| GP3 = ♂
+| NvP3 = 50
+| T1P3 = Fuego
+| T2P3 = Tierra
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Doble filo
+| M2P3 = Lanzallamas
+| M3P3 = Terremoto
+| M4P3 = Amnesia
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista
+| GenEntr = XD
+| Nombre = Margo<ref name="final"/>
+| Desafío = {{Cita 2|¡Yo nunca tengo en cuenta contra quién lucho! ¡Me da igual si son niños! ¡Yo lucho con todas mis ganas!}}
+| Perder = {{Cita 2|Vale, me has ganado. ¡Pero yo no me callo!}}
+| Después = {{Cita 2|Eh, tú… ¿Quién te crees que eres? ¡No pienses que vas a ganarme siempre, chaval!}}
+| Ganancias = 500
+|-
+| P1 = Magcargo
+| GP1 = ♀
+| NvP1 = 50
+| T1P1 = Fuego
+| T2P1 = Roca
+| ObjP1 = 
+| HabP1 = Cuerpo llama
+| M1P1 = Avalancha
+| M2P1 = Lanzallamas
+| M3P1 = Golpe cuerpo
+| M4P1 = Bostezo
+|-
+| P2 = Xatu
+| GP2 = ♀
+| NvP2 = 50
+| T1P2 = Psíquico
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = Sincronía
+| M1P2 = Golpe cuerpo
+| M2P2 = Pantalla luz
+| M3P2 = Psíquico
+| M4P2 = Bola sombra
+|-
+| P3 = Vileplume
+| GP3 = ♀
+| NvP3 = 50
+| T1P3 = Planta
+| T2P3 = Veneno
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Gigadrenado
+| M2P3 = Paralizador
+| M3P3 = Bomba lodo
+| M4P3 = Doble filo
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Asaltante (mujer) (1)
+| GenEntr = XD
+| Nombre = Carmen<ref name="final"/>
+| Desafío = {{Cita 2|Ésta es la PLAZA LIZA, el mejor lugar para una paliza. No te quejes si de repente alguien te reta a un combate.}}
+| Perder = {{Cita 2|No me gusta que me ignoren. ¡Quítate los cascos!}}
+| Después = {{Cita 2|Si de repente te entran ganas de luchar, ya sabes dónde estamos. ¡Estamos siempre aquí!}}
+| Ganancias = 1000
+|-
+| P1 = Banette
+| GP1 = ♀
+| NvP1 = 50
+| T1P1 = Fantasma
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Rayo
+| M2P1 = Bola sombra
+| M3P1 = Fuego fatuo
+| M4P1 = Psíquico
+|-
+| P2 = Ledian
+| GP2 = ♀
+| NvP2 = 50
+| T1P2 = Bicho
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = Madrugar
+| M1P2 = Golpe aéreo
+| M2P2 = Puño trueno
+| M3P2 = Psicorrayo
+| M4P2 = Pantalla luz
+|-
+| P3 = Octillery
+| GP3 = ♂
+| NvP3 = 50
+| T1P3 = Agua
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Bomba lodo
+| M2P3 = Pulpocañón
+| M3P3 = Psíquico
+| M4P3 = Rayo hielo
+|-
+| P4 = Togetic
+| GP4 = ♀
+| NvP4 = 50
+| T1P4 = Normal
+| T2P4 = Volador
+| ObjP4 = 
+| HabP4 = Dicha
+| M1P4 = Bostezo
+| M2P4 = Beso dulce
+| M3P4 = Retribución{{!}}Retroceso
+| M4P4 = Rapidez
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Culturista (hombre)
+| GenEntr = XD
+| Nombre = David<ref name="final"/>
+| Desafío = {{Cita 2|¡Bonjour! ¿No lo sabías? ¡Mis POKéMON y yo nos llevamos muy bien! ¡Dudo que alguien pueda ganarnos! ¡Vamos!}}
+| Perder = {{Cita 2|Me han dicho que tengo que pensar en mi futuro… ¡Pero con estos pelos a quién le importa!}}
+| Después = {{Cita 2|Hay algo que falla aquí. La pitonisa FORTUNATA tiene reputación de no fallar nunca.}}
+| Ganancias = 1200
+|-
+| P1 = Machamp
+| GP1 = ♂
+| NvP1 = 50
+| T1P1 = Lucha
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Tajo cruzado
+| M2P1 = Excavar
+| M3P1 = Lanzallamas
+| M4P1 = Tumba rocas
+|-
+| P2 = Tentacruel
+| GP2 = ♂
+| NvP2 = 50
+| T1P2 = Agua
+| T2P2 = Veneno
+| ObjP2 = 
+| HabP2 = Lodo líquido
+| M1P2 = Hidrobomba
+| M2P2 = Bomba lodo
+| M3P2 = Rayo hielo
+| M4P2 = Gigadrenado
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Asaltante (hombre)
+| GenEntr = XD
+| Nombre = Miguel<ref name="final"/>
+| Desafío = {{Cita 2|¿Quieres luchar conmigo? Lo sé. Yo también lo estoy deseando.}}
+| Perder = {{Cita 2|¡Qué fuerte, quillo! Me has ganado… porque tú lo vales.}}
+| Después = {{Cita 2|¡No está mal! ¡Pero la próxima vez cambiarán las tornas!}}
+| Ganancias = 800
+|-
+| P1 = Piloswine
+| GP1 = ♀
+| NvP1 = 50
+| T1P1 = Hielo
+| T2P1 = Tierra
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Terremoto
+| M2P1 = Ventisca
+| M3P1 = Hiperrayo
+| M4P1 = Tumba rocas
+|-
+| P2 = Salamence
+| GP2 = ♀
+| NvP2 = 50
+| T1P2 = Dragón
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = Intimidación
+| M1P2 = Golpe aéreo
+| M2P2 = Demolición
+| M3P2 = Garra dragón
+| M4P2 = Triturar
+|-
+| P3 = Murkrow
+| GP3 = ♂
+| NvP3 = 50
+| T1P3 = Siniestro
+| T2P3 = Volador
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Finta
+| M2P3 = Bola sombra
+| M3P3 = Ala de acero
+| M4P3 = Golpe aéreo
+|-
+| P4 = Gorebyss
+| GP4 = ♀
+| NvP4 = 50
+| T1P4 = Agua
+| ObjP4 = 
+| HabP4 = 
+| M1P4 = Hidrobomba
+| M2P4 = Bola sombra
+| M3P4 = Rayo hielo
+| M4P4 = Psíquico
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Cazador
+| GenEntr = XD
+| Nombre = Luis<ref name="final"/>
+| Desafío = {{Cita 2|¡Esta es la PLAZA LIZA! Aquí se respeta la tradición. ¡Saludos breves y combates duros!}}
+| Perder = {{Cita 2|¡He perdido por paquete! La próxima vez, me traigo mis rodilleras.}}
+| Después = {{Cita 2|Si alguien te reta a un combate aquí en la PLAZA LIZA, tienes que apechugar. Ésa es la regla. ¡Y si no, no haber venido!}}
+| Ganancias = 800
+|-
+| P1 = Linoone
+| GP1 = ♀
+| NvP1 = 50
+| T1P1 = Normal
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Golpe cabeza
+| M2P1 = Bola sombra
+| M3P1 = Excavar
+| M4P1 = Cola férrea
+|-
+| P2 = Exploud
+| GP2 = ♂
+| NvP2 = 50
+| T1P2 = Normal
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Alboroto
+| M2P2 = Onda voltio
+| M3P2 = Demolición
+| M4P2 = Lanzallamas
+|-
+| P3 = Aipom
+| GP3 = ♂
+| NvP3 = 50
+| T1P3 = Normal
+| ObjP3 = 
+| HabP3 = Fuga
+| M1P3 = Arañazo
+| M2P3 = Demolición
+| M3P3 = Bola sombra
+| M4P3 = Golpe aéreo
+|-
+| P4 = Dunsparce
+| GP4 = ♀
+| NvP4 = 50
+| T1P4 = Normal
+| ObjP4 = 
+| HabP4 = Dicha
+| M1P4 = Derribo
+| M2P4 = Bola sombra
+| M3P4 = Excavar
+| M4P4 = Cola férrea
+}}
+
+== Curiosidades ==
+* Su nombre se parece a [[Ciudad Pirita]], una de las ciudades de la región de [[Sinnoh]].
+
+== Anotaciones ==
+<references />
+{{Aura}}
+[[Categoría:Lugares de Aura]]
+
+[[de:Pyritus]]
+[[en:Pyrite Town]]
+[[fr:Pyrite]]
+[[it:Sulfuria]]
+[[ja:パイラタウン]]
+[[zh:黃鐵鎮]]

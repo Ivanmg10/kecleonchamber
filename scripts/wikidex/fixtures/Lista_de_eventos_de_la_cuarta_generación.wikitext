@@ -1,0 +1,994 @@
+Esta es una lista de los '''[[Evento Pokémon|eventos]]''' realizados en la '''[[cuarta generación]]''' de videojuegos.
+
+== Lista ==
+Eventos realizados en todos los juegos principales de la generación:
+
+=== [[Pokémon Diamante y Perla]] ===
+{{Evento
+| 2006 Concierto [[Chatot]]
+| [[Archivo:Chatot wonder card.jpg|150px]]
+| 28 de octubre, 05 de noviembre, 12 de noviembre y 10 de diciembre
+| No realizado
+| No realizado
+| Se distribuyó en 2006 durante los conciertos de Pokémon en Japón para Pokémon Diamante y Perla, un [[Chatot]] macho nivel 25, habilidad [[vista lince]] con los ataques [[movimiento espejo]], [[ataque furia]], [[cháchara]] y [[mofa]], equipado con una [[campana alivio]] con el OT:コンサ－ト e ID:10286, atrapado en una [[Poké Ball]].
+}}
+{{Evento
+| Pokémon Festa 2006
+| [[Archivo:Pokemon festa.png|150px]]
+| Del 25 de noviembre del 2006 al 31 de enero del 2007
+| No realizado
+| No realizado
+| Pokémon Festa (en japonés: ポケモン フェスタ) es una convención anual que se celebra a lo largo de varios lugares de Japón. Es sancionado por los hechos y características de Nintendo, juegos, compras y adelantos de los próximos juegos y películas. Se repartió un [[Electabuzz]] ({{Imagen pop-up|imagen = Electabuzz festa.png|tamaño = 150px|descripción = Wonder Card.}}) macho nivel 30, con los ataques [[puño trueno]], [[pantalla luz]], [[onda voltio]] y [[patada baja]], equipado con un [[electrizador]] y [[Magmar]] ({{Imagen pop-up|imagen = Magmar festa.png|tamaño = 150px|descripción = Wonder Card.}}) macho nivel 30, con los ataques [[puño fuego]], [[rayo confuso]], [[giro fuego]] y [[pantallahumo]], equipado con un [[magmatizador]], ambos con el OT:フェスタ e ID:11256 y atrapados en una [[Poké Ball]] listos para evolucionar al recibirlos en [[Electivire]] y [[Magmortar]] respectivamente.
+}}
+{{Evento
+| [[Manaphy]]
+| [[Archivo:Manaphy Tru.jpg|150px]]
+| En Japón del 22 de diciembre del 2006 al 1 de marzo del 2007 vía WiFi en los cines donde se exhibía la película con el OT:みずのたみ e ID:12226, en Australia del 7 al 13 de noviembre del 2007 vía WiFi tiendas Toys"R"Us, Kmart y EB Games con el OT:JBHF e ID:11077 ({{Imagen pop-up|imagen = Manaphy jbhf.png|tamaño = 150px|descripción = Wonder Card.}}) <ref>[https://www.nintendo.com/au/]</ref>. En Corea los días 29 y 30 de marzo del 2008 de las 10:00 am a 5:00 pm en Technomart Sindorim en Corea del Sur con el OT:한국닌텐도 e ID:03298 <ref>[https://www.nintendo.co.kr/]</ref>
+| No realizado
+| En Estados Unidos en tiendas Toys'R'Us el 29 de septiembre del 2007 con el OT:TRU e ID:09297 ({{Imagen pop-up|imagen = Manaphy tru 2.png|tamaño = 150px|descripción = Wonder Card.}}), en el E4 el 19 de octubre del 2007 con el OT:E4ALL e ID:10187 ({{Imagen pop-up|imagen = Manaphy e4all.png|tamaño = 150px|descripción = Wonder Card.}}) y en Nintendo World Store del 1 al 31 de octubre del 2007 con el OT:NWS e ID:10017 ({{Imagen pop-up|imagen = Manaphy nws.png|tamaño = 150px|descripción = Wonder Card.}})
+| Con el estreno de la película {{P|09|Pokémon Ranger y el Templo del Mar|Igual}}, se repartió un [[Manaphy]] atrapado en una [[Gloria Ball]] en Asia nivel 5, con los ataques [[ráfaga]], [[burbuja]] e [[hidrochorro]] y en América nivel 50, con los ataques [[cambia almas]], [[hidropulso]], {{EnlaceHaEs|Torbellino (tipo agua)|remolino|torbellino}} y [[armadura ácida]].
+
+* Repartido del 22 de diciembre de 2006 al 1 de marzo de 2007 en el 25 aniversario del World Hobby Fair de Japón habiendo comprado el DVD de la [[P09]].
+
+{{Ficha Pokémon de evento
+| Pokémon = Manaphy
+| nivel = 5
+| sprite = {{S|Manaphy|Ed=DP}}
+| objeto = Roca del rey
+| ball = Poké Ball
+| EO = みずのたみ
+| ID = 12226
+| mov1 = Ráfaga
+| mov2 = Burbuja
+| mov3 = Hidrochorro
+| naturaleza = Aleatoria
+| habilidad = Hidratación
+}}
+
+* Repartido en Corea del Sur en el Sindorim TechnoMart de Seúl el 29 y 30 de octubre de 2008.
+
+{{Ficha Pokémon de evento
+| Pokémon = Manaphy
+| nivel = 1
+| objeto = Roca del rey
+| cinta = Cinta clásica
+| ball = Gloria Ball
+| EO = 한국닌텐도
+| ID = 03298
+| mov1 = Ráfaga
+| mov2 = Burbuja
+| mov3 = Hidrochorro
+| naturaleza = Aleatoria
+| habilidad = Hidratación
+}}
+
+* Repartido en el año 2007 en EEUU en los Toys"R"Us (29 de septiembre), Nintendo World Store de Nueva York (1 al 31 de octubre), E For All Expo de Los Ángeles (19 de octubre) y en los JB Hi-Fi de Australia (7 al 13 de noviembre) con motivo de la [[P09]].
+
+{{Ficha Pokémon de evento
+| Pokémon = Manaphy
+| nivel = 50
+| objeto = Pañuelo rojo
+| ball = Gloria Ball
+| cinta = Cinta clásica
+| EO = TRU<br/>NWS<br/>E4ALL<br/>JBHF
+| ID = 09297<br/>10017<br/>10187<br/>11077
+| mov1 = Cambia almas
+| mov2 = Hidropulso
+| mov3 = Torbellino (tipo agua){{!}}{{NombreHaEs|Remolino|Torbellino}}
+| mov4 = Armadura ácida
+| naturaleza = Aleatoria
+| habilidad = Hidratación
+}}
+}}
+{{Evento
+| [[Tropius]]
+| [[Archivo:Shokotan Tropius.png|150px]]
+| Del 3 al 12 de febrero del 2007
+| No realizado
+| No realizado
+| Este evento fue cortesía de Pokémon Sunday por el miembro Nakagawa Shouko. Se repartió un [[Tropius]] hembra nivel 53 con los ataques [[rayo solar]], [[día soleado]], [[síntesis]] y [[tajo aéreo]], atrapado en una [[Gloria Ball]] con el OT:しょこたん e ID:02027 en los centros Pokémon.
+
+{{Ficha Pokémon de evento
+| Pokémon = Tropius
+| nivel = 53
+| sprite = {{S|Tropius|Ed=DP}}
+| objeto =
+| ball = Gloria Ball
+| EO = しょこたん
+| ID = 02027
+| mov1 = Rayo solar
+| mov2 = Día soleado
+| mov3 = Síntesis
+| mov4 = Tajo aéreo
+| naturaleza = Alegre
+| habilidad = Clorofila
+}}
+}}
+{{Evento
+| [[Whiscash]]
+| [[Archivo:Yamamoto Whiscash.png|150px]]
+| Del 21 de marzo al 9 de abril del 2007
+| No realizado
+| No realizado
+| Este evento fue cortesía de Pokémon Sunday por los miembros Akiyama Yamamoto y Baba; Se repartió a [[Whiscash]] hembra nivel 51 con los ataques [[gigaimpacto]], [[cabezazo zen]], [[acua cola]] y [[terremoto]], atrapado en una [[Gloria Ball]] con el OT:やまもと e ID:03217 en los centros Pokémon
+}}
+{{Evento
+| The Matchup Checker [[Poké-reloj]]
+| [[Archivo:Pokereloj ap23.png|150px]]
+| Del 28 de abril al 13 de mayo del 2007
+| No realizado
+| No realizado
+| Se distribuyó en los centros de Pokémon para celebrar el lanzamiento de [[Pokémon Diamante y Perla]] en los EE.UU la función The Matchup Checker ({{Imagen pop-up|imagen = Matchupchecker.png|tamaño = 150px|descripción = Wonder Card.}}) que es una aplicación del [[Poké-reloj]] que se puede utilizar para determinar la compatibilidad de reproducción de dos Pokémon.
+}}
+{{Evento
+| [[Jirachi]] Tanabata
+| [[Archivo:Jirachidp.png|150px]]
+| del 1 al 22 de julio del 2007 y del 18 al 31 de agosto del 2008
+| No realizado
+| No realizado
+| Durante el Festival de Tanabata se repartió un [[Jirachi]] nivel 5 atrapado en una [[Gloria Ball]] con el OT:タナバタ e ID:07077 en 2007 y con el OT:タナバタ e ID:08188 en 2008 con los ataques [[deseo]], [[confusión]] y [[descanso]] equipado con una [[baya Gonlan]] o [[baya Aslac]] y lleva una [[cinta principal]]; a través de la web japonesa de Pokémon se invito a los jugadores a enviar una postal a Jirachi y esperar la respuesta, hubo un total de 100.000 personas seleccionadas quienes lo recibieron vía WiFi en los Pokémon centers de Japón.
+}}
+{{Evento
+| [[Deoxys]]
+| [[Archivo:Anuncio evento Deoxys en Gamestop USA junio 2008.jpg|150px]]
+| Del 23 de junio al 2 de septiembre del 2007 con el OT:１０ｔｈ e ID:07147 y en Corea los dias 30 y 31 de agosto del 2008 de las 10:00 am a 5:00 pm en Technomart Sindorim en Corea del Sur con el OT:한국닌텐도 e ID:08308 <ref>[https://www.nintendo.co.kr/]</ref>
+| No realizado
+| En Estados Unidos en tiendas Gamestop 20 al 29 de junio del 2008 con el OT:Gamestp e ID:06218 ({{Imagen pop-up|imagen = Deoxys gamestp.png|tamaño = 150px|descripción = Wonder Card.}})
+| Este evento estaba disponible para todos los que pre-ordenaron a sus entradas para la 10ª película {{P|10|El desafío de Darkrai|El surgimiento de Darkrai}}, donde se repartió un [[Deoxys]] nivel 50 atrapado en una [[Gloria Ball]] con los movimientos [[psicoataque]], [[electrocañón]], [[defensa férrea]] y [[velocidad extrema]] de sus formas alternas y viene equipado con un [[antiderretir]] y lleva una [[cinta principal]]<ref>[[:Archivo:Anuncio evento Deoxys en Gamestop USA junio 2008.jpg|Imagen del anuncio]]</ref>.
+}}
+{{Evento
+| [[Darkrai]] Alamos
+| [[Archivo:Evento darkrai.jpg|150px]]
+| En las salas de cine japonés que muestra la película 10 de Pokémon del 14 julio al 9 septiembre del 2007. En Australia del 30 de octubre al 9 de noviembre del 2008 en tiendas Kmart y EB Games en Melbourne. y en Corea los días 8 y 9 de noviembre del 2008 de las 10:00 am a 5:00 pm en Technomart Sindorim en Corea del Sur con el OT:한국닌텐도 e ID:11088 <ref>[https://www.nintendo.co.kr/]</ref>
+| [[Moviplaya 2008]] en España, del 3 al 6 de junio del 2008 en la premier de la película en Francia, Pokémon Day 2008 en la premier de la película en Italia, los restaurantes McDonald en ciudades seleccionadas de 6 sept 2008 al 2 nov 2008 en Alemania y Finalmente Woolworths en ciudades seleccionadas del 6 al 31 de agosto del 2008 en Reino Unido; en Holanda durante el Pokémon Day 2008 ubicado en Walibi World los días 30 y 31 de agosto de las 10:00 am a las 6:00 pm. en 3 zonas diferentes dentro del parque
+| Nintendo World Store del 1 de junio 2008 al 15 junio 2008, Toys"R"Us los días 31 de mayo y 1 de junio del 2008
+| Evento donde se repartió a [[Darkrai]] del [[Pueblo Álamos]] de la película {{P|10|El desafío de Darkrai|El surgimiento de Darkrai}}: Nivel 50 OT: ALAMOS e ID: 05318 atrapado en una [[Gloria Ball]] con los movimientos exclusivos de [[Dialga]] y de [[Palkia]]: [[distorsión]] y [[corte vacío]], respectivamente, además de [[pesadilla]] e [[hipnosis]], viene equipado con una [[baya Enigma]] y lleva una [[cinta principal]].
+}}
+{{Evento
+| PalCity
+| [[Archivo:Palcity2.png|150px]]
+| En Fukouka del 15 al 17 de julio, en Makuhari del 3 al 5 de agosto, en Nagoya del 10 al 12 de agosto, en Osaka del 31 de agosto al 2 de septiembre, en Sapporo los días 28 y 29 de julio y en Yokohama del 17 al 19 de agosto del 2007
+| No realizado
+| No realizado
+| Durante el Festival PalCity Celebrado en 7 ciudades en Japón se repartió un [[Manaphy]] ({{Imagen pop-up|imagen = Manaphy palcity.png|tamaño = 150px|descripción = Wonder Card.}}) con los ataques [[cambia almas]], [[hidropulso]], {{EnlaceHaEs|Torbellino (tipo agua)|remolino|torbellino}} y [[armadura ácida]]; un [[Lucario]] ({{Imagen pop-up|imagen = Lucario palcity.png|tamaño = 150px|descripción = Wonder Card.}}) con los ataques [[esfera aural]], [[hidropulso]], [[pulso dragón]] y [[pulso umbrío]]; y un [[Mew]] ({{Imagen pop-up|imagen = Mew palcity.png|tamaño = 150px|descripción = Wonder Card.}}) con los ataques [[transformación]], [[metrónomo]], [[teletransporte]] y [[esfera aural]]. Todos al nivel 50 atrapados en una [[Gloria Ball]] con el OT:パルシティ(PALCITY) e ID: 07157 y llevando una [[cinta principal]].
+
+* Repartido en Japón en el año 2007 en el Festival Pokémon Pal City en Fukuoka (15 al 17 de julio), Roppongi Hills (21 y 22 de julio), Sapporo (28 y 29 de julio), Makuhari (3 al 5 de agosto), Nagoya (10 al 12 de agosto), Yokohama (17 al 19 de agosto) y Osaka (31 de agosto al 2 de septiembre).
+
+{{Ficha Pokémon de evento
+| Pokémon = Manaphy
+| nivel = 50
+| ball = Gloria Ball
+| cinta = Cinta clásica
+| EO = パルシティ
+| ID = 07157
+| mov1 = Cambia almas
+| mov2 = Hidropulso
+| mov3 = Torbellino (tipo agua){{!}}{{NombreHaEs|Remolino|Torbellino}}
+| mov4 = Armadura ácida
+| naturaleza = Fuerte<sup class="explain" title="Fukuoka">FK</sup><sup class="explain" title="Roppongi Hills">RH</sup><br/>Aleatoria<small>(resto)</small>
+| habilidad = Hidratación
+}}
+
+}}
+{{Evento
+| [[Charmander]] de Cumpleaños
+| [[Archivo:Charmander birday.jpg|150px]]
+| julio del 2007, 2008, 2009 y 2010
+| No realizado
+| No realizado
+| Este evento Pokémon se distribuyó a [[Charmander]] macho nivel 40 atrapado en una [[Gloria Ball]] con los ataques [[aullido]], [[ataque rápido]], [[poder oculto]] y [[Retribución|retroceso]] con el OT:トウキョ e ID:07207 en 2007, ID:07208 en 2008, ID:07209 en 2009 y el ID:07200 en 2010 portando un [[huevo suerte]] y llevando una [[cinta principal]]. A los jugadores que celebran su cumpleaños en ese mes. Los jugadores debían llevar la prueba de cuando es su cumpleaños e ir al PokéCenter Tokio dentro de 3 días de su cumpleaños para recibir vía WiFi a este [[Charmander]]. Repitiéndose cada año.
+}}
+{{Evento
+| [[Pikachu]] Pokemon Trading Card Game World Championship 2007
+| [[Archivo:Pikachu wc 2007.jpg|150px]]
+| No realizado
+| No realizado
+| Del 10 al 12 de agosto del 2007
+| Se distribuyó durante the 2007 Pokemon Trading Card Game World Championship en el Hilton Waikoloa Village en Kona, Hawái un [[Pikachu]] macho nivel 50 atrapado en una [[Gloria Ball]] con los ataques [[ataque rápido]], [[pantalla luz]], [[rayo]] y [[surf]] con el OT:TCGWC e ID:08107, portando un [[bolaluminosa]] y llevando una [[cinta principal]] a todos los asistentes al evento. Cuatro invitados especiales asistieron al torneo: El presidente Pokémon Company [[Tsunekazu Ishihara]], famoso Pokémon artista [[Ken Sugimori]], diseñador gráfico Hironobu Yoshida, y el director creativo Takumi Akabane<ref>[http://Go-Pokémon.com]</ref>.
+}}
+{{Evento
+| [[Octillery]]
+| [[Archivo:Hamanatu Octillery.png|150px]]
+| Del 14 al 31 de octubre del 2007
+| No realizado
+| No realizado
+| Este evento fue anunciado en el Pokémon Sunday y distribuido en todos los Centros Pokémon, con la exclusión de Sapporo. Se repartió un [[Octillery]] hembra nivel 50 con los ataques [[hiperrayo]], [[doble rayo]], [[rayo hielo]] y [[pulpocañón]], atrapado en una [[Gloria Ball]] con el OT:ごるこ e ID:10147.
+}}
+{{Evento|Pokémon Center Japón Evento Los Mas Fuertes (Saiyu)|[[Archivo:Pokemon Center Tokyo.jpg|150px]]|Saikyou [[Electivire]] ({{Imagen pop-up|imagen = Electivire saikyou.png|tamaño = 150px|descripción = Wonder Card.}}) del 15 de noviembre al 30 de diciembre del 2007, Saikyou [[Magmortar]] ({{Imagen pop-up|imagen = Magmortar saikyou.png|tamaño = 150px|descripción = Wonder Card.}}) del 1 al 15 de diciembre del 2007, Saikyou [[Milotic]] ({{Imagen pop-up|imagen = Milotic saikyou.png|tamaño = 150px|descripción = Wonder Card.}}) del 15 de diciembre del 2007 al 14 de enero del 2008, Saikyou [[Dragonite]] ({{Imagen pop-up|imagen = Dragonite saikyou.png|tamaño = 150px|descripción = Wonder Card.}}) del 15 de enero al 14 de febrero del 2008 y Saikyou [[Salamence]] ({{Imagen pop-up|imagen = Salamence saikyou.png|tamaño = 150px|descripción = Wonder Card.}}) del 15 de febrero al 14 de marzo del 2008.|No realizado|No realizado|Se repartió en todos los Pokémon Centers de Japón a los Pokémon: [[Electivire]] macho nivel 50 con los ataques [[rayo]], [[chispazo]], [[puño trueno]] y [[pantalla luz]] con el OT:さいきょう e ID:11157 portando un [[Imán (objeto)|imán]]; [[Magmortar]] macho nivel 50 con los ataques [[lanzallamas]], [[humareda]], [[puño fuego]] y [[rayo confuso]] con el OT:さいきょう e ID:12017 portando un [[carbón]]; [[Milotic]] hembra nivel 50 con los ataques [[rayo hielo]], [[hidrobomba]], [[recuperación]] y [[danza lluvia]] con el OT:さいきょう e ID:12157 portando una [[llamasfera]]; [[Dragonite]] macho nivel 50 con los ataques [[danza dragón]], [[enfado]], [[rayo]] y [[cometa draco]] con el OT:さいきょう e ID:01158 portando una [[baya Rimoya]]; y [[Salamence]] macho nivel 50 con los ataques [[garra dragón]], [[llamarada]], [[hidrobomba]] y [[roca afilada]] con el OT:さいきょう e ID:02158 portando un [[colmillodragón]]; todos atrapados en una [[Gloria Ball]]. Estos Pokémon fueron seleccionado por The Pokémon Company como los más fuertes sin ser legendarios.
+}}
+{{Evento
+| [[Pichu]] 12th Anniversary 
+| [[Archivo:Pichu.png|150px]]
+| el 27 de febrero de 2008
+| No realizado
+| No realizado
+| En este evento se distribuyó a [[Pichu]] como un huevo en los Centros Pokémon de Japón por el 12 º aniversario de [[Pokémon Rojo y Verde]] de la fecha de su salida en Japón. Nacería con los ataque propios de su nivel macho/hembra al azar con el OT e ID de los entrenadores que lo recibieran.
+}}
+{{Evento
+| [[Rayquaza]]
+| [[Archivo:Rayquaza.png|150px]]
+| En Corea del Sur los días 31 de marzo y 1 de junio del 2008
+| No realizado
+| No realizado
+| En este evento se distribuyó de las 10:00 am a 5:00 pm en Technomart Sindorim en Corea del Sur vía WiFi a [[Rayquaza]] nivel 70 con los ataques [[cometa draco]], [[velocidad extrema]], [[enfado]] y [[vuelo]] con el OT:한국닌텐도 e ID:05318 equipado con una [[escamadragón]] y atrapado en una [[Gloria Ball]]<ref>[https://www.nintendo.co.kr/]</ref>.
+}}
+{{Evento
+| [[Pikachu]] Nzone
+| [[Archivo:PikachuNzone.jpg|150px]]
+| Del 30 de mayo al 19 de junio del 2008 con el OT:Kyoto e ID:10039 
+| En Alemania del 31 de julio al 29 de agosto del 2010 con el OT:NZone e ID:07310
+| En Estados Unidos del 14 al 27 de noviembre del 2008 con el OT:NZone e ID:10278
+| Se repartió un [[Pikachu]] hembra nivel 30 atrapado en una [[Gloria Ball]] con los ataques [[ataque rápido]], [[impactrueno]], [[látigo]] y [[presente]] equipado con una [[bolaluminosa]] y atrapado en una [[Gloria Ball]] en eventos realizados en diferentes ciudades vía WiFi [http://Nintendo.de].
+}}
+{{Evento
+| [[Pikachu]] McDonald's
+| [[Archivo:McDonald's Pikachu.png|150px]]
+| Del 30 de mayo al 19 de junio del 2008
+| No realizado
+| No realizado
+| Se distribuyó en McDonald's un [[Pikachu]] hembra nivel 20 atrapado en una [[Gloria Ball]] con los ataques [[ataque rápido]], [[impactrueno]], [[látigo]] y [[presente]] con OT:マック e ID:05308 equipado con una [[bolaluminosa]] y atrapado en una [[Gloria Ball]]. Se utilizó para promover el nuevo sistema para pedir comida usando la Nintendo DS.
+}}
+{{Evento
+| [[Regigigas]]
+| [[Archivo:Foto evento regigigas.jpg|150px]]
+| Vía WiFi 20 de junio de2008 al 31 de agosto de 2008 con el OT:Tenimura e ID:07198 y en Corea los días 20 y 21 de junio del 2009 de las 10:00 am a 5:00 pm en Technomart Sindorim en Corea del Sur con el OT:한국닌텐도 e ID:06209 <ref>[https://www.nintendo.co.kr/]</ref>
+| En España Moviplaya 2009 con el OT:EUVER09 e ID:07189, En Italia Pokémon Day 2009 el 17 y 18 de julio del 2009 con el OT:EUETE09 e ID:07189, En Alemania en los McDonald's seleccionados del 29 de agosto al 24 de octubre del 2009 con el OT:EUSMR09 e ID:07189, en Holanda durante Pokémon Day 2009 dentro del Parque Walibi World los días 29 y 30 de agosto de las 10:00 am a las 6:00 pm. en 3 zonas diferentes con el OT:EUSMR09 e ID:07189, En Reino Unido en ciudades seleccionadas del 25 de julio al 6 de septiembre del 2009 con el OT:EUSMR09 e ID:07189 
+| En Estados Unidos En tiendas Toys "R" Us del 8 al 21 de marzo 2009 con OT:TRU e ID:03089
+| Se repartió un [[Regigigas]] de la película [[P11|Giratina y el Defensor de los Cielos]] nivel 100 atrapado en una [[Gloria Ball]] con los ataques [[agarrón]], [[viento hielo]], [[avalancha]] y [[cabezahierro]], característicos de [[Regice]], [[Regirock]] y [[Registeel]]. Este Regigigas activa el evento en [[Pokémon Platino]] al llevarlo en el equipo para atrapar a [[Regice]], [[Regirock]] y [[Registeel]]<ref name="regigigas2009">[http://ms.nintendo-europe.com/regigigas/esES/index.html Web del evento].</ref>.
+}}
+{{Evento
+| [[Pikachu]] Café Corea del Sur
+| [[Archivo:Pikachu cafe.jpg|150px]]
+| Solo Corea del sur Eventos los días 29 de junio a [[Electivire]] y [[Magmortar]] y 3 de octubre del 2008 a [[Tangrowth]]
+| No realizado
+| No realizado
+| Se realizaron torneos Pokémon en Corea del Sur dentro del Pikachu Cafe de 32 participantes, quienes recibieron: un [[Electivire]] macho nivel 50 atrapado en una [[Gloria Ball]] con los ataques [[rayo]], [[chispazo]], [[puño trueno]] y [[pantalla luz]] con el OT:피카츄카페 e ID:06298 atrapado en una [[Gloria Ball]]; un [[Magmortar]] macho nivel 50 atrapado en una [[Gloria Ball]] con los ataques [[lanzallamas]], [[humareda]], [[puño fuego]] y [[rayo confuso]] con el OT:피카츄카페 e ID:06298 atrapado en una [[Gloria Ball]]; y un [[Tangrowth]] macho nivel 50 atrapado en una [[Gloria Ball]] con los ataques [[don natural]], [[poder pasado]], [[sol matinal]] y [[día soleado]] con el OT:피카츄카페 e ID:10038 atrapado en una [[Gloria Ball]], limitados a solo los participantes por lo que solo existen 32 de cada uno de ellos en el mundo<ref>[https://www.nintendo.co.kr/]</ref>.
+}}
+{{Evento
+| [[Lucario]] World Championships 2008
+| [[Archivo:Lucario stat.gif|150px]]
+| No realizado
+| No realizado
+| Del 15 al 17 de agosto del 2008
+| Se distribuyó durante the 2008 Pokémon Trading Card and Video Game World Championship en en Orlando, Florida un [[Lucario]] macho nivel 50 atrapado en una [[Gloria Ball]] con los ataques [[palmeo]], [[ataque óseo]], [[día soleado]] y [[patada ígnea]] con el OT:WORLD08 e ID:08178, portando un [[restos]] y llevando una [[cinta principal]]. A todos los asistentes al evento<ref>[http://Go-Pokémon.com]</ref>.
+}}
+{{Evento
+| [[Evento de Shaymin en tiendas Game|Shaymin]]
+| [[Archivo:Shaymin download.jpg|150px]]
+| En Japón vía WiFi del 19 al 31 de septiembre del 2008 con el OT:Eigakan e ID:07198, En Corea del Sur los días 25 y 26 de julio del 2009 con el OT:캐릭터페어 e ID:07249 
+| En España en tiendas Game del 15 de abril al 15 de mayo 2009 en Francia en tiendas Toys "R" Us del 15 de mayo al 15 de junio del 2009, En Alemania en McDonald's seleccionados del 25 de abril al 17 de mayo del 2009, en Italia 16 y 17 de mayo del 2008 en Bimbo & Family, el 13 de junio del 2008 en el Museo de Ciencia y Tecnología en Milán y el 20 de junio del 2008 en el Jardín Zoológico de Roma; en Bélgica del 9 al 22 de mayo del 2009; en Dinamarca del 15 al 22 de mayo del 2009; en Holanda los días 22 y 23 de mayo del 2009; en Noruega del 22 al 29 de mayo del 2009; en Suecia del 22 al 29 de mayo del 2009; En Reino Unido en Game stores seleccionados del 4 al 18 de abril del 2009; todos con el OT:Film11 e ID:04019
+| En Estados Unidos en tiendas Toys "R" Us del 8 al 14 de febrero del 2008 con el OT:TRU e ID:02089
+| {{AP|Evento de Shaymin en tiendas Game}}
+Se repartió al [[Shaymin]] de la película [[P11|Giratina y el Defensor de los Cielos]] nivel 50 atrapado en una [[Gloria Ball]], con los ataques [[energibola]], [[sustituto]], [[aromaterapia]] y [[fogonazo]]<ref>[http://ms.nintendo-europe.com/shaymin/esES/index.html Microsite oficial de Shaymin].</ref>.
+}}
+{{Evento
+| [[Pikachu]] Yokohama
+| [[Archivo:Yokohama Pikachu.png|150px]]
+| Del 10 de octubre al 3 de noviembre del 2008
+| No realizado
+| No realizado
+| Con la reapertura del Pokémon Center Yokohama se repartió un [[Pikachu]] macho nivel 40 con el OT:ヨコハマ e ID:10108 con los ataques [[surf]], [[trueno]] y [[protección]] equipado con una [[campana concha]] y atrapado en una [[Gloria Ball]].
+}}
+{{Evento
+| [[Dragonite]] Toys"R"Us
+| [[Archivo:Trudragonite.png|150px]]
+| No realizado
+| No realizado
+| Solo EUA y Puerto Rico los días 8 y 9 de noviembre del 2008
+| Se repartió dentro de las tiendas de juguetes Toys"R"Us un [[Dragonite]] macho nivel 50 con el OT:TRU e ID:11088 con los ataques [[danza dragón]], [[enfado]], [[rayo]] y [[cometa draco]] equipado con una [[baya Rimoya]] y atrapado en una [[Gloria Ball]]<ref>[https://www.pokemon.com/]</ref>.
+}}
+{{Evento
+| [[Carné socio]]
+| [[Archivo:Carné socio (Ilustración).png|150px]]
+| En Japón del 1 de diciembre del 2008 al 15 enero del 2009. En Australia del 3 de agosto al 13 de septiembre del 2009. En Corea del 21 de noviembre al 17 de diciembre del 2009
+| Del 3 de agosto al 13 de septiembre del 2009
+| del 3 de agosto al 13 de septiembre del 2009
+| Evento Wi-Fi, una vez descargado, el [[carné socio]] puede ser recibido en cualquier PokéMart. El encuentro con el [[Darkrai]] nivel 50, el jugador debe haber recibido el [[Pokédex Nacional]] del [[profesor Serbal]]. Luego, visitar al niño en la [[Ciudad Canal]] que está teniendo pesadillas y navegar a [[Isla Plenilunio]] y obtener el [[ala lunar]] de [[Cresselia]]. Volver a la [[Ciudad Canal]] y despertar al niño y luego el ferry al lado de la [[Taberna Bahía]] del puerto a tomar para [[Isla Lunanueva]], [[Darkrai]] se encuentra al final del camino.
+}}
+{{Evento
+| [[Eevee]] Eeveelution
+| [[Archivo:Buikore Eevee.png|150px]]
+| Del 6 de diciembre del 2008 al 12 de enero del 2009
+| No realizado
+| No realizado
+| Este evento Pokémon estaba disponible en todos los Centros Pokémon Japón, a excepción de Sapporo se repartió un [[Eevee]] hembra nivel 10 con el OT:ブイコレ e ID:12068 con los ataques [[antojo]], [[mordisco]], [[refuerzo]] y [[atracción]] atrapado en una [[Gloria Ball]] por el lanzamiento de una nueva línea de mercancía llamada "Eeveelution" que contó con Eevee y sus formas evolucionadas. Cualquier persona que regresara al centro Pokémon con la Eevee evolucionado en cualquier forma, podría recibir un reloj Eeveelution.
+}}
+{{Evento
+| [[Pikachu]] de Cumpleaños
+| [[Archivo:Pikachu birday.jpg|150px]]
+| diciembre del 2008, 2009 y 2010
+| No realizado
+| No realizado
+| Este evento Pokémon se distribuyó a [[Pikachu]] macho nivel 40 atrapado en una [[Gloria Ball]] con los ataques [[protección]], [[trueno]] y especial [[surf]] con el OT:ヨコハマ e ID:12268 en 2008, ID:12269 en 2009 y el ID:12268 en 2010 portando un [[huevo suerte]] y llevando una [[cinta principal]]. A los jugadores que celebran su cumpleaños en ese mes. Los jugadores debían llevar la prueba de cuando es su cumpleaños e ir al PokéCenter Yokohama dentro de 3 días de su cumpleaños para recibir vía WiFi a este [[Pikachu]]. Repitiéndose cada año.
+}}
+{{Evento
+| [[Pikachu]] Onemuri 
+| [[Archivo:Onemuri Pikachu.jpg|150px]]
+| el 7 de febrero al 15 de marzo del 2009
+| No realizado
+| No realizado
+| Se distribuyó en todos los [[Pokémon Center]]s a [[Pikachu]] ({{Imagen pop-up|imagen = Pikachu onemuri.png|tamaño = 150px|descripción = Wonder Card.}}) macho nivel 50 con los ataques especiales [[descanso]], [[sonámbulo]], [[ronquido]] y [[bostezo]] con el OT:おねむり e ID:02079, atrapado en una [[Gloria Ball]], equipado con una [[baya Atania]] y lleva una [[cinta principal]] por el lanzamiento de una nueva línea de mercancía para dormir de Pikachu ({{Imagen pop-up|imagen = Productos Onemuri Pikachu.jpg|tamaño = 150px|descripción = Productos de Pikachu Onemuri.}}).
+}}
+{{Evento
+| [[Eevee]] Sapporo
+| [[Archivo:Sapporo Eevee.png|150px]]
+| Del 6 del 19 de marzo del 2009 
+| No realizado
+| No realizado
+| Se repartió en exclusiva en Pokémon Center Sapporo un [[Eevee]] hembra nivel 10 con el OT:ブイコレ e ID:12068 con los ataques [[antojo]], [[mordisco]], [[refuerzo]] y [[atracción]] atrapado en una [[Gloria Ball]] por la preapertura del Pokémon Center. Este Eevee es idéntico a la Eevee Eeveelution que fue distribuida en diciembre de 2008. Los jugadores que recibieron el Eevee Eeveelution no podía recibir el Eevee Sapporo.
+}}
+{{Evento
+| [[Meowth]] Osaka
+| [[Archivo:Osaka meowth 2.png|150px]]
+| Del 20 de marzo al 12 de abril del 2009
+| No realizado
+| No realizado
+| Se repartió en exclusiva en Pokémon Center Osaka un [[Meowth]] macho nivel 10 con el OT:オーサカ e ID:03209 con los ataques [[sorpresa]], [[día de pago]], [[ayuda]] y [[arañazo]] atrapado en una [[Gloria Ball]] por el lanzamiento de la nueva mercancía de [[Meowth]].
+}}
+{{Evento
+| [[Mew]]
+| [[Archivo:Mew korea.jpg|150px]]
+| En Corea del Sur los dias 21 y 22 de marzo del 2009
+| No realizado
+| No realizado
+| Se repartió en exclusiva en Technomart Sindorim en Corea del Sur de las 10:00 am a 5:00 pm un [[Mew]] nivel 50 con el OT:한국닌텐도 e ID:03219 con los ataques [[esfera aural]], [[teletransporte]], [[psíquico]] y [[metrónomo]], equipado con una [[baya Aslac]] y atrapado en una [[Gloria Ball]].
+}}
+{{Evento
+| [[Carta del Profesor Oak]]
+| [[Archivo:Ilustración de la carta de Oak.png|150px]]
+| En Japón del 18 de abril a 11 mayo de 2009. En Australia del 28 de septiembre al 8 de noviembre del 2009
+| Del 28 de septiembre al 8 de noviembre del 2009
+| Del 28 de septiembre al 8 de noviembre del 2009
+| Evento Wi-Fi, una vez descargado, la [[Carta del Profesor Oak]] puede ser recibida en cualquier PokéMart. para el encuentro con el [[Shaymin]] nivel 30, el jugador debe haber recibido el [[Pokédex Nacional]] del [[profesor Serbal]]. Ir al final de la [[ruta 224]] y podrás ver de pie el [[profesor Oak]] en una roca blanca. Hable con él y, finalmente, [[Shaymin]] aparecerá en frente de todos y luego escapará rápidamente. Perseguir a Shaymin en el [[Paraíso Floral]] y atraparlo<ref>[http://ms2.nintendo-europe.com/platinum/esES/index.html#/pokemon/shaymin/ Noticia del evento] en la microsite oficial de Pokémon Platino.</ref>.
+}}
+{{Evento
+| [[Arcanine]] Battle Series 2009
+| [[Archivo:Arcanine Battle series 2009.jpg|150px]]
+| Solo Corea del Sur los días 6 y 7 de junio del 2009
+| No realizado
+| No realizado
+| Durante los Torneos de Battle Series 2009 se repartió un [[Arcanine]] macho o hembra al azar nivel 50 con el OT:배틀시리즈 e ID:06069 con los ataques [[velocidad extrema]], [[triturar]], [[colmillo rayo]] y [[envite ígneo]] atrapado en una [[Gloria Ball]] equipado con una [[carbón]] y portando una [[cinta principal]]. A todos los asistentes al torneo<ref>[https://pokemonkorea.co.kr/]</ref>.
+}}
+{{Evento
+| the Shin Se Gae department store
+| [[Archivo:Shinsegae.jpg|150px]]
+| Solo en Corea del Sur los días 4 y 5 de julio del 2009
+| No realizado
+| No realizado
+| Este evento se distribuyó de las 12:00 pm a 6:30 pm en Story Pokemon dentro the Shin Se Gae department store en Corea del Sur vía WiFi un [[Munchlax]] hembra nivel 5 con los ataques [[maldición]], [[placaje]], [[rastreo]] y [[metrónomo]] equipado con [[restos]] y un [[Feebas]] hembra nivel 5 con los ataques [[manto espejo]] y [[salpicadura]] equipado con [[baya Plama]], ambos con el OT:신세계 e ID:07049 atrapados en una [[Gloria Ball]]<ref>[https://www.nintendo.co.kr/]</ref>.
+}}
+{{Evento
+| [[Jirachi]] Nintendo Zone
+| [[Archivo:Corocoro jirachi distro.jpg|150px]]
+| Del 19 de junio al 17 de julio del 2009
+| No realizado
+| No realizado
+| Se repartió por McDonalds Japón, la Zona Nintendo, Estaciones de Descarga DS y Nintendo Wi-Fi un [[Jirachi]] nivel 5 con el OT:NZ e ID:06199 con los ataques [[deseo]], [[confusión]], [[descanso]] y [[cometa draco]] atrapado en una [[Gloria Ball]] equipado con una [[baya Lichi]] y porta una [[cinta principal]]. Cuando se transfiere a [[Pokémon Oro HeartGold y Plata SoulSilver]] se desbloqueará la ruta especial [[Confín del Cielo]] del [[Pokéwalker]].
+}}
+{{Evento
+| [[Evento de Arceus en tiendas Game|Arceus]]
+| [[Archivo:Arceus-evento.png|150px]]
+| En Japón del 18 de julio al 30 de septiembre del 2009 en los cines donde se exhibía la película con el OT:Eigakan e ID:07189. En Australia del 5 al 16 de noviembre del 2009 en todas las tiendas Kmart y EB Games con el OT:MICHINA e ID:02010. En Corea del Sur del 17 de diciembre del 2009 al 31 de enero del 2010 en los cines donde se exhibía la película con el OT:영화관 e ID:12249
+| En España vía WiFi del 26 de febrero al 11 de abril de 2010<ref name="arceus-esp-dppt">[http://microsite.nintendo-europe.com/arceus/esES/ Microsite oficial] del evento de Arceus.</ref> y En Francia en tiendas Micromania, Game shops y Toys"R"Us del 22 de febrero al 11 de abril del 2010, en Alemania en tiendas GameStop del 17 de febrero al 19 de abril del 2010, En Italia en tiendas GameStop del 17 de febrero al 26 de marzo del 2010, en Holanda en las tiendas Toys XL el 27 de marzo del 2010, En Suecia en Gamestop y Toys"R"Us del 5 de marzo al 2 de abril del 2010, En Reino Unido en Game stores los días 13 y 14 ademas de 20 y 21 de marzo del 2010, todos con el OT:MICHINA e ID:02010
+| Fue repartido en las tiendas de Toys "R" Us en territorio de Estados Unidos y Puerto Rico del 7 de noviembre al 15 de noviembre del 2009 con el OT:TRU e ID:11079
+| {{AP|Evento de Arceus en tiendas Game}}
+Evento WiFi, en el que se repartió a [[Arceus]] al nivel 100 en una [[Gloria Ball]], equipado con una [[baya Magua]]. Conoce los ataques [[distorsión]], [[corte vacío]], [[golpe umbrío]] (que son los ataques característicos de [[Dialga]], [[Palkia]] y [[Giratina]] respectivamente) y [[sentencia]] (propio de Arceus). Este Arceus desbloquea el [[Evento de Arceus en Pokémon Oro HeartGold y Pokémon Plata SoulSilver]]. La distribución celebra la salida la película: [[P12|Arceus y la Joya de la Vida]].<ref name="arceus-usa-dppt">[http://www.pokemon.com/us/news/vg_arceus-teaser-2009-10-02/ Noticia] en la web oficial de Pokémon USA.</ref>
+
+{{Ficha Pokémon de evento
+| Pokémon = Arceus
+| sprite = {{S|Arceus|Ed=DP}}
+| nivel = 100
+| objeto = Baya Magua
+| ball = Gloria Ball
+| cinta = Cinta clásica
+| EO = {{ja|えいがかん}} (Jap)<br/>TRU (America)<br/> MICHINA (resto)
+| ID = {{ja|07189}} (Jap)<br/>11079 (America)<br/>11059 (Australia)<br/>02010 (Europa)
+| mov1 = Distorsión
+| mov2 = Corte Vacío
+| mov3 = Golpe Umbrío
+| mov4 = Sentencia
+| naturaleza = Aleatoria
+| habilidad = Multitipo
+}}
+}}
+{{Evento
+| Experience 2009 [[Pikachu]]
+| [[Archivo:Kyoto Pikachu.png|150px]]
+| En Corea del Sur los días 25 y 26 de julio y en Japón los días 3 y 4 de octubre del 2009
+| No realizado
+| No realizado
+| Se repartió dentro de los eventos the 2009 Pokémon Exciting Adventure at the Character Fair y the Kyoto Cross Media Experience en Corea del Sur y Japón respectivamente al mismo [[Pikachu]] macho nivel 30 atrapado en una [[Gloria Ball]] con los ataques [[ataque rápido]], [[rayo]], especiales [[presente]] y [[última baza]] con el OT:캐릭터페어 e ID:07249 en Corea del Sur y con el OT:キョウト e ID:10039 en Japón portando un [[campana alivio]] y llevando una [[cinta principal]]. Hubo demostraciones de juegos de Wii Sports Resort, Wii Fit Plus y Melee! Pokémon Scramble.
+}}
+{{Evento
+| [[Weavile]] World Championships 2009
+| [[Archivo:Weavile wc 2009.jpg|150px]]
+| No realizado
+| No realizado
+| El 15 de agosto del 2009
+| Se distribuyó durante el último día del evento the 2009 Pokémon Trading Card and Video Game World Championship en San Diego, California, en dos momentos diferentes. Jugadores ingleses, italianos y alemanes era 11 a.m.-1 p.m. mientras que los franceses, españoles y japoneses era 14:00-16:00 a: [[Weavile]] macho nivel 50 atrapado en una [[Gloria Ball]] con los ataques [[sorpresa]], [[canto helado]], [[tajo umbrío]] y [[demolición]] con el OT:WORLD09 e ID:08159, portando una [[banda focus]] y llevando una [[cinta principal]]<ref>[http://Go-Pokémon.com]</ref>.
+}}
+{{Evento
+| [[Chimchar]] de Cumpleaños
+| [[Archivo:Chimchar birday.jpg|150px]]
+| septiembre del 2009 y 2010
+| No realizado
+| No realizado
+| Este evento Pokémon se distribuyó un [[Chimchar]] macho nivel 40 atrapado en una [[Gloria Ball]] con los ataques [[refuerzo]], [[hierba lazo]], [[puño trueno]] y [[lanzallamas]] con el OT:ナゴヤ e ID:09129 en 2009 y el ID:09120 en 2010 portando un [[huevo suerte]] y llevando una [[cinta principal]]. A los jugadores que celebran su cumpleaños en ese mes. Los jugadores debían llevar la prueba de cuando es su cumpleaños e ir al PokéCenter Nagoya dentro de 3 días de su cumpleaños para recibir vía WiFi a este Chimchar. Repitiéndose cada año.
+}}
+{{Evento
+| [[Pikachu]] Store Ario
+| [[Archivo:Ario pikachu 2.png|150px]]
+| Del 21 al 23 de noviembre del 2009
+| No realizado
+| No realizado
+| Se repartió en la Zona de Nintendo dentro del Store Ario en la provincia de Sapporo un [[Pikachu]] hembra nivel 20 atrapado en una [[Gloria Ball]] con los ataques [[látigo]], [[impactrueno]], [[ataque rápido]] y [[presente]], equipado con una [[bolaluminosa]] con el OT:アュオ (Ario) nombre del Antiguo Testamento e ID:11219.
+}}
+{{Evento
+| [[Mew]] 10 º aniversario
+| [[Archivo:Evento Mew.png|150px]]
+| En Japón del 29 de enero al 11 de febrero del 2010 con el OT:Anniversary e ID:11219. En Australia del 15 al 31 de octubre del 2010 con el OT:FAL2010 e ID:10160
+| Del 15 al 30 de octubre del 2010 en España con OT:OTO2010, en Francia e Italia con el OT:AUT2010, Alemania con el OT:HRB2010, En Reino Unido co el OT:FAL2010 todos con el ID:10160 
+| Del 15 al 31 de octubre del 2010 en EUA, Canadá y México todos con el OT:FAL2010 e ID:10160
+| Se repartió por la celebración del 10 º aniversario de [[Pokémon Oro y Plata]] a [[Mew]] nivel 5 atrapado en una [[Gloria Ball]] con el ataque [[destructor]] equipado con la [[cinta principal]]. [http://PokémonGoldSilver.com]
+}}
+{{Evento
+| [[Pichu]] color [[Pikachu]]
+| [[Archivo:Shiny-pichu1.jpg|150px]]
+| En Japón del 19 de junio al 31 de agosto del 2009. En Australia del 5 al 25 de marzo del 2010. En Corea del Sur del 17 de diciembre del 2009 al 6 de enero del 2010
+| En España, Reino Unido, Bélgica y Holanda del 5 al 25 de marzo del 2010
+| Repartido en GameStop en Estados Unidos desde el 30 de enero hasta el 14 de febrero de 2010.
+| Evento WiFi se repartió un [[Pichu]] [[variocolor]] macho nivel 30 OT:SPR2010 e ID:03050 equipado con una [[piedra eterna]] y una cinta clásica, conoce los ataques [[carga]], [[placaje eléctrico]], [[aguante]] y especial [[esfuerzo]], que en [[Pokémon Oro HeartGold y Plata SoulSilver]] desbloquea el evento del [[Pichu picoreja]].
+}}
+{{Evento
+| [[Jirachi]]
+| [[Archivo:Jirachi evento 2010.jpg|150px]]
+| En Japón vía WiFi del 19 de junio al 17 de julio del 2009. En Australia en tiendas Toys"R"Us y Big W del 3 de junio al 13 de junio del 2010 y en Corea los días 30 y 31 de junio del 2010 de las 10:00 am a las 5:00 pm en Sindorim TechnoMart Corea del Sur
+| 26 de junio - 16 de julio 2010 mediante regalo misterioso vía WiFi.
+| EE.UU: 27 de febrero - 13 de marzo 2010 en las tiendas Gamestop. Chile: 27 de febrero - 13 de marzo 2010<ref name="jirachi-dppt-chile-microplay">Noticia en la [http://www.microplay.cl/ web de MicroPlay].</ref> <ref name="jirachi-dppt-chile-fb">[http://www.facebook.com/group.php?gid=328040779822 Grupo en FaceBook] sobre este evento.</ref>. Colombia: 27 de febrero - 13 de marzo 2010 en las tiendas Tower Records o Tienda Oficial de Nintendo<ref name="jirachi-dppt-Colombia-Tienda">Noticia en la [http://twitpic.com/16gbw7/ Web Twitter de Nintendo Colombia].</ref> <ref name="jirachi-dppt-Colombia-fb">[http://www.facebook.com/group.php?gid=6349191842 Grupo en FaceBook Nintendo Colombia] sobre este evento.</ref>. México: 27 - 28 de febrero 2010, 5, 6, 7, 12 y 13 de marzo 2010 en tiendas Gameplanet<ref name="jirachi-mex-dppt">Noticia en la web de Gameplanet.</ref>. En Brasil los dias 13 y 14 de marzo del 2010 en Tiendas Store Games 
+| Se repartió un [[Jirachi]] nivel 5 con OT:SMR2010 e ID:06030 atrapado en una [[Gloria Ball]], con los ataques [[deseo]], [[confusión]], [[descanso]] y especial [[cometa draco]], cuando se transfiere a [[Pokémon Oro HeartGold y Plata SoulSilver]] se desbloqueará la ruta especial [[Confín del Cielo]] del [[Pokéwalker]], que no se puede desbloquear de otra forma<ref name="jirachi-usa-dppt">[http://www.pokemon.com/us/special/jirachi Noticia] en la web oficial de Pokémon USA.</ref>.
+}}
+{{Evento
+| Japón = Corea del Sur
+| [[Shaymin]]
+| [[Archivo:Shaymin.png|150px]]
+| Del 1 al 2 de Mayo del 2010
+| No realizado
+| No realizado
+| Se repartió en el stand sobre Time Square Corea del Sur un [[Shaymin]] atrapado en una [[Gloria Ball]], llevará consigo una [[campana alivio]] y una [[cinta principal]]. Conoce los movimientos [[Retribución|retroceso]], [[fogonazo]], [[hoja mágica]] y [[desarrollo]], con el OT:타임스퀘어 e ID:05010.<ref>[https://pokemonkorea.co.kr/].</ref>
+
+{{Ficha Pokémon de evento
+| Pokémon = Shaymin
+| sprite = {{S|Shaymin|Ed=DP}}
+| nivel = 30
+| objeto = Campana alivio
+| ball = Gloria Ball
+| cinta = Cinta principal
+| EO = {{ja|타임스퀘어|}}
+| ID = 05010
+| mov1 = Retribución
+| mov2 = Retroceso
+| mov3 = Fogonazo
+| mov4 = Hoja mágica
+| naturaleza = Pícara
+| habilidad = Electricidad estática
+}}
+}}
+{{Evento
+| [[Pikachu de Ash]]
+| [[Archivo:Pikachu ash.png|150px]]
+| McDonalds de Japón del 15 de julio al 10 de agosto 2010 con el OT:サトシ (Satoshi/[[Ash Ketchum|Ash]]) e ID:07150.<ref>[http://www.pokemon-sp.jp/news-sp/2010/07/0709_01.html Noticia del evento] en la web de Pokémon Japón.</ref>. Estaciones de Descarga DS y Nintendo Wi-Fi en Corea del Sur del 1 al 28 de febrero 2011 con el OT:지우 ([[Ash Ketchum|Ash]]) e ID:02011
+| No realizado
+| En Toys'R'Us de Estados Unidos desde el 30 de enero al 13 de febrero de 2011 con el OT:[[Ash Ketchum|Ash]] e ID:01301.<ref name="toysrus-usa-pikachu-2011">[http://www.toysrus.com/shop/index.jsp?categoryId=4311963 Noticia] en la web de Toys'R'Us.</ref>. En Toys"R"Us de Canadá del 9 al 20 de febrero del 2011 con el OT:[[Ash Ketchum|Ash]] e ID:02091
+| Se repartió el [[Pikachu de Ash]] al nivel 50, macho con los ataques [[placaje eléctrico]], [[rayo]], [[ataque rápido]] y [[cola férrea]], atrapado en una [[Gloria Ball]], equipado con el objeto [[bolaluminosa]] y una [[cinta principal]].
+
+{{Ficha Pokémon de evento
+| Pokémon = Pikachu
+| sprite = {{S|Pikachu|Ed=DP}}
+| nivel = 50
+| objeto = Bola luminosa
+| ball = Gloria Ball
+| cinta = Cinta principal
+| EO = {{ja|サトシ|Satoshi}} (Jap)<br/>Ash (resto)
+| ID = 07150 (Jap)<br/>01301 (resto)
+| mov1 = Tacleada de voltios
+| mov2 = Rayo
+| mov3 = Ataque rápido
+| mov4 = Cola de hierro
+| naturaleza = Pícara
+| habilidad = Electricidad estática
+}}
+}}
+{{Evento
+| [[Manaphy]] NZ
+| [[Archivo:Manaphynz.png|150px]]
+| En Japón dentro de los McDonalds, Nintendo Zone de los Store, Estaciones de Descarga DS y Nintendo Wi-Fi del 14 de agosto al 12 de septiembre 2010 con el OT:NZ e ID:08110. En Corea del Sur dentro Shin Se Gae department stores del 12 de marzo al 17 de abril del 2011 con el OT:포켓몬사랑 e ID:03121 <ref>[https://pokemonkorea.co.kr/]</ref>.
+| No realizado
+| No realizado
+| Se repartió un [[Manaphy]] nivel 50, con los ataques [[acua aro]], [[hidrochorro]], [[hidropulso]] y [[cambia almas]], atrapado en una [[Gloria Ball]], lleva una [[cinta principal]] y equipado con una [[baya Zonlan]].
+
+* Repartido en Japón mediante [[Evento Wi-Fi|Wi-Fi]] así como en los Nintendo Zone de restaurantes McDonalds japoneses (14 de agosto al 12 de septiembre de 2010) y en el centro comercial Shinsegae de Seúl (12 de marzo al 17 de abril de 2011).
+
+{{Ficha Pokémon de evento
+| Pokémon = Manaphy
+| nivel = 50
+| objeto = Baya Zonlan
+| ball = Gloria Ball
+| cinta = Cinta clásica
+| EO = NZ<br/>포켓몬사랑
+| ID = 08110<br/>03121
+| mov1 = Acua aro
+| mov2 = Hidropulso
+| mov3 = Hidrochorro
+| mov4 = Cambia almas
+| naturaleza = Agitada
+| habilidad = Hidratación
+}}
+}}
+{{Evento
+| [[Crobat]] World Championships 2010
+| [[Archivo:Crobat wc 2010.png|150px]]
+| No realizado
+| No realizado
+| Del 13 al 15 de agosto del 2010
+| Se distribuyó durante el último día del evento the 2010 Pokémon Trading Card and Video Game World Championship en el Hilton Waikoloa Village en Kona, Hawái un [[Crobat]] macho nivel 50 atrapado en una [[Gloria Ball]] con los ataques [[superdiente]], [[bomba lodo]], [[tajo aéreo]] y especial [[onda ígnea]] con el OT:WORLD10 e ID:08150, portando una [[vidasfera]] y llevando una [[cinta principal]]. A todos los asistentes al evento<ref>[http://Go-Pokémon.com]</ref>.
+}}
+{{Evento
+| 7-Eleven's [[Pikachu]]
+| [[Archivo:711Pikachu.png|150px]]
+| Del 20 de agosto al 5 de septiembre del 2010
+| No realizado
+| No realizado
+| Este evento fue dentro de quince tiendas 7-Eleven en Tokio, un [[Pikachu]] macho nivel 20 atrapado en una [[Gloria Ball]] con los ataques [[látigo]], [[impactrueno]], [[ataque rápido]] y especial [[presente]] con el OT:セブン e ID:08200 portando un [[bolaluminosa]] y llevando una [[cinta principal]]<ref>[http://Sej.co.jp]</ref>.
+}}
+
+=== [[Pokémon Platino]] ===
+
+{{Evento
+| [[Regigigas]].
+| [[Archivo:Foto evento regigigas.jpg|150px]]
+| Vía WiFi 20 de junio del 2008 al 31 de agosto de 2008 con el OT:Tenimura e ID:07198
+| En España Moviplaya 2009 con el OT:EUVER09 e ID:07189, En Italia Pokémon Day 2009 el 17 y 18 de julio del 2009 con el OT:EUETE09 e ID:07189, En Alemania en los McDonald's seleccionados del 29 de agosto al 24 de octubre del 2009 con el OT:EUSMR09 e ID:07189, en Holanda durante Pokémon Day 2009 dentro del Parque Walibi World los días 29 y 30 de agosto de las 10:00 am a las 6:00 pm. en 3 zonas diferentes con el OT:EUSMR09 e ID:07189, En Reino Unido en ciudades seleccionadas del 25 de julio al 6 de septiembre del 2009 con el OT:EUSMR09 e ID:07189
+| En Estados Unidos En tiendas Toys "R" Us del 8 al 21 de marzo 2009 con OT:TRU e ID:03089
+| Se repartió el [[Regigigas]] de la película [[P11|Giratina y el Defensor de los Cielos]] nivel 100 atrapado en una [[Gloria Ball]] con los ataques [[agarrón]], [[viento hielo]], [[avalancha]] y [[cabezahierro]] (característicos de [[Regice]], [[Regirock]] y [[Registeel]]). Activa el evento el para atrapar a [[Regice]] En la ruta 216 solo uno al nivel 30, vas al Monte Corona y verás una cueva. Entra y pisa los puntos del suelo y habla con la estatua, [[Regirock]] En una cueva en ruta 228 solo uno al nivel 30. Debes caminar por todos los puntos y mirar la gran estatua del frente y a [[Registeel]] en una cueva de Isla Hierro solo uno al nivel 30. Debes caminar por todos los puntos y mirar la gran estatua del frente al tenerlo en tu equipo<ref name="regigigas2009">[http://ms.nintendo-europe.com/regigigas/esES/index.html Web del evento].</ref>.
+}}
+{{Evento
+| [[Llave secreta (Sinnoh)|Llave secreta]]
+| [[Archivo:Ilustración de la llave secreta.png|110px]]
+| En Japón el 28 de septiembre al 4 de noviembre de 2008 y nuevamente del 19 de enero al 2 de marzo del 2009. En Australia del 8 de junio al 19 de julio del 2009. En Corea del 6 de julio al 31 de agosto del 2009
+| Del 8 de junio al 19 de julio del 2009
+| En Canadá del 19 de abril al 12 de mayo del 2009. En Estados Unidos del 19 de abril al 12 de mayo y nuevamente del 8 de junio al 19 de julio del 2009. En México del 8 de junio al 19 de julio del 2009
+| Una vez descargada, la llave puede ser recibida en cualquier Poké Mart. Para encontrar a Rotom y sus formas secretas, primero debe capturar Rotom dentro de la TV en la [[Vieja Mansión]] en las afueras del [[Bosque Vetusto]]. Una vez que hayas derrotado [[Gardenia]], tienes que ir al edificio del [[Equipo Galaxia (Sinnoh)|Equipo Galaxia]] con la [[Llave secreta (Sinnoh)|llave secreta]] y [[Rotom]] y usa la llave para abrir la puerta de la habitación secreta. La puerta secreta en la parte superior izquierda de la sala entre la pared y la máquina de laboratorio. En el cuarto hay un microondas, un ventilador, un refrigerador, una lavadora y una cortadora de césped. Una vez seleccionado Rotom entrará y cambiara de forma
+}}
+{{Evento
+| [[Pikachu]] Yokohama
+| [[Archivo:Yokohama Pikachu.png|150px]]
+| Del 10 de octubre al 3 de noviembre del 2008
+| No realizado
+| No realizado
+| Con la reapertura del Pokémon Center Yokohama se repartió un [[Pikachu]] macho nivel 40 con el OT:ヨコハマ e ID:10108 con los ataques [[surf]], [[trueno]] y [[protección]] equipado con una [[campana concha]] y atrapado en una [[Gloria Ball]].
+}}
+{{Evento
+| [[Milotic]] [[Variocolor]].
+| [[Archivo:WonderCard Milotic.jpg|150px]]
+| Del 12 de octubre del 2008 al 25 de enero del 2009
+| En Francia el 20 de junio del 2009, En Alemania el 13 de junio del 2009, En Reino Unido el 30 de mayo del 2009
+| En Estados Unidos del 9 de mayo al 13 de junio del 2009
+| Se distribuyó durante los torneos clasificatorios para el TCG World Championships 2009 a todos los participantes un [[Milotic]] [[variocolor]] macho de nivel 50, atrapado en una [[Gloria Ball]] con el OT VGC09 e ID 05309 con los ataques [[viento hielo]], [[hidrobomba]], [[recuperación]] y [[danza lluvia]].
+}}
+{{Evento
+| [[Carné socio]]
+| [[Archivo:Carné socio (Ilustración).png|150px]]
+| En Japón del 1 de diciembre del 2008 al 15 enero del 2009. En Australia del 3 de agosto al 13 de septiembre del 2009. En Corea del 21 de noviembre al 17 de diciembre del 2009
+| Del 3 de agosto al 13 de septiembre del 2009
+| del 3 de agosto al 13 de septiembre del 2009
+| Evento Wi-Fi, una vez descargado, el [[carné socio]] puede ser recibido en cualquier PokéMart. El encuentro con el [[Darkrai]] nivel 50, el jugador debe haber recibido el [[Pokédex Nacional]] del [[profesor Serbal]]. Luego, visitar al niño en la [[Ciudad Canal]] que está teniendo pesadillas y navegar a [[Isla Plenilunio]] y obtener el [[ala lunar]] de [[Cresselia]]. Volver a la [[Ciudad Canal]] y despertar al niño y luego el ferry al lado de la [[Taberna Bahía]] del puerto a tomar para [[Isla Lunanueva]], [[Darkrai]] se encuentra al final del camino.
+}}
+{{Evento
+| [[Eevee]] Eeveelution
+| [[Archivo:Buikore Eevee.png|150px]]
+| Del 6 de diciembre del 2008 al 12 de enero del 2009
+| No realizado
+| No realizado
+| Este evento Pokémon estaba disponible en todos los Centros Pokémon Japón, a excepción de Sapporo se repartió un [[Eevee]] hembra nivel 10 con el OT:ブイコレ e ID:12068 con los ataques [[antojo]], [[mordisco]], [[refuerzo]] y [[atracción]] atrapado en una [[Gloria Ball]] por el lanzamiento de una nueva línea de mercancía llamada "Eeveelution" que contó con Eevee y sus formas evolucionadas. Cualquier persona que regresara al centro Pokémon con la Eevee evolucionado en cualquier forma, podría recibir un reloj Eeveelution.
+}}
+{{Evento
+| [[Pikachu]] Onemuri 
+| [[Archivo:Onemuri Pikachu.jpg|150px]]
+| el 7 de febrero al 15 de marzo del 2009
+| No realizado
+| No realizado
+| Se distribuyó en todos los pokécenters a [[Pikachu]] ({{Imagen pop-up|imagen = Onemuri Pikachu Pt.png|tamaño = 150px|descripción = Pikachu Onemuri}}) macho nivel 50 con los ataques especiales [[descanso]], [[sonámbulo]], [[ronquido]] y [[bostezo]] con el OT:おねむり e ID:02079, atrapado en una [[Gloria Ball]], equipado con una [[baya Atania]] y lleva una [[cinta principal]] por el lanzamiento de una nueva línea de mercancía para dormir de Pikachu.
+}}
+{{Evento
+| [[Eevee]] Sapporo
+| [[Archivo:Sapporo Eevee.png|150px]]
+| Del 6 del 19 de marzo del 2009
+| No realizado
+| No realizado
+| Se repartió en exclusiva en Pokémon Center Sapporo un [[Eevee]] hembra nivel 10 con el OT:ブイコレ e ID:12068 con los ataques [[antojo]], [[mordisco]], [[refuerzo]] y [[atracción]] atrapado en una [[Gloria Ball]] por la preapertura del Pokémon Center. Este Eevee es idéntico al Eevee Eeveelution que fue distribuido en diciembre de 2008. Los jugadores que recibieron el Eevee Eeveelution no podía recibir el Eevee Sapporo.
+}}
+{{Evento
+| [[Meowth]] Osaka
+| [[Archivo:Osaka meowth 2.png|150px]]
+| Del 20 de marzo al 12 de abril del 2009
+| No realizado
+| No realizado
+| Se repartió en exclusiva en Pokémon Center Osaka un [[Meowth]] macho nivel 10 con el OT:オーサカ e ID:03209 con los ataques [[sorpresa]], [[día de pago]], [[ayuda]] y [[arañazo]] atrapado en una [[Gloria Ball]] por el lanzamiento de la nueva mercancía de Meowth.
+}}
+{{Evento
+| [[Carta del Profesor Oak]]
+| [[Archivo:Ilustración de la carta de Oak.png|150px]]
+| En Japón del 18 de abril a 11 mayo de 2009. En Australia del 28 de septiembre al 8 de noviembre del 2009
+| Del 28 de septiembre al 8 de noviembre del 2009
+| Del 28 de septiembre al 8 de noviembre del 2009
+| Evento Wi-Fi, una vez descargado, la [[Carta del Profesor Oak]] puede ser recibida en cualquier PokéMart. para el encuentro con el [[Shaymin]] nivel 30, el jugador debe haber recibido el [[Pokédex Nacional]] del [[profesor Serbal]]. Ir al final de la [[ruta 224]] y podrás ver de pie el [[profesor Oak]] en una roca blanca. Hable con él y, finalmente, [[Shaymin]] aparecerá en frente de todos y luego escapara rápidamente. Perseguir a Shaymin en el [[Paraíso Floral]] y atraparlo<ref>[http://ms2.nintendo-europe.com/platinum/esES/index.html#/pokemon/shaymin/ Noticia del evento] en la microsite oficial de Pokémon Platino.</ref>.
+}}
+{{Evento
+| [[Lucario]] Doll
+| [[Archivo:Lucario-doll.png|150px]]
+| En Japón del 1 al 31 mayo de 2009
+| No realizado
+| No realizado
+| Esta muñeca [[Lucario]] ({{Imagen pop-up|imagen = Lucariodoll.png|tamaño = 150px|descripción = Wonder Card.}}) es un elemento de decoración para base secreta del jugador en el [[Subsuelo de Sinnoh]]. Se distribuyó en los Centros Pokémon durante the Waku Waku [[Lucario]] Fair, un evento especial Lucario merchandising.
+}}
+{{Evento
+| the Shin Se Gae department store
+| [[Archivo:Shinsegae.jpg|150px]]
+| Solo en Corea del Sur los dias 4 y 5 de julio del 2009
+| No realizado
+| No realizado
+| Este evento se distribuyó de las 12:00 pm a 6:30 pm en Story Pokemon dentro the Shin Se Gae department store en Corea del Sur vía WiFi un [[Munchlax]] hembra nivel 5 con los ataques [[maldición]], [[placaje]], [[Rastreo]] y [[metrónomo]] equipado con [[restos]] y un [[Feebas]] hembra nivel 5 con los ataques [[manto espejo]] y [[salpicadura]] equipado con [[baya Plama]], ambos con el OT:신세계 e ID:07049 atrapados en una [[Gloria Ball]] <ref>[https://www.nintendo.co.kr/]</ref>
+}}
+{{Evento
+| [[Jirachi]] Nintendo Zone
+| [[Archivo:Corocoro jirachi distro.jpg|150px]]
+| Del 19 de junio al 17 de julio del 2009
+| No realizado
+| No realizado
+| Se repartió por McDonalds Japón, la Zona Nintendo, Estaciones de Descarga DS y Nintendo Wi-Fi un [[Jirachi]] nivel 5 con el OT:NZ e ID:06199 con los ataques [[deseo]], [[confusión]], [[descanso]] y [[cometa draco]] atrapado en una [[Gloria Ball]] equipado con una [[baya Lichi]] y porta una [[cinta principal]]. Cuando se transfiere a [[Pokémon Oro HeartGold y Plata SoulSilver]] se desbloqueará la ruta especial [[Confín del Cielo]] del [[Pokéwalker]].
+}}
+{{Evento
+| [[Charmander]] de Cumpleaños
+| [[Archivo:Charmander birday.jpg|150px]]
+| julio 2009 y julio 2010
+| No realizado
+| No realizado
+| Este evento Pokémon se distribuyó un [[Charmander]] macho nivel 40 atrapado en una [[Gloria Ball]] con los ataques [[aullido]], [[ataque rápido]], [[poder oculto]] y [[Retribución|retroceso]] con el OT:トウキョ e ID:07209 en 2009 y el ID:07200 en 2010 portando un [[huevo suerte]] y llevando una [[cinta principal]]. A los jugadores que celebran su cumpleaños en ese mes. Los jugadores debían llevar la prueba de cuando es su cumpleaños e ir al PokéCenter Tokio dentro de 3 días de su cumpleaños para recibir vía WiFi a este [[Charmander]]. Repitiéndose cada año.
+}}
+{{Evento
+| [[Evento de Arceus en Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Arceus]]
+| [[Archivo:Arceus-evento.png|150px]]
+| En Japón del 18 de julio al 30 de septiembre del 2009 en los cines donde se exhibía la película con el OT:Eigakan e ID:07189. En Australia del 5 al 16 de noviembre del 2009 en todas las tiendas Kmart y EB Games con el OT:MICHINA e ID:02010. En Corea del Sur del 17 de diciembre del 2009 al 31 de enero del 2010 en los cines donde se exhibía la película con el OT:영화관 e ID:12249
+| En España vía WiFi del 26 de febrero al 11 de abril de 2010<ref name="arceus-esp-dppt">[http://microsite.nintendo-europe.com/arceus/esES/ Microsite oficial] del evento de Arceus.</ref> y En Francia en tiendas Micromanía, Game shops y Toys"R"Us del 22 de febrero al 11 de abril del 2010, en Alemania en tiendas GameStop del 17 de febrero al 19 de abril del 2010, En Italia en tiendas GameStop del 17 de febrero al 26 de marzo del 2010, en Holanda en las tiendas Toys XL el 27 de marzo del 2010, En Suecia en Gamestop y Toys"R"Us del 5 de marzo al 2 de abril del 2010, En Reino Unido en Game stores los días 13 y 14 ademas de 20 y 21 de marzo del 2010, todos con el OT:MICHINA e ID:02010
+| Fue repartido en las tiendas de Toys "R" Us en territorio de Estados Unidos y Puerto Rico del 7 de noviembre al 15 de noviembre del 2009 con el OT:TRU e ID:11079
+| {{AP|Evento de Arceus en Pokémon Oro HeartGold y Pokémon Plata SoulSilver}}
+Evento WiFi, en el que se repartió a [[Arceus]] al nivel 100 en una [[Gloria Ball]], equipado con una [[baya Magua]]. Conoce los ataques [[distorsión]], [[corte vacío]], [[golpe umbrío]] (que son los ataques característicos de [[Dialga]], [[Palkia]] y [[Giratina]] respectivamente) y [[sentencia]] (propio de Arceus). Este Arceus desbloquea el [[Evento de Arceus en Pokémon Oro HeartGold y Pokémon Plata SoulSilver]]. La distribución celebra la salida la película: [[P12|Arceus y la Joya de la Vida]].<ref name="arceus-usa-dppt">[http://www.pokemon.com/us/news/vg_arceus-teaser-2009-10-02/ Noticia] en la web oficial de Pokémon USA.</ref>
+}}
+{{Evento
+| [[Shaymin]]
+| [[Archivo:Shaymin download.jpg|150px]]
+| En Corea del Sur los días 25 y 26 de julio del 2009 con el OT:캐릭터페어 e ID:07249 
+| No realizado
+| No realizado
+| Se repartió el [[Shaymin]] de la película [[P11|Giratina y el Defensor de los Cielos]] nivel 50 atrapado en una [[Gloria Ball]], con los ataques [[energibola]], [[sustituto]], [[aromaterapia]] y [[fogonazo]].
+}}
+{{Evento
+| Experience 2009 [[Pikachu]]
+| [[Archivo:Kyoto Pikachu.png|150px]]
+| En Corea del Sur los días 25 y 26 de julio y en Japón los días 3 y 4 de octubre del 2009
+| No realizado
+| No realizado
+| Se repartió dentro de los eventos the 2009 Pokémon Exciting Adventure at the Character Fair y the Kyoto Cross Media Experience en Corea del Sur y Japón respectivamente al mismo [[Pikachu]] macho nivel 30 atrapado en una [[Gloria Ball]] con los ataques [[ataque rápido]], [[rayo]], especiales [[presente]] y [[última baza]] con el OT:캐릭터페어 e ID:07249 en Corea del Sur y con el OT:キョウト e ID:10039 en Japón portando un [[campana alivio]] y llevando una [[cinta principal]]. Hubo demostraciones de juegos de Wii Sports Resort, Wii Fit Plus y Melee! Pokémon Scramble.
+}}
+{{Evento
+| [[Weavile]] World Championships 2009
+| [[Archivo:Weavile wc 2009.jpg|150px]]
+| No realizado
+| No realizado
+| El 15 de agosto del 2009
+| Se distribuyó durante el último día del evento the 2009 Pokémon Trading Card and Video Game World Championship en San Diego, California, en dos momentos diferentes. Jugadores ingleses, italianos y alemanes era 11 a.m.-1 p.m. mientras que los franceses, españoles y japoneses era 14:00-16:00 un [[Weavile]] macho nivel 50 atrapado en una [[Gloria Ball]] con los ataques [[sorpresa]], [[canto helado]], [[tajo umbrío]] y [[demolición]] con el OT:WORLD09 e ID:08159, portando una [[banda focus]] y llevando una [[cinta principal]]<ref>[http://Go-Pokémon.com]</ref>.
+}}
+{{Evento
+| [[Chimchar]] de Cumpleaños
+| [[Archivo:Chimchar birday.jpg|150px]]
+| septiembre del 2009 y 2010
+| No realizado
+| No realizado
+| Este evento Pokémon se distribuyó un [[Chimchar]] macho nivel 40 atrapado en una [[Gloria Ball]] con los ataques [[refuerzo]], [[hierba lazo]], [[puño trueno]] y [[lanzallamas]] con el OT:ナゴヤ e ID:09129 en 2009 y el ID:09120 en 2010 portando un [[huevo suerte]] y llevando una [[cinta principal]]. A los jugadores que celebran su cumpleaños en ese mes. Los jugadores debían llevar la prueba de cuando es su cumpleaños e ir al PokéCenter Nagoya dentro de 3 días de su cumpleaños para recibir vía WiFi a este Chimchar. Repitiéndose cada año.
+}}
+{{Evento
+| [[Pikachu]] Store Ario
+| [[Archivo:Ario pikachu 2.png|150px]]
+| Del 21 al 23 de noviembre del 2009
+| No realizado
+| No realizado
+| Se repartió en la Zona de Nintendo dentro del Store Ario en la provincia de Sapporo un [[Pikachu]] hembra nivel 20 atrapado en una [[Gloria Ball]] con los ataques [[látigo]], [[impactrueno]], [[ataque rápido]] y especial [[presente]], equipado con una [[bolaluminosa]] con el OT:アュオ (Ario) nombre del Antiguo Testamento e ID:11219.
+}}
+{{Evento
+| [[Pikachu]] de Cumpleaños
+| [[Archivo:Pikachu birday.jpg|150px]]
+| diciembre del 2009 y 2010
+| No realizado
+| No realizado
+| Este evento Pokémon se distribuyó un [[Pikachu]] macho nivel 40 atrapado en una [[Gloria Ball]] con los ataques [[protección]], [[trueno]] y especial [[surf]] con el OT:ヨコハマ e ID:12269 en 2009 y el ID:12268 en 2010 portando un [[huevo suerte]] y llevando una [[cinta principal]]. A los jugadores que celebran su cumpleaños en ese mes. Los jugadores debían llevar la prueba de cuando es su cumpleaños e ir al PokéCenter Yokohama dentro de 3 días de su cumpleaños para recibir vía WiFi a este Pikachu. Repitiéndose cada año.
+}}
+{{Evento
+| [[Mew]] 10 º aniversario
+| [[Archivo:Evento Mew.png|150px]]
+| En Japón del 29 de enero al 11 de febrero del 2010 con el OT:Anniversary e ID:11219. En Australia del 15 al 31 de octubre del 2010 con el OT:FAL2010 e ID:10160
+| Del 15 al 30 de octubre del 2010 en España con OT:OTO2010, en Francia e Italia con el OT:AUT2010, Alemania con el OT:HRB2010, En Reino Unido co el OT:FAL2010 todos con el ID:10160 
+| Del 15 al 31 de octubre del 2010 en EUA, Canadá y México todos con el OT:FAL2010 e ID:10160
+| Se repartió por la celebración del 10 º aniversario de [[Pokémon Oro y Plata]] un [[Mew]] nivel 5 atrapado en una [[Gloria Ball]] con el ataque [[destructor]] equipado con la [[cinta principal]]. [http://PokémonGoldSilver.com]
+}}
+{{Evento
+| [[Shaymin]]
+| [[Archivo:Shaymin.png|150px]]
+| Solo Corea del Sur los dias 1 y 2 de mayo del 2010
+| No realizado
+| No realizado
+| Se repartió en el stand sobre Time Square Corea del Sur un [[Shaymin]] atrapado en una [[Gloria Ball]], llevará consigo una [[campana alivio]] y una [[cinta principal]]. Conoce los movimientos [[Retribución|retroceso]], [[fogonazo]], [[hoja mágica]] y [[desarrollo]], con el OT:타임스퀘어 e ID:05010.<ref>[https://pokemonkorea.co.kr/].</ref>
+}}
+{{Evento
+| [[Pichu]] [[Pokémon variocolor|variocolor]]
+| [[Archivo:Shiny-pichu1.jpg|150px]]
+| En Japón del 19 de junio al 31 de agosto del 2009. En Australia del 5 al 25 de marzo del 2010. En Corea del Sur del 17 de diciembre del 2009 al 6 de enero del 2010
+| En España, Reino Unido, Bélgica y Holanda del 5 al 25 de marzo del 2010
+| Repartido en GameStop en Estados Unidos desde el 30 de enero hasta el 14 de febrero de 2010.
+| Evento WiFi se repartió un [[Pichu]] [[variocolor]] macho nivel 30 OT:SPR2010 e ID:03050 equipado con una [[piedra eterna]] y una cinta clásica, conoce los ataques [[carga]], [[placaje eléctrico]], [[aguante]] y especial [[esfuerzo]], que en [[Pokémon Oro HeartGold y Plata SoulSilver]] desbloquea el evento del [[Pichu picoreja]].
+}}
+{{Evento
+| [[Evento de Jirachi en Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Jirachi]]
+| [[Archivo:Jirachi evento 2010.jpg|150px]]
+| En Japón vía WiFi del 19 de junio al 17 de julio del 2009. En Australia en tiendas Toys"R"Us y Big W del 3 de junio al 13 de junio del 2010 y en Corea los días 30 y 31 de junio del 2010 de las 10:00 am a las 5:00 pm en Sindorim TechnoMart Corea del Sur
+| 26 de junio - 16 de julio 2010 mediante regalo misterioso vía WiFi.
+| EE.UU: 27 de febrero - 13 de marzo 2010 en las tiendas Gamestop. Chile: 27 de febrero - 13 de marzo 2010<ref name="jirachi-dppt-chile-microplay">Noticia en la [http://www.microplay.cl/ web de MicroPlay].</ref> <ref name="jirachi-dppt-chile-fb">[http://www.facebook.com/group.php?gid=328040779822 Grupo en FaceBook] sobre este evento.</ref>. Colombia: 27 de febrero - 13 de marzo 2010 en las tiendas Tower Records o Tienda Oficial de Nintendo<ref name="jirachi-dppt-Colombia-Tienda">Noticia en la [http://twitpic.com/16gbw7/ Web Twitter de Nintendo Colombia].</ref> <ref name="jirachi-dppt-Colombia-fb">[http://www.facebook.com/group.php?gid=6349191842 Grupo en FaceBook Nintendo Colombia] sobre este evento.</ref>. México: 27 - 28 de febrero 2010, 5, 6, 7, 12 y 13 de marzo 2010 en tiendas Gameplanet<ref name="jirachi-mex-dppt">Noticia en la web de Gameplanet.</ref>. En Brasil los días 13 y 14 de marzo del 2010 en Tiendas Store Games 
+| {{AP|Evento de Jirachi en Pokémon Oro HeartGold y Pokémon Plata SoulSilver}}
+Se repartió un [[Jirachi]] nivel 5 con OT:SMR2010 e ID:06030 atrapado en una [[Gloria Ball]], con los ataques [[deseo]], [[confusión]], [[descanso]] y especial [[cometa draco]], cuando se transfiere a [[Pokémon Oro HeartGold y Plata SoulSilver]] se desbloqueará la ruta especial [[Confín del Cielo]] del [[Pokéwalker]], que no se puede desbloquear de otra forma<ref name="jirachi-usa-dppt">[http://www.pokemon.com/us/special/jirachi Noticia] en la web oficial de Pokémon USA.</ref>.
+}}
+{{Evento
+| [[Pikachu]] Nzone
+| [[Archivo:PikachuNzone.jpg|150px]]
+|
+| En Alemania del 31 de julio al 29 de agosto del 2010
+| 
+| Se repartió un [[Pikachu]] hembra nivel 20 atrapado en una [[Gloria Ball]] con los ataques [[ataque rápido]], [[impactrueno]], [[látigo]] y especial [[presente]] con el OT:NZone e ID:07310 en eventos realizados en diferentes ciudades vía WiFi [http://Nintendo.de].
+}}
+{{Evento
+| [[Pikachu de Ash]]
+| [[Archivo:Pikachu ash.png|150px]]
+| McDonalds de Japón del 15 de julio al 10 de agosto 2010 con el OT:サトシ (Satoshi/[[Ash Ketchum|Ash]]) e ID:07150.<ref>[http://www.pokemon-sp.jp/news-sp/2010/07/0709_01.html Noticia del evento] en la web de Pokémon Japón.</ref>. Estaciones de Descarga DS y Nintendo Wi-Fi en Corea del Sur del 1 al 28 de febrero 2011 con el OT:지우 ([[Ash Ketchum|Ash]]) e ID:02011
+| No realizado
+| En Toys'R'Us de Estados Unidos desde el 30 de enero al 13 de febrero de 2011 con el OT:[[Ash Ketchum|Ash]] e ID:01301.<ref name="toysrus-usa-pikachu-2011">[http://www.toysrus.com/shop/index.jsp?categoryId=4311963 Noticia] en la web de Toys'R'Us.</ref>. En Toys"R"Us de Canadá del 9 al 20 de febrero del 2011 con el OT:[[Ash Ketchum|Ash]] e ID:02091
+| Se repartió el [[Pikachu de Ash]] al nivel 50, macho con los ataques [[placaje eléctrico]], [[rayo]], [[ataque rápido]] y [[cola férrea]], atrapado en una [[Gloria Ball]], equipado con el objeto [[bolaluminosa]] y una [[cinta principal]].
+}}
+{{Evento
+| [[Manaphy]] NZ
+| [[Archivo:Manaphynz.png|150px]]
+| En Japón dentro de los McDonalds, Nintendo Zone de los Store, Estaciones de Descarga DS y Nintendo Wi-Fi del 14 de agosto al 12 de septiembre 2010 con el OT:NZ e ID:08110. En Corea del Sur dentro Shin Se Gae department stores del 12 de marzo al 17 de abril del 2011 con el OT:포켓몬사랑 e ID:03121.
+| No realizado
+| No realizado
+| Se repartió un [[Manaphy]] nivel 50, con los ataques [[acua aro]], [[hidrochorro]], [[hidropulso]] y [[cambia almas]], atrapado en una [[Gloria Ball]], lleva una [[cinta principal]] y equipado con una [[baya Zonlan]].
+}}
+{{Evento
+| [[Crobat]] World Championships 2010
+| [[Archivo:Crobat wc 2010.png|150px]]
+| No realizado
+| No realizado
+| Del 13 al 15 de agosto del 2010
+| Se distribuyó durante el último día del evento the 2010 Pokémon Trading Card and Video Game World Championship en el Hilton Waikoloa Village en Kona, Hawái un [[Crobat]] macho nivel 50 atrapado en una [[Gloria Ball]] con los ataques [[superdiente]], [[bomba lodo]], [[tajo aéreo]] y especial [[onda ígnea]] con el OT:WORLD10 e ID:08150, portando una [[vidasfera]] y llevando una [[cinta principal]]. A todos los asistentes al evento<ref>[http://Go-Pokémon.com]</ref>.
+}}
+{{Evento
+| 7-Eleven's [[Pikachu]]
+| [[Archivo:711Pikachu.png|150px]]
+| Del 20 de agosto al 5 de septiembre del 2010
+| No realizado
+| No realizado
+| Este evento fue dentro de quince tiendas 7-Eleven en Tokio, un [[Pikachu]] macho nivel 20 atrapado en una [[Gloria Ball]] con los ataques [[látigo]], [[impactrueno]], [[ataque rápido]] y especial [[presente]] con el OT:セブン e ID:08200 portando un [[bolaluminosa]] y llevando una [[cinta principal]]<ref>[http://Sej.co.jp]</ref>.
+}}
+
+=== [[Pokémon Oro HeartGold y Plata SoulSilver]] ===
+{{Evento
+| [[Jirachi]]
+| [[Archivo:Jirachi evento HG SS.jpg|150px]]
+| En Japón vía WiFi del 19 de junio al 17 de julio del 2009. En Australia en tiendas Toys"R"Us y Big W del 3 de junio al 13 de junio del 2010 y en Corea los días 30 y 31 de junio del 2010 de las 10:00 am a las 5:00 pm en Sindorim TechnoMart Corea del Sur
+| 26 de junio - 16 de julio 2010 mediante regalo misterioso vía WiFi.
+| EE.UU: 27 de febrero - 13 de marzo 2010 en las tiendas Gamestop. Chile: 27 de febrero - 13 de marzo 2010<ref name="jirachi-dppt-chile-microplay">Noticia en la [http://www.microplay.cl/ web de MicroPlay].</ref> <ref name="jirachi-dppt-chile-fb">[http://www.facebook.com/group.php?gid=328040779822 Grupo en FaceBook] sobre este evento.</ref>. Colombia: 27 de febrero - 13 de marzo 2010 en las tiendas Tower Records o Tienda Oficial de Nintendo<ref name="jirachi-dppt-Colombia-Tienda">Noticia en la [http://twitpic.com/16gbw7/ Web Twitter de Nintendo Colombia].</ref> <ref name="jirachi-dppt-Colombia-fb">[http://www.facebook.com/group.php?gid=6349191842 Grupo en FaceBook Nintendo Colombia] sobre este evento.</ref>. México: 27 - 28 de febrero 2010, 5, 6, 7, 12 y 13 de marzo 2010 en tiendas Gameplanet<ref name="jirachi-mex-dppt">Noticia en la web de Gameplanet.</ref>. En Brasil los días 13 y 14 de marzo del 2010 en Tiendas Store Games 
+| Se repartió un [[Jirachi]] nivel 5 con OT:SMR2010 e ID:06030 atrapado en una [[Gloria Ball]], con los ataques [[deseo]], [[confusión]], [[descanso]] y especial [[cometa draco]] desbloquea la ruta especial [[Confín del Cielo]] del [[Pokéwalker]]. <ref name="jirachi-usa-dppt">[http://www.pokemon.com/us/special/jirachi Noticia] en la web oficial de Pokémon USA.</ref>.
+}}
+{{Evento
+| [[Chimchar]] de Cumpleaños
+| [[Archivo:Chimchar birday.jpg|150px]]
+| septiembre del 2009 y 2010
+| No realizado
+| No realizado
+| Este evento Pokémon distribuyó un [[Chimchar]] macho nivel 40 atrapado en una [[Gloria Ball]] que con los ataques [[refuerzo]], [[hierba lazo]], [[puño trueno]] y [[lanzallamas]] con el OT:ナゴヤ e ID:09129 en 2009 y el ID:09120 en 2010 portando un [[huevo suerte]] y llevando una [[cinta principal]]. A los jugadores que celebraran su cumpleaños en ese mes, portando una prueba de ello, debían ir al PokéCenter Nagoya dentro de 3 días de su cumpleaños para recibir vía WiFi a este Chimchar.
+}}
+{{Evento
+| [[Bosque Amarillo]] ([[Pokéwalker]])
+| [[Archivo:Bosque Amarillo Español.png|150px]]
+| 18 de septiembre - 10 de noviembre de 2009 / 16 - 28 de febrero de 2010
+| 1 de abril - 5 de mayo 2010 mediante Regalo Misterioso vía Wi-Fi
+| 1 de abril - 5 de mayo 2010 mediante Regalo Misterioso vía Wi-Fi
+| Lo más particular de esta ruta es que solo se encuentra [[Pikachu]]. Los machos tendrán el movimiento [[surf]], mientras las hembras podrán usar [[vuelo]].
+}}
+{{Evento
+| Kyoto Cross Media Experience 2009 [[Pikachu]]
+| [[Archivo:Kyoto Pikachu.png|150px]]
+| 3 y 4 de octubre del 2009
+| No realizado
+| No realizado
+| Este evento fue dentro the Kyoto Cross Media Experience se distribuyó a: [[Pikachu]] macho nivel 30 atrapado en una [[Gloria Ball]] que con los ataques [[ataque rápido]], [[rayo]], especiales [[presente]] y [[última baza]] con el OT:キョウト e ID:10039 portando un [[campana alivio]] y llevando una [[cinta principal]]. Hubo demostraciones de juegos de Wii Sports Resort, Wii Fit Plus y Melee! Pokémon Scramble.
+}}
+{{Evento
+| [[Vía Campeón]] ([[Pokéwalker]]) 
+| [[Archivo:Vía Campeon Español.png|150px]]
+| 17 de octubre - 27 de diciembre 2009
+| 6 de mayo - 25 de junio 2010 mediante Regalo Misterioso vía Wi-Fi
+| 6 de mayo - 25 de junio 2010 mediante Regalo Misterioso vía Wi-Fi
+| En esta ruta del Pokéwalker se pueden encontrar Pokémon que conocen ataques que normalmente no podrían conocer.
+}}
+{{Evento
+| [[De turismo]] ([[Pokéwalker]]) 
+| [[Archivo:De Turismo.jpg|150px]]
+| En Japón del 14 de noviembre del 2009 al 11 de enero del 2010, en Corea del 17 de abril al 31 de mayo del 2010
+| No realizado
+| No realizado
+| En esta ruta especial del [[Pokéwalker]] ({{Imagen pop-up|imagen = Shopping-jpn.png|tamaño = 150px|descripción = Wonder Card.}}) se distribuyó los PokéCenters en Japón y en la tienda POKeMON STORY de Corea del Sur ubicación en el octavo piso de la tienda Shin Sae Gae Department Store. Por desgracia, sólo se puede obtener este ruta por la comunicación inalámbrica DS. Pokémon capturables: [[Pikachu]], [[Eevee]], [[Chatot]], [[Poliwhirl]], [[Torchic]] y [[Meowth]]<ref>[https://www.nintendo.co.kr/]</ref>.
+}}
+{{Evento
+| [[Pikachu]] Store Ario
+| [[Archivo:Ario pikachu 2.png|150px]]
+| Del 21 al 23 de noviembre del 2009
+| No realizado
+| No realizado
+| Se repartió en la Zona de Nintendo dentro del Store Ario en la provincia de Sapporo un [[Pikachu]] hembra nivel 20 atrapado en una [[Gloria Ball]] y con los ataques [[látigo]], [[impactrueno]], [[ataque rápido]] y especial [[presente]], equipado con una [[bolaluminosa]] con el OT:アュオ (Ario) nombre del Antiguo Testamento e ID:11219.
+}}
+{{Evento
+| [[Misticristal]] ([[Latias]]/[[Latios]]) 
+| [[Archivo:Latias y Latios.png|150px]]
+| 27 de noviembre 2009 - 11 de enero 2010
+| 31 de julio - 27 de agosto 2010 mediante Regalo Misterioso vía Wi-Fi
+| 31 de julio - 27 de agosto 2010 mediante Regalo Misterioso vía Wi-Fi
+| El [[Misticristal]] es un objeto que se obtiene en un Evento Pokémon Wi-Fi de Pokémon Oro HeartGold y Plata SoulSilver para capturar a [[Latios]] o [[Latias]] dependiendo el juego.
+}}
+{{Evento
+| [[Eevee]] [[variocolor]]
+| [[Archivo:Eevee2.png|150px]]
+| En Japón del 11 de enero al 9 mayo del 2010 durante Pokémon World Championship Series clasificatorio con el OT:WCS e ID:01110
+| En España y Reino Unido el 29 de junio del 2010, En Francia el 12 de junio del 2010 y Alemania el 5 de junio del 2010 durante Pokémon World Championship clasificatorio con el OT:VGC10 e ID:05080 
+| En Estados Unidos del 8 de mayo al 15 de agosto del 2010 durante el Pokémon World Championship Series clasificatorio con el OT:VGC10 e ID:05080
+| Se repartió a [[Eevee]] [[variocolor]] macho atrapado en una [[Gloria Ball]] nivel 50 con los ataques [[ataque rápido]], [[azote]], [[as oculto]] y [[cola férrea]] a los participantes del [[Pokémon World Championship Series]] (2010).
+}}
+{{Evento
+| [[Evento de Mew en Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Mew]] 10 º aniversario
+| [[Archivo:Evento Mew.png|150px]]
+| En Japón del 29 de enero al 11 de febrero del 2010 con el OT:Anniversary e ID:11219. En Australia del 15 al 31 de octubre del 2010 con el OT:FAL2010 e ID:10160
+| Del 15 al 30 de octubre del 2010 en España con OT:OTO2010, en Francia e Italia con el OT:AUT2010, Alemania con el OT:HRB2010, En Reino Unido con el OT:FAL2010 todos con el ID:10160 
+| Del 15 al 31 de octubre del 2010 en EUA, Canadá y México todos con el OT:FAL2010 e ID:10160
+| {{AP|Evento de Mew en Pokémon Oro HeartGold y Pokémon Plata SoulSilver}}
+| Se repartió por la celebración del 10 º aniversario de [[Pokémon Oro y Plata]] un [[Mew]] nivel 5 atrapado en una [[Gloria Ball]] con el ataque [[destructor]] equipado con la [[cinta principal]]. [http://PokémonGoldSilver.com]
+}}
+{{Evento
+| [[Acontecimiento]] ([[Pokéwalker]]) 
+| [[Archivo:Pokewalker ruta acontecimiento.png|150px]]
+| Del 29 de enero al 28 de febrero del 2010
+| No realizado
+| No realizado
+| En esta ruta especial del [[Pokéwalker]] se distribuyó los PokéCenters en Japón. Sólo se puede obtener este ruta por la comunicación inalámbrica DS. Pokémon capturables: [[Pachirisu]], [[Buneary]], [[Croagunk]], [[Pikachu]], [[Sableye]] y [[Chatot]].
+}}
+{{Evento
+| [[Shaymin]]
+| [[Archivo:Shaymin.png|150px]]
+| Solo Corea del Sur los días 1 y 2 de mayo del 2010
+| No realizado
+| No realizado
+| Se repartió en el stand sobre Time Square Corea del Sur un [[Shaymin]] atrapado en una [[Gloria Ball]], llevará consigo una [[campana alivio]] y una [[cinta principal]]. Conoce los movimientos [[Retribución|retroceso]], [[fogonazo]], [[hoja mágica]] y [[desarrollo]], con el OT:타임스퀘어 e ID:05010.<ref>[https://pokemonkorea.co.kr/].</ref>
+}}
+{{Evento
+| [[Charmander]] de Cumpleaños
+| [[Archivo:Charmander birday.jpg|150px]]
+| julio 2010
+| No realizado
+| No realizado
+| Este evento Pokémon se distribuyó a [[Charmander]] macho nivel 40 atrapado en una [[Gloria Ball]] con los ataques [[aullido]], [[ataque rápido]], [[poder oculto]] y [[Retribución|retroceso]] con el OT:トウキョ e ID:07200 portando un [[huevo suerte]] y llevando una [[cinta principal]]. A los jugadores que celebran su cumpleaños en ese mes. Los jugadores debían llevar la prueba de cuando es su cumpleaños e ir al PokéCenter Tokio dentro de 3 días de su cumpleaños para recibir vía WiFi a este Charmander. Repitiéndose cada año.
+}}
+{{Evento
+| [[Milotic]] [[variocolor]]
+| [[Archivo:Milotic HGSS variocolor 2.png|150px]]
+| Solo Corea del Sur del 21 al 25 de julio del 2010
+| No realizado
+| No realizado
+| Se repartió dentro del evento the 2010 Character Fair Corea del Sur un [[Milotic]] [[variocolor]] macho atrapado en una [[Gloria Ball]], llevará consigo una [[llamasfera]] y una [[cinta principal]]. Conocerá los movimientos: [[viento hielo]], [[hidrobomba]], [[recuperación]] y [[danza lluvia]]. con el OT:캐릭터페어 e ID:07210. exclusivo para estas versiones Pokémon.
+}}
+{{Evento
+| [[Evento de Celebi en Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Celebi de Giovanni]]
+|[[Archivo:Evento de Celebi en Pokémon Oro HeartGold y Plata SoulSilver.jpg|150px]]
+| Del 10 de julio al 30 de septiembre 2010 vía Wi-Fi con el OT:Eigakan e ID:07100.<ref name="celebi-ja-2010">[http://www.pokemon-sp.jp/news-sp/20100515_03.html Noticia] en la web oficial (en japonés).</ref> En Corea del Sur del 18 de diciembre del 2010 al 28 de febrero del 2011 con el OT:영화관 e ID:12230 dentro de los cines CGV y Primus movie theaters donde exhibían la película [[P13|Zoroark: El Maestro de Ilusiones]]
+| En España del 1 de febrero al 3 de marzo 2011 vía WiFi en tiendas Game ({{Imagen pop-up|imagen = Evento de Celebi en tiendas GAME España 2011.png|tamaño = 200px|descripción = Anuncio del evento.}}), Alemania del 18 al 29 de febrero del 2011 en McDonald's selecionados y en Reino Unido el 27 de febrero del 2011 en Game Stores todos con el OT:WIN2011.<ref name="game-es-celebi-2011">[[:Archivo:Evento de Celebi en tiendas GAME España 2011.png|Imagen del anuncio del evento]].</ref> En Italia del 21 de enero al 3 de marzo en tiendas Games con el OT:INV2011 y en Francia del 1 de febrero al 3 de marzo del 2011 en tiendas gamescon el OT:HVR2011 todos con el ID:01211 [http://Nintendo.fr Noticia] 
+| En Estados Unidos y Canadá en "GAMESTOP" desde el 21 de febrero al 6 de marzo vía WiFi. En México del 21 de febrero - 6 de marzo 2011 vía WiFi en tiendas GamePlanet al presentar el ticket de la pre-orden. En Colombia en la Tienda Nintendo CC Atlantis desde el 21 de febrero al 6 de marzo vía WiFi. En Panamá del 21 de febrero al 6 de marzo 2011 vía WiFi en tiendas games en Multicentro, Albrook Mall y MultiPlaza, todos con el OT:WIN2011 e ID:02211. 
+| {{AP|Evento de Celebi en Pokémon Oro HeartGold y Pokémon Plata SoulSilver}}
+Se repartía a [[Celebi]] atrapado en una [[Gloria Ball]] nivel 50 para cualquier videojuego de la [[cuarta generación]], que con los ataques [[deseo cura]], [[maquinación]], [[recuperación]] y [[lluevehojas]], desencadena un pequeño acontecimiento que nos permite regresar 3 años en el tiempo acompañados de Celebi para conocer un poco de la historia de [[Plata (personaje)|Plata]] y de su padre [[Giovanni]]. Este Celebi también sirve para poder conseguir a [[Zorua]] en [[Pokémon Negro y Blanco]]. Porta una [[cinta clásica]].
+}}
+{{Evento
+| [[Pikachu]] Nzone
+| [[Archivo:PikachuNzone.jpg|150px]]
+|
+| En Alemania del 31 de julio al 29 de agosto del 2010
+| 
+| Se repartió un [[Pikachu]] hembra nivel 20 atrapado en una [[Gloria Ball]] con los ataques [[ataque rápido]], [[impactrueno]], [[látigo]] y especial [[presente]] con el OT:NZone e ID:07310 en eventos realizados en diferentes ciudades vía WiFi [http://Nintendo.de]
+}}
+{{Evento
+| [[Evento de Raikou, Entei y Suicune en Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Raikou, Entei y Suicune variocolores]]
+| [[Archivo:Evento Zoroark.jpg|150px]]
+| En Japón durante la exhibición de la película [[P13|Zoroark: El Maestro de Ilusiones]] todos con el OT:Crown e ID:06180. En Australia vía WiFi desde el 7 hasta el 13 de febrero de 2011 ([[Raikou]]), desde el 14 hasta el 20 de febrero de 2011 ([[Entei]]) y desde el 21 hasta el 27 de febrero de 2011 ([[Suicune]]) todos con el OT:WIN2011 e ID:02141. En Corea del Sur del 18 de septiembre al 24 de octubre de 2010 ([[Raikou]]) en las salas de cine CGV y the Shin Se Gae department store, del 30 de octubre al 28 de noviembre de 2010 ([[Entei]]) en E Mart stores y the Shin Se Gae department store y del 16 de diciembre del 2010 al 9 de enero del 2011 ([[Suicune]]) en las salas de cine CGV todos con el OT:크라운시티 e ID:12160
+| Desde el 7 hasta el 13 de febrero de 2011 ([[Raikou]]), desde el 14 hasta el 20 de febrero de 2011 ([[Entei]]) y desde el 21 hasta el 27 de febrero de 2011 ([[Suicune]]) todos con el OT:WIN2011 e ID:02141 <ref name="wifi-es-perros-2011">[http://www.pokemongoldsilver.com/es/#/news/trio/ Página del evento] en la microsite de Oro HeartGold y Plata SoulSilver (España).</ref>. En Francia en tiendas game vía WiFi desde el 7 hasta el 13 de febrero de 2011 ([[Raikou]]), desde el 14 hasta el 20 de febrero de 2011 ([[Entei]]) y desde el 21 hasta el 27 de febrero de 2011 ([[Suicune]]) todos con el OT:HVR2011 e ID:02141
+| Disponible en las tiendas GameStop (EUA) del 3 de enero al 6 de febrero de 2011, cada uno con sus respectivos días todos con el OT:GAMESTP e ID:01311.<ref name="gamestop-perros-2010">[http://www.pokemongoldsilver.com/us/#/news/trio/ Página del evento] en la microsite de Oro HeartGold y Plata SoulSilver (Estados Unidos).</ref> En Hispanoamérica por descarga Wi-Fi desde el 7 hasta el 13 de febrero de 2011 ([[Raikou]]), desde el 14 hasta el 20 de febrero de 2011 ([[Entei]]) y desde el 21 hasta el 27 de febrero de 2011 ([[Suicune]]) todos con el OT:WIN2011 e ID:02141.<ref name="wifi-ha-perros-2011">[http://www.pokemongoldsilver.com/la/#/news/trio/ Página del evento] en la microsite de Oro HeartGold y Plata SoulSilver (Hispanoamérica).</ref>
+| {{AP|Evento de Raikou, Entei y Suicune en Pokémon Oro HeartGold y Pokémon Plata SoulSilver}}
+Se repartió a [[Raikou]] [[variocolor]] con los ataques [[meteorobola]], [[velocidad extrema]], [[esfera aural]] y [[electrocañón]]; [[Entei]] [[variocolor]] con los ataques [[garra brutal]], [[velocidad extrema]], [[aullido]] y [[envite ígneo]]; y [[Suicune]] [[variocolor]] con los ataques [[acua aro]], [[velocidad extrema]], [[tajo aéreo]] y [[frío polar]] todos al nivel 30 atrapados en una [[Gloria Ball]], Estos Pokémon desencadenan en los juegos de [[Pokémon Negro y Blanco]] el evento para capturar a un [[Zoroark]] hembra al nivel 25.
+}}
+{{Evento
+| [[Evento de Scizor en Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Scizor de Goone]]
+| [[Archivo:Goon's Scizor.png|150px]]
+| En Japón del 18 de junio al 14 de julio 2010 vía WiFi con el OT:グーン e ID:06180 y En Corea del Sur del 7 al 31 de enero del 2011 en estaciones de Descarga DS y Nintendo Wi-Fi con el OT:달건(Dalgeon) e ID:01071 
+| No realizado
+| No realizado
+| {{AP|Evento de Scizor en Pokémon Oro HeartGold y Pokémon Plata SoulSilver}}
+El [[Scizor]] de [[Goone]], protector de [[Grings Kodai]], de la película {{P|13|Zoroark, el maestro de ilusiones|Igual}}. Este Scizor es macho y está atrapado en una [[Gloria Ball]]. Lleva consigo una [[baya Arabol]] y una [[cinta principal]]. Conoce los movimientos [[tijera X]], [[danza espada]], [[defensa férrea]] y [[agilidad]]. Tiene una [[naturaleza]] firme y su habilidad es [[enjambre]].
+}}
+{{Evento
+| [[Pikachu de Ash]]
+| [[Archivo:Pikachu ash.png|150px]]
+| McDonalds de Japón del 15 de julio al 10 de agosto 2010 con el OT:サトシ (Satoshi/[[Ash Ketchum|Ash]]) e ID:07150.<ref>[http://www.pokemon-sp.jp/news-sp/2010/07/0709_01.html Noticia del evento] en la web de Pokémon Japón.</ref>. Estaciones de Descarga DS y Nintendo Wi-Fi en Corea del Sur del 1 al 28 de febrero 2011 con el OT:지우 ([[Ash Ketchum|Ash]]) e ID:02011
+| No realizado
+| En Toys'R'Us de Estados Unidos desde el 30 de enero al 13 de febrero de 2011 con el OT:[[Ash Ketchum|Ash]] e ID:01301.<ref name="toysrus-usa-pikachu-2011">[http://www.toysrus.com/shop/index.jsp?categoryId=4311963 Noticia] en la web de Toys'R'Us.</ref>. En Toys"R"Us de Canadá del 9 al 20 de febrero del 2011 con el OT:[[Ash Ketchum|Ash]] e ID:02091
+| Será repartido a [[Pikachu de Ash]] al nivel 50 es macho, con los ataques [[placaje eléctrico]], [[rayo]], [[ataque rápido]] y [[cola férrea]]. Atrapado en una [[Gloria Ball]], también está equipado con el objeto [[bolaluminosa]] y una [[cinta principal]].
+}}
+{{Evento
+| [[Campo Amistad]] ([[Pokéwalker]]) 
+| [[Archivo:Campo Amistad.png|150px]]
+| Del 24 de julio al 8 de agosto del 2010
+| No realizado
+| No realizado
+| Esta ruta especial del [[Pokéwalker]] se distribuyó en los PokéCenters en Japón. Solo se puede obtener esta ruta por la comunicación inalámbrica DS. Pokémon capturables: [[Cleffa]], [[Igglybuff]], [[Smoochum]], [[Happiny]], [[Magby]] y [[Elekid]].
+}}
+{{Evento
+| [[Manaphy]] NZ
+| [[Archivo:Manaphynz.png|150px]]
+| En Japón dentro de los McDonalds, Nintendo Zone de los Store, Estaciones de Descarga DS y Nintendo Wi-Fi del 14 de agosto al 12 de septiembre 2010 con el OT:NZ e ID:08110. En Corea del Sur dentro Shin Se Gae department stores del 12 de marzo al 17 de abril del 2011 con el OT:포켓몬사랑 e ID:03121 <ref>[https://pokemonkorea.co.kr/]</ref>.
+| No realizado
+| No realizado
+| Se repartió un [[Manaphy]] nivel 50 con los ataques [[acua aro]], [[hidrochorro]], [[hidropulso]] y [[cambia almas]], atrapado en una [[Gloria Ball]], lleva una [[cinta principal]] y equipado con una [[baya Zonlan]].
+}}
+{{Evento
+| [[Crobat]] World Championships 2010
+| [[Archivo:Crobat wc 2010.png|150px]]
+| No realizado
+| No realizado
+| Del 13 al 15 de agosto del 2010
+| Se distribuyó durante el último día del evento the 2010 Pokémon Trading Card and Video Game World Championship en el Hilton Waikoloa Village en Kona, Hawái un [[Crobat]] macho nivel 50 atrapado en una [[Gloria Ball]] con los ataques [[superdiente]], [[bomba lodo]], [[tajo aéreo]] y especial [[onda ígnea]] con el OT:WORLD10 e ID:08150, portando una [[vidasfera]] y llevando una [[cinta principal]]. A todos los asistentes al evento<ref>[http://Go-Pokémon.com]</ref>.
+}}
+{{Evento
+| 7-Eleven's [[Pikachu]]
+| [[Archivo:711Pikachu.png|150px]]
+| Del 20 de agosto al 5 de septiembre del 2010
+| No realizado
+| No realizado
+| Este evento fue dentro de quince tiendas 7-Eleven en Tokio, un [[Pikachu]] macho nivel 20 atrapado en una [[Gloria Ball]] con los ataques [[látigo]], [[impactrueno]], [[ataque rápido]] y especial [[presente]] con el OT:セブン e ID:08200 portando un [[bolaluminosa]] y llevando una [[cinta principal]]<ref>[http://Sej.co.jp]</ref>.
+}}
+{{Evento
+| [[Pikachu]] de Cumpleaños
+| [[Archivo:Pikachu birday.jpg|150px]]
+| diciembre del 2010
+| No realizado
+| No realizado
+| Este evento Pokémon se distribuyó un [[Pikachu]] macho nivel 40 atrapado en una [[Gloria Ball]] con los ataques [[protección]], [[trueno]] y especial [[surf]] con el OT:ヨコハマ e ID:12268 portando un [[huevo suerte]] y llevando una [[cinta principal]]. A los jugadores que celebran su cumpleaños en ese mes. Los jugadores debían llevar la prueba de cuando es su cumpleaños e ir al PokéCenter Yokohama dentro de 3 días de su cumpleaños para recibir vía WiFi a este Pikachu. Repitiéndose cada año.
+}}
+
+== Anotaciones ==
+<references />
+
+{{Lista de eventos}}
+
+[[Categoría:Eventos|4]]
+[[Categoría:Pokémon Diamante, Pokémon Perla y Pokémon Platino|Eventos]]
+[[Categoría:Pokémon Oro HeartGold y Pokémon Plata SoulSilver]]

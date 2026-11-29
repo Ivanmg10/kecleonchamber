@@ -1,0 +1,1246 @@
+{{Cuadro Pokémon
+| nombre = Eevee
+| nombrejaponés = {{ja|イーブイ|Ībui}} (Eievui)
+| númeronacional = 133
+| nacionalanterior = Ditto
+| nacionalsiguiente = Vaporeon
+| númerojohto = 180
+| johtoanterior = Tangela
+| johtosiguiente = Vaporeon
+| númerojohto2 = 184
+| johtoanterior2 = Tangrowth
+| johtosiguiente2 = Vaporeon
+| númerosinnoh = 163<ref>Solo en [[Pokémon Platino]], gracias a la [[Lista de Pokémon según la Pokédex de Sinnoh#Pokémon Platino|expansión de la Pokédex]].</ref>
+| sinnohanterior = Lickilicky
+| sinnohsiguiente = Vaporeon
+| númeroteselia2 = 091
+| teseliaanterior2 = Clefable
+| teseliasiguiente2 = Vaporeon
+| númerokalos = 077
+| zonakalos = Costa
+| kalosanterior = Houndoom
+| kalossiguiente = Vaporeon
+| númeroalola = 123
+| alolaanterior = Stoutland
+| alolasiguiente = Vaporeon
+| númeroalola2 = 153
+| alolaanterior2 = Stoutland
+| alolasiguiente2 = Vaporeon
+| númerogalar = 196
+| galaranterior = Raichu
+| galarsiguiente = Vaporeon
+| númerogalar3 = 074
+| galaranterior3 = Obstagoon
+| galarsiguiente3 = Vaporeon
+| númerohisui = 025
+| hisuianterior = Rapidash
+| hisuisiguiente = Vaporeon
+| númeropaldea = 179
+| paldeaanterior = Kilowattrel
+| paldeasiguiente = Vaporeon
+| númeroza = 100
+| zaanterior = Slurpuff
+| zasiguiente = Vaporeon
+| pronunciación = /'i.bi/
+| categoría = Evolución
+| tipo1 = Normal
+| habilidad1 = [[Fuga]]
+| habilidad2 = [[Adaptable]]<ref>Tiene [[Adaptable]] como habilidad doble a partir de la [[cuarta generación]].</ref>
+| habilidad3 = [[Anticipación]]
+| peso = 6,5
+| altura = 0,3
+| grupohuevo1 = Campo
+| macho = 87,5
+| hembra = 12,5
+| color = Marrón
+| generación = Primera
+| forma corporal = 8
+}}
+
+'''Eevee''' ('''{{ja|イーブイ|Ībui}} ''Eievui''''' en japonés) es un Pokémon de [[tipo Normal]] introducido en la [[primera generación]]. Se caracteriza por ser el Pokémon con más [[Evolución|evoluciones]] posibles, con ocho. Es el [[Pokémon inicial]] en [[Pokémon: Let's Go, Eevee!]].
+
+== Etimología ==
+*Su nombre proviene de la palabra inglesa ''evolution'' (evolución).
+*Su nombre francés, Évoli, proviene de la palabra francesa ''évolution'' (evolución) y del sufijo ''-li'', que se agrega a toda su familia evolutiva, el cual proviene del prefijo/sufijo de origen griego ''lithe'' (lito) que significa piedra, en referencia a la forma de evolución por exposición a piedras.
+
+== Biología ==
+[[Archivo:Ilustración portada Arboleda de Eevee Eevee TCGP.png|thumb|left|200px|Eevee junto a sus [[Eeveelución|Eeveeluciones]].]]
+Eevee está basado en un pequeño [[wikipedia:es:Vulpini|zorro]]. Posee largas orejas puntiagudas y una cola en forma de pincel. Su cuerpo, de constitución física ágil y flexible, está adaptado a la velocidad y la agilidad. El color predominante de su pelo es el marrón oscuro, con un tono crema en el cuello y en el final de la cola. La zona del cuello presenta un pelaje más denso y largo. Sus ojos tienen un tono marrón. Su pelaje es suave y corto.
+
+Eevee es conocido debido a sus numerosas [[Eeveelución|Eeveeluciones]]. Su inestabilidad genética le permite transformarse al ser expuesto a las [[Piedra evolutiva|piedras evolutivas]], teniendo amistad con su [[Entrenador Pokémon|entrenador]] o entrenar en cierta zona, y hará que pueda evolucionar en 8 especies de Pokémon distintas, con igual número de [[tipo]]s diferentes. Eevee es capaz de alterar la composición de su cuerpo para adaptarse a su entorno, hasta el punto en el que su rostro puede llegar a parecerse al de su entrenador, lo que lo convierte en un Pokémon muy adaptable, y le ha permitido alcanzar estas evoluciones como resultado. Aún no se ha esclarecido el motivo de su inestabilidad genética y el por qué es el único Pokémon que la ha presentado. Se dice que es la clave para entender la [[evolución]] en los Pokémon.
+
+Es visto comúnmente en ciudades, acompañados de personas, ya que son Pokémon bastante sociables y amigables.
+{{-|left}}
+
+=== Diferencia de sexo ===
+Solo el Eevee inicial de [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!|Pokémon: Let's Go, Eevee!]] posee esta diferencia, los demás Eevee no poseen diferencia de sexo. A partir de [[Pokémon Espada y Pokémon Escudo]] se mantienen estas diferencias de sexo y se aplican a todos los Eevee que aparecen en el juego. La diferencia de sexo también se incorporó en [[Pokémon GO]]; sin embargo, al enviar una Eevee hembra al [[GO Park]] de [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]], pierde esta diferencia visible.
+
+{{Diferencia de sexo|Eevee|Sí|Las hembras tienen la mancha que está en la punta de la cola en forma de flor.}}
+
+=== Eevee Gigamax ===
+Mediante el fenómeno [[Gigamax]], los Eevee con [[factor Gigamax]] son capaces de transformarse durante los combates en '''Eevee Gigamax'''.
+
+Eevee Gigamax se ha vuelto mucho más revoltoso que de costumbre, por lo que intentará jugar con todo rival con el que se tope. Pero, debido a su gigantesco tamaño, en muchas ocasiones lo único que consigue es aplastarlo. Gracias a la energía Gigamax, el pelaje que le rodea el cuello es ahora mucho más abundante y sedoso. Cualquier enemigo que se vea envuelto en él quedará prendado de Eevee y perderá las ganas de combatir.
+
+Todos los movimientos de [[tipo Normal]] usados por Eevee Gigamax se transforman en el movimiento [[gigaternura]], que causa daño y [[Enamorado|enamora]] a todos los rivales que sean del sexo opuesto.
+
+{| class="evolucion"
+| [[Archivo:Eevee.png|110px|Eevee]]<br/>'''Eevee [[Archivo:Icono factor Gigamax.png|25px]]'''<br />Altura: 0,3 m<br/>[[Archivo:Grito de Eevee en la primera generación.ogg]]
+| class="flecha" | [[Gigamax]]
+| [[Archivo:Eevee Gigamax.png|180px|Eevee Gigamax]]<br />'''Eevee Gigamax'''<br />Altura: Más de 18,0 m<br />Movimiento Gigamax: [[Gigaternura]]<br/>[[Archivo:Grito de Eevee Gigamax.ogg]]
+|}
+
+== Evolución ==
+Eevee [[Evolución|evoluciona]] a:
+* [[Vaporeon]] exponiéndolo a una [[piedra agua]] (no se puede [[Evolución#Cancelación de la evolución|cancelar]] la evolución).
+* [[Jolteon]] exponiéndolo a una [[piedra trueno]] (no se puede [[Evolución#Cancelación de la evolución|cancelar]] la evolución).
+* [[Flareon]] exponiéndolo a una [[piedra fuego]] (no se puede [[Evolución#Cancelación de la evolución|cancelar]] la evolución).
+* [[Espeon]] subiendo un nivel durante el [[tiempo|día]] habiendo alcanzado un grado de [[amistad]] alto (220 hasta la [[séptima generación]] y 160 a partir de la [[octava generación]]) y no conocer movimientos de [[tipo Hada]]<ref name="mov-hada">A partir de la [[octava generación]], si conoce algún movimiento de tipo hada evolucionará a Sylveon</ref>.
+* [[Umbreon]] subiendo un nivel durante la [[tiempo|noche]] habiendo alcanzado un grado de [[amistad]] alto (220 hasta la [[séptima generación]] y 160 a partir de la [[octava generación]]) y no conocer movimientos de [[tipo Hada]]<ref name="mov-hada" />.
+* [[Leafeon]] subiendo un nivel al lado de una [[roca musgo]]. A partir de la [[octava generación]], evoluciona a Leafeon al exponerlo a una [[piedra hoja]] (no se puede [[Evolución#Cancelación de la evolución|cancelar]] la evolución).
+* [[Glaceon]] subiendo un nivel al lado de una [[roca hielo]]. A partir de la [[octava generación]], evoluciona a Glaceon al exponerlo a una [[piedra hielo]] (no se puede [[Evolución#Cancelación de la evolución|cancelar]] la evolución).
+* [[Sylveon]] subiendo un nivel habiendo alcanzado al menos 2 corazones de [[afecto]] y conociendo un movimiento de [[tipo Hada]]. A partir de la [[octava generación]], tiene que alcanzar al menos 160 puntos de [[amistad]].
+
+Los Eevee con factor Gigamax no pueden evolucionar.
+
+{| class="evolucion"
+|-
+| rowspan="8" style="vertical-align:middle;" | [[Archivo:Eevee.png|90px|Eevee]]<br>Eevee
+| class="flecha" | [[Piedra agua]] {{O|Piedra agua|Ed=EP}}
+| [[Archivo:Vaporeon.png|100px|link=Vaporeon]]<br>[[Vaporeon]]
+|-
+| class="flecha" | [[Piedra trueno]] {{O|Piedra trueno|Ed=EP}}
+| [[Archivo:Jolteon.png|100px|link=Jolteon]]<br>[[Jolteon]]
+|-
+| class="flecha" | [[Piedra fuego]] {{O|Piedra fuego|Ed=EP}}
+| [[Archivo:Flareon.png|100px|link=Flareon]]<br>[[Flareon]]
+|-
+| class="flecha" | [[Amistad]] + nivel ([[Tiempo|día]]) [[Archivo:Día.png|25px|link=Tiempo]]
+| [[Archivo:Espeon.png|100px|link=Espeon]]<br>[[Espeon]]
+|-
+| class="flecha" | [[Amistad]] + nivel ([[Tiempo|noche]]) [[Archivo:Noche.png|25px|link=Tiempo]]
+| [[Archivo:Umbreon.png|100px|link=Umbreon]]<br>[[Umbreon]]
+|-
+| class="flecha" | Subir nivel cerca de la [[roca musgo]] {{O|Roca musgo}}<ref name="pre8">Antes de la [[octava generación]].</ref>;<br>o [[piedra hoja]] {{O|Piedra hoja|Ed=EP}}<ref name="pos8">A partir de la [[octava generación]].</ref>
+| [[Archivo:Leafeon.png|100px|link=Leafeon]]<br>[[Leafeon]]
+|-
+| class="flecha" | Subir nivel cerca de la [[roca hielo]] {{O|Roca hielo}}<ref name="pre8"/>;<br>o [[piedra hielo]] {{O|Piedra hielo|Ed=EP}}<ref name="pos8"/>
+| [[Archivo:Glaceon.png|100px|link=Glaceon]]<br>[[Glaceon]]
+|-
+| class="flecha" | 2 corazones de [[afecto]]<ref name="pre8"/>/160 de [[amistad]]<ref name="pos8"/>+ nivel <br>+ conocer un movimiento de [[tipo Hada]]
+| [[Archivo:Sylveon.png|100px|link=Sylveon]]<br>[[Sylveon]]
+|}
+
+=== En otros videojuegos ===
+Debido a que algunos de los requisitos de evolución son algo especiales, algunos videojuegos cuentan con métodos ligeramente distintos para algunas de las evoluciones de Eevee.
+
+*En [[Pokémon Mundo Misterioso]] para que Eevee evolucione a Espeon debe tener un CI mínimo de 6 estrellas y se le debe equipar una cinta sol. Para que evolucione a Umbreon debe tener un CI mínimo de 6 estrellas y se le debe equipar una cinta luna.
+*En [[Pokémon XD: Tempestad oscura]] Eevee evoluciona a Espeon subiendo un nivel equipado con [[ápice sol]] y a Umbreon subiendo un nivel equipado con [[ápice luna]].
+*En [[Pokémon Conquest]] Eevee evoluciona a:
+** Espeon al ganar un combate en [[Illusio]] con un enlace mayor al 70%.
+** Umbreon al ganar un combate en [[Yaksha]] con un enlace mayor al 70%.
+** Leafeon al ganar un combate en [[Greenleaf]] con una [[defensa]] de 91.
+** Glaceon al ganar un combate en [[Nixtorm]] con un [[ataque (característica)|ataque]] de 91.
+*En [[Pokémon GO]], Eevee evoluciona con 25 caramelos y se transforma de forma aleatoria en Vaporeon, Jolteon o Flareon. Al tenerlo como [[compañero Pokémon]] y tras haber caminado 10 kilómetros con él, si se le evoluciona de día se transforma en Espeon y si se le evoluciona de noche se convierte en Umbreon. Al evolucionarlo cerca de un [[Módulo Señuelo Musgoso/Módulo Cebo Musgoso]] este evolucionara a Leafeon, y si es cerca de un [[Módulo Señuelo Glaciar/Módulo Cebo Glaciar]] este evolucionara a Glaceon. Al evolucionarlo teniendo de compañero, aumentando su felicidad con 70 corazones este evolucionara a Sylveon. Sin embargo, si se le pone un [[mote]] específico se puede garantizar que evolucione a una especie determinada, aunque esto solo funciona una sola vez por nombre. Los motes son:
+** [[Hermanos Eevee|Rainer]] → Vaporeon
+** [[Hermanos Eevee|Sparky]] → Jolteon
+** [[Hermanos Eevee|Pyro]] → Flareon
+** [[Sakura]] → Espeon
+** [[Tamao]] → Umbreon
+** Linnea → Leafeon
+** Rea → Glaceon
+** Kira → Sylveon
+
+== Otros datos ==
+
+{{Otros datos
+| generación = 1
+<!-- Videojuegos principales -->
+| iconos = {{S|Eevee|Ed = Icono|link=No}} {{S|Eevee Gigamax|Ed = Icono|link=No}}
+| exp = 1.000.000
+| valoración = medio
+| ratioC = 45
+| amistad = 50 (70 antes de la [[octava generación]])
+| eclosión = 35
+| hábitat = Ciudad
+| objeto = [[Bayamarga]] (intercambiado de la [[primera generación]] a {{OPC}})
+<!-- Pokéthlon -->
+| velocidad = 4
+| poder = 4
+| técnica = 4
+| resistencia = 4
+| salto = 3
+<!-- Pokémon Ranger -->
+| nfloresta = 
+| nalmia = 097
+| mcfloresta = 
+| mcalmia = Placaje P1 [[Archivo:Movimiento de campo placaje de potencia 1.png|Movimiento de campo placaje de potencia 1]]
+| pokéayuda1 = 
+| pokéayuda2 = Normal
+| grupo1 = 
+| grupo2 = Normal
+<!-- Pokémon Mundo Misterioso -->
+| masa = 1
+| ratioR1 = 10.2%
+| ratioR2 = 8.2%
+| gci = F
+<!-- Pokémon GO -->
+| pokémonGO = Sí
+| ataqueGO = 104
+| defensaGO = 114
+| PSGO = 146
+| pcmáx = 1.210
+| discompañero = 5
+| caramelos1 = 25 (Vaporeon, Jolteon, Flareon)
+| caramelos2 = 25 + 10 Km como compañero + [[Archivo:Icono Día GO.png|25px|link=Tiempo]]/[[Archivo:Icono Noche GO.png|25px|link=Tiempo]] (Espeon, Umbreon)
+| caramelos3 = 25 + [[Archivo:Módulo Cebo Musgoso GO.png|25px|link=Módulo Señuelo Musgoso/Módulo Cebo Musgoso]]/[[Archivo:Módulo Cebo Glaciar GO.png|25px|link=Módulo Señuelo Glaciar/Módulo Cebo Glaciar]] (Leafeon, Glaceon)
+| caramelos4 = 25 + 70 [[Archivo:Corazón de compañero GO.png|20px]] (Sylveon)
+| ataquerápido = [[Ataque Rápido]], [[Tacleada/Placaje]]
+| ataquecargado = [[Excavar]], [[Meteoros|{{N|Meteoros|Rapidez}}]], [[Golpe de Cuerpo/Golpe Cuerpo]]{{élite}}, [[Último Recurso/Última Baza]]{{élite}}
+<!-- Conquest -->
+| conquest = Sí
+| # conquest = 1
+| ataque conquest = 1
+| velocidad conquest = 2
+| defensa conquest = 2
+| PS conquest = 2
+| rango conquest = 4
+| hab1 conquest = Carrera
+| hab2 conquest = Percepción
+| hab3 conquest = Celebración
+| mov conquest = Ataque rápido
+| jefe1 conquest = Héroe
+| jefe2 conquest = Heroína
+}}
+
+== Descripción Pokédex ==
+{{Pokédex
+| generación = 1
+| rojoyazul = De irregular código genético, puede mutar si se le expone a la radiación de los elementos roca.
+| amarillo = Su código genético es muy inestable. Puede evolucionar en diversas razas de Pokémon.
+| oro = Es capaz de alterar la composición de su cuerpo para confundirse con el entorno.
+| plata = Su ADN irregular se ve afectado por el entorno. Evoluciona si cambia su entorno.
+| cristal = Es capaz de evolucionar de muchas maneras para adaptarse sin problemas a cualquier medio.
+| rubí = La configuración genética de Eevee le permite mutar y adaptarse enseguida a cualquier medio en el que viva. La evolución de este Pokémon es posible gracias a las radiaciones emitidas por varias piedras.
+| zafiro = rubí
+| esmeralda = Su configuración genética le permite mutar y adaptarse enseguida a cualquier medio. Evoluciona gracias a las radiaciones emitidas por varias piedras.
+| rojofuego = Es un Pokémon rarísimo que puede evolucionar de mil formas distintas según las circunstancias.
+| verdehoja = rojoyazul
+| diamante = Un extraño Pokémon que se adapta a los entornos más hostiles gracias a sus diferentes evoluciones.
+| perla = diamante
+| platino = Su composición genética es algo irregular, por eso cambia de forma muy rápido y por diversas causas.
+| oro heartgold = oro
+| plata soulsilver = plata
+| negro = platino
+| blanco = platino
+| negro 2 = Su irregular estructura genética encierra el secreto de su capacidad para adoptar evoluciones de lo más diversas.
+| blanco 2 = negro 2
+| x = diamante
+| y = negro 2
+| rubí omega = La configuración genética de Eevee le permite mutar y adaptarse enseguida a cualquier medio en el que viva. La evolución de este Pokémon suele ser posible gracias a las radiaciones emitidas por varias piedras.
+| zafiro alfa = rubí omega
+| sol = negro 2
+| luna = Según las últimas investigaciones, Eevee es capaz de evolucionar a ocho especies de Pokémon distintas.
+| ultrasol = Todavía no se ha esclarecido el motivo por el que es el único Pokémon que presenta un código genético inestable.
+| ultraluna = Su genética es muy sensible a la influencia del entorno, hasta el punto de que su rostro puede llegar a parecerse al de su Entrenador.
+| lgpe = Puede evolucionar a varias especies distintas. Su código genético es la clave para descifrar el misterio de dicha evolución.
+| espada = * '''Eevee:''' Es capaz de alterar la composición de su cuerpo para adaptarse al entorno.
+* '''Eevee Gigamax:''' Envuelve y atrapa a sus enemigos con el pelaje de su cuello que, gracias al fenómeno Gigamax, es ahora mucho más denso y esponjoso.
+| escudo = * '''Eevee:''' Su irregular estructura genética alberga el secreto de la capacidad que posee este Pokémon tan especial para adoptar evoluciones muy variadas.
+* '''Eevee Gigamax:''' Su ingenuidad ha alcanzado nuevas cotas. Juguetea inocentemente con cualquiera, pero es tan grande que termina aplastándolo.
+| diamante brillante = Un extraño Pokémon que se adapta a los entornos más hostiles gracias a los distintos poderes y aspectos que adopta al evolucionar.
+| perla reluciente = diamante brillante
+| leyendas Arceus = Puede adoptar distintas formas al evolucionar. Creemos que en él reside la clave para comprender el secreto de la evolución de los Pokémon.
+| escarlata = cristal
+| púrpura = De código genético irregular, puede mutar si se le expone a la radiación de piedras evolutivas.
+| leyendas ZA = {{NombreHaEs|Gracias a su irregular estructura genética, este Pokémon tan especial puede adoptar evoluciones muy variadas.|Su irregular estructura genética alberga el secreto de la capacidad que posee este Pokémon tan especial para adoptar evoluciones muy variadas.}}
+| stadium = Su código genético es irregular. Evoluciona a tres tipos de Pokémon cuando es expuesto a la radiación de las piedras elementales.
+| stadium 2 = '''Pokémon Oro insertado''': Su ADN irregular se ve afectado por el entorno. Evoluciona si cambia su entorno.
+'''Pokémon Plata insertado''': Es capaz de alterar la composición de su cuerpo para confundirse con el entorno.
+| go = * '''Eevee:''' La configuración genética de Eevee le permite mutar y adaptarse enseguida a cualquier medio en el que viva. La evolución de este Pokémon suele ser posible gracias a las radiaciones emitidas por varias piedras.
+* '''Eevee Gigamax:''' {{N|Envuelve y atrapa a sus enemigos con el pelaje de su cuello que, gracias al fenómeno Gigamax, se volvió mucho más denso y esponjoso.|Envuelve y atrapa a sus enemigos con el pelaje de su cuello que, gracias al fenómeno Gigamax, es ahora mucho más denso y esponjoso.}}
+| ranger2 = Se mueve con velocidad y embiste para atacar.
+| new snap = Se dice que su peculiar genética esconde un sinfín de posibilidades. Es posible que los Eevee de Lensis se hayan adaptado a los entornos de las diferentes islas.
+| masters = ultrasol
+| sleep = Su código genético inestable le proporciona un amplio abanico de posibles evoluciones. Quizás al dormir sueñe con la que adoptará en el futuro.
+| pokopia = cristal
+}}
+
+=== En el anime ===
+{{DA/Encabezado}}
+{{DA/Descripción|Ash|040|ES = Eevee, el Pokémon evolución. Tiene el potencial para evolucionar en tres tipos de Pokémon.|HA = Eevee, el Pokémon evolutivo. Tiene el potencial para evolucionar en uno de tres diferentes Pokémon.}}
+{{DA/Descripción|Ash|040|ES = Eevee puede evolucionar a uno de los tres siguientes Pokémon dependiendo de qué piedra se utilice. El uso de una piedra fuego lo hará evolucionar a Flareon, el Pokémon llama. Una piedra agua lo hará evolucionar a Vaporeon, el Pokémon burbuja. Una piedra trueno lo hará evolucionar a Jolteon, el Pokémon relámpago.|HA = Eevee evoluciona en uno de estos tres Pokémon dependiendo de qué roca se use con él. Usando una roca de fuego producirás un Flareon, el Pokémon de fuego. Una roca acuática producirá un Vaporeon, el Pokémon burbuja hielo. Y una roca trueno produce un Jolteon, el Pokémon rayo.}}
+{{DA/Descripción|Dawn/Maya|643|ES = Eevee, el Pokémon evolución. Eevee es un Pokémon único que se adapta a su medio ambiente cambiando de forma y habilidades al evolucionar.|HA = Eevee, el Pokémon evolución. Eevee es un Pokémon único que se puede adaptar a su ambiente al cambiar su forma y habilidades cuando evoluciona.}}
+{{DA/Descripción|Ash|764|ES = Eevee, el Pokémon evolución. Dependiendo de las circunstancias, Eevee puede evolucionar a distintas formas.|HA = Eevee, el Pokémon evolución. Eevee puede evolucionar de muchas formas dependiendo de las circunstancias.}}
+{{DA/Descripción|Serena|892|ES = Eevee, el Pokémon evolución. Son muy difíciles de ver y cuando evolucionan, son capaces de adaptarse a hábitats extremos cambiando sus habilidades y forma.|HA = Eevee, el Pokémon evolución. Eevee es difícil de ver y se puede adaptar a varios hábitats al evolucionar, cambiando sus capacidades y forma.}}
+{{DA/Descripción|Chloe|1138|ES = Eevee, Pokémon evolución. Es de tipo normal. Al tener un ADN inestable, Eevee tiene ocultas una amplia variedad de posibilidades evolutivas.|HA = Eevee, el Pokémon evolución. Tipo normal. Debido a su ADN inestable, Eevee posee una amplia variedad de posibilidades evolutivas ocultas dentro de sí.|Última = Sí}}
+{{DA/Fin}}
+
+== Localización ==
+{{Localización
+| generación = 1
+| rojo = *'''[[Lista de Pokémon recibidos en los videojuegos|Regalo]]:''' Azotea de la [[Mansión Azulona]], entrando por la parte posterior.
+* '''Especial''': Regalo entregado al azar de [[Pokémon Stadium]] tras derrotar al [[Alto Mando]].
+| azul = rojo
+| azulJP = rojo
+| amarillo = rojo
+| oro = *'''[[Lista de Pokémon recibidos en los videojuegos|Regalo]]:''' Lo entrega [[Bill]] en su casa de [[Ciudad Trigal]] tras hablar con él en [[Ciudad Iris]].
+* '''Especial:''' Canjear por 6666 fichas en el [[Casino de Ciudad Azulona]].
+| plata = oro
+| cristal = *'''[[Lista de Pokémon recibidos en los videojuegos|Regalo]]:''' Lo entrega [[Bill]] en su casa de [[Ciudad Trigal]] tras hablar con él en [[Ciudad Iris]].
+| rubí = *'''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Rojo Fuego y Pokémon Verde Hoja|Pokémon Rojo Fuego, Pokémon Verde Hoja]] o [[Pokémon XD: Tempestad oscura]].
+| zafiro = rubí
+| esmeralda = rubí
+| rojofuego = *'''[[Lista de Pokémon recibidos en los videojuegos|Regalo]]:''' Azotea de la [[Mansión Azulona]], entrando por la parte posterior.
+| verdehoja = rojofuego
+| diamante = * '''[[Pokémon salvaje|Salvaje]]:''' [[Jardín Trofeo]], después de conseguir la Pokédex Nacional.
+*'''[[Lista de Pokémon recibidos en los videojuegos|Regalo]]:''' Lo entrega [[Tecla]] en su casa de [[Ciudad Corazón]], que está al lado del [[Centro Pokémon]], después de conseguir la Pokédex Nacional.
+*'''[[Parque Compi]]:''' [[Zona pradera]].
+| perla = diamante
+| platino = *'''[[Lista de Pokémon recibidos en los videojuegos|Regalo]]:''' Lo entrega [[Tecla]] en su casa de [[Ciudad Corazón]].
+* '''[[Pokémon salvaje|Salvaje]]:''' [[Jardín Trofeo]], después de conseguir la Pokédex Nacional.
+*'''[[Parque Compi]]:''' [[Zona pradera]].
+| oro heartgold = *'''[[Lista de Pokémon recibidos en los videojuegos|Regalo]]:''' Lo entrega [[Bill]] en su casa de [[Ciudad Trigal]] tras hablar con él en [[Ciudad Iris]].
+* '''Especial:''' Canjear por 6666 fichas en el [[Casino de Ciudad Azulona]].
+*'''[[Pokéwalker]]:''' [[De turismo]].
+*'''[[Parque Compi]]:''' [[Zona pradera]].
+| plata soulsilver = oro heartgold
+| negro = *'''[[Pokétransfer]]:''' Transferir desde [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]], [[Pokémon Platino]], [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Pokémon Oro HeartGold o Pokémon Plata SoulSilver]].
+* '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Negro 2 y Pokémon Blanco 2|Pokémon Negro 2 o Pokémon Blanco 2]].
+* '''[[Pokémon Dream World|Dream World]]:''' [[Parque de los Sueños]].
+| blanco = negro
+| negro 2 = * '''[[Pokémon salvaje|Salvaje]]:''' [[Solar de Ciudad Porcelana]].
+*'''[[Lista de Pokémon recibidos en los videojuegos|Regalo]]:''' Lo entrega [[Trufa]] en [[Ciudad Porcelana]] tras superar la Liga Pokémon. Posee su [[habilidad oculta]].
+* '''[[Pokémon Dream World|Dream World]]:''' [[Parque de los Sueños]].
+| blanco 2 = negro 2
+| x = * '''[[Pokémon salvaje|Salvaje]]:''' [[Ruta 10 (Kalos)|Ruta 10]].
+*'''Especial:''' [[Safari Amistad]], en algunos safaris de [[tipo Normal]].
+*'''[[Lista de intercambios de los videojuegos|Intercambiar]]:''' por cualquier Pokémon a una sirvienta de los [[hoteles de Kalos]].
+| y = x
+| rubí omega = * '''[[Pokémon salvaje|Salvaje]]:''' [[Ruta 116]], usando el [[DexNav]] tras conseguir la [[Pokédex Nacional]].
+| zafiro alfa = rubí omega
+| sol = * '''[[Pokémon salvaje|Salvaje]]:''' [[Ruta 4 (Alola)|Ruta 4]] y [[Ruta 6 (Alola)|Ruta 6]].
+*'''[[Lista de Pokémon recibidos en los videojuegos|Regalo]]:''' Eclosionar el [[Huevo Pokémon|huevo]] recibido en [[Cuidados Pokémon]].
+| luna = sol
+| ultrasol = sol
+| ultraluna = sol
+| lgp = * '''[[Pokémon salvaje|Salvaje]]:''' [[Ruta 17 (Kanto)|Ruta 17]].
+| lge = * '''Especial:''' [[Pokémon inicial]] entregado por el [[profesor Oak]] en [[Pueblo Paleta]] (solo uno).
+* '''[[Pokémon salvaje|Salvaje]]:''' [[Ruta 17 (Kanto)|Ruta 17]].
+| espada = *'''[[Pokémon salvaje|Salvaje]]:''' [[Ruta 4 (Galar)|Ruta 4]], [[Lecho del Gigante]] cuando el tiempo está soleado y [[Lago Bolaguna]] cuando el tiempo está soleado.
+* '''[[Incursión Dinamax|Incursiones Dinamax]]:''' Con posible habilidad oculta: [[Lago Axew (este)#Nido al oeste de la entrada a ciudad Pistón|Lago Axew (este), nido al oeste de la entrada a ciudad Pistón]], [[Pradera Radiante#Nido cerca del Punto de Encuentro|Pradera Radiante, nido cerca del Punto de Encuentro]], [[Ribera de Pistón#Nido junto al puente|Ribera de Pistón, nido junto al puente]] y [[Valle Entrepuentes#Nido al noroeste|Valle Entrepuentes, nido al noroeste]].
+*'''[[Lista de Pokémon recibidos en los videojuegos|Regalo]]:''' En el [[Punto de Encuentro]] si se tienen datos de guardado de [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!|Pokémon: Let's Go, Eevee!]]
+| escudo = espada
+| diamante brillante = * '''[[Pokémon salvaje|Salvaje]]:''' [[Jardín Trofeo]], después de conseguir la Pokédex Nacional.
+*'''[[Lista de Pokémon recibidos en los videojuegos|Regalo]]:''' Lo entrega [[Tecla]] en su casa de [[Ciudad Corazón]], que está al lado del [[Centro Pokémon]], después de conseguir la Pokédex Nacional.
+| perla reluciente = diamante brillante
+| leyendas Arceus = * '''[[Pokémon salvaje|Salvaje]]:''' [[Pradera Obsidiana]]: Prado Herradura. [[Costa Cobalto]]: Paso Costanero. [[Tundra Alba]]: Témpano Avalugg y Desfiladero Alud.
+* '''[[Distorsión espaciotemporal]]:''' [[Pradera Obsidiana]], [[Pantanal Carmesí]], [[Costa Cobalto]], [[Ladera Corona]], [[Tundra Alba]].
+* '''[[Aparición masiva de Pokémon|Aparición masiva]]:''' [[Pradera Obsidiana]], [[Tundra Alba]].
+| escarlata = * '''[[Pokémon salvaje|Salvaje]]:''' En olivares y poblaciones de [[Área 2 del sur]] y [[Área 3 del oeste]].
+* '''[[Aparición masiva de Pokémon#Pokémon Escarlata y Pokémon Púrpura|Aparición masiva]]:''' zonas cercanas a ciudades de Paldea.
+*'''[[Lista de intercambios Pokémon de los videojuegos|Intercambiar]]:''' por cualquier Pokémon con [[Noa]] en la [[Sala del Club de la Liga]] {{EDI}}.
+* '''[[Teraincursión]]:''' [[Teraincursiones de 3 estrellas|de 3]] y [[Teraincursiones de 5 estrellas|5 estrellas]]; [[Teraincursiones de evento/Eevee|evento de Teraincursiones de Eevee]]; [[Teraincursiones de evento/Eevee (2023)|evento de Teraincursiones de Eevee imbatible]].
+| púrpura = escarlata
+| leyendas ZA = * '''[[Pokémon salvaje|Salvaje]]:''' [[Zona salvaje 19]], [[Distrito Azul]], [[Distrito Amarillo]], [[Distrito Rosa]], [[Distrito Rojo]] y [[Distrito Verde]]. [[Zona salvaje dimensional (2 estrellas)]], [[Zona salvaje dimensional (3 estrellas)]], [[Zona salvaje dimensional (4 estrellas)]] y [[Zona salvaje dimensional (5 estrellas)]] {{MD}}.
+}}
+
+=== Otros videojuegos ===
+{{Localización en otros videojuegos
+| generación = 1
+| mm1 = *[[Pokémon inicial]]: chica [[naturaleza]] ingenua.
+*'''[[Pokémon salvaje|Salvaje]]:''' [[Torre Regocijo]] (P12-P17) y [[Bosque Pureza]] (P11-P14, no reclutable).
+*'''[[Campamento|Zona de recreo/Campamento]]:''' [[Campamentos#Bosque Transform|Bosque Transform]].
+| mm2 = *'''[[Pokémon salvaje|Salvaje]]:''' [[Bosque Misterio]] (P1-P13), [[Selva Misterio]] (P1-P29) e [[Isla Cero]] (P16-P20).
+| mmc = *[[Pokémon inicial]]: chica [[naturaleza]] alegre.
+*'''[[Pokémon salvaje|Salvaje]]:''' [[Bosque Misterio]] (P1-P13), [[Selva Misterio]] (P1-P29), [[Torre del Destino]] (P11-P14) e [[Isla Cero]] (P16-P20).
+| mm3 = * '''[[Pokémon salvaje|Salvaje]]:''' [[Monte Herrumbre]] (P1-P24), [[Cueva Hielonírica]] (P12-P16), [[Bazar Kecleon (Mazmorra)|Bazar Kecleon]] (P1-P20), [[Tierra sin Retorno]] (P1-P99) y [[Senda Maestra]] (P1-P99).
+| mmm = * Se une al completar una misión.
+| ranger2 = * [[Portópolis]].
+| ranger3 = * [[Vieja mansión (Oblivia)|Vieja mansión]].
+| link = * Nivel infinito 13.
+| linkbattle = * [[Bosque Colosal]].
+| shuffle = * [[Lista de fases de Pokémon Shuffle#Bahía Blanca|Bahía Blanca]]: Fase 5.
+* [[Lista de fases de Pokémon Shuffle#Salón Cerúleo|Salón Cerúleo]]: Fase 416.
+| colosseum = *'''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Rojo Fuego y Pokémon Verde Hoja|Pokémon Rojo Fuego o Pokémon Verde Hoja]].
+| xd = * Es el [[Pokémon inicial]].
+| pinball = * Mesa azul: [[Ciudad Azulona]].
+| snap = * [[Playa (Snap)|Playa]].
+| channel = * [[Valle Primavera]].
+| pokepark = * [[Plaza de la Concordia]]. Para que sea amigo hay que ganarle en un pilla-pilla.
+| pokepark2 = * Depósito de Trenes. Hay que ser amigo de [[Zebstrika]].
+| conquest = * '''[[Pokémon inicial|Inicial]]:''' Durante [[Historias (Pokémon Conquest)#La Leyenda de Ransei|La Leyenda de Ransei]].
+* '''[[Pokémon salvaje|Salvaje]]:''' Por [[Pokémon Conquest#Eventos aleatorios|eventos aleatorio]] en los reinos que posean [[Instalaciones#Parque|parque]], solo cuando el [[héroe]]/[[heroína]] está en el ejército y no tenga otro Eevee sin evolucionar.
+* Introduciendo [[Pokémon Conquest#Contraseñas|contraseña]]: 2rz3XFCKmR.
+| rumble = * Todas las áreas de juego a partir de rango A en dificultad normal.
+| rumble3ds = * [[Llanura Asolada]]: Zona Caverna.
+| rumbleu = * [[Colina Acuática]]: El Jardín del Arco Eevee.
+| rumbleworld = * [[Origen Recóndito]]: Jungla Apacible (entrada, centro y fondo).
+* [[Tierra Legendaria]]: Torre de la Creación (santuario).
+| rumblerush = * [[Mar de Charizard (Isla de Charizard)]], [[Mar de Dragonite]], [[Mar de Pinsir]], [[Mar de Zapdos]], [[Mar de Jirachi]], [[Mar de Celebi]], [[Mar de Garchomp]], [[Mar de Entei]], [[Mar de Mimikyu]], [[Mar de Mewtwo]], [[Mar de Rowlet]], [[Mar de Buzzwole]], [[Mar de Zygarde]] y [[Mar de Bulbasaur]].
+| picross = * [[Lista de niveles de Pokémon Picross#Zona 14|Zona 14]]: Nivel 14-03.
+| aventuraentreteclas = * Mercadillo del 1 y Museo Bloq Mayus.
+| new snap = 
+* Campamento Base.
+* Parque Natural de Floreo (Noche, debes venir de la Senda Oculta).
+* Zona Lúmini del Parque Natural de Floreo (Nivel Investigador 2).
+| quest = * '''[[Cocina en Pokémon Quest|Atraído mediante una de estas recetas]]:''' Sopa rodacubo, Rodagú rojo, Rodatorta sedosa.
+| smile = * Ciudad.
+| sleep = 
+}}
+
+=== Eventos ===
+En los siguientes eventos se ha repartido un Eevee:
+
+{| class="tabpokemon" style="text-align:center; margin:auto;"
+|- class="enlacesblancos"
+! Generación
+! Juego
+! Evento
+! Región
+! Fechas
+|-
+| {{gen|6}}
+| {{XY}}
+| [[Lista de eventos de la sexta generación#Pokémon de Cumpleaños Pokémon Center|Pokémon de Cumpleaños Pokémon Center]]
+| Japón
+| Del 12 de octubre de 2013<br/>al 31 de diciembre de 2016
+|-
+| {{gen|6}}
+| {{XY}}/{{ROZA}}
+| [[Lista de eventos de la sexta generación#Aves legendarias con habilidad oculta|Eevee junto con las aves legendarias con habilidad oculta]]
+| Japón
+| Del 1 de marzo de 2016<br/>al 31 de agosto de 2016
+|-
+| {{gen|6}}
+| {{XY}}/{{ROZA}}
+| [[Lista de eventos de la sexta generación#Aves legendarias con habilidad oculta|Eevee junto con las aves legendarias con habilidad oculta]]
+| Europa
+| España: Desde el 15 de marzo de 2016<br />Bélgica: Del 2 de abril de 2016 al 3 de abril de 2016<br />Italia: Del 12 de marzo de 2016 al 13 de marzo de 2016<br />Reino Unido: Del 22 de marzo de 2016 al 11 de abril de 2016
+|-
+| {{gen|6}}
+| {{XY}}/{{ROZA}}
+| [[Lista de eventos de la sexta generación#Aves legendarias con habilidad oculta|Eevee junto con las aves legendarias con habilidad oculta]]
+| América
+| Mayo de 2016
+|-
+| {{gen|7}}
+| {{SL}}
+| [[Lista de eventos de la séptima generación#Pokémon de cumpleaños de Pokémon Center|Eevee de cumpleaños de Pokémon Center]]
+| Japón
+| Del 18 de noviembre de 2016 al ???
+|-
+| {{gen|7}}
+| {{LGPE}}
+| [[Lista de eventos de la séptima generación#Eevee y Pikachu variocolor de Pokémon Pass|Eevee variocolor de Pokémon Pass]]
+| América
+| Del 11 de mayo de 2019<br/>al 23 de junio de 2019
+|-
+| {{gen|9}}
+| {{EsPu}}
+| [[Lista de eventos de la novena generación#Eevee del Día de Pokémon 2025|Eevee del Día de Pokémon 2025]]
+| América<br/>Oceanía
+| Del 7 de febrero de 2025<br/>al 27 de febrero de 2025
+|}
+
+== Movimientos ==
+Eevee puede aprender los siguientes [[movimiento]]s:
+
+=== Subiendo de nivel ===
+
+<tabbertransclude>
+Anexo:Eevee/Movimientos por nivel/LPZA|Leyendas: Z-A
+Anexo:Eevee/Movimientos por nivel/EP|Escarlata y Púrpura
+Anexo:Eevee/Movimientos por nivel/LPA|Leyendas: Arceus
+Anexo:Eevee/Movimientos por nivel/DBPR|Diamante Brillante y Perla Reluciente
+Anexo:Eevee/Movimientos por nivel/G8|Espada y Escudo
+Anexo:Eevee/Movimientos por nivel/LGPE|Let's Go, Pikachu! y Let's Go, Eevee!
+Anexo:Eevee/Movimientos por nivel/G7|Sol, Luna, Ultrasol y Ultraluna
+Anexo:Eevee/Movimientos por nivel/G6|X, Y, Rubí Omega y Zafiro Alfa
+Anexo:Eevee/Movimientos por nivel/N2B2|Negro 2 y Blanco 2
+Anexo:Eevee/Movimientos por nivel/NB|Negro y Blanco
+Anexo:Eevee/Movimientos por nivel/G4|Diamante, Perla, Platino, Oro HeartGold y Plata SoulSilver
+Anexo:Eevee/Movimientos por nivel/G3|Rubí, Zafiro, Esmeralda, Rojo Fuego y Verde Hoja
+Anexo:Eevee/Movimientos por nivel/C|Cristal
+Anexo:Eevee/Movimientos por nivel/OP|Oro y Plata
+Anexo:Eevee/Movimientos por nivel/Am|Amarillo
+Anexo:Eevee/Movimientos por nivel/RA|Rojo y Azul
+</tabbertransclude>
+
+=== MT, DT y MO ===
+{{Pokémon aprendizaje MT
+| gen1 = MT06, MT08, MT09, MT10, MT20, MT31, MT32, MT33, MT34, MT39, MT40, MT44, MT50
+| gen2 = MT02, MT03, MT06, MT10, MT11, MT13, MT17, MT18, MT20, MT21, MT23, MT27, MT30, MT31, MT32, MT34, MT35, MT39, MT43, MT44, MT45
+| gen3 = MT06, MT10, MT11, MT17, MT18, MT21, MT23, MT27, MT28, MT30, MT32, MT42, MT43, MT44, MT45
+| gen4 = MT06, MT11, MT17, MT23, MT27, MT28, MT30, MT32, MT42, MT43, MT45, MT78, MT82, MT83, MT87, MT90
+| gen5 = MT06, MT10, MT11, MT17, MT18, MT21, MT27, MT28, MT30, MT32, MT42, MT44, MT45, MT48, MT49, MT67, MT83, MT87, MT90
+| gen6 = MT06, MT10, MT11, MT17, MT18, MT21, MT27, MT28, MT30, MT32, MT42, MT44, MT45, MT48, MT49, MT67, MT87, MT88, MT90, MT94ROZA, MT100
+| gen7 = MT01, MT06, MT10, MT11, MT17, MT18, MT21, MT27, MT30, MT32, MT42, MT44, MT45, MT48, MT49, MT87, MT88, MT90, MT100
+| lgpe = MT01, MT03, MT05, MT07, MT08, MT09, MT10, MT12, MT19, MT27, MT43, MT57
+| gen8 = MT02, MT15, MT21, MT24, MT25, MT29, MT31, MT33, MT34, MT39, MT40, MT41, MT46, MT47, MT76, MT79, DT01, DT13, DT20, DT26, DT27, DT29, DT31, DT33, DT42, DT82, DT85
+| dbpr = MT10, MT11, MT17, MT18, MT23, MT28, MT30, MT32, MT42, MT44, MT45, MT58, MT82, MT87, MT90
+| gen9 = MT001, MT002, MT003, MT005, MT007, MT020, MT025, MT032, MT041, MT047, MT049, MT050, MT055, MT066, MT070, MT085, MT103, MT114, MT117, MT129, MT130, MT132, MT171, MT172, MT193, MT204, MT224, MT227
+| lpza = MT005, MT006, MT017, MT027, MT028, MT033, MT035, MT056, MT071, MT074, MT085, MT087, MT109, MT115, MT125
+}}
+
+=== Tutor ===
+Con la ayuda de un [[tutor de movimientos]] Eevee es capaz de aprender:
+
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | {{gen|2}}
+! class="edicion unsortable" | {{gen|3}}
+! class="edicion unsortable" | {{gen|4}}
+! class="edicion unsortable" | {{gen|5}}
+! class="edicion unsortable" | {{gen|6}}
+! class="edicion unsortable" | {{gen|7}}
+! class="edicion unsortable" | {{gen|8}}
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| || {{E}} || || || || ||
+| [[Aguante]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| || || || || || {{USUL}} ||
+| [[Aguzar]]
+| {{t|normal}}
+| {{clase|estado}}
+| -
+|-
+| || || || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Antojo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+|-
+| || {{E}} || {{Pt}}/{{HGSS}} || || || ||
+| [[Bofetón lodo]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| || || || || || || {{LPA}}
+| [[Bola sombra]]
+| {{t|fantasma}}
+| {{clase|especial}}
+| -
+|-
+| || || {{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Campana cura]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+|-
+| || || || {{N2B2}} || {{ROZA}} || {{USUL}} || {{LPA}}
+| [[Cola férrea]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || {{E}}/{{XD}} || || || || || 
+| [[Contoneo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || || || || || || {{LPA}}
+| [[Descanso]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| -
+|-
+| || {{RFVH}}/{{E}}/{{XD}} || || || || ||
+| [[Doble filo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || || || || || {{LGPE}} ||
+| [[Espeaura]]
+| {{t|psíquico}}
+| {{clase|especial}}
+| -
+|-
+| || || || || || {{LGPE}} ||
+| [[Flarembestida]]
+| {{t|fuego}}
+| {{clase|físico}}
+| -
+|-
+| || || || || || || {{LPA}}
+| [[Foco energía]]
+| {{t|normal}}
+| {{clase|estado}}
+| -
+|-
+| || || || || || {{LGPE}} ||
+| [[Glaceoprisma]]
+| {{t|hielo}}
+| {{clase|especial}}
+| -
+|-
+| || || {{HGSS}} || || || ||
+| [[Golpe cabeza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || {{RFVH}}/{{E}}/{{XD}} || || || || ||
+| [[Golpe cuerpo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || || || || || {{LGPE}} ||
+| [[Joltioparálisis]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| -
+|-
+| || || || || || {{LGPE}} ||
+| [[Leafitobombas]]
+| {{t|planta}}
+| {{clase|físico}}
+| -
+|-
+| || {{RFVH}}/{{E}}/{{XD}} || || || || ||
+| [[Mimético]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || || || || || || {{LPA}}
+| [[Ojitos tiernos]]
+| {{t|hada}}
+| {{clase|estado}}
+| -
+|-
+| || || || || || || {{LPA}}
+| [[Paz mental]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| -
+|-
+| || {{E}} || {{Pt}}/{{HGSS}} || || || || {{LPA}}
+| [[Rapidez]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| || || {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Refuerzo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| || {{E}} || {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| || {{E}} || || {{N2B2}} || || ||
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || {{RFVH}}/{{E}}/{{XD}} || || || || ||
+| [[Sustituto]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || || || || || {{LGPE}} ||
+| [[Sylveotornado]]
+| {{t|hada}}
+| {{clase|especial}}
+| -
+|-
+| || || {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Última baza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+|-
+| || || || || || {{LGPE}} ||
+| [[Umbreozona]]
+| {{t|siniestro}}
+| {{clase|especial}}
+| -
+|-
+| || || || || || {{LGPE}} ||
+| [[Vapodrenaje]]
+| {{t|agua}}
+| {{clase|especial}}
+| -
+|-
+| || || || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Vozarrón]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|}
+
+=== Movimientos de huevo ===
+Mediante [[Crianza Pokémon|cría]], Eevee puede nacer con los siguientes [[Movimiento de huevo|movimientos de huevo]]. En la tabla solo se indica el primer Pokémon de la cadena evolutiva que aprende el movimiento, pero Eevee también puede heredar el movimiento de sus evoluciones, en caso de tenerlas:
+
+{| class="movhuevo sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | {{gen|2}}
+! class="edicion unsortable" | {{gen|3}}
+! class="edicion unsortable" | {{gen|4}}
+! class="edicion unsortable" | {{gen|5}}
+! class="edicion unsortable" | {{gen|6}}
+! class="edicion unsortable" | {{gen|7}}
+! class="edicion unsortable" | {{gen|8}}
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+! class="ejemplo unsortable" | Padres
+|-
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+| [[Azote]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+| [[Dunsparce]], [[Swinub]], [[Phanpy]], [[Zigzagoon]], [[Slakoth]], [[Torkoal]], [[Spinda]], [[Cubchoo]], [[Bunnelby]], [[Stufful]], [[Komala]]; [[Smeargle]]
+|-
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || 
+| [[Encanto]]
+| {{t|hada}}<ref>Antes de la [[sexta generación]] este movimiento era de [[tipo Normal]].</ref>
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+| Eevee, [[Snubbull]], [[Teddiursa]], [[Phanpy]], [[Skitty]], [[Pachirisu]], [[Buneary]], [[Glameow]], [[Minccino]], [[Deerling]], [[Cubchoo]], [[Furfrou]], [[Meowstic]], [[Dedenne]]; [[Smeargle]]
+|-
+| || ✔ || ✔ || ✔ || ✔ || ✔ || 
+| [[Aguante]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+| [[Dunsparce]], [[Swinub]], [[Phanpy]], [[Vigoroth]], [[Pachirisu]], [[Buneary]], [[Cubchoo]]; [[Smeargle]]
+|-
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+| [[Cosquillas]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+| [[Aipom]], [[Minccino]]; [[Smeargle]]
+|-
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+| [[Deseo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+| Cadenas de cría: [[Pikachu]], [[Skitty]], [[Spinda]], [[Togedemaru]]; [[Smeargle]]
+|-
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+| [[Maldición]]
+| {{t|fantasma}}<ref>Antes de la quinta generación maldición era de [[tipo (?)]]</ref>
+| {{clase|estado}}
+| {{cualidad|dureza}}
+| [[Numel]], [[Torkoal]], [[Bidoof]]; [[Smeargle]]
+|-
+| || || ✔ || ✔ || ✔ || ✔ || 
+| [[Antojo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+| [[Mankey]], Eevee, [[Teddiursa]], [[Zigzagoon]], [[Slakoth]], [[Skitty]], [[Espurr]]; [[Smeargle]]
+|-
+| || || ✔ || ✔ || ✔ || ✔ || ✔
+| [[Bostezo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+| [[Wooper]], [[Dunsparce]], [[Poochyena]], [[Slakoth]], [[Numel]], [[Bidoof]], [[Hippopotas]], [[Pansear]], [[Munna]], [[Yungoos]], [[Komala]]; [[Smeargle]]
+|-
+| || || ✔{{sup/4|HGSS}} || ✔ || ✔ || ✔ || ✔
+| [[Detección]]
+| {{t|lucha}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+| [[Farfetch’d de Galar]], [[Zangoose]], [[Absol]], [[Lucario]], [[Patrat]], [[Mienfoo]]; [[Smeargle]]
+|-
+| || || ✔ || ✔ || ✔ || ✔ || 
+| [[Llanto falso]]
+| {{t|siniestro}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+| [[Teddiursa]], [[Mawile]], [[Zorua]]; [[Smeargle]]
+|-
+| || || || ✔ || ✔ || ✔ || 
+| [[Don natural]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+| [[Phanpy]], [[Pansage]], [[Pansear]], [[Panpour]]; [[Smeargle]]
+|-
+| || || || ✔ || ✔ || ✔ || 
+| [[Poder reserva]]
+| {{t|psíquico}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+| [[Munna]], [[Oranguru]]; [[Smeargle]]
+|-
+| || || || ✔ || ✔ || ✔ || 
+| [[Sincrorruido]]
+| {{t|psíquico}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+| [[Whismur]], [[Kecleon]], [[Munna]]; [[Smeargle]]
+|-
+| || || || || ✔ || ✔ || 
+| [[Seducción]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+| [[Nidoran♂]], [[Vulpix]], [[Meowth]], [[Stantler]], [[Skitty]], [[Glameow]], [[Purrloin]], [[Minccino]]; [[Smeargle]]
+|-
+| || || || || || || ✔
+| [[Bofetón lodo]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+| [[Diglett]], [[Diglett de Alola]], [[Swinub]], [[Drilbur]], [[Bunnelby]], [[Mudbray]]
+|-
+| || || || || || || ✔
+| [[Doble patada]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| [[Jolteon]], [[Bunnelby]], [[Litten]], [[Mudbray]], [[Scorbunny]], [[Wooloo]]
+|}
+
+=== Movimientos especiales ===
+Por métodos especiales Eevee puede conocer los siguientes movimientos:
+
+{| class="movespecial sortable"
+|- class="enlacesblancos"
+! class="ejemplo" | Forma de aprendizaje
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| Capturándolo en el [[Dream World]] ({{NB}}/{{N2B2}})
+| [[Encanto]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| Capturándolo en el [[Dream World]] ({{NB}}/{{N2B2}})
+| [[Rapidez]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| Por evento
+| [[Celebración]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| Eevee inicial por poder especial ({{LGPE}})
+| [[Eevimpacto]]
+| {{t|normal}}
+| {{clase|físico}}
+| -
+|}
+
+=== Movimiento Z exclusivo ===
+Eevee posee un [[movimiento Z]] exclusivo que solamente él puede ejecutar:
+
+{| class="movespecial"
+|- class="enlacesblancos"
+! class="movimiento" | [[Movimiento Z]]
+! class="movimiento" | [[Movimiento]] en el que se basa
+! class="tipo" | [[Cristal Z]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+|-
+| [[Novena potencia]]
+| [[Última baza]]
+| {{O|Eeveestal Z|Ed=(Dream World)}}<br/>[[Eeveestal Z]]
+| {{t|normal}}
+| {{clase|estado}}
+|}
+
+== Características de combate ==
+Las [[características]] de Eevee son:
+
+{{Características
+| PS = 55
+| Ataque = 55
+| Defensa = 50
+| At. especial = 45
+| Def. especial = 65
+| Velocidad = 55
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 0
+| PEDe = 1
+| PEV = 0
+}}
+
+Las [[características]] de Eevee inicial de [[Pokémon Let's Go Eevee]] son:
+
+{{Características
+| PS = 65
+| Ataque = 75
+| Defensa = 70
+| At. especial = 65
+| Def. especial = 85
+| Velocidad = 75
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 0
+| PEDe = 1
+| PEV = 0
+}}
+
+== Debilidades y resistencias ==
+Estas son las debilidades y resistencias de Eevee:
+
+{{Debilidades y resistencias
+| tipo1 = Normal
+}}
+
+== Iconos ==
+Estos son los iconos de Eevee:
+
+{{Galería iconos
+| nombre = Eevee
+| generación = 1
+| gigamax = #CFB19B
+| gigatexto = black
+| G1 = 09
+| G2 = 15
+| LGPE = Sí
+| EpEc = Sí
+| LPA = Sí
+| sexoAR = Sí
+| DBPR = Sí
+| EP = Sí
+| LPZA = Sí
+}}
+
+== Sprites ==
+Estos son los sprites de Eevee:
+
+{{Galería sprites
+| nombre = Eevee
+| generación = 1
+}}
+
+== Capturas del modelo 3D ==
+Estas son las capturas del modelo 3D de Eevee:
+{{Galería modelos
+| nombre = Eevee
+| generación = 6
+| sexo = 1
+| gigamax = #CFB19B
+| gigatexto = black
+| LGPE = Sí
+| EpEc = Sí
+| DBPR = Sí
+| LPA = Sí
+| EP = Sí
+| LPZA = Sí
+}}
+
+== Grito ==
+El grito de Eevee en los videojuegos ha variado drásticamente a lo largo de las generaciones. Actualmente en su grito dice su propio nombre, como en el anime. Su voz la hace [[Aoi Yūki]].
+
+* Grito desde primera a la séptima generación: [[Archivo:Grito de Eevee en la primera generación.ogg|Grito de Eevee en las primeras generaciones]]
+* Grito en Pokémon Let's Go: [[Archivo:Grito de Eevee en la séptima generación.ogg|Grito de Eevee en Pokémon Let's Go]]
+* Grito a partir de la octava generación: [[Archivo:Grito de Eevee en la octava generación.ogg|sinmarco]]
+
+== Otras apariciones ==
+=== En el anime ===
+{{Pokémon OA|Mikey y su Eevee.jpg|040|037|Un niño llamado [[Mikey]] tiene uno y se ve forzado a evolucionarlo, ya que sus hermanos lo presionan para que lo haga, pero Mikey les quiere demostrar que su Eevee no necesita evolucionar para ser fuerte.|AP=Eevee de Mikey|Debut=Sí}}
+{{Pokémon OA|Demonstración Lección Pokémon.png|090|extra|Es el protagonista de la sección [[Lección Pokémon del Profesor Oak]], exclusiva de Japón. El [[Profesor Oak (anime)|profesor Oak]] se pregunta a qué Pokémon hacer evolucionar a su Eevee, usando las [[Piedra trueno|piedras trueno]], [[Piedra fuego|fuego]] o [[Piedra agua|agua]], pero al final Eevee escoge una y comienza a [[Evolución|evolucionar]], pero no se ve a cuál de sus [[Eeveelución|tres evoluciones]] evoluciona.}}
+{{Pokémon OA|Eevee de Gary.png|118|115|En el último episodio de la [[segunda temporada]], [[Gary Oak|Gary]], el rival de [[Ash Ketchum|Ash]], aparece con un Eevee, el cual vence al [[Pikachu de Ash]], luego este Eevee evoluciona en [[Umbreon]].|AP=Umbreon de Gary}}
+{{Pokémon OA|Eevee.jpg|152|146|Aparece un Eevee junto con su entrenadora paseando por la calle.}}
+{{Pokémon OA|Eevee.jpg|159|153|[[Jessie]] se imagina a Eevee, que es el Pokémon que le había tocado en [[El libro de la fortuna Pokémon]].}}
+{{Pokémon OA|Eevee de Sakura.jpg|185|182|En este episodio hay una chica llamada [[Sakura]] que es amiga de [[Misty (anime)|Misty]], la cual posee un Eevee, luego por un e-mail le dice a Misty que su Eevee evolucionó a [[Espeon]].|AP=Espeon de Sakura}}
+{{Pokémon OA|Eevee.png|274|267|Es mencionado por [[Gary Oak|Gary]], al explicar sobre la evolución.}}
+{{Pokémon OA|Pokémon de la academia (3).png|291|287|Es uno de los Pokémon que se pueden ver en la academia Pokémon de la que está a cargo la [[Líder de Gimnasio (anime)|Líder de Gimnasio]] [[Roxanne/Petra (anime)]].}}
+{{Pokémon OA|Coordinadores Pokémon (5).png|398|392|Este Eevee le pertenece a un [[Coordinador Pokémon|coordinador]] que se prepara para el [[Gran Festival de Hoenn]] al igual que muchos otros coordinadores.}}
+{{Pokémon OA|Eevee recién nacido.png|434|428|[[May/Aura (anime)]] obtiene un [[huevo Pokémon]] del que más tarde nace una Eevee.|AP=Glaceon de May/Aura{{!}}{{NombreHaEs|Glaceon de May|Glaceon de Aura}}}}
+{{Pokémon OA|Eevee de Úrsula.png|643|635|[[Úrsula]] tenía dos que evolucionaron en su presentación en el [[Gran Festival de Sinnoh]], convirtiéndose uno en [[Flareon de Úrsula|Flareon]] y el otro en [[Vaporeon de Úrsula|Vaporeon]].}}
+{{Pokémon OA|Eevee de Virgil.png|764|754|Es uno de los Pokémon de [[Virgil]], es una Pokémon muy fiel, cariñosa y una buena acompañante de [[Virgil]]. Es su octava Eevee, ya que él posee a toda la familia evolutiva de Eevee, sin contar a [[Sylveon]].|AP=Eevee de Virgil}}
+{{Pokémon OA|Eevee.png|797|787|Se ve a tres de ellos en este episodio, buscando el tesoro oculto de la [[Isla Fronda]] para poder evolucionar.}}
+{{Pokémon OA|Eevee.png|853|843|Los niños del Escuadrón Lapras no querían llevar a [[Lapras]] con un adulto porque una vez encontraron y cuidaron a un Eevee abandonado, pero su maestra se los quitó. Más tarde descubren que en realidad no se los había quitado, sino que lo había llevado con la [[enfermera Joy]].}}
+{{Pokémon OA|Eevee de Serena (2).png|892|882|[[Serena (anime)|Serena]] la ve por primera vez mientras bailaba en un prado de flores. Impresionada por el baile, intenta hacerse su amiga, pero huye, ya que es muy tímida. Al final se gana su confianza, dándole una corona de flores y salvándola del [[Equipo Rocket/Team Rocket (anime)]] y la captura.|AP=Sylveon de Serena}}
+{{Pokémon OA|Eevee de Gladio.png|970|962|Cuando era pequeño, [[Gladion/Gladio (anime)]] se encontró a Eevee llorando y herido entre los arbustos y se lo llevó a [[Hobbes]], el mayordomo de la mansión. Este le dijo que al parecer el Pokémon ha hecho un gran esfuerzo y le dijo que intentará tratarlo rápidamente y luego llevarlo a un [[Centro Pokémon]] para que se cure|AP=Umbreon de Gladion/Gladio{{!}}Umbreon de {{NombreHaEs|Gladion|Gladio}}}}
+{{Pokémon OA|Abra y Eevee.png|993|985|Aparece como un Pokémon de los alumnos de la [[Escuela Pokémon (anime)|escuela Pokémon]], mientras el [[Equipo Rocket/Team Rocket (anime)]] intenta vender su comida.}}
+{{Pokémon OA|Eevee de Liam.png|1008|1000|Es el Pokémon principal de [[Ilima/Liam (anime)]], siempre lo acompaña y nunca ha querido evolucionarlo. Adicionalmente es demasiado fuerte, ya que le ganó con facilidad a un gran grupo de {{EnlaceHaEs|Recluta del Team Skull|reclutas del Equipo Skull|Team Skull}}.|AP=Eevee de Ilima/Liam{{!}}{{NombreHaEs|Eevee de Ilima|Eevee de Liam}}}}
+{{Pokémon OA|Machop y Eevee.png|1021|1013|Aparece como junto a su entrenador, entre la gente que observa los fuegos artificiales.}}
+{{Pokémon OA|Eevee.png|1026|1018|Aparece uno junto a su entrenadora cuando Ash, [[Lillie/Lylia (anime)]] y [[Sophocles/Chris (anime)]] huyen de un [[Persian de Alola]].}}
+{{Pokémon OA|Mercado durante el eclipse.png|1033|1024|Es uno de los Pokémon que ayuda en los rituales que hacen los [[kahuna]].}}
+{{Pokémon OA|Eevee (anime).png|EDV01|EDV01|[[Marino/Areni|Eevee]] es el protagonista de la serie de episodios especiales [[Eevee, ¿a dónde vas?]]. Es capturado por [[Lana/Nereida (anime)]] en [[EP1042]], quien le pone el mote de {{NombreHaEs|Marino|Areni}}.|AP=Marino/Areni{{!}}{{NombreHaEs|Marino|Areni}}|EE=EDV}}
+{{Pokémon OA|Eevee con kimono.png|1060|1051|Cuatro Eevee que usan kimono se pasean por el [[Parque de Malíe]].}}
+{{Pokémon OA|Eevee.png|1078|1069|Aparece junto a su [[Entrenador Pokémon|entrenador]] cerca del puesto de [[malasada]]s del [[Equipo Rocket/Team Rocket (anime)]].}}
+{{Pokémon OA|Clefairy, Eevee y Poliwag.png|1083|1071|Pertenece a uno de los [[Entrenador Pokémon|entrenadores]] que son evacuados del [[Estadio Manalo]] cuando aparecen tres [[Guzzlord]] a través de [[Ultraumbrales]].}}
+{{Pokémon OA|Ciudad Puntaneva.png|1097|1085|Aparece en el puerto de {{EnlaceHaEs|Ciudad Puntaneva|Ciudad Snowpoint|Ciudad Puntaneva}} en brazos de su entrenador.}}
+{{Pokémon OA|Eevee.png|1108|1099|Cuando el [[Equipo Rocket/Team Rocket (anime)]] ponen en práctica el truco de magia que habían ensayado con [[Ditto]] por el interés que tenía un entrenador y su Eevee, [[Ditto]] falla en la [[transformación]] y el niño se va decepcionado.}}
+{{Pokémon OA|Eevee usando doble filo.png|1113|1101|Eevee es uno de los muchos Pokémon robados por los reclutas del [[Equipo Rocket/Team Rocket (anime)]] a los entrenadores de la [[Zona Descanso]]. Los cuales, al liberarse, deciden enfrentarse a la organización villana.}}
+{{Pokémon OA|Eevee.png|1115|1103|Al llegar [[Goh]] y [[Ash Ketchum|Ash]] al lugar donde se celebra la {{EnlaceHaEs|Competencia de salto de altura Magikarp/Competición de saltos de altura de Magikarp|Competencia de salto de altura Magikarp|Competición de saltos de altura de Magikarp}}, se puede ver un Eevee subido en la cabeza de su entrenador.}}
+{{Pokémon OA|Eevee.png|1131|1119|Es uno de los Pokémon que aparecen en el pueblo que está siendo atacado por el [[Centiskorch#Centiskorch Gigamax|Centiskorch Gigamax]] de [[Doug y Eva|Doug]].}}
+{{Pokémon OA|Eevee de Chloe.png|1138|1126|Se trata de una pequeña Eevee que escapa del [[Laboratorio de evolución de Eevee]] y es rescatado por [[Chloe Cerise/Cerezo|Chloe]].|AP=Eevee de Chloe}}
+{{Pokémon OA|Pokémon chibi.png|1150|1138|{{EnlaceHaEs|Devi y Maltu/Divi y Multi|Maltu|Multi}} se imagina ayudando a más entrenadores y Pokémon en el futuro, y en su imaginación aparece un Eevee.}}
+{{Pokémon OA|Eevee de Kaili.png|1152|1140|[[Kiley]] recuerda cuando conoció a su [[Vaporeon]] siendo este aún un Eevee.}}
+{{Pokémon OA|Fantasía de Ash.png|1156|1144|Aparece en una fantasía de [[Ash Ketchum|Ash]] imaginándose como policía rescatando a unos Pokémon.}}
+{{Pokémon OA|Viendo la puntuación.png|1165|1153|Pertenece a un [[Entrenador Pokémon|entrenador]] que va a ver la {{EnlaceHaEs|Carrera de Capturas Pokémon/Carrera Aventura de Captura Pokémon|Carrera de Capturas Pokémon|Carrera Aventura de Captura Pokémon}}.}}
+{{Pokémon OA|Eevee de Sole.png|1168|1156|Estos Eevee le pertenecen a {{EnlaceHaEs|Soleil/Sole|Soleil|Sole}}, posteriormente evolucionan a [[Espeon de Soleil/Sole|Espeon]] y [[Umbreon de Soleil/Sole|Umbreon]], respectivamente.}}
+{{Pokémon OA|Eevee de Chloe del otro mundo.png|1179|1167|Esta Eevee le pertenece a la [[Chloe del otro mundo]], es utilizada para enfrentar al {{EnlaceHaEs|Equipo Rocket/Team Rocket del otro mundo|Equipo Rocket del otro mundo|Team Rocket del otro mundo}}.}}
+{{Pokémon OA|Eevee de Honoka.png|1187|1175|Este Eevee le pertenece a [[Harmony (Kanto)|Harmony]], este evolucionó por accidente en un [[Jolteon]] y eso entristece a su entrenadora, ya que esta quería que se convirtiera en [[Flareon]].}}
+{{Pokémon OA|Eevee de Billy.png|1187|1175|Este Eevee le pertenece a [[Billy (EP1187)|Billy]], este evolucionó por accidente en un [[Flareon]] y eso pone triste a su entrenador, debido a que este quería un [[Jolteon]].}}
+{{Pokémon OA|Eevee del laboratorio.png|1209|1196|Muchos Eevee nuevos aparecen en el [[laboratorio de evolución de Eevee]] tras su última aparición.}}
+{{Pokémon OA|Eevee Teracristal.png|1282|1267|Este Eevee le pertenece a una estudiante de la [[Academia Naranja/Uva#En la serie principal|Academia Naranja]]. Su entrenadora utiliza en él la [[teracristalización]].}}
+{{Pokémon OA|Vista del Área 1 del sur.png|1282|1267|Eevee es uno de los Pokémon que se ven acompañando a su [[Entrenador Pokémon|entrenador]] en [[Ciudad Meseta]].}}
+{{Pokémon OA|Eevee junto a sus evoluciones.png|1321|1306|Un Eevee aparece viviendo pacíficamente en [[Laqua]] cuando [[Liko]], [[Rod]], [[Doti]] y [[Friede]] llegan allí. Doti le hace una foto para más tarde compartir con [[Noa (anime)|Noa]].}}
+{{Pokémon OA|Eevee cruzando frente a Rod.png|1348|1333|Eevee es uno de los Pokémon que aparecen en [[Ciudad Luminalia]].}}
+{{Pokémon OA|Eevee, Grovyle, Smeargle, Cinccino, Swablu y Delcatty.png|1366|1351|Un Eevee aparece en una fantasía de [[Liko]] sobre los vínculos entre entrenadores y Pokémon que las [[Esfera Fuerte/Esfera Fuerza|{{N|Esferas Fuertes|Esferas Fuerza}}]] ponen en peligro.}}
+{{Pokémon OA|Eevee de Espinela.png|1372|1357|[[Espinel/Espinela]] recuerda el momento en el que su Eevee evoluciona a Umbreon gracias a su vínculo con ella.|AP=Umbreon de Espinel/Espinela}}
+{{Pokémon OA|Fans de Súper G.png|1373|1358|Uno de los fans de [[Landon|Súper G]] que aparece al final del episodio tiene un Eevee.}}
+
+=== En las películas ===
+{{Pokémon OAP|Pokémon corriendo en el hielo.png|02|Es uno de los Pokémon que buscan viajar a las [[Islas Shamouti]] para ayudar a restaurar el orden.}}
+{{Pokémon OAP|Pokémon corriendo.png|07|Aparece brevemente en la intro corriendo junto con otros Pokémon. Entre ellos, tres de sus evoluciones, [[Umbreon]], [[Vaporeon]] y [[Jolteon]].}}
+{{Pokémon OAP|Damisela con Eevee y sus evoluciones.png|11|Aparece en esta película sentado junto con sus [[Eeveelución|siete evoluciones]], al lado de una [[damisela]].}}
+{{Pokémon OAP|Eevee (2).png|16|Aparece junto a unos niños durante el ataque del [[Ejército Genesect]] a [[Ciudad de Nueva Tork]].}}
+{{Pokémon OAP|Turista.png|17|Es de un entrenador que camina por el [[Pueblo Avignon]].}}
+{{Pokémon OAP|Combate Pokémon.jpg|20|Es uno de los Pokémon que observan el combate entre [[Pikachu de Ash (universo alternativo)|Pikachu]] y [[Machop]].}}
+{{Pokémon OAP|Eevee de Rita.png|21|Con ayuda de [[Ash Ketchum (universo alternativo)|Ash]] y su [[Pikachu de Ash (universo alternativo)|Pikachu]], {{EnlaceHaEs|Risa/Rita|Risa|Rita}} logra capturar uno.}}
+{{Pokémon OAP|Eevee de Howard.png|DP|Pertenece a [[Howard Clifford]], el cual lo evoluciona a un [[Flareon]].}}
+
+=== En los cortos ===
+{{Pokémon OA|Electrode a punto de explotar.png|PK01|PK01|Es uno de los Pokémon que aparecen en el [[Paraíso Pokémon (anime)|Paraíso Pokémon]].|EE=PK}}
+{{Pokémon OA|Eevee.png|PK02|PK02|Es uno de los Pokémon que habitan en el bosque, dando la bienvenida al grupo.|EE=PK|tamaño=146px}}
+{{Pokémon OA|Eevee y todas sus evoluciones.png|PK19|PK05/NE|Aparece junto a sus [[Eeveelución|ocho evoluciones]] y también con [[Pikachu de Ash|Pikachu]].|EE=PK}}
+
+=== En otras animaciones ===
+{{Pokémon OAOA|PO|01|Eevee del profesor Oak.png|Es el Pokémon que muestra el [[profesor Oak]] al principio del episodio.}}
+{{Pokémon OAOA|PAC|01|Eevee.png|Un Eevee aparece de fondo en el hospital de [[Ciudad Puntera]] junto a su entrenadora.}}
+{{Pokémon OAOA|PAC|03|Charmander usando lanzallamas.png|Este Eevee le pertenece a una entrenadora que presencia el espectáculo del [[comefuego]] que actuaba en las calles de [[Pueblo Yarda]].}}
+{{Pokémon OAOA|TOON|03|Pokémon(1).png|Aparece como uno de los Pokémon de la villa.}}
+{{Pokémon OAOA|TOON|05|Eevee.png|Este Eevee le pertenece a los abuelos de Ana.}}
+{{Pokémon OAOA|TOON|16|Ceruledge cayendo debilitado.png|Eevee es uno de los Pokémon que aparece viendo el combate entre el [[Armarouge]] de [[Yūto]] y el [[Ceruledge]] [[Pokémon variocolor|variocolor]] en [[Ciudad Meseta]].}}
+{{Pokémon OAOA|TOON|21|Eevee.png|Pertenece a Gaku, el cual siempre lo acompañaba a ir a caminar en el bosque en donde juega con un [[Wartortle]].}}
+{{Pokémon OAOA|NH|02|Eevee.png|Varios Eevee aparecen corriendo asustados por el estruendo que causa un [[Garchomp]] [[Pokémon alfa|alfa]].}}
+{{Pokémon OAOA|NH|03|Eevee y Munchlax.png|Estos Eevee aparecen huyendo de una [[distorsión espaciotemporal]].}}
+{{Pokémon OAOA|TAM|01|Pokémon.jpg|Eevee es uno de los Pokémon que aparecen en el mundo real antes de que empiece el [[Campeonato Mundial Pokémon|Campeonato Mundial Pokémon 2023]] de Yokohama.}}
+{{Pokémon OAOA|SC|01|Eevee principal de Joshua.png|Es el Pokémon principal de [[Joshua (Pokémon: Senda a la cima)|Joshua]]. Joshua lo hace evolucionar a [[Jolteon]] como parte de su estrategia de ataque.}}
+{{Pokémon OAOA|SC|01|Pokémon de apoyo de Joshua.png|Es uno de los Pokémon de apoyo de [[Joshua (Pokémon: Senda a la cima)|Joshua]] usa para evolucionar a su Eevee principal a [[Jolteon]].}}
+{{Pokémon OAOA|SC|04|Fantasías del público.png|Cuando [[Ava]] gana el campeonato mundial, aparecen visiones de los Pokémon de la gente. Eevee es uno de los Pokémon que aparecen entre el público.}}
+{{Pokémon OAOA|SC|04|Club Pokémon.png|Eevee es uno de los Pokémon que aparecen en el Club Pokémon cuando [[Ava]] gana el campeonato mundial, como la fantasía de uno de sus miembros.}}
+{{Pokémon OAOA|VOLT|04|Eevee y mini-Miku Eevee.png|Un Eevee aparece junto a una aimaina de [[Hatsune Miku]] disfrazada de Eevee.}}
+{{Pokémon OAOA|VOLT|08|Eevee de Miku.png|[[Hatsune Miku]] tiene a un Eevee hembra en su equipo en esta canción.}}
+{{Pokémon OAOA|VOLT|10|Eevee.png|Eevee es uno de los miembros del Equipo Bidoof.}}
+{{Pokémon OAOA|VHIGH|05|Eevee y Pikachu compañeros.png|Una Eevee compañera aparece junto a [[Hatsune Miku]], representando a [[Pokémon: Let's Go, Eevee!]] como su mascota.}}
+{{Pokémon OAOA|VHIGH|07|Eevee.png|Eevee es uno de los Pokémon que aparecen en la canción cuando [[Hatsune Miku|Miku]] y [[Meloetta]] viajan juntas. Más tarde aparece junto a su entrenador.}}
+{{Pokémon OAOA|VHIGH|07|Miku Live con sus Pokémon.png|Eevee es uno de los Pokémon de [[Hatsune Miku|Miku Live]] que aparecen en los créditos de la canción.}}
+{{Pokémon OAOA|VP|04|Gran Olivar.png|Aparece un Eevee en el [[Gran Olivar]].}}
+{{Pokémon OAOA|LCP|01|Eevee.png|Aparece como un huésped del [[Resort Pokémon/Complejo hotelero Pokémon]].}}
+{{Pokémon OAOA|BTS||Eevee.png|Un Eevee aparece junto a su entrenadora conduciendo en una moto.}}
+{{Pokémon OAOA|VM|05|Pokémon durmiendo con Snorlax.png|Aparece durmiendo junto a Snorlax y otros Pokémon.}}
+{{Pokémon OAOA|VEP|01|Eevee.png|Es uno de los protagonistas del episodio. Pasa el rato junto a [[Vaporeon]], [[Flareon]], [[Jolteon]], [[Espeon]], [[Umbreon]] y Sylveon. [[Leafeon]] y [[Glaceon]] lo salvan de caer por una cascada.}}
+{{Pokémon OAOA|VEP|23|Eevee.png|Eevee es uno de los protagonistas del episodio. Pasa el rato junto a Sylveon. Tiene {{Imagen pop-up|imagen=VEP23 Floette flor roja y Eevee tienen una breve disputa.png|tamaño=220px|ver=una breve disputa}} con un [[Floette#Formas|Floette flor roja]] . Finalmente, Floette utiliza [[campo de hierba]] y [[Sylveon]] usa [[luz lunar]] para crear un prado lleno de flores, permitiendo que Eevee obtenga varias sin necesidad de quitársela.}}
+{{Pokémon OAOA|ECD|03|Eevee y Sylveon.png|Es uno de los protagonistas del corto. Pasa el rato jugando con [[Sylveon]].}}
+{{AP|La decisión de Eevee|Véase también:}}
+{{AP|Amo a Pikachu y a Eevee/Cómo molan Pikachu e Eevee|Véase también:}}
+
+=== En el manga ===
+{{Pokémon OAM|PMS019 Eevee volviendo a su estado normal.jpg|019|Vee es un Eevee que el {{PMS|Equipo Rocket/Team Rocket|{{NombreHaEs|Equipo Rocket|Team Rocket}}}} ha utilizado para experimentar, de forma que puede ser un [[Jolteon]], [[Flareon]] o un [[Vaporeon]]. Es capturado por {{EnlaceHaEs|Red/Rojo|Red|Rojo}}.|AP=Vee}}
+{{Pokémon OAM|PMS268 Pokémon atacando.png|268|Aparece en el recuerdo de {{EnlaceHaEs|Green/Verde|Green|Verde}}, el cual pertenece a {{PMS|Karen}} y lo utiliza contra para atacar a {{NombreHaEs|Green|Verde}} y {{EnlaceHaEs|Silver/Plata|Silver|Plata}}.}}
+{{Pokémon OAM|PMS553 Eevee y Froakie de Y.png|553|AP=Veevee|Se trata de un Eevee que [[Y]] capturó, pero el Pokémon no le hace caso y van al festival del [[Poké Recreo]] para aumentar lazos del Pokémon-entrenador.}}
+{{Pokémon OAM2|PPM023 Eevee.png|PPM023|El {{PPM|profesor Oak}} se lo regala al [[profesor Hitotsubashi]], quien lo usa para atacar al profesor Oak y los protagonistas.}}
+{{Pokémon OAM2|PPM027 Eevee.png|PPM027|Aparece brevemente.}}
+{{Pokémon OAM2|ETP06 Eevee de Mikey.png|ETP06|Aparece junto con su entrenador, el cual observa las [[Piedra evolutiva|piedras evolutivas]].|AP = Eevee de Mikey}}
+{{Pokémon OAM2|MPJ09 Eevee.png|MPJ09|Pertenece a [[Coconut]], la cual aparece cerca de su entrenadora para molestar a [[Hazel]].}}
+{{Pokémon OAM2|PMZ04 Eevee junto con sus evoluciones.png|PMZ04|[[Bill]] menciona a Eevee y a [[Eeveelución|sus evoluciones]].}}
+{{Pokémon OAM2|GB11 Eevee.png|GB11|Es mencionado por [[Bill]].}}
+{{Pokémon OAM2|DPA17 Eevee.png|DPA17|Pertenece de [[Mitsumi]], el cual es capturado por {{DPA|Helio}}.}}
+{{Pokémon OAM2|PNA01 Eevee.png|PNA01|Pertenece al [[héroe]], el cual salva a [[Oichi]].}}
+{{Pokémon OAM2|PH01 varios Pokémon.png|PH01|Aparece cuando el [[profesor Kukui]] menciona qué son los Pokémon.}}
+{{Pokémon OAM2|MPU01 Pokémon.png|MPU01|Aparecen en la conferencia de prensa.}}
+{{Pokémon OAM2|EYE01 Eevee.png|EYE01|Es el Pokémon de [[Riku]]. No está segura en qué evolucionar.|AP=Eevee de Riku}}
+
+;Eevee Gigamax
+{{Pokémon OAM|PMSSwSh41 Pokémon salvajes.png|SwSh41|Un Eevee [[Gigamax]] aparece en una parte de [[Galar]].}}
+
+=== En los juegos de mesa ===
+{{OAJM|PME|1997|Eevee ficha (PME).png|Aparece en una de las [[Pokémon Maestro Entrenador#Fichas de Pokémon|fichas de Pokémon]].}}
+{{OAJM|monopoly|KE|Eevee figura (Monopoly Kanto Edition).png|Es una de las [[Monopoly Pokémon: Kanto Edition#Figuras|figuras]] que los jugadores mueven por el tablero.}}
+{{OAJM|monopoly|KE|Eevee carta de poder (Monopoly Kanto Edition).png|Aparece en el fondo de su [[Monopoly Pokémon: Kanto Edition#Cartas de Poder|carta de poder]].}}
+{{OAJM|UNO|XY|0 verde (UNO XY).png|Es el Pokémon que aparece en la carta 0 verde.}}
+{{OAJM|UNO|EpEc|+4 (UNO EpEc).png|En uno de los Pokémon que aparecen en la carta +4.}}
+{{OAJM|laberinto|2021|Eevee ficha (Laberinto).png|Aparece en una de las [[Pokémon Labyrinth#Fichas de Poké Ball|fichas]].}}
+{{OAJM|laberinto|2021|Eevee pieza (Laberinto).png|Aparece en una de las [[Pokémon Labyrinth#Piezas de laberinto|piezas de laberinto]].}}
+
+=== En los videojuegos ===
+[[Archivo:Fondo eevee.png|thumb|200px|Fondo de Eevee y [[Eeveelución|sus evoluciones]] para el [[C-Gear]] en [[Pokémon Negro 2 y Pokémon Blanco 2|Pokémon Negro 2 y Blanco 2]].]]
+* En '''[[Pokémon Amarillo]]''' el [[profesor Oak]] intenta entregar este Pokémon al jugador, pero el rival le empuja y lo toma antes, así que el profesor Oak entrega al [[Pikachu]] que él atrapó antes.
+* En '''[[Pokémon Snap]]''' aparece en el primer trayecto [[Playa (Snap)|Playa]], jugando con una "bola". Al lanzarle una [[Pester Ball]], la "bola" se desenrolla y se revela que es un [[Chansey]].
+* En '''[[Pokémon Stadium 2]]''' está en el minijuego ''La Rueda de Eevee''.
+* En '''[[Pokémon XD: Tempestad oscura]]''' y '''[[Pokémon Conquest]]''' es el [[Pokémon inicial]].
+* En '''[[Pokémon Mundo misterioso: Equipo de rescate rojo y Equipo de rescate azul]]''' el jugador puede convertirse en él si elige ser chica.
+
+<gallery widths="200px">
+Archivo:Eevee en Rojo y Verde.png|Eevee en [[Pokémon Rojo, Pokémon Verde y Pokémon Azul|Pokémon Rojo y Verde]].
+Archivo:Eevee en Pokémon Mundo Misterioso.png|Eevee en [[Pokémon Mundo misterioso: Equipo de rescate rojo y Equipo de rescate azul]].
+Archivo:Eevee Pokémon Mundo misterioso equipo de rescate DX.png|Eevee macho en [[Pokémon Mundo misterioso: equipo de rescate DX]].
+Archivo:Eevee hembra Pokémon Mundo misterioso equipo de rescate DX.png|Eevee hembra en Pokémon Mundo misterioso: equipo de rescate DX.
+</gallery>
+
+* En '''[[Pokkén Tournament]]''' aparece como un Pokémon de apoyo en todas las versiones del videojuego. Pertenece al Set 3 junto a [[Frogadier]]. Está clasificado como un Pokémon de tipo mejora y tiene un tiempo de carga normal. Utiliza el movimiento [[refuerzo]], un apoyo que aumenta el ataque del usuario y recupera un poco sus PS.
+* '''[[ac:Animal Crossing: Pocket Camp|Animal Crossing: Pocket Camp]]:''' En colaboración con [[Project Eevee]], del 12/10/2018 al 23/10/2018, se realizó un evento donde los jugadores podían conseguir ropas y muebles procedentes de la franquicia Pokémon mediante el sistema de fabricación de objetos. La mayoría de las recompensas se basaban en Eevee con unas pocas basándose en [[Poké Ball]]s.
+* En '''[[Pokémon: Let's Go, Eevee!]]''' es el [[Pokémon inicial]], acompaña al jugador montado sobre su cabeza, además puede usar distintos vestuarios.
+* En '''[[Pokémon Espada y Escudo]]''' puedes recibir un Eevee si jugaste [[Pokémon: Let's Go, Eevee!]] con anterioridad en la misma consola. Sin embargo, este Eevee no puede evolucionar.
+* En '''[[Pokémon: Magikarp Jump]]''' Eevee es uno de los posibles amistadores y su objeto asociado es el [[cascabel alivio]]. Además de eso, tiene una estatua con su forma la cual aparece en un evento
+* En '''[[Pokémon Café ReMix]]''', Eevee es uno de los Pokémon disponibles que pueden ser [[Lista de Pokémon disponibles en Pokémon Café ReMix|encargados]].
+* En '''[[Pokémon Masters EX]]''', Eevee forma una [[pareja de compis]] con [[Hoja (Masters EX)|Hoja]].
+
+<gallery widths="200px">
+Archivo:Glifo Ranger Eevee.jpg|[[Glifo Ranger]] de Eevee.
+Archivo:Eevee (Pokkén Tournament).png|Eevee en [[Pokkén Tournament]].
+Archivo:Eevee Café Mix.png|Eevee en [[Pokémon Café ReMix]].
+Archivo:Eevee Masters.png|Eevee en [[Pokémon Masters EX]].
+</gallery>
+
+==== En la [[Super Smash Bros. (serie)|serie Super Smash Bros.]] ====
+{{SmashPedia}}
+* Aparece como un trofeo en [[Super Smash Bros. Melee]].
+
+'''Descripción del trofeo en Melee''':
+:''Eevee es el Pokémon más adaptable jamás descubierto, capaz de adecuarse a cualquier medio y entorno. Hasta ahora, se han descubierto y catalogado cinco evoluciones diferentes para este Pokémon único: Vaporeon, Jolteon, Flareon, Espeon y Umbreon. Cada evolución cuenta con sus propias ventajas''.
+::*''Pokémon ediciones Roja y Azul''.
+
+<gallery widths="170px">
+Archivo:Trofeo Eevee SSBM.jpg|Trofeo de Eevee en [[SSBM]].
+</gallery>
+
+* En [[Super Smash Bros. Brawl]] es mencionado en el trofeo de [[Glaceon]] y [[Leafeon]].
+* En [[Super Smash Bros. para Nintendo 3DS y Wii U]] aparece de las Poké Balls, utilizando [[derribo]] contra jugadores cercanos. Asimismo, aparece en un trofeo.
+
+'''Descripción del trofeo para Nintendo 3DS y Wii U''':
+:''Un encantador Pokémon de tipo Normal, muy apreciado entre los Entrenadores por las formas muy diferentes en que puede evolucionar. Al emplearlo, realizará un Derribo contra el primer oponente que vea... pero sin demasiada fuerza. ¿Qué se le va a hacer? No será superefectivo, pero si más adorable que otros Pokémon.''.
+::*''GB: Pokémon Rojo y Azul (10-1999)''
+::*''N3DS: Pokémon X y Pokémon Y (10/2013)''
+
+<gallery widths="170px">
+Archivo:Eevee usando derribo SSB4 Wii U.png|Eevee usando derribo en SSB4.
+Archivo:Trofeo de Eevee SSB4 (Wii U).png|Trofeo de Eevee en SSB4 para Wii U.
+Archivo:Trofeo de Eevee SSB4 (3DS).png|Trofeo de Eevee en SSB4 para Nintendo 3DS.
+</gallery>
+
+==== En eventos de Nintendo ====
+* Este Pokémon se obtiene en la isla especial del [[Dream World]] publicada para promocionar los productos del '''Café Pokémon'''. Primero hay que resolver un minijuego. El movimiento 4 puede variar entre [[encanto]], [[rapidez]] o [[látigo]] dependiendo de la puntuación obtenida en el minijuego. Tiene su habilidad oculta [[Anticipación]].
+
+{{Ficha Pokémon de evento
+| Pokémon = Eevee
+| nivel = 10
+| ball = Ensueño Ball
+| EO = Aleatorio
+| ID = Aleatorio
+| sexo = Aleatorio
+| mov1 = Placaje
+| mov2 = Refuerzo
+| mov3 = Ataque arena
+| mov4 = Encanto
+| naturaleza = Aleatoria
+| habilidad = Anticipación
+}}
+
+* Este Pokémon fue repartido con motivo de la celebración del [[Campeonato Mundial de Videojuegos Pokémon|Campeonato VGC]] de Pokémon 2010 en Estados Unidos y Europa.
+
+{{Ficha Pokémon de evento
+| Pokémon = Eevee
+| sprite = {{S|Eevee|Variocolor}}
+| nivel = 50
+| objeto = Banda focus
+| ball = Gloria Ball
+| cinta = Cinta principal
+| EO = VGC10
+| ID = 05080
+| sexo = Macho
+| mov1 = Cola férrea
+| mov2 = As oculto
+| mov3 = Azote
+| mov4 = Ataque rápido
+| naturaleza = Fuerte
+| habilidad = Adaptable
+}}
+
+=== En el JCC ===
+{{AP|Eevee (TCG)}}
+{{AP|Eevee (TCG Pocket)}}
+
+=== Project Eevee ===
+{{AP|Project Eevee}}
+Project Eevee es una marca creada para promocionar diversos productos de Eevee y [[Eeveelución|sus evoluciones]].
+
+<gallery widths="150px">
+Archivo:Project Eevee Icono.png|Icono de Project Eevee
+</gallery>
+
+=== Año de Eevee ===
+[[Pokémon Center]] reveló que el 2025 es considerado como el año de Eevee y de todas [[Eeveelución|sus eeveeluciones]].
+
+<gallery widths="150px">
+Archivo:Logo Año de Eevee 2025.jpg|Logo del año de Eevee 2025
+</gallery>
+
+== Imágenes ==
+<gallery widths="220px">
+Archivo:Alto Mando LGPE.png|Ilustración de Eevee junto a [[Chase]] y [[Elaine]] vs. {{NombreHaEs|la [[Élite Cuatro]]|el [[Alto Mando]]}} de [[Kanto]].
+Archivo:Eevee inspirado por Autorretrato con sombrero de paja.png|Eevee inspirado por ''Autorretrato con sombrero de paja'', de [[Pokémon x Museo Van Gogh]].
+</gallery>
+
+== Curiosidades ==
+* Eevee fue diseñado por [[Motofumi Fujiwara]].
+* Su nombre original iba a ser ''Eon'', tal como se ve en el póster de regalo del CD [[Pokémon: ¡Para ser un Maestro!/¿Eres capaz de aprenderte el PokéRAP?]] aparece, pero al final se cambió por el actual. A pesar de esto, todas sus evoluciones sí terminan con dicho sufijo.
+* Ninguna de las evoluciones de Eevee se lleva a cabo al alcanzar un determinado nivel, la forma más común de evolución.
+* El nombre de Eevee es un [[wikipedia:es:Palíndromo|palíndromo]]. Lo mismo ocurre con [[Girafarig]], [[Ho-Oh]], [[Alomomola]] y [[Farigiraf]].
+* Aunque el porcentaje de que un Eevee sea macho es de un 87,5%, en [[Pokémon Mundo misterioso: Equipo de rescate rojo y Equipo de rescate azul]] solo es posible transformarse en Eevee si se es chica.
+* En [[Pokémon Stadium]] y [[Pokémon Stadium 2]] tiene un mechón de pelo en la frente que no tiene en ningún otro videojuego.
+* Es el Pokémon que en más ediciones se puede obtener como regalo sin tener que capturarlo en estado salvaje.
+* Es el Pokémon con más [[movimiento característico|movimientos característicos]] exclusivos, con un total de 9 sin contar con su [[movimiento Z]] [[novena potencia]], siendo estos: [[eevimpacto]], [[vapodrenaje]], [[joltioparálisis]], [[flarembestida]], [[espeaura]], [[umbreozona]], [[leafitobombas]], [[glaceoprisma]] y [[sylveotornado]].
+* A partir de la [[séptima generación]], Eevee en los videojuegos principales [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]], en su grito dice su propio nombre como en el anime, siendo este el segundo Pokémon que lo hace, el primero fue [[Pikachu]] en la [[sexta generación]].
+* Es el único Pokémon en recibir una diferencia de sexo después de ser creadas en la [[cuarta generación]], tratándose de un Pokémon existente previo a la mecánica.
+* El 21 de noviembre se estableció como el ''día de Eevee'' en Japón, debido a que 11/21 (que es como se representa ese día en Japón, primero el mes y después el día) se lee ''i-i-bu-i'', de forma similar a su nombre en japonés. Inventado por fans, se formalizó este día en 2018<ref>[https://x.com/project_eevee/status/1065032072761393152 Publicación] de la cuenta de [[Project Eevee]] en X.</ref>
+* Junto a [[Magneton]], son los únicos Pokémon con un método evolutivo existente desde su introducción que no puede [[evolución|evolucionar]] hasta generaciones posteriores.
+** A [[Leafeon]] con la [[piedra hoja]]
+
+== En otros idiomas ==
+*'''Alemán:''' Evoli
+*'''Chino simplificado:''' {{idioma|zh|伊布|Yībù}}
+*'''Chino tradicional:''' {{idioma|zh|伊布|Yībou}}
+*'''Coreano:''' {{idioma|ko|이브이|Eevee}}
+*'''Francés:''' Évoli
+*'''Italiano:''' Eevee
+
+== Anotaciones ==
+<references />
+
+{{Iniciales}}
+
+[[Categoría:Pokémon Gigamax]]
+[[Categoría:Pokémon con diferentes formas]]
+
+[[de:Evoli]]
+[[en:Eevee (Pokémon)]]
+[[fr:Évoli]]
+[[it:Eevee]]
+[[ja:イーブイ]]
+[[zh:伊布]]

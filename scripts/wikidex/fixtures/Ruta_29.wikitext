@@ -1,0 +1,190 @@
+{{Ruta
+|nombre=Ruta 29
+|nombreinglés=Route 29
+|imagen HGSS = Ruta 29 HGSS.png
+|imagen OPC = Ruta 29 OPC.png
+|región=Johto
+|lugares=[[Pueblo Primavera]] (este) <br /> [[Ciudad Cerezo]] (oeste) <br /> [[Ruta 46]] (norte)
+| clima = {{Clima despejado}}
+| tipo = {{Ruta terrestre|Johto}}
+| mos = [[Corte]]
+| mapa = Ruta 29 mapa.png
+| anterior = 28
+| siguiente = 30
+}}
+
+La '''ruta 29''' es una [[ruta terrestre]] que se encuentra en el sureste de [[Johto]]. Es la primera ruta por la que pasan los [[Entrenador Pokémon|entrenadores principiantes]] que acaban de recibir su [[Pokémon inicial|primer Pokémon]] en el laboratorio del [[profesor Elm]]. Limita al oeste con [[Ciudad Cerezo]] y al este, con [[Pueblo Primavera]].
+
+== Descripción ==
+La ruta 29 está rodeada por árboles que limitan el paso; y unos bordillos que obligan a los entrenadores pasar por muchas zonas de hierba, teniendo así encuentros con Pokémon salvajes.
+
+Los entrenadores que van en dirección contraria, de [[Ciudad Cerezo]] a [[Pueblo Primavera]], pueden evitar dichos encuentros saltando fácilmente los bordillos que solo pueden ser atravesados en este sentido. 
+
+Los Pokémon salvajes de la ruta 29 son de bajo nivel. Además, no hay entrenadores Pokémon, pero sí una [[Poké Ball]] en la que hay una [[poción]] dentro, además de un árbol de [[baya]]. En las ediciones [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Oro HeartGold y Plata SoulSilver]], encontrarás una poción y un árbol de [[bonguri]].
+
+En [[Pokémon Oro y Pokémon Plata|Pokémon Oro, Plata]] y [[Pokémon Cristal|Cristal]], después de entregarle el [[huevo misterioso]] al [[profesor Elm]] y según salgas de [[Pueblo Primavera]], se te acercará el chico que está al inicio de la ruta y te ofrecerá enseñarte a atrapar Pokémon. El nombre del chico es AMIGO y captura un [[Rattata]] al nivel 5. En el caso de Pokémon Oro HeartGold y Plata SoulSilver, será [[Eco]] o [[Lira]] quien te enseñe a atrapar Pokémon (este será un Rattata hembra al nivel 2) y te dará 5 Poké Balls.
+
+También pueden encontrarse varios árboles que pueden cortarse. Estos son muy útiles ya que, teniendo la habilidad de [[corte]], se puede llegar a Ciudad Cerezo sin necesidad de pasar por la hierba alta.
+
+En Pokémon Oro, Plata y Cristal, durante los martes aparecerá en esta ruta Marta, una de los siete [[hermanos semanales]]. Si hablas con ella, te dará un [[lazo rosa]], el cual incrementa la potencia los ataques de [[tipo normal]] en un 10%.
+En Pokémon Oro HeartGold y Plata SoulSilver, Marta te dará la [[cuchara torcida]], la cual incrementa la potencia de los ataques de [[tipo psíquico]] en un 20%. Además, después de haber hablado con todos los hermanos, le entregará una [[cinta impacto]] al primer Pokémon de tu equipo.
+
+Al norte puede encontrarse un edificio por el cual se accede a la [[ruta 46]], pero no podrás atravesarla ya que unos setos impiden el avance hacia el norte.
+
+=== Diferencias entre generaciones ===
+
+<gallery widths="190px">
+Archivo:Ruta_29_OPC.png|[[Segunda generación]] ({{OPC}}).
+Archivo:Ruta_29_HGSS.png|[[Cuarta generación]] ({{HGSS}}).
+</gallery>
+
+== Pokémon ==
+
+=== Segunda generación ===
+Los [[Pokémon salvaje]]s de esta ruta en [[Pokémon Oro y Pokémon Plata|Pokémon Oro, Plata]] y [[Pokémon Cristal|Cristal]] son: 
+
+{{TP/Encabezado}}
+{{TP/Encabezado/En la hierba|Por la mañana}}
+{{TP/Entrada OPC|Pidgey|Sí|Sí|No|2 - 4|55%}}
+{{TP/Entrada OPC|Rattata|Sí|Sí|No|4|5%}}
+{{TP/Entrada OPC|Sentret|Sí|Sí|Sí|2 - 3|40%}}
+{{TP/Entrada OPC|Pidgey|No|No|Sí|2 - 3|50%}}
+{{TP/Entrada OPC|Rattata|No|No|Sí|2|5%}}
+{{TP/Entrada OPC|Hoppip|No|No|Sí|3|5%|Último = Sí}}
+{{TP/Encabezado/En la hierba|Por el día}}
+{{TP/Entrada OPC|Pidgey|Sí|Sí|No|2 - 4|55%}}
+{{TP/Entrada OPC|Rattata|Sí|Sí|No|4|5%}}
+{{TP/Entrada OPC|Sentret|Sí|Sí|Sí|2 - 3|40%}}
+{{TP/Entrada OPC|Pidgey|No|No|Sí|2 - 3|50%}}
+{{TP/Entrada OPC|Rattata|No|No|Sí|2|5%}}
+{{TP/Entrada OPC|Hoppip|No|No|Sí|3|5%|Último = Sí}}
+{{TP/Encabezado/En la hierba|Por la noche}}
+{{TP/Entrada OPC|Hoothoot|Sí|Sí|No|2 - 4|85%}}
+{{TP/Entrada OPC|Rattata|Sí|Sí|No|2 - 4|15%}}
+{{TP/Entrada OPC|Hoothoot|No|No|Sí|2 - 3|55%}}
+{{TP/Entrada OPC|Rattata|No|No|Sí|2 - 3|45%|Último = Sí}}
+{{TP/Encabezado/Utilizando golpe cabeza}}
+{{TP/Entrada OPC|Spearow|Sí|Sí|No|10|80% en árboles normales, 50% en árboles especiales}}
+{{TP/Entrada OPC|Aipom|Sí|Sí|No|10|20% todos los árboles}}
+{{TP/Entrada OPC|Heracross|Sí|Sí|No|10|30% árboles especiales|}}
+{{TP/Entrada OPC|Hoothoot|No|No|Sí|10|50% en todos los árboles}}
+{{TP/Entrada OPC|Exeggcute|No|No|Sí|10|10% en todos los árboles}}
+{{TP/Entrada OPC|Ledyba|No|No|Sí|10|15% en árboles normales}}
+{{TP/Entrada OPC|Spinarak|No|No|Sí|10|15% en árboles normales}}
+{{TP/Entrada OPC|Pineco|No|No|Sí|10|30% en árboles especiales|Último = Sí}}
+{{TP/Fin}}
+
+=== Cuarta generación ===
+Los [[Pokémon salvaje]]s de esta ruta en [[Pokémon Oro HeartGold y Plata SoulSilver]] son:
+
+{{TP/Encabezado|HGSS = Sí}}
+{{TP/Encabezado/En la hierba|Por la mañana}}
+{{TP/Entrada HGSS|Pidgey|Sí|Sí|2 - 3|55%}}
+{{TP/Entrada HGSS|Sentret|Sí|Sí|2 - 3|40%}}
+{{TP/Entrada HGSS|Rattata|Sí|Sí|4|5%|Último = Sí}}
+{{TP/Encabezado/En la hierba|Por el día}}
+{{TP/Entrada HGSS|Pidgey|Sí|Sí|2 - 4|55%}}
+{{TP/Entrada HGSS|Sentret|Sí|Sí|2 - 3|40%}}
+{{TP/Entrada HGSS|Rattata|Sí|Sí|4|5%|Último = Sí}}
+{{TP/Encabezado/En la hierba|Por la noche}}
+{{TP/Entrada HGSS|Hoothoot|Sí|Sí|2 - 4|85%}}
+{{TP/Entrada HGSS|Rattata|Sí|Sí|2 - 4|15%|Último = Sí}}
+{{TP/Encabezado/Utilizando golpe cabeza}}
+{{TP/Entrada HGSS|Hoothoot|Sí|Sí|2 - 5|50%}}
+{{TP/Entrada HGSS|Exeggcute|Sí|Sí|2 - 5|20%}}
+{{TP/Entrada HGSS|Pineco|Sí|Sí|2 - 3|30%}}
+{{TP/Entrada HGSS|Spinarak|Sí|No|4 - 5|30%}}
+{{TP/Entrada HGSS|Ledyba|No|Sí|4 - 5|30%|Último = Sí}}
+{{TP/Encabezado/Pokémon especiales}}
+{{TP/Entrada HGSS|Plusle|Sí|Sí|2 - 3|20%|Sonidos de Hoenn y Sinnoh}}
+{{TP/Entrada HGSS|Minun|Sí|Sí|3|20%|Sonidos de Hoenn y Sinnoh}}
+{{TP/Entrada HGSS|Shinx|Sí|Sí|2 - 3|40%|Sonidos de Hoenn y Sinnoh|Último = Sí}}
+{{TP/Fin}}
+
+* '''Nota''': Si usas [[golpe cabeza]] en un árbol de esta ruta y aparecen [[Hoothoot]] o [[Exeggcute]] a nivel 2 o 3, tendrás posibilidades de encontrar un [[Pineco]] en ese árbol. Por el contrario, si aparecen a nivel 4 o 5, podrían aparecer [[Spinarak]] o [[Ledyba]] dependiendo de la edición que juegues.
+
+== Objetos ==
+=== Segunda generación ===
+En esta ruta se pueden encontrar los siguientes [[objeto]]s en todas las versiones:
+
+{{TP/Encabezado/Objeto}}
+{{TP/Objeto|Poción|Sobre el suelo en la esquina noreste de la ruta.|Imagen = Sí}}
+{{TP/Objeto|Baya (objeto){{!}}Baya|En en [[árbol frutal]] ubicado en el noroeste de la ruta.|Imagen = No}}
+{{TP/Objeto|Lazo rosa|Regalado por [[hermanos semanales|Marta]] todos los martes después de haber derrotado a [[Pegaso]], el líder de gimnasio de [[Ciudad Malva]].|Imagen = No|Último = Sí}}
+{{TP/Fin}}
+
+=== Cuarta generación ===
+En [[Pokémon Oro HeartGold y Plata SoulSilver]] se pueden encontrar los siguientes [[objeto]]s:
+
+{{TP/Encabezado/Objeto}}
+{{TP/Objeto|Poción|Sobre el suelo al noreste de la ruta ({{Imagen pop-up|imagen=Guía_HGSS_-_007.png|tamaño=frame||descripción=Localización de la [[poción]] en la ruta 29 en [[Pokémon Oro HeartGold y Plata SoulSilver]].|ver=ver ubicación}}).|Imagen = Sí}}
+{{TP/Objeto|Bonguri verde|En el árbol frutal ubicado al noroeste de la ruta ({{Imagen pop-up|imagen=Guía_HGSS_-_008.png|tamaño=frame|descripción=Localización del [[bonguri verde]] en la ruta 29 [[Pokémon Oro HeartGold y Plata SoulSilver]].|ver=ver ubicación}}).|Imagen = Sí}}
+{{TP/Objeto|Poké Ball|Regalo de [[Eco]] o [[Lira]] tras enseñarle al jugador cómo capturar Pokémon, lo cual ocurre después de entregarle el [[huevo misterioso]] al [[profesor Elm]] ({{Imagen pop-up|imagen=Recibiendo Poké Balls de Lira HGSS.png|tamaño=frame||descripción=Recibiendo Poké Balls de Lira en [[Pokémon Oro HeartGold y Plata SoulSilver]].|ver=ver ubicación}}).|x5|Imagen = Sí}}
+{{TP/Objeto|Cuchara torcida|Regalado por Marta los martes, solo aparece luego de obtener la [[medalla Céfiro]].|Imagen = Sí|Último = Sí}}
+{{TP/Fin}}
+
+== Personas ==
+=== Pokémon Oro, Plata y Cristal ===
+''' Exterior'''
+
+En esta ruta hay 5 personas, ninguno es entrenador. Sus comentarios son los siguientes:
+
+[[Archivo:Sprite_Joven_rojo_OPC.png]] ''Adulto'': Los Pokémon se esconden en la hierba. Nadie sabe cuándo salen...
+
+[[Archivo:Sprite_Pescador_azul_OPC.png]] ''Joven'': Quería descansar un poco, así que guardé la partida.
+
+[[Archivo:Sprite_Joven_verde_OPC.png]] ''Joven'': ¿Cómo están tus Pokémon? Si están débiles y no pueden luchar, no entres en la hierba.
+
+[[Archivo:Sprite_Joven_rojo_OPC.png]] ''Adulto'': Estoy esperando a los Pokémon que aparecen sólo por la mañana/noche.
+
+[[Archivo:Aldeana_2_OPC.png‎]] ''Joven'': ¿Ves esos setos? Da miedo saltarlos. Pero puedes ir a PUEBLO PRIMAVERA sin pasar por la hierba.
+
+''' Interior '''
+
+Hay dos individuos dentro de la caseta de paso que conecta la ruta con la [[ruta 46]].
+
+[[Archivo:Sprite_Joven_verde_OPC.png]] ''Joven'': Más adelante aparecen muchos tipos de Pokémon. Si quieres hacerte con todos, tendrás que buscar por todas partes.
+
+[[Archivo:Sprite_de_Guardia_OPC.png]] ''Guardia'': No puedes cruzar setos. Pero puedes saltar por encima de ellos para atajar.
+
+=== Pokémon Oro HeartGold y Plata SoulSilver ===
+
+
+
+En esta ruta hay 4 personas, de las cuales ninguna es entrenador. Los comentarios de ellos son los siguientes:
+
+* Joven: ¿Cómo está tu equipo Pokémon? Si está débil y no puede luchar, no entres en la hierba.
+* Chico: Quería descansar un poco, así que guardé la partida.
+* Chica: ¿Ves esos setos? Da miedo saltarlos. Pero puedes ir a Pueblo Primavera sin pasar por la hierba.
+* Chico: Estoy esperando los Pokémon que aparecen solo por el día.
+
+== Información del mapa ==
+La función mapa del [[PokéGear]] no ofrece [[Información del mapa|información]] sobre ninguna ruta. Sin embargo, en las ediciones de Pokémon Oro HeartGold y Plata SoulSilver sí tiene información sobre cada ruta.
+
+En la versión europea en inglés dice: ''A road that begins a journey. The road smells like freshly cut grass''.
+
+En la versión española dice: ''Punto de partida de un nuevo viaje tranquilo y con fragancia a hierba''.
+
+== Pistas entrenador ==
+No hay [[pistas entrenador]] en esta ruta.
+
+== Música ==
+*'''En Pokémon Oro, Pokémon Plata y Pokémon Cristal'''
+[[Archivo: Ruta 29 OPC.mp3]]
+
+*'''En Pokémon Oro HeartGold y Pokémon Plata SoulSilver'''
+[[Archivo: Ruta 29 HGSS.mp3]]
+
+== En el anime ==
+<!-- Menciona en que episodio(s) ha aparecido y que sucedió. -->
+*Esta ruta aparece en el episodio {{EP|121|Un jugoso final|El bosque de Pinsir}}, en el cual [[Ash Ketchum|Ash]], [[Misty (anime)|Misty]] y [[Brock (anime)|Brock]] pasan durante su viaje observando a los [[Heracross]], [[Butterfree]] y [[Pinsir]] que habitan ahí. En dicho suceso, el [[Equipo Rocket/Team Rocket (anime)]] roba la savia de los árboles de los Pinsir, provocando que invadan territorio de los Heracross. Después de vencerlos, un [[Heracross de Ash|Heracross]] sigue a Ash y a sus amigos y termina uniéndose al equipo de Ash.
+
+{{Johto}}
+{{Perteneciente Proyecto Rutas}}
+
+[[de:Route 29 (Johto)]]
+[[en:Johto Route 29]]
+[[fr:Route 29]]
+[[it:Percorso 29 (Johto)]]
+[[ja:29ばんどうろ (ジョウト地方)]]
+[[zh:２９号道路（城都）]]

@@ -1,0 +1,1293 @@
+{{Ruta
+| nombre = Ruta 104
+| nombreinglés = Route 104
+| imagen ROZA = Ruta 104 ROZA.png
+| imagen RZE = Ruta 104.png
+| región = Hoenn
+| lugares = [[Ciudad Petalia]] (este)<br>[[Bosque Petalia]] (centro)<br>[[Ciudad Férrica]] (norte)<br>[[Ruta 105]] (sur)
+| clima = {{Clima despejado}}
+| tipo = {{Ruta terrestre|Hoenn}}<br>{{Ruta marítima|Hoenn}}
+| mos = [[Surf]], [[corte]]
+| mapa= Ruta 104 mapa.gif
+| anterior = 103
+| siguiente = 105
+}}
+
+La '''ruta 104''' es una [[ruta terrestre]] que se encuentra en el oeste de [[Hoenn]]. Al norte se encuentra la [[Ciudad Férrica]], al este se encuentra la [[Ciudad Petalia]] y al sur la [[ruta 105]]. La ruta se encuentra dividida en dos partes por el [[Bosque Petalia]].
+
+== Descripción ==
+Esta ruta es larga pero no compleja. Tiene varios árboles alrededor y una vista al mar excelente con entrenadores para luchar y objetos que hay que obtener.
+
+=== Casa del Sr. Arenque ===
+{{AP|Sr. Arenque}}
+
+Es la casa de un antiguo marinero que viajó por los siete mares. Después de rescatar a su Peeko, su [[Wingull]], como agradecimiento, se ofrece a llevar al jugador a [[Pueblo Azuliza]] y a [[Ciudad Portual]] en su barco.
+
+=== Bosque Petalia ===
+{{AP|Bosque Petalia}}
+
+=== Floristería Pitiminí ===
+{{AP|Floristería Pitiminí}}
+Es una tienda de bayas. Al principio no se puede comprar nada, pero sí hay algunas personas que regalan bayas. Más adelante, cuando ya se tenga [[daño secreto]] y se pueda abrir una [[base secreta]], ponen a la venta [[Planta (objeto)|plantas decorativas]].
+
+=== Diferencia entre las generaciones ===
+<gallery captionalign="left">
+Imagen:Ruta 104.png|[[Tercera generación]] ({{RZE}}).
+Imagen:Ruta 104 ROZA.png|[[Sexta generación]] ({{ROZA}}).
+</gallery>
+
+== Pokémon ==
+Los [[Pokémon salvaje]]s de esta ruta son: 
+
+=== Tercera generación ===
+{{TP/Encabezado}}
+{{TP/Encabezado/En la hierba}}
+{{TP/Entrada RZE|Zigzagoon|Sí|Sí|No|4 - 5|50%}}
+{{TP/Entrada RZE|Poochyena|No|No|Sí|4 - 5|40%}}
+{{TP/Entrada RZE|Wurmple|Sí|Sí|No|4 - 5|30%}}
+{{TP/Entrada RZE|Wurmple|No|No|Sí|4 - 5|20%}}
+{{TP/Entrada RZE|Marill|No|No|Sí|4 - 5|20%}}
+{{TP/Entrada RZE|Taillow|Sí|Sí|Sí|4 - 5|10%}}
+{{TP/Entrada RZE|Wingull|Sí|Sí|Sí|3 - 5|10%|Último = Sí}}
+{{TP/Encabezado/Surfeando}}
+{{TP/Entrada RZE|Wingull|Sí|Sí|Sí|10 - 30|95%}}
+{{TP/Entrada RZE|Pelipper|Sí|Sí|Sí|25 - 30|5%|Último = Sí}}
+{{TP/Encabezado/Pescando}}
+{{TP/Entrada RZE|Magikarp|Sí|Sí|Sí|5 - 10|100%|Caña vieja}}
+{{TP/Entrada RZE|Magikarp|Sí|Sí|Sí|10 - 30|100%|Caña buena}}
+{{TP/Entrada RZE|Magikarp|Sí|Sí|Sí|20 - 45|100%|Supercaña|Último = Sí}}
+{{TP/Fin}}
+
+=== Sexta generación ===
+==== Zona sur ====
+{{TP/Encabezado|ROZA = Sí}}
+{{TP/Encabezado/En la hierba|ROZA = Sí}}
+{{TP/Entrada ROZA|Zigzagoon|Sí|Sí|2 - 5|40%}}
+{{TP/Entrada ROZA|Wurmple|Sí|Sí|2 - 5|40%}}
+{{TP/Entrada ROZA|Wingull|Sí|Sí|3 - 5|15%}}
+{{TP/Entrada ROZA|Taillow|Sí|Sí|3 - 5|5%|Último = Sí}}
+{{TP/Encabezado/Encuentro de horda|ROZA = Sí}}
+{{TP/Entrada ROZA|Zigzagoon|Sí|Sí|2|95%}}
+{{TP/Entrada ROZA|Wingull|Sí|Sí|2|5%|Último = Sí}}
+{{TP/Encabezado/DexNav|ROZA = Sí}}
+{{TP/Entrada ROZA|Chatot|Sí|Sí|5|-}}
+{{TP/Entrada ROZA|Pidove|Sí|Sí|5|-}}
+{{TP/Entrada ROZA|Sewaddle|Sí|Sí|5|-|Último = Sí}}
+{{TP/Encabezado/Surfeando|ROZA = Sí}}
+{{TP/Entrada ROZA|Wingull|Sí|Sí|15 - 20|95%}}
+{{TP/Entrada ROZA|Pelipper|Sí|Sí|25|5%|Último = Sí}}
+{{TP/Encabezado/Pescando|ROZA = Sí}}
+{{TP/Entrada ROZA|Magikarp|Sí|Sí|5 - 15|100%|Caña vieja}}
+{{TP/Entrada ROZA|Magikarp|Sí|Sí|25|100%|Caña buena}}
+{{TP/Entrada ROZA|Magikarp|Sí|Sí|30 - 40|100%|Supercaña|Último = Sí}}
+{{TP/Fin}}
+
+==== Zona norte ====
+{{TP/Encabezado|ROZA = Sí}}
+{{TP/Encabezado/En la hierba|ROZA = Sí}}
+{{TP/Entrada ROZA|Zigzagoon|Sí|Sí|4 - 7|40%}}
+{{TP/Entrada ROZA|Wurmple|Sí|Sí|4 - 7|40%}}
+{{TP/Entrada ROZA|Taillow|Sí|Sí|5 - 7|15%}}
+{{TP/Entrada ROZA|Wingull|Sí|Sí|5 - 7|5%|Último = Sí}}
+{{TP/Encabezado/Encuentro de horda|ROZA = Sí}}
+{{TP/Entrada ROZA|Zigzagoon|Sí|Sí|3|95%}}
+{{TP/Entrada ROZA|Taillow|Sí|Sí|3|5%|Último = Sí}}
+{{TP/Encabezado/DexNav|ROZA = Sí}}
+{{TP/Entrada ROZA|Chatot|Sí|Sí|7|-%}}
+{{TP/Entrada ROZA|Pidove|Sí|Sí|7|-%}}
+{{TP/Entrada ROZA|Sewaddle|Sí|Sí|7|-%|Último = Sí}}
+{{TP/Encabezado/Surfeando|ROZA = Sí}}
+{{TP/Entrada ROZA|Wingull|Sí|Sí|15 - 20|95%}}
+{{TP/Entrada ROZA|Pelipper|Sí|Sí|25|5%|Último = Sí}}
+{{TP/Encabezado/Pescando|ROZA = Sí}}
+{{TP/Entrada ROZA|Magikarp|Sí|Sí|5 - 15|100%|Caña vieja}}
+{{TP/Entrada ROZA|Magikarp|Sí|Sí|25|100%|Caña buena}}
+{{TP/Entrada ROZA|Magikarp|Sí|Sí|30 - 40|100%|Supercaña|Último = Sí}}
+{{TP/Fin}}
+
+== Objetos ==
+En esta ruta se pueden encontrar los siguientes [[objeto]]s:
+=== Tercera generación ===
+'''Sección sur'''
+{{TP/Encabezado/Objeto}}
+{{TP/Objeto|Baya Aranja|Cerca de la entrada al Bosque Petalia.|x2|Imagen = Baya}}
+{{TP/Objeto|Baya Meloc|Cerca de la entrada al Bosque Petalia.|x2|Imagen = Baya}}
+{{TP/Objeto|Poké Ball|Saliendo por la salida del sureste del Bosque Petalia|Imagen = Sí}}
+{{TP/Objeto|Poción|Al noroeste de los pescadores, a un lado de las escaleras (Objeto oculto).|Imagen = Sí}}
+{{TP/Objeto|Escama corazón|1 Casilla a la derecha y 5 abajo del Pescador Darian (Objeto oculto).|Imagen = Sí}}
+{{TP/Objeto|Antídoto|Al lado del chico pisando la arena (Objeto oculto).|Imagen = Sí|Último = Sí}}
+{{TP/Fin}}
+
+'''Sección norte'''
+{{TP/Encabezado/Objeto}}
+{{TP/Objeto|MT09|La entrega un chico a la salida norte del bosque.|[[recurrente]]|MT = planta}}
+{{TP/Objeto|Baya Aranja|Debajo de la floristería.|x2|Imagen = Baya}}
+{{TP/Objeto|Baya Zreza|Debajo de la floristería.|x2|Imagen = Baya}}
+{{TP/Objeto|Poké Ball|Al norte de la Floristería Pitiminí (objeto oculto).|Imagen = Sí}}
+{{TP/Objeto|Poción|Al norte de la Floristería Pitiminí.|Imagen = Sí}}
+{{TP/Objeto|Superpoción|Al norte de la Floristería Pitiminí (objeto oculto).|Imagen = Sí}}
+{{TP/Objeto|Precisión X|Después de Chica Herminia. Se necesita [[corte]].|Imagen = Sí}}
+{{TP/Objeto|Más PP|Al este del lago, se necesita [[surf]].|Imagen = Sí}}
+{{TP/Objeto|Baya Atania|La regala una anciana al noreste del lago.|Imagen = Baya}}
+{{TP/Objeto|Baya Zreza|En el noreste, al lado de la anciana.|x2|Imagen = Baya}}
+{{TP/Objeto|Baya Zanama|En el noreste, al lado de la anciana.|x2|Imagen = Baya}}
+{{TP/Objeto|Hierba blanca|La entrega una chica junto a los árboles a la derecha de la floristería, tras obtener el [[cubo Wailmer]] y la [[medalla Dinamo]] y hablar con la vendedora de flores.|Imagen = Sí}}
+{{TP/Objeto|Baya Zreza|Puede ser la baya diaria entregada por la chica más al este en la floristería.|Imagen=Baya}}
+{{TP/Objeto|Baya Atania|Puede ser la baya diaria entregada por la chica más al este en la floristería.|Imagen=Baya}}
+{{TP/Objeto|Baya Meloc|Puede ser la baya diaria entregada por la chica más al este en la floristería.|Imagen=Baya}}
+{{TP/Objeto|Baya Safre|Puede ser la baya diaria entregada por la chica más al este en la floristería.|Imagen=Baya}}
+{{TP/Objeto|Baya Perasi|Puede ser la baya diaria entregada por la chica más al este en la floristería.|Imagen=Baya}}
+{{TP/Objeto|Baya Zanama|Puede ser la baya diaria entregada por la chica más al este en la floristería.|Imagen=Baya}}
+{{TP/Objeto|Baya Aranja|Puede ser la baya diaria entregada por la chica más al este en la floristería.|Imagen=Baya}}
+{{TP/Objeto|Baya Caquic|Puede ser la baya diaria entregada por la chica más al este en la floristería.|Imagen=Baya|Último = Sí}}
+{{TP/Fin}}
+
+=== Sexta generación ===
+'''Sección sur'''
+{{TP/Encabezado/Objeto}}
+{{TP/Objeto|Baya Aranja|Cerca de la entrada al Bosque Petalia.|x2|Imagen = Baya}}
+{{TP/Objeto|Baya Meloc|Cerca de la entrada al Bosque Petalia.|x2|Imagen = Baya}}
+{{TP/Objeto|Poké Ball|Saliendo por la salida del sureste del Bosque Petalia|Imagen = Sí}}
+{{TP/Objeto|Poción|Al noroeste de los pescadores, a un lado de las escaleras (Objeto oculto).|Imagen = Sí}}
+{{TP/Objeto|Escama corazón|Al suroeste debajo de los pescadores (Objeto oculto).|Imagen = Sí}}
+{{TP/Objeto|Antídoto|Al lado del chico pisando la arena (Objeto oculto).|Imagen = Sí|Último = Sí}}
+{{TP/Fin}}
+
+'''Sección norte'''
+{{TP/Encabezado/Objeto}}
+{{TP/Objeto|MT49|La entrega un chico a la salida norte del bosque.|[[eco voz]]|MT = normal}}
+{{TP/Objeto|Baya Aranja|Debajo de la floristería.|x2|Imagen = Baya}}
+{{TP/Objeto|Baya Zreza|Debajo de la floristería.|x2|Imagen = Baya}}
+{{TP/Objeto|Baya Meloc|Debajo de la floristería.|x3|Imagen = Baya}}
+{{TP/Objeto|Poké Ball|Al norte de la Floristería Pitiminí (objeto oculto).|Imagen = Sí}}
+{{TP/Objeto|Ataque X|Al norte de la Floristería Pitiminí.|Imagen = Sí}}
+{{TP/Objeto|Superpoción|Al norte de la Floristería Pitiminí (objeto oculto).|Imagen = Sí}}
+{{TP/Objeto|Revivir|Después de Chica Herminia. Se necesita [[corte]].|Imagen = Sí}}
+{{TP/Objeto|Más PP|Al este del lago, se necesita [[surf]].|Imagen = Sí}}
+{{TP/Objeto|Baya Atania|La regala una anciana al noreste del lago.|Imagen = Baya}}
+{{TP/Objeto|Baya Zreza|En el noreste, al lado de la anciana.|x4|Imagen = Baya}}
+{{TP/Objeto|Baya Aranja|En el noreste, al lado de la anciana.|x8|Imagen = Baya}}
+{{TP/Objeto|Hierba blanca|La enterga una chica junto a los árboles a la derecha de la floristería, tras obtener la [[medalla Equilibrio]].|Imagen = Sí}}
+{{TP/Objeto|Baya Zreza|Puede ser la baya diaria entregada por la chica más al este en la floristería.|Imagen=Baya}}
+{{TP/Objeto|Baya Atania|Puede ser la baya diaria entregada por la chica más al este en la floristería.|Imagen=Baya}}
+{{TP/Objeto|Baya Meloc|Puede ser la baya diaria entregada por la chica más al este en la floristería.|Imagen=Baya}}
+{{TP/Objeto|Baya Safre|Puede ser la baya diaria entregada por la chica más al este en la floristería.|Imagen=Baya}}
+{{TP/Objeto|Baya Perasi|Puede ser la baya diaria entregada por la chica más al este en la floristería.|Imagen=Baya}}
+{{TP/Objeto|Baya Zanama|Puede ser la baya diaria entregada por la chica más al este en la floristería.|Imagen=Baya}}
+{{TP/Objeto|Wailmegadera|La entrega una chica en la floristería.|Imagen=Sí}}
+{{TP/Objeto|Baya Aranja|Puede ser la baya diaria entregada por la chica más al este en la floristería.|Imagen=Baya}}
+{{TP/Objeto|Baya Caquic|Puede ser la baya diaria entregada por la chica más al este en la floristería.|Imagen=Baya|Último = Sí}}
+{{TP/Fin}}
+
+== Entrenadores ==
+=== Pokémon Rubí y Zafiro === 
+Los [[Entrenador Pokémon|entrenadores]] con los que se puede combatir en esta ruta son:
+{{TE/Encabezado}}
+{{TE/Entrenador
+| Entrenador = Joven
+| GenEntr = RZE
+| EdPok = RZ
+| Nombre = Berto
+| Desafío = {{Cita 2|¡Dejar huellas en la arena es tan divertido!}}
+| Perder = {{Cita 2|¡Aaaaah! ¡Tengo arena en los zapatos! ¡Es la mar de desagradable!}}
+| Después = {{Cita 2|Estoy dejando muchas huellas en la arena, pero enseguida desaparecen...}}
+| Ganancias = 128
+|-
+| P1 = Seedot
+| GP1 = ♂
+| NvP1 = 6
+| T1P1 = Planta
+| ObjP1 = 
+| HabP1 = Clorofila
+| M1P1 = Venganza
+| M2P1 = Fortaleza
+| M3P1 = 
+| M4P1 = 
+| EP1 = 94
+|-
+| P2 = Taillow
+| GP2 = ♂
+| NvP2 = 8
+| T1P2 = Normal
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = Agallas
+| M1P2 = Picotazo
+| M2P2 = Gruñido
+| M3P2 = Foco energía
+| M4P2 = Ataque rápido
+| EP2 = 100
+}}
+{{TE/Entrenador
+| Entrenador = Niño bien
+| Nombre = Gustavo
+| GenEntr = RZE
+| EdPok = RZ
+| Desafío = {{Cita 2|Por supuesto que acepto tu reto. ¡Me sobra el dinero!}}
+| Perder = {{Cita 2|¿Por qué no he ganado?}}
+| Después = {{Cita 2|Hay cosas que el dinero no puede comprar. Por ejemplo, los Pokémon.}}
+| Ganancias = 1400
+|-
+| P1 = Zigzagoon
+| GP1 = ♂
+| NvP1 = 7
+| T1P1 = Normal
+| ObjP1 = Pepita 
+| HabP1 = Recogida
+| M1P1 = Placaje
+| M2P1 = Gruñido
+| M3P1 = Látigo
+| M4P1 = 
+| EP1 = 90
+}}
+{{TE/Entrenador
+| Entrenador = Damisela
+| Nombre = Cintia
+| GenEntr = RZE
+| EdPok = RZ
+| Desafío = {{Cita 2|El destino ha hecho que nos cruzáramos. ¿Quieres luchar contra mí?}}
+| Perder = {{Cita 2|Ooooh...}}
+| Después = {{Cita 2|"Hola" siempre precede a "adiós". Espero volver a vernos.}}
+| Ganancias = 1400
+|-
+| P1 = Zigzagoon
+| GP1 = ♀
+| NvP1 = 7
+| T1P1 = Normal
+| ObjP1 = Pepita 
+| HabP1 = Recogida
+| M1P1 = Placaje
+| M2P1 = Gruñido
+| M3P1 = Látigo
+| M4P1 = 
+| EP1 = 90
+}}
+{{TE/Entrenador
+| Entrenador = Chica
+| Nombre = Herminia
+| GenEntr = RZE
+| EdPok = RZ
+| Desafío = {{Cita 2|¿Debería...? ¿O no debería...? ¡Venga, sí, vamos a luchar!}}
+| Perder = {{Cita 2|No hubiera debido...}}
+| Después = {{Cita 2|Si te enfrentas a una decisión y dejas que alguien la tome por ti, siempre te arrepentirás del resultado...}}
+| Ganancias = 112
+|-
+| P1 = Lotad
+| GP1 = ♀
+| NvP1 = 7
+| T1P1 = Agua
+| T2P1 = Planta
+| ObjP1 = 
+| HabP1 = Nado rápido
+| M1P1 = Impresionar
+| M2P1 = Gruñido
+| M3P1 = Absorber
+| M4P1 = 
+| EP1 = 111
+|-
+| P2 = Shroomish
+| GP2 = ♀
+| NvP2 = 7
+| T1P2 = Planta
+| ObjP2 = 
+| HabP2 = Efec. espora
+| M1P2 = Absorber
+| M2P2 = Placaje
+| M3P2 = Paralizador
+| M4P2 = 
+| EP2 = 97
+}}
+{{TE/Entrenador
+| Entrenador = Gemelas
+| Nombre = Gina-Mía
+| GenEntr = RZE
+| EdPok = RZ
+| Desafío = '''Mía:''' {{Cita 2|Somos gemelas, así que entablamos combates Pokémon juntas.}} '''Gina:''' {{Cita 2|Vale, ¡luchemos con nuestros Pokémon !}}
+| Perder = '''Mía:''' {{Cita 2|Luchamos juntas, pero eso no nos ha hecho ganar esta vez...}} '''Gina:''' {{Cita 2|¡No me gusta perder!}}
+| Después = '''Mía:''' {{Cita 2|Entrenaremos más a nuestros Pokémon para ser tan fuertes como tú.}} '''Gina:''' {{Cita 2|¡Está claro que eres fuerte! ¡Tendremos que entrenar mucho más!}}
+| Ganancias = 192
+|-
+| P1 = Lotad
+| GP1 = ♂
+| NvP1 = 8
+| T1P1 = Agua
+| T2P1 = Planta
+| ObjP1 = 
+| HabP1 = Nado rápido
+| M1P1 = Impresionar
+| M2P1 = Gruñido
+| M3P1 = Absorber
+| M4P1 = 
+| EP1 = 126
+|-
+| P2 = Seedot
+| GP2 = ♂
+| NvP2 = 8
+| T1P2 = Planta
+| ObjP2 = 
+| HabP2 = Clorofila
+| M1P2 = Venganza
+| M2P2 = Fortaleza
+| M3P2 = Desarrollo
+| M4P2 = 
+| EP2 = 126
+}}
+{{TE/Entrenador
+| Entrenador = Pescador
+| Nombre = Iván
+| GenEntr = RZE
+| EdPok = RZ
+| Desafío = {{Cita 2|¿Por qué negarlo? ¡Soy un experto en Pokémon de tipo agua! ¿Eh? ¿Que no sabes quién soy?}}
+| Perder = {{Cita 2|Pensaba que no era muy malo, pero me temo que debo mejorar...}}
+| Después = {{Cita 2|He estado pescando demasiado. Debería haber entrenado a mis Pokémon.}}
+| Ganancias = 240
+|-
+| P1 = Magikarp
+| GP1 = ♂
+| NvP1 = 6
+| T1P1 = Agua
+| ObjP1 = 
+| HabP1 = Nado rápido
+| M1P1 = Salpicadura
+| M2P1 = 
+| M3P1 = 
+| M4P1 = 
+| EP1 = 25
+|-
+| P2 = Magikarp
+| GP2 = ♂
+| NvP2 = 6
+| T1P2 = Agua
+| ObjP2 = 
+| HabP2 = Nado rápido
+| M1P2 = Salpicadura
+| M2P2 = 
+| M3P2 = 
+| M4P2 = 
+| EP2 = 25
+|-
+| P3 = Magikarp
+| GP3 = ♂
+| NvP3 = 6
+| T1P3 = Agua
+| ObjP3 = 
+| HabP3 = Nado rápido
+| M1P3 = Salpicadura
+| M2P3 = 
+| M3P3 = 
+| M4P3 =
+| EP3 = 25 
+}}
+{{TE/Fin}}
+
+==== Revanchas ====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| Entrenador = Chica
+| GenEntr = RZE
+| Nombre = Herminia
+| Desafío = {{Cita 2|Vamos, ¡enfréntate a mí!}}
+| Perder = {{Cita 2|Ooooh... Pensé que podía ganar...}}
+| Después = {{Cita 2|Decidí luchar, así que debo aceptar la derrota con espíritu deportivo. Aun así hubiera preferido ganar...}}
+| Ganancias = 416
+|-
+| P1 = Lombre
+| GP1 = ♀
+| NvP1 = 26
+| HabP1 = Nado rápido
+| T1P1 = Agua
+| T2P1 = Planta
+| M1P1 = Absorber
+| M2P1 = Adaptación
+| M3P1 = Sorpresa
+| M4P1 = Golpes furia
+| EP1 = 784
+|-
+| P2 = Shroomish
+| GP2 = ♀
+| NvP2 = 26
+| T1P2 = Planta
+| HabP2= Efecto espora
+| M1P2 = Paralizador
+| M2P2 = Drenadoras
+| M3P2 = Megaagotar
+| M4P2 = Golpe cabeza
+| EP2 = 361
+}}
+{{TE/Entrenador
+| EdPok = RZ
+| Entrenador = Damisela
+| GenEntr = RZE
+| Nombre = Cintia
+| Desafío = {{Cita 2|Hola, volvemos a encontrarnos. ¿Quieres luchar contra mí?}}
+| Perder = {{Cita 2|Ooooh... Lo hice lo mejor que pude...}}
+| Después = {{Cita 2|"Hola" siempre precede a "adiós". Espero que volvamos a vernos.}}
+| Ganancias = 5400
+|-
+| P1 = Linoone
+| GP1 = ♀
+| NvP1 = 27
+| T1P1 = Normal
+| ObjP1 = Pepita
+| HabP1 = Recogida
+| M1P1 = Golpe cabeza
+| M2P1 = Ataque arena
+| M3P1 = Rastreo
+| M4P1 = Chapoteolodo
+| EP1 = 739
+}}
+{{TE/Entrenador
+| Entrenador = Niño bien
+| GenEntr = RZE
+| Nombre = Gustavo
+| Desafío = {{Cita 2|Tras perder contigo, me puse a estudiar de todo sobre los Pokémon.}}
+| Perder = {{Cita 2|¡¿He perdido otra vez?! ¿Por qué no he ganado?}}
+| Después = {{Cita 2|Soy rico a rabiar, pero no se me dan bien los Pokémon... Es un mundo tan complejo...}}
+| Ganancias = 5400
+|-
+| P1 = Linoone
+| GP1 = ♂
+| NvP1 = 27
+| T1P1 = Normal
+| ObjP1 = Pepita
+| HabP1 = Recogida
+| M1P1 = Golpe cabeza
+| M2P1 = Ataque arena
+| M3P1 = Rastreo
+| M4P1 = Chapoteolodo
+| EP1 = 739
+}}
+{{TE/Entrenador
+| Entrenador = Chica
+| GenEntr = RZE
+| Nombre = Herminia
+| Desafío = {{Cita 2|Vamos, ¡enfréntate a mí!}}
+| Perder = {{Cita 2|Ooooh... Pensé que podía ganar...}}
+| Después = {{Cita 2|Decidí luchar, así que debo aceptar la derrota con espíritu deportivo. Aun así hubiera preferido ganar...}}
+| Ganancias = 464
+|-
+| P1 = Lombre
+| GP1 = ♀
+| NvP1 = 29
+| T1P1 = Agua
+| T2P1 = Planta
+| HabP1= Nado rápido
+| M1P1 = Absorber
+| M2P1 = Adaptación
+| M3P1 = Sorpresa
+| M4P1 = Golpes furia
+| EP1 =876
+|-
+| P2 = Breloom
+| GP2 = ♀
+| NvP2 = 29
+| T1P2 = Planta
+| T2P2= Lucha
+| HabP2= Efecto espora
+| M1P2 = Megaagotar
+| M2P2 = Golpe cabeza
+| M3P2 = Ultrapuño
+| M4P2 = Contador
+| EP2 =1024
+}}
+{{TE/Entrenador
+| EdPok = RZ
+| Entrenador = Damisela
+| GenEntr = RZE
+| Nombre = Cintia
+| Desafío = {{Cita 2|Hola, volvemos a encontrarnos. ¿Quieres luchar contra mí?}}
+| Perder = {{Cita 2|Ooooh... Lo hice lo mejor que pude...}}
+| Después = {{Cita 2|"Hola" siempre precede a "adiós". Espero que volvamos a vernos.}}
+| Ganancias = 6000
+|-
+| P1 = Linoone
+| GP1 = ♀
+| NvP1 = 30
+| T1P1 = Normal
+| ObjP1 = Pepita
+| HabP1 = Recogida
+| M1P1 = Ataque arena
+| M2P1 = Chapoteolodo
+| M3P1 = Rastreo
+| M4P1 = Golpes furia
+| EP1 =822
+}}
+{{TE/Entrenador
+| Entrenador = Niño bien
+| GenEntr = RZE
+| Nombre = Gustavo
+| Desafío = {{Cita 2|Tras perder contigo, me puse a estudiar de todo sobre los Pokémon.}}
+| Perder = {{Cita 2|¡¿He perdido otra vez?! ¿Por qué no he ganado?}}
+| Después = {{Cita 2|Soy rico a rabiar, pero no se me dan bien los Pokémon... Es un mundo tan complejo...}}
+| Ganancias = 6000
+|-
+| P1 = Linoone
+| GP1 = ♂
+| NvP1 = 30
+| T1P1 = Normal
+| ObjP1 = Pepita
+| HabP1 = Recogida
+| M1P1 = Ataque arena
+| M2P1 = Rastreo
+| M3P1 = Chapoteolodo
+| M4P1 = Golpes furia
+| EP1 =822
+}}
+{{TE/Entrenador
+| Entrenador = Chica
+| GenEntr = RZE
+| Nombre = Herminia
+| Desafío = {{Cita 2|Vamos, ¡enfréntate a mí!}}
+| Perder = {{Cita 2|Ooooh... Pensé que podía ganar...}}
+| Después = {{Cita 2|Decidí luchar, así que debo aceptar la derrota con espíritu deportivo. Aun así hubiera preferido ganar...}}
+| Ganancias = 512
+|-
+| P1 = Lombre
+| GP1 = ♀
+| NvP1 = 32
+| T1P1 = Agua
+| T2P1 = Planta
+| HabP1 = Nado rápido
+| M1P1 = Adaptación
+| M2P1 = Sorpresa
+| M3P1 = Golpes furia
+| M4P1 = Hidrochorro
+| EP1 =966
+|-
+| P2 = Breloom
+| GP2 = ♀
+| NvP2 = 32
+| T1P2 = Planta
+| T2P2= Lucha
+| HabP2= Efecto espora
+| M1P2 = Megaagotar
+| M2P2 = Golpe cabeza
+| M3P2 = Ultrapuño
+| M4P2 = Contador
+| EP2 =1131
+}}
+{{TE/Entrenador
+| EdPok = RZ
+| Entrenador = Damisela
+| GenEntr = RZE
+| Nombre = Cintia
+| Desafío = {{Cita 2|Hola, volvemos a encontrarnos. ¿Quieres luchar contra mí?}}
+| Perder = {{Cita 2|Ooooh... Lo hice lo mejor que pude...}}
+| Después = {{Cita 2|"Hola" siempre precede a "adiós". Espero que volvamos a vernos.}}
+| Ganancias = 6600
+|-
+| P1 = Linoone
+| GP1 = ♀
+| NvP1 = 33
+| T1P1 = Normal
+| ObjP1 = Pepita
+| HabP1 = Recogida
+| M1P1 = Ataque arena
+| M2P1 = Chapoteolodo
+| M3P1 = Rastreo
+| M4P1 = Golpes furia
+| EP1 =904
+}}
+{{TE/Entrenador
+| Entrenador = Niño bien
+| GenEntr = RZE
+| Nombre = Gustavo
+| Desafío = {{Cita 2|Tras perder contigo, me puse a estudiar de todo sobre los Pokémon.}}
+| Perder = {{Cita 2|¡¿He perdido otra vez?! ¿Por qué no he ganado?}}
+| Después = {{Cita 2|Soy rico a rabiar, pero no se me dan bien los Pokémon... Es un mundo tan complejo...}}
+| Ganancias = 6600
+|-
+| P1 = Linoone
+| GP1 = ♂
+| NvP1 = 33
+| T1P1 = Normal
+| ObjP1 = Pepita
+| HabP1 = Recogida
+| M1P1 = Ataque arena
+| M2P1 = Rastreo
+| M3P1 = Chapoteolodo
+| M4P1 = Golpes furia
+| EP1 =904
+}}
+{{TE/Entrenador
+| Entrenador = Chica
+| Nombre = Herminia
+| GenEntr = RZE
+| Desafío = {{Cita 2|Vamos, ¡enfréntate a mí!}}
+| Perder = {{Cita 2|Ooooh... Pensé que podía ganar...}}
+| Después = {{Cita 2|Decidí luchar, así que debo aceptar la derrota con espíritu deportivo. Aun así hubiera preferido ganar...}}
+| Ganancias = 544
+|-
+| P1 = Swellow
+| GP1 = ♀
+| NvP1 = 34
+| T1P1 = Normal
+| T2P1 = Volador
+| HabP1 =Agallas
+| M1P1 = Ataque rápido
+| M2P1 = Ataque ala
+| M3P1 = Doble equipo
+| M4P1 = Esfuerzo
+| EP1 =1179
+|-
+| P2 = Lombre
+| GP2 = ♀
+| NvP2 = 34
+| T1P2 = Agua
+| T2P2 = Planta
+| HabP2 = Nado rápido
+| M1P2 = Adaptación
+| M2P2 = Sorpresa
+| M3P2 = Golpes furia
+| M4P2 = Hidrochorro
+| EP2 =1026
+|-
+| P3 = Breloom
+| GP3 = ♀
+| NvP3 = 34
+| T1P3 = Planta
+| T2P3= Lucha
+| HabP3= Efecto espora
+| M1P3 = Megaagotar
+| M2P3 = Golpe cabeza
+| M3P3 = Ultrapuño
+| M4P3 = Contador
+| EP3 =1201
+}}
+{{TE/Entrenador
+| EdPok = RZ
+| Entrenador = Damisela
+| GenEntr = RZE
+| Nombre = Cintia
+| Desafío = {{Cita 2|Hola, volvemos a encontrarnos. ¿Quieres luchar contra mí?}}
+| Perder = {{Cita 2|Ooooh... Lo hice lo mejor que pude...}}
+| Después = {{Cita 2|"Hola" siempre precede a "adiós". Espero que volvamos a vernos.}}
+| Ganancias =7200
+|-
+| P1 = Linoone
+| GP1 = ♀
+| NvP1 = 36
+| T1P1 = Normal
+| ObjP1 = Pepita
+| HabP1 = Recogida
+| M1P1 = Ataque arena
+| M2P1 = Rastreo
+| M3P1 = Chapoteolodo
+| M4P1 = Golpes furia
+| EP1 =987
+}}
+{{TE/Entrenador
+| Entrenador = Niño bien
+| GenEntr = RZE
+| Nombre = Gustavo
+| Desafío = {{Cita 2|Tras perder contigo, me puse a estudiar de todo sobre los Pokémon.}}
+| Perder = {{Cita 2|¡¿He perdido otra vez?! ¿Por qué no he ganado?}}
+| Después = {{Cita 2|Soy rico a rabiar, pero no se me dan bien los Pokémon... Es un mundo tan complejo...}}
+| Ganancias =7200
+|-
+| P1 = Linoone
+| GP1 = ♂
+| NvP1 = 36
+| T1P1 = Normal
+| ObjP1 = Pepita
+| HabP1 = Recogida
+| M1P1 = Ataque arena
+| M2P1 = Rastreo
+| M3P1 = Chapoteolodo
+| M4P1 = Golpes furia
+| EP1 =987
+}}
+{{TE/Fin}}
+
+=== Pokémon Esmeralda === 
+Los [[Entrenador Pokémon|entrenadores]] con los que se puede combatir en esta ruta son:
+{{TE/Encabezado}}
+{{TE/Entrenador
+| EdPok = E
+| Entrenador = Joven
+| GenEntr = RZE
+| Nombre = Berto
+| Desafío = {{Cita 2|¡Dejar huellas en la arena es tan divertido!}}
+| Perder = {{Cita 2|¡Aaaaah! ¡Tengo arena en los zapatos! ¡Es la mar de desagradable!}}
+| Después = {{Cita 2|Estoy dejando muchas huellas en la arena, pero enseguida desaparecen...}}
+| Ganancias = 112
+|-
+| P1 = Zigzagoon
+| GP1 = ♂
+| NvP1 = 5
+| T1P1 = Normal
+| T2P1 = 
+| ObjP1 = 
+| HabP1 = Recogida
+| M1P1 = Placaje
+| M2P1 = Gruñido
+| M3P1 = Látigo
+| M4P1 = 
+|-
+| P2 = Seedot
+| GP2 = ♂
+| NvP2 = 7
+| T1P2 = Planta
+| T2P2 = 
+| ObjP2 = 
+| HabP2 = Clorofila
+| M1P2 = Venganza
+| M2P2 = Fortaleza
+| M3P2 = Desarrollo
+| M4P2 = 
+}}
+{{TE/Entrenador
+| EdPok = E
+| Entrenador = Damisela
+| GenEntr = RZE
+| Nombre = Cintia
+| Desafío = {{Cita 2|El destino ha hecho que nos cruzáramos. ¿Quieres luchar contra mí? }}
+| Perder = {{Cita 2|Ooooh...}}
+| Después = {{Cita 2|“Hola” siempre precede a “adiós”. Espero que volvamos a vernos.}}
+| Ganancias = 1.400
+|-
+| P1 = Zigzagoon
+| GP1 = ♂
+| NvP1 = 7
+| T1P1 = normal
+| T2P1 = 
+| ObjP1 = Pepita
+| HabP1 = Recogida
+| M1P1 = Placaje
+| M2P1 = Látigo
+| M3P1 = Gruñido
+| M4P1 = 
+}}
+{{TE/Entrenador
+| EdPok = E
+| Entrenador = Pescador
+| GenEntr = RZE
+| Nombre = Darian
+| Desafío = {{Cita 2|¡He pescado un Pokémon con pinta de fiero! ¡Se ve a leguas que es especial! ¡Da miedo!}}
+| Perder = {{Cita 2|Pero...}}
+| Después = {{Cita 2|Vaya, Magikarp, lo tuyo es mucho ruido y pocas nueces, ¿eh?}}
+| Ganancias = 360
+|-
+| P1 = Magikarp
+| GP1 = ♂
+| NvP1 = 9
+| T1P1 = Agua
+| T2P1 = 
+| ObjP1 = 
+| HabP1 = Nado rápido
+| M1P1 = Salpicadura
+| M2P1 = 
+| M3P1 = 
+| M4P1 = 
+}}
+{{TE/Entrenador
+| Entrenador = Niño bien
+| Nombre = Dani
+| GenEntr = RZE
+| EdPok = E
+| Desafío = {{Cita 2|Por supuesto que acepto tu reto. ¡Me sobra el dinero!}}
+| Perder = {{Cita 2|¿Por qué no he ganado?}}
+| Después = {{Cita 2|Hay cosas que el dinero no puede comprar. Por ejemplo, los Pokémon.}}
+| Ganancias = 1400
+|-
+| P1 = Zigzagoon
+| GP1 = ♂
+| NvP1 = 7
+| T1P1 = Normal
+| ObjP1 = Pepita
+| HabP1 = Recogida
+| M1P1 = Placaje
+| M2P1 = Gruñido
+| M3P1 = Látigo
+| M4P1 =
+}}
+{{TE/Entrenador
+| Entrenador = Chica
+| Nombre = Herminia
+| GenEntr = RZE
+| EdPok = E
+| Desafío = {{Cita 2|¿Debería...? ¿O no debería...? ¡Venga, sí, vamos a luchar!}}
+| Perder = {{Cita 2|No hubiera debido...}}
+| Después = {{Cita 2|Si te enfrentas a una decisión y dejas que alguien la tome por ti, siempre te arrepentirás del resultado...}}
+| Ganancias = 96
+|-
+| P1 = Lotad
+| GP1 = ♀
+| NvP1 = 6
+| T1P1 = agua
+| T2P1 = Planta
+| ObjP1 = 
+| HabP1 = Nado rápido
+| M1P1 = Impresionar
+| M2P1 = Gruñido
+| M3P1 = 
+| M4P1 = 
+|-
+| P2 = Shroomish
+| GP2 = ♀
+| NvP2 = 6
+| T1P2 = Planta
+| ObjP2 = 
+| HabP2 = Efec. espora
+| M1P2 = Absorber
+| M2P2 = Placaje
+| M3P2 = 
+| M4P2 = 
+}}
+{{TE/Entrenador
+| Entrenador = Gemelas
+| Nombre = Gina-Mini
+| GenEntr = RZE
+| EdPok = E
+| Desafío = ''Gina:'' {{Cita 2|Vale, ¡luchemos con nuestros Pokémon!}} ''Mini:'' {{Cita 2|Somos gemelas, así que entablamos combates Pokémon juntas.}}
+| Perder = ''Gina:'' {{Cita 2|¡No me gusta perder!}} ''Mini:'' {{Cita 2|Luchamos juntas, pero eso no nos ha hecho ganar esta vez...}}
+| Después = ''Gina:'' {{Cita 2|¡Está claro que eres fuerte! ¡Tenemos que entrenar mucho más!}} ''Mini:'' {{Cita 2|Entrenaremos más a nuestros Pokémon para ser tan fuertes como tú.}}
+| Ganancias = 144
+|-
+| P1 = Lotad
+| GP1 = ♂
+| NvP1 = 6
+| T1P1 = Agua
+| T2P1 = Planta
+| ObjP1 = 
+| HabP1 = Nado rápido
+| M1P1 = Impresionar
+| M2P1 = Gruñido
+| M3P1 = 
+| M4P1 = 
+|-
+| P2 = Seedot
+| GP2 = ♂
+| NvP2 = 6
+| T1P2 = Planta
+| ObjP2 = 
+| HabP2 = Clorofila
+| M1P2 = Venganza
+| M2P2 = Fortaleza
+| M3P2 = Desarrollo
+| M4P2 = 
+}}
+{{TE/Entrenador
+| Entrenador = Pescador
+| Nombre = Ivano
+| GenEntr = RZE
+| EdPok = E
+| Desafío = {{Cita 2|¿Por qué negarlo? ¡Soy un experto en Pokémon de tipo agua! ¿Eh? ¿Que no sabes quién soy?}}
+| Perder = {{Cita 2|Pensaba que no era muy malo, pero me temo que debo mejorar...}}
+| Después = {{Cita 2|He estado pescando demasiado. Debería haber entrenado a mis Pokémon.}}
+| Ganancias = 280
+|-
+| P1 = Magikarp
+| GP1 = ♂
+| NvP1 = 5
+| T1P1 = Agua
+| ObjP1 = 
+| HabP1 = Nado rápido
+| M1P1 = Salpicadura
+| M2P1 = 
+| M3P1 = 
+| M4P1 = 
+|-
+| P2 = Magikarp
+| GP2 = ♂
+| NvP2 = 6
+| T1P2 = Agua
+| ObjP2 = 
+| HabP2 = Nado rápido
+| M1P2 = Salpicadura
+| M2P2 = 
+| M3P2 = 
+| M4P2 = 
+|-
+| P3 = Magikarp
+| GP3 = ♂
+| NvP3 = 7
+| T1P3 = Agua
+| ObjP3 = 
+| HabP3 = Nado rápido
+| M1P3 = Salpicadura
+| M2P3 = 
+| M3P3 = 
+| M4P3 = 
+}}
+{{TE/Fin}}
+
+=== Pokémon Rubí Omega y Zafiro Alfa === 
+Los [[Entrenador Pokémon|entrenadores]] con los que se puede combatir en esta ruta son:
+
+===== Lado sur =====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| Entrenador = Joven
+| GenEntr = ROZA
+| Nombre = Berto
+| Desafío = ¡Dejar huellas en la arena es tan divertido!
+| Perder = ¡Aaah! ¡Tengo arena en los zapatos! ¡Es la mar de desagradable!
+| Después = Estoy dejando muchas huellas en la arena, pero enseguida desaparecen...
+| Ganancias = 96
+|-
+| P1 = Seedot
+| GP1 = ♂
+| NvP1 = 4
+| T1P1 = Planta
+| ObjP1 = 
+| HabP1 = Clorofila
+| M1P1 = Venganza
+| M2P1 = Fortaleza
+| M3P1 = 
+| M4P1 = 
+| EP1 = 37
+|-
+| P2 = Taillow
+| GP2 = ♂
+| NvP2 = 6
+| T1P2 = Normal
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = Agallas
+| M1P2 = Picotazo
+| M2P2 = Gruñido
+| M3P2 = Foco energía
+| M4P2 = 
+| EP2 = 69
+}}
+{{TE/Entrenador
+| Entrenador = Niño bien
+| GenEntr = ROZA
+| Nombre = Gustavo
+| Desafío = Por supuesto que acepto tu reto. ¡Me sobra el dinero!
+| Perder = ¿Por qué no he ganado?
+| Después = Hay cosas que el dinero no puede comprar. Por ejemplo, los Pokémon.
+| Ganancias = 960
+|-
+| P1 = Zigzagoon
+| GP1 = ♂
+| NvP1 = 8
+| T1P1 = Normal
+| ObjP1 = 
+| HabP1 = Recogida
+| M1P1 = Placaje
+| M2P1 = Gruñido
+| M3P1 = Látigo
+| M4P1 = 
+| EP1 = 96
+}}
+
+===== Lado norte =====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| Entrenador = Damisela
+| GenEntr = ROZA
+| Nombre = Verónica
+| Desafío = El destino ha hecho que nos cruzáramos. ¿Quieres luchar contra mí?
+| Perder = Oooh...
+| Después = “Hola” siempre precede a “adiós”. Espero que volvamos a vernos.
+| Ganancias = 1200
+|-
+| P1 = Zigzagoon
+| GP1 = ♀
+| NvP1 = 10
+| T1P1 = Normal
+| ObjP1 = 
+| HabP1 = Recogida
+| M1P1 = Placaje
+| M2P1 = Gruñido
+| M3P1 = Látigo
+| M4P1 = 
+| EP1 = 120
+}}
+{{TE/Entrenador
+| Entrenador = Chica
+| GenEntr = ROZA
+| Nombre = Herminia
+| Desafío = ¿Debería...? ¿O no debería...? ¡Venga, sí, vamos a luchar!
+| Perder = No hubiera debido...
+| Después = Si te enfrentas a una decisión y dejas que alguien la tome por ti, siempre te arrepentirás del resultado...
+| Ganancias = 128
+|-
+| P1 = Lotad
+| GP1 = ♀
+| NvP1 = 6
+| T1P1 = Agua
+| T2P1 = Planta
+| ObjP1 = 
+| HabP1 = Nado rápido
+| M1P1 = Absorber
+| M2P1 = Impresionar
+| M3P1 = Gruñido
+| M4P1 = 
+| EP1 = 55
+|-
+| P2 = Shroomish
+| GP2 = ♀
+| NvP2 = 8
+| T1P2 = Planta
+| ObjP2 = 
+| HabP2 = Efecto espora
+| M1P2 = Absorber
+| M2P2 = Placaje
+| M3P2 = Paralizador
+| M4P2 = Drenadoras
+| EP2 = 100
+}}
+{{TE/Entrenador
+| Entrenador = Gemelas
+| GenEntr = ROZA
+| Nombre = Gina y Mía
+| Desafío = '''Gina:''' ¡Venga, combate contra nuestros Pokémon!<br>'''Mía:''' Como somos gemelas, lo hacemos todo juntas. ¡Y los combates Pokémon no van a ser una excepción!
+| Perder = '''Gina:''' Me da una rabia tremenda perder.<br>'''Mía:''' Hemos perdido a pesar de aunar fuerzas...
+| Después = '''Gina:''' Guau, ¡eres requete fuerte! Y nosotras estamos verdes todavía; tenemos que entrenar más.<br>'''Mía:''' Tenemos que entrenar aún más a nuestros Pokémon para llegar a tener una fuerza como la tuya.
+| Ganancias = 72
+|-
+| P1 = Lotad
+| GP1 = ♂
+| NvP1 = 9
+| T1P1 = Agua
+| T2P1 = Planta
+| ObjP1 = 
+| HabP1 = Nado rápido
+| M1P1 = Burbuja
+| M2P1 = Absorber
+| M3P1 = Impresionar
+| M4P1 = Gruñido
+| EP1 = 84
+|-
+| P2 = Seedot
+| GP2 = ♂
+| NvP2 = 9
+| T1P2 = Planta
+| ObjP2 = 
+| HabP2 = Clorofila
+| M1P2 = Venganza
+| M2P2 = Fortaleza
+| M3P2 = Desarrollo
+| M4P2 = 
+| EP2 = 84
+}}
+{{TE/Entrenador
+| Entrenador = Pescador
+| GenEntr = ROZA
+| Nombre = Iván
+| Desafío = ¿Por qué negarlo? ¡Soy un experto en Pokémon de tipo Agua! ¿Eh? ¿Que no sabes quién soy?
+| Perder = Pensaba que no era muy malo, pero me temo que debo mejorar...
+| Después = He estado pescando demasiado. Debería haber entrenado a mis Pokémon.
+| Ganancias = 224
+|-
+| P1 = Magikarp
+| GP1 = ♂
+| NvP1 = 7
+| T1P1 = Agua
+| ObjP1 = 
+| HabP1 = Nado rápido
+| M1P1 = Salpicadura
+| M2P1 = 
+| M3P1 = 
+| M4P1 = 
+| EP1 = 60
+|-
+| P2 = Magikarp
+| GP2 = ♂
+| NvP2 = 7
+| T1P2 = Agua
+| ObjP2 = 
+| HabP2 = Nado rápido
+| M1P2 = Salpicadura
+| M2P2 = 
+| M3P2 = 
+| M4P2 = 
+| EP2 = 60
+|-
+| P3 = Magikarp
+| GP3 = ♂
+| NvP3 = 7
+| T1P3 = Agua
+| ObjP3 = 
+| HabP3 = Nado rápido
+| M1P3 = Salpicadura
+| M2P3 = 
+| M3P3 = 
+| M4P3 = 
+| EP3 = 60
+}}
+{{TE/Fin}}
+
+==== Revanchas ====
+===== Lado sur =====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| Entrenador = Niño bien
+| GenEntr = ROZA
+| Nombre = Gustavo
+| Desafío = Tras perder contra ti, me puse a estudiarlo todo sobre los Pokémon.
+| Perder = ¡¿He perdido otra vez?! ¿Por qué no he ganado?
+| Después = Soy rico a rabiar, pero no se me dan bien los Pokémon... Es un mundo tan complejo...
+| Ganancias = 5880
+|-
+| P1 = Linoone
+| GP1 = ♂
+| NvP1 = 49
+| T1P1 = Normal
+| ObjP1 = 
+| HabP1 = Recogida
+| M1P1 = Doble filo
+| M2P1 = Lanzamiento
+| M3P1 = Tambor
+| M4P1 = Descanso
+| EP1 = 1543
+|-
+| P2 = Pyroar
+| GP2 = ♂
+| NvP2 = 49
+| T1P2 = Fuego
+| T2P2 = Normal
+| ObjP2 = 
+| HabP2 = Rivalidad
+| M1P2 = Lanzallamas
+| M2P2 = Triturar
+| M3P2 = Vozarrón
+| M4P2 = Eco voz
+| EP2 = 1858
+}}
+
+===== Lado norte =====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| Entrenador = Damisela
+| GenEntr = ROZA
+| Nombre = Verónica
+| Desafío = Hola, volvemos a encontrarnos. ¿Quieres luchar contra mí?
+| Perder = Ooh... Lo hice lo mejor que pude...
+| Después = “Hola” siempre precede a “adiós”. Espero que volvamos a vernos.
+| Ganancias = 5880
+|-
+| P1 = Linoone
+| GP1 = ♀
+| NvP1 = 49
+| T1P1 = Normal
+| ObjP1 =
+| HabP1 = Recogida
+| M1P1 = Doble filo
+| M2P1 = Lanzamiento
+| M3P1 = Tambor
+| M4P1 = Descanso
+| EP1 = 1543
+|-
+| P2 = Pyroar
+| GP2 = ♀
+| NvP2 = 49
+| T1P2 = Fuego
+| T2P2 = Normal
+| ObjP2 =
+| HabP2 = Rivalidad
+| M1P2 = Lanzallamas
+| M2P2 = Triturar
+| M3P2 = Vozarrón
+| M4P2 = Eco voz
+| EP2 = 1858
+}}
+{{TE/Entrenador
+| Entrenador = Chica
+| GenEntr = ROZA
+| Nombre = Herminia
+| Desafío = Vamos, ¡enfréntate a mí!
+| Perder = Oooh... Pensé que podía ganar...
+| Después = Decidí luchar, así que debo aceptar la derrota con espíritu deportivo. Aun así, hubiera preferido ganar...
+| Ganancias = 752
+|-
+| P1 = Whimsicott
+| GP1 = ♀
+| NvP1 = 47
+| T1P1 = Planta
+| T2P1 = Hada
+| ObjP1 =
+| HabP1 = Bromista
+| M1P1 = Vendaval
+| M2P1 = Tornado (tipo volador){{!}}{{NombreHaEs|Ráfaga de aire|Tornado}}
+| M3P1 = Esporagodón
+| M4P1 = Viento afín
+| EP1 = 1692
+|-
+| P2 = Breloom
+| GP2 = ♀
+| NvP2 = 47
+| T1P2 = Planta
+| T2P2 = Lucha
+| ObjP2 =
+| HabP2 = Efecto espora
+| M1P2 = Bomba germen
+| M2P2 = Gancho alto
+| M3P2 = Palmeo
+| M4P2 = Telépata
+| EP2 = 1621
+|-
+| P3 = Ludicolo
+| GP3 = ♀
+| NvP3 = 47
+| T1P3 = Agua
+| T2P3 = Planta
+| ObjP3 =
+| HabP3 = Nado rápido
+| M1P3 = Megaagotar
+| M2P3 = Adaptación
+| M3P3 = Impresionar
+| M4P3 = Gruñido
+| EP3 = 2175
+}}
+{{TE/Fin}}
+
+== Personas ==
+=== Tercera generación ===
+En la parte sur de la ruta hay 5 personas que no son entrenadores:
+*'''Niño''': Si vas a lanzar una Pokéball a un Pokémon salvaje, primero debilítalo. Es más fácil de atrapar cuando está envenenado, quemado o dormido. 
+*'''Niña''': No, yo no soy ninguna entrenadora. Pero es cierto, si dos entrenadores se miran a los ojos, deben combatir. Así que, si no quieres luchar, procura no desafiar a nadie con tu mirada.
+*'''Niño con sombrero''': El mar... ¿Qué habrá en el fondo del mar, matarile, rile, rile? 
+*'''Chica''': El SR. Arenque vive en esa casita al lado del mar. Solía ser un gran marinero que navegaba contra viento y marea.
+*'''Señorita''': Intentar atrapar el Pokémon de otro entrenador es igual que robar. Sólo se deben lanzar Pokéballs a los Pokémon salvajes, no lo olvides.
+
+En la parte norte de la ruta hay 5 personas que no son entrenadores:
+*'''Chico''': Me encanta llenarme la boca de semillas y luego escupirlas muy rápido. Te voy a dar esto para que lo intentes. Úsalo con un Pokémon para que aprenda a disparar semillas a toda velocidad. (...) ¡Un consejo! Una máquina técnica, o MT, sólo se puede usar una vez. Una vez utilizada, desaparece, así que piensa bien cómo lo empleas. 
+*'''Anciana''': Si ves bayas que crecen en un terreno fértil, cógelas. Pero asegúrate de plantar otra BAYA en ese lugar. Quien siembra, recoge. Mira, voy a compartir esto contigo. <''Después de obtener la Baya Atania''> Por tu forma de mirar, sé que tú entrenas Pokémon, ¿a que sí? Los entrenadores suelen dar bayas a sus Pokémon. Es asunto tuyo si quieres plantar bayas o simplemente usarlas.
+
+=== Sexta generación ===
+En la parte sur de la ruta hay 7 personas que no son entrenadores:
+*'''Chico''': Si vas a lanzar una Poké Ball a un Pokémon salvaje, primero déjalo con pocos PS. Además, te será más fácil atraparlo si está envenenado, quemado, dormido o bajo otros efectos.
+*'''Niña''': No, yo no soy ninguna Entrenadora. Pero es cierto, si dos Entrenadores se miran a los ojos, deben combatir. Así que, si no quieres luchar, procura no desafiar a nadie con la mirada.
+*'''Pescador''': El mar... ¿Qué habrá en el fondo del mar, matarile, rile, rile?
+*'''Chica''': El Sr. Arenque vive en esa casita. Era un gran lobo de mar que solía navegar contra viento y marea.
+*'''Niño''': Mi Pokémon está agotado... Debería haber traído una Poción... ''(Al darle una Poción)'' ¡¿Eh?! ¿Para mí? ¡Gra-gracias! ¡Muchísimas gracias, de verdad! ¡Gracias a ti, mi Pokémon está ahora como una rosa!
+*'''Chico''': Me he ido encontrando con varios ejemplares de Pokémon de la misma especie, y ¿sabes qué? ¡Me he dado cuenta de que ahora es mucho más fácil localizar Pokémon raros con el DexNav!
+*'''Damisela''': Intentar atrapar el Pokémon de otro Entrenador es igual que robar. Solo se deben lanzar Poké Balls a los Pokémon salvajes, no lo olvides.
+
+En la parte norte de la ruta hay 2 personas que no son entrenadores:
+*'''Joven''': ¡Eh, hola! ¡Me encanta gritar a pleno pulmón! ¡Sienta de maravilla! Te voy a dar esto para que lo pruebes. ¡Úsalo con un Pokémon para que aprenda a atacar a grito pelado! Y lo mejor es que, cuanto más lo uses, ¡más fuerte será! (...) ¡Un consejo! Una Máquina Técnica, o MT, se puede usar cuantas veces se quiera. ¡Así que no te cortes y experimenta sin reparos!
+*'''Anciana''': Si ves bayas que crecen en un terreno fértil, cógelas. Pero asegúrate de plantar otra baya en ese lugar. Quien siembra, recoge. Mira, voy a compartir esto contigo. <''Después de obtener la Baya Atania''> Por tu forma de mirar, sé que tú entrenas Pokémon, ¿a que sí? Los Entrenadores suelen dar bayas a sus Pokémon. Es asunto tuyo si quieres plantar bayas o simplemente usarlas.
+
+== Información del mapa ==
+La función mapa del [[PokéNav]] no ofrece [[Información del mapa|información]] sobre ninguna ruta.
+
+En Pokémon Rubí Omega y Pokémon Zafiro Alfa la función [[CartoNav]] dice: «''Sendero muy colorido rodeado de agua y vegetación que une los dos extremos del Bosque Petalia''»
+
+== Pistas entrenador ==
+Las [[pistas entrenador]] que hay en esta ruta son:
+
+«''En la región [[Hoenn]] hay dúos de [[Entrenador Pokémon|Entrenadores]] que te desafían a [[Combate Doble]] de Pokémon. En un [[Combate Doble]], el [[Entrenador Pokémon|Entrenador]] debe enviar a dos Pokémon: el que está a la izquierda de la lista y el que está arriba del todo. ¡Alinea bien tu [[Equipo Pokémon|equipo]].''»
+
+== En el anime ==
+La ruta parece en el episodio {{EP|283|Amigos de los árboles|El árbol de Treecko}} donde Ash se encuentra con un [[Sceptile de Ash|Treecko]], el que después sería su [[Grovyle]] y finalmente su [[Sceptile]] y en esta misma ruta lo atrapa.
+
+También apareció en {{EP|288|Lotad acuáticos|Los pequeños Lotad}} donde [[Brock (anime)|Brock]] obtiene un [[Ludicolo de Brock|Lotad]] que en episodios posteriores llegaría a ser un [[Lombre]] y finalmente un [[Ludicolo]].
+
+Reaparece de nuevo en {{EP|290|A la captura del Wurmple|Atrapen a Wurmple}} donde [[May/Aura (anime)]] captura una [[Beautifly de May/Aura|Wurmple]] que tiempo después evoluciona a [[Silcoon]] y a [[Beautifly]].
+
+== En el manga ==
+La '''Ruta 104''' aparece por primera vez en el capítulo {{CPMS|187|Contra Kecleon|VS Kecleon}} del manga [[Pocket Monsters Special]], siendo el lugar donde [[Ruby/Rubí]] ayuda a {{PMS|Blasco}} a capturar un Pokémon.
+
+{{Hoenn}}
+{{Perteneciente Proyecto Rutas}}
+
+[[de:Route 104 (Hoenn)]]
+[[en:Hoenn Route 104]]
+[[fr:Route 104]]
+[[it:Percorso 104 (Hoenn)]]
+[[ja:104ばんどうろ (ホウエン地方)]]
+[[zh:１０４号道路（丰缘）]]

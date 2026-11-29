@@ -1,0 +1,229 @@
+{{Ruta
+| nombre = Ruta 201
+| nombreinglés = Route 201
+| imagen Pt = Ruta 201.png
+| imagen DP = Ruta 201 DP.png
+| imagen DBPR= Ruta 201 DBPR.jpg
+| región = Sinnoh
+| lugares = [[Orilla Veraz]] (oeste)<br/>[[Pueblo Arena]] (este)<br/>[[Pueblo Hojaverde]] (sur)
+| clima = {{Clima despejado}}
+| tipo = {{Ruta terrestre|Sinnoh}}
+| mos = Ninguna
+| mapa = Ruta 201 mapa.gif
+| anterior = 134
+| siguiente = 202
+}}
+
+La '''Ruta 201''' ('''''Route 201''''' en inglés; '''{{ja|２０１番道路|201 Ban Dōro}}''' o '''{{ja|２０１ばんどうろ|201 Ban Dōro}} ''Ruta 201''''' en japonés) es una [[ruta terrestre]] que se encuentra en el suroeste de la región de [[Sinnoh]] y que conecta [[Pueblo Hojaverde]], la [[Orilla Veraz]] y [[Pueblo Arena]]. Es la primera ruta de la región de Sinnoh.
+
+== Descripción ==
+La Ruta 201 es una ruta horizontal y relativamente corta y sencilla de navegar por ella. Tiene dos zonas de hierba alta y varios desniveles sobre los que se puede saltar.
+
+En [[Pokémon Platino]] este es el lugar donde [[Israel]] y el jugador reciben su Pokémon inicial. Al intentar entrar imprudentemente en la hierba alta sin tener ningún Pokémon, ambos son detenidos por el [[profesor Serbal]] y su ayudante [[León]] o [[Maya (personaje)|Maya]]. Tras una breve charla el profesor decide confiar un Pokémon a cada uno.
+
+=== Información del mapa ===
+La [[información del mapa]] sobre esta ruta es:
+
+{{cita|Pequeño camino que atraviesa un bosque verde y exuberante. Los árboles le dan un olor muy característico.}}
+
+=== Pistas entrenador ===
+Las [[pistas entrenador]] que hay en esta ruta son:
+;Cuarta generación
+{{cita|¡No hay que ser tímido! Habla con todo el que te encuentres por el camino. La gente te dará información y consejos muy valiosos.}}
+
+;Octava generación
+{{cita|¡Deja a un lado la timidez! Habla con todo aquel que te encuentres por el camino. La gente te dará información y consejos muy valiosos.}}
+
+=== Mapas ===
+<gallery widths="300px">
+Archivo:Ruta 201 DP.png|Ruta 201 en {{DP}}
+Archivo:Ruta 201.png|Ruta 201 en {{Pt}}
+</gallery>
+
+== Pokémon ==
+Los [[Pokémon salvaje]]s de esta ruta son: 
+
+=== Cuarta generación ===
+{{TP/Encabezado}}
+{{TP/Encabezado/Regalados}}
+{{TP/Entrada DPPt|Turtwig|No|No|Sí|5|[[Pokémon inicial]]}}
+{{TP/Entrada DPPt|Chimchar|No|No|Sí|5|[[Pokémon inicial]]}}
+{{TP/Entrada DPPt|Piplup|No|No|Sí|5|[[Pokémon inicial]]|Último = Sí}}
+{{TP/Encabezado/En la hierba|Por la mañana}}
+{{TP/Entrada DPPt|Starly|Sí|Sí|Sí|2 - 3|50%}}
+{{TP/Entrada DPPt|Bidoof|Sí|Sí|No|2 - 3|50%}}
+{{TP/Entrada DPPt|Bidoof|No|No|Sí|2 - 4|40%}}
+{{TP/Entrada DPPt|Kricketot|No|No|Sí|3|10%|Último = Sí}}
+{{TP/Encabezado/En la hierba|Por el día}}
+{{TP/Entrada DPPt|Starly|Sí|Sí|Sí|2 - 3|50%}}
+{{TP/Entrada DPPt|Bidoof|Sí|Sí|Sí|2 - 3|50%|Último = Sí}}
+{{TP/Encabezado/En la hierba|Por la noche}}
+{{TP/Entrada DPPt|Starly|Sí|Sí|Sí|2 - 3|50%}}
+{{TP/Entrada DPPt|Bidoof|Sí|Sí|No|2 - 3|50%}}
+{{TP/Entrada DPPt|Bidoof|No|No|Sí|2 - 4|40%}}
+{{TP/Entrada DPPt|Kricketot|No|No|Sí|3|10%|Último = Sí}}
+{{TP/Encabezado/Pokéradar}}
+{{TP/Entrada DPPt|Nidoran♀|Sí|No|No|3|20%}}
+{{TP/Entrada DPPt|Nidoran♂|Sí|No|No|2|2%}}
+{{TP/Entrada DPPt|Nidoran♂|No|Sí|No|3|20%}}
+{{TP/Entrada DPPt|Nidoran♀|No|Sí|No|2|2%}}
+{{TP/Entrada DPPt|Nidoran♀|No|No|Sí|2 - 3|11%}}
+{{TP/Entrada DPPt|Nidoran♂|No|No|Sí|2 - 3|11%|Último = Sí}}
+{{TP/Encabezado/Manada}}
+{{TP/Entrada DPPt|Doduo|Sí|Sí|No|2|40%}}
+{{TP/Entrada DPPt|Doduo|No|No|Sí|2 - 3|40%|Último = Sí}}
+{{TP/Encabezado/Pokémon especiales}}
+{{TP/Entrada DPPt|Growlithe|Sí|Sí|Sí|2|8%|Insertado = Rojo Fuego|Último = Sí}}
+{{TP/Fin}}
+
+=== Octava generación ===
+{{TP/Encabezado|DBPR=Sí}}
+{{TP/Encabezado/En la hierba|Todo el día}}
+{{TP/Entrada DBPR|Starly|Sí|Sí|2 - 3|50%}}
+{{TP/Entrada DBPR|Bidoof|Sí|Sí|2 - 3|50%|Último = Sí}}
+{{TP/Encabezado/Pokéradar}}
+{{TP/Entrada DBPR|Nidoran♀|Sí|No|3|10%}}
+{{TP/Entrada DBPR|Nidoran♂|No|Sí|3|10%}}
+{{TP/Entrada DBPR|Nidoran♂|Sí|No|2|2%}}
+{{TP/Entrada DBPR|Nidoran♀|No|Sí|2|2%|Último = Sí}}
+{{TP/Encabezado/Manada}}
+{{TP/Entrada DBPR|Doduo|Sí|Sí|2|40%|Último = Sí}}
+{{TP/Fin}}
+
+== Objetos ==
+En esta ruta se pueden encontrar los siguientes [[objeto]]s:
+
+=== Cuarta generación ===
+{{TP/Encabezado/Objeto}}
+{{TP/Objeto|Poción|La entrega una señora que trabaja en la tienda Pokémon.|Imagen = Sí|Último = Sí}}
+{{TP/Fin}}
+
+=== Octava generación ===
+{{TP/Encabezado/Objeto}}
+{{TP/Objeto|Poción|Las entrega una señora que trabaja en la tienda Pokémon.|×10|Imagen = Sí|Último = Sí}}
+{{TP/Fin}}
+
+== Entrenadores ==
+=== Pokémon Diamante y Pokémon Perla ===
+En esta ruta no hay ningún entrenador.
+
+=== Pokémon Platino ===
+En esta ruta tiene lugar el enfrentamiento contra Israel, el rival, tras haber elegido al Pokémon inicial. Su Pokémon es el que tenga ventaja de tipo contra el elegido por el jugador.
+
+{{TE/Encabezado}}
+{{TE/Entrenador
+| NºP = 1
+| EdPok = Pt
+| Entrenador = Israel
+| GenEntr = DP
+| Nombre = <br/>(al elegir a Turtwig)
+| Desafío = Je, je, je. ¡<nombre del jugador>! Ahora ya tenemos Pokémon. Solo podemos hacer una cosa, lo sabes, ¿verdad? ¿Te apuntas? Siempre he querido decir esto... ¡Por fin ha llegado el momento! ¡Te reto a un combate, <nombre del jugador>!
+| Perder = ¡¿Qué dices?! ¡¿Que al final hemos perdido?!
+| Después = ¡Guau! Bueno, vámonos a casa. Ese combate me ha dejado molido. Mi Pokémon también necesita descansar. ¡Hasta luego, <nombre del jugador>!
+| Ganancias = 500
+|-
+| P1 = Chimchar
+| GP1 = ♂
+| NvP1 = 5
+| T1P1 = Fuego
+| HabP1 = Mar llamas
+| M1P1 = Arañazo
+| M2P1 = Malicioso
+| EP1 = 
+}}
+{{TE/Entrenador
+| NºP = 1
+| EdPok = Pt
+| Entrenador = Israel
+| GenEntr = DP
+| Nombre = <br/>(al elegir a Chimchar)
+| Desafío = Je, je, je. ¡<nombre del jugador>! Ahora ya tenemos Pokémon. Solo podemos hacer una cosa, lo sabes, ¿verdad? ¿Te apuntas? Siempre he querido decir esto... ¡Por fin ha llegado el momento! ¡Te reto a un combate, <nombre del jugador>!
+| Perder = ¡¿Qué dices?! ¡¿Que al final hemos perdido?!
+| Después = ¡Guau! Bueno, vámonos a casa. Ese combate me ha dejado molido. Mi Pokémon también necesita descansar. ¡Hasta luego, <nombre del jugador>!
+| Ganancias = 500
+|-
+| P1 = Piplup
+| GP1 = ♂
+| NvP1 = 5
+| T1P1 = Agua
+| HabP1 = Torrente
+| M1P1 = Destructor
+| M2P1 = Gruñido
+| EP1 = 
+}}
+{{TE/Entrenador
+| NºP = 2
+| EdPok = Pt
+| Entrenador = Israel
+| GenEntr = DP
+| Nombre = <br/>(al elegir a Piplup)
+| Desafío = Je, je, je. ¡<nombre del jugador>! Ahora ya tenemos Pokémon. Solo podemos hacer una cosa, lo sabes, ¿verdad? ¿Te apuntas? Siempre he querido decir esto... ¡Por fin ha llegado el momento! ¡Te reto a un combate, <nombre del jugador>!
+| Perder = ¡¿Qué dices?! ¡¿Que al final hemos perdido?!
+| Después = ¡Guau! Bueno, vámonos a casa. Ese combate me ha dejado molido. Mi Pokémon también necesita descansar. ¡Hasta luego, <nombre del jugador>!
+| Ganancias = 500
+|-
+| P1 = Turtwig
+| GP1 = ♂
+| NvP1 = 5
+| T1P1 = Planta
+| ObjP1 = 
+| HabP1 = Espesura
+| M1P1 = Placaje
+| M2P1 = Refugio
+| EP1 = 
+|-
+| Último = Sí
+}}
+{{TE/Fin}}
+
+=== Pokémon Diamante Brillante y Pokémon Perla Reluciente ===
+En esta ruta no hay ningún entrenador.
+
+<!--
+== Personas ==
+En esta ruta hay 4 personas, y ninguna de ellas es un [[Entrenador Pokémon|entrenador]]. Sus comentarios son:
+
+'''Chico''': {{cita|Los Pokémon salvajes acechan en la hierba alta y te cogen por sorpresa.<br />
+Así que, si quieres combatir con uno de ellos, camina por la hierba alta.<br />
+Y si quieres evitar a los Pokémon salvajes, no te acerques a la hierba.}}
+
+'''Chica''': {{cita|Si los PS (o sea, la salud) de tu Pokémon bajan, deberías ir a casa a descansar.}}
+
+'''Escolar''': {{cita|Este escalón es solo de bajada y es un atajo a Pueblo Hojaverde.}}
+
+'''Tendera''': ''(Primera vez)'' {{cita|¡Hola! Trabajo en una Tienda Pokémon, ¿sabes?<br />
+¿Y sabes que la salud de un Pokémon se mide en Puntos de Salud (PS)?<br />
+Si un Pokémon se queda sin PS, se debilita y no puede seguir combatiendo.<br />
+Si los PS de un Pokémon bajan, hay que reponerlos con una poción.<br />
+Te voy a dar una muestra gratuita. ¡Las demás tendrás que comprarlas!<br />
+Esta se guardará automáticamente en el bolsillo BOTIQUÍN de tu bolsa.}}
+''(Segunda vez)'' {{cita|Encontrarás una Tienda Pokémon en la mayoría de los pueblos y ciudades.}}-->
+
+== Música ==
+En [[Pokémon Diamante]], [[Pokémon Perla]] y [[Pokémon Platino]] al encontrarnos en la Ruta 201 suena el siguiente tema:
+
+De día([[Archivo:Sol.png|30px|link=Tiempo]]): [[Archivo: Ruta 201(día) DP.mp3]]
+
+De noche([[Archivo:Luna.png|30px|link=Tiempo]]): [[Archivo: Ruta 201(noche) DP.mp3]]
+
+En sus respectivos remakes ([[Pokémon Diamante Brillante]] y [[Pokémon Perla Reluciente]]) la reviven así:
+
+De día([[Archivo:Sol.png|30px|link=Tiempo]]): 
+[[Archivo:Ruta 201(día) DBPR.mp3]]
+
+De noche([[Archivo:Luna.png|30px|link=Tiempo]]):
+[[Archivo: Ruta 201(noche) DBPR.mp3]]
+
+== En el anime ==
+La Ruta 201 aparece brevemente en en el episodio {{EP|470|¡Una doncella inicia viaje!|Siguiendo el viaje de una novata}}, en la cual [[Dawn/Maya (anime)]] atraviesa para ir hasta el [[Pueblo Arena]].
+
+{{Sinnoh}}
+
+{{Perteneciente Proyecto Rutas}}
+
+[[de:Route 201 (Sinnoh)]]
+[[en:Sinnoh Route 201]]
+[[fr:Route 201]]
+[[it:Percorso 201 (Sinnoh)]]
+[[ja:201ばんどうろ (シンオウ地方)]]
+[[zh:２０１号道路（神奥）]]

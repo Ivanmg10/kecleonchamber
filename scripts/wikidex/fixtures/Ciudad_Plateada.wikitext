@@ -1,0 +1,512 @@
+{{Ciudad
+| nombre = Ciudad Plateada
+| nombreinglés = Pewter City
+| japonés = ニビシティ
+| nombrejapo = Ciudad Nibi
+| imagen LGPE = Ciudad Plateada LGPE.png
+| imagen HGSS = Ciudad Plateada HGSS.png
+| imagen RfVh = Ciudad Plateada RfVh.png
+| imagen OPC = Ciudad Plateada OPC.png
+| imagen RAA = Ciudad Plateada RAAm.png
+| lema = Ciudad de riscos inaccesibles<ref>En [[Pokémon Oro HeartGold y Plata SoulSilver]].</ref> / Una ciudad de roca grisácea<ref>En juegos anteriores.</ref>
+| región = Kanto
+| población = 29
+| lugares = [[Ruta 3 (Kanto)|Ruta 3]] (este)<br>[[Ruta 2 (Kanto)|Ruta 2]] (sur)
+| clima = {{Clima despejado}}
+| mapa = Ciudad Plateada mapa.png
+| nombregym = [[Gimnasio Pokémon de Ciudad Plateada|Gimnasio de Plateada]] 
+| líder = [[Archivo:VS Brock.png]]
+[[Brock]]
+| tipos = {{t|roca}}
+| medalla = [[Archivo:Medalla Roca.png|left|15px|Medalla Roca]] [[Medalla Roca (Kanto)|Medalla Roca]]
+}}
+
+'''Ciudad Plateada''', llamado así tanto en Hispanoamérica como en España ('''''Pewter City''''' en inglés; '''{{ja|ニビシティ|Nibi Shiti}} ''Ciudad Nibi''''' en japonés), es una ciudad situada en el noroeste de [[Kanto]]. La ciudad se encuentra entre la [[Ruta 2 (Kanto)|ruta 2]] y la [[Ruta 3 (Kanto)|ruta 3]]. El líder del gimnasio de Ciudad Plateada es [[Brock]], que utiliza Pokémon de [[tipo Roca]].
+
+== Lugares de interés ==
+=== Gimnasio de Plateada ===
+[[Archivo:Brock Gimnasio.png|frame|[[Gimnasio Pokémon de Ciudad Plateada|Gimnasio de Ciudad Plateada]].]]
+{{AP|Gimnasio Pokémon de Ciudad Plateada}}
+
+El gimnasio de Ciudad Plateada es el primer gimnasio de [[Kanto]]. Se especializa en Pokémon de [[tipo Roca]]. El [[líder de gimnasio]] es [[Brock]]. Hay diferentes entrenadores en cada generación. Los entrenadores que lo derrotan reciben la [[Medalla Roca (Kanto)|Medalla Roca]], la primera medalla necesaria para acceder a la Liga Pokémon.
+
+El gimnasio de Ciudad Plateada aparece en la [[Primera generación|primera]], [[Segunda generación|segunda]], [[tercera generación|tercera]], [[cuarta generación|cuarta]] y [[séptima generación]]. El gimnasio es un pequeño edificio sin ninguna complicación para acceder al líder.
+{{-}}
+
+=== Museo de la Ciencia de Ciudad Plateada ===
+{{AP|Museo de la Ciencia de Ciudad Plateada}}
+
+Un famoso museo situado al norte de la ciudad. La sección principal está abierta al público por 50{{PM}}, e incluye una gran cantidad de artefactos históricos, incluyendo [[fósiles]] de [[Aerodactyl]] y [[Kabutops]] y un modelo de nave espacial. En la sección del museo para el personal, solo es accesible si se tiene [[corte]] o [[tala]]. Aquí se puede conseguir el [[ámbar viejo]].
+
+El museo esta cerrado por reparaciones en [[Pokémon Oro]], [[Pokémon Plata|Plata]] y [[Pokémon Cristal|Cristal]]. En [[Pokémon Oro HeartGold y Plata SoulSilver]] se pueden regenerar los [[fósil]]es y el [[ámbar viejo]] en el museo.
+
+=== Centro Pokémon ===
+[[Archivo:Jigglypuff en Ciudad Plateada (Am).gif|thumb|175px|Pikachu dormido tras oír la canción.]]
+En [[Pokémon Amarillo]] al interaccionar con el Jigglypuff, este cantará una canción y Pikachu se quedará dormido.
+
+En [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]] se encuentra en el Centro Pokémon un hombre que vende [[rokikos]] una vez al día.
+
+{{TP/Encabezado/Tienda}}
+{{TP/Objeto|Rokikos|500{{PM}}|Imagen = Sí|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+=== Tienda Pokémon ===
+Los [[objeto]]s que se pueden adquirir en la [[tienda Pokémon]] de Ciudad Plateada son:
+{{-}}
+
+==== Primera y tercera generación ====
+
+{{TP/Encabezado/Tienda}}
+{{TP/Encabezado/Poké Balls}}
+{{TP/Objeto|Poké Ball|200{{PM}}|Imagen = Sí|Tipo = Ciudad|Último = Sí}}
+{{TP/Encabezado/Medicinas}}
+{{TP/Objeto|Poción|300{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Antídoto|100{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Antiparalizador|200{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Antiquemar|250{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Despertar|250{{PM}}|Imagen = Sí|Tipo = Ciudad|Último = Sí}}
+{{TP/Encabezado/Otros objetos}}
+{{TP/Objeto|Cuerda huida|550{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Repelente|350{{PM}}|nota = <ref>Solo en la tercera generación.</ref>|Imagen = Sí|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+==== Segunda generación ====
+
+{{TP/Encabezado/Tienda}}
+{{TP/Encabezado/Poké Balls}}
+{{TP/Objeto|Superball|600{{PM}}|Imagen = Sí|Tipo = Ciudad|Último = Sí}}
+{{TP/Encabezado/Medicinas}}
+{{TP/Objeto|Superpoción|700{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Antídoto|100{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Antiparalizador|200{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Antiquemar|250{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Despertar|200{{PM}}|Imagen = Sí|Tipo = Ciudad|Último = Sí}}
+{{TP/Encabezado/Otros objetos}}
+{{TP/Objeto|Cuerda huida|550{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Superrepel|500{{PM}}|Imagen = Sí|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+==== Cuarta generación====
+
+{{TP/Encabezado/Tienda}}
+{{TP/Encabezado/Poké Balls}}
+{{TP/Objeto|Poké Ball|200{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Super Ball|600{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Ultra Ball|1200{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Honor Ball|nota =|10 Poké Balls|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Veloz Ball|1000{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Nido Ball|1000{{PM}}|Imagen = Sí|Tipo = Ciudad|Último = Sí}}
+{{TP/Encabezado/Medicinas}}
+{{TP/Objeto|Poción|300{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Superpoción|700{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Hiperpoción|1200{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Poción máxima|2500{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Restaurar todo|3000{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Revivir|1500{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Antídoto|100{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Antiparalizador|200{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Despertar|250{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Antiquemar|250{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Antihielo|250{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Cura total|600{{PM}}|Imagen = Sí|Tipo = Ciudad|Último = Sí}}
+{{TP/Encabezado/Otros objetos}}
+{{TP/Objeto|Cuerda huida|550{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Repelente|350{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Superrepelente|500{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Repelente máximo|Imagen = Sí|700{{PM}}|Tipo = Ciudad|}}
+{{TP/Objeto|Carta acero|Imagen = Sí|50{{PM}}|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+
+==== Séptima generación ====
+{{TP/Encabezado/Tienda}}
+{{TP/Encabezado/Poké Balls}}
+{{TP/Objeto|Poké Ball|100{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Super Ball|300{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Ultra Ball|500{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Honor Ball|10 Poké Balls|Imagen = Sí|Último = Ciudad}}
+{{TP/Encabezado/Medicinas}}
+{{TP/Objeto|Poción|200{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Superpoción|700{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Hiperpoción|1500{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Máxima poción|2500{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Restaura todo|200{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Antídoto|200{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Antiquemar|300{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Antihielo|100{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Despertar|100{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Antiparalizador|300{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Cura total|400{{PM}}|Imagen = Sí|Tipo = Ciudad|}}
+{{TP/Objeto|Revivir|2000{{PM}}|Imagen = Sí|Tipo = Ciudad|Último = Sí}}
+{{TP/Encabezado/Otros objetos}}
+{{TP/Objeto|Cuerda huida|300{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Repelente|400{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Superrepelente|700{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Repelente máximo|900{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Colonia|400{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Supercolonia|700{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Colonia máxima|900{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Ataque X|550{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Defensa X|500{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Especial X|350{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Defensa especial X|350{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Velocidad X|350{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Precisión X|950{{PM}}|imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Directo|650{{PM}}|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Protección especial|700{{PM}}|Imagen = Sí|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+== Pokémon ==
+Los Pokémon que se pueden obtener en Ciudad Plateada son:
+
+=== Primera generación ===
+No hay Pokémon en este lugar.
+
+=== Segunda generación ===
+{{TP/Encabezado|Tipo = Ciudad}}
+{{TP/Encabezado/Intercambiando}}
+{{TP/Entrada OPC|Rapidash|Sí|Sí|No|El mismo que el Pokémon intercambiado|Intercambiar por [[Gloom]]|Tipo = Ciudad}}
+{{TP/Entrada OPC|Xatu|No|No|Sí|El mismo que el Pokémon intercambiado|Intercambiar por [[Haunter]]|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+=== Tercera generación ===
+No hay Pokémon en este lugar.
+
+=== Cuarta generación ===
+* '''Nota''': Solo aparecerá [[Pineco]] en los árboles en los que aparezca [[Hoothoot]] o [[Wurmple]] a niveles 3, 4 y 5.
+
+{{TP/Encabezado|HGSS = Sí|Tipo = Ciudad}}
+{{TP/Encabezado/Utilizando golpe cabeza}}
+{{TP/Entrada HGSS|Hoothoot|Sí|Sí|3 - 5|50%|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Hoothoot|Sí|Sí|7 - 9|80%|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Wurmple|Sí|Sí|3 - 9|20%|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Pineco|Sí|Sí|3 - 5|30%|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Wurmple|Sí|Sí|5 - 9|65%<ref>En el '''último árbol''' accediendo por la [[Ruta 2 (Kanto)|Ruta 2]].</ref>|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Starly|Sí|Sí|5 - 12|35%<ref>En el '''último árbol''' accediendo por la [[Ruta 2 (Kanto)|Ruta 2]].</ref>|Tipo = Ciudad|Último = Sí}}
+{{TP/Encabezado/Intercambiando}}
+{{TP/Entrada HGSS|Xatu|Sí|Sí|El mismo que el intercambiado|Intercambiar por [[Haunter]]|Tipo = Ciudad|Último = Sí}}
+{{TP/Encabezado/Reviviendo un fósil}}
+{{TP/Entrada HGSS|Aerodactyl|Sí|Sí|20|Revivir el [[ámbar viejo]]|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Kabuto|Sí|Sí|20|Revivir el [[fósil domo]]|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Omanyte|Sí|Sí|20|Revivir el [[fósil hélix]]|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Anorith|Sí|Sí|20|Revivir el [[fósil garra]]|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Lileep|Sí|Sí|20|Revivir el [[fósil raíz]]|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Shieldon|Sí|Sí|20|Revivir el [[fósil coraza]]|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Cranidos|Sí|Sí|20|Revivir el [[fósil cráneo]]|Tipo = Ciudad|Último = Sí}}
+{{TP/Encabezado/Pokémon especiales}}
+{{TP/Entrada HGSS|Latios|Sí|No|40|Evento [[misticristal]]|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Latias|No|Sí|40|Evento [[misticristal]]|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+=== Séptima generación ===
+{{TP/Encabezado|LGPE = Sí|Tipo = Ciudad}}
+{{TP/Encabezado/Por el aire}}
+{{TP/Entrada LGPE|Pidgey|Sí|Sí|3 - 56|60%|Tipo = Ciudad}}
+{{TP/Entrada LGPE|Pidgeotto|Sí|Sí|3 - 56|35%|Tipo = Ciudad}}
+{{TP/Entrada LGPE|Pidgeot|Sí|Sí|3 - 56|5%|Último = Sí}}
+{{TP/Fin}}
+
+== Objetos ==
+En Ciudad Plateada se pueden encontrar los siguientes [[objeto]]s:
+
+=== Primera generación ===
+{{TP/Encabezado/Objeto|Tipo = Ciudad}}
+{{TP/Objeto|Ámbar viejo|Lo entrega un científico en la sección de personal del Museo de la Ciencia (requiere [[corte]])|Imagen = Sí|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+==== Gimnasio Pokémon de Ciudad Plateada ====
+{{AP|Gimnasio Pokémon de Ciudad Plateada#Primera generación}}
+
+=== Segunda generación ===
+{{TP/Encabezado/Objeto|Tipo = Ciudad}}
+{{TP/Objeto|Baya menta|En el árbol frutal izquierdo que está a la derecha del museo.|Tipo = Ciudad}}
+{{TP/Objeto|Baya hielo|En el árbol frutal derecho que está a la derecha del museo.|Tipo = Ciudad}}
+{{TP/Objeto|Ala plateada|La entrega el anciano que está cerca de la [[Ruta 3 (Kanto)|Ruta 3]] (Pokémon Oro y Pokémon Cristal).|Imagen = Sí|Objeto clave = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Ala arcoíris|La entrega el anciano que está cerca de la [[Ruta 3 (Kanto)|Ruta 3]] (Pokémon Plata)|Imagen = Sí|Objeto clave = Sí|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+=== Tercera generación === 
+{{TP/Encabezado/Objeto|Tipo = Ciudad}}
+{{TP/Objeto|Poké Ball|A la izquierda del Museo, en el medio del pasto verde más claro (objeto oculto)|Imagen = Sí|Tipo = Ciudad|}}
+{{TP/Objeto|Deportivas|Las entrega un ayudante del [[Profesor Oak]] al salir hacia la [[Ruta 3 (Kanto)|Ruta 3]] tras haber obtenido la [[Medalla Roca (Kanto)|medalla Roca]]|Imagen = Sí|Tipo = Ciudad|}}
+{{TP/Objeto|Ámbar viejo|Lo entrega un científico en la sección de personal del Museo de la Ciencia (requiere [[corte]])|Imagen = Sí|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+==== Gimnasio Pokémon de Ciudad Plateada ====
+{{AP|Gimnasio Pokémon de Ciudad Plateada#Tercera generación}}
+
+=== Cuarta generación ===
+{{TP/Encabezado/Objeto|Tipo = Ciudad}}
+{{TP/Objeto|Bonguri blanco|A la derecha del museo.|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Bonguri azul|A la derecha del museo.|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Rocío bondad|Al enseñarle el [[misticristal]] al científico que revive fósiles.|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Protección especial|En las flores que están cerca del anciano. [[Objeto oculto]]|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Máximo revivir|Cerca de la [[Ruta 2 (Kanto)|ruta 2]]. [[Objeto oculto]]|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Más PP|En una roca, al sureste del gimnasio. [[Objeto oculto]]|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Gafas especiales|Al sur de una roca rompible, al oeste del museo.|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Ala plateada|La entrega el anciano que está cerca de la [[Ruta 3 (Kanto)|Ruta 3]] (Pokémon Oro HeartGold).|Imagen = Sí|Objeto clave = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Ala arcoíris|La entrega el anciano que está cerca de la [[Ruta 3 (Kanto)|Ruta 3]] (Pokémon Plata SoulSilver)|Imagen = Sí|Objeto clave = Sí|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+==== Gimnasio Pokémon de Ciudad Plateada ====
+{{AP|Gimnasio Pokémon de Ciudad Plateada#Cuarta generación}}
+
+=== Séptima generación ===
+{{TP/Encabezado/Objeto|Tipo = Ciudad}}
+{{TP/Objeto|Poción|El rival [[Trace]] entrega 5 pociones al entrar a la ciudad por primera vez.|×5|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Rokikos|Un hombre en el interior de la tienda te vende una bolsa por 500{{PM}} cada día.|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Super Ball|Las entrega Azul al salir del gimnasio después de derrotar a [[Brock]]|×5|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Baya Frambu|En el arbusto que esta junto a la chica con un Butterfree ([[Pokémon acompañante]])|Imagen = Baya|Tipo = Ciudad}}
+{{TP/Objeto|Baya Latano|En el arbusto que esta junto a la chica con un Butterfree ([[Pokémon acompañante]])|Imagen = Baya|Tipo = Ciudad}}
+{{TP/Objeto|Defensa X|Detrás del Centro Pokémon|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Ámbar viejo|Lo entrega un científico en la sección de personal del Museo de la Ciencia (requiere [[tala]])|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Perla grande|La entrega una mujer al oeste del museo al vigilar a su Slowpoke un rato ''(diario)''|Imagen = Sí|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+==== Gimnasio Pokémon de Ciudad Plateada ====
+{{AP|Gimnasio Pokémon de Ciudad Plateada#Séptima generación}}
+
+== Entrenadores ==
+=== Primera generación ===
+=== Pokémon Rojo y Azul ===
+{{AP|Gimnasio Pokémon de Ciudad Plateada#Pokémon Rojo y Azul}}
+
+=== Pokémon Amarillo ===
+{{AP|Gimnasio Pokémon de Ciudad Plateada#Pokémon Amarillo}}
+
+=== Pokémon Oro, Plata y Cristal ===
+{{AP|Gimnasio Pokémon de Ciudad Plateada#Pokémon Oro, Plata y Cristal}}
+
+=== Pokémon Oro y Plata ===
+{{AP|Gimnasio Pokémon de Ciudad Plateada#Pokémon Oro y Plata}}
+
+=== Pokémon Cristal ===
+{{AP|Gimnasio Pokémon de Ciudad Plateada#Pokémon Cristal}}
+
+=== Pokémon Rojo Fuego y Verde Hoja ===
+{{AP|Gimnasio Pokémon de Ciudad Plateada#Pokémon Rojo Fuego y Verde Hoja}}
+
+=== Pokémon Oro HeartGold y Plata SoulSilver ===
+{{AP|Gimnasio Pokémon de Ciudad Plateada#Pokémon Oro HeartGold y Plata SoulSilver}}
+
+=== Pokémon: Let's Go, Pikachu! y Let's Go, Eevee! ===
+Tras haber superado la Liga Pokémon por primera vez, aparecerán los siguientes [[Entrenador maestro|entrenadores maestros]]:
+
+{{TE/Encabezado}}
+{{TE/Entrenador
+| NºP = 1
+| Entrenador = Ornitólogo entrenador maestro
+| GenEntr = LGPE
+| Nombre = Pío
+| Desafío = ¡Soy un Maestro Spearow! Y mi objetivo es encontrar el Spearow definitivo. Vaya, Vaya... Ese Spearow que te acompaña parece ser muy poderoso. ¿Qué te parecería hacerlo luchar contra el mío? ¡Un duelo de Spearow! ¡Genial! ¡Va a ser un duelo épico!
+| Perder = ¡Bien hecho! Tu fuerza no conoce límites.
+| Después = ¡Me dejas sin palabras! La fuerza de tu Spearow es extraordinaria. Me alegra haber encontrado a alguien tan appasionado por los Spearow como yo.
+| Ganancias = 0
+|-
+| P1 = Spearow
+| GP1 = ♂
+| NvP1 = 70
+| T1P1 = Normal
+| T2P1 = Volador
+| M1P1 = Ataque Furia
+| M2P1 = Foco Energía
+| M3P1 = 
+| M4P1 = 
+}}
+{{TE/Entrenador
+| NºP = 1
+| Entrenador = Chica entrenadora maestra
+| GenEntr = LGPE
+| Nombre = Ali
+| Desafío = Hola, soy una Maestra Jigglypuff. Mi objetivo es encontrar el Jigglypuff definitivo. tiene pinta de ser muy fuerte. ¿Te gustaría hacerlo combatir contra el mío?
+| Perder = ¡Guau! ¡Posees una fuerza descomunal!
+| Después = Madre mía, ¿pero qué le das de comer a tu Jigglypuff? ¡Es extraordinario! ¡Te has ganado con creces el título de Maestro/a Jigglypuff!
+| Ganancias = 0
+|-
+| P1 = Jigglypuff
+| GP1 = ♀
+| NvP1 = 70
+| T1P1 = Normal
+| T2P1 = Hada
+| M1P1 = Canto
+| M2P1 = Golpe Cuerpo
+| M3P1 = Anulación
+| M4P1 = 
+}}
+{{TE/Entrenador
+| NºP = 1
+| Entrenador = Chica entrenadora maestra
+| GenEntr = LGPE
+| Nombre = Rosa
+| Desafío =
+| Perder = 
+| Después =
+| Ganancias = 0
+|-
+| P1 = Gloom
+| GP1 = ♂
+| NvP1 = 70
+| T1P1 = Planta
+| T2P1 = Veneno
+| M1P1 = Bomba Lodo
+| M2P1 = 
+| M3P1 = 
+| M4P1 = 
+}}
+{{TE/Entrenador
+| NºP = 1
+| Entrenador = Montañero entrenador maestro
+| GenEntr = LGPE
+| Nombre = Renato
+| Desafío =
+| Perder = 
+| Después =
+| Ganancias = 0
+|-
+| P1 = Kabutops
+| GP1 = ♂
+| NvP1 = 75
+| T1P1 = Roca
+| T2P1 = Agua
+| M1P1 = Megaagotar
+| M2P1 = Demolición
+| M3P1 = Amago
+| M4P1 = 
+}}
+{{TE/Fin}}
+
+==== Gimnasio Pokémon de Ciudad Plateada ====
+{{AP|Gimnasio Pokémon de Ciudad Plateada#Pokémon: Let's Go, Pikachu! y Let's Go, Eevee!}}
+
+== Información del mapa ==
+=== Cuarta generación ===
+{{cita|Ciudad tranquila rodeada de montañas escarpadas.}}
+=== Séptima generación ===
+{{Cita|Una ciudad construida en piedra que yace a los pies de una montaña rocosa.}}
+
+== Pistas entrenador ==
+Las [[pistas entrenador]] que hay en Ciudad Plateada:
+
+=== Tercera generación ===
+{{Cita|¡Todo Pokémon que luche en un combate ganará experiencia!}}
+
+=== Séptima generación ===
+{{Cita|Todos los Pokémon de tu equipo ganan Puntos de Experiencia tras un combate, aunque no hayan participado en él. Sin embargo, si los sacas a combatir, aunque solo sea un instante, ganaran más Puntos de Experiencia.}}
+
+== En el anime ==
+=== En la serie El Comienzo ===
+[[Archivo:EP005 Ciudad Plateada.png|300px|thumb|'''Ciudad Plateada''' en la serie El Comienzo.]]
+En el anime, '''Ciudad Plateada'''<ref>Llamada '''Ciudad Pewter''' en Hispanoamérica ocasionalmente en el anime.</ref>, es una ciudad rodeada de un terreno extremadamente pedregoso y conocida por sus instituciones y negocios dedicados a la piedras y geología. 
+
+Se ve en el capítulo {{EP|005}}, [[Ash Ketchum|Ash]] se entera de la Liga Pokémon, por lo mismo va a enfrentar a Brock, líder de gimnasio de Ciudad Plateada. Tras dos batallas contra [[Brock (anime)|Brock]] y la ayuda de [[Flint]], Ash logra ganar la [[Medalla Roca (Kanto)|medalla Roca]]. Brock decide seguir a Ash en su viaje.
+
+Ciudad Plateada reaparece en el episodio de las Crónicas Pokémon titulado {{EE|EH|01}}. [[Brock (anime)|Brock]] regresa a Ciudad Plateada, pero se asombra al descubrir que su madre ha regresado, y convirtió el [[Gimnasio Pokémon de Ciudad Plateada|Gimnasio Pokémon]] de roca en uno de agua. Ahora él debe pelear con su madre para devolver el gimnasio a como estaba para su hermano, [[Forrest]]. Finalmente Brock gana el combate con su Onix y todo vuelve a la normalidad.
+
+<gallery widths="150px">
+Archivo:EP005 Gimnasio de ciudad Plateada.png|[[Gimnasio Pokémon de Ciudad Plateada|Gimnasio rocoso]]
+Archivo:EP005 Centro Pokémon de Ciudad Plateada.jpg|[[Centro Pokémon]] moderno
+Archivo:EP005 Puesto de rocas.png|Puesto de [[Flint]]
+Archivo:EP005 Molino.png|Molino hidroeléctrico
+</gallery>
+
+=== En la serie Rubí y Zafiro ===
+En {{EP|454}}, mientras Ash participaba en el [[Frente Batalla (Hoenn)|Frente Batalla]], él y sus amigos visitan Ciudad Plateada, ya que era la ubicación actual de la [[Pirámide Batalla|{{n|Pirámide de Batalla|Pirámide Batalla}}]]. Esta vez el gimnasio sufre una remodelación, pero ahora por culpa del [[Equipo Rocket/Team Rocket (anime)]]. Gracias a la habilidad en combate de Ash y Brock finalmente vencieron al {{n|Equipo Rocket|Team Rocket}} y todo vuelve a ser como antes.
+
+La {{n|Pirámide de Batalla|Pirámide Batalla}} debuta en {{EP|455}}.
+
+<gallery widths="150px">
+Archivo:EP455 Pirámide Batalla en el aire.png|La pirámide batalla
+Archivo:EP454 Casa de Brock.png|Casa de Brock
+</gallery>
+
+=== En la serie Viajes Pokémon ===
+[[Archivo:EP1127 Centro Pokémon de Ciudad Plateada.png|300px|thumb|'''Ciudad Plateada''' en la [[serie Viajes Pokémon]].]]
+La ciudad reaparece en {{EP|1127}}, cuando Ash, [[Goh]] y [[Chloe Cerise/Cerezo|Chloe]] visitan el [[Museo de la Ciencia de Ciudad Plateada|Museo de la Ciencia]] para participar en un evento de fósiles.
+
+<gallery widths="150px">
+Archivo:EP1127 Museo de la Ciencia de Ciudad Plateada.png|[[Museo de la Ciencia de Ciudad Plateada|Museo de la Ciencia]]
+</gallery>
+
+=== En episodios especiales ===
+[[Archivo:EH01 Familia de Brock.png|La familia de Brock despidiéndolo.|thumb|200px]]
+En {{EE|EH|01}}, Brock, después de su viaje con Ash a través de [[Johto]], regresa a Ciudad Plateada y se entera de que su madre, [[Lola]], se hizo cargo del gimnasio y lo convirtió en uno de [[tipo agua]]. Descontento con esto, Brock la vence en combate y logra que el gimnasio se especialice nuevamente en el [[tipo roca]], tras lo cual parte hacia un viaje junto a Ash por [[Hoenn]].
+
+== En el manga ==
+=== Pocket Monsters Special ===
+[[Archivo:PMS065 Machop atacando Ciudad Plateada.png|thumb|Machop atacando Ciudad Plateada.]]
+'''Ciudad Plateada''' es visitada por primera vez en {{CPMS|004}} y en {{CPMS|005}}. Los ciudadanos son gente de negocios que tienen tiendas de campaña en la calle donde venden fruta y verdura, que un [[Pika|Pikachu]] intenta robar. Después de que [[Red/Rojo]] lo capture, los ciudadanos le hacen a {{n|Red|Rojo}} una gran fiesta. Más tarde {{n|Red|Rojo}} desafía al [[gimnasio de Ciudad Plateada]] consiguiendo vencer a {{PMS|Brock}} gracias a que se hizo amigo de un [[Pika|Pikachu]] durante el combate . La ciudad tiene un [[Centro Pokémon]] que permaneció cerrado durante un tiempo, a causa del vandalismo, revelándose después que era a causa de los líderes de gimnasio "malvados", en un intento de que Brock diera su {{PMS|medalla}} para sus planes.
+
+Después hace una breve aparición en {{CPMS|023}} cuando {{n|Red|Rojo}} y {{PMS|Giovanni}} se enfrentan a dos [[Magmar]] que estaban quemando el [[museo de la Ciencia de Ciudad Plateada]].
+
+En la [[saga Amarillo]], Ciudad Plateada es atacada por varios Machop del {{PMSHaEs|Élite Cuatro|Alto Mando}}, destruyendo varios edificios, Brock defiende la ciudad y el museo (donde estaba [[Kabuto]] con todos sus Geodude). Los [[Machop]] nunca cesaron dando una interminable batalla a Brock. A diferencia de {{PMS|Misty}} y {{PMS|Erika}}, los Machop no logran quitarle la medalla.
+
+=== Pokémon Pocket Monsters ===
+'''Ciudad Plateada''' es vista por primera vez en el [[PPM003]] de [[Pokémon Pocket Monsters]]. [[Isamu Akai]] seguía su viaje para completar la Pokédex, hasta que escucha sobre el líder de gimnasio [[Brock]] y decide retarlo con el fin de obtener su medalla, con la que puede fortalecer a [[Clefairy de Isamu|Clefairy]].
+=== Pocket Monsters Zensho ===
+'''Ciudad Plateada''' es vista por primera vez en el [[PMZ02]] de [[Pocket Monsters Zensho]]. [[Satoshi (Zensho)|Satoshi]] logra llegar a la ciudad en donde se encuentra al [[campista]] que había conocido antes y este lo llega hasta el museo, y estando ahí decide retar al [[líder de gimnasio]] de la ciudad.
+<gallery widths="190px">
+Archivo:PMZ02 Ciudad Plateada.png|[[Satoshi (Zensho)|Satoshi]] recorriendo la ciudad.
+Archivo:PMZ02 Museo de la Ciencia de Ciudad Plateada.png|[[Museo de la Ciencia de Ciudad Plateada]].
+Archivo:PMZ02 Gimnasio de Ciudad Plateada.png|[[Gimnasio Pokémon de Ciudad Plateada]].
+</gallery>
+
+== Música ==
+La música que se puede escuchar en la Ciudad Plateada varía según los videojuegos:
+
+*Ciudad Plateada en Pokémon Rojo, Azul y Amarillo.
+[[Archivo:Ciudad Verde, Plateada y Azafrán R-A-Am.ogg]]
+
+*Ciudad Plateada en Pokémon Oro, Plata y Cristal.
+[[Archivo:Ciudad Plateada, Azafrán, Canela, Verde y Celeste O-P-C.ogg]]
+
+*Ciudad Plateada en Pokémon Rojo Fuego y Verde Hoja.
+[[Archivo:Ciudad Plateada RF-VH.ogg]]
+
+*Ciudad Plateada en Pokémon Oro HeartGold y Plata SoulSilver.
+[[Archivo:Ciudad Azafrán, Plateada y Verde HGSS.ogg]]
+
+*Ciudad Plateada en Pokémon: Let's Go, Pikachu! y Let's Go, Eevee!
+[[Archivo:Ciudad Verde, Plateada y Azafrán LGPE.mp3]]
+
+== Curiosidades ==
+
+* En la Biblioteca de la [[Academia Naranja/Uva]] de Paldea, hay un libro titulado "El gourmet errante" en el que se describe el tentempié típico de Ciudad Plateada: los [[Rokikos]]. Según el libro, la ciudad es famosa por su Gimnasio Pokémon de tipo Roca, y de ahí el origen del producto.
+
+== En otros idiomas ==
+{| border="1" style="border: 1px solid #88a; border-collapse: collapse;" cellspacing="1" cellpadding="2"
+|- style="background: #ccf;"
+! Idioma
+! Nombre
+! Origen
+|- 
+| Japonés ||{{ja|ニビシティ|Nibi Shiti}} (''Ciudad Nibi'') || De 鈍色 ''nibi-iro'', color gris opaco en japonés
+|-
+| Inglés || Pewter City || De ''pewter'', color estaño en inglés
+|-
+| Español || Ciudad Plateada || Del color plateado
+|-
+| Francés || Argenta || De ''argent'', plata en francés
+|-
+| Alemán || Marmoria City || De ''Marmor'', mármol en alemán
+|-
+| Italiano || Plumbeopoli || De ''plumbeo'', plúmbeo en italiano
+|-
+| Coreano || 회색시티 (''Hoesaek City'') || De 회색 ''hoesaek'', gris en coreano
+|-
+| Chino simplificado || 深灰市 (''Shēnhuī Shì'') || De ''深灰 shēnhuī'', gris oscuro en chino
+|-
+| Chino tradicional || 深灰市 (''Sāmfūi Síh'') || De ''深灰 sāmfūi'', gris oscuro en chino
+|}
+
+== Anotaciones ==
+<references />
+
+{{Kanto}}
+[[Categoría:Ciudades de Kanto|Plateada]]
+
+[[de:Marmoria City]]
+[[en:Pewter City]]
+[[fr:Argenta]]
+[[it:Plumbeopoli]]
+[[ja:ニビシティ]]
+[[zh:深灰市]]

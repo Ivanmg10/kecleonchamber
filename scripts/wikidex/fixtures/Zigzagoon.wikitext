@@ -1,0 +1,662 @@
+{{otros usos|modo = Desambiguación2|Zigzagoon de Galar|la [[forma regional]]|Este artículo trata sobre la forma habitual de Zigzagoon}}
+{{Cuadro Pokémon
+| nombre = Zigzagoon
+| nombrejaponés = {{ja|ジグザグマ|Jiguzaguma}} (Zigzaguma)
+| númeronacional = 263
+| nacionalanterior = Mightyena
+| nacionalsiguiente = Linoone
+| númerohoenn = 012
+| hoennanterior = Mightyena
+| hoennsiguiente = Linoone
+| númerohoenn2 = 012
+| hoennanterior2 = Mightyena
+| hoennsiguiente2 = Linoone
+| númerokalos = 012
+| zonakalos = Centro
+| kalosanterior = Diggersby
+| kalossiguiente = Linoone
+| númerogalar = 031
+| galaranterior = Thievul
+| galarsiguiente = Linoone
+| númerogalar3 = 071
+| galaranterior3 = Nidoking
+| galarsiguiente3 = Linoone
+| pronunciación = /zig.za.'gun/
+| categoría = Mapachito
+| tipo1 = Normal
+| habilidad1 = [[Recolección/Recogida]]
+| habilidad2 = [[Gula]]<ref>Tiene la habilidad [[Gula]] a partir de la [[cuarta generación]].</ref>
+| habilidad3 = [[Pies Rápidos]]
+| peso = 17,5
+| altura = 0,4
+| grupohuevo1 = Campo
+| macho = 50
+| hembra = 50
+| generación = Tercera
+| forma corporal = 8
+| color = Marrón
+}}
+
+'''Zigzagoon''' ('''{{ja|ジグザグマ|Jiguzaguma}} ''Zigzaguma''''' en japonés) es un Pokémon de [[tipo Normal]] introducido en la [[tercera generación]].
+
+== Etimología ==
+* El nombre de Zigzagoon proviene de las palabras inglesas ''zigzag'' y ''raccoon'' ([[wikipedia:es:Procyon|mapache]]).
+* Su nombre japonés, Zigzaguma, es una combinación de ''zigzag'' y 洗い熊 ''araiguma'' (mapache) o 穴熊 ''anaguma'' (tejón).
+
+== Biología ==
+[[Archivo:Zigzagoon corriendo Pokécology.jpg|miniaturadeimagen|izquierda|Incapaz de ir derecho, siempre se desplaza en forma de zig zag.]]
+Zigzagoon está basado en un [[wikipedia:es:Procyon|mapache]], o también en un [[wikipedia:es:Tanuki|tanuki]]. Es la forma que adquirió tras adaptarse a otras regiones fuera de [[Galar]]. Posee un cuerpo fuerte y de pequeño tamaño que le ayuda a escabullirse entre los arbustos. Su pelaje está erizado y se divide en franjas de color marrón y crema. Zigzagoon posee además una franja negra entre los ojos que le da cierto aire de mapache.
+
+De un carácter más afable que sus [[Zigzagoon de Galar|congéneres de Galar]], es un Pokémon muy inquieto y curioso, aunque tímido, a diferencia de [[Linoone]], su evolución. Una de sus principales características es que se desplaza caminando en zigzag, lo cual le resulta ventajoso a la hora de combatir, y así confunde a su oponente. Otra de sus tácticas es hacerse el muerto para engañar a sus enemigos en la batalla. En los bosques suelen encontrarse en manada y llegan a ponerse furiosos si algo interrumpe su comida. Después de comer, a estos Pokémon les encanta espiar cosas que les llamen la atención y para evitar que se den cuenta de su presencia se mueven con cautela usando su típico zigzagueo. Se le da bien encontrar objetos ocultos entre la hierba, incluso si estos se encuentran enterrados.
+
+Zigzagoon habita todo tipo de espacios naturales especialmente prados y bosques pequeños, aunque algunos viven en ciudades. También marca su territorio arañando los árboles con su pelaje, su cola y sus no muy desarrolladas garras.
+{{-|left}}
+=== Diferencia de sexo ===
+{{Diferencia de sexo|Zigzagoon|No}}
+
+=== Zigzagoon de Galar ===
+{{AP|Zigzagoon de Galar}}
+En [[Galar]], Zigzagoon presenta una forma regional que se ha adaptado a casi cualquier hábitat de la región. Su cuerpo es blanco con rayas negras mientras conserva la anatomía corriente de su forma normal. Esta forma es de [[tipo Siniestro]]/[[Tipo Normal|Normal]] y su habilidad puede ser [[Gula]] o [[Recolección/Recogida]].
+
+{| class="evolucion"
+|-
+| [[Archivo:Zigzagoon de Galar.png|Zigzagoon de Galar|150px]]<br/>[[Zigzagoon de Galar]]
+|}
+
+== Evolución ==
+Zigzagoon evoluciona a [[Linoone]] al nivel 20. Linoone no evoluciona.
+
+{| class="evolucion"
+|-
+| [[Archivo:Zigzagoon.png|95px|Zigzagoon]]<br/>Zigzagoon
+| class="flecha" | Nivel 20
+| [[Archivo:Linoone.png|150px|Linoone]]<br/>[[Linoone]]
+|}
+
+== Otros datos ==
+
+{{Otros datos
+| generación = 3
+<!-- Videojuegos principales -->
+| exp = 1.000.000
+| valoración = medio
+| ratioC = 255
+| amistad = 50 (70 antes de la [[octava generación]])
+| eclosión = 3.840
+| hábitat = Pradera
+| objeto = {{O|Aranja}} [[Baya Aranja]] (5% {{RZE}}/{{RFVH}}/{{DPPt}}/{{HGSS}}/{{NB}}/{{N2B2}}/{{XY}})
+| objeto2 = {{O|Poción}} [[Poción]] (50% {{ROZA}})
+| objeto3 = {{O|Revivir}} [[Revivir]] (5% {{ROZA}})
+<!-- Pokéthlon -->
+| velocidad = 4
+| poder = 4
+| técnica = 5
+| resistencia = 4
+| salto = 3
+<!-- Pokémon Ranger -->
+| nfloresta = 047
+| mcfloresta = No tiene
+| pokéayuda1 = No tiene
+| grupo1 = Normal
+<!-- Pokémon Mundo Misterioso -->
+| masa = 1
+| ratioR1 = 8.5%
+| ratioR2 = 8.2%
+| gci = D
+<!-- Pokémon GO -->
+| pokémonGO = Sí
+| ataqueGO = 58
+| defensaGO = 80
+| PSGO = 116
+| pcmáx = 575
+| discompañero = 1
+| caramelos1 = 50/45<ref>Si ha sido purificado</ref>
+| ataquerápido = [[Ataque Arena]], [[Golpe Roca]], [[Tacleada/Placaje]]
+| ataquecargado = [[Excavar]], [[Nudo de Pasto/Hierba Lazo]], [[Atactrueno/Rayo]]
+}}
+
+== Descripción Pokédex ==
+{{Pokédex
+| generación = 3
+| rubí = Zigzagoon está todo el día dando vueltas de aquí para allá. Es un Pokémon muy inquieto. Se interesa por todo lo que se encuentra en su camino.
+| zafiro = Zigzagoon tiene erizado el pelo del lomo, y suele frotárselo contra los árboles para marcar su territorio. Este Pokémon hace como si estuviera debilitado para engañar a sus enemigos en combate.
+| esmeralda = Siempre se mueve hacia adelante y hacia atrás frotando la nariz contra el suelo en busca de algo. Es fácil identificarlo por las huellas en zigzag que deja.
+| rojofuego = Es un Pokémon muy inquieto, se interesa por todo. Siempre está de aquí para allá.
+| verdehoja = rojofuego
+| diamante = Se mueve en zigzag. Se le da bien encontrar objetos ocultos en la hierba e incluso enterrados.
+| perla = diamante
+| platino = diamante
+| oro heartgold = Le llaman la atención muchas cosas, por lo que se mueve en zigzag. Se le da bien encontrar cosas.
+| plata soulsilver = oro heartgold
+| negro = diamante
+| blanco = diamante
+| negro 2 = diamante
+| blanco 2 = diamante
+| x = diamante
+| y = rojofuego
+| rubí omega = rubí
+| zafiro alfa = zafiro
+| espada = Frota su pelo hirsuto contra los árboles con el fin de marcar su territorio. Tiene un carácter más afable que el Zigzagoon de Galar.
+| escudo = El Zigzagoon de Galar desarrolló este aspecto tras adaptarse a otras regiones. Muestra una gran habilidad a la hora de encontrar cosas.
+| diamante brillante = diamante
+| perla reluciente = diamante
+| go = {{N|Zigzagoon da vueltas de aquí para allá en todo momento. Es un Pokémon muy inquieto. Se interesa por todo lo que se encuentra en su camino.|Zigzagoon está todo el día dando vueltas de aquí para allá. Es un Pokémon muy inquieto. Se interesa por todo lo que se encuentra en su camino.}}
+| ranger = Zigzagoon siempre se mueve en zigzag. Es un espectáculo digno de verse.
+| pinballrz = rubí
+}}
+
+=== En el anime ===
+{{DA/Encabezado}}
+{{DA/Descripción|Ash|281|ES = Zigzagoon, el Pokémon minimapache. Zigzagoon es muy curioso por lo que se mueve en zigzag entre las cosas que le llaman la atención.|HA = Zigzagoon, el Pokémon mapache. Zigzagoon es extremadamente curioso y termina caminando en zigzag entre las cosas que le interesan.|Última=Sí}}
+{{DA/Fin}}
+
+== Localización ==
+
+{{Localización
+| generación = 3
+| rubí = * '''[[Pokémon salvaje|Salvaje]]''': Rutas [[Ruta 101|101]], [[Ruta 102|102]], [[Ruta 103|103]], [[Ruta 104|104]], [[Ruta 110|110]], [[Ruta 116|116]], [[Ruta 117|117]], [[Ruta 118|118]], [[Ruta 119|119]], [[Ruta 120|120]], [[Ruta 121|121]] y [[Ruta 123|123]], [[Bosque Petalia]].
+* '''Especial:''' Te entregan un Zigzagoon [[variocolor]] enviando el cartucho al servicio de atención al consumidor para realizar la [[actualización del programa de bayas]], dejando un espacio libre en el equipo.
+* '''Especial''': Nace del huevo que te da [[Nereida (Hoenn)|Nereida]] al almacenar 100 Pokémon en las cajas de [[Pokémon Box]].
+| zafiro = rubí
+| esmeralda = * '''[[Pokémon salvaje|Salvaje]]''': Rutas [[Ruta 101|101]], [[Ruta 102|102]], [[Ruta 103|103]], [[Ruta 118|118]] y [[Ruta 119|119]].
+* '''Especial''': Nace del huevo que te da [[Nereida (Hoenn)|Nereida]] al almacenar 100 Pokémon en las cajas de [[Pokémon Box]].
+| rojofuego = * '''[[Intercambio de Pokémon|Intercambiar]]''': de Pokémon Rubí, Zafiro o Esmeralda.
+| verdehoja = rojofuego
+| diamante = * '''[[Manada Pokémon|Manada]]''': [[Ruta 202]].
+* '''[[Parque Compi]]''': [[Zona pradera]].
+| perla = diamante
+| platino = diamante
+| oro heartgold = * '''[[Sonidos de Hoenn y Sinnoh|Sonidos de Hoenn]]''': [[Torre Bellsprout]], [[Torre Campana]] y [[Torre Quemada]].
+* '''[[Pokéwalker]]''': [[Llano de Hoenn]].
+* '''[[Parque Compi]]''': [[Zona pradera]].
+| plata soulsilver = oro heartgold
+| negro = * '''[[Pokétransfer]]''': Transferir de [[Pokémon Diamante, Perla y Platino]] o [[Pokémon Oro HeartGold y Plata SoulSilver]].
+*'''[[Dream World]]:''' [[Bosque Pequeño]].
+| blanco = negro
+| negro 2 = negro
+| blanco 2 = negro
+| x = * '''[[Pokémon salvaje|Salvaje]]:''' [[Ruta 2 (Kalos)|Ruta 2]].
+| y = x
+| rubí omega = * '''[[Pokémon salvaje|Salvaje]]:''' Rutas [[Ruta 101|101]], [[Ruta 102|102]], [[Ruta 103|103]], [[Ruta 104|104]], [[Ruta 110|110]], [[Ruta 116|116]], [[Ruta 117|117]], [[Ruta 118|118]], [[Ruta 119|119]], [[Ruta 120|120]], [[Ruta 121|121]], [[Ruta 123|123]] y [[Bosque Petalia]].
+| zafiro alfa = rubí omega
+| sol = * '''[[Banco de Pokémon]]:''' Transferir desde videojuegos anteriores.
+| luna = sol
+| ultrasol = sol
+| ultraluna = sol
+| espada = * '''[[Pokémon HOME]]:''' Transferir desde videojuegos anteriores.
+*'''[[Intercambio de Pokémon|Intercambiar]]:''' [[Mar Gimnástico]] (por un [[Zigzagoon de Galar]]).
+| escudo = espada
+| diamante brillante = * '''[[Manada Pokémon|Manada]]''': [[Ruta 202]].
+*'''[[Grutas del Subsuelo]]''': [[Cueva Espaciosa]], [[Cueva Rocosa]] y [[Caverna Peñasco]].
+| perla reluciente = diamante brillante
+}}
+
+=== Otros videojuegos ===
+{{Localización en otros videojuegos
+| generación = 3
+| mm1 = * '''[[Pokémon salvaje|Salvaje]]''': [[Monte Acero]] (P1-P5); [[Bosque Pureza]] (P7-P8) (no reclutable).
+* '''[[Zona de Recreo]]''': [[Pradera Salvaje]].
+| mm2 = * '''[[Pokémon salvaje|Salvaje]]''': [[Bosque Niebla]] (P1-P11).
+| mmm = * Se une automáticamente en [[Pueblo Brisia]].
+| ranger = * [[Bosque Lila]]
+| ranger2 = 
+| link = 
+| linkbattle = * [[Senda Tizona]]: Fase 03
+| colosseum = 
+| xd = 
+| pinball2 = 
+| rumble3ds = * [[Llanura Asolada]]: Zona risco
+| rumbleu = 
+| rumbleworld = * [[Mar Zafiro]]: Bosque Soleado (Entrada, Centro y Fondo)
+| rumblerush = * [[Mar de Celebi]] y [[Mar de Rayquaza]].
+| picross = * [[Lista de niveles de Pokémon Picross#Zona 14|Zona 14]]: Nivel 14-02
+| aventuraentreteclas = * Parque de la K, Desfiladero de la I y Museo Bloq Mayús
+}}
+
+== Movimientos ==
+Zigzagoon puede aprender los siguientes [[movimiento]]s:
+
+=== Subiendo de nivel ===
+<tabbertransclude>
+Anexo:Zigzagoon/Movimientos por nivel/DBPR|Diamante Brillante y Perla Reluciente
+Anexo:Zigzagoon/Movimientos por nivel/G8|Espada y Escudo
+Anexo:Zigzagoon/Movimientos por nivel/G7|Sol, Luna, Ultrasol y Ultraluna
+Anexo:Zigzagoon/Movimientos por nivel/ROZA|Rubí Omega y Zafiro Alfa
+Anexo:Zigzagoon/Movimientos por nivel/XY|X e Y
+Anexo:Zigzagoon/Movimientos por nivel/G5|Negro, Blanco, Negro 2 y Blanco 2
+Anexo:Zigzagoon/Movimientos por nivel/G4|Diamante, Perla, Platino, Oro HeartGold y Plata SoulSilver
+Anexo:Zigzagoon/Movimientos por nivel/G3|Rubí, Zafiro, Esmeralda, Rojo Fuego y Verde Hoja
+</tabbertransclude>
+
+=== MT, DT y MO ===
+{{Pokémon aprendizaje MT
+| gen3 = MT03, MT06, MT10, MT11, MT13, MT14, MT17, MT18, MT21, MT23, MT24, MT25, MT27, MT28, MT30, MT32, MT34, MT42, MT43, MT44, MT45, MT46, MO01, MO03, MO06
+| gen4 = MT03, MT06, MT10, MT11, MT13, MT14, MT17, MT18, MT21, MT23, MT24, MT25, MT27, MT28, MT30, MT32, MT34, MT42, MT43, MT44, MT45, MT46, MT56, MT57, MT58, MT73, MT78, MT82, MT83, MT86, MT87, MT90, MO01, MO03, MO05HGSS, MO06
+| gen5 = MT01, MT06, MT10, MT11, MT13, MT14, MT17, MT18, MT21, MT24, MT25, MT27, MT28, MT30, MT32, MT42, MT44, MT45, MT46, MT48, MT49, MT56, MT57, MT67, MT73, MT83, MT86, MT87, MT90, MT94, MO01, MO03
+| gen6 = MT01, MT06, MT10, MT11, MT13, MT14, MT17, MT18, MT21, MT24, MT25, MT27, MT28, MT30, MT32, MT42, MT44, MT45, MT46, MT48, MT49, MT56, MT57, MT67, MT73, MT86, MT87, MT88, MT90, MT94XY, MT94ROZA, MT100, MO01, MO03, MO06
+| gen7 = MT01, MT06, MT10, MT11, MT13, MT14, MT17, MT18, MT21, MT24, MT25, MT27, MT30, MT32, MT42, MT44, MT45, MT46, MT48, MT49, MT56, MT57, MT73, MT86, MT87, MT88, MT90, MT94, MT100
+| gen8 = MT07, MT14, MT15, MT21, MT23, MT24, MT25, MT27, MT29, MT31, MT33, MT34, MT36, MT39, MT40, MT41, MT53, MT59, MT76, MT79, MT84, DT01, DT04, DT05, DT06, DT08, DT09, DT20, DT26, DT27, DT31, DT33, DT38, DT42, DT59, DT73, DT77, DT85
+| dbpr = MT03, MT10, MT11, MT13, MT14, MT17, MT18, MT23, MT24, MT25, MT28, MT30, MT32, MT34, MT42, MT44, MT45, MT46, MT56, MT57, MT58, MT73, MT82, MT86, MT87, MT90, MT93, MT95, MT98
+}}
+
+=== Tutor ===
+Con la ayuda de un [[tutor de movimientos]] Zigzagoon es capaz de aprender:
+
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | Edición
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Doble filo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Golpe cuerpo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Mimético]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Onda trueno]]
+| {{t|eléctrico}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Sustituto]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}
+| [[Aguante]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}
+| [[Bofetón lodo]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{XD}}
+| [[Contoneo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}
+| [[Corte furia]]
+| {{t|bicho}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}
+| [[Rapidez]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{E}}
+| [[Rizo defensa]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}
+| [[Rodar]]
+| {{t|roca}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{N2B2}}
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{XD}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Viento hielo]]
+| {{t|hielo}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Bomba germen]]
+| {{t|planta}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Lanzamugre]]
+| {{t|veneno}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Refuerzo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Truco]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Última baza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+|-
+| {{HGSS}}
+| [[Golpe cabeza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Superdiente]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Antojo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Cola férrea]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Vozarrón]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Onda voltio]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Hidropulso]]
+| {{t|agua}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|}
+
+=== Movimientos de huevo ===
+Mediante cría, Zigzagoon puede nacer con los siguientes [[Movimiento de huevo|movimientos de huevo]]. En la tabla solo se indica el primer Pokémon de la cadena evolutiva que aprende el movimiento, pero Zigzagoon también puede heredar el movimiento de sus evoluciones, en caso de tenerlas:
+
+{| class="movhuevo sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | Edición
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+! class="ejemplo unsortable" | Padres
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}} {{gen|8}}
+| [[Cosquillas]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+| [[Aipom]], [[Minccino]]; [[Smeargle]]
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Encanto]]
+| {{t|hada}}<ref>Antes de la sexta generación era de tipo normal</ref>
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+| [[Eevee]], [[Snubbull]], [[Teddiursa]], [[Phanpy]], [[Skitty]], [[Pachirisu]], [[Buneary]], [[Glameow]], [[Minccino]], [[Deerling]], [[Cubchoo]], [[Furfrou]], [[Meowstic]], [[Dedenne]]; [[Smeargle]]
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Persecución]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+| [[Rattata]], [[Rattata de Alola]], [[Mankey]], [[Tauros]], [[Umbreon]], [[Dunsparce]], [[Zangoose]], [[Absol]], [[Buizel]], [[Purrloin]], [[Blitzle]], [[Zorua]], [[Emolga]], [[Bouffalant]], [[Yungoos]]; [[Yungoos]]
+|-
+| {{gen|3}} {{gen|4}}
+| [[Sustituto]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+| [[Kecleon]]; [[Smeargle]]
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Truco]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+| Cadenas de cría: [[Spinda]]; [[Smeargle]]
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Bofetón lodo]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+| [[Diglett]], [[Diglett de Alola]], [[Dunsparce]], [[Swinub]], [[Drilbur]], [[Sandile]], [[Bunnelby]], [[Yungoos]], [[Mudbray]]; [[Smeargle]]
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Refuerzo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+| [[Nidoran♂]], [[Growlithe]], [[Eevee]], [[Sentret]], [[Lillipup]], [[Minccino]], [[Meowstic]]; [[Smeargle]]
+|-
+| {{gen|5}} {{gen|6}} {{gen|7}} {{gen|8}}
+| [[Onda simple]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+| [[Woobat]]; [[Smeargle]]
+|-
+| {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+| [[Whismur]]; [[Smeargle]]
+|-
+| {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Treparrocas]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| [[Scraggy]], [[Rockruff]]; [[Smeargle]]
+|-
+| {{gen|7}}{{sup/7|USUL}} {{gen|8}}
+| [[Velocidad extrema]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| [[Arcanine]], [[Lucario]]; [[Smeargle]]
+|}
+
+=== Movimientos especiales ===
+Por métodos especiales Zigzagoon puede conocer los siguientes movimientos:
+
+{| class="movespecial sortable"
+|- class="enlacesblancos"
+! class="ejemplo" | Forma de aprendizaje
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| Regalo de [[Pokémon Box]] al almacenar 100 Pokémon
+| [[Velocidad extrema]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| Capturándolo en el [[Pokémon Dream World]]
+| [[Truco]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|}
+
+Usando la función [[DexNav]] en [[Pokémon Rubí Omega y Pokémon Zafiro Alfa]] pueden aparecer Zigzagoon que conozcan uno de los [[movimientos de huevo]] que puede aprender en estos juegos mediante crianza, listados anteriormente.
+
+== Características de combate ==
+Las [[características]] de Zigzagoon son:
+
+{{Características
+| PS = 38
+| Ataque = 30
+| Defensa = 41
+| At. especial = 30
+| Def. especial = 41
+| Velocidad = 60
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 0
+| PEDe = 0
+| PEV = 1
+}}
+
+== Debilidades y resistencias ==
+Estas son las debilidades y resistencias de Zigzagoon:
+
+{{Debilidades y resistencias
+| tipo1 = Normal
+}}
+
+== Iconos ==
+Estos son los iconos de Zigzagoon:
+
+{{Galería iconos
+| nombre = Zigzagoon
+| generación = 3
+| EpEc = Sí
+| DBPR = Sí
+}}
+
+== Sprites ==
+Estos son los sprites de Zigzagoon:
+
+{{Galería sprites
+| nombre = Zigzagoon
+| generación = 3
+}}
+
+== Capturas del modelo 3D ==
+Estas son las capturas del modelo 3D de Zigzagoon:
+
+{{Galería modelos
+| nombre = Zigzagoon
+| EpEc = Sí
+| DBPR = Sí
+}}
+
+== Otras apariciones ==
+=== En el anime ===
+{{Pokémon OA|Nicolai vestido de Zigzagoon.png|281|276|Varios Zigzagoon aparecen en este episodio, [[Nicolai]] atrapa uno al final.|Debut=Sí}}
+{{Pokémon OA|Beautifly comiendo una manzana.png|284|280|Se ven a algunos Zigzagoon y [[Beautifly]] comiendo manzanas por la ruta en este capítulo.}}
+{{Pokémon OA|Zigzagoon de entrenador.png|286|282|Un entrenador usa un Zigzagoon para luchar contra el [[Pelipper de Anthony]], quien en ese momento era utilizado por el [[Equipo Rocket/Team Rocket (anime)]] puesto que lo habían robado.}}
+{{Pokémon OA|Zigzagoon.png|287|283|Es uno de los Pokémon que [[May/Aura (anime)]] y [[Max]] ven en la reserva Pokémon. Zigzagoon se encontraba tomando agua y cuando los escucha, huye.}}
+{{Pokémon OA|Pokémon resguardándose en la cueva.jpg|306|302|Estos Zigzagoon, al igual que otros Pokémon de la isla se refugian en una cueva y así se protegen del huracán. Al amanecer, tras haber pasado ya el huracán, regresan al bosque.}}
+{{Pokémon OA|Coordinadores y sus Pokémon.jpg|309|305|Una coordinadora y su Zigzagoon aparecen en el recibidor del estadio del [[Concurso Pokémon de Ciudad Slateport/Portual]], junto a otros coordinadores y sus Pokémon.}}
+{{Pokémon OA|Zigzagoon de Victor.png|322|318|[[Familia Winstrate#Víctor|Víctor]] de la [[Familia Winstrate]] tiene uno y lo utiliza en su combate contra [[Brock (anime)|Brock]], venciendo a su [[Marshtomp de Brock|Mudkip]].|AP=Zigzagoon de Víctor}}
+{{Pokémon OA|Zigzagoon.png|365|361|Un Zigzagoon salvaje se esconde temeroso detrás del [[Pikachu de Ash]] debido a que un [[Beedrill]] salvaje lo perseguía. Después de que Pikachu lo ahuyentase, vuelve feliz al bosque.}}
+{{Pokémon OA|Pokemon salvajes (1).png|383|378|Es uno de los muchos Pokémon que habitan en la zona desértica cerca del "Laberinto Subterráneo de [[Trapinch]]" en la [[Isla Izabe]].}}
+{{Pokémon OA|Zigzagoon de Kimmy.png|389|384|Aparece cuando [[Kimmy Shoney]] recuerda a su [[Linoone]] en su etapa de Zigzagoon. Dice que al evolucionar, su Linoone comenzó a coleccionar cosas redondas.}}
+{{Pokémon OA|Coordinadores asustados.png|392|387|Es el Pokémon de uno de los coordinadores que se prepara para el [[Concurso Pokémon de Pueblo Pacifidlog/Oromar]]. Se asusta cuando el [[Glalie de Ash|Snorunt de Ash]] utiliza su [[rayo hielo]] desviado.}}
+{{Pokémon OA|Zigzagoon.png|398|392|Este Zigzagoon le pertenece a un [[coordinador]] que se prepara para el [[Gran Festival de Hoenn]], pero es robado por el [[Equipo Rocket/Team Rocket (anime)]] junto a muchos otros Pokémon de otros coordinadores. Más tarde son rescatados gracias a [[Ash Ketchum|Ash]] y los demás.}}
+{{Pokémon OA|Entrenadores y sus Pokémon (2).png|436|430|Le pertenece a uno de los entrenadores que participa en la [[Orientación Pokémon/Gymkhana Pokémon]].}}
+{{Pokémon OA|Pokémon salvajes.jpg|449|443|Está entre los Pokémon salvajes que visualiza [[Deoxys]].}}
+{{Pokémon OA|Pokémon atrapados.png|470|464|Varios Pokémon están atrapados en una telaraña de un [[Ariados]], entre ellos hay un Zigzagoon.}}
+{{Pokémon OA|Zigzagoon siendo tratado.png|497|491|La [[enfermera Joy]], madre de [[Marnie y Paige]], atiende al Zigzagoon de una chica.}}
+{{Pokémon OA|Zigzagoon debilitado en brazos de su entrenador.png|503|497|El Zigzagoon de un [[pescador]] es atacado y debilitado por un [[Buizel]] mientras estaba con su entrenador. Más tarde, este Buizel es [[Buizel de Ash|capturado]] por [[Dawn/Maya (anime)]].}}
+{{Pokémon OA|Bosque.png|805|795|Se le ve en el bosque junto a otros Pokémon.}}
+{{Pokémon OA|Clem jugando con los Pokémon.jpg|806|796|Es uno de los Pokémon que están en el jardín del laboratorio del [[Profesor Sycamore/Ciprés (anime)]].}}
+{{Pokémon OA|Zigzagoon.jpg|822|816|Se le ve junto a su entrenador en [[Pueblo Vánitas|Pueblo {{n|Camphrier|Vánitas}}]].}}
+{{Pokémon OA|Machamp ayudando a los Pokémon.png|839|829|Es uno de los muchos Pokémon que habitan en el bosque.}}
+{{Pokémon OA|Zigzagoon.png|891|881|Zigzagoon es uno de los Pokémon que viven junto al [[Diggersby de Clemont/Lem|Bunnelby de {{n|Clemont|Lem}}]] en el vagón de un viejo tren abandonado. Todos ellos se cuidan entre sí y comparten su alimento.}}
+{{Pokémon OA|Audino cuidando de un Zigzagoon.png|899|889|[[Audino de las enfermeras Joy|Audino]] se encontraba cuidando de un Zigzagoon salvaje cuando [[Ash Ketchum|Ash]] y los demás entraron a la habitación para intentar que ella y la [[enfermera Joy]] se reconcilien.}}
+{{Pokémon OA|Pokémon del bosque (1).png|911|902|Aparece junto a otros Pokémon en un recuerdo.}}
+{{Pokémon OA|Zigzagoon.png|914|905|Aparece brevemente junto a su entrenadora cuando [[Bonnie/Clem (anime)]] está cantando [[EDJ37|''La canción de Puni-chan'']].}}
+{{Pokémon OA|Pokémon del bosque dormidos.png|924|915|Es uno de los Pokémon que habitan el [[Ruta 20 (Kalos)|Bosque Errantes]]. Se refugia junto con [[Ash Ketchum|Ash]], [[Greninja de Ash|Greninja]] y otros [[Pokémon salvaje]]s en una cueva mientras dura la tormenta.}}
+{{Pokémon OA|Zigzagoon.png|1111|1102|Pertenecen a una pandilla Pokémon que se dedica a robar comida y competir mediante bailes por el territorio. Esta pandilla fue temporalmente liderada por el [[Cinderace de Goh|Raboot de Goh]].}}
+{{Pokémon OA|Bunnelby y Zigzagoon.png|1136|1124|Es uno de los participantes novatos del [[Gran Concurso de Comida Pokémon/Concurso Pokémon Gran Comilona]]. Es eliminado en la ronda eliminatoria, ya que perdió mucho tiempo evitando las semillas de las bayas.}}
+{{Pokémon OA|Zigzagoon.png|1159|1147|Es el Pokémon asignado a [[Jessie]] por la [[Máquina Secreta del Equipo Rocket/Cohete Maestro Súpersecreto]].|AP=Máquina Secreta del Equipo Rocket/Cohete Maestro Súpersecreto#Pokémon de Jessie{{!}}{{n|Máquina Secreta del Equipo Rocket|Cohete Maestro Supersecreto}}}}
+{{Pokémon OA|Seedot, Zigzagoon y Whismur.png|1185|1173|Un Zigzagoon observa junto a su entrenador al cohete Talonflame2 aterrizar.}}
+{{Pokémon OA|Público del concurso (2).png|1383|1368|Zigzagoon es uno de los Pokémon que van a ver el Concurso Pokémon en persona y aparece entre el público.}}
+
+=== En las películas ===
+{{Pokémon OAP|Zigzagoon, Seedot y Shroomish.png|07|Zigzagoon es una de las especies Pokémon que habitan de forma salvaje en [[Ciudad LaRousse]].}}
+{{Pokémon OAP|Pokémon del mundo.jpg|09|Es uno de los Pokémon que aparecen en la introducción de la película.}}
+{{Pokémon OAP|Linoone, Zigzagoon y Shroomish.png|13|Aparecen en la película {{P|13|Zoroark: El Maestro de Ilusiones|Zoroark: El Maestro de Ilusiones}}, junto a otros Pokémon que habitan en ciudad Corona.}}
+{{Pokémon OAP|Pokémon asustados.png|17|Es uno de los Pokémon que son salvados por [[Xerneas (decimoséptima película)|Xerneas]] de ser destruidos.}}
+{{Pokémon OAP|Zigzagoon.png|19|Es uno de los Pokémon que habitan en un bosque donde se instalan [[Ash Ketchum|Ash]], [[Volcanion (decimonovena película)|Volcanion]], [[Magearna (decimonovena película)|Magearna]] y sus amigos, al inicio es algo tímido con los humanos pero después toma más confianza.}}
+
+=== En los cortos ===
+{{Pokémon OA|Zigzagoon.png|PK21|PK07/NE|Es una de las muchas especies de Pokémon que habitan el bosque.|EE=PK}}
+
+=== En otras animaciones ===
+{{Pokémon OAOA|TAV|03|Zigzagoon.png|Le pertenece al niño que tenía una batalla contra Bruno.}}
+{{Pokémon OAOA|VHIGH|05|Zigzagoon, Pidgey y Bidoof.png|Zigzagoon es uno de los Pokémon salvajes que [[Hatsune Miku|Miku Psíquica]] y [[Meloetta]] ven durante sus viajes.}}
+{{Pokémon OAOA|VEP|42|Zigzagoon.png|3 Zigzagoon aparecen comiendo las bayas.}}
+
+=== En el manga ===
+{{Pokémon OAM|PMS182 villa Raíz.png|182|Aparecen un Whismur y un Zigzagoon afuera de la casa de [[Ruby/Rubí]].}}
+{{Pokémon OAM|PMS204 Niños de Malvalona.png|204|Pertenece a uno de los niños de la [[Ciudad Malvalona]] para tener un combate contra [[Wattson/Erico]].}}
+{{Pokémon OAM|PMS226 Zigzagoon de Dominguera.png|226|Pertenece a una entrenadora [[dominguera]] y le gusta trepar árboles.}}
+{{Pokémon OAM|PMS227 Pokémon salvaje 2.png|227|Aparece cayendo de un árbol junto con otros Pokémon.}}
+{{Pokémon OAM2|PV007 Zigzagoon.png|PV007|Un Zigzagoon aparece engañando a [[Ash Ketchum|Ash]] y [[Goh]].}}
+{{Pokémon OAM2|MP19 Pokémon salvaje.png|MP19|Aparece jugando con otros Pokémon.}}
+
+=== En el JCC ===
+{{AP|Zigzagoon (TCG)}}
+
+== En otros idiomas ==
+*'''Alemán:''' Zigzachs
+*'''Chino simplificado''': {{idioma|zh|蛇紋熊|Shéwénxióng}}
+*'''Chino tradicional''': {{idioma|zh|蛇紋熊|Sèhmàhnhùhng}}
+*'''Coreano''': {{idioma|ko|지그제구리|Jigujaeguri}}
+*'''Francés:''' Zigzaton
+*'''Italiano:''' Zigzagoon
+
+== Anotaciones ==
+<references />
+
+[[Categoría:Pokémon con diferentes formas]]
+
+[[de:Zigzachs]]
+[[en:Zigzagoon (Pokémon)]]
+[[fr:Zigzaton]]
+[[it:Zigzagoon]]
+[[ja:ジグザグマ]]
+[[zh:蛇纹熊]]

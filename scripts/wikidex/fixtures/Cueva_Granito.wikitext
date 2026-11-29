@@ -1,0 +1,292 @@
+{{otros usos|Cueva Granito (campamento)|el [[Campamento|campamento o zona de recreo]] en [[Pokémon Mundo misterioso: Equipo de rescate rojo y Equipo de rescate azul|Pokémon Mundo misterioso]]}}
+{{Cueva
+| nombre = Cueva Granito
+| nombreinglés = Granite Cave
+| imagen ROZA = Cueva Granito ROZA.png
+| imagen E = Cueva Granito en Pokemon Esmeralda.png
+| imagen RZ = Cueva Granito 2.png
+| región = Hoenn
+| lugares = [[Ruta 106]] (norte)<br>[[Pueblo Azuliza]] (este) 
+| pisos = 3
+| generaciones = {{gen|3}} {{gen|6}}
+| mos = [[Golpe roca]] y [[destello]]
+| mapa = Cueva Granito mapa.png
+}}
+La '''Cueva Granito''' ('''''Granite Cave''''' en inglés; '''いしのどうくつ''' en japonés) es, como bien lo indica su nombre, una cueva situada al noroeste de [[Pueblo Azuliza]], que alberga diversos tipos de objetos y Pokémon.
+
+== Descripción ==
+El jugador deberá atravesarla para entregar a [[Máximo]] la carta entregada por el [[Sr. Peñas]]. Para lograr esto, es recomendable tener la [[MO05]] ([[Destello]]), la cual se obtiene al hablar con el [[Montañero]] que se encuentra cerca de la entrada. Pese a que dicha [[MO]] se puede recibir incluso antes de tener la [[Medalla Puño]], el movimiento solo se podrá usar luego de derrotar al líder [[Marcial]].
+Al final de la cueva estará [[Máximo]], quien en agradecimiento por el favor realizado, le otorgará al protagonista la [[MT47]] ([[Ala de acero]]) y luego se irá.
+
+== Pokémon ==
+=== Tercera generación ===
+==== Planta baja (zona 1 y 2) ====
+{{TP/Encabezado|Tipo = Cueva}}
+{{TP/Encabezado/Caminando}}
+{{TP/Entrada RZE|Makuhita|Sí|Sí|Sí|6 - 10|50%|Tipo = Cueva}}
+{{TP/Entrada RZE|Zubat|Sí|Sí|Sí|7 - 8|30%|Tipo = Cueva}}
+{{TP/Entrada RZE|Abra|Sí|Sí|Sí|8|10%|Tipo = Cueva}}
+{{TP/Entrada RZE|Geodude|Sí|Sí|Sí|6 - 9|10%|Tipo = Cueva|Último = Sí}}
+{{TP/Fin}}
+
+==== Sótano 1 ====
+{{TP/Encabezado|Tipo = Cueva}}
+{{TP/Encabezado/Caminando}}
+{{TP/Entrada RZE|Aron|Sí|Sí|Sí|9 - 11|40%|Tipo = Cueva}}
+{{TP/Entrada RZE|Zubat|Sí|Sí|Sí|9 - 10|30%|Tipo = Cueva}}
+{{TP/Entrada RZE|Abra|Sí|Sí|Sí|9|10%|Tipo = Cueva}}
+{{TP/Entrada RZE|Makuhita|Sí|Sí|Sí|10 - 11|10%|Tipo = Cueva}}
+{{TP/Entrada RZE|Mawile|Sí|No|No|9 - 11|10%|Tipo = Cueva}}
+{{TP/Entrada RZE|Sableye|No|Sí|Sí|9 - 11|10%|Tipo = Cueva|Último = Sí}}
+{{TP/Fin}}
+
+==== Sótano 2 ====
+{{TP/Encabezado|Tipo = Cueva}}
+{{TP/Encabezado/Caminando}}
+{{TP/Entrada RZE|Aron|Sí|Sí|Sí|10 - 12|40%|Tipo = Cueva}}
+{{TP/Entrada RZE|Zubat|Sí|Sí|Sí|10 - 11|30%|Tipo = Cueva}}
+{{TP/Entrada RZE|Mawile|Sí|No|No|10 - 12|20%|Tipo = Cueva}}
+{{TP/Entrada RZE|Sableye|No|Sí|Sí|10 - 12|20%|Tipo = Cueva}}
+{{TP/Entrada RZE|Abra|Sí|Sí|Sí|10|10%|Tipo = Cueva|Último = Sí}}
+{{TP/Encabezado/Utilizando golpe roca}}
+{{TP/Entrada RZE|Geodude|Sí|Sí|Sí|5 - 20|70%|Tipo = Cueva}}
+{{TP/Entrada RZE|Nosepass|Sí|Sí|Sí|10 - 20|30%|Tipo = Cueva|Último = Sí}}
+{{TP/Fin}}
+
+=== Sexta generación ===
+==== Planta baja ====
+{{TP/Encabezado|Tipo = Cueva|ROZA = Sí}}
+{{TP/Encabezado/Caminando}}
+{{TP/Entrada ROZA|Makuhita|Sí|Sí|9 - 12|40%|Tipo = Cueva}}
+{{TP/Entrada ROZA|Zubat|Sí|Sí|9 - 12|40%|Tipo = Cueva}}
+{{TP/Entrada ROZA|Abra|Sí|Sí|10 - 12|15%|Tipo = Cueva}}
+{{TP/Entrada ROZA|Geodude|Sí|Sí|10 - 12|5%|Tipo = Cueva|Último = Sí}}
+{{TP/Encabezado/Encuentro de horda|Tipo = Cueva}}
+{{TP/Entrada ROZA|Zubat|Sí|Sí|6|60%|Tipo = Cueva}}
+{{TP/Entrada ROZA|Makuhita|Sí|Sí|6|35%|Tipo = Cueva}}
+{{TP/Entrada ROZA horda mixta|Geodude|1|Makuhita|4|Sí|Sí|6|5%|Último = Sí}}
+{{TP/Encabezado/DexNav}}
+{{TP/Entrada ROZA|Axew|Sí|Sí|12|-|Tipo = Cueva}}
+{{TP/Entrada ROZA|Onix|Sí|Sí|12|-|Tipo = Cueva}}
+{{TP/Entrada ROZA|Timburr|Sí|Sí|12|-|Tipo = Cueva|Último = Sí}}
+{{TP/Fin}}
+
+==== Sótano 1 ====
+{{TP/Encabezado|Tipo = Cueva|ROZA = Sí}}
+{{TP/Encabezado/Caminando}}
+{{TP/Entrada ROZA|Zubat|Sí|Sí|10 - 12|30%|Tipo = Cueva}}
+{{TP/Entrada ROZA|Abra|Sí|Sí|10 - 12|30%|Tipo = Cueva}}
+{{TP/Entrada ROZA|Makuhita|Sí|Sí|10 - 12|30%|Tipo = Cueva}}
+{{TP/Entrada ROZA|Aron|Sí|Sí|10 - 12|10%|Tipo = Cueva|Último = Sí}}
+{{TP/Encabezado/Encuentro de horda|Tipo = Cueva}}
+{{TP/Entrada ROZA|Zubat|Sí|Sí|6|60%|Tipo = Cueva}}
+{{TP/Entrada ROZA|Aron|Sí|Sí|6|40%|Último = Sí}}
+{{TP/Encabezado/DexNav}}
+{{TP/Entrada ROZA|Axew|Sí|Sí|12|-|Tipo = Cueva}}
+{{TP/Entrada ROZA|Onix|Sí|Sí|12|-|Tipo = Cueva}}
+{{TP/Entrada ROZA|Timburr|Sí|Sí|12|-|Tipo = Cueva|Último = Sí}}
+{{TP/Fin}}
+
+==== Sótano 2 ====
+{{TP/Encabezado|Tipo = Cueva|ROZA = Sí}}
+{{TP/Encabezado/Caminando}}
+{{TP/Entrada ROZA|Aron|Sí|Sí|10 - 12|30%|Tipo = Cueva}}
+{{TP/Entrada ROZA|Zubat|Sí|Sí|10 - 12|30%|Tipo = Cueva}}
+{{TP/Entrada ROZA|Abra|Sí|Sí|10 - 12|20%|Tipo = Cueva}}
+{{TP/Entrada ROZA|Mawile|Sí|No|10 - 12|20%|Tipo = Cueva}}
+{{TP/Entrada ROZA|Sableye|No|Sí|10 - 12|20%|Tipo = Cueva|Último = Sí}}
+{{TP/Encabezado/Encuentro de horda|Tipo = Cueva}}
+{{TP/Entrada ROZA|Zubat|Sí|Sí|6|60%|Tipo = Cueva}}
+{{TP/Entrada ROZA|Aron|Sí|Sí|6|35%|Tipo = Cueva}}
+{{TP/Entrada ROZA|Mawile|Sí|No|6|5%|Tipo = Cueva}}
+{{TP/Entrada ROZA|Sableye|No|Sí|6 - 12|5%|Último = Sí}}
+{{TP/Encabezado/Utilizando golpe roca}}
+{{TP/Entrada ROZA|Geodude|Sí|Sí|10 - 12|84%|Tipo = Cueva}}
+{{TP/Entrada ROZA|Nosepass|Sí|Sí|10 - 12|16%|Tipo = Cueva|Último = Sí}}
+{{TP/Encabezado/DexNav}}
+{{TP/Entrada ROZA|Axew|Sí|Sí|12|-|Tipo = Cueva}}
+{{TP/Entrada ROZA|Onix|Sí|Sí|12|-|Tipo = Cueva}}
+{{TP/Entrada ROZA|Timburr|Sí|Sí|12|-|Tipo = Cueva|Último = Sí}}
+{{TP/Fin}}
+
+== Objetos ==
+
+=== Tercera generación ===
+
+{{TP/Encabezado/Objeto|Tipo = Cueva}}
+{{TP/Objeto|MO05|En la planta baja, la entrega un [[montañero]] cerca de la entrada.|[[Destello]]|MO = normal|Tipo = Cueva}}
+{{TP/Objeto|Cuerda huida|En la planta baja, al oeste de la entrada.|Imagen = Sí|Tipo = Cueva}}
+{{TP/Objeto|Poké Ball|En el sótano 1, al sur de una pendiente.|Imagen = Sí|Tipo = Cueva}}
+{{TP/Objeto|Piedra eterna|
+*En el sótano 2, en la roca encima de la plataforma en el centro. ''[[Objeto oculto]]''
+*En el sótano 2, en la roca cerca del caramelo raro. ''[[Objeto oculto]]''|x2|Imagen = Sí|Tipo = Cueva}}
+{{TP/Objeto|MT47|La regala [[Máximo]] como agradecimiento por haberle entregado la [[Carta (objeto clave)|Carta]].|[[Ala de acero]]|MT = acero|Tipo = Cueva}}
+{{TP/Objeto|Repelente|En el sótano 2, debajo de las dos primeras zonas de suelo agrietado.|Imagen = Sí|Tipo = Cueva}}
+{{TP/Objeto|Caramelo raro|En el sótano 2, debajo de la escalera, pasando las tres zonas de suelo agrietado.|Imagen = Sí|Tipo = Cueva|Último = Sí}}
+{{TP/Fin}}
+
+=== Sexta generación ===
+
+{{TP/Encabezado/Objeto|Tipo = Cueva}}
+{{TP/Objeto|MT70|La regala un montañero en la planta baja, cerca de la rampa.|[[Destello]]|MT = normal|Tipo = Cueva}}
+{{TP/Objeto|MT51|La regala [[Máximo]] como agradecimiento por haberle entregado la [[Carta a Máximo]].|[[Ala de acero]]|MT = acero|Tipo = Cueva}}
+{{TP/Objeto|Cuerda huida|
+*En el sótano 1, nada más bajar las escaleras de la planta baja.
+*En el sótano 2, al este de un montañero.|x2|Imagen = Sí|Tipo = Cueva}}
+{{TP/Objeto|Poké Ball|En el sótano 1, en un camino sin salida al lado de una pequeña roca.|Imagen = Sí|Tipo = Cueva}}
+{{TP/Objeto|Antiparalizador|En el sótano 1, a la izquierda de la [[Poké Ball]]. ''[[Objeto oculto]]''|Imagen = Sí|Tipo = Cueva}}
+{{TP/Objeto|Defensa X|En una pequeña parte del sótano 2, accesible desde el noreste del sótano 1. ''[[Objeto oculto]]''|Imagen = Sí|Tipo = Cueva}}
+{{TP/Objeto|Repelente|En el sótano 2, accesible desde el noroeste del sótano 1.|Imagen = Sí|Tipo = Cueva}}
+{{TP/Objeto|Superpoción|En el sótano 2, accesible desde el norte del sótano 1. ''[[Objeto oculto]]''|Imagen = Sí|Tipo = Cueva}}
+{{TP/Objeto|Caramelo raro|En el sótano 2, en la roca solitaria del norte.|Imagen = Sí|Tipo = Cueva}}
+{{TP/Objeto|MT65|En el sótano 2, a la izquierda de la roca solitaria del norte.|[[Garra umbría]]|MT = fantasma|Tipo = Cueva}}
+{{TP/Objeto|Steelixita|En el sótano 2, a la derecha de la roca solitaria del norte.|Imagen = Sí|Tipo = Cueva}}
+{{TP/Objeto|Piedra eterna|En el sótano 2, dentro de la gran roca solitaria entre la [[MT65]] y la [[Steelixita]]. ''[[Objeto oculto]]''|Imagen = Sí|Tipo = Cueva}}
+{{TP/Objeto|Fragmento de meteorito|En la sala de las pinturas, lo entrega [[Tristana]] tras vencerla durante el Episodio Delta.|Objeto clave = Sí|Imagen = Sí|Tipo = Cueva|Último = Sí}}
+{{TP/Fin}}
+
+==== Usando golpe roca ====
+{{TP/Encabezado/Objeto|Tipo = Cueva}}
+{{TP/Objeto|Perla grande|Se encuentra al azar usando [[golpe roca]].|Imagen = Sí|Tipo = Cueva}}
+{{TP/Objeto|Éter|Se encuentra al azar usando [[golpe roca]].|Imagen = Sí|Tipo = Cueva}}
+{{TP/Objeto|Piedra dura|Se encuentra al azar usando [[golpe roca]].|Imagen = Sí|Tipo = Cueva}}
+{{TP/Objeto|Escama corazón|Se encuentra al azar usando [[golpe roca]].|Imagen = Sí|Tipo = Cueva}}
+{{TP/Objeto|Éter máximo|Se encuentra al azar usando [[golpe roca]].|Imagen = Sí|Tipo = Cueva}}
+{{TP/Objeto|Revivir máximo|Se encuentra al azar usando [[golpe roca]].|Imagen = Sí|Tipo = Cueva}}
+{{TP/Objeto|Gema normal|Se encuentra al azar usando [[golpe roca]].|Imagen = Sí|Tipo = Cueva}}
+{{TP/Objeto|Perla (objeto){{!}}Perla|Se encuentra al azar usando [[golpe roca]].|Imagen = Perla|Tipo = Cueva}}
+{{TP/Objeto|Revivir|Se encuentra al azar usando [[golpe roca]].|Imagen = Sí|Tipo = Cueva}}
+{{TP/Objeto|Arena fina|Se encuentra al azar usando [[golpe roca]].|Imagen = Sí|Tipo = Cueva}}
+{{TP/Objeto|Trozo estrella|Se encuentra al azar usando [[golpe roca]].|Imagen = Sí|Tipo = Cueva|Último = Sí}}
+{{TP/Fin}}
+
+== Personas ==
+En esta ruta sólo hay 1 persona, la cual, no es entrenador. Los comentarios de ésta son los siguientes:
+* '''[[Montañero]]''': Oye, tú. Aquí dentro está muy oscuro. No va a ser fácil explorar esto. Ese tipo que vino antes... [[Máximo Peñas|MÁXIMO]] se llamaba... Él sabía cómo usar [[Destello|destello]], así que no ha debido de tener problemas... Pero nosotros, los montañeros, estamos siempre dispuestos a echar una mano... ¡o dos! Así que toma, es para ti.<br>Enseña el movimiento de [[MO]] destello a un Pokémon y úsalo. Podrás alumbrar incluso las cuevas oscuras como boca de lobo. Pero, para usarlo, necesitas la medalla del [[Gimnasio Pokémon de Pueblo Azuliza|gimnasio de Azuliza]].
+
+=== Pokémon Rubí Omega y Zafiro Alfa ===
+En esta ruta hay 3 personas, las cuales, una no es entrenador. Los comentarios de ésta son los siguientes:
+* '''Montañero''': Oye, tú. Aquí dentro está muy oscuro. No va a ser fácil explorar esto. ¿Sabes qué? El lema de los Montañeros es ayudar a cualquier persona en apuros que se cruce en su camino. Así que toma esto. (...) Enseña el movimiento Destello a un Pokémon y, al usarlo, podrás alumbrar incluso las cuevas más oscuras.
+
+==== Entrenadores ====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| Entrenador = Ruinamaníaco
+| GenEntr = ROZA
+| Nombre = Constantino
+| Desafío = Según parece, las pinturas rupestres que se hallan en esta cueva relatan lo acontecido en Hoenn hace un montón de años.
+| Perder = Vaya, se puede decir que me has ayudado a saciar mi sed de conocimientos.
+| Después = Estudiar la historia nos permite aprender de las personas que pasaron a formar parte de ella.
+| Ganancias = 420
+|-
+| P1 = Sandshrew
+| GP1 = ♂
+| NvP1 = 15
+| T1P1 = Tierra
+| HabP1 = Velo arena
+| M1P1 = Magnitud
+| M2P1 = Desenrollar
+| M3P1 = Giro rápido
+| M4P1 = Corte furia
+| EP1 = 192
+}}
+{{TE/Entrenador
+| Entrenador = Montañero
+| GenEntr = ROZA
+| Nombre = Salva
+| Desafío = ¡Uehee! Me dirigía al Auditorio ese de los concursos, pero me he perdío, mire usted. ¡Seré cazurro!
+| Perder = ¡Madre mía! ¿Y ahora qué hago? ¡Que no me pase na!
+| Después = Ay, la madre del cordero... Y yo que iba to listo para participar en el Gran Concurso ese... ¡Se iba a rendir el público a mis pies, fíjese! Y no por el tufillo a choto que despiden, precisamente.
+| Ganancias = 480
+|-
+| P1 = Geodude
+| GP1 = ♂
+| NvP1 = 15
+| T1P1 = Roca
+| T2P1 = Tierra
+| HabP1 = Robustez
+| M1P1 = Desenrollar
+| M2P1 = Magnitud
+| M3P1 = Pulimento
+| M4P1 = Chapoteo lodo
+| EP1 = 192
+}}
+
+==== Durante el Episodio Delta ====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| Entrenador = Tristana
+| GenEntr = ROZA
+| Nombre = 
+| Desafío = ¿Eh? Vaya... Nuestros caminos no dejan de cruzarse, <nombre del jugador>. ¿A ti también te han causado impresión estas pinturas? ¿O acaso te interesa más esto? Mira: son Fragmentos de Meteorito, fuente de poder del Pokémon legendario que habita en los cielos. Me da en la nariz que tienes algo especial... Me gustaría confirmar mis sospechas... ¡Prepárate para combatir! ¿Estás listo/a?<br>'''Sí:''' ¡Tal como esperaba! ¡Vamos! ¡Muéstrame de todo lo que sois capaces tu equipo Pokémon y tú!<br>'''No:''' Nada, como quieras... Tómate tu tiempo. Quisiera ver de lo que eres capaz, así que te estaré esperando.
+| Perder = ¡Sí, señor! ¡Bien hecho! Has hecho honor a tu fama. 
+| Después = ¡Bien hecho! ¡Sensacional! ¡Has estado más que genial, <nombre del jugador>! Creo que te mereces este Fragmento de Meteorito.<br>Ese Meteorito brillante que tienes... No sé que es, pero... desprende algo extraño... Puedo sentirlo. Creo que deberías mantenerlo a buen recaudo junto con ese Fragmento de Meteorito que te acabo de dar. ... ... Dime... ¿Qué ideales te mueven a actuar así? ¿Hasta qué punto crees en ellos? Ya vale, Felicia. Mira que eres pesadita a veces. ¿Adónde quieres ir ahora? 
+| Ganancias = 5700
+|-
+| P1 = Tyrantrum 
+| GP1 = ♂
+| NvP1 = 55
+| T1P1 = Roca
+| T2P1 = Dragón
+| ObjP1 =
+| HabP1 = Mandíbula fuerte
+| M1P1 = Roca afilada
+| M2P1 = Garra dragón
+| M3P1 = Terremoto
+| M4P1 = Triturar
+| EP1 = 2145
+|-
+| P2 = Altaria
+| GP2 = ♀
+| NvP2 = 55
+| T1P2 = Dragón
+| T2P2 = Volador
+| ObjP2 =
+| HabP2 = Cura natural
+| M1P2 = Pulso dragón
+| M2P2 = Fuerza lunar
+| M3P2 = Lanzallamas
+| M4P2 = Vozarrón
+| EP2 = 2026
+|-
+| P3 = Salamence
+| GP3 = ♂
+| NvP3 = 57
+| T1P3 = Dragón
+| T2P3 = Volador
+| ObjP3 =
+| HabP3 = Intimidación
+| M1P3 = Garra dragón
+| M2P3 = Triturar
+| M3P3 = Colmillo ígneo
+| M4P3 = Colmillo rayo
+| EP3 = 3297
+}}
+
+== Información del mapa ==
+En Pokémon Rubí Omega y Pokémon Zafiro Alfa la función [[CartoNav]] dice: «''Cueva famosa por sus pinturas rupestres que datan de hace miles de años.''»
+
+== En el anime ==
+[[Archivo:EP298 Cueva.jpg|frame|'''Cueva Granito''' en el [[anime]].]]
+En el [[anime]], la '''Cueva Granito''' se puede apreciar en el episodio {{EP|298|Un problema con muchos agujeros|Problemas en la cueva}}, donde [[Ash Ketchum|Ash]], [[May/Aura (anime)]], [[Max]] y [[Brock (anime)|Brock]] se adentran en ella para buscar a [[Máximo Peñas|Steven/Máximo]] (al igual que en los videojuegos). Pero caen por un agujero hecho por el [[Equipo Rocket/Team Rocket (anime)]], dividiéndose en tres grupos: Max, [[Meowth (Equipo Rocket/Team Rocket)|Meowth]] y [[Pikachu de Ash|Pikachu]]; [[James]], Ash y Brock; y [[Jessie]] y May/Aura.
+
+Después de diversos sucesos, vuelven a encontrarse, y el {{N|Equipo|Team}} Rocket es derrotado por el [[hiperrayo]] del [[Aggron]] de Steven/Máximo.
+
+== En el manga ==
+La '''Cueva Granito''' aparece en el [[manga]] [[Pocket Monsters Special]], desde el capítulo {{CPMS|194|Contra Mawile|VS Mawile}} hasta el capítulo {{CPMS|197|Contra Hariyama|VS Hariyama}}.
+
+== En el TCG ==
+{{TCG/Encabezado|nombre=Cueva Granito|tipo=planta}}
+{{TCG/Carta|nombre=[[Cueva Granito (TCG)|Cueva Granito]]|tipo=estadio|expansión=Escarlata y Púrpura (TCG): Rivales Predestinados|rareza=Infrecuente|num=166/182|Última=Sí}}
+{{TCG/Fin}}
+
+{{Hoenn}}
+
+[[Categoría:Cuevas y montañas de Hoenn|Granito]]
+
+[[de:Granithöhle]]
+[[en:Granite Cave]]
+[[fr:Grotte Granite]]
+[[it:Grotta Pietrosa]]
+[[ja:いしのどうくつ]]
+[[zh:石之洞窟]]

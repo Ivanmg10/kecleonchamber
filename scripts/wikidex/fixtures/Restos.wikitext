@@ -1,0 +1,152 @@
+{{Objeto
+| nombre = Restos
+| nombreinglés = Leftovers
+| nombrejaponés = {{ja|たべのこし|Tabe no Koshi}}
+| ilustración = Restos EP.png
+| generación = Segunda
+| compra = No está a la venta
+| venta = 100<ref>Antes de la [[séptima generación]]</ref> {{PM|Blanco}}<br />
+200<ref>Al venderlo a la [[Compradores especializados|sirvienta]] de la la [[Ruta 5 (Teselia)|Ruta 5]] en [[Pokémon Negro 2 y Pokémon Blanco 2]]</ref> {{PM|Blanco}}<br />
+2000<ref>A partir de la [[séptima generación]]</ref>
+| grupo = Objetos curativos
+}}
+Los '''Restos''', llamados así tanto en Hispanoamérica como en España ('''''Leftovers''''' en inglés; '''{{ja|たべのこし|Tabe no Koshi}} ''Restos de comida''''' en japonés), son un [[objeto curativo]] introducido en la [[segunda generación]].
+
+== Efecto ==
+Al final de cada turno, el Pokémon que lo lleve equipado recuperará la decimosexta parte (1/16) de sus [[PS]] máximos. Si el portador está bajo los efectos de [[anticura]] o el usuario tiene los PS al máximo, el objeto no se activará.
+
+== Sprites ==
+<div class="cajaflexible">
+{{Sprite persona|{{gen|3}} - {{gen|8}}|Restos.png}}
+{{Sprite persona|DBPRDW|Restos (Dream World).png|ancho=50px}}
+{{Sprite persona|ESPU|Restos EP.png|ancho=80px}}
+{{Sprite persona|LPZA|Restos LPZA.png|ancho=80px}}
+{{Sprite persona|UNITE|Restos UNITE.png|ancho=80px}}
+</div>
+
+== Obtención ==
+; [[Pokémon Oro y Pokémon Plata|Pokémon Oro, Pokémon Plata]] y [[Pokémon Cristal]]
+* Se encuentran en la papelera del restaurante de [[Ciudad Azulona]] (objeto oculto).
+* Equipados en [[Snorlax]] salvajes con una probabilidad del 33%.
+* Equipados en [[Snorlax]] o [[Clefable]] transferidos desde [[Pokémon Rojo y Pokémon Azul|Pokémon Rojo, Pokémon Azul]] o [[Pokémon Amarillo]].
+
+; [[Pokémon Rubí y Pokémon Zafiro|Pokémon Rubí, Pokémon Zafiro]] y [[Pokémon Esmeralda]]
+* Se encuentran en una de las papeleras del [[S.S. Marea]] (objeto oculto).
+* Es una de las posibles recompensas por ganar 7 combates seguidos en la [[Torre Batalla (Hoenn)|Torre Batalla]], a partir del combate 36 ganado (solo en Rubí y Zafiro).
+* Se pueden canjear en el [[Frente Batalla (Hoenn)|Frente Batalla]] por 48 [[PB]] (solo en Esmeralda).
+* Es uno de los objetos que puede obtener un Pokémon con la habilidad [[recogida]] (al nivel 81-100 con 1% de probabilidad de que los recoja solo en Esmeralda).
+
+; [[Pokémon Rojo Fuego y Pokémon Verde Hoja]]
+* Se encuentran en el lugar donde estaba el [[Snorlax]] en la [[Ruta 12 (Kanto)|Ruta 12]] y el de la [[Ruta 16 (Kanto)|Ruta 16]]. Únicamente se pueden conseguir situándose justo encima de donde estaban y usando el [[buscaobjetos]] (objeto oculto).
+
+; [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]] y [[Pokémon Platino]]
+* Se encuentran en la [[Calle Victoria (Sinnoh)|Calle Victoria]] accesible después de conseguir la [[Pokédex Nacional]].
+* Equipados en [[Munchlax]] salvajes con una probabilidad del 100%.
+* Es uno de los objetos que puede obtener un Pokémon con la habilidad [[recogida]] (al nivel 81-100 con 1% de probabilidad de que los recoja).
+* Se pueden canjear en la tienda de [[Pokémon Battle Revolution]] por 7200 [[Pokévale]]s y transferirlos a través de [[Regalo Misterioso]].
+
+; [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver]]
+* Equipados en [[Snorlax]] salvajes con una probabilidad del 100%.
+* Equipados en el [[Swalot]] de [[Koga]], se puede usar movimientos como [[ladrón]] o [[antojo]] para quitárselos, pero quitándole/cambiándole su habilidad [[viscosidad]] antes.
+* Es uno de los objetos que puede obtener un Pokémon con la habilidad [[recogida]] (al nivel 81-100 con 1% de probabilidad de que los recoja).
+* Equipados en los [[Munchlax]] salvajes de la [[Vía Campeón]] del [[Pokéwalker]].
+* Se pueden canjear en la tienda de [[Pokémon Battle Revolution]] por 7200 [[Pokévale]]s y transferirlos a través de [[Regalo Misterioso]].
+
+; [[Pokémon Negro y Pokémon Blanco]]
+* Se encuentran en un cubo de basura del [[Puente Villa]].
+* Equipado en el [[Munchlax]] que un hombre intercambia por un [[Cinccino]] en [[Pueblo Arenisca]] (solo en verano).
+* Es uno de los objetos que puede obtener un Pokémon con la habilidad [[recogida]] (al nivel 81-100 con 1% de probabilidad de que los recoja).
+
+; [[Pokémon Negro 2 y Pokémon Blanco 2]] 
+* Se encuentran en las [[Cloacas Porcelana]] al este del enfermero.
+* Es uno de los objetos que puede obtener un Pokémon con la habilidad [[recogida]] (al nivel 81-100 con 1% de probabilidad de que los recoja).
+
+; [[Pokémon X y Pokémon Y]]
+* Se encuentran en la [[Ruta 12 (Kalos)|Ruta 12]], al suroeste del [[Rancho Skiddo]] (se necesita [[corte]]).
+* Es uno de los objetos que puede obtener un Pokémon con la habilidad [[recogida]] (al nivel 81-100 con 1% de probabilidad de que los recoja).
+
+; [[Pokémon Rubí Omega y Zafiro Alfa]]
+* Se encuentran detrás de un contenedor en la bodega del [[S.S. Marea]].
+* Es uno de los objetos que puede obtener un Pokémon con la habilidad [[recogida]] (al nivel 81-100 con 1% de probabilidad de que los recoja).
+
+; [[Pokémon Sol y Pokémon Luna|Pokémon Sol, Pokémon Luna]], [[Pokémon Ultrasol y Pokémon Ultraluna]]
+* Se puede canjear en el Servicio de Intercambio del [[Estadio Royale]] por 48 [[PB]].
+* Equipado en [[Munchlax]] y [[Snorlax]] salvajes con una probabilidad del 100%.
+* Es uno de los objetos que puede obtener un Pokémon con la habilidad [[recogida]] (con 1% de probabilidad de que los recoja).
+
+; [[Pokémon Espada y Pokémon Escudo]]
+* Se consigue en la [[Silla del Gigante]] en el [[Área Silvestre]].
+* Puede caer al sacudir árboles de bayas en la [[Cornisa de Artejo]], el [[Espejo del Gigante]], el [[Gorro del Gigante]], el [[Lago del Enfado]], la [[Ribera de Pistón]] y el [[Valle Entrepuentes]].
+* Es uno de los objetos que puede obtener un Pokémon con la habilidad [[recogida]] (al nivel 21-100 con 1% de probabilidad de que los recoja).
+
+; [[Pokémon Diamante Brillante y Pokémon Perla Reluciente]]
+* Se encuentran en la [[Caverna Glaciar (Sinnoh)|Caverna Glaciar]] de las [[Grutas del Subsuelo]].
+* Se encuentran en la zona de la [[Calle Victoria (Sinnoh)|Calle Victoria]] accesible después de conseguir la [[Pokédex Nacional]].
+* Es uno de los objetos que puede obtener un Pokémon con la habilidad [[recogida]] (al nivel 21-100 con 1% de probabilidad de que los recoja).
+
+; [[Pokémon Escarlata y Pokémon Púrpura]]
+* Se encuentra detrás de un vendedor en la zona central de [[Pueblo Mestura]].
+* A la venta en el [[Delibazar]] de [[Ciudad Cántara]] por 20.000{{PM}} o 20.000 [[PL]].
+* Es uno de los objetos que puede obtener un Pokémon con la habilidad [[recogida]] (al nivel 21-100 con 1% de probabilidad de que los recoja).
+* Se puede fabricar en la [[impresora de objetos]] de la [[Sala del Club de la Liga]]. {{EDI}}
+
+=== En otros videojuegos ===
+; [[Pokémon Colosseum]]
+* Se puede canjear en el [[Monte Batalla]] por 10.000 [[Pokévale]]s.
+
+; [[Pokémon XD: Tempestad oscura]]
+* Recogidos por un Pokémon con la habilidad [[recogida]] (al nivel 81-100 con 1% de probabilidad de que los recoja).
+
+; [[Pokémon: Magikarp Jump]]
+* En Pokémon: Magikarp Jump, los Restos son el objeto asociado a [[Snorlax]] y se pueden comprar en la tienda por 500 [[Archivo:Diamante MJ.png|30px|Diamantes]].
+
+; [[Pokémon UNITE]]
+* Es un objeto predeterminado. Es un [[Objeto equipado (Pokémon UNITE)|objeto equipado]] que restablece un 2% de los [[PS]] máximos por segundo al no estar en combate. Aumenta los PS y la recuperación de PS.
+
+== En el manga ==
+[[Archivo:PMS307 Sceptile utilizando Restos.jpg|thumb|Restos en [[Pocket Monsters Special]].]]
+Los '''Restos''' aparecen por primera vez en {{CPMS|307}} de [[Pocket Monsters Special]], siendo usado por el [[Sceptile de Emerald/Esmeralda]] para curarse durante el combate contra el [[Glalie de Sabino]].
+
+== En productos ==
+Los ''Restos'' es la inspiración de uno de los [[Pokémon Sitting Cuties#Accesorios|llaveros de Pokémon Fit]]. 
+<gallery >
+Restos Llavero de peluche de Pokémon Fit.jpg|Llavero inspirado en los ''Restos'' 
+</gallery >
+
+== En el JCC ==
+=== En el JCC Pokémon ===
+Los Restos aparecen en el [[Juego de Cartas Coleccionables Pokémon]] por primera vez como [[carta de objeto]] en la expansión [[Grandes Encuentros]]. Las cartas en las que aparecen los Restos son las siguientes:
+
+{{TCG/Encabezado|nombre=Restos|tipo=fuego}}
+{{TCG/Carta|nombre=[[Restos (TCG)|Restos]]|tipo=objeto|expansión=Diamante & Perla (TCG): Grandes Encuentros|rareza=Infrecuente|num=99/106
+|expansión2=Escarlata y Púrpura (TCG): 151|rareza2=Infrecuente|num2=162/165}}
+{{TCG/Fin}}
+
+=== En el JCC Pokémon Pocket ===
+Los Restos aparecen en el [[Juego de Cartas Coleccionables Pokémon Pocket]] como [[carta de herramienta]] en la expansión [[Arboleda de Eevee]]. Las cartas en las que aparecen los Restos son las siguientes:
+
+{{TCGP/Encabezado|nombre=Restos|tipo=fuego}}
+{{TCGP/Carta|nombre=[[Restos (TCG Pocket)|Restos]]|tipo=herramienta|expansión=Arboleda de Eevee (TCG Pocket)|rareza=Rombo x2|num=067/069}}
+{{TCGP/Fin}}
+
+== En otros idiomas ==
+*'''Alemán:''' Überreste
+*'''Chino simplificado:''' {{idioma|zh|吃剩的东西|Chīshèng-de Dōngxi}}
+*'''Chino tradicional:''' {{idioma|zh|吃剩的東西|Heksihng-dīk Dūngsāi}}
+*'''Coreano:''' {{idioma|ko|먹다남은음식|Meokda Nameun Eumsik}}
+*'''Francés:''' Restes
+*'''Italiano:''' Avanzi
+
+== Similitudes ==
+* [[Campana concha]]
+* [[Lodo negro]]
+
+== Anotaciones ==
+<references />
+
+[[de:Überreste]]
+[[en:Leftovers]]
+[[fr:Restes]]
+[[it:Avanzi]]
+[[ja:たべのこし]]
+[[zh:吃剩的东西（道具）]]

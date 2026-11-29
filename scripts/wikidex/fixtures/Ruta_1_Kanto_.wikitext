@@ -1,0 +1,462 @@
+{{Ruta
+| nombre = Ruta 1
+| nombreinglés = Route 1
+| imagen LGPE = Ruta 1 LGPE.png
+| imagen HGSS = Ruta 1 HGSS.png
+| imagen RfVh = Ruta 1 RFVH.png
+| imagen OPC = Ruta 1 (OPC).png
+| imagen RAA = Ruta 1 (RAAm).png
+| región = Kanto 
+| lugares = [[Ciudad Verde]] (norte)<br/>[[Pueblo Paleta]] (sur)
+| mapa = Ruta 1 mapa.gif
+| clima = {{Clima despejado}}
+| tipo = {{Ruta terrestre|Kanto}}
+| mos = Ninguna
+| anterior =
+| siguiente = 2 (Kanto){{!}}Ruta 2
+}}
+
+La '''Ruta 1''' es una [[ruta terrestre]] que se encuentra en el oeste de [[Kanto]]. Limita al norte con [[Ciudad Verde]] y al sur con [[Pueblo Paleta]]. Es la primera ruta por la que pasan los entrenadores principiantes que acaban de recibir su [[Pokémon inicial|primer Pokémon]] en el laboratorio del [[Profesor Oak]].
+
+== Descripción ==
+La Ruta 1 está rodeada por árboles, y algunas piedras y rocas en la primera generación, que limitan el paso; además, hay unos desniveles que obligan a los entrenadores a pasar por las zonas de hierba, teniendo así encuentros con [[Pokémon salvaje]]s.
+
+Los entrenadores que van en dirección contraria, de [[Ciudad Verde]] a [[Pueblo Paleta]], pueden evitar dichos encuentros saltando fácilmente los desniveles (que solo pueden ser sobrepasados en sentido de bajada).
+
+En la Ruta 1, después de pasar la primera zona, el camino adopta la forma de una "S". Al pasar la tercera y cuarta zona, cuya hierba se encuentra en la parte derecha, se llega a [[Ciudad Verde]].
+
+=== Diferencias entre generaciones ===
+La Ruta 1 en las generaciones [[Primera generación|primera]] y [[Segunda generación|segunda]] es idéntica, incluso en los Pokémon que se pueden hallar y exceptuando el hecho de que en la primera generación hay zonas de hierba al este de la ruta. En Pokémon Rojo Fuego y Pokémon Verde Hoja, la zona de hierba en la parte este ha sido sustituida por árboles.
+
+<gallery widths="190px">
+Imagen:Ruta 1 (RAAm).png|[[Primera generación]] ({{RA}}).
+Imagen:Ruta 1 Amarillo.png|[[Primera generación]] ({{Am}}).
+Imagen:Ruta 1 (OPC).png|[[Segunda generación]] ({{OPC}}).
+Imagen:Ruta 1 RFVH.png|[[Tercera generación]] ({{RFVH}}).
+Imagen:Ruta 1 HGSS.png|[[Cuarta generación]] ({{HGSS}}).
+</gallery>
+
+== Pokémon ==
+Los [[Pokémon salvaje]]s de esta ruta son:
+
+=== Primera generación ===
+{{TP/Encabezado}}
+{{TP/Encabezado/En la hierba}}
+{{TP/Entrada RAAm|Pidgey|Sí|Sí|No|2 - 5|55%}}
+{{TP/Entrada RAAm|Rattata|Sí|Sí|No|2 - 4|45%}}
+{{TP/Entrada RAAm|Pidgey|No|No|Sí|2 - 7|70%}}
+{{TP/Entrada RAAm|Rattata|No|No|Sí|2 - 4|30%|Último = Sí}}
+{{TP/Fin}}
+
+=== Segunda generación ===
+{{TP/Encabezado}}
+{{TP/Encabezado/En la hierba|Por la mañana}}
+{{TP/Entrada OPC|Pidgey|Sí|Sí|Sí|2 - 4|45%}}
+{{TP/Entrada OPC|Rattata|Sí|Sí|Sí|2|30%}}
+{{TP/Entrada OPC|Sentret|Sí|Sí|Sí|3|20%}}
+{{TP/Entrada OPC|Furret|Sí|Sí|Sí|6|5%|Último = Sí}}
+{{TP/Encabezado/En la hierba|Por el día}}
+{{TP/Entrada OPC|Pidgey|Sí|Sí|Sí|2 - 4|45%}}
+{{TP/Entrada OPC|Rattata|Sí|Sí|Sí|2|30%}}
+{{TP/Entrada OPC|Sentret|Sí|Sí|Sí|3|20%}}
+{{TP/Entrada OPC|Furret|Sí|Sí|Sí|6|5%|Último = Sí}}
+{{TP/Encabezado/En la hierba|Por la noche}}
+{{TP/Entrada OPC|Rattata|Sí|Sí|No|2 - 6|55%}}
+{{TP/Entrada OPC|Rattata|No|No|Sí|2 - 3|50%}}
+{{TP/Entrada OPC|Raticate|No|No|Sí|6|5%}}
+{{TP/Entrada OPC|Hoothoot|Sí|Sí|Sí|2 - 4|45%|Último = Sí}}
+{{TP/Fin}}
+
+=== Tercera generación ===
+{{TP/Encabezado|RFVH = Sí}}
+{{TP/Encabezado/En la hierba|RFVH = Sí}}
+{{TP/Entrada RFVH|Pidgey|Sí|Sí|2 - 5|50%}}
+{{TP/Entrada RFVH|Rattata|Sí|Sí|2 - 4|50%|Último = Sí}}
+{{TP/Fin}}
+
+=== Cuarta generación ===
+* '''Nota:''' Usando golpe cabeza en los árboles de esta ruta, solo podrán aparecer [[Pineco]] en los árboles en los que aparezcan [[Hoothoot]] o [[Wurmple]] a niveles 2 y 3. En cambio, podrán aparecer [[Spinarak]] o [[Ledyba]] (dependiendo de la edición) si aparecen a niveles 5 y 6.
+
+{{TP/Encabezado|HGSS = Sí}}
+{{TP/Encabezado/En la hierba|Por la mañana}}
+{{TP/Entrada HGSS|Pidgey|Sí|Sí|2 - 4|45%}}
+{{TP/Entrada HGSS|Rattata|Sí|Sí|2|30%}}
+{{TP/Entrada HGSS|Sentret|Sí|Sí|3|20%}}
+{{TP/Entrada HGSS|Furret|Sí|Sí|6|5%|Último = Sí}}
+{{TP/Encabezado/En la hierba|Por el día}}
+{{TP/Entrada HGSS|Pidgey|Sí|Sí|2 - 4|45%}}
+{{TP/Entrada HGSS|Rattata|Sí|Sí|2|30%}}
+{{TP/Entrada HGSS|Sentret|Sí|Sí|3|20%}}
+{{TP/Entrada HGSS|Furret|Sí|Sí|6|5%|Último = Sí}}
+{{TP/Encabezado/En la hierba|Por la noche}}
+{{TP/Entrada HGSS|Rattata|Sí|Sí|2 - 6|55%}}
+{{TP/Entrada HGSS|Hoothoot|Sí|Sí|2 - 4|45%|Último = Sí}}
+{{TP/Encabezado/Utilizando golpe cabeza}}
+{{TP/Entrada HGSS|Hoothoot|Sí|Sí|2 - 6|50%}}
+{{TP/Entrada HGSS|Wurmple|Sí|Sí|2 - 6|20%}}
+{{TP/Entrada HGSS|Pineco|Sí|Sí|2 - 3|30%}}
+{{TP/Entrada HGSS|Spinarak|Sí|No|5 - 6|30%}}
+{{TP/Entrada HGSS|Ledyba|No|Sí|5 - 6|30%|Último = Sí}}
+{{TP/Encabezado/Manada}}
+{{TP/Entrada HGSS|Poochyena|Sí|Sí|2|40%|Último == Sí}}
+{{TP/Encabezado/Pokémon especiales}}
+{{TP/Entrada HGSS|Plusle|Sí|Sí|2|20%|Sonidos de Hoenn y Sinnoh}}
+{{TP/Entrada HGSS|Minun|Sí|Sí|3|20%|Sonidos de Hoenn y Sinnoh}}
+{{TP/Entrada HGSS|Shinx|Sí|Sí|2 - 3|40%|Sonidos de Hoenn y Sinnoh|Último = Sí}}
+{{TP/Fin}}
+
+=== Séptima generación ===
+* '''Nota''': En [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]], los Pokémon aparecen visiblemente en la hierba alta; y cada ruta tiene un límite para el máximo de Pokémon que pueden aparecer. En la Ruta 1 pueden aparecer '''10''' Pokémon en la hierba y '''3''' en el aire.
+
+{{TP/Encabezado|LGPE = Sí}}
+{{TP/Encabezado/En la hierba}}
+{{TP/Entrada LGPE|Pidgey|Sí|Sí|3 - 4|40%}}
+{{TP/Entrada LGPE|Oddish|Sí|No|3 - 4|30%}}
+{{TP/Entrada LGPE|Bellsprout|No|Sí|3 - 4|30%}}
+{{TP/Entrada LGPE|Rattata|Sí|Sí|3 - 4|30%|Último = Sí}}
+{{TP/Encabezado/Por el aire}}
+{{TP/Entrada LGPE|Pidgey|Sí|Sí|3 - 56|60%}}
+{{TP/Entrada LGPE|Pidgeotto|Sí|Sí|3 - 56|35%}}
+{{TP/Entrada LGPE|Pidgeot|Sí|Sí|3 - 56|5%|Último = Sí}}
+{{TP/Encabezado/Pokémon especiales}}
+{{TP/Entrada LGPE|Dragonite|Sí|Sí|3 - 56|[[Racha de capturas]] o uso de [[colonia]]}}
+{{TP/Entrada LGPE|Charizard|Sí|Sí|3 - 56|[[Racha de capturas]] o uso de [[colonia]]}}
+{{TP/Entrada LGPE|Articuno|Sí|Sí|3 - 56|[[Racha de capturas]] y uso de [[colonia]]}}
+{{TP/Entrada LGPE|Zapdos|Sí|Sí|3 - 56|[[Racha de capturas]] y uso de [[colonia]]}}
+{{TP/Entrada LGPE|Moltres|Sí|Sí|3 - 56|[[Racha de capturas]] y uso de [[colonia]]|Último = Sí}}
+{{TP/Fin}}
+
+== Objetos ==
+En esta ruta se pueden encontrar los siguientes [[objeto|Objetos]]:
+
+=== Primera generación ===
+{{TP/Encabezado/Objeto}}
+{{TP/Objeto|Poción|Recibida del dependiente de la tienda Pokémon.|Imagen = Sí|Último = Sí}}
+{{TP/Fin}}
+
+=== Segunda generación ===
+{{TP/Encabezado/Objeto}}
+{{TP/Objeto|Bayamarga|En el árbol frutal, el cual está en el noroeste entre dos setos.|Último = Sí}}
+{{TP/Fin}}
+
+=== Tercera generación ===
+{{TP/Encabezado/Objeto}}
+{{TP/Objeto|Poción|Recibida del dependiente de la tienda Pokémon.|Imagen = Sí|Último = Sí}}
+{{TP/Fin}}
+
+=== Cuarta generación ===
+{{TP/Encabezado/Objeto}}
+{{TP/Objeto|Bonguri negro|Al sur del primer bordillo, en el lado oeste de la ruta.|Imagen = Sí|Último = Sí}}
+{{TP/Fin}}
+
+=== Séptima generación ===
+{{TP/Encabezado/Objeto}}
+{{TP/Objeto|Poké Ball|Las entrega el joven Cecilio al vencerlo|x3|Imagen = Sí}}
+{{TP/Objeto|Poción|La entrega el dependiente de la tienda Pokémon tras haber entregado el [[paquete]] a [[Oak]]|Imagen = Sí}}
+{{TP/Objeto|Baya Frambu|En el arbusto del norte a la derecha (objeto oculto)|Imagen = Baya|Último = Sí}}
+{{TP/Fin}}
+
+== Personas ==
+=== Pokémon Oro, Plata y Cristal ===
+{{TE/Encabezado}}
+{{TE/Entrenador
+| EdPok = cristal
+| Entrenador = Escolar
+| GenEntr = OPC
+| Nombre = Daniel
+| Desafío = Luchar es lo primero que hacen los entrenadores si se encuentran.
+| Perder = Tengo el récord de combates perdidos.
+| Después = Es obvio que los entrenadores luchemos cuando nos encontremos.
+| Ganancias = 992
+|-
+| P1 = Jynx
+| GP1 = ♀
+| NvP1 = 31
+| T1P1 = Hielo
+| T2P1 = Psíquico
+| ObjP1 = 
+| M1P1 = Puño hielo
+| M2P1 = Nieve polvo
+| M3P1 = Doble bofetón
+| M4P1 = Beso amoroso 
+| EP1 = 909
+|-
+| P2 = Electabuzz
+| GP2 = ♂
+| NvP2 = 31
+| T1P2 = Eléctrico
+| ObjP2 = 
+| M1P2 = Rapidez
+| M2P2 = Puño trueno
+| M3P2 = Malicioso
+| M4P2 = Pantalla luz
+| EP2 = 1.035
+|-
+| P3 = Magmar
+| GP3 = ♂
+| NvP3 = 31
+| T1P3 = Fuego
+| ObjP3 = 
+| M1P3 = Puño fuego
+| M2P3 = Pantalla de humo
+| M3P3 = Malicioso
+| M4P3 = Polución
+| EP3 = 1.108
+}}
+{{TE/Entrenador
+| EdPok = cristal
+| Entrenador = Entrenadora guay
+| GenEntr = OPC
+| Nombre = Carla
+| Desafío = ¡Estás ahí! ¿Quieres luchar?
+| Perder = He perdido...
+| Después = Eres fuerte. Seguro que te has entrenado mucho.
+| Ganancias = 1.824
+|-
+| P1 = Ivysaur
+| GP1 = ♂
+| NvP1 = 38
+| T1P1 = Planta
+| T2P1 = Veneno
+| ObjP1 = 
+| M1P1 = Hoja afilada
+| M2P1 = Somnífero
+| M3P1 = Dulce aroma
+| M4P1 = Desarrollo
+| EP1 = 1.147
+|-
+| P2 = Starmie
+| NvP2 = 38
+| T1P2 = Agua
+| T2P2 = Psíquico
+| ObjP2 = 
+| M1P2 = Rayo burbuja
+| M2P2 = Giro rápido 
+| M3P2 = Recuperación 
+| M4P2 = Rayo confuso 
+| EP2 = 1.684
+}}
+{{TE/Fin}}
+
+=== Pokémon Oro HeartGold y Plata SoulSilver ===
+{{TE/Encabezado}}
+{{TE/Entrenador
+| Entrenador = Escolar
+| GenEntr = (chico) HGSS
+| Nombre = Sancho
+| Desafío = ¡Después de la teoría toca pasar a la práctica!
+| Perder = Esto no es como aparecía en los libros de texto...
+| Después = Me apuntaré en el cuaderno todos los fallos de hoy.
+| Ganancias = 860
+|-
+| P1 = Furret
+| GP1 = ♂
+| NvP1 = 43
+| T1P1 = normal
+| ObjP1 = 
+| HabP1 = Vista lince
+| M1P1 = Amnesia
+| M2P1 = Doble equipo
+| M3P1 = Relevo
+| M4P1 = Atizar
+| EP1 = 1068
+|-
+| P2 = Pidgeot
+| GP2 = ♂
+| NvP2 = 43
+| T1P2 = normal
+| T2P2 = volador
+| ObjP2 = 
+| HabP2 = Tumbos
+| M1P2 = Retribución
+| M2P2 = Ala de acero
+| M3P2 = Ataque ala
+| M4P2 = Respiro
+| EP2 = 1584
+}}
+{{TE/Entrenador
+| Entrenador = Escolar
+| GenEntr = (chico) HGSS
+| Nombre = Daniel
+| Desafío = Si los entrenadores se encuentran, la primera cosa para hacer es combatir.
+| Perder = !Tengo el récord de combates perdidos.
+| Después = Es natural que los Entrenadores luchemos cuando nos encontremos.
+| Ganancias = 860
+|-
+| P1 = Jynx
+| GP1 = ♀
+| NvP1 = 43
+| T1P1 = hielo
+| T2P1 = psíquico
+| ObjP1 = 
+| HabP1 = Alerta
+| M1P1 = Golpe cuerpo
+| M2P1 = Alud
+| M3P1 = Espabila
+| M4P1 = Llanto falso
+| EP1 = 1261
+|-
+| P2 = Magmar
+| GP2 = ♂
+| NvP2 = 43
+| T1P2 = fuego
+| ObjP2 = 
+| HabP2 = Cuerpo llama
+| M1P2 = Humareda
+| M2P2 = Lanzallamas
+| M3P2 = Rayo confuso
+| M4P2 = Puño fuego
+| EP2 = 1537
+|-
+| P3 = Electabuzz
+| GP3 = ♂
+| NvP3 = 43
+| T1P3 = eléctrico
+| ObjP3 = 
+| HabP3 = Electricidad estática
+| M1P3 = Chispazo
+| M2P3 = Pantalla luz
+| M3P3 = Rayo
+| M4P3 = Puño trueno
+| EP3 = 1437
+}}
+{{TE/Entrenador
+| Entrenador = Entrenador guay
+| GenEntr = HGSS
+| Nombre = Cecilio
+| Desafío = ¡Oye! ¡Estaba esperando a alguien como tú!
+| Perder = Sí, tan fuerte como esperaba.
+| Después = ¡Un gran combate! ¿No crees?
+| Ganancias = 2820
+|-
+| P1 = Absol
+| GP1 = ♂
+| NvP1 = 47
+| T1P1 = siniestro
+| ObjP1 = 
+| HabP1 = Afortunado
+| M1P1 = Ataque rápido
+| M2P1 = Psicocorte
+| M3P1 = Tajo umbrío
+| M4P1 = Cuchillada
+| EP1 = 1752
+|-
+| P2 = Alakazam
+| GP2 = ♂
+| NvP2 = 47
+| T1P2 = psíquico
+| ObjP2 = 
+| HabP2 = Sincronía
+| M1P2 = Psíquico
+| M2P2 = Energibola
+| M3P2 = Rayo carga
+| M4P2 = Onda certera
+| EP2 = 1872
+}}
+{{TE/Entrenador
+| Entrenador = Entrenadora guay
+| GenEntr = HGSS
+| Nombre = Carla
+| Desafío = ¡Estas ahí! ¿Quieres luchar?
+| Perder = He perdido...
+| Después = Eres fuerte. Seguro que te has entrenado mucho.
+| Ganancias = 2820
+|-
+| P1 = Ivysaur
+| GP1 = ♂
+| NvP1 = 47
+| T1P1 = planta
+| T2P1 = veneno
+| ObjP1 = 
+| HabP1 = Espesura
+| M1P1 = Bomba lodo
+| M2P1 = Doble filo
+| M3P1 = Síntesis
+| M4P1 = Rayo solar
+| EP1 = 1419
+|-
+| P2 = Starmie
+| NvP2 = 47
+| T1P2 = agua
+| T2P2 = psíquico
+| ObjP2 = 
+| HabP2 = Absorbe agua
+| M1P2 = Ventisca
+| M2P2 = Hidropulso
+| M3P2 = Rayo confuso
+| M4P2 = Rayo
+| EP2 = 2083
+}}
+{{TE/Fin}}
+
+=== Pokémon: Let's Go, Pikachu! y Let's Go, Eevee! ===
+{{TE/Encabezado}}
+{{TE/Entrenador
+| Entrenador = Joven
+| GenEntr = LGPE
+| Nombre = Cecilio
+| Desafío = ¡Se han encontrado nuestras miradas! Ya sabes lo que eso significa, ¿verdad? Pues que tienes que vértelas con mi Pokémon en combate.
+| Perder = ¡Pero qué fuerte eres!
+| Después = En las rutas o en los bosques... ¡Vayas por donde vayas habrá Entrenadores dispuestos a retarte a un combate!
+| Ganancias = 60
+| RecompensaAdicional = Poké Ball x3
+|-
+| P1 = Rattata
+| GP1 = ♂
+| NvP1 = 3
+| T1P1 = normal
+| M1P1 = Placaje
+| M2P1 = Látigo
+| M3P1 = 
+| M4P1 = 
+}}
+{{TE/Fin}}
+
+== Información del mapa ==
+=== Cuarta generación ===
+{{cita|Camino rústico lleno de baches y vegetación.}}
+=== Séptima generación ===
+{{cita|Una apacible senda campestre de exuberante vegetación.}}
+
+== Música ==
+La banda sonora de la ruta 1 es la misma que la de la [[Ruta 2 (Kanto)|ruta 2]].
+*'''En Pokémon Rojo, Pokémon Azul y Pokémon Amarillo'''
+[[Archivo: Ruta 1(Kanto) RAAm.mp3]]
+*'''En Pokémon Oro, Pokémon Plata y Pokémon Cristal'''
+[[Archivo: Ruta 1(Kanto) OPC.mp3]]
+*'''En Pokémon Rojo Fuego y Pokémon Verde Hoja'''
+[[Archivo: Ruta 1(Kanto) RFVH.mp3]]
+*'''En Pokémon Oro HeartGold y Pokémon Plata SoulSilver'''
+[[Archivo: Ruta 1 HGSS.mp3]]
+*'''En Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!'''
+[[Archivo:Ruta 1(Kanto) LGPE.mp3]]
+
+== En el anime ==
+=== En la serie El Comienzo ===
+La ruta 1 aparece en {{EP|001|¡Pokémon, te elijo a ti!|¡Pokémon, yo te elijo}}, el primer episodio de la [[primera temporada]], en el cual [[Ash Ketchum|Ash]] trata de atrapar un [[Pidgey]]. 
+
+Sin embargo, cuando más aparece es en los últimos capítulos de la [[primera temporada]], cuando Ash se encuentra entrenando para la [[Liga Pokémon (Kanto)|Liga Pokémon]].
+
+<gallery widths="190px">
+Archivo:EP001 Ruta 1.png|Ruta 1 en el primer episodio del anime.
+Archivo:EP063 Ruta 1.png|Ash y sus amigos paseando por la ruta 1.
+</gallery>
+
+=== En {{P|20|¡Te elijo a ti!|¡Yo te elijo!}} ===
+La ruta 1 del [[Universos alternativos del anime#Universo de las películas de la gorra compañero|universo alternativo]] de las películas aparece en {{P|20|¡Te elijo a ti!|¡Yo te elijo!}}.
+
+<gallery widths="190px">
+Archivo:P20 Ruta 1.png|[[Ash Ketchum (universo alternativo)|Ash]] cruzando la ruta 1.
+</gallery>
+== En el manga==
+La ruta 1 hace una breve aparición en el capítulo {{CPMS|002|Contra Machoke|VS Machoke}}, cuando los Pokémon que el {{PMS|profesor Oak}} tenía en su laboratorio son liberados accidentalmente por [[Red/Rojo]]. Red/Rojo y Oak, en su [[bicicleta]], recorren esta ruta en busca de los Pokémon, llegando hasta [[Ciudad Verde]].
+
+{{Kanto}}
+{{Perteneciente Proyecto Rutas}}
+
+[[de:Route 1 (Kanto)]]
+[[en:Kanto Route 1]]
+[[fr:Route 1 (Kanto)]]
+[[it:Percorso 1 (Kanto)]]
+[[ja:1ばんどうろ (カントー地方)]]
+[[zh:１号道路（关都）]]

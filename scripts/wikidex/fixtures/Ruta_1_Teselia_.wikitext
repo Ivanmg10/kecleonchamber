@@ -1,0 +1,616 @@
+{{Ruta
+| nombre = Ruta 1
+| nombreinglés = Route 1
+| imagen = Ruta 1 Teselia.png
+| región = Teselia
+| lugares = [[Pueblo Arcilla]] (Sur), <br> [[Pueblo Terracota]] (Norte), <br> [[Ruta 17 (Teselia)|Ruta 17]] (Suroeste) <br>
+| mapa = Ruta 1 (Teselia) mapa.png
+| clima = {{Clima despejado}}
+| tipo = {{Ruta terrestre|Teselia}}<br />{{Ruta marítima|Teselia}}
+| mos = [[Surf]]
+| anterior = 230 {{!}}Ruta 230
+| siguiente = 2 (Teselia){{!}}Ruta 2
+}}
+
+La '''ruta 1''' es una [[Tipos de rutas#Rutas terrestres|ruta terrestre]], con algunas [[Tipos de rutas#Rutas marítimas|zonas marítimas]] que se encuentra en el sureste de [[Teselia]]. Conecta el [[pueblo Arcilla]] con el [[pueblo Terracota]] en una orientación sur-norte y se conecta a su vez con la [[ruta 17 (Teselia)|ruta 17]], al suroeste.
+
+Es la ruta inicial de la región de [[Teselia]].
+
+== Descripción ==
+
+La ruta 1 se caracteriza por su tiempo ventoso, una agradable brisa de viento que arrastra hojas de árboles y flores sembradas en diversos campos que cambian de color a medida que avanza el año en el juego.
+
+El recorrido de esta ruta es prácticamente rectilíneo; parte de [[pueblo Arcilla]], atraviesa tres zanjas de hierba alta y llega a [[pueblo Terracota]] a medida que pasa a través de los diferentes campos cercados. Más o menos a la mitad del recorrido, un entrante de mar llega a las costas de esta ruta, formando una pequeña cala. Si se usa [[Surf]], se puede atravesar un pequeño tramo de mar para llegar a la zona sur de la ruta 1.
+
+La zona sur de esta ruta está formada por varias colinas cubiertas de hierba oscura; por donde merodean algunos entrenadores. A su vez en esta zona se encuentran Pokémon salvajes más fuertes que los de la primera zona. Hacia la izquierda se encuentra un edificio de paso que conduce a la ruta 17.
+
+Esta es la ruta más corta medida en ''pasos'' de toda Teselia, es decir, que desde [[Pueblo Arcilla]] a [[Pueblo Terracota]] hay muy poca distancia.
+
+== Pokémon ==
+
+En la ruta 1 se encuentran los siguientes [[Pokémon salvaje|Pokémon salvajes]]:
+
+=== Pokémon Negro y Blanco ===
+
+{{TP/Encabezado|NB = Sí}}
+{{TP/Encabezado/En la hierba}}
+{{TP/Entrada NB|Patrat|Sí|Sí|2 - 4|50%}} 
+{{TP/Entrada NB|Lillipup|Sí|Sí|2 - 4|50%|Último = Sí}}
+{{TP/Encabezado/En la hierba oscura}}
+{{TP/Entrada NB|Herdier|Sí|Sí|32 - 34|39%}}
+{{TP/Entrada NB|Watchog|Sí|Sí|32 - 35|36%}}
+{{TP/Entrada NB|Scraggy|Sí|Sí|33 - 35|25%|Último = Sí}}
+{{TP/Encabezado/Cuando la hierba se mueve}}
+{{TP/Entrada NB|Audino|Sí|Sí|2 - 4|100%|Último = Sí}}
+{{TP/Encabezado/Surfeando}}
+{{TP/Entrada NB|Basculin|Sí|No|5 - 15|100%}}
+{{TP/Entrada NB|Basculin azul|No|Sí|5 - 15|100%|Último = Sí}}
+{{TP/Encabezado/Surfeando en sombra del agua}}
+{{TP/Entrada NB|Basculin azul|Sí|No|5 - 20|100%}}
+{{TP/Entrada NB|Basculin|No|Sí|5 - 20|100%|Último = Sí}}
+{{TP/Encabezado/Pescando}}
+{{TP/Entrada NB|Basculin|Sí|No|35 - 55|95%|Supercaña}}
+{{TP/Entrada NB|Basculin azul|No|Sí|35 - 55|95%|Supercaña}}
+{{TP/Entrada NB|Feebas|Sí|Sí|35 - 55|5%|Supercaña|Último = Sí}}
+{{TP/Encabezado/Pescando en sombra del agua}}
+{{TP/Entrada NB|Feebas|Sí|Sí|35 - 60|60%|Supercaña}}
+{{TP/Entrada NB|Basculin azul|Sí|No|35 - 70|35%|Supercaña}}
+{{TP/Entrada NB|Basculin|No|Sí|35 - 70|35%|Supercaña}}
+{{TP/Entrada NB|Milotic|Sí|Sí|45 - 70|5%|Supercaña|Último = Sí}}
+{{TP/Encabezado/Manada}}
+{{TP/Entrada NB|Farfetch’d|Sí|Sí|15 - 55|40%|Último = Sí}}
+{{TP/Fin}}
+
+=== Pokémon Negro 2 y Blanco 2 ===
+
+{{TP/Encabezado|N2B2 = Sí}}
+{{TP/Encabezado/En la hierba}}
+{{TP/Entrada N2B2|Herdier|Sí|Sí|56 - 59|50%}}
+{{TP/Entrada N2B2|Watchog|Sí|Sí|56 - 59|40%}}
+{{TP/Entrada N2B2|Jigglypuff|Sí|Sí|57|10%|Último = Sí}}
+{{TP/Encabezado/En la hierba oscura}}
+{{TP/Entrada N2B2|Watchog|Sí|Sí|64 - 67|40%}}
+{{TP/Entrada N2B2|Herdier|Sí|Sí|64 - 67|39%}}
+{{TP/Entrada N2B2|Scrafty|Sí|Sí|66 - 67|11%}}
+{{TP/Entrada N2B2|Jigglypuff|Sí|Sí|65|10%|Último = Sí}}
+{{TP/Encabezado/Cuando la hierba se mueve}}
+{{TP/Entrada N2B2|Audino|Sí|Sí|56 - 59|80%}}
+{{TP/Entrada N2B2|Dunsparce|Sí|Sí|57|10%}}
+{{TP/Entrada N2B2|Stoutland|Sí|Sí|59|5%}}
+{{TP/Entrada N2B2|Wigglytuff|Sí|Sí|59|5%|Último = Sí}}
+{{TP/Encabezado/Surfeando}}
+{{TP/Entrada N2B2|Basculin|Sí|No|45 - 60|100%}}
+{{TP/Entrada N2B2|Basculin azul|No|Sí|45 - 60|100%|Último = Sí}}
+{{TP/Encabezado/Surfeando en sombra del agua}}
+{{TP/Entrada N2B2|Basculin azul|Sí|No|45 - 60|100%}}
+{{TP/Entrada N2B2|Basculin|No|Sí|45 - 60|100%|Último = Sí}}
+{{TP/Encabezado/Pescando}}
+{{TP/Entrada N2B2|Basculin|Sí|No|40 - 70|95%|Supercaña}}
+{{TP/Entrada N2B2|Basculin azul|No|Sí|40 - 70|95%|Supercaña}}
+{{TP/Entrada N2B2|Feebas|Sí|Sí|50 - 70|5%|Supercaña|Último = Sí}}
+{{TP/Encabezado/Pescando en sombra del agua}}
+{{TP/Entrada N2B2|Feebas|Sí|Sí|40 - 70|65%|Supercaña}}
+{{TP/Entrada N2B2|Basculin azul|Sí|No|40 - 60|30%|Supercaña}}
+{{TP/Entrada N2B2|Basculin|No|Sí|40 - 60|30%|Supercaña}}
+{{TP/Entrada N2B2|Milotic|Sí|Sí|50 - 70|5%|Supercaña|Último = Sí}}
+{{TP/Encabezado/Manada}}
+{{TP/Entrada N2B2|Farfetch’d|Sí|Sí|15 - 55|40%|Último = Sí}}
+{{TP/Fin}}
+
+== Objetos ==
+En la ruta 1 se pueden encontrar los siguientes objetos:
+
+=== Pokémon Negro y Blanco ===
+
+{{TP/Encabezado/Objeto}}
+{{TP/Objeto|Poké Ball|La [[Profesora Encina]] te entrega 5 después de enseñarte cómo capturar un Pokémon.|x5|Imagen= Sí}}
+{{TP/Objeto|Poción|Te la da una [[chica]] sumergida en la hierba al noreste de la ruta.|Imagen = Sí}}
+{{TP/Objeto|Éter máximo|Haciendo Surf, a la izquierda de la ruta.|Imagen = Sí}}
+{{TP/Objeto|Seta grande|Haciendo Surf, a la derecha de la ruta en los árboles, oculto.|Imagen = Sí}}
+{{TP/Objeto|Baya Caquic|Regalo de los [[Pokéguarda|Pokémon Ranger]], tras derrotarles.|x2|Imagen = Baya}}
+{{TP/Objeto|Perla (objeto){{!}}Perla|Al sur, tras usar Surf.|Imagen = Perla|Último = Sí}}
+{{TP/Fin}}
+
+=== Pokémon Negro 2 y Blanco 2 ===
+
+{{TP/Encabezado/Objeto}}
+{{TP/Objeto|Ultra Ball|Oculta en la hierba alta.|Imagen = Sí}}
+{{TP/Objeto|Poción|La entrega una chica entre la hierba alta.|Imagen = Sí}}
+{{TP/Objeto|Escama bella|Al sureste de la ruta.|Imagen = Sí}}
+{{TP/Objeto|Restaura todo|Al oeste de la ruta, tras hacer [[Surf]].|Imagen = Sí}}
+{{TP/Objeto|Proteína|Oculta en la hierba oscura.|Imagen = Sí}}
+{{TP/Objeto|Baya Ziuela|Regalo de los [[Pokéguarda|Pokémon Ranger]], tras derrotarles.|x2|Imagen = Baya|Último = Sí}}
+{{TP/Fin}}
+
+== Personas ==
+En esta ruta hay 2 personas, de las cuales ninguna es entrenador.
+
+* '''Escolar♂''': Prueba a capturar algún Pokémon. Los puedes encontrar en la hierba.
+* '''Chica''': ¿Tus Pokémon están debilitados? Si tus Pokémon están debilitados, necesitarás ésto. ¡Por favor, úsalo cuando lo necesites! (Te entrega [[poción]]). Si tus Pokémon se debilitan, no podrán luchar.
+
+=== Entrenadores ===
+==== Pokémon Negro y Blanco ====
+En la ruta 1 se encuentran los siguientes [[Entrenador Pokémon|entrenadores Pokémon]]:
+
+{{TE/Encabezado}}
+{{TE/Entrenador
+| NºP = 2
+| EdPok = NB
+| Entrenador = Pokémon Ranger (mujer)
+| GenEntr = NB
+| Nombre = Perla
+| Desafío = Yo decido los movimientos, mi Pokémon lo realiza y, por último, ¡el tuyo los recibe!
+| Perder = He perdido, pero durante el combate hemos estado todos unidos.
+| Después = Esta baya fortalecerá el vínculo con tu equipo Pokémon. ...(te da una [[Baya Caquic]])... Me gusta pensar que humanos y Pokémon estamos y seguiremos unidos... ahora y en el futuro.
+| Ganancias = 2100
+|-
+| P1 = Swoobat
+| GP1 = hembra
+| NvP1 = 35
+| T1P1 = psíquico
+| T2P1 = volador
+| ObjP1 = 
+| HabP1 = Ignorante 
+| M1P1 = Tajo aéreo
+| M2P1 = Paz mental
+| M3P1 = Amnesia
+| M4P1 = Atracción
+| EP1 = 
+|-
+| P2 = Simisear
+| GP2 = macho
+| NvP2 = 35
+| T1P2 = fuego
+| T2P2 = 
+| ObjP2 = 
+| HabP2 = Gula
+| M1P2 = Malicioso
+| M2P2 = Lengüetazo
+| M3P2 = Pirotecnia
+| M4P2 = Golpes furia
+| EP2 = 
+}}
+{{TE/Entrenador
+| NºP = 2
+| EdPok = NB
+| Entrenador = Pescador
+| GenEntr = NB
+| Nombre = Duncan
+| Desafío = Me paso mirando todo el día como flota el anzuelo, pero, ahora que estás aquí, saquemos a nuestros Pokémon.
+| Perder = Adoro la pesca y los Pokémon. Es lo que más me alegra la vida.
+| Después = Me paso todo el día mirando cómo flota el anzuelo. Hay cosas que parecen absurdas, pero que tienen mucho sentido.
+| Ganancias = 1088
+|-
+| P1 = Frillish
+| GP1 = macho
+| NvP1 = 34
+| T1P1 = agua
+| T2P1 = fantasma
+| ObjP1 = 
+| HabP1 = Absorbe agua
+| M1P1 = Salmuera
+| M2P1 = Viento aciago
+| M3P1 = Hidropulso
+| M4P1 = Recuperación
+| EP1 = 
+|-
+| P2 = Frillish
+| GP2 = hembra
+| NvP2 = 34
+| T1P2 = agua
+| T2P2 = fantasma
+| ObjP2 = 
+| HabP2 = Absorbe agua
+| M1P2 = Salmuera
+| M2P2 = Viento aciago
+| M3P2 = Hidropulso
+| M4P2 = Recuperación
+| EP2 = 
+}}
+{{TE/Entrenador
+| NºP = 2
+| EdPok = NB
+| Entrenador = Pokémon Ranger (hombre)
+| GenEntr = NB
+| Nombre = Claudio
+| Desafío = Ahora no, pero algún día me armaré de fuerza... ¡y cruzaré corriendo todo el bosque!
+| Perder = ¡No he conseguido llegar a la meta! ¡No he podido hacerme con la victoria!
+| Después = ¡Toma! ¡Un regalo de parte de este Ranger tan parado! ...(te da una [[Baya Caquic]])... ¡Corre por la ciudad y por la montaña! ¡Corre y corre sin parar! ¡Al correr, puedes sentir el entorno con todo el cuerpo!
+| Ganancias = 2100
+|-
+| P1 = Cinccino
+| GP1 = hembra
+| NvP1 = 35
+| T1P1 = normal
+| T2P1 = 
+| ObjP1 = 
+| HabP1 = Gran encanto
+| M1P1 = Refuerzo
+| M2P1 = Cosquillas
+| M3P1 = Canto
+| M4P1 = Plumerazo
+| EP1 = 
+|-
+| P2 = Zebstrika
+| GP2 = macho
+| NvP2 = 35
+| T1P2 = eléctrico
+| T2P2 = 
+| ObjP2 = 
+| HabP2 = Pararrayos
+| M1P2 = Pisotón
+| M2P2 = Chispa
+| M3P2 = Persecución
+| M4P2 = Nitrocarga
+| EP2 = 
+|-
+| Último = Sí
+}}
+{{TE/Fin}}
+
+==== Pokémon Negro 2 y Blanco 2 ====
+En la ruta 1 se encuentran los siguientes [[Entrenador Pokémon|entrenadores Pokémon]]:
+
+{{TE/Encabezado}}
+{{TE/Entrenador
+| NºP = 4
+| EdPok = NB
+| Entrenador = Mochilera
+| GenEntr = NB
+| Nombre = Clara
+| Desafío = Eh, oye... ¿No buscarás por casualidad el Laboratorio Pokémon? ¿Y si antes echamos un combate?
+| Perder = ¡Hay que tomárselo en serio para ganarte a ti!
+| Después = ¡He venido expresamente para escuchar a la Profesora Encina! ¡Como en su tiempo había sido Mochilera, me encanta cuando habla de sus viajes!
+| Ganancias = 1488
+|-
+| P1 = Omanyte
+| GP1 = macho
+| NvP1 = 62
+| T1P1 = roca
+| T2P1 = agua
+| ObjP1 = 
+| HabP1 = Nado rápido 
+| M1P1 = Hidrobomba
+| M2P1 = Cosquillas
+| M3P1 = Pedrada
+| M4P1 = Rompecoraza
+| EP1 = 
+|-
+| P2 = Archeops
+| GP2 = macho
+| NvP2 = 62
+| T1P2 = roca
+| T2P2 = volador
+| ObjP2 = 
+| HabP2 = Flaqueza
+| M1P2 = Garra dragón
+| M2P2 = Ida y vuelta
+| M3P2 = Avalancha
+| M4P2 = Golpe
+| EP2 = 
+|-
+| P3 = Anorith
+| GP3 = macho
+| NvP3 = 62
+| T1P3 = roca
+| T2P3 = bicho
+| ObjP3 = 
+| HabP3 = Armadura batalla
+| M1P3 = Cuchillada
+| M2P3 = Pedrada
+| M3P3 = Garra brutal
+| M4P3 = Tijera X
+| EP3 = 
+|-
+| P4 = Shieldon
+| GP4 = macho
+| NvP4 = 62
+| T1P4 = roca
+| T2P4 = acero
+| ObjP4 = 
+| HabP4 = Robustez
+| M1P4 = Aguante
+| M2P4 = Represión metal
+| M3P4 = Cabeza de hierro
+| M4P4 = Cuerpo pesado
+| EP4 = 
+}}
+{{TE/Entrenador
+| NºP = 4
+| EdPok = NB
+| Entrenador = Mochilero
+| GenEntr = NB
+| Nombre = Olao
+| Desafío = Un mochilero solo necesita su mochila y las Poké Balls con sus amiguitos dentro para irse por ahí a recorrer el mundo.
+| Perder = Lo único que me falta en la mochila son un par de victorias...
+| Después = Se viaja para hacer nuevas amistades. ¡Sería genial conocer a todos los Pokémon del mundo!
+| Ganancias = 1488
+|-
+| P1 = Kabuto
+| GP1 = macho
+| NvP1 = 62
+| T1P1 = roca
+| T2P1 = agua
+| ObjP1 = 
+| HabP1 = Armadura batalla
+| M1P1 = Estrujón
+| M2P1 = Megaagotar
+| M3P1 = Eco metálico
+| M4P1 = Poder pasado
+| EP1 = 
+|-
+| P2 = Cranidos
+| GP2 = macho
+| NvP2 = 62
+| T1P2 = roca
+| T2P2 = 
+| ObjP2 = 
+| HabP2 = Rompemoldes
+| M1P2 = Poder pasado
+| M2P2 = Cabezazo zen
+| M3P2 = Chirrido
+| M4P2 = Testarazo
+| EP2 = 
+|-
+| P3 = Carracosta
+| GP3 = macho
+| NvP3 = 62
+| T1P3 = agua
+| T2P3 = roca
+| ObjP3 = 
+| HabP3 = Roca sólida
+| M1P3 = Avalancha
+| M2P3 = Acua cola
+| M3P3 = Danza lluvia
+| M4P3 = Hidrobomba
+| EP3 = 
+|-
+| P4 = Lileep
+| GP4 = macho
+| NvP4 = 62
+| T1P4 = roca
+| T2P4 = planta
+| ObjP4 = 
+| HabP4 = Ventosas
+| M1P4 = Energibola
+| M2P4 = Reserva
+| M3P4 = Escupir
+| M4P4 = Tragar
+| EP4 = 
+}}
+{{TE/Entrenador
+| NºP = 3
+| Entrenador = Entrenador guay
+| Nombre = Duncan
+| EdPok = NB
+| GenEntr = NB
+| Desafío = ¡Quiero ser como los Entrenadores de la Ruta 1! ¡El número uno!
+| Perder = Pero si estamos... ¡en la Ruta 1!
+| Después = ¡Me encanta la Ruta 1! ¡Es la número uno! ¡La mejor!
+| Ganancias = 3960
+|-
+| P1 = Durant
+| T1P1 = bicho
+| T2P1 = acero
+| NvP1 = 66
+| M1P1 = Tijera X
+| M2P1 = Defensa férrea
+| M3P1 = Guillotina
+| M4P1 = Eco metálico
+| GP1 = macho
+| ObjP1 =
+| HabP1 = Enjambre 
+| EP1 =
+|-
+| P2 = Espeon
+| T1P2 = psíquico
+| T2P2 =
+| NvP2 = 66
+| M1P2 = Psíquico
+| M2P2 = Cambia fuerza
+| M3P2 = Sol matinal
+| M4P2 = Última baza 
+| GP2 = macho
+| ObjP2 =
+| HabP2 = Sincronía 
+| EP2 = 4125
+|-
+| P3 = Honchkrow
+| T1P3 = siniestro
+| T2P3 = volador
+| NvP3 = 66
+| M1P3 = Maquinación
+| M2P3 = Tajo umbrío 
+| M3P3 = Juego sucio 
+| M4P3 = Último lugar 
+| GP3 = macho
+| ObjP3 =
+| HabP3 = Insomnio 
+| EP3 = 3005 
+}}
+{{TE/Entrenador
+| NºP = 3
+| Entrenador = Entrenadora guay
+| Nombre = Maura
+| EdPok = NB
+| GenEntr = NB
+| Desafío = Hay Pokémon y hay humanos... Como tú y yo, que aquí estamos...
+| Perder = Hay Pokémon y hay humanos... Así es el mundo.
+| Después = ¿Un mundo sin Pokémon? ¡No puedo ni imaginármelo!
+| Ganancias = 3960
+|-
+| P1 = Heatmor
+| T1P1 = fuego
+| T2P1 =
+| NvP1 = 66
+| M1P1 = Reserva
+| M2P1 = Tragar
+| M3P1 = Infierno
+| M4P1 = Escupir 
+| GP1 = hembra
+| ObjP1 =
+| HabP1 = Absorbe fuego
+| EP1 = 2869
+|-
+| P2 = Umbreon
+| T1P2 = siniestro
+| T2P2 =
+| NvP2 = 66
+| M1P2 = Mal de ojo
+| M2P2 = Luz lunar 
+| M3P2 = Cambia defensa 
+| M4P2 = Última baza
+| GP2 = macho
+| ObjP2 =
+| HabP2 = Sincronía 
+| EP2 = 3124 
+|-
+| P3 = Mismagius
+| T1P3 = fantasma
+| T2P3 =
+| NvP3 = 66
+| M1P3 = Rencor
+| M2P3 = Gruñido
+| M3P3 = Psicoonda
+| M4P3 = Impresionar
+| GP3 = hembra
+| ObjP3 =
+| HabP3 = Levitación 
+| EP3 = 
+}}
+{{TE/Entrenador
+| NºP = 3
+| Entrenador = Pokémon Ranger (mujer)
+| Nombre = Noelia
+| EdPok = NB
+| GenEntr = NB
+| Desafío = Yo decido los movimientos, mi Pokémon los realiza y, por último, ¡el tuyo los recibe!
+| Perder = He perdido, pero durante el combate hemos estado todos unidos.
+| Después = Esta Baya reforzará el vínculo con tu equipo Pokémon. ([[Baya Ziuela]]) Me gusta pensar que humanos y Pokémon estamos y seguiremos unidos..., ahora y en el futuro.
+| Ganancias = 3840
+|-
+| P1 = Wigglytuff
+| T1P1 = normal
+| T2P1 =
+| NvP1 = 64
+| M1P1 = Anulación
+| M2P1 = Canto 
+| M3P1 = Rizo defensa
+| M4P1 = Doblebofetón 
+| GP1 = hembra
+| ObjP1 =
+| HabP1 = Gran encanto 
+| EP1 = 3027
+|-
+| P2 = Girafarig
+| T1P2 = normal
+| T2P2 = psíquico
+| NvP2 = 64
+| M1P2 = Psíquico
+| M2P2 = Doble golpe 
+| M3P2 = Cabezazo zen 
+| M4P2 = Triturar 
+| GP2 = hembra
+| ObjP2 =
+| HabP2 = Madrugar 
+| EP2 = 2520
+|-
+| P3 = Vileplume
+| T1P3 = planta
+| T2P3 = veneno
+| NvP3 = 64
+| M1P3 = Paralizador
+| M2P3 = Danza pétalo
+| M3P3 = Polvo veneno 
+| M4P3 = Aromaterapia 
+| GP3 = hembra
+| ObjP3 = 
+| HabP3 = Clorofila
+| EP3 = 3420
+}}
+{{TE/Entrenador
+| NºP =3
+| Entrenador = Pokémon Ranger (hombre)
+| Nombre = Mario
+| EdPok = NB
+| GenEntr = NB
+| Desafío = ¡Ahora no, pero normalmente corro por estos bosques a toda castaña!
+| Perder = No se puede correr cuando lo que intentas es ganar un combate.
+| Después = ¡Un regalo de parte de alguien que no corre más! ([[Baya Ziuela]]) ¡Corro por la montaña y por la ciudad! ¡Corre, y podrás sentir lo que te rodea con todo tu ser!
+| Ganancias = 3840
+|-
+| P1 = Vigoroth
+| T1P1 = normal
+| T2P1 = 
+| NvP1 = 64
+| M1P1 = Puño certero
+| M2P1 = Inversión
+| M3P1 = Contraataque 
+| M4P1 = Guardia baja
+| GP1 = macho
+| ObjP1 =
+| HabP1 = Espíritu vital
+| EP1 = 2421 
+|-
+| P2 = Stantler
+| T1P2 = normal
+| T2P2 =
+| NvP2 = 64
+| M1P2 = Cerca
+| M2P2 = Patada salto
+| M3P2 = Yo primero 
+| M4P2 = Seducción 
+| GP2 = macho
+| ObjP2 =
+| HabP2 = Intimidación 
+| EP2 = 2584
+|-
+| P3 = Victreebel
+| T1P3 = planta
+| T2P3 = veneno
+| NvP3 = 64
+| M1P3 = Hoja afilada
+| M2P3 = Ciclón de hojas
+| M3P3 = Lluevehojas
+| M4P3 = Hoja aguda 
+| GP3 = macho
+| ObjP3 =
+| HabP3 = Clorofila 
+| EP3 = 3366
+}}
+{{TE/Fin}}
+
+== Pistas entrenador ==
+Las [[pistas entrenador]] que hay en esta ruta son:
+
+«''¡Habla con todo el mundo, sea quien sea! ¡Pueden darte muy buena información!''.»
+
+== Información del mapa ==
+
+«''Un camino junto al mar donde puedes observar el paso de las estaciones''»
+
+== En el manga ==
+[[Archivo:PMS464 Ruta 1.png|thumb|150px|Ruta 1 en [[Pocket Monsters Special]].]]
+La '''ruta 1''' aparece en {{CPMS|464|Contra Cottonee: Primer combate|VS Cottonee: La primera pelea}}, en la cual fue la primera ruta que recorre {{EnlaceHaEs|Black/Negro|Black|Negro}} durante su viaje, al cruzar la ruta conoce al [[montañero]] {{EnlaceHaEs|Andy/Matías|Andy|Matías}}, en donde tienen un combate. Al finalizar {{NombreHaEs|Andy|Matías}} se deja de considerar como entrenador ya que ha estado perdiendo varios combates y dejo su sueño era conquistar la [[Liga Pokémon de Unova/Teselia|Liga Pokémon]], pero fracasó. {{NombreHaEs|Black|Negro}} al escuchar esto le da ánimos y le comenta que nunca renuncie a sus sueños.
+
+== Curiosidades ==
+* Es la única [[Rutas|ruta]] entre todos los juegos principales donde se puede encontrar un [[Milotic]] salvaje.
+* En otoño y verano se puede apreciar cómo las hojas pasan por la pantalla.
+* En primavera se ven flores de cerezo.
+* A diferencia de las demás estaciones, en invierno se puede ver la brisa pasando.
+* Cuando se va caminando en esta ruta se oye el sonar de una pandereta y se detiene cuando ya no se camina.
+
+<gallery widths="200px">
+Archivo:Ruta 1 (Teselia) en otoño.png|En otoño las hojas van volando.
+</gallery>
+
+{{Teselia}}
+
+[[Categoría:Rutas de Teselia|1]]
+
+[[de:Route 1 (Einall)]]
+[[en:Unova Route 1]]
+[[fr:Route 1 (Unys)]]
+[[it:Percorso 1 (Unima)]]
+[[ja:1ばんどうろ (イッシュ地方)]]
+[[zh:１号道路（合众）]]

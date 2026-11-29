@@ -51,3 +51,6 @@ scripts/.move-learners-cache.json
 scripts/.item-cache.json
 scripts/.item-holders-cache.json
 scripts/.item-evolves-cache.json
+
+# cache local del extractor de WikiDex
+/.wikidex-cache/

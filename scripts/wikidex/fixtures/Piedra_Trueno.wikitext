@@ -1,0 +1,279 @@
+{{Objeto
+| nombre = Piedra Trueno
+| nombreimagen = Piedra trueno
+| ilustración = Piedra trueno EP.png
+| nombreinglés = Thunder Stone
+| nombrejaponés = かみなりのいし
+| generación = Primera
+| compra = 2100<ref>En [[Pokémon Rojo]], [[Pokémon Azul|Azul]], [[Pokémon Verde|Verde]], [[Pokémon Amarillo|Amarillo]], [[Pokémon Rojo Fuego|Rojo Fuego]] y [[Pokémon Verde Hoja|Verde Hoja]].</ref>[[Archivo:Pokéyen (blanco).gif]]<br/>3000<ref>En [[Pokémon Sol y Luna]].</ref>
+| venta = 1500[[Archivo:Pokéyen (blanco).gif]]<br/>750<ref name = "Leyendas">En [[Leyendas Pokémon: Arceus]]</ref>
+| grupoA = Objetos evolutivos
+| grupo = Piedras evolutivas
+}}
+La '''Piedra Trueno''', llamada así tanto en Hispanoamérica como en España ('''''Thunder Stone''''' en inglés, '''{{ja|かみなりのいし|Kaminari no Ishi}} ''Piedra trueno''''' en japonés), llamada  '''Piedratrueno''' antes de la sexta generación, es una [[piedra evolutiva]] introducida en la [[primera generación]].
+
+== Efecto ==
+Al ser usada desde la [[bolsa]] con ciertas especies de Pokémon, la Piedra Trueno permite que estas [[Evolución|evolucionen]], tras lo cual se consume. No se puede cancelar la evolución.
+
+Los Pokémon que pueden evolucionar gracias a una Piedra Trueno son los siguientes:
+
+* [[Pikachu]] evoluciona a [[Raichu]] fuera de [[Alola]], incluyendo en el [[Ultraespacio]].
+* [[Pikachu]] evoluciona a [[Raichu de Alola]] en Alola.
+* [[Magneton]] evoluciona a [[Magnezone]], solo a partir de la [[octava generación]].
+* [[Eevee]] evoluciona a [[Jolteon]].
+* [[Nosepass]] evoluciona a [[Probopass]], solo a partir de [[Leyendas Pokémon: Arceus]].
+* [[Eelektrik]] evoluciona a [[Eelektross]].
+* [[Charjabug]] evoluciona a [[Vikavolt]], solo a partir de la [[octava generación]].
+* [[Tadbulb]] evoluciona a [[Bellibolt]].
+
+El [[Pikachu]] inicial de [[Pokémon Amarillo]] y [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!|Pokémon: Let's Go, Pikachu!]], y el [[Eevee]] inicial de [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!|Pokémon: Let's Go, Eevee!]] no pueden evolucionar por este método.
+
+{| class="evolucion"
+|-
+| rowspan="2" style="vertical-align:middle;" | [[Archivo:Pikachu.png|100px]]<br/>[[Pikachu]]
+| class="flecha" | [[Archivo:Blank.gif|25px|link=]]{{O|Piedra trueno}}[[Archivo:Blank.gif|25px|link=]]
+| [[Archivo:Raichu.png|120px]]<br/>[[Raichu]]
+|-
+| class="flecha" | [[Archivo:Blank.gif|25px|link=]]{{O|Piedra trueno}}[[Archivo:Blank.gif|25px|link=]]
+| [[Archivo:Raichu de Alola.png|120px]]<br/>[[Raichu de Alola]]
+|-
+| [[Archivo:Magneton.png|100px]]<br/>[[Magneton]]
+| class="flecha" | [[Archivo:Blank.gif|25px|link=]]{{O|Piedra trueno}}[[Archivo:Blank.gif|25px|link=]]
+| [[Archivo:Magnezone.png|120px]]<br/>[[Magnezone]]
+|-
+| [[Archivo:Eevee.png|100px]]<br/>[[Eevee]]
+| class="flecha" | [[Archivo:Blank.gif|25px|link=]]{{O|Piedra trueno}}[[Archivo:Blank.gif|25px|link=]]
+| [[Archivo:Jolteon.png|120px]]<br/>[[Jolteon]]
+|-
+| [[Archivo:Nosepass.png|100px]]<br/>[[Nosepass]]
+| class="flecha" | [[Archivo:Blank.gif|25px|link=]]{{O|Piedra trueno}}[[Archivo:Blank.gif|25px|link=]]
+| [[Archivo:Probopass.png|120px]]<br/>[[Probopass]]
+|-
+| [[Archivo:Eelektrik.png|100px]]<br/>[[Eelektrik]]
+| class="flecha" | [[Archivo:Blank.gif|25px|link=]]{{O|Piedra trueno}}[[Archivo:Blank.gif|25px|link=]]
+| [[Archivo:Eelektross.png|120px]]<br/>[[Eelektross]]
+|-
+| [[Archivo:Charjabug.png|100px]]<br/>[[Charjabug]]
+| class="flecha" | [[Archivo:Blank.gif|25px|link=]]{{O|Piedra trueno}}[[Archivo:Blank.gif|25px|link=]]
+| [[Archivo:Vikavolt.png|120px]]<br/>[[Vikavolt]]
+|-
+| [[Archivo:Tadbulb.png|100px]]<br/>[[Tadbulb]]
+| class="flecha" | [[Archivo:Blank.gif|25px|link=]]{{O|Piedra trueno}}[[Archivo:Blank.gif|25px|link=]]
+| [[Archivo:Bellibolt.png|120px]]<br/>[[Bellibolt]]
+|}
+
+== Sprites ==
+<div class="cajaflexible">
+{{Sprite persona|{{gen|3}} - {{gen|8}}|Piedra trueno.png}}
+{{Sprite persona|DBPRDW|Piedra trueno (Dream World).png|ancho=65px}}
+{{Sprite persona|LPA|Piedra trueno LPA.png|ancho=87px}}
+{{Sprite persona|ESPU|Piedra trueno EP.png|ancho=80px}}
+{{Sprite persona|LPZA|Piedra trueno LPZA.png|ancho=80px}}
+{{Sprite persona|DPPt|Piedra trueno en el subsuelo.png|[[Subsuelo]]}}
+{{Sprite persona|DBPR|Piedra trueno en las Grutas del Subsuelo.png|ancho=80px|[[Grutas del Subsuelo]]}}
+{{Sprite persona|RAdar Pokémon|Piedra trueno RAdar Pokémon.png|ancho=80px}}
+{{Sprite persona|Sleep|Piedra trueno Sleep.png|ancho=80px}}
+</div>
+
+== Obtención ==
+; [[Pokémon Rojo y Pokémon Azul|Pokémon Rojo, Pokémon Azul]] y [[Pokémon Amarillo]]
+* A la venta en el [[Centro Comercial de Azulona]] por 2100{{PM}}.
+
+; [[Pokémon Oro y Pokémon Plata]]
+* La entrega el [[abuelo de Bill]] al enseñarle un [[Pichu]].
+* Es uno de los posibles objetos que se puede obtener mediante el [[Regalo Misterioso]] con otro jugador.
+
+; [[Pokémon Cristal]]
+* La entrega el abuelo de [[Bill]] al enseñarle un [[Pichu]].
+* Al tener registrada en el [[Pokégear]] a la [[chica]] Sara de la [[ruta 38]], de vez en cuando llamará al jugador para darle una piedra trueno.
+* Es uno de los posibles objetos que se puede obtener mediante el [[Regalo Misterioso]] con otro jugador.
+
+; [[Pokémon Rubí y Pokémon Zafiro|Pokémon Rubí, Pokémon Zafiro]] y [[Pokémon Esmeralda]]
+* Junto al generador principal de [[Malvalanova]].
+* Intercambiar por una [[parte amarilla]] al cazatesoros de la [[Ruta 124]].
+
+; [[Pokémon Rojo Fuego y Pokémon Verde Hoja]]
+* A la venta en el [[Centro Comercial de Azulona]] por 2100{{PM}}.
+* En la [[Central Energía]].
+
+; [[Pokémon Diamante y Pokémon Perla]]
+* En [[Ciudad Marina]], bajo las escaleras ubicadas detrás del [[Faro Visión]].
+* Excavando en el [[Subsuelo|Subsuelo de Sinnoh]].
+
+; [[Pokémon Platino]]
+* En una de las rocas de las [[Ruinas Sosiego (Sinnoh)|Ruinas Sosiego]], como objeto oculto.
+* En [[Ciudad Marina]], bajo las escaleras ubicadas detrás del [[Faro Visión]].
+* En el lago que hay detrás del [[Sindicato de las Cintas]], en la [[Ruta 229]], como objeto oculto.
+* Excavando en el [[Subsuelo|Subsuelo de Sinnoh]].
+
+; [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver]]
+* Canjear en la [[Carpa Pokéathlon]] por 2500 [[Puntos atleta]]:
+** Los jueves antes de tener la Pokédex Nacional.
+** Los miércoles, jueves y sábados después de conseguir la Pokédex Nacional.
+* Es uno de los posibles premios por quedar en primer lugar en el [[concurso de captura de bichos]], después de haber obtenido la [[Pokédex Nacional]].
+* La entrega el [[abuelo de Bill]] al enseñarle un [[Pichu]].
+* Al tener registrada en el [[Pokégear]] a la [[chica]] Sara de la [[ruta 38]], de vez en cuando llamará al jugador para darle una piedra trueno.
+* Es uno de los objetos que se pueden encontrar en el [[Bosque Amarillo]] del [[Pokéwalker]].
+
+; [[Pokémon Negro y Pokémon Blanco]]
+* Es uno de los objetos que se pueden obtener de las [[Lugares especiales de aparición de Pokémon#Nube de polvo|nubes de polvo]] en cualquier cueva de [[Teselia]].
+* En la [[Cueva Electrorroca]], en el sótano 1, casi llegando a las escaleras para bajar al sótano 2.
+* La entrega un empleado en el último piso del [[Centro Comercial R9]].
+* Aparece a la venta en el mercado de [[Ciudad Negra]] por 10.000{{PM}}, solo si ese día aparece el [[veterano]] Ken en la ciudad (solo en Negro).
+* Aparece en el suelo del [[Bosque Blanco]], solo si ese día aparece el [[veterano]] Ken en el bosque (solo en Blanco).
+
+; [[Pokémon Negro 2 y Pokémon Blanco 2]]
+* Se puede canjear en el Servicio de Intercambio del [[Metro Batalla]] y el [[Pokémon World Tournament]] por 3 [[PB]].
+* Es uno de los objetos que se pueden obtener de las [[Lugares especiales de aparición de Pokémon#Nube de polvo|nubes de polvo]] en cualquier cueva de [[Teselia]] (excepto el [[Pasadizo Ancestral]] y la [[Montaña Reversia]]).
+* Al oeste del [[Centro Pokémon]] de [[Ciudad Mayólica]], como objeto oculto.
+* Es uno de los posibles objetos que se obtienen al tasar las piedras sucias, piedras azabache, piedras oscuras y piedras opacas que se venden en el [[Anticuario (Galería Unión)|anticuario]] de la [[Galería Unión]].
+* En la [[Cueva Electrorroca]], en el sótano 2, rodeada de rocas eléctricas cerca de un entrenador guay.
+* A la venta en el mercado de [[Ciudad Negra]] por 10.000{{PM}}, de lunes a viernes, tras completar la zona 2 del [[Rascacielos Negro]] (solo en Negro 2).
+* En los [[Claro oculto|claros ocultos]] de las rutas [[Ruta 2 (Teselia)|2]], [[Ruta 3 (Teselia)|3]], [[Ruta 5 (Teselia)|5]], [[Ruta 6 (Teselia)|6]], [[Ruta 7 (Teselia)|7]], [[Ruta 9 (Teselia)|9]], [[Ruta 13 (Teselia)|13]], [[Ruta 18 (Teselia)|18]], [[Ruta 22 (Teselia)|22]], [[Ruta 23 (Teselia)|23]], el [[Rancho Ocre]], el [[Boquete Gigante]], el [[Santuario Abundancia]], el [[Bosque de los Perdidos]] y el [[Bosque Azulejo]] (con un 0,25% de probabilidad de aparecer).
+* Transferirla desde el [[RAdar Pokémon]] (disponible tras haber capturado a [[Thundurus]]).
+
+; [[Pokémon X y Pokémon Y]]
+* Al noroeste de la zona central de la [[Ruta 10 (Kalos)|Ruta 10]].
+* En el cristal más al este de la [[Ruta 11 (Kalos)|Ruta 11]], como objeto oculto.
+* Se puede obtener al completar los [[Superentrenamiento|superentrenamientos secretos]] "Acierta las evasivas porterías" o "¿Quién es el más fuerte?".
+* Es uno de los objetos que se pueden obtener al usar [[avalancha]] o [[vozarrón]] contra la [[Objeto que se puede obtener del escenario de combate|arena endurecida]] que hay detrás del escenario de combate en las rutas [[Ruta 8 (Kalos)|8]], [[Ruta 9 (Kalos)|9]], [[Ruta 13 (Kalos)|13]], [[Ruta 18 (Kalos)|18]] y [[Ruta 19 (Kalos)|19]].
+* En la [[Ruta 18 (Kalos)|ruta 18]] es uno de los objetos que podría entregar una vez al día el [[médium]] Axel tras vencerle en un [[combate inverso]] con una puntuación de entre 7 y 9 (si en el combate no se debilita ningún Pokémon del jugador, entregará 3).
+* Se puede obtener en el minijuego Globos Flotantes (nivel 2) del Club Poké Millas del [[Pokémon Global Link]].
+
+; [[Pokémon Rubí Omega y Pokémon Zafiro Alfa]]
+* Junto al generador principal de [[Malvalanova]].
+* Intercambiar por una [[parte amarilla]] al cazatesoros de la [[Ruta 124]].
+* La puede entregar el [[guitarrista]] Mike en la [[Ruta 118]] después de vencerlo en cada revancha.
+* En [[Ciudad Malvalona]] es uno de los objetos que podría entregar una vez al día el [[médium]] Axel tras vencerle en un [[combate inverso]] con una puntuación de entre 7 y 9 (si en el combate no se debilita ningún Pokémon del jugador, entregará 3).
+* Se puede obtener al completar los [[Superentrenamiento|superentrenamientos secretos]] "Acierta las evasivas porterías" o "¿Quién es el más fuerte?".
+* Es uno de los objetos que pueden entregar los [[amigos secretos]] de la [[Base secreta|superbase secreta]] con la técnica especial "recogepiedras".
+* Se puede obtener en el minijuego Globos Flotantes (nivel 2) del Club Poké Millas del [[Pokémon Global Link]].
+
+; [[Pokémon Sol y Pokémon Luna]]
+* A la venta en la joyería de [[Mayla]] de [[Ciudad Konikoni]] por 3000{{PM}}.
+* Detrás de la caravana del restaurador de fósiles de la [[Ruta 8 (Alola)|Ruta 8]]. 
+* Es uno de los posibles objetos que se pueden conseguir en el [[Cayo Aventura]] del [[Poké Resort]].
+
+; [[Pokémon Ultrasol y Pokémon Ultraluna]]
+* A la venta en la joyería de [[Mayla]] de [[Ciudad Konikoni]] por 3000{{PM}}.
+* Al enseñarle el [[Eevee]] que salió del huevo recibido en [[Cuidados Pokémon]] del [[Rancho Ohana]] a la persona que lo entregó da a elegir entre una [[piedra fuego]], una [[piedra agua]] y una piedra trueno.
+* La entrega [[Handsome]] al acceder por primera vez a la [[Ruta 9 (Alola)|Ruta 9]].
+* Es uno de los posibles objetos que se pueden conseguir en el [[Cayo Aventura]] del [[Poké Resort]].
+* En el [[Ultragenerador]] hay seis piedras trueno, como objetos ocultos.
+
+; [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]]
+* A la venta en el [[Centro Comercial de Azulona]] por 5000{{PM}}.
+* En la [[Ruta 10 (Kanto)|Ruta 10]], al este de la [[Central de Energía]].
+* Se encuentra en la sala más al noreste de la [[Central de Energía]].
+
+; [[Pokémon Espada y Pokémon Escudo]]
+* Es uno de los objetos que pueden encontrar los [[hermanos Pozuelo]] del [[Valle Entrepuentes]] en el [[Área Silvestre]] a cambio de 500 [[W]].
+* Al borde de una colina del [[Lago Milotic (norte)]].
+* En la parte trasera de cada roca del círculo de rocas del [[Lago del Enfado]] del [[Área Silvestre]] hay una piedra evolutiva distinta. Todas se regeneran a diario en ocasiones de forma aleatoria.
+
+; [[Pokémon Diamante Brillante y Pokémon Perla Reluciente]]
+* En [[Ciudad Marina]], bajo las escaleras ubicadas detrás del [[Faro Visión]].
+* Excavando en las [[Grutas del Subsuelo]].
+
+; [[Leyendas Pokémon: Arceus]]
+* [[Bilo]] la puede ofrecer en [[Villa Jubileo]], bajo el nombre de "piedra electrizante", por 5000{{PM}}.
+* Se puede canjear en el puesto de trueque de [[Villa Jubileo]] por 1000 [[PG]].
+* Es uno de los objetos que pueden aparecer dentro de una [[distorsión espaciotemporal]].
+
+; [[Pokémon Escarlata y Pokémon Púrpura]]
+* En los trofeos de la [[Pokédex]], al tener 30 entradas en ella.
+* A la venta en cualquier [[Delibazar]] por 3000{{PM}} o 3000 [[PL]], tras tener 3 o más [[medalla]]s de [[Gimnasio Pokémon|gimnasio]].
+* Se pueden obtener como recompensa de [[Teraincursiones de evento]] de [[Eevee]].
+* Se puede fabricar en la [[impresora de objetos]] de la [[Sala del Club de la Liga]]. {{EDI}}
+
+; [[Leyendas Pokémon: Z-A]]
+* A la venta en la [[Boutique de la Piedra]] por 3,000{{PM}}
+* Recompensa por completar la [[Misión secundaria|Misión secundaria 35: El Eelektrik más electrificante de todos]].
+
+=== En otros videojuegos ===
+; [[Pokémon Mundo misterioso: Equipo de rescate rojo y Equipo de rescate azul]]
+* Pueden aparecer desde el P26 hasta P29 del [[Campo Centella]].
+
+; [[Pokémon Mundo misterioso: Exploradores del tiempo y Exploradores de la oscuridad|Pokémon Mundo misterioso: Exploradores del tiempo, Exploradores de la oscuridad]] y [[Pokémon Mundo misterioso: Exploradores del cielo|Exploradores del cielo]]
+* A la venta en las [[Tienda Kecleon|Tiendas Kecleon]] del [[Bosque Misterio (Exploradores del tiempo, oscuridad y cielo)|Bosque Misterio]], el [[Lago Recóndito]] y el [[Bosque Nocturno]] por 1000{{Poké}}.
+* En el interior de algunos cofres.
+
+; [[Pokémon Mundo misterioso: Portales al infinito]]
+* Se pueden conseguir en la instalación [[Curling Beartic]] o en la lotería paraíso. También puede aparecer en la [[Tesorería Técnica]].
+* En el interior de algunos cofres.
+* Se puede obtener en el Poké Resort (En busca de las gemas brillantes).
+
+; [[Pokémon Sleep]]
+{{AP|Piedra trueno (Sleep)}}
+
+== En el anime ==
+=== Serie principal ===
+La '''Piedra Trueno'''<sup>[[#Variaciones del nombre|[*]]]</sup>, llamada así tanto en Hispanoamérica como en España, ha aparecido en varias ocasiones en el anime:
+* Aparece por primera vez en {{EP|014}}, siendo entregada por la [[enfermera Joy]] a [[Ash Ketchum|Ash]] para que evolucione a [[Pikachu de Ash|Pikachu]] al verlo tener dificultades para vencer al [[Teniente Surge (anime)|Teniente Surge]], pero Pikachu rechaza la idea.
+* En {{EP|040}}, es una de las piedras evolutivas que los [[hermanos Eevee]] poseen.
+* En {{EP|543}}, Ash vuelve a ofrecerle la Piedra Trueno a Pikachu al quedar malherido tras el combate contra el [[Raichu de Sho]], pero Pikachu vuelve a rechazar la propuesta.
+* En {{EP|731}}, durante la segunda prueba del [[Festival de la campana de los deseos]], Ash debe encontrar una Piedra Trueno. Un chico se la presta y la lanza, dirigiendose a Pikachu, pero Ash logra interponerse a tiempo.
+* En {{EP|797}}, es parte del tesoro perdido de una [[Isla sin nombre 3 (Islas Decolora/Decoloras)|isla sin nombre]] junto con las demás piedras evolutivas. Más adelante, un Eevee evoluciona a un [[Jolteon]] con esta piedra.
+* En {{EP|1124}}, varios Pikachu salvajes las buscan entre las rocas para poder evolucionar y más adelante [[Goh]] usa una para evolucionar a su recién capturada [[Raichu de Goh|Pikachu]] en [[Raichu]].
+* En {{EP|1138}}, los [[asistentes de Pinery]] intentan evolucionar a [[Eevee de Chloe|Eevee]] con una, pero no tienen éxito.
+* En {{EP|1161}}, [[Meowth (Equipo Rocket/Team Rocket)|Meowth]] se enamora de [[Chloe Cerise/Cerezo|Chloe]] al ver que ella lo trataba bien, y decide regalarle una Piedra Trueno, pero [[Jessie]] se la quita.
+* En {{EP|1187}}, [[Billy (EP1187)|Billy]] tenia la intención de evolucionar a su [[Toril|Eevee]] en [[Jolteon]], pero debido a un descuido termina evolucionándolo en un [[Flareon]]. Al final del mismo episodio, le regala una Piedra Trueno a Chloe.
+
+<gallery widths="200px">
+Archivo:EP014 Piedratrueno.png|Piedra Trueno en la [[serie El Comienzo]].
+Archivo:EP543 Piedratrueno en la mano de Ash.png‎|Piedra Trueno en [[serie Diamante y Perla]].
+Archivo:EP797 Piedratrueno.png|Piedra Trueno en la [[serie Negro y Blanco]].
+Archivo:EP1187 Piedra trueno.png|Piedra Trueno en la [[serie Viajes Pokémon]].
+</gallery>
+
+==== Variaciones del nombre ====
+;En Hispanoamérica
+*'''Piedra trueno''' (actual): llamada así desde {{EP|731}}.
+*'''Trueno piedra''': llamada así en {{EP|543}}.
+*'''Roca trueno''': llamada así desde {{EP|014}} y en {{EP|040}}.
+
+=== POKÉTOON ===
+[[Archivo:TOON10 Primeape lanzando objetos por los aires.png|thumb|Piedra Trueno en [[POKÉTOON]].]]
+La '''Piedra Trueno''' aparece en el corto {{EE|TOON|10}}, siendo uno de los objetos que el protagonista intenta fotografiar junto a su [[Primeape]].
+{{-}}
+
+== En el manga ==
+=== Pocket Monsters Special ===
+La '''Piedra Trueno''' ha aparecido en varias ocasiones en [[Pocket Monsters Special]]:
+* Aparece por primera vez en {{CPMS|058}}, siendo parte de la leyenda de las cuatro piedras evolutivas que no se consumen al usarse, las cuales podrían estar ocultas en [[Ciudad Carmín]]. Al final, [[Yellow/Amarillo]] no la encuentra donde estaba oculta y supone que [[Red/Rojo]] la había tomado para usarla con su [[Vee|Eevee]].
+* En {{CPMS|196}}, es mencionada por [[Steven Stone/Máximo Peñas (Pocket Monsters Special)]].
+
+<gallery widths="200px">
+Archivo:PMS058.jpg|Piedra Trueno en [[Saga Rojo, Verde y Azul]].
+Archivo:PMS196 Piedras evolutivas.jpg|Piedra Trueno en [[Saga Rubí y Zafiro]].
+</gallery>
+
+=== Pokémon Pocket Monsters ===
+[[Archivo:PPM023 Piedra trueno.png|thumb|Piedra Trueno en [[Pokémon Pocket Monsters]].]]
+La '''Piedra Trueno''' aparece en [[PPM023]] de [[Pokémon Pocket Monsters]], siendo usada tanto por el [[Profesor Hitotsubashi]] para evolucionar a su [[Eevee]] en [[Jolteon]], como por [[Isamu Akai]] para evolucionar a su [[Pikachu de Isamu|Pikachu]] en [[Raichu]].
+{{-}}
+
+=== Pocket Monsters Zensho ===
+[[Archivo:PMZ10 Piedra trueno.png|thumb|Piedra trueno en [[Pocket Monsters Zensho]].]]
+La '''Piedra Trueno''' aparece en [[PMZ10]] de [[Pocket Monsters Zensho]], siendo usada por el [[Raichu de Satoshi|Pikachu de Satoshi]] para evolucionar.
+{{-}}
+
+== En otros idiomas ==
+*'''Alemán:''' Donnerstein
+*'''Chino simplificado:''' {{idioma|zh|雷之石|Léi-zhī Shí}}
+*'''Chino tradicional:''' {{idioma|zh|雷之石|Lèuih-jī Sehk}}
+*'''Coreano:''' {{idioma|ko|천둥의돌|Cheondung-ui Dol}}
+*'''Francés:''' Pierre Foudre
+*'''Italiano:''' Pietratuono
+
+== Anotaciones ==
+<references/>
+
+{{Piedras evolutivas|tipo=Trueno}}
+
+[[de:Donnerstein]]
+[[en:Thunder Stone]]
+[[fr:Pierre Foudre]]
+[[it:Pietratuono]]
+[[ja:かみなりのいし]]
+[[zh:雷之石（道具）]]

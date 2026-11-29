@@ -1,0 +1,4344 @@
+Esta es una lista de los '''[[Evento Pokémon|eventos]]''' realizados en la '''[[tercera generación]]''' de videojuegos.
+
+== Eventos del 2006 ==
+=== Pokémon Center Japón ¡Atrápalos a todos! 3 ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| Pokémon Center Japón Evento ¡Atrápalos a todos! 3
+| [[Archivo:Pokémon Center Tokyo.jpg|150px]]
+| Del 14 al 29 de enero del 2006
+| No realizado
+| No realizado
+| Se repartió en todos los Pokémon Centers de Japón a los Pokémon: [[Ekans]] nivel 10 macho/hembra al azar; [[Pikachu]] nivel 10 macho/hembra al azar; [[Meowth]] nivel 10 macho/hembra al azar; [[Growlithe]] nivel 10 macho/hembra al azar; [[Bellsprout]] nivel 10 macho/hembra al azar; [[Slowpoke]] nivel 10 macho/hembra al azar; [[Shellder]] nivel 10 macho/hembra al azar; [[Chansey]] nivel 10; [[Kangaskhan]] nivel 10; [[Scyther]] nivel 10 macho/hembra al azar; [[Electabuzz]] nivel 10 macho/hembra al azar; [[Magmar]] nivel 10 macho/hembra al azar; [[Tauros]] nivel 10; [[Murkrow]] nivel 10 macho/hembra al azar; [[Misdreavus]] nivel 10 macho/hembra al azar; [[Qwilfish]] nivel 10 macho/hembra al azar; [[Sneasel]] nivel 10 macho/hembra al azar; [[Delibird]] nivel 10 macho/hembra al azar y [[Mantine]] nivel 10 macho/hembra al azar con el OT:フクオカ / オ-サカ / ナゴヤ / サッポロ / トウキョ- / o ヨコハマ de los Pokémon Centers e ID:60114 en todos ellos.
+{{Ficha Pokémon de evento
+| Pokémon = Ekans
+| sprite = {{S|Ekans|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60114
+| mov1 = Repetición
+| mov2 = Malicioso
+| mov3 = Picotazo venenoso
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Intimidación]] o [[mudar]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Pikachu
+| sprite = {{S|Pikachu|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60114
+| mov1 = Impactrueno
+| mov2 = Gruñido
+| mov3 = Látigo
+| mov4 = Onda trueno
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Electricidad estática
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Meowth
+| sprite = {{S|Meowth|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60114
+| mov1 = Arañazo
+| mov2 = Gruñido
+| mov3 = Mordisco
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Recogida
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Growlithe
+| sprite = {{S|Growlithe|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60114
+| mov1 = Mordisco
+| mov2 = Rugido
+| mov3 = Ascuas
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Intimidación]] o [[absorbe fuego]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Bellsprout
+| sprite = {{S|Bellsprout|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60114
+| mov1 = Látigo cepa
+| mov2 = Desarrollo
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Clorofila
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Slowpoke
+| sprite = {{S|Slowpoke|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60114
+| mov1 = Maldición
+| mov2 = Bostezo
+| mov3 = Placaje
+| mov4 = Gruñido
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Despiste]] o [[ritmo propio]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Shellder
+| sprite = {{S|Shellder|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60114
+| mov1 = Placaje
+| mov2 = Refugio
+| mov3 = Carámbano
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Caparazón
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Chansey
+| sprite = {{S|Chansey|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60114
+| mov1 = Destructor
+| mov2 = Gruñido
+| mov3 = Látigo
+| mov4 = Alivio
+| naturaleza = aleatoria
+| sexo = ♀
+| habilidades = [[Cura natural]] o [[dicha]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Kangaskhan
+| sprite = {{S|Kangaskhan|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60114
+| mov1 = Puño cometa
+| mov2 = Malicioso
+| mov3 = Mordisco
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♀
+| habilidad = Madrugar
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Scyther
+| sprite = {{S|Scyther|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60114
+| mov1 = Ataque rápido
+| mov2 = Malicioso
+| mov3 = Foco energía
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Enjambre
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Electabuzz
+| sprite = {{S|Electabuzz|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60114
+| mov1 = Ataque rápido
+| mov2 = Malicioso
+| mov3 = Puño trueno
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Electricidad estática
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Magmar
+| sprite = {{S|Magmar|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60114
+| mov1 = Ascuas
+| mov2 = Malicioso
+| mov3 = Polución
+| mov4 = Puño fuego
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Cuerpo llama
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Tauros
+| sprite = {{S|Tauros|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60114
+| mov1 = Placaje
+| mov2 = Látigo
+| mov3 = Furia
+| mov4 = Cornada
+| naturaleza = aleatoria
+| sexo = ♂
+| habilidad = Intimidación
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Murkrow
+| sprite = {{S|Murkrow|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60114
+| mov1 = Picotazo
+| mov2 = Impresionar
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Insomnio
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Misdreavus
+| sprite = {{S|Misdreavus|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60114
+| mov1 = Gruñido
+| mov2 = Psicoonda
+| mov3 = Rencor
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Levitación
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Qwilfish
+| sprite = {{S|Qwilfish|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60114
+| mov1 = Placaje
+| mov2 = Picotazo venenoso
+| mov3 = Fortaleza
+| mov4 = Reducción
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Punto tóxico]] o [[nado rápido]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Sneasel
+| sprite = {{S|Sneasel|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60114
+| mov1 = Arañazo
+| mov2 = Malicioso
+| mov3 = Mofa
+| mov4 = Ataque rápido
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Foco interno]] o [[vista lince]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Delibird
+| sprite = {{S|Delibird|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60114
+| mov1 = Presente
+| mov2 = 
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Espíritu vital]] o [[entusiasmo]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Mantine
+| sprite = {{S|Mantine|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60114
+| mov1 = Placaje
+| mov2 = Burbuja
+| mov3 = Supersónico
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Nado rápido]] o [[absorbe agua]]
+}}
+}}
+
+=== Pokémon Center Japón ¡Atrápalos a todos! 4 ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| Pokémon Center Japón Evento ¡Atrápalos a todos! 4
+| [[Archivo:Pokémon iniciales de Kanto RFVH.png|150px]]
+| Del 11 al 28 de febrero del 2006
+| No realizado
+| No realizado
+| Se repartió en todos los Pokémon Centers de Japón el Evento ¡Atrápalos a todos! 4 a los Pokémon: [[Bulbasaur]] nivel 10 macho/hembra al azar, [[Charmander]] nivel 10 macho/hembra al azar y [[Squirtle]] nivel 10 macho/hembra al azar con el OT:フクオカ / オ-サカ / ナゴヤ / サッポロ / トウキョ- / o ヨコハマ de los Pokémon Centers e ID:60227 en todos ellos.
+{{Ficha Pokémon de evento
+| Pokémon = Bulbasaur
+| sprite = {{S|Bulbasaur|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60227
+| mov1 = Placaje
+| mov2 = Gruñido
+| mov3 = Drenadoras
+| mov4 = Látigo cepa
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Espesura
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Charmander
+| sprite = {{S|Charmander|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60227
+| mov1 = Arañazo
+| mov2 = Gruñido
+| mov3 = Ascuas
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Mar llamas
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Squirtle
+| sprite = {{S|Squirtle|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60227
+| mov1 = Placaje
+| mov2 = Látigo
+| mov3 = Burbuja
+| mov4 = Refugio
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Torrente
+}}
+}}
+
+=== 10º aniversario de Pokémon ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| Pokémon 10º aniversario
+| [[Archivo:Pokémon Promoción del 10º Aniversario.png|150px]]
+| No realizado
+| [[Moviplaya 2006]] en España; el 26 de septiembre en Toys"R"Us en París, Francia; del 23 al 25 de junio del 2006 en Italia; 9/24/06 Coblenza, 10/14/06 Múnich, 10/15/06 Stuttgart, 10/21/06 Fráncfort, 10/22/06 Colonia, 10/28/06 Berlín, 10/29/06 Hamburgo y 11/5/06 Núremberg, en Alemania; y finalmente 10/14 & 10/15 Southampton, 10/21 & 10/22 Mánchester, 10/23 & 10/24 Newcastle, 10/26 & 10/27 Londres, 10/28 & 10/29 Cardiff, 11/04 & 11/05 Glasgow, 11/11 & 11/12 Milton Keynes y 11/18 & 11/19 Birmingham en Reino Unido.
+| 22/02/06 Miami; 04/03/06 Tampa; 11/03/06 Atlanta; 15/03/06 Houston; 18/03/06 Dallas/Fort Worth; 25/03/06 Albuquerque; 01/04/06 Los Ángeles; 08/04/06 San Francisco; 15/04/06 Portland; 22/04/06 Seattle; 29/04/06 Salt Lake City; 06/05/06 Denver; 06/05/06 Centro Espacial Houston; 13/05/06 Kansas City; 21/05/06 Minnesota/Saint Paul; 27/05/06 Chicago; 03/06/06 Detroit; 10/06/06 Pittsburgh; 17/06/06 Cincinnati; 24/06/06 Memphis; 01/07/06 Raleigh; 08/07/06 Washington D. C.; 12/07/06 Filadelfia; 15/07/06 Boston; 22/07/06 Nueva York; 23/07/06 Nintendo World Store. 
+| Repartían a los Pokémon: [[Entei]], [[Latios]], [[Latias]], [[Charizard]], [[Articuno]], [[Raikou]], [[Suicune]] o [[Pikachu]] en Europa y América obteniendo solo uno de ellos, todos al nivel 70 OT: 10ANIV en América dando extra los Pokémon: [[Bulbasaur]], [[Blastoise]], [[Alakazam]], [[Zapdos]], [[Moltres]], [[Dragonite]], [[Typhlosion]], [[Espeon]], [[Umbreon]], [[Tyranitar]], [[Blaziken]] y [[Absol]]. En Europa también se repartieron a [[Ho-Oh]] o [[Lugia]] pero no en América.
+;Solo América
+{{Ficha Pokémon de evento
+| Pokémon = Bulbasaur
+| sprite = {{S|Bulbasaur|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Dulce aroma
+| mov2 = Desarrollo
+| mov3 = Síntesis
+| mov4 = Rayo solar
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Espesura
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Blastoise
+| sprite = {{S|Blastoise|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Protección
+| mov2 = Danza lluvia
+| mov3 = Cabezazo
+| mov4 = Hidrobomba
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Torrente
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Alakazam
+| sprite = {{S|Alakazam|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Premonición
+| mov2 = Paz mental
+| mov3 = Psíquico
+| mov4 = Truco
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Sincronía]] o [[foco interno]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Zapdos
+| sprite = {{S|Zapdos|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Agilidad
+| mov2 = Detección
+| mov3 = Pico taladro
+| mov4 = Carga
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Presión
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Moltres
+| sprite = {{S|Moltres|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Agilidad
+| mov2 = Aguante
+| mov3 = Lanzallamas
+| mov4 = Velo sagrado
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Presión
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Dragonite
+| sprite = {{S|Dragonite|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Agilidad
+| mov2 = Velo sagrado
+| mov3 = Ataque ala
+| mov4 = Enfado
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Foco interno
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Typhlosion
+| sprite = {{S|Typhlosion|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Ataque rápido
+| mov2 = Rueda fuego
+| mov3 = Rapidez
+| mov4 = Lanzallamas
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Mar llamas
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Espeon
+| sprite = {{S|Espeon|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Psicorrayo
+| mov2 = Más psique
+| mov3 = Psíquico
+| mov4 = Sol matinal
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Sincronía
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Umbreon
+| sprite = {{S|Umbreon|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Finta
+| mov2 = Mal de ojo
+| mov3 = Chirrido
+| mov4 = Luz lunar
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Sincronía
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Tyranitar
+| sprite = {{S|Tyranitar|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Golpe
+| mov2 = Cara susto
+| mov3 = Triturar
+| mov4 = Terremoto
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Chorro arena
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Blaziken
+| sprite = {{S|Blaziken|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Patada ígnea
+| mov2 = Cuchillada
+| mov3 = Movimiento espejo
+| mov4 = Gancho alto
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Mar llamas
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Absol
+| sprite = {{S|Absol|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Doble equipo
+| mov2 = Cuchillada
+| mov3 = Premonición
+| mov4 = Canto mortal
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Presión
+}}
+;Solo Europa
+{{Ficha Pokémon de evento
+| Pokémon = Lugia
+| sprite = {{S|Lugia|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Recuperación
+| mov2 = Hidrobomba
+| mov3 = Danza lluvia
+| mov4 = Rapidez
+| naturaleza = aleatoria
+| sexo = -
+| habilidad = Presión
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Ho-Oh
+| sprite = {{S|Ho-Oh|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Recuperación
+| mov2 = Llamarada
+| mov3 = Día soleado
+| mov4 = Rapidez
+| naturaleza = aleatoria
+| sexo = -
+| habilidad = Levitación
+}}
+;América y Europa
+{{Ficha Pokémon de evento
+| Pokémon = Charizard
+| sprite = {{S|Charizard|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Ataque ala
+| mov2 = Cuchillada
+| mov3 = Furia dragón
+| mov4 = Giro fuego
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Mar llamas
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Pikachu
+| sprite = {{S|Pikachu|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = Bolaluminosa
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Rayo
+| mov2 = Agilidad
+| mov3 = Trueno
+| mov4 = Pantalla luz
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Electricidad estática
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Articuno
+| sprite = {{S|Articuno|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Agilidad
+| mov2 = Telépata
+| mov3 = Rayo hielo
+| mov4 = Reflejo
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Presión
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Raikou
+| sprite = {{S|Raikou|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Ataque rápido
+| mov2 = Chispa
+| mov3 = Reflejo
+| mov4 = Triturar
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Presión
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Entei
+| sprite = {{S|Entei|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Giro fuego
+| mov2 = Pisotón
+| mov3 = Lanzallamas
+| mov4 = Contoneo
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Presión
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Suicune
+| sprite = {{S|Suicune|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Tornado (tipo volador){{!}}{{NombreHaEs|Ráfaga de aire|Tornado}}
+| mov2 = Rayo aurora
+| mov3 = Neblina
+| mov4 = Manto espejo
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Presión
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Latias
+| sprite = {{S|Latias|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Bola neblina
+| mov2 = Psíquico
+| mov3 = Recuperación
+| mov4 = Encanto
+| naturaleza = aleatoria
+| sexo = ♀
+| habilidad = Levitación
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Latios
+| sprite = {{S|Latios|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Resplandor
+| mov2 = Psíquico
+| mov3 = Recuperación
+| mov4 = Danza dragón
+| naturaleza = aleatoria
+| sexo = ♂
+| habilidad = Levitación
+}}
+}}
+
+=== Deoxys del Centro Espacial Houston ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| Space Center [[Deoxys]]
+| [[Archivo:Deoxys.png|150px]]
+| No realizado
+| Del 25 de mayo al 28 de mayo del 2006 (Países Bajos)
+| Del 10 al 19 de marzo de 2006, y de nuevo cada fin de semana a partir 25 de marzo hasta el 14 de mayo de 2006
+| Se repartiría por la celebración en el Centro Espacial Houston para conmemorar el 10 º aniversario de Pokémon, [[Deoxys]] Nivel 70 OT:SPACE C e ID:00010 en Holanda se repartió el mismo con el OT:DOEL e ID:28606.
+;Estados Unidos
+{{Ficha Pokémon de evento
+| Pokémon = Deoxys
+| sprite = {{S|Deoxys|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = SPACE C
+| ID = 00010
+| mov1 = Masa cósmica
+| mov2 = Recuperación
+| mov3 = Psicoataque
+| mov4 = Hiperrayo
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Presión
+}}
+;Países Bajos
+{{Ficha Pokémon de evento
+| Pokémon = Deoxys
+| sprite = {{S|Deoxys|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = DOEL
+| ID = 28606
+| mov1 = Masa cósmica
+| mov2 = Recuperación
+| mov3 = Psicoataque
+| mov4 = Hiperrayo
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Presión
+}}
+}}
+
+=== Pokémon Center Japón ¡Atrápalos a todos! 5 ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| Pokémon Center Japón Evento ¡Atrápalos a Todos! 5
+| [[Archivo:Pokémon Center Tokyo.jpg|150px]]
+| Del 21 de marzo al 9 de abril del 2006
+| No realizado
+| No realizado
+| Se repartió en todos los Pokémon Centers de Japón a los Pokémon: [[Pikachu]] nivel 10 macho/hembra al azar; [[Lotad]] nivel 10 macho/hembra al azar; [[Seedot]] nivel 10 macho/hembra al azar; [[Surskit]] nivel 10 macho/hembra al azar; [[Skitty]] nivel 10 macho/hembra al azar; [[Sableye]] nivel 10 macho/hembra al azar; [[Mawile]] nivel 10 macho/hembra al azar; [[Meditite]] nivel 10 macho/hembra al azar; [[Plusle]] nivel 10 macho/hembra al azar; [[Minun]] nivel 10 macho/hembra al azar; [[Roselia]] nivel 10 macho/hembra al azar; [[Zangoose]] nivel 10 macho/hembra al azar; [[Seviper]] nivel 10 macho/hembra al azar; [[Lunatone]] nivel 10; [[Solrock]] nivel 10 y [[Chimecho]] nivel 10 macho/hembra al azar con el OT:フクオカ / オ-サカ / ナゴヤ / サッポロ / トウキョ- / o ヨコハマ de los Pokémon Centers e ID:60321 en todos ellos.
+{{Ficha Pokémon de evento
+| Pokémon = Pikachu
+| sprite = {{S|Pikachu|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60321
+| mov1 = Impactrueno
+| mov2 = Gruñido
+| mov3 = Látigo
+| mov4 = Onda trueno
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Electricidad estática
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Lotad
+| sprite = {{S|Lotad|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60321
+| mov1 = Impresionar
+| mov2 = Gruñido
+| mov3 = Absorber
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Nado rápido]] o [[cura lluvia]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Seedot
+| sprite = {{S|Seedot|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60321
+| mov1 = Venganza
+| mov2 = Fortaleza
+| mov3 = Desarrollo
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Clorofila]] o [[madrugar]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Surskit
+| sprite = {{S|Surskit|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60321
+| mov1 = Burbuja
+| mov2 = Ataque rápido
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Nado rápido
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Skitty
+| sprite = {{S|Skitty|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60321
+| mov1 = Gruñido
+| mov2 = Placaje
+| mov3 = Látigo
+| mov4 = Atracción
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Gran encanto
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Sableye
+| sprite = {{S|Sableye|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60321
+| mov1 = Malicioso
+| mov2 = Arañazo
+| mov3 = Profecía
+| mov4 = Tinieblas
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Vista lince
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Mawile
+| sprite = {{S|Mawile|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60321
+| mov1 = Impresionar
+| mov2 = Llanto falso
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Corte fuerte]] o [[intimidación]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Meditite
+| sprite = {{S|Meditite|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60321
+| mov1 = Venganza
+| mov2 = Meditación
+| mov3 = Confusión
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Energía pura
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Plusle
+| sprite = {{S|Plusle|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60321
+| mov1 = Gruñido
+| mov2 = Onda trueno
+| mov3 = Ataque rápido
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Más
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Minun
+| sprite = {{S|Minun|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60321
+| mov1 = Gruñido
+| mov2 = Onda trueno
+| mov3 = Ataque rápido
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Menos
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Roselia
+| sprite = {{S|Roselia|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60321
+| mov1 = Absorber
+| mov2 = Desarrollo
+| mov3 = Picotazo venenoso
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Cura natural]] o [[punto tóxico]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Zangoose
+| sprite = {{S|Zangoose|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60321
+| mov1 = Arañazo
+| mov2 = Malicioso
+| mov3 = Ataque rápido
+| mov4 = Danza espada
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Inmunidad
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Seviper
+| sprite = {{S|Seviper|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60321
+| mov1 = Repetición
+| mov2 = Lengüetazo
+| mov3 = Mordisco
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Mudar
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Lunatone
+| sprite = {{S|Lunatone|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60321
+| mov1 = Placaje
+| mov2 = Fortaleza
+| mov3 = Confusión
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Levitación
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Solrock
+| sprite = {{S|Solrock|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60321
+| mov1 = Placaje
+| mov2 = Fortaleza
+| mov3 = Confusión
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Levitación
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Chimecho
+| sprite = {{S|Chimecho|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60321
+| mov1 = Repetición
+| mov2 = Gruñido
+| mov3 = Impresionar
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Levitación
+}}
+}}
+
+=== Pokémon Center Japón ¡Atrápalos a todos! 6 ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| Pokémon Center Japón Evento ¡Atrápalos a Todos! 6
+| [[Archivo:Pokémon Center Tokyo.jpg|150px]]
+| Del 22 de abril al 8 de mayo del 2006
+| No realizado
+| No realizado
+| Se repartió en todos los Pokémon Centers de Japón a los Pokémon: [[Pikachu]] nivel 10 macho/hembra al azar; [[Hoothoot]] nivel 10 macho/hembra al azar; [[Mareep]] nivel 10 macho/hembra al azar; [[Aipom]] nivel 10 macho/hembra al azar; [[Sunkern]] nivel 10 macho/hembra al azar; [[Wobbuffet]] nivel 10 macho/hembra al azar; [[Pineco]] nivel 10 macho/hembra al azar; [[Gligar]] nivel 10 macho/hembra al azar; [[Snubbull]] nivel 10 macho/hembra al azar; [[Shuckle]] nivel 10 macho/hembra al azar; [[Teddiursa]] nivel 10 macho/hembra al azar; [[Houndour]] nivel 10 macho/hembra al azar; [[Stantler]] nivel 10 macho/hembra al azar y [[Smeargle]] nivel 10 macho/hembra al azar con el OT:フクオカ / オ-サカ / ナゴヤ / サッポロ / トウキョ- / o ヨコハマ de los Pokémon Centers e ID:60505 en todos ellos.
+{{Ficha Pokémon de evento
+| Pokémon = Pikachu
+| sprite = {{S|Pikachu|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60505
+| mov1 = Impactrueno
+| mov2 = Gruñido
+| mov3 = Látigo
+| mov4 = Onda trueno
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Electricidad estática
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Hoothoot
+| sprite = {{S|Hoothoot|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60505
+| mov1 = Placaje
+| mov2 = Gruñido
+| mov3 = Profecía
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Insomnio]] o [[vista lince]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Mareep
+| sprite = {{S|Mareep|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60505
+| mov1 = Placaje
+| mov2 = Gruñido
+| mov3 = Impactrueno
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Electricidad estática
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Aipom
+| sprite = {{S|Aipom|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60505
+| mov1 = Arañazo
+| mov2 = Látigo
+| mov3 = Ataque arena
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Fuga]] o [[recogida]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Sunkern
+| sprite = {{S|Sunkern|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60505
+| mov1 = Absorber
+| mov2 = Desarrollo
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Clorofila
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Wobbuffet
+| sprite = {{S|Wobbuffet|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60505
+| mov1 = Contador
+| mov2 = Manto espejo
+| mov3 = Velo sagrado
+| mov4 = Mismodestino
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Sombratrampa
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Pineco
+| sprite = {{S|Pineco|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60505
+| mov1 = Placaje
+| mov2 = Protección
+| mov3 = Autodestrucción
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Robustez
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Gligar
+| sprite = {{S|Gligar|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60505
+| mov1 = Picotazo venenoso
+| mov2 = Ataque arena
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Corte fuerte]] o [[velo arena]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Snubbull
+| sprite = {{S|Snubbull|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60505
+| mov1 = Placaje
+| mov2 = Cara susto
+| mov3 = Látigo
+| mov4 = Encanto
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Intimidación]] o [[fuga]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Shuckle
+| sprite = {{S|Shuckle|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60505
+| mov1 = Restricción
+| mov2 = Refugio
+| mov3 = Repetición
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Robustez
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Teddiursa
+| sprite = {{S|Teddiursa|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60505
+| mov1 = Arañazo
+| mov2 = Malicioso
+| mov3 = Lengüetazo
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Recogida
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Houndour
+| sprite = {{S|Houndour|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60505
+| mov1 = Malicioso
+| mov2 = Ascuas
+| mov3 = Aullido
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Madrugar]] o [[absorbe fuego]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Stantler
+| sprite = {{S|Stantler|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60505
+| mov1 = Placaje
+| mov2 = Malicioso
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Intimidación
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Smeargle
+| sprite = {{S|Smeargle|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 60505
+| mov1 = Esquema
+| mov2 = 
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Ritmo propio
+}}
+}}
+
+=== PokéPark: Mew ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| [[Mew]] de PokéPark
+| [[Archivo:Logo del parque de atracciones PokePark.png|150px]]
+| Del 10 de mayo al 4 de junio de 2006 en Taiwán
+| No realizado
+| No realizado
+| Como promoción y festejo del parque de atracciones de PokéPark, se repartió un [[Mew]] a nivel 30, con EO: ポケパーク e ID: 60510.
+{{Ficha Pokémon de evento
+| Pokémon = Mew
+| sprite = {{S|Mew|Ed=E}}
+| nivel = 30
+| ball = Poké Ball
+| objeto = 
+| EO = ポケパーク
+| ID = 60510
+| mov1 = Destructor
+| mov2 = Transformación
+| mov3 = Megapuño
+| mov4 = Metrónomo
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Sincronía
+}}
+}}
+
+=== PokéPark: Celebi ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| [[Celebi]] del PokéPark
+| [[Archivo:Logo del parque de atracciones PokePark.png|150px]]
+| Del 23 de junio al 24 de septiembre de 2006 en Taiwán
+| No realizado
+| No realizado
+| Como promoción y festejo del parque de atracciones de PokéPark, se repartió un [[Celebi]] a nivel 30, con EO: ポケパーク e ID: 60623.
+{{Ficha Pokémon de evento
+| Pokémon = Celebi
+| sprite = {{S|Celebi|Ed=E}}
+| nivel = 30
+| ball = Poké Ball
+| objeto = 
+| EO = ポケパーク
+| ID = 60623
+| mov1 = Campana cura
+| mov2 = Velo sagrado
+| mov3 = Poder pasado
+| mov4 = Premonición
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Cura natural
+}}
+}}
+
+=== Celebi del Pokémon Tour Jungle ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| [[Celebi]] del Pokémon Tour Jungle
+| [[Archivo:Celebi.png|150px]]
+| Del 20 de julio al 3 de septiembre de 2006
+| No realizado
+| No realizado
+| Se repartió a [[Celebi]] nivel 10 con el OT:ミツリン e ID:60720 en Japón, en las ubicaciones del Pokémon Tour Jungle.
+{{Ficha Pokémon de evento
+| Pokémon = Celebi
+| sprite = {{S|Celebi|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = ミツリン
+| ID = 60720
+| mov1 = Drenadoras
+| mov2 = Recuperación
+| mov3 = Campana cura
+| mov4 = Velo sagrado
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Cura natural
+}}
+}}
+
+=== PokéPark: Jirachi ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| [[Jirachi]] del PokéPark
+| [[Archivo:Logo del parque de atracciones PokePark.png|150px]]
+| Del 24 al 31 de julio y del 23 al 30 de agosto de 2006 en Taiwán
+| No realizado
+| No realizado
+| Como promoción y festejo del parque de atracciones de PokéPark, se repartió un [[Jirachi]] a nivel 30, con EO: ポケパーク e ID: 60731 o 60830 según la fecha de obtención.
+{{Ficha Pokémon de evento
+| Pokémon = Jirachi
+| sprite = {{S|Jirachi|Ed=E}}
+| nivel = 30
+| ball = Poké Ball
+| objeto = 
+| EO = ポケパーク
+| ID = 60731/60830
+| mov1 = Deseo
+| mov2 = Psíquico
+| mov3 = Refuerzo
+| mov4 = Descanso
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Dicha
+}}
+}}
+
+=== Viaje Pokémon alrededor de América ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| Viaje Pokémon Across América
+| [[Archivo:Journeylogo.jpg|150px]]
+| No realizado
+| No realizado
+| El 8 de agosto de 2006, desde las 10 a.m. hasta las 5 p.m., en Bryant Park en Nueva York
+| Repartían a los 20 Pokémon: [[Bulbasaur]], [[Lugia]], [[Ho-Oh]], [[Entei]], [[Latios]], [[Latias]], [[Charizard]], [[Articuno]], [[Raikou]], [[Suicune]], [[Blastoise]], [[Alakazam]], [[Zapdos]], [[Moltres]], [[Dragonite]], [[Typhlosion]], [[Espeon]], [[Umbreon]], [[Tyranitar]], [[Blaziken]], [[Celebi]], [[Absol]] y [[Pikachu]] siendo este Pokémon especial al conocer el ataque: [[Vuelo]] todos al nivel 70 OT: 10ANIV<ref>Noticias en Nintendo.com [http://web.archive.org/web/20071013051835/http://www.nintendo.com/newsarticle?articleid=Y42BpBR6K23fOPxK9sis-i-6ajNpXKvp] [http://web.archive.org/web/20071013051831/http://www.nintendo.com/newsarticle?articleid=XK0s9fZfHNsoen1x4kSwhnTifnv7433Z] (en inglés).</ref> ({{Imagen pop-up
+| imagen = Partyad.jpg
+| tamaño = 150px
+| descripción = Anuncio de la Pokémon Party of the Decade.}}).
+{{Ficha Pokémon de evento
+| Pokémon = Bulbasaur
+| sprite = {{S|Bulbasaur|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Dulce aroma
+| mov2 = Desarrollo
+| mov3 = Síntesis
+| mov4 = Rayo solar
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Espesura
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Charizard
+| sprite = {{S|Charizard|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Ataque ala
+| mov2 = Cuchillada
+| mov3 = Furia dragón
+| mov4 = Giro fuego
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Mar llamas
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Blastoise
+| sprite = {{S|Blastoise|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Protección
+| mov2 = Danza lluvia
+| mov3 = Cabezazo
+| mov4 = Hidrobomba
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Torrente
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Pikachu
+| sprite = {{S|Pikachu|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = Bolaluminosa
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Rayo
+| mov2 = Vuelo
+| mov3 = Trueno
+| mov4 = Pantalla luz
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Electricidad estática
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Alakazam
+| sprite = {{S|Alakazam|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Premonición
+| mov2 = Paz mental
+| mov3 = Psíquico
+| mov4 = Truco
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Sincronía]] o [[foco interno]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Articuno
+| sprite = {{S|Articuno|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Agilidad
+| mov2 = Telépata
+| mov3 = Rayo hielo
+| mov4 = Reflejo
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Presión
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Zapdos
+| sprite = {{S|Zapdos|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Agilidad
+| mov2 = Detección
+| mov3 = Pico taladro
+| mov4 = Carga
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Presión
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Moltres
+| sprite = {{S|Moltres|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Agilidad
+| mov2 = Aguante
+| mov3 = Lanzallamas
+| mov4 = Velo sagrado
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Presión
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Dragonite
+| sprite = {{S|Dragonite|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Agilidad
+| mov2 = Velo sagrado
+| mov3 = Ataque ala
+| mov4 = Enfado
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Foco interno
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Typhlosion
+| sprite = {{S|Typhlosion|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Ataque rápido
+| mov2 = Rueda fuego
+| mov3 = Rapidez
+| mov4 = Lanzallamas
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Mar llamas
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Espeon
+| sprite = {{S|Espeon|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Psicorrayo
+| mov2 = Más psique
+| mov3 = Psíquico
+| mov4 = Sol matinal
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Sincronía
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Umbreon
+| sprite = {{S|Umbreon|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Finta
+| mov2 = Mal de ojo
+| mov3 = Chirrido
+| mov4 = Luz lunar
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Sincronía
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Raikou
+| sprite = {{S|Raikou|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Ataque rápido
+| mov2 = Chispa
+| mov3 = Reflejo
+| mov4 = Triturar
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Presión
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Entei
+| sprite = {{S|Entei|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Giro fuego
+| mov2 = Pisotón
+| mov3 = Lanzallamas
+| mov4 = Contoneo
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Presión
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Suicune
+| sprite = {{S|Suicune|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Tornado (tipo volador){{!}}{{NombreHaEs|Ráfaga de aire|Tornado}}
+| mov2 = Rayo aurora
+| mov3 = Neblina
+| mov4 = Manto espejo
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Presión
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Tyranitar
+| sprite = {{S|Tyranitar|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Golpe
+| mov2 = Cara susto
+| mov3 = Triturar
+| mov4 = Terremoto
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Chorro arena
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Celebi
+| sprite = {{S|Celebi|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Poder pasado
+| mov2 = Premonición
+| mov3 = Relevo
+| mov4 = Canto mortal
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Cura natural
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Blaziken
+| sprite = {{S|Blaziken|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Patada ígnea
+| mov2 = Cuchillada
+| mov3 = Movimiento espejo
+| mov4 = Gancho alto
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Mar llamas
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Absol
+| sprite = {{S|Absol|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Doble equipo
+| mov2 = Cuchillada
+| mov3 = Premonición
+| mov4 = Canto mortal
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Presión
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Latias
+| sprite = {{S|Latias|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Bola neblina
+| mov2 = Psíquico
+| mov3 = Recuperación
+| mov4 = Encanto
+| naturaleza = aleatoria
+| sexo = ♀
+| habilidad = Levitación
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Latios
+| sprite = {{S|Latios|Ed=E}}
+| nivel = 70
+| ball = Poké Ball
+| objeto = 
+| EO = 10 ANIV
+| ID = 00010
+| mov1 = Resplandor
+| mov2 = Psíquico
+| mov3 = Recuperación
+| mov4 = Danza dragón
+| naturaleza = aleatoria
+| sexo = ♂
+| habilidad = Levitación
+}}
+}}
+
+== Eventos del 2005 ==
+=== PokéPark: huevos Pokémon ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| Poképark Japón Evento Huevos Pokémon
+| [[Archivo:PokeParklogo2.jpg|150px]]
+| Del 12 de marzo al 8 de mayo del 2005
+| No disponible
+| No disponible
+| Se repartió los huevos de Pokémon: [[Psyduck]] macho/hembra al azar nacería con el ataque especial [[chapoteo lodo]]; [[Pichu]] macho/hembra al azar nacería con el ataque especial [[señuelo]]; [[Igglybuff]] macho/hembra al azar nacería con el ataque especial [[cosquillas]]; [[Corsola]] macho/hembra al azar nacería con el ataque especial [[chapoteo lodo]]; [[Taillow]] macho/hembra al azar nacería con el ataque especial [[danza pluma]]; [[Surskit]] macho/hembra al azar nacería con el ataque especial [[chapoteo lodo]]; [[Whismur]] macho/hembra al azar nacería con el ataque especial [[danza caos]]; [[Plusle]] macho/hembra al azar nacería con el ataque especial [[hidrochorro]]; [[Minun]] macho/hembra al azar nacería con el ataque especial [[chapoteo lodo]]; [[Spoink]] macho/hembra al azar nacería con el ataque especial [[alboroto]]; [[Spinda]] macho/hembra al azar nacería con el ataque especial [[canto]]; [[Skitty]] macho/hembra al azar nacería con el ataque especial [[desenrollar]]; [[Cacnea]] macho/hembra al azar nacería con el ataque especial [[otra vez]]; [[Corphish]] macho/hembra al azar nacería con el ataque especial [[hidrochorro]] y [[Wynaut]] macho/hembra al azar nacería con el ataque especial [[cosquillas]] con los OT e ID de los entrenadores que lo recibieran
+{{Ficha Pokémon de evento
+| Pokémon = Psyduck
+| sprite = {{S|Psyduck|Ed=E}}
+| nivel = 5
+| ball = Poké Ball
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Hidrochorro
+| mov2 = Arañazo
+| mov3 = Látigo
+| mov4 = Chapoteolodo
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Humedad]] o [[aclimatación]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Pichu
+| sprite = {{S|Pichu|Ed=E}}
+| nivel = 5
+| ball = Poké Ball
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Impactrueno
+| mov2 = Encanto
+| mov3 = Señuelo
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Electricidad estática
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Igglybuff
+| sprite = {{S|Igglybuff|Ed=E}}
+| nivel = 5
+| ball = Poké Ball
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Canto
+| mov2 = Encanto
+| mov3 = Rizo defensa
+| mov4 = Cosquillas
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Gran encanto
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Corsola
+| sprite = {{S|Corsola|Ed=E}}
+| nivel = 5
+| ball = Poké Ball
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Placaje
+| mov2 = Chapoteolodo
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Robustez]] o [[cura natural]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Taillow
+| sprite = {{S|Taillow|Ed=E}}
+| nivel = 5
+| ball = Poké Ball
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Picotazo
+| mov2 = Gruñido
+| mov3 = Foco energía
+| mov4 = Danza pluma
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Agallas
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Surskit
+| sprite = {{S|Surskit|Ed=E}}
+| nivel = 5
+| ball = Poké Ball
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Burbuja
+| mov2 = Chapoteolodo
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Nado rápido
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Whismur
+| sprite = {{S|Whismur|Ed=E}}
+| nivel = 5
+| ball = Poké Ball
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Destructor
+| mov2 = Alboroto
+| mov3 = Danza caos
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Insonorizar
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Skitty
+| sprite = {{S|Skitty|Ed=E}}
+| nivel = 5
+| ball = Poké Ball
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Gruñido
+| mov2 = Placaje
+| mov3 = Látigo
+| mov4 = Desenrollar
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Gran encanto
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Plusle
+| sprite = {{S|Plusle|Ed=E}}
+| nivel = 5
+| ball = Poké Ball
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Gruñido
+| mov2 = Onda trueno
+| mov3 = Hidrochorro
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Más
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Minun
+| sprite = {{S|Minun|Ed=E}}
+| nivel = 5
+| ball = Poké Ball
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Gruñido
+| mov2 = Onda trueno
+| mov3 = Chapoteolodo
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Menos
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Spoink
+| sprite = {{S|Spoink|Ed=E}}
+| nivel = 5
+| ball = Poké Ball
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Salpicadura
+| mov2 = Alboroto
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Ritmo propio
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Spinda
+| sprite = {{S|Spinda|Ed=E}}
+| nivel = 5
+| ball = Poké Ball
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Placaje
+| mov2 = Alboroto
+| mov3 = Canto
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Ritmo propio
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Cacnea
+| sprite = {{S|Cacnea|Ed=E}}
+| nivel = 5
+| ball = Poké Ball
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Picotazo venenoso
+| mov2 = Malicioso
+| mov3 = Absorber
+| mov4 = Otra vez
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Velo arena
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Corphish
+| sprite = {{S|Corphish|Ed=E}}
+| nivel = 5
+| ball = Poké Ball
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Burbuja
+| mov2 = Hidrochorro
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Corte fuerte]] o [[caparazón]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Wynaut
+| sprite = {{S|Wynaut|Ed=E}}
+| nivel = 5
+| ball = Poké Ball
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Salpicadura
+| mov2 = Encanto
+| mov3 = Otra vez
+| mov4 = Cosquillas
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Sombratrampa
+}}
+}}
+
+=== PokéPark: Meowth ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| [[Meowth]] del PokéPark
+| [[Archivo:Meowth.png|150px]]
+| Del 18 de marzo al 8 de mayo de 2005
+| No realizado
+| No realizado
+| Se repartió un [[Meowth]] del corto [[PK08|La aventura Pokémon 3D: ¡Encontrar a Mew!]] mediante la función de descarga de [[Nintendo DS]] para los juegos de la tercera generación. Este Pokémon tenía como EO: ポケパーク e ID: 50318 además de llevar una [[carta brillo]] como conmemoración del parque.
+{{Ficha Pokémon de evento
+| Pokémon = Meowth
+| sprite = {{S|Meowth|Ed=E}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = Carta brillo
+| EO = ポケパーク
+| ID = 50318
+| mov1 = Arañazo
+| mov2 = Gruñido
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Recogida
+}}
+}}
+
+=== Pikachu de Pokémon Center Yokohama ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| [[Pikachu]] Pokémon Center Yokohama
+| [[Archivo:Pikachu.png|150px]]
+| Del 19 de marzo al 3 de abril del 2005
+| No realizado
+| No realizado
+| Se repartió a [[Pikachu]] nivel 10 macho/hembra al azar con el OT:ヨコハマ e ID:50319 con el movimiento especial [[surf]] equipado con una [[bolaluminosa]] conmemorativo del Pokémon Center Yokohama.
+{{Ficha Pokémon de evento
+| Pokémon = Pikachu
+| sprite = {{S|Pikachu|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = Bola luminosa
+| EO = ヨコハマ
+| ID = 50319
+| mov1 = Impactrueno
+| mov2 = Gruñido
+| mov3 = Onda trueno
+| mov4 = Surf
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Electricidad estática
+}}
+}}
+
+=== Pikachu GW ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| [[Pikachu]] GW
+| [[Archivo:Pikachu.png|150px]]
+| Del 25 de abril al 8 de mayo del 2005
+| No realizado
+| No realizado
+| Se repartió a [[Pikachu]] nivel 10 macho/hembra al azar con el OT:ＧＷ e ID:50425 con el movimiento especial [[Vuelo]] equipado con una [[bolaluminosa]].
+{{Ficha Pokémon de evento
+| Pokémon = Pikachu
+| sprite = {{S|Pikachu|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = Bola luminosa
+| EO = ＧＷ
+| ID = 50425
+| mov1 = Gruñido
+| mov2 = Látigo
+| mov3 = Onda trueno
+| mov4 = Vuelo
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Electricidad estática
+}}
+}}
+
+=== Mew de la película 8 ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| [[Mew]] del aura (Película 8)
+| [[Archivo:Evento Mew del aura.jpg|150px]]
+| El 16 de abril al 15 de junio del 2005 (Japón)
+| [[Moviplaya 2007]] para España, Pokémon Day 2007 en los restaurantes McDonald a lo largo de Alemania y el 2 de agosto del 2007 en el Reino Unido anunciado en la página web: CartoonNetwork.co.uk
+| El 30 de septiembre del 2005 (Toys"R"Us)
+| Este repartió el [[Mew]] de la película {{P|08|Lucario y el misterio de Mew|Igual}} a nivel 10 con el OT:MYSTRY e ID:06930 se realizó con el cable link, el cual no era necesario llevarlo, Japón al nivel 10 con el OT:ハドウ e ID:50716.
+;Japón
+{{Ficha Pokémon de evento
+| Pokémon = Mew
+| sprite = {{S|Mew|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = ハドウ
+| ID = 50716
+| mov1 = Destructor
+| mov2 = Transformación
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Sincronía
+}}
+;América
+{{Ficha Pokémon de evento
+| Pokémon = Mew
+| sprite = {{S|Mew|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = MYSTRY
+| ID = 06930
+| mov1 = Destructor
+| mov2 = Transformación
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Sincronía
+}}
+;Europa
+{{Ficha Pokémon de evento
+| Pokémon = Mew
+| sprite = {{S|Mew|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = Aura
+| ID = 20078
+| mov1 = Destructor
+| mov2 = Transformación
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Sincronía
+}}
+}}
+
+=== Metang de Aura y TCG ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| Pokémon [[Metang]] XD
+| [[Archivo:Metang.png|150px]]
+| Días 17, 18, 23, 24, 30 y 31 de julio, y días 6, 7, 13, 14, 20, 21 de agosto de 2005
+| No realizado
+| Septiembre 17 en San José, octubre 1 en Phoenix, octubre 8 en Dallas, octubre 15 en Chicago y octubre 22 en Boston en 2005.
+| Este evento se distribuyó a un [[Metang]] nivel 30 con el ataque especial [[Alivio]] en América, OT:ROCKS y en Japón OT:フェスタ ambos con el ID:02005 durante el recorrido realizado en cinco ciudades en América y los Pokémon Centers en Japón; había espectáculos, demostraciones de Trading Card Game, demos de Pokémon XD: Gale of Darkness, de videojuegos y torneos de TCG.
+;Japón
+{{Ficha Pokémon de evento
+| Pokémon = Metang
+| sprite = {{S|Metang|Ed=E}}
+| nivel = 30
+| ball = Poké Ball
+| objeto = 
+| EO = フェスタ
+| ID = 02005
+| mov1 = Derribo
+| mov2 = Confusión
+| mov3 = Garra metal
+| mov4 = Alivio
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Cuerpo puro
+}}
+;América
+{{Ficha Pokémon de evento
+| Pokémon = Metang
+| sprite = {{S|Metang|Ed=E}}
+| nivel = 30
+| ball = Poké Ball
+| objeto = 
+| EO = ROCKS
+| ID = 02005
+| mov1 = Derribo
+| mov2 = Confusión
+| mov3 = Garra metal
+| mov4 = Alivio
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Cuerpo puro
+}}
+}}
+
+=== Pikachu de Pokémon Center Sapporo ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| [[Pikachu]] Pokémon Center Sapporo
+| [[Archivo:Pikachu.png|150px]]
+| Del 1 de julio al 31 de agosto del 2005
+| No realizado
+| No realizado
+| Se repartió a un [[Pikachu]] nivel 10 macho/hembra al azar con el OT:サッポロ e ID:50701 con el movimiento especial [[Vuelo]] equipado con una [[bolaluminosa]] conmemorativo del Pokémon Center Sapporo.
+{{Ficha Pokémon de evento
+| Pokémon = Pikachu
+| sprite = {{S|Pikachu|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = Bola luminosa
+| EO = サッポロ
+| ID = 50701
+| mov1 = Gruñido
+| mov2 = Látigo
+| mov3 = Onda trueno
+| mov4 = Vuelo
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Electricidad estática
+}}
+}}
+
+=== Wobbuffet del Pokémon Sunday ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| [[Wobbuffet]] Pokémon Sunday
+| [[Archivo:Wobbuffet.png|150px]]
+| Días 17, 18, 23, 24, 30 y 31 de julio, y días 6, 7, 13, 14, 20 y 21 de agosto de 2005
+| No realizado
+| No realizado
+| Se distribuyó durante la gira Pokémon Sunday a [[Wobbuffet]] nivel 5 macho/hembra al azar con el OT:サンデ e ID:50701.
+{{Ficha Pokémon de evento
+| Pokémon = Wobbuffet
+| sprite = {{S|Wobbuffet|Ed=E}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = 
+| EO = サンデ－
+| ID = 50701
+| mov1 = Contador
+| mov2 = Manto espejo
+| mov3 = Velo sagrado
+| mov4 = Mismodestino
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Sombratrampa
+}}
+}}
+
+=== Mapa viejo ===
+{{Evento
+| E = Sí
+| Mapa viejo
+| [[Archivo:Aura buscando a Mew en Pokémon Esmeralda.png|150px]]
+| Del 1 al 25 de septiembre de 2005 (Japón); Del 23 de junio al 24 de septiembre de 2006 (Taiwán)
+| No realizado
+| No realizado
+| Este objeto se distribuyó a los jugadores que asistieron a Pokémon Festa 2005, que se llevó a cabo en varios lugares de Japón. También se distribuyó a los jugadores que fueron al parque temático PokéPark en Japón del 1 al 25 de septiembre de 2005. También se distribuyó a los jugadores que presentaron un Certificado de descarga recibido al comprar un boleto para la película 8 [[P08|Lucario y el Misterio de Mew]] en los cines del Let's Pokémon Battle sede en el parque temático PokéPark en Taiwán del 23 de junio al 24 de septiembre de 2006.
+}}
+
+=== Gigantes legendarios de la película 8 ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| Regis legendarios del aura
+| [[Archivo:P08 Registeel, Regirock y Regice.png|150px]]
+| Del 1 al 25 de septiembre de 2005
+| No realizado 
+| No realizado
+| Este repartió a [[Regirock]], [[Regice]] y [[Registeel]] de la película ''[[P08|Lucario y el misterio de Mew]]'' a nivel 40 con el OT:ハドウ e ID:50901 en los cines donde se exhibía la película.
+{{Ficha Pokémon de evento
+| Pokémon = Regirock
+| sprite = {{S|Regirock|Ed=E}}
+| nivel = 40
+| ball = Poké Ball
+| objeto = 
+| EO = ハドウ
+| ID = 50901
+| mov1 = Maldición
+| mov2 = Fuerza bruta
+| mov3 = Poder pasado
+| mov4 = Hiperrayo
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Cuerpo puro
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Regice
+| sprite = {{S|Regice|Ed=E}}
+| nivel = 40
+| ball = Poké Ball
+| objeto = 
+| EO = ハドウ
+| ID = 50901
+| mov1 = Maldición
+| mov2 = Fuerza bruta
+| mov3 = Poder pasado
+| mov4 = Hiperrayo
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Cuerpo puro
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Registeel
+| sprite = {{S|Registeel|Ed=E}}
+| nivel = 40
+| ball = Poké Ball
+| objeto = 
+| EO = ハドウ
+| ID = 50901
+| mov1 = Maldición
+| mov2 = Fuerza bruta
+| mov3 = Poder pasado
+| mov4 = Hiperrayo
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Cuerpo puro
+}}
+}}
+
+=== Pokémon Center Japón ¡Atrápalos a todos! 1 ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| Pokémon Center Japón Evento ¡Atrápalos a Todos! 1
+| [[Archivo:Pokemon iniciales de Hoenn.png|150px]]
+| Del 26 de noviembre al 11 de diciembre del 2005
+| No realizado
+| No realizado
+| Se repartió en todos los Pokémon Centers de Japón el Evento ¡Atrápalos a todos! a los Pokémon: [[Treecko]] nivel 10 macho/hembra al azar, [[Torchic]] nivel 10 macho/hembra al azar y [[Mudkip]] nivel 10 macho/hembra al azar con el OT:フクオカ / オ-サカ / ナゴヤ / サッポロ / トウキョ- / o ヨコハマ de los Pokémon Centers e ID:51126 en todos ellos.
+{{Ficha Pokémon de evento
+| Pokémon = Treecko
+| sprite = {{S|Treecko|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 51126
+| mov1 = Destructor
+| mov2 = Malicioso
+| mov3 = Absorber
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Espesura
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Torchic
+| sprite = {{S|Torchic|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 51126
+| mov1 = Arañazo
+| mov2 = Gruñido
+| mov3 = Foco energía
+| mov4 = Ascuas
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Mar llamas
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Mudkip
+| sprite = {{S|Mudkip|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 51126
+| mov1 = Placaje
+| mov2 = Gruñido
+| mov3 = Bofetón lodo
+| mov4 = Pistola agua
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Torrente
+}}
+}}
+
+=== Pokémon Center Japón ¡Atrápalos a todos! 2 ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| Pokémon Center Japón Evento ¡Atrápalos a todos! 2
+| [[Archivo:Pokémon iniciales de Johto.png|150px]]
+| Del 17 de diciembre del 2005 al 10 de enero del 2006
+| No realizado
+| No realizado
+| Se repartió en todos los Pokémon Centers de Japón el Evento ¡Atrápalos a todos! 2 a los Pokémon: [[Chikorita]] nivel 10 macho/hembra al azar, [[Cyndaquil]] nivel 10 macho/hembra al azar y [[Totodile]] nivel 10 macho/hembra al azar con el OT:フクオカ / オ-サカ / ナゴヤ / サッポロ / トウキョ- / o ヨコハマ de los Pokémon Centers e ID:51224 en todos ellos.
+{{Ficha Pokémon de evento
+| Pokémon = Chikorita
+| sprite = {{S|Chikorita|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 51224
+| mov1 = Placaje
+| mov2 = Gruñido
+| mov3 = Hoja afilada
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Espesura
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Cyndaquil
+| sprite = {{S|Cyndaquil|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 51224
+| mov1 = Placaje
+| mov2 = Malicioso
+| mov3 = Pantallahumo
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Mar llamas
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Totodile
+| sprite = {{S|Totodile|Ed=E}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = 
+| EO = <Según el lugar de obtención>
+| ID = 51224
+| mov1 = Arañazo
+| mov2 = Malicioso
+| mov3 = Furia
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Torrente
+}}
+}}
+
+== Eventos del 2004 ==
+=== Movimientos de huevo especiales ===
+{{Evento
+| RfVh = Sí
+| Pokémon Center Tokio Evento Movimientos Especiales por Huevo
+| [[Archivo:Pokémon Center Tokyo.jpg|150px]]
+| Del 21 de marzo al 4 de abril del 2004
+| No realizado
+| No realizado
+| Se repartieron los huevos de Pokémon: [[Oddish]] macho/hembra al azar nacería con el ataque especial [[Drenadoras]]; [[Meowth]] macho/hembra al azar nacería con el ataque especial [[Danza pétalo]]; [[Poliwag]] macho/hembra al azar nacería con el ataque especial [[Beso dulce]] y [[Bellsprout]] macho/hembra al azar nacería con el ataque especial [[Danza caos]] con los OT e ID de los entrenadores que los recibieran.
+{{Ficha Pokémon de evento
+| Pokémon = Oddish
+| sprite = {{S|Oddish|Ed=RFVH}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = 
+| EO = <el del jugador>
+| ID = 	<el del jugador>
+| mov1 = Absorber
+| mov2 = Drenadoras
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Clorofila
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Meowth
+| sprite = {{S|Meowth|Ed=RFVH}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = 
+| EO = <el del jugador>
+| ID = 	<el del jugador>
+| mov1 = Arañazo
+| mov2 = Gruñido
+| mov3 = Danza pétalo
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Recogida
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Poliwag
+| sprite = {{S|Poliwag|Ed=RFVH}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = 
+| EO = <el del jugador>
+| ID = 	<el del jugador>
+| mov1 = Burbuja
+| mov2 = Beso dulce
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Absorbe agua]] o [[humedad]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Bellsprout
+| sprite = {{S|Bellsprout|Ed=RFVH}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = 
+| EO = <el del jugador>
+| ID = 	<el del jugador>
+| mov1 = Látigo cepa
+| mov2 = Danza caos
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Clorofila
+}}
+}}
+
+=== Disco bonus: Jirachi ===
+{{Evento
+| RZ = Sí
+| [[Jirachi]] del [[Disco bonus]]
+| [[Archivo:Jirachi.png|150px]]
+| No disponible
+| No disponible
+| Desde el 22 de marzo de 2004 en adelante
+| A través del [[Disco bonus]] de [[Pokémon Colosseum]] se puede obtener a [[Jirachi]]. Este evento solo está disponible para América.
+Este Jirachi puede llevar una [[baya Aslac]] o una [[baya Gonlan]].
+{{Ficha Pokémon de evento
+| Pokémon = Jirachi
+| sprite = {{S|Jirachi|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = Baya Aslac
+| EO = WISHMKR
+| ID = 20043
+| mov1 = Deseo
+| mov2 = Confusión
+| mov3 = Descanso
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Dicha
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Jirachi
+| sprite = {{S|Jirachi|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = Baya Gonlan
+| EO = WISHMKR
+| ID = 20043
+| mov1 = Deseo
+| mov2 = Confusión
+| mov3 = Descanso
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Dicha
+}}
+}}
+
+=== Jirachi de Pokémon Channel ===
+{{Evento
+| RZ = Sí
+| Channel = Sí
+| [[Jirachi]] de [[Pokémon Channel]]
+| [[Archivo:Jirachi.png|150px]]
+| No disponible
+| Desde el 1 de abril de 2004 en adelante
+| No disponible
+| Tras finalizar la historia principal al ver el episodio {{EE|EE|03|Los Pichu, misión: ¡Fiesta!|No emitido}} en el cielo estrellado del [[Campamento Supernova]], se dará la opción de descargar al [[Pokémon singular]] [[Jirachi]] en los cartuchos de [[Pokémon Rubí y Pokémon Zafiro]]. Esta opción solo está disponible en las versiones europea y australiana de Pokémon Channel.
+{{Ficha Pokémon de evento
+| Pokémon = Jirachi
+| sprite = {{S|Jirachi|Ed=RZ}}
+| nivel = 5
+| objeto = Baya Aslac
+| ball = Poké Ball
+| EO = CHANNEL
+| ID = 40122
+| mov1 = Deseo
+| mov2 = Confusión
+| mov3 = Descanso
+| naturaleza = aleatoria
+| habilidad = Dicha
+}}
+}}
+
+=== Trío Pokémon primaveral ===
+{{Evento
+| RZ = Sí
+| Trío Pokémon primaveral desconocido
+| [[Archivo:Logo de Pokémon Center (New York).jpg|150px]]
+| No realizado
+| No realizado
+| Del 19 al 25 de abril de 2004
+| Se reparten los siguientes Pokémon: [[Gardevoir]] a nivel 35 con una [[baya Gonlan]] o [[Baya Aslac|Aslac]] equipada, [[Tropius]] a nivel 30 con una [[baya Yapati]] equipada, y [[Salamence]] a nivel 50.
+{{Ficha Pokémon de evento
+| Pokémon = Gardevoir
+| sprite = {{S|Gardevoir|Ed=RZ}}
+| nivel = 35
+| ball = Poké Ball
+| objeto = Baya Gonlan
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Teletransporte
+| mov2 = Paz mental
+| mov3 = Psíquico
+| mov4 = Cerca
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Sincronía]] o [[rastro]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Tropius
+| sprite = {{S|Tropius|Ed=RZ}}
+| nivel = 30
+| ball = Poké Ball
+| objeto = Baya Yapati
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Hoja afilada
+| mov2 = Pisotón
+| mov3 = Dulce aroma
+| mov4 = Remolino (tipo normal){{!}}{{NombreHaEs|Torbellino|Remolino}}
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Clorofila
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Salamence
+| sprite = {{S|Salamence|Ed=RZ}}
+| nivel = 50
+| ball = Poké Ball
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Protección
+| mov2 = Dragoaliento
+| mov3 = Cara susto
+| mov4 = Vuelo
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Intimidación
+}}
+}}
+
+=== Torneo de Pokémon Colosseum ===
+{{Evento
+| RZ = Sí
+| Promoción del torneo de [[Pokémon Colosseum]]
+| [[Archivo:Logo de Pokémon Center (New York).jpg|150px]]
+| No realizado
+| No realizado
+| Del 15 al 22 de mayo del 2004
+| Para los participantes del torneo de Pokémon Colosseum se repartieron dos Pokémon, los cuales eran [[Houndour]] y [[Mareep]].
+{{Ficha Pokémon de evento
+| Pokémon = Houndour
+| sprite = {{S|Houndour|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = 
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Malicioso
+| mov2 = Ascuas
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Madrugar]] o [[absorbe fuego]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Mareep
+| sprite = {{S|Mareep|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = 
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Placaje
+| mov2 = Gruñido
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Electricidad estática
+}}
+}}
+{{ Evento
+| RfVh = Sí
+| E = Sí
+| Ori-Ticket
+| [[Archivo:Scan portada folleto moviplaya 2005.jpg|150px]]
+| Del 19 de junio al 31 de agosto de 2004
+| [[Moviplaya 2005]]
+| Electronic Game Show 2004 (México) y en Estados Unidos durante el verano del 2004
+| El [[Ori-Ticket]] permite conseguir a [[Deoxys]] en la [[Isla Origen]] en Pokémon Rojo Fuego y Verde Hoja. Este objeto también está disponible para [[Pokémon Esmeralda]] pero solo para la versión japonesa, pues las versiones occidentales no estaban configuradas para obtenerlo en ese momento.
+}}
+
+=== Jirachi de Tanabata ===
+{{Evento
+| RZ = Sí
+| RfVh = Sí
+| [[Jirachi]] Tanabata
+| [[Archivo:Jirachi Tanabata.jpg|150px]]
+| Del 1 al 7 de julio de 2004, del 17 de julio al 15 de agosto de 2004 (en Taiwán), del 17 de julio al 21 de agosto de 2005, y del 30 de junio al 10 de julio de 2006
+| No realizado
+| No realizado
+| Durante el Festival de Tanabata se repartió a [[Jirachi]] nivel 5 OT: タナバタ (Tanabata) e ID:40707 año 2004, ID:50707 año 2005 e ID:60707 año 2006 en Japón con los ataques [[deseo]], [[confusión]] y [[descanso]], equipado con una [[baya Yapati]] o una [[baya Aricoc]]; y nivel 30 con el OT:ポケパ－ク e ID:60830 o 60731 en Taiwán.
+{{Ficha Pokémon de evento
+| Pokémon = Jirachi
+| sprite = {{S|Jirachi|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = Baya Yapati
+| EO = タナバタ
+| ID = 	40707
+| mov1 = Deseo
+| mov2 = Confusión
+| mov3 = Descanso
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Dicha
+}}
+}}
+
+=== Promoción de Pokémon Box ===
+{{Evento
+| RZ = Sí
+| Promoción de Pokémon Box
+| [[Archivo:Logo de Pokémon Center (New York).jpg|150px]]
+| No realizado
+| No realizado
+| Del 10 al 16 de julio de 2004
+| Para celebrar el lanzamiento de [[Pokémon Box: Rubí y Zafiro]], Pokémon Center New York realizó un evento en el que regalaban Pokémon, los cuales eran [[Flygon]], [[Seviper]] y [[Absol]]. Absol podía conocer el movimiento [[rencor]] o el movimiento [[deseo]].
+{{Ficha Pokémon de evento
+| Pokémon = Flygon
+| sprite = {{S|Flygon|Ed=RZ}}
+| nivel = 45
+| ball = Poké Ball
+| objeto = 
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Bucle arena
+| mov2 = Triturar
+| mov3 = Dragoaliento
+| mov4 = Chirrido
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Levitación
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Seviper
+| sprite = {{S|Seviper|Ed=RZ}}
+| nivel = 30
+| ball = Poké Ball
+| objeto = Baya Aricoc
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Cola veneno
+| mov2 = Chirrido
+| mov3 = Deslumbrar
+| mov4 = Triturar
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Mudar
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Absol
+| sprite = {{S|Absol|Ed=RZ}}
+| nivel = 35
+| ball = Poké Ball
+| objeto = Baya Aslac
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Viento cortante
+| mov2 = Mordisco
+| mov3 = Danza espada
+| mov4 = Rencor
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Presión
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Absol
+| sprite = {{S|Absol|Ed=RZ}}
+| nivel = 35
+| ball = Poké Ball
+| objeto = Baya Gonlan
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Viento cortante
+| mov2 = Mordisco
+| mov3 = Danza espada
+| mov4 = Deseo
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Presión
+}}
+}}
+
+=== Misti-Ticket ===
+{{Evento
+| RfVh = Sí
+| E = Sí
+| Misti-Ticket
+| [[Archivo:Lugia y Ho-oh (Evento Misti-Ticket).jpg|150px]]
+| Verano 2004 e Invierno 2006-2007
+| Desconocido
+| En Estados Unidos Verano 2005 y en México ELECTRONIC GAME SHOW 2005
+| Este ticket se repartió vía Wi-Fi, permite conseguir a [[Ho-Oh]] y a [[Lugia]] en la cima y en el fondo de la [[Roca Ombligo]] respectivamente, al nivel 70. En Rojo Fuego y Verde Hoja se consigue en una isla de [[Archi7]]. Este objeto se puede enviar de un juego Rojo Fuego y/o Verde Hoja a [[Pokémon Esmeralda]].
+}}
+
+=== Pokémon Center Nueva York: Semana de bebés e intercambios ===
+{{Evento
+| RZ = Sí
+| Semana de bebés e intercambios
+| [[Archivo:Logo de Pokémon Center (New York).jpg|150px]]
+| No realizado
+| No realizado
+| Del 31 de julio al 6 de agosto de 2004
+| Pokémon Center New York lanzó una campaña en la que repartía unos Pokémon, los cuales eran [[Azurill]], [[Wynaut]], [[Gorebyss]] y [[Huntail]]. Azurill podía ir equipado con una [[campana alivio]].
+{{Ficha Pokémon de evento
+| Pokémon = Azurill
+| sprite = {{S|Azurill|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = Campana alivio
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Salpicadura
+| mov2 = Encanto
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Sebo]] o [[potencia]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Wynaut
+| sprite = {{S|Wynaut|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = 
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Salpicadura
+| mov2 = Encanto
+| mov3 = Otra vez
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Sombratrampa
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Gorebyss
+| sprite = {{S|Gorebyss|Ed=RZ}}
+| nivel = 20
+| ball = Poké Ball
+| objeto = 
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Torbellino (tipo agua){{!}}{{NombreHaEs|Remolino|Torbellino}}
+| mov2 = Confusión
+| mov3 = Agilidad
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Nado rápido
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Huntail
+| sprite = {{S|Huntail|Ed=RZ}}
+| nivel = 20
+| ball = Poké Ball
+| objeto = 
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Torbellino (tipo agua){{!}}{{NombreHaEs|Remolino|Torbellino}}
+| mov2 = Mordisco
+| mov3 = Chirrido
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Nado rápido
+}}
+}}
+
+=== Pokémon Center Nueva York: Semana de arrastrarse y nadar ===
+{{Evento
+| RZ = Sí
+| Semana de arrastrarse y nadar
+| [[Archivo:Logo de Pokémon Center (New York).jpg|150px]]
+| No realizado
+| No realizado
+| Del 7 al 13 de agosto de 2004
+| Pokémon Center New York lanzó una campaña en la que repartía unos Pokémon, los cuales eran [[Zangoose]], [[Seviper]], [[Milotic]] y [[Kingdra]]. Zangoose podía ir equipado con una [[garra rápida]].
+{{Ficha Pokémon de evento
+| Pokémon = Zangoose
+| sprite = {{S|Zangoose|Ed=RZ}}
+| nivel = 18
+| ball = Poké Ball
+| objeto = Garra rápida
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Malicioso
+| mov2 = Ataque rápido
+| mov3 = Danza espada
+| mov4 = Corte furia
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Inmunidad
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Seviper
+| sprite = {{S|Seviper|Ed=RZ}}
+| nivel = 18
+| ball = Poké Ball
+| objeto = 
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Atadura
+| mov2 = Lengüetazo
+| mov3 = Mordisco
+| mov4 = Cola veneno
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Mudar
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Milotic
+| sprite = {{S|Milotic|Ed=RZ}}
+| nivel = 35
+| ball = Poké Ball
+| objeto = 
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Hidropulso
+| mov2 = Ciclón
+| mov3 = Recuperación
+| mov4 = Danza lluvia
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Escama especial
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Kingdra
+| sprite = {{S|Kingdra|Ed=RZ}}
+| nivel = 35
+| ball = Poké Ball
+| objeto = 
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Pantallahumo
+| mov2 = Malicioso
+| mov3 = Pistola agua
+| mov4 = Ciclón
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Nado rápido
+}}
+}}
+
+=== Pokémon Center Nueva York: Semana de ancestros y aliens ===
+{{Evento
+| RZ = Sí
+| Semana de ancestros y aliens
+| [[Archivo:Logo de Pokémon Center (New York).jpg|150px]]
+| No realizado
+| No realizado
+| Del 14 al 20 de agosto de 2004
+| Pokémon Center New York lanzó una campaña en la que repartía unos Pokémon, los cuales eran [[Armaldo]], [[Sableye]], [[Mawile]] y [[Cradily]]. Sableye podía ir equipado con un [[polvo brillo]].
+{{Ficha Pokémon de evento
+| Pokémon = Armaldo
+| sprite = {{S|Armaldo|Ed=RZ}}
+| nivel = 40
+| ball = Poké Ball
+| objeto = 
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Pistola agua
+| mov2 = Garra metal
+| mov3 = Protección
+| mov4 = Poder pasado
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Armadura batalla
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Sableye
+| sprite = {{S|Sableye|Ed=RZ}}
+| nivel = 18
+| ball = Poké Ball
+| objeto = Polvo brillo
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Profecía
+| mov2 = Tinieblas
+| mov3 = Impresionar
+| mov4 = Golpes furia
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Vista lince
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Mawile
+| sprite = {{S|Mawile|Ed=RZ}}
+| nivel = 18
+| ball = Poké Ball
+| objeto = 
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Impresionar
+| mov2 = Llanto falso
+| mov3 = Mordisco
+| mov4 = Dulce aroma
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Corte fuerte]] o [[intimidación]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Cradily
+| sprite = {{S|Cradily|Ed=RZ}}
+| nivel = 40
+| ball = Poké Ball
+| objeto = 
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Ácido
+| mov2 = Arraigo
+| mov3 = Rayo confuso
+| mov4 = Amnesia
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Ventosas
+}}
+}}
+
+=== Campaña de Pokémon Center Nueva York ===
+{{Evento
+| RZ = Sí
+| Campaña de Centro Pokémon Nueva York
+| [[Archivo:Logo de Pokémon Center (New York).jpg|150px]]
+| No realizado
+| No realizado
+| Del 21 al 27 de agosto de 2004
+| Pokémon Center New York lanzó una campaña en la que repartía unos Pokémon, los cuales eran [[Machamp]], [[Ludicolo]], [[Shiftry]] y [[Golem]]. Machamp podía ir equipado con una cinta elegida.
+{{Ficha Pokémon de evento
+| Pokémon = Machamp
+| sprite = {{S|Machamp|Ed=RZ}}
+| nivel = 30
+| ball = Poké Ball
+| objeto = Cinta elegida
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Golpe kárate
+| mov2 = Movimiento sísmico
+| mov3 = Profecía
+| mov4 = Desquite
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Agallas
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Ludicolo
+| sprite = {{S|Ludicolo|Ed=RZ}}
+| nivel = 20
+| ball = Poké Ball
+| objeto = 
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Impresionar
+| mov2 = Gruñido
+| mov3 = Absorber
+| mov4 = Adaptación
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Nado rápido]] o [[cura lluvia]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Shiftry
+| sprite = {{S|Shiftry|Ed=RZ}}
+| nivel = 20
+| ball = Poké Ball
+| objeto = 
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Destructor
+| mov2 = Fortaleza
+| mov3 = Gruñido
+| mov4 = Adaptación
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Clorofila]] o [[madrugar]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Golem
+| sprite = {{S|Golem|Ed=RZ}}
+| nivel = 30
+| ball = Poké Ball
+| objeto = 
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Lanzarrocas
+| mov2 = Magnitud
+| mov3 = Autodestrucción
+| mov4 = Desenrollar
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Cabeza roca]] o [[robustez]]
+}}
+}}
+
+=== Toys "R" Us cambio y batalla por un día ===
+{{Evento
+| RfVh = Sí
+| Toys "R" Us Evento cambio y batalla por un día (Pokémon de Jeremy)
+| [[Archivo:Toys "R" Us.jpg|150px]]
+| No realizado
+| No realizado
+| El domingo 25 de septiembre del 2004 de las 9:30 am a las 11:30 am
+| Se repartieron los Pokémon: [[Ekans]] hembra nivel 14 OT:JEREMY ID:24680; [[Sandshrew]] macho nivel 12 OT:JEREMY ID:13579; [[Vulpix]] hembra nivel 18 OT:JEREMY ID:13579; [[Oddish]] macho nivel 26 OT:JEREMY ID:24680; [[Psyduck]] macho nivel 27 OT:JEREMY ID:24680; [[Growlithe]] hembra nivel 32 OT:JEREMY ID:24680; [[Machamp]] macho nivel 38 OT:JEREMY ID:13579; [[Slowpoke]] hembra nivel 31 OT:JEREMY ID:13579; [[Shellder]] hembra nivel 24 OT:JEREMY ID:24680; [[Gengar]] hembra nivel 23 OT:JEREMY ID:13579; [[Staryu]] nivel 18 OT:JEREMY ID:13579 y [[Tauros]] nivel 25 OT:JEREMY ID:13579.
+{{Ficha Pokémon de evento
+| Pokémon = Ekans
+| sprite = {{S|Ekans|Ed=RFVH}}
+| nivel = 14
+| ball = Poké Ball
+| EO = JEREMY
+| ID = 24680
+| mov1 = Repetición
+| mov2 = Malicioso
+| mov3 = Picotazo venenoso
+| mov4 = Mordisco
+| naturaleza = Dócil
+| sexo = ♀
+| habilidad = Mudar
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Sandshrew
+| sprite = {{S|Sandshrew|Ed=RFVH}}
+| nivel = ?
+| ball = Poké Ball
+| EO = JEREMY
+| ID = 13579
+| mov1 = 
+| mov2 = 
+| mov3 = 
+| mov4 = 
+| naturaleza = Desconocida
+| sexo = ?
+| habilidad = Velo arena
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Vulpix
+| sprite = {{S|Vulpix|Ed=RFVH}}
+| nivel = 18
+| ball = Poké Ball
+| EO = JEREMY
+| ID = 24680
+| mov1 = Látigo
+| mov2 = Rugido
+| mov3 = Ataque rápido
+| mov4 = Fuego fatuo
+| naturaleza = Rara
+| sexo = ♀
+| habilidad = Absorbe fuego
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Oddish
+| sprite = {{S|Oddish|Ed=RFVH}}
+| nivel = 26
+| ball = Poké Ball
+| EO = JEREMY
+| ID = 24680
+| mov1 = Polvo veneno
+| mov2 = Paralizador
+| mov3 = Somnífero
+| mov4 = Ácido
+| naturaleza = Rara
+| sexo = ♂
+| habilidad = Clorofila
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Psyduck
+| sprite = {{S|Psyduck|Ed=RFVH}}
+| nivel = 27
+| ball = Poké Ball
+| EO = JEREMY
+| ID = 24680
+| mov1 = Látigo
+| mov2 = Anulación
+| mov3 = Confusión
+| mov4 = Chirrido
+| naturaleza = Floja
+| sexo = ♂
+| habilidad = Humedad
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Growlithe
+| sprite = {{S|Growlithe|Ed=RFVH}}
+| nivel = 32
+| ball = Poké Ball
+| EO = JEREMY
+| ID = 24680
+| mov1 = Malicioso
+| mov2 = Rastreo
+| mov3 = Derribo
+| mov4 = Rueda fuego
+| naturaleza = Mansa
+| sexo = ♀
+| habilidad = Intimidación
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Machoke
+| sprite = {{S|Machoke|Ed=RFVH}}
+| nivel = 38
+| ball = Poké Ball
+| EO = JEREMY
+| ID = 13579
+| mov1 = Movimiento sísmico
+| mov2 = Profecía
+| mov3 = Desquite
+| mov4 = Tiro vital
+| naturaleza = Mansa
+| sexo = ♂
+| habilidad = Agallas
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Slowpoke
+| sprite = {{S|Slowpoke|Ed=RFVH}}
+| nivel = ?
+| ball = Poké Ball
+| EO = JEREMY
+| ID = 13579
+| mov1 = 
+| mov2 = 
+| mov3 = 
+| mov4 = 
+| naturaleza = Desconocida
+| sexo = ?
+| habilidades = Desconocidas
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Shellder
+| sprite = {{S|Shellder|Ed=RFVH}}
+| nivel = ?
+| ball = Poké Ball
+| EO = JEREMY
+| ID = 24680
+| mov1 = 
+| mov2 = 
+| mov3 = 
+| mov4 = 
+| naturaleza = Desconocida
+| sexo = ?
+| habilidad = Caparazón
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Haunter
+| sprite = {{S|Haunter|Ed=RFVH}}
+| nivel = 23
+| ball = Poké Ball
+| EO = JEREMY
+| ID = 13579
+| mov1 = Rencor
+| mov2 = Maldición
+| mov3 = Tinieblas
+| mov4 = Rayo confuso
+| naturaleza = Fuerte
+| sexo = ♀
+| habilidad = Levitación
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Staryu
+| sprite = {{S|Staryu|Ed=RFVH}}
+| nivel = 18
+| ball = Poké Ball
+| EO = JEREMY
+| ID = 13579
+| mov1 = Fortaleza
+| mov2 = Pistola agua
+| mov3 = Giro rápido
+| mov4 = Recuperación
+| naturaleza = Miedosa
+| habilidad = Iluminación
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Tauros
+| sprite = {{S|Tauros|Ed=RFVH}}
+| nivel = 25
+| ball = Poké Ball
+| EO = JEREMY
+| ID = 13579
+| mov1 = Furia
+| mov2 = Cornada
+| mov3 = Cara susto
+| mov4 = Persecución
+| naturaleza = Dócil
+| sexo = ♂
+| habilidad = Intimidación
+}}
+}}
+
+=== Jirachi del Club Nintendo ===
+{{Evento
+| RZ = Sí
+| [[Jirachi]] del Club Nintendo
+| [[Archivo:Jirachi.png|150px]]
+| No realizado
+| No realizado
+| Del 22 al 24 de octubre de 2004
+| Fue distribuido en el Electronic Game Show 2004 que se llevó a cabo en el World Trade Center de la Ciudad de México. El Pokémon fue distribuido por el staff de la revista Club Nintendo a los jugadores. Para participar en la promoción los jugadores debían traer su Game Boy Advance (cualquier modelo) y un cartucho de Pokémon Rubí o Zafiro; luego, en la cabina, los escritores de la revista usaron su disco de bonificación Pokémon Colosseum y su cable Nintendo GameCube-Game Boy Advance para entregar al Pokémon. Jirachi podía ir equipado con una [[baya Aslac]] o una [[baya Gonlan]].
+{{Ficha Pokémon de evento
+| Pokémon = Jirachi
+| sprite = {{S|Jirachi|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = Baya Aslac
+| EO = WISHMKR
+| ID = 20043
+| mov1 = Deseo
+| mov2 = Confusión
+| mov3 = Descanso
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = 
+| habilidad = Dicha
+}}
+}}
+
+=== Pikachu con vuelo ===
+{{Evento
+| RZ = Sí
+| [[Pikachu]] volador
+| [[Archivo:Pikachu.png|150px]]
+| Del 5 al 25 de diciembre del 2004
+| No realizado
+| No realizado
+| Se repartió en las terminales de aeropuerto de Haneda en Japón a [[Pikachu]] nivel 10 macho/hembra al azar con el OT:ＡＮＡ e ID:41205 con el movimiento especial [[Vuelo]] siendo el primero de estos eventos en la terminal y primer [[Pikachu]] que vuela.
+{{Ficha Pokémon de evento
+| Pokémon = Pikachu
+| sprite = {{S|Pikachu|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = Bola luminosa
+| EO = ＡＮＡ
+| ID = 	41205
+| mov1 = Vuelo
+| mov2 = Impactrueno
+| mov3 = Látigo
+| mov4 = Onda trueno
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Electricidad estática
+}}
+}}
+
+=== Pokémon Center Nueva York Evento Deseo ===
+{{Evento
+| RfVh = Sí
+| Pokémon Center NY Evento Deseo
+| [[Archivo:Logo de Pokémon Center (New York).jpg|150px]]
+| No realizado
+| No realizado
+| Del 16 de diciembre del 2004 al 2 de enero del 2005
+| Se repartió los huevos de Pokémon: [[Farfetch’d]] macho/hembra al azar nacería con los ataques especiales [[Deseo]] y [[Bostezo]]; [[Drowzee]] macho/hembra al azar nacería con los ataques especiales [[Deseo]] y [[Tambor]]; [[Exeggcute]] macho/hembra al azar nacería con los ataques especiales [[Deseo]] y [[Dulce aroma]]; [[Lickitung]] macho/hembra al azar nacería con los ataques especiales [[Deseo]] y [[Campana cura]]; [[Chansey]] nacería con los ataques especiales [[Deseo]] y [[Dulce aroma]] y [[Kangaskhan]] nacería con los ataques especiales [[Deseo]] y [[Bostezo]] con los OT e ID de los entrenadores que lo recibieran. El evento se realizó en Estados Unidos.
+{{Ficha Pokémon de evento
+| Pokémon = Farfetch’d
+| sprite = {{S|Farfetch’d|Ed=RFVH}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = 
+| EO = <el del jugador>
+| ID = 	<el del jugador>
+| mov1 = Bostezo
+| mov2 = Deseo
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Vista lince]] o [[foco interno]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Drowzee
+| sprite = {{S|Drowzee|Ed=RFVH}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = 
+| EO = <el del jugador>
+| ID = 	<el del jugador>
+| mov1 = Tambor
+| mov2 = Deseo
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Insomnio
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Exeggcute
+| sprite = {{S|Exeggcute|Ed=RFVH}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = 
+| EO = <el del jugador>
+| ID = 	<el del jugador>
+| mov1 = Dulce aroma
+| mov2 = Deseo
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Clorofila
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Lickitung
+| sprite = {{S|Lickitung|Ed=RFVH}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = 
+| EO = <el del jugador>
+| ID = 	<el del jugador>
+| mov1 = Campana cura
+| mov2 = Deseo
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Despiste]] o [[ritmo propio]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Chansey
+| sprite = {{S|Chansey|Ed=RFVH}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = 
+| EO = <el del jugador>
+| ID = 	<el del jugador>
+| mov1 = Dulce aroma
+| mov2 = Deseo
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♀
+| habilidades = [[Cura natural]] o [[dicha]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Kangaskhan
+| sprite = {{S|Kangaskhan|Ed=RFVH}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = 
+| EO = <el del jugador>
+| ID = 	<el del jugador>
+| mov1 = Bostezo
+| mov2 = Deseo
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♀
+| habilidad = Madrugar
+}}
+}}
+
+== Eventos del 2003 ==
+=== Gira del Ticket Eón ===
+{{Evento
+| RZE = Sí
+| [[Gira ticket eón]]
+| [[Archivo:Scan Gira Ticket Eón portada.jpg|150px]]
+| Día 19/enero PC Yokohama, día 25/enero PC Tokio, día 26/enero PC Sapporo, día 2/febrero PC Osaka, día 9/febrero PC Nagoya durante la gira del 2003.
+| Diciembre de 2003, de 10h a 15h:
+Día 3: Avilés (CBX Parque Astur)
+Día 20: Valencia (Gran Turia/Kinepolis)
+Día 21: Alicante (CBX Vistahermosa)
+Día 22: Málaga (Rosaleda)
+Día 23: Sevilla (Nervión Plaza)
+Día 26: Vigo (CBX Plaza de España)
+Día 27: Santander (Cinesa Bahía)
+Día 28: Madrid (CBX Alcalá Norte)
+Día 29: Zaragoza (Warner Gran Casa)
+Día 30: Barcelona (Warner La Maquinista)
+| Verano del 2003
+| Este ticket se repartió para poder obtener a [[Latios]] y a [[Latias]] en la [[Isla del Sur]]. Este objeto se puede enviar de un juego Rubí y/o Zafiro a [[Pokémon Esmeralda]].
+}}
+
+=== 5º aniversario de Pokémon Center Tokio ===
+{{Evento
+| RZ = Sí
+| 5º aniversario de Pokémon Center Tokio Evento Deseo
+| [[Archivo:Pokémon Center Tokyo.jpg|150px]]
+| Del 25 de abril de 2003 al 18 de mayo de 2003
+| No realizado
+| No realizado
+| Estos Pokémon se distribuyeron como huevos en las tiendas Pokémon Center en Tokio, Nagoya y Osaka. Se distribuyeron a través de Nintendo GameCube. El huevo recibido sería aleatorio y el Pokémon que naciera de este conocería el movimiento [[deseo]] o si no otro movimiento especial. A diferencia de la mayoría de los eventos, Pichu tiene un 5% de posibilidades de ser [[variocolor]].
+{{Ficha Pokémon de evento
+| Pokémon = Pichu
+| sprite = {{S|Pichu|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = 
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Impactrueno
+| mov2 = Encanto
+| mov3 = Danza caos
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Electricidad estática
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Pichu
+| sprite = {{S|Pichu|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = 
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Impactrueno
+| mov2 = Encanto
+| mov3 = Deseo
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Electricidad estática
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Ralts
+| sprite = {{S|Ralts|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = 
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Gruñido
+| mov2 = Encanto
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Sincronía]] o [[rastro]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Ralts
+| sprite = {{S|Ralts|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = 
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Gruñido
+| mov2 = Deseo
+| mov3 = 
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Sincronía]] o [[rastro]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Absol
+| sprite = {{S|Absol|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = 
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Arañazo
+| mov2 = Malicioso
+| mov3 = Rencor
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Presión
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Absol
+| sprite = {{S|Absol|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = 
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Arañazo
+| mov2 = Malicioso
+| mov3 = Deseo
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Presión
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Bagon
+| sprite = {{S|Bagon|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = 
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Furia
+| mov2 = Mordisco
+| mov3 = Defensa férrea
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Cabeza roca
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Bagon
+| sprite = {{S|Bagon|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = 
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Furia
+| mov2 = Mordisco
+| mov3 = Deseo
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Cabeza roca
+}}
+}}
+
+=== Bonus de huevos Pokémon ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| Box = Sí
+| Bonus de [[Huevo Pokémon|huevos Pokémon]]
+| [[Archivo:Huevos Pokémon.png|150px]]
+| A partir del 30 de mayo de 2003
+| A partir del 14 de mayo de 2004
+| A partir del 12 de julio de 2004
+| Como recompensa en agradecimiento por el uso de [[Pokémon Box: Rubí y Zafiro]], al depositar determinadas cantidades de Pokémon en el almacenamiento, nos añadirán como regalo diversos huevos Pokémon. Desde el principio obtendremos un huevo de [[Swablu]] con el movimiento [[falsotortazo]], con 100 Pokémon depositados recibiremos un huevo de [[Zigzagoon]] con el movimiento [[velocidad extrema]], con 500 Pokémon depositados recibiremos un huevo de [[Skitty]] con el movimiento [[día de pago]], y con 1499 Pokémon depositados recibiremos un huevo de [[Pichu]] con el movimiento [[surf]].
+{{Ficha Pokémon de evento
+| Pokémon = Swablu
+| sprite = {{S|Swablu|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Picotazo
+| mov2 = Gruñido
+| mov3 = Falsotortazo
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Cura natural
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Zigzagoon
+| sprite = {{S|Zigzagoon|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Placaje
+| mov2 = Látigo
+| mov3 = Gruñido
+| mov4 = Velocidad extrema
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Recogida
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Skitty
+| sprite = {{S|Skitty|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Placaje
+| mov2 = Látigo
+| mov3 = Gruñido
+| mov4 = Día de pago
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Gran encanto
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Pichu
+| sprite = {{S|Pichu|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| EO = <el del jugador>
+| ID = <el del jugador>
+| mov1 = Impactrueno
+| mov2 = Encanto
+| mov3 = Surf
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Electricidad estática
+}}
+}}
+
+=== Jirachi de la película 6 ===
+{{Evento
+| RZ = Sí
+| RfVh = Sí
+| [[Jirachi]] estrella de los deseos
+| [[Archivo:Jirachi.png|150px]]
+| 21 y 22 de junio de 2003 (Feria del Hobby) y del 19 de julio de 2003 al 24 de agosto de 2003 (Boleto de la película). No disponible para RFVH.
+| No realizado
+| A partir del 2 de abril de 2004
+| Este Jirachi se distribuyó a los primeros 200.000 jugadores que compraron un boleto anticipado para {{P|06|No emitida|Jirachi y los deseos}} del 26 de abril al 18 de julio de 2003. Los jugadores podían cambiar el boleto por Jirachi en Pokémon Center, Ito-Yokado, JUSCO, Toys "R" Us ", Daimaru y Hello Mac Stores del 21 de junio al 31 de julio de 2003. El Pokémon fue distribuido por Nintendo GameCube. Puede llevar una [[baya Aslac]] o una [[baya Gonlan]].
+
+Jirachi también se distribuyó a través de loterías a 10.000 para la 18.ª Feria Mundial de Hobby del 21 al 22 de junio de 2003, 70.000 jugadores para Pokémon Festa 2003 del 19 de julio al 24 de agosto de 2003 y 500 para la edición de septiembre de 2003 de CoroCoro. La fecha límite de la lotería de la Feria Mundial de Hobby finalizó el 30 de mayo de 2003 y los ganadores se anunciaron el 10 de junio de 2003. La fecha límite de la lotería Pokémon Festa finalizó el 27 de junio de 2003 y los ganadores de la sede de julio se anunciaron el 10 de julio de 2003 y los ganadores de la sede de agosto se anunciaron el 18 de julio de 2003.
+;Japón
+{{Ficha Pokémon de evento
+| Pokémon = Jirachi
+| sprite = {{S|Jirachi|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = Baya Aslac
+| EO = ネガイボシ
+| ID = 30719
+| mov1 = Deseo
+| mov2 = Confusión
+| mov3 = Descanso
+| mov4 = 
+| naturaleza = aleatoria
+| habilidad = Dicha
+}}
+;América
+{{Ficha Pokémon de evento
+| Pokémon = Jirachi
+| sprite = {{S|Jirachi|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = Baya Aslac
+| EO = WISHMKR
+| ID = 20043
+| mov1 = Deseo
+| mov2 = Confusión
+| mov3 = Descanso
+| mov4 = 
+| naturaleza = aleatoria
+| habilidad = Dicha
+}}
+}}
+
+=== Pokémon Center Nueva York: Semana de la piedra evolutiva ===
+{{Evento
+| RZ = Sí
+| Pokémon Center NY Evento La Semana de Evolución por [[Piedra evolutiva|piedras evolutivas]]
+| [[Archivo:Logo de Pokémon Center (New York).jpg|150px]]
+| No realizado
+| No realizado
+| Del 30 de agosto al 4 de septiembre del 2003.
+| Se repartieron durante esa semana los Pokémon: [[Pikachu]] nivel 50 macho/hembra al azar equipado con una [[piedratrueno]]; [[Gloom]] nivel 50 macho/hembra al azar equipado con una [[piedra hoja]] o [[piedra solar]] y [[Staryu]] nivel 50 equipado con una [[piedra agua]] con los posibles EO PCNYa, PCNYb, PCNYc o PCNYd de los servidores y el ID 00001 o 65535.
+{{Ficha Pokémon de evento
+| Pokémon = Pikachu
+| sprite = {{S|Pikachu|Ed=RZ}}
+| nivel = 50
+| ball = Poké Ball
+| objeto = Piedra trueno
+| EO = PCNYb/PCNYc
+| ID = 00001-65535
+| mov1 = Rayo
+| mov2 = Agilidad
+| mov3 = Trueno
+| mov4 = Pantalla luz
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Electricidad estática
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Gloom
+| sprite = {{S|Gloom|Ed=RZ}}
+| nivel = 50
+| ball = Poké Ball
+| objeto = Piedra solar
+| EO = PCNYb/PCNYc
+| ID = 00001-65535
+| mov1 = Somnífero
+| mov2 = Ácido
+| mov3 = Luz lunar
+| mov4 = Danza pétalo
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Clorofila
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Staryu
+| sprite = {{S|Staryu|Ed=RZ}}
+| nivel = 50
+| ball = Poké Ball
+| objeto = Piedra agua
+| EO = PCNYb/PCNYc
+| ID = 00001-65535
+| mov1 = Reducción
+| mov2 = Pantalla luz
+| mov3 = Masa cósmica
+| mov4 = Hidrobomba
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Iluminación]] o [[cura natural]]
+}}
+}}
+
+=== Absol de Pokémon Center Tokio ===
+{{Evento
+| RZ = Sí
+| Absol de Pokémon Center Tokio Evento Sello (Stamp Event)
+| [[Archivo:Pokémon Center Tokyo.jpg|150px]]
+| 9 de septiembre de 2003
+| No realizado
+| No realizado
+| Este Absol se distribuyó a los jugadores que participaron en un concurso dentro de la edición de mayo a septiembre de 2003 de la revista Pokémon. Se seleccionaron un total de 300 jugadores. Puede llevar una [[baya Gonlan]] o una [[baya Aslac]].
+{{Ficha Pokémon de evento
+| Pokémon = Absol
+| sprite = {{S|Absol|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = Baya Gonlan
+| EO = スタンプ
+| ID = 30821
+| mov1 = Arañazo
+| mov2 = Malicioso
+| mov3 = Deseo
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Presión
+}}
+}}
+
+=== Pokémon Center Nueva York: Semana del dragón ===
+{{Evento
+| RZ = Sí
+| Pokémon Center NY Evento La Semana Dragón
+| [[Archivo:Logo de Pokémon Center (New York).jpg|150px]]
+| No realizado
+| No realizado
+| Del 29 de septiembre al 3 de octubre del 2003
+| Se repartieron durante esa semana los Pokémon: [[Seadra]] nivel 45 macho/hembra al azar; [[Flygon]] nivel 45 macho/hembra al azar equipado con una [[escamadragón]] o [[colmillodragón]]; [[Altaria]] nivel 45 macho/hembra al azar equipado con una [[escamadragón]] o [[colmillodragón]] y [[Salamence]] nivel 45 macho/hembra al azar equipado con una [[escamadragón]] o [[colmillodragón]] con los posibles OT PCNYa, PCNYb, PCNYc o PCNYd de los servidores y el ID 00001 o 65535.
+{{Ficha Pokémon de evento
+| Pokémon = Altaria
+| sprite = {{S|Altaria|Ed=RZ}}
+| nivel = 45
+| ball = Poké Ball
+| objeto = Colmillo dragón
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Golpe aéreo
+| mov2 = Dragoaliento
+| mov3 = Danza dragón
+| mov4 = Lanzallamas
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Cura natural
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Altaria
+| sprite = {{S|Altaria|Ed=RZ}}
+| nivel = 45
+| ball = Poké Ball
+| objeto = Colmillo dragón
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Derribo
+| mov2 = Dragoaliento
+| mov3 = Danza dragón
+| mov4 = Rayo hielo
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Cura natural
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Flygon
+| sprite = {{S|Flygon|Ed=RZ}}
+| nivel = 45
+| ball = Poké Ball
+| objeto = Colmillo dragón
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Bucle arena
+| mov2 = Triturar
+| mov3 = Dragoaliento
+| mov4 = Lanzallamas
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Levitación
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Seadra
+| sprite = {{S|Seadra|Ed=RZ}}
+| nivel = 45
+| ball = Poké Ball
+| objeto = Escama dragón
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Furia dragón
+| mov2 = Hidrobomba
+| mov3 = Rayo hielo
+| mov4 = Ciclón
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Punto tóxico
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Seadra
+| sprite = {{S|Seadra|Ed=RZ}}
+| nivel = 45
+| ball = Poké Ball
+| objeto = Escama dragón
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Furia dragón
+| mov2 = Hidrobomba
+| mov3 = Malicioso
+| mov4 = Ciclón
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Punto tóxico
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Salamence
+| sprite = {{S|Salamence|Ed=RZ}}
+| nivel = 50
+| ball = Poké Ball
+| objeto = Colmillo dragón
+| EO = PCNYc/PCNYd
+| ID = 00001-65535
+| mov1 = Protección
+| mov2 = Dragoaliento
+| mov3 = Golpe
+| mov4 = Vuelo
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Intimidación
+}}
+}}
+
+=== Pikachu de Pokémon Center Tokio ===
+{{Evento
+| RZ = Sí
+| Pichu de Pokémon Center Tokio Evento Sello (Stamp Event)
+| [[Archivo:Pokémon Center Tokyo.jpg|150px]]
+| 12 de octubre de 2003
+| No realizado
+| No realizado
+| Este Pichu se distribuyó a los jugadores que ingresaron en un concurso dentro de la edición de octubre a diciembre de 2003 de la revista Pokémon. Se seleccionaron un total de 50 jugadores.
+{{Ficha Pokémon de evento
+| Pokémon = Pichu
+| sprite = {{S|Pichu|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = 
+| EO = スタンプ
+| ID = 30821
+| mov1 = Impactrueno
+| mov2 = Encanto
+| mov3 = Danza caos
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Electricidad estática
+}}
+}}
+
+=== Pokémon Center Nueva York: Semana de los monstruos ===
+{{Evento
+| RZ = Sí
+| Pokémon Center NY Evento Monstruos de la Semana
+| [[Archivo:Logo de Pokémon Center (New York).jpg|150px]]
+| No realizado
+| No realizado
+| Del 18 al 24 de octubre del 2003
+| Se repartieron durante esa semana los Pokémon: [[Shedinja]] nivel 50; [[Cacturne]] nivel 45 macho/hembra al azar; [[Shuppet]] nivel 45 macho/hembra al azar y [[Duskull]] nivel 45 macho/hembra al azar con los posibles OT PCNYa, PCNYb, PCNYc o PCNYd de los servidores y el ID 00001 o 65535.
+{{Ficha Pokémon de evento
+| Pokémon = Shedinja
+| sprite = {{S|Shedinja|Ed=RZ}}
+| nivel = 50
+| ball = Poké Ball
+| EO = PCNYb/PCNYc
+| ID = 00001-65535
+| mov1 = Rencor
+| mov2 = Rayo confuso
+| mov3 = Bola sombra
+| mov4 = Rabia
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Superguarda
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Cacturne
+| sprite = {{S|Cacturne|Ed=RZ}}
+| nivel = 50
+| ball = Poké Ball
+| EO = PCNYb/PCNYc
+| ID = 00001-65535
+| mov1 = Finta
+| mov2 = Púas
+| mov3 = Brazo pincho
+| mov4 = Esporagodón
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Velo arena
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Shuppet
+| sprite = {{S|Shuppet|Ed=RZ}}
+| nivel = 50
+| ball = Poké Ball
+| EO = PCNYb/PCNYc
+| ID = 00001-65535
+| mov1 = Chirrido
+| mov2 = Tinieblas
+| mov3 = Maldición
+| mov4 = Rencor
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Insomnio
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Duskull
+| sprite = {{S|Duskull|Ed=RZ}}
+| nivel = 50
+| ball = Poké Ball
+| EO = PCNYb/PCNYc
+| ID = 00001-65535
+| mov1 = Anulación
+| mov2 = Profecía
+| mov3 = Impresionar
+| mov4 = Rayo confuso
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Levitación
+}}
+}}
+
+=== Pokémon Center Nueva York: Halloween ===
+{{Evento
+| RZ = Sí
+| Pokémon Center NY Evento Halloween
+| [[Archivo:Logo de Pokémon Center (New York).jpg|150px]]
+| No realizado
+| No realizado
+| Del 25 al 31 de octubre de 2003
+| Se repartieron durante esa semana los Pokémon: [[Exploud]] nivel 50/100 macho/hembra al azar; [[Aggron]] nivel 50/100 macho/hembra al azar; [[Wailord]] nivel 50/100 macho/hembra al azar y [[Crawdaunt]] nivel 50/100 macho/hembra al azar con los posibles EO PCNYa, PCNYb, PCNYc o PCNYd de los servidores y el ID 00001 o 65535.
+{{Ficha Pokémon de evento
+| Pokémon = Exploud
+| sprite = {{S|Exploud|Ed=RZ}}
+| nivel = 50
+| ball = Poké Ball
+| EO = PCNYb/PCNYc
+| ID = 00001-65535
+| mov1 = Pisotón
+| mov2 = Vozarrón
+| mov3 = Bola sombra
+| mov4 = Rugido
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Insonorizar
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Exploud
+| sprite = {{S|Exploud|Ed=RZ}}
+| nivel = 100
+| ball = Poké Ball
+| EO = PCNYb/PCNYc
+| ID = 00001-65535
+| mov1 = Demolición
+| mov2 = Vozarrón
+| mov3 = Bola sombra
+| mov4 = Rugido
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Insonorizar
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Aggron
+| sprite = {{S|Aggron|Ed=RZ}}
+| nivel = 50
+| ball = Poké Ball
+| EO = PCNYb/PCNYc
+| ID = 00001-65535
+| mov1 = Mofa
+| mov2 = Cola férrea
+| mov3 = Protección
+| mov4 = Garra metal
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Robustez]] o [[cabeza roca]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Aggron
+| sprite = {{S|Aggron|Ed=RZ}}
+| nivel = 100
+| ball = Poké Ball
+| EO = PCNYb/PCNYc
+| ID = 00001-65535
+| mov1 = Mofa
+| mov2 = Doble filo
+| mov3 = Rayo hielo
+| mov4 = Garra dragón
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Robustez]] o [[cabeza roca]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Wailord
+| sprite = {{S|Wailord|Ed=RZ}}
+| nivel = 50
+| ball = Poké Ball
+| EO = PCNYb/PCNYc
+| ID = 00001-65535
+| mov1 = Hidropulso
+| mov2 = Ventisca
+| mov3 = Descanso
+| mov4 = Salpicar
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Velo agua]] o [[despiste]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Wailord
+| sprite = {{S|Wailord|Ed=RZ}}
+| nivel = 100
+| ball = Poké Ball
+| EO = PCNYb/PCNYc
+| ID = 00001-65535
+| mov1 = Hidrobomba
+| mov2 = Ventisca
+| mov3 = Terremoto
+| mov4 = Salpicar
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Velo agua]] o [[despiste]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Crawdaunt
+| sprite = {{S|Crawdaunt|Ed=RZ}}
+| nivel = 50
+| ball = Poké Ball
+| EO = PCNYb/PCNYc
+| ID = 00001-65535
+| mov1 = Excavar
+| mov2 = Rayo burbuja
+| mov3 = Martillazo
+| mov4 = Danza espada
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Corte fuerte]] o [[caparazón]]
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Crawdaunt
+| sprite = {{S|Crawdaunt|Ed=RZ}}
+| nivel = 100
+| ball = Poké Ball
+| EO = PCNYb/PCNYc
+| ID = 00001-65535
+| mov1 = Tóxico
+| mov2 = Granizo
+| mov3 = Martillazo
+| mov4 = Guillotina
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidades = [[Corte fuerte]] o [[caparazón]]
+}}
+}}
+
+=== Disco bonus: Celebi ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| Colo = Sí
+| [[Celebi]] del [[Disco bonus]]
+| [[Archivo:Celebi.png|150px]]
+| Desde el 21 de noviembre de 2003 en adelante
+| No disponible
+| No disponible
+| A través del [[Disco bonus]] de [[Pokémon Colosseum]] es posible obtener un [[Celebi]], pero solo si los 48 [[Pokémon oscuro]]s están purificados. Adicionalmente podremos enviar otros 48 Celebi a todos los juegos principales de la misma generación. Esto solo está disponible en Japón.
+{{Ficha Pokémon de evento
+| Pokémon = Celebi
+| sprite = {{S|Celebi|Ed=RZ}}
+| nivel = 10
+| ball = Poké Ball
+| EO = アゲト
+| ID = 31121
+| mov1 = Confusión
+| mov2 = Recuperación
+| mov3 = Campana cura
+| mov4 = Velo sagrado
+| naturaleza = aleatoria
+| habilidad = Cura natural
+}}
+}}
+
+=== Disco bonus: Pikachu ===
+{{Evento
+| RZE = Sí
+| RfVh = Sí
+| Colo = Sí
+| [[Pikachu]] del [[Disco bonus]]
+| [[Archivo:Pikachu.png|150px]]
+| Desde el 21 de noviembre de 2003 en adelante
+| No disponible
+| No disponible
+| A través del [[Disco bonus]] de [[Pokémon Colosseum]] es posible obtener un [[Pikachu]], pero solo si tenemos una cantidad concreta de Pokécupones y nuestra [[ficha de entrenador]] es plateada. Esto solo está disponible en Japón.
+{{Ficha Pokémon de evento
+| Pokémon = Pikachu
+| sprite = {{S|Pikachu|Ed=RZ}}
+| nivel = 10
+| ball = Poké Ball
+| objeto = Bolaluminosa
+| EO = コロシアム
+| ID = 31121
+| mov1 = Impactrueno
+| mov2 = Gruñido
+| mov3 = Látigo
+| mov4 = Onda trueno
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Electricidad estática
+}}
+}}
+
+=== Promoción expansión ex TCG: Dragón ===
+{{Evento
+| RZ = Sí
+| Promoción del prelanzamiento de la expansión [[ex (TCG): Dragon]]
+| [[Archivo:Logo de Pokémon Center (New York).jpg|150px]]
+| No realizado
+| No realizado
+| Del 22 al 28 de noviembre de 2003
+| Como promoción del lanzamiento de la expansión de dragones de [[JCC]], se repartieron durante esa semana los Pokémon: [[Seadra]] nivel 32 macho/hembra al azar equipado con una [[escamadragón]]; [[Flygon]] nivel 45 macho/hembra al azar; [[Altaria]] nivel 45 macho/hembra y [[Salamence]] nivel 45 macho/hembra al azar con los posibles EO PCNYa, PCNYb, PCNYc o PCNYd de los servidores y el ID 00001 o 65535.
+{{Ficha Pokémon de evento
+| Pokémon = Altaria
+| sprite = {{S|Altaria|Ed=RZ}}
+| nivel = 45
+| ball = Poké Ball
+| EO = PCNYb/PCNYc
+| ID = 00001-65535
+| mov1 = Derribo
+| mov2 = Dragoaliento
+| mov3 = Danza dragón
+| mov4 = Alivio
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Cura natural
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Flygon
+| sprite = {{S|Flygon|Ed=RZ}}
+| nivel = 45
+| ball = Poké Ball
+| EO = PCNYb/PCNYc
+| ID = 00001-65535
+| mov1 = Bucle arena
+| mov2 = Triturar
+| mov3 = Dragoaliento
+| mov4 = Chirrido
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Levitación
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Seadra
+| sprite = {{S|Seadra|Ed=RZ}}
+| nivel = 32
+| ball = Poké Ball
+| objeto = Escama dragón
+| EO = PCNYb/PCNYc
+| ID = 00001-65535
+| mov1 = Pantallahumo
+| mov2 = Malicioso
+| mov3 = Pistola agua
+| mov4 = Ciclón
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Punto tóxico
+}}
+{{Ficha Pokémon de evento
+| Pokémon = Salamence
+| sprite = {{S|Salamence|Ed=RZ}}
+| nivel = 50
+| ball = Poké Ball
+| EO = PCNYb/PCNYc
+| ID = 00001-65535
+| mov1 = Protección
+| mov2 = Dragoaliento
+| mov3 = Cara susto
+| mov4 = Vuelo
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Intimidación
+}}
+}}
+
+=== Zigzagoon variocolor con baya Lichi ===
+{{Evento
+| RZ = Sí
+| [[Zigzagoon]] [[variocolor]] con [[baya Lichi]]
+| [[Archivo:Zigzagoon HOME variocolor.png|150px]]<br>[[Archivo:Baya Lichi grande.png|50px]]
+| Del 29 de diciembre de 2003 al 31 de marzo de 2004
+| No realizado
+| Del 1 de marzo de 2004 al 22 de abril de 2007
+| Este evento Pokémon se distribuyó como una promoción para solucionar el problema técnico de bayas en Pokémon Rubí y Zafiro que afectó a muchos jugadores. [[Zigzagoon]] variocolor nivel 5 macho/hembra al azar OT: SAPHIRE o RUBY y el ID: 30317 equipado con [[Baya Lichi]].
+; Para Japón
+{{Ficha Pokémon de evento
+| Pokémon = Zigzagoon
+| sprite = {{S|Zigzagoon|Variocolor|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = Baya Lichi
+| EO = サファイア (Zafiro) ルビ－ (Rubí)
+| ID = 21121
+| mov1 = Placaje
+| mov2 = Gruñido
+| mov3 = Látigo
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Recogida
+}}
+;Para Estados Unidos
+{{Ficha Pokémon de evento
+| Pokémon = Zigzagoon
+| sprite = {{S|Zigzagoon|Variocolor|Ed=RZ}}
+| nivel = 5
+| ball = Poké Ball
+| objeto = Baya Lichi
+| EO = SAPHIRE (Zafiro) RUBY (Rubí)
+| ID = 30317
+| mov1 = Placaje
+| mov2 = Gruñido
+| mov3 = Látigo
+| mov4 = 
+| naturaleza = aleatoria
+| sexo = ♂/♀
+| habilidad = Recogida
+}}
+}}
+
+== Anotaciones ==
+<references />
+
+{{Lista de eventos}}
+
+[[Categoría:Eventos|3]]
+[[Categoría:Pokémon Rubí y Pokémon Zafiro]]
+[[Categoría:Pokémon Rojo Fuego y Pokémon Verde Hoja]]
+[[Categoría:Pokémon Esmeralda]]

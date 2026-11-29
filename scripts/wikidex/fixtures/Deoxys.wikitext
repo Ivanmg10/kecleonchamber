@@ -1,0 +1,1668 @@
+{{otros usos|modo = Redirección|Deoxys|la expansión del [[Juego de Cartas Coleccionables Pokémon|JCC]]|ex (TCG): Deoxys}}
+{{Cuadro Pokémon
+| nombre = Deoxys
+| nombrejaponés = {{ja|デオキシス|Deokishisu}} (Deoxys)
+| númeronacional = 386
+| nacionalanterior = Jirachi
+| nacionalsiguiente = Turtwig
+| númerohoenn = 202
+| hoennanterior = Jirachi
+| númerohoenn2 = 211
+| hoennanterior2 = Jirachi
+| pronunciación = /di.'ok.sis/
+| categoría = ADN
+| tipo1 = Psíquico
+| habilidad1 = [[Presión]]
+| peso = 60,8
+| altura = 1,7
+| color = Rojo
+| generación = Tercera
+| forma corporal = 12
+}}
+
+'''Deoxys''' ('''{{ja|デオキシス|Deokishisu}} ''Deoxys''''' en japonés) es un [[Pokémon singular]] de [[tipo Psíquico]] introducido en la [[tercera generación]].
+
+== Etimología ==
+*Su nombre proviene de las palabras inglesas ''deoxyribonucleic acid'' ([[Wikipedia:es:Ácido desoxirribonucleico|ácido desoxirribonucleico]], más comúnmente conocido como ADN).
+
+== Biología ==
+[[Archivo:Incursión de Deoxys.jpg|miniaturadeimagen|izquierda|Las cuatro formas que Deoxys puede cambiar a voluntad.]]
+Deoxys es una mutación de un virus espacial, tras estar expuesto a un rayo láser. Cayó a la tierra en un meteorito. La esfera que tiene en el dorso es en realidad su cerebro, de donde lanza descargas eléctricas. En la película [[P07|El destino de Deoxys]], el cerebro de un Deoxys es verde o morado, pero en los videojuegos no hay ninguna diferencia en él. Al parecer puede regenerarse completamente si su cerebro sobrevive, cómo lo hace en el anime. En la película se ve que los Deoxys se comunican entre sí creando auroras del color de la esfera que tienen en el pecho.
+
+Es un Pokémon muy agresivo pero también bastante inteligente. Tiene como particularidad el poseer cuatro formas distintas (ataque, defensa, velocidad y normal) que cambian su aspecto, características y ataques que aprende por nivel, los cuales también varían según su forma. Le gusta engañar a sus enemigos cambiando constantemente de forma, y cada vez que lo hace emite una intensa luz. Curiosamente sus brazos en su forma original se asemejan a la estructura de ADN.
+{{-|left}}
+
+=== Formas ===
+{| class="radius10" style="background:#CCC; margin:1em auto; border:1px solid #CCCCCC; font-size:90%; text-align:center;"
+|-
+| [[Archivo:Deoxys HOME.png|160px|Deoxys]]
+| [[Archivo:Deoxys ataque HOME.png|160px|Deoxys ataque]]
+| [[Archivo:Deoxys defensa HOME.png|160px|Deoxys defensa]]
+| [[Archivo:Deoxys velocidad HOME.png|160px|Deoxys velocidad]]
+|-
+| '''Forma normal'''
+| '''Forma ataque'''
+| '''Forma defensa'''
+| '''Forma velocidad'''
+|- style="text-align:right;"
+| colspan="4" | &bull; ''[[Lista de Pokémon con diferentes formas|Ver todos los Pokémon con diferentes formas]]''
+|}
+
+En la [[tercera generación]], dependiendo de la versión del juego en que esté, Deoxys puede cambiar de forma. Además de cambiar su forma, cambian los ataques que aprende subiendo de nivel y también sus características, adaptándose a la característica destacada en cada versión. A partir de la [[cuarta generación]], el método para cambiar de forma ha ido variando:
+
+*En la [[tercera generación]], Deoxys no puede cambiar de forma dentro de un juego, si no que su apariencia depende del juego en el que se encuentre. Tiene la forma normal en [[Pokémon Rubí y Pokémon Zafiro]], la forma ataque en [[Pokémon Rojo Fuego]], la forma defensa en [[Pokémon Verde Hoja]] y la forma velocidad en [[Pokémon Esmeralda]].
+*En [[Pokémon Diamante y Perla|Pokémon Diamante, Pokémon Perla]], [[Pokémon Platino]], [[Pokémon Diamante Brillante y Pokémon Perla Reluciente]] se puede cambiar su forma tocando uno de los cuatro meteoritos que hay en [[Ciudad Rocavelo]] llevando al Pokémon en el [[Equipo Pokémon|equipo]]. La forma depende de cuál de los cuatro meteoritos se toque.
+*En [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver]] hay que dirigirse al suroeste de la [[Ruta 3 (Kanto)|ruta 3]]. Allí se encuentran cuatro meteoritos que funcionan de la misma forma que en los videojuegos anteriores.
+*En [[Pokémon Negro y Pokémon Blanco|Pokémon Negro, Pokémon Blanco]], [[Pokémon Negro 2 y Pokémon Blanco 2]] se puede encontrar un meteorito en el Museo de [[Ciudad Esmalte]]. Al interaccionar con él llevando a Deoxys en el equipo este cambiará de forma, pasando de forma normal a ataque, a defensa, a velocidad y vuelta a empezar de forma secuencial.
+*En [[Pokémon X y Pokémon Y]] en el [[Instituto Paleontológico]] de [[Pueblo Petroglifo]] hay una bandeja con 5 meteoritos. Al interaccionar con cualquiera de ellos llevando a Deoxys en el equipo, este cambiará de forma, nuevamente de forma secuencial.
+*En [[Pokémon Rubí Omega y Pokémon Zafiro Alfa]] dentro de la casa del [[profesor Cozmo]] en [[Pueblo Pardal]] se encuentra un meteorito que permite cambiar de forma a Deoxys al llevarlo en el equipo, de la misma manera secuencial.
+*En [[Pokémon Sol y Pokémon Luna|Pokémon Sol, Pokémon Luna]], [[Pokémon Ultrasol y Pokémon Ultraluna]], un meteorito de similar funcionamiento se encuentra dentro del [[Observatorio de Hokulani]]. Al interactuar con él llevando a Deoxys en el equipo este cambiará de forma de manera secuencial.
+*En [[Pokémon Espada y Pokémon Escudo]] y [[Leyendas Pokémon: Arceus]] Deoxys no está disponible.
+*En [[Pokémon Escarlata y Pokémon Púrpura]] se puede cambiar mediante el [[Meteorito (Deoxys)|meteorito]].
+
+[[Archivo:Meteoritos de Deoxys.png|frame|Los cuatro meteoritos que hay al este de [[Ciudad Rocavelo]]:<br>
+• Forma normal - Meteorito 2<br>
+• Forma ataque - Meteorito 4<br>
+• Forma defensa - Meteorito 3<br>
+• Forma velocidad - Meteorito 1]]
+
+En la [[saga Pokémon Mundo Misterioso]] Deoxys cambia de forma en cada piso, de forma secuencial (1º en forma normal, 2º en forma ataque, 3º en forma defensa, 4º en forma velocidad, etc.).
+
+En [[Pokémon GO]] Deoxys no cambia de forma y debe ser capturado de manera separada en cada una de ellas. Entre octubre y diciembre del 2018 se pudo conseguir en incursiones EX su forma normal, entre diciembre de 2018 y marzo del 2019 su forma ataque, y entre el 25 de marzo del 2019 y el 22 de junio está disponible su forma defensa y a partir del 23 de junio Deoxys estuvo en su forma velocidad. Durante el [[Desafío global del Profesor Willow 2019#Ultrabonus|ultrabonus]]. Deoxys forma normal, ataque, defensa y velocidad estuvieron en las [[Lista de jefes de incursión#Nivel 5 ★★★★★|Incursiones de nivel 5]] desde el 9 de septiembre al 16 de septiembre del 2019.
+
+=== Diferencia de sexo ===
+{{Diferencia de sexo especial|Deoxys|Legendario}}
+
+== Evolución ==
+Deoxys no tiene [[evolución]] ni evoluciona de ningún Pokémon.
+
+{| class="evolucion"
+|-
+| [[Archivo:Deoxys.png|140px|Deoxys]]<br>Deoxys
+|}
+
+== Otros datos ==
+{{Otros datos
+| generación = 3
+<!-- Videojuegos principales -->
+| iconos = {{I|Deoxys}} {{I|Deoxys ataque}} {{I|Deoxys defensa}} {{I|Deoxys velocidad}}
+| exp = 1.250.000
+| valoración = lento
+| ratioC = 3
+| amistad = 0
+| eclosión = 30.720
+| hábitat = Raro
+<!-- Pokéthlon -->
+| pokéthlon = Especial
+| contenidopokéthlon = {{Otros datos/Pokéathlon/Deoxys}}
+<!-- Pokémon Ranger -->
+| nfloresta = 211
+| nalmia = 
+| mcfloresta = No tiene
+| mcalmia = 
+| pokéayuda1 = Psíquico
+| pokéayuda2 = 
+| grupo1 = Psíquico
+| grupo2 = 
+<!-- Pokémon Mundo Misterioso -->
+| masa = 1
+| ratioR1 = -10%<ref>Solamente en el piso -20 de la [[Cueva Meteora]] tras derrotar a las formas fantasmales de cada piso.</ref>
+| ratioR2 = -10%
+| gci = F
+<!-- Pokédex 3D -->
+| marcadorRA1 = normal
+| marcadorRA2 = ataque
+| marcadorRA3 = defensa
+| marcadorRA4 = velocidad
+<!-- Pokémon GO -->
+| pokémonGO = Sí
+| tablagoespecial = {{Otros datos/Pokémon GO/Deoxys}}
+}}
+
+== Descripción Pokédex ==
+{{Pokédex
+| generación = 3
+| rubí = Tras estar expuesto a un rayo láser, el ADN de un virus espacial sufrió una mutación y dio origen a Deoxys. Según parece, el órgano cristalino que este Pokémon tiene en el torso es el cerebro.
+| zafiro = Deoxys surgió a partir de un virus espacial. Tiene un alto nivel intelectual y poderes psicoquinéticos. Este Pokémon dispara rayos láser por el órgano cristalino que tiene en el torso.
+| esmeralda = Es el resultado de la mutación que sufrió un virus espacial expuesto a un rayo láser. Se caracteriza por tener una velocidad y agilidad superiores a las del resto.
+| rojofuego = Deoxys se ha convertido en un Pokémon agresivo. Engaña al enemigo cambiando de aspecto.
+| verdehoja = Cuando cambia de aspecto, emite una intensa luz. Absorbe los efectos de los ataques alterando su estructura celular.
+| diamante = Surgió a raíz de la mutación de ADN de un virus alienígena que cayó a la Tierra en un meteorito.
+| perla = diamante
+| platino = diamante
+| oro heartgold = Pokémon surgido a raíz de la mutación de un virus alienígena. Aparece cerca de la aurora.
+| plata soulsilver = oro heartgold
+| negro = diamante
+| blanco = diamante
+| negro 2 = diamante
+| blanco 2 = diamante
+| x = diamante
+| y = oro heartgold
+| rubí omega = rubí
+| zafiro alfa = zafiro
+| diamante brillante = Surgió a raíz de la mutación de ADN de un virus alienígena que llegó del espacio en un meteorito.
+| perla reluciente = diamante brillante
+| escarlata = no hay
+| púrpura = no hay
+| go = rubí
+| ranger = Deoxys puede adoptar cuatro formas diferentes, pero poco más se sabe de él.
+| masters = rubí
+}}
+
+== Localización ==
+{{Localización
+| generación = 3
+| rubí = * '''[[Intercambio de Pokémon|Intercambiar]]''': de [[Pokémon Rojo Fuego y Pokémon Verde Hoja]] o [[Pokémon Esmeralda]].
+| zafiro = rubí
+| esmeralda = * '''[[Pokémon salvaje|Salvaje]]:''' En la [[Isla Origen]]. Se necesita el [[ori-ticket]] que solo se puede obtener a través de eventos
+* '''Especial''': [[Lista de glitches de la tercera generación#Conseguir el Mapa viejo y el Ori-ticket|Glitch del ori-ticket]].
+| rojofuego = * '''[[Pokémon salvaje|Salvaje]]:''' En la [[Isla Origen]]. Se necesita el [[ori-ticket]] que solo se puede obtener a través de eventos
+| verdehoja = rojofuego
+| diamante = * '''Especial''': Transferir desde [[Pokémon Ranger: Trazos de luz]]
+* '''[[Parque Compi]]:''' [[Zona rocosa]]
+| perla = diamante
+| platino = diamante
+| oro heartgold = diamante
+| plata soulsilver = diamante
+| negro = * '''[[Pokétransfer]]''': Transferir desde [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]], [[Pokémon Platino]], [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Pokémon Oro HeartGold o Pokémon Plata SoulSilver]]
+| blanco = negro
+| negro 2 = * '''[[Pokétransfer]]''': Transferir desde [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]], [[Pokémon Platino]], [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Pokémon Oro HeartGold o Pokémon Plata SoulSilver]]
+*'''[[Evento Pokémon|Evento]]:''' Repartido por evento ([[#Eventos|ver más abajo]])
+| blanco 2 = negro 2
+| x = *'''[[Poké Trasladador]]''': Transferir desde [[Pokémon Negro y Pokémon Blanco|Pokémon Negro, Pokémon Blanco]], [[Pokémon Negro 2 y Pokémon Blanco 2|Pokémon Negro 2 o Pokémon Blanco 2]]
+* '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Rubí Omega y Pokémon Zafiro Alfa]]
+| y = x
+| rubí omega = * '''[[Pokémon salvaje|Salvaje]]''': En el Episodio Delta, tras la destrucción del meteorito (solo uno). Si no se captura en ese momento, al completar la liga por segunda vez, aparecerá en la cima del [[Pilar Celeste]]
+| zafiro alfa = rubí omega
+| sol = * '''[[Banco de Pokémon]]:''' Transferir desde videojuegos anteriores
+| luna = sol
+| ultrasol = sol
+| ultraluna = sol
+| diamante brillante = * '''[[Pokémon HOME]]:''' Transferir desde videojuegos anteriores
+| perla reluciente = diamante brillante
+| escarlata = diamante brillante
+| púrpura = diamante brillante
+}}
+
+=== Eventos ===
+En los siguientes eventos se ha repartido un Deoxys:
+
+{| class="tabpokemon"
+|- class="enlacesblancos"
+! Generación
+! Juego
+! Forma
+! Evento
+! Región
+! Fechas
+|-
+| {{gen|3}}
+| {{RZE}}/{{RFVH}}
+| {{I|Deoxys}}
+| [[Lista de eventos de la tercera generación#Deoxys del Centro Espacial|Deoxys del Centro Espacial]]
+| Estados Unidos
+| Del 10 de marzo del 2006<br/>al 14 de mayo del 2006
+|-
+| {{gen|4}}
+| {{DP}}
+| {{I|Deoxys}}
+| [[Lista de eventos de la cuarta generación#Deoxys de la P10|Deoxys de la P10]]
+| Japón
+| Del 23 de junio del 2007<br/>al 6 de septiembre del 2007
+|-
+| {{gen|4}}
+| {{DP}}
+| {{I|Deoxys}}
+| [[Lista de eventos de la cuarta generación#Deoxys de la P10|Deoxys de la P10]]
+| Estados Unidos
+| Del 20 de junio del 2008<br/>al 13 de julio del 2008
+|-
+| {{gen|5}}
+| {{N2B2}}
+| {{I|Deoxys}}
+| [[Lista de eventos de la quinta generación#Pokémon Negro 2 y Pokémon Blanco 2|Deoxys de Masuda]]
+| Japón
+| Del 15 de diciembre del 2012<br/>al 23 de diciembre del 2012
+|-
+| {{gen|5}}
+| {{N2B2}}
+| {{I|Deoxys}}
+| [[Lista de eventos de la quinta generación#Pokémon Negro 2 y Pokémon Blanco 2|Deoxys de Glaciación Plasma]]
+| América
+| Del 8 de mayo del 2013<br/>al 31 de mayo del 2013
+|-
+| {{gen|5}}
+| {{N2B2}}
+| {{I|Deoxys}}
+| [[Lista de eventos de la quinta generación#Pokémon Negro 2 y Pokémon Blanco 2|Deoxys de Glaciación Plasma]]
+| Europa
+| Del 1 de julio del 2013<br/>al 22 de julio del 2013
+|-
+| {{gen|9}}
+| {{EsPu}}
+| {{I|Deoxys}}
+| [[Lista de eventos de la novena generación#Pokémon Get 2024|Deoxys de Pokémon Get 2024]]
+| Japón y Corea del Sur
+| Del 22 de noviembre del 2024<br/>al 31 de mayo del 2025
+|}
+
+=== Otros videojuegos ===
+{{Localización en otros videojuegos
+| generación = 3
+| mm1 = * '''Historia''': [[Cueva Meteora]] (P20). [[Xatu]] llega y te dice que un pedazo del meteorito destruido por [[Rayquaza]] provocó la creación de una cueva la cual bautizó como Cueva Meteora. No puedes bajar las escaleras porque necesitas derrotar una ilusión de Deoxys en cada piso. El Deoxys original está en el piso 20.
+* '''[[Zona de recreo]]''': [[Isla Recluida]].
+| mm2 = * '''[[Salvaje]]''': [[Colina Trémula]] (P17), con [[losa secreta]] o [[pieza enigma]], [[Torre del Tiempo|Pináculo del tiempo]] (P5-10) con [[losa secreta]] o [[Pieza enigma]].
+| mmm = * Se une en el territorio [[Enclave de Meteoritos]]. Debes conectar con [[Mewtwo]].
+| ranger = *Deoxys aparece en el [[Túnel Rocoso]] en la [[Guía de Pokémon Ranger#¡Misión especial: Capturar a Deoxys!|primera misión especial]] de la [[Red Ranger]]. Para capturarlo hay que capturarlo en todas sus formas, no le afectan las [[Poké Ayuda]]s (se libera de inmediato).
+| ranger3 = *En la misión especial multijugador por Wi-Fi llamada [[Guía de Pokémon Ranger: Trazos de luz#Misión Especial 1: Deoxys y el Templo del Arcano|Deoxys y el Templo del Arcano]].
+| linkbattle = 
+| shuffle = * [[Lista de fases de Pokémon Shuffle#Divercentro Rosado|Divercentro Rosado]]: Fase 260
+| colosseum = 
+| pinball = 
+| pinball2 = 
+| pokepark = * Batir el récord en el Dirigible Temible de Rayquaza con todos los Pokémon
+| rumble3ds = 
+| rumbleu = 
+| rumbleworld = *[[Tierra Legendaria]]: Paraje del Meteorito (Santuario)
+| rumblerush = * [[Mar de Rayquaza]].
+| picross = * [[Lista de niveles de Pokémon Picross#Zona 16|Zona 16]]: Nivel 16-11, en un evento diario de forma aleatoria
+}}
+
+== Movimientos ==
+Deoxys puede aprender los siguientes [[movimiento]]s:
+
+=== Subiendo de nivel ===
+==== Forma normal ====
+<tabbertransclude>
+Anexo:Deoxys/Movimientos por nivel/EP (forma normal)|Escarlata y Púrpura
+Anexo:Deoxys/Movimientos por nivel/DBPR (forma normal)|Diamante Brillante y Perla Reluciente
+Anexo:Deoxys/Movimientos por nivel/G7 (forma normal)|7ª generación
+Anexo:Deoxys/Movimientos por nivel/ROZA (forma normal)|Rubí Omega y Zafiro Alfa
+Anexo:Deoxys/Movimientos por nivel/XY (forma normal)|X e Y
+Anexo:Deoxys/Movimientos por nivel/G5 (forma normal)|5ª generación
+Anexo:Deoxys/Movimientos por nivel/G4 (forma normal)|4ª generación
+Anexo:Deoxys/Movimientos por nivel/RZ (forma normal)|Rubí y Zafiro
+</tabbertransclude>
+
+==== Forma ataque ====
+<tabbertransclude>
+Anexo:Deoxys/Movimientos por nivel/EP (forma ataque)|Escarlata y Púrpura
+Anexo:Deoxys/Movimientos por nivel/DBPR (forma ataque)|Diamante Brillante y Perla Reluciente
+Anexo:Deoxys/Movimientos por nivel/G7 (forma ataque)|7ª generación
+Anexo:Deoxys/Movimientos por nivel/ROZA (forma ataque)|Rubí Omega y Zafiro Alfa
+Anexo:Deoxys/Movimientos por nivel/XY (forma ataque)|X e Y
+Anexo:Deoxys/Movimientos por nivel/G5 (forma ataque)|5ª generación
+Anexo:Deoxys/Movimientos por nivel/G4 (forma ataque)|4ª generación
+Anexo:Deoxys/Movimientos por nivel/RF (forma ataque)|Rojo Fuego
+</tabbertransclude>
+
+==== Forma defensa ====
+<tabbertransclude>
+Anexo:Deoxys/Movimientos por nivel/EP (forma defensa)|Escarlata y Púrpura
+Anexo:Deoxys/Movimientos por nivel/DBPR (forma defensa)|Diamante Brillante y Perla Reluciente
+Anexo:Deoxys/Movimientos por nivel/G7 (forma defensa)|7ª generación
+Anexo:Deoxys/Movimientos por nivel/ROZA (forma defensa)|Rubí Omega y Zafiro Alfa
+Anexo:Deoxys/Movimientos por nivel/XY (forma defensa)|X e Y
+Anexo:Deoxys/Movimientos por nivel/G5 (forma defensa)|5ª generación
+Anexo:Deoxys/Movimientos por nivel/G4 (forma defensa)|4ª generación
+Anexo:Deoxys/Movimientos por nivel/VH (forma defensa)|Verde Hoja
+</tabbertransclude>
+
+==== Forma velocidad ====
+<tabbertransclude>
+Anexo:Deoxys/Movimientos por nivel/EP (forma velocidad)|Escarlata y Púrpura
+Anexo:Deoxys/Movimientos por nivel/DBPR (forma velocidad)|Diamante Brillante y Perla Reluciente
+Anexo:Deoxys/Movimientos por nivel/G7 (forma velocidad)|7ª generación
+Anexo:Deoxys/Movimientos por nivel/ROZA (forma velocidad)|Rubí Omega y Zafiro Alfa
+Anexo:Deoxys/Movimientos por nivel/XY (forma velocidad)|X e Y
+Anexo:Deoxys/Movimientos por nivel/G5 (forma velocidad)|5ª generación
+Anexo:Deoxys/Movimientos por nivel/G4 (forma velocidad)|4ª generación
+Anexo:Deoxys/Movimientos por nivel/E (forma velocidad)|Esmeralda
+</tabbertransclude>
+
+=== MT y MO ===
+{{Pokémon aprendizaje MT
+| gen3 = MT01, MT03, MT04, MT06, MT10, MT11, MT12, MT13, MT15, MT16, MT17, MT18, MT20, MT21, MT22, MT24, MT25, MT27, MT29, MT30, MT31, MT32, MT33, MT34, MT39, MT40, MT41, MT42, MT43, MT44, MT48, MT49, MO01, MO04, MO05, MO06
+| gen4 = MT01, MT03, MT04, MT06, MT10, MT11, MT12, MT13, MT15, MT16, MT17, MT18, MT20, MT21, MT22, MT24, MT25, MT27, MT29, MT30, MT31, MT32, MT33, MT34, MT39, MT40, MT41, MT42, MT43, MT44, MT48, MT49, MT52, MT53, MT56, MT57, MT58, MT60, MT67, MT68, MT70, MT72, MT73, MT76, MT77, MT80, MT82, MT83, MT84, MT85, MT86, MT87, MT90, MT91, MT92, MO01, MO04, MO06
+| gen5 = MT03, MT04, MT06, MT10, MT11, MT12, MT13, MT15, MT16, MT17, MT18, MT19, MT20, MT21, MT22, MT24, MT25, MT27, MT29, MT30, MT31, MT32, MT33, MT39, MT40, MT41, MT42, MT44, MT47, MT48, MT51, MT52, MT53, MT56, MT57, MT68, MT70, MT73, MT77, MT80, MT84, MT85, MT86, MT87, MT90, MT91, MT92, MT94, MO01, MO04
+| gen6 = MT03, MT04, MT06, MT10, MT11, MT12, MT13, MT15, MT16, MT17, MT18, MT20, MT21, MT22, MT24, MT25, MT27, MT29, MT30, MT31, MT32, MT33, MT39, MT40, MT41, MT42, MT44, MT47, MT48, MT52, MT53, MT56, MT57, MT68, MT70, MT73, MT77, MT80, MT84, MT85, MT86, MT87, MT88, MT90, MT91, MT92, MT94XY, MT94ROZA, MT97, MT98, MT100, MO01, MO04, MO06
+| gen7 = MT03, MT04, MT06, MT10, MT11, MT12, MT13, MT15, MT16, MT17, MT18, MT20, MT21, MT22, MT24, MT25, MT27, MT29, MT30, MT31, MT32, MT33, MT39, MT40, MT41, MT42, MT44, MT47, MT48, MT52, MT53, MT56, MT57, MT59, MT68, MT73, MT77, MT80, MT84, MT85, MT86, MT87, MT88, MT90, MT91, MT92, MT97, MT100
+| dbpr = MT01, MT03, MT04, MT11, MT12, MT13, MT15, MT16, MT17, MT18, MT20, MT22, MT24, MT25, MT27, MT29, MT30, MT31, MT32, MT33, MT34, MT39, MT40, MT41, MT42, MT44, MT48, MT52, MT53, MT56, MT57, MT58, MT60, MT63, MT67, MT68, MT70, MT72, MT73, MT76, MT77, MT79, MT80, MT82, MT84, MT85, MT86, MT87, MT90, MT91, MT92, MT93, MT96, MT98
+| gen9 = MT001, MT004, MT006, MT007, MT011, MT012, MT016, MT023, MT025, MT027, MT032, MT034, MT036, MT039, MT041, MT042, MT043, MT047, MT049, MT050, MT054, MT058, MT059, MT067, MT068, MT069, MT070, MT073, MT074, MT075, MT081, MT082, MT083, MT084, MT085, MT086, MT092, MT093, MT094, MT098, MT103, MT109, MT114, MT116, MT119, MT120, MT126, MT129, MT135, MT138, MT140, MT152, MT158, MT161, MT163, MT166, MT168, MT171, MT178, MT181, MT202, MT203, MT217, MT218, MT220, MT221, MT228
+}}
+
+=== Tutor ===
+Con la ayuda de un [[tutor de movimientos]] Deoxys es capaz de aprender:
+
+<tabber>
+Forma normal=
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | Edición
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| {{XD}}
+| [[Comesueños]]
+| {{t|psíquico}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+|-
+| {{XD}}
+| [[Contoneo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{XD}}
+| [[Doble filo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{XD}}
+| [[Golpe cuerpo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{XD}}
+| [[Mimético]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{XD}}
+| [[Movimiento sísmico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{XD}}
+| [[Onda trueno]]
+| {{t|eléctrico}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| {{XD}}
+| [[Pesadilla]]
+| {{t|fantasma}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{XD}}
+| [[Sustituto]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{XD}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Viento hielo]]
+| {{t|hielo}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}}
+| [[Bofetón lodo]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{Pt}}/{{HGSS}}
+| [[Rapidez]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Cabezazo zen]]
+| {{t|psíquico}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Desarme]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Doble rayo]]
+| {{t|bicho}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño fuego]]
+| {{t|fuego}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño hielo]]
+| {{t|hielo}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño trueno]]
+| {{t|eléctrico}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Truco]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{HGSS}}
+| [[Golpe cabeza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Capa mágica]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Gravedad]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Imitación]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Patada baja]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{N2B2}}
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Atadura]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Intercambio]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño drenaje]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Reciclaje]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Robo]]
+| {{t|siniestro}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Trampa rocas]]
+| {{t|roca}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Zona extraña]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Hidropulso]]
+| {{t|agua}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Onda voltio]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Puño certero]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{USUL}}
+| [[Aguzar]]
+| {{t|normal}}
+| {{clase|estado}}
+| -
+|-
+| {{USUL}}
+| [[Cambio de banda]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{USUL}}
+| [[Golpe mordaza]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| -
+|-
+| {{USUL}}
+| [[Pataleta]]
+| {{t|tierra}}
+| {{clase|físico}}
+| -
+|-
+| {{USUL}}
+| [[Telequinesis]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|}
+
+|-|
+Forma ataque=
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | Edición
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| {{Rf}}
+| [[Avalancha]]
+| {{t|roca}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Rf}}
+| [[Comesueños]]
+| {{t|psíquico}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+|-
+| {{Rf}}
+| [[Contraataque]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Rf}}
+| [[Doble filo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Rf}}
+| [[Golpe cuerpo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Rf}}
+| [[Megapatada]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{Rf}}
+| [[Megapuño]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Rf}}
+| [[Mimético]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{Rf}}
+| [[Movimiento sísmico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Rf}}
+| [[Onda trueno]]
+| {{t|eléctrico}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| {{Rf}}
+| [[Sustituto]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{Pt}}/{{HGSS}}
+| [[Bofetón lodo]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Cabezazo zen]]
+| {{t|psíquico}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Doble rayo]]
+| {{t|bicho}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Fuerza bruta]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Truco]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{HGSS}}
+| [[Golpe cabeza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Capa mágica]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Gravedad]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Imitación]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Patada baja]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{N2B2}}
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Atadura]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Intercambio]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño drenaje]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Reciclaje]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Robo]]
+| {{t|siniestro}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Trampa rocas]]
+| {{t|roca}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Zona extraña]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Hidropulso]]
+| {{t|agua}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Onda voltio]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Puño certero]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{USUL}}
+| [[Aguzar]]
+| {{t|normal}}
+| {{clase|estado}}
+| -
+|-
+| {{USUL}}
+| [[Cambio de banda]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{USUL}}
+| [[Golpe mordaza]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| -
+|-
+| {{USUL}}
+| [[Pataleta]]
+| {{t|tierra}}
+| {{clase|físico}}
+| -
+|-
+| {{USUL}}
+| [[Telequinesis]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|}
+
+|-|
+Forma defensa=
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | Edición
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| {{Vh}}
+| [[Avalancha]]
+| {{t|roca}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Vh}}
+| [[Comesueños]]
+| {{t|psíquico}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+|-
+| {{Vh}}
+| [[Contraataque]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Vh}}
+| [[Doble filo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Vh}}
+| [[Golpe cuerpo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Vh}}
+| [[Megapatada]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{Vh}}
+| [[Megapuño]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Vh}}
+| [[Mimético]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{Vh}}
+| [[Movimiento sísmico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Vh}}
+| [[Onda trueno]]
+| {{t|eléctrico}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| {{Vh}}
+| [[Sustituto]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{Pt}}/{{HGSS}}
+| [[Bofetón lodo]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Cabezazo zen]]
+| {{t|psíquico}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Defensa férrea]]
+| {{t|acero}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Desarme]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Doble rayo]]
+| {{t|bicho}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Truco]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{HGSS}}
+| [[Golpe cabeza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Capa mágica]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Gravedad]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Imitación]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Patada baja]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{N2B2}}
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Atadura]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Intercambio]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño drenaje]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Reciclaje]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Robo]]
+| {{t|siniestro}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Trampa rocas]]
+| {{t|roca}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Zona extraña]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Hidropulso]]
+| {{t|agua}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Onda voltio]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Puño certero]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{USUL}}
+| [[Aguzar]]
+| {{t|normal}}
+| {{clase|estado}}
+| -
+|-
+| {{USUL}}
+| [[Cambio de banda]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{USUL}}
+| [[Golpe mordaza]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| -
+|-
+| {{USUL}}
+| [[Pataleta]]
+| {{t|tierra}}
+| {{clase|físico}}
+| -
+|-
+| {{USUL}}
+| [[Telequinesis]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|}
+
+|-|
+Forma velocidad=
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | Edición
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| {{E}}
+| [[Aguante]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| {{E}}
+| [[Avalancha]]
+| {{t|roca}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{E}}
+| [[Comesueños]]
+| {{t|psíquico}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+|-
+| {{E}}
+| [[Contoneo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}
+| [[Contraataque]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{E}}
+| [[Doble filo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{E}}
+| [[Golpe cuerpo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{E}}
+| [[Más psique]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{E}}
+| [[Megapatada]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{E}}
+| [[Megapuño]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{E}}
+| [[Mimético]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}
+| [[Movimiento sísmico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{E}}
+| [[Onda trueno]]
+| {{t|eléctrico}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| {{E}}
+| [[Puño dinámico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{E}}
+| [[Sustituto]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}
+| [[Bofetón lodo]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}
+| [[Rapidez]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño fuego]]
+| {{t|fuego}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño hielo]]
+| {{t|hielo}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño trueno]]
+| {{t|eléctrico}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Viento hielo]]
+| {{t|hielo}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{E}}/{{N2B2}}
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Cabezazo zen]]
+| {{t|psíquico}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Desarme]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Doble rayo]]
+| {{t|bicho}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Truco]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{HGSS}}
+| [[Golpe cabeza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Capa mágica]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Gravedad]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Imitación]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Patada baja]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Atadura]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Intercambio]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño drenaje]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Reciclaje]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Robo]]
+| {{t|siniestro}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Trampa rocas]]
+| {{t|roca}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Zona extraña]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Hidropulso]]
+| {{t|agua}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Onda voltio]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Puño certero]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{USUL}}
+| [[Aguzar]]
+| {{t|normal}}
+| {{clase|estado}}
+| -
+|-
+| {{USUL}}
+| [[Cambio de banda]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{USUL}}
+| [[Golpe mordaza]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| -
+|-
+| {{USUL}}
+| [[Pataleta]]
+| {{t|tierra}}
+| {{clase|físico}}
+| -
+|-
+| {{USUL}}
+| [[Telequinesis]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|}
+</tabber>
+
+=== Movimientos de huevo ===
+Deoxys no aprende ningún [[movimiento de huevo]] porque no puede criar.
+
+== Características de combate ==
+Las [[características]] de Deoxys son:
+
+=== Forma normal ===
+{{Características
+| PS = 50
+| Ataque = 150
+| Defensa = 50
+| At. especial = 150
+| Def. especial = 50
+| Velocidad = 150
+| PEP = 0
+| PEA = 1
+| PED = 0
+| PEAe = 1
+| PEDe = 0
+| PEV = 1
+}}
+
+=== Forma ataque ===
+{{Características
+| PS = 50
+| Ataque = 180
+| Defensa = 20
+| At. especial = 180
+| Def. especial = 20
+| Velocidad = 150
+| PEP = 0
+| PEA = 2
+| PED = 0
+| PEAe = 1
+| PEDe = 0
+| PEV = 0
+}}
+
+=== Forma defensa ===
+{{Características
+| PS = 50
+| Ataque = 70
+| Defensa = 160
+| At. especial = 70
+| Def. especial = 160
+| Velocidad = 90
+| PEP = 0
+| PEA = 0
+| PED = 2
+| PEAe = 0
+| PEDe = 1
+| PEV = 0
+}}
+
+=== Forma velocidad ===
+{{Características
+| PS = 50
+| Ataque = 95
+| Defensa = 90
+| At. especial = 95
+| Def. especial = 90
+| Velocidad = 180
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 0
+| PEDe = 0
+| PEV = 3
+}}
+
+== Debilidades y resistencias ==
+Estas son las debilidades y resistencias de Deoxys:
+{{Debilidades y resistencias
+| tipo1 = Psíquico
+}}
+
+== Iconos ==
+Estos son los iconos de Deoxys:
+
+{{Galería iconos/formas
+| nombre = Deoxys
+| generación = 3
+| DBPR = Sí
+| EP = Sí
+| HOME = 3.2.1
+| forma1 = Deoxys
+| nombre1 = Forma normal
+| color1 = #DC143C
+| texto1 = white
+| forma2 = Deoxys ataque
+| nombre2 = Forma ataque
+| color2 = #DC143C
+| texto2 = white
+| forma3 = Deoxys defensa
+| nombre3 = Forma defensa
+| color3 = #DC143C
+| texto3 = white
+| forma4 = Deoxys velocidad
+| nombre4 = Forma velocidad
+| color4 = #DC143C
+| texto4 = white
+}}
+
+== Sprites ==
+Estos son los sprites de Deoxys:
+
+{{Galería sprites/Deoxys}}
+
+== Capturas del modelo 3D ==
+Estas son las capturas del modelo 3D de Deoxys:
+
+{{Galería modelos/formas
+| generación = 6
+| forma1 = Deoxys
+| nombre1 = Forma normal
+| fondo1 = #DC143C
+| colortexto1 = white
+| forma2 = Deoxys ataque
+| nombre2 = Forma ataque
+| fondo2 = #DC143C
+| colortexto2 = white
+| forma3 = Deoxys defensa
+| nombre3 = Forma defensa
+| fondo3 = #DC143C
+| colortexto3 = white
+| forma4 = Deoxys velocidad
+| nombre4 = Forma velocidad
+| fondo4 = #DC143C
+| colortexto4 = white
+| fin = No
+}}
+{{Galería modelos/formas/EspecialG8
+| generación = 8
+| forma1 = Deoxys
+| nombre1 = Forma normal
+| fondo1 = #DC143C
+| colortexto1 = white
+| DBPR1 = Sí
+| forma2 = Deoxys ataque
+| nombre2 = Forma ataque
+| fondo2 = #DC143C
+| colortexto2 = white
+| DBPR2 = Sí
+| forma3 = Deoxys defensa
+| nombre3 = Forma defensa
+| fondo3 = #DC143C
+| colortexto3 = white
+| DBPR3 = Sí
+| forma4 = Deoxys velocidad
+| nombre4 = Forma velocidad
+| fondo4 = #DC143C
+| colortexto4 = white
+| DBPR4 = Sí
+| fin = No
+}}
+{{Galería modelos/formas
+| generación = 9
+| inicio = No
+| forma1 = Deoxys
+| nombre1 = Forma normal
+| fondo1 = #DC143C
+| colortexto1 = white
+| forma2 = Deoxys ataque
+| nombre2 = Forma ataque
+| fondo2 = #DC143C
+| colortexto2 = white
+| forma3 = Deoxys defensa
+| nombre3 = Forma defensa
+| fondo3 = #DC143C
+| colortexto3 = white
+| forma4 = Deoxys velocidad
+| nombre4 = Forma velocidad
+| fondo4 = #DC143C
+| colortexto4 = white
+| fin = No
+}}
+{{Galería modelos/formas/EspecialHOME
+| generación = HOME
+| forma1 = Deoxys
+| nombre1 = Forma normal
+| fondo1 = #DC143C
+| colortexto1 = white
+| HOME1 = Sí
+| forma2 = Deoxys ataque
+| nombre2 = Forma ataque
+| fondo2 = #DC143C
+| colortexto2 = white
+| HOME2 = Sí
+| forma3 = Deoxys defensa
+| nombre3 = Forma defensa
+| fondo3 = #DC143C
+| colortexto3 = white
+| HOME3 = Sí
+| forma4 = Deoxys velocidad
+| nombre4 = Forma velocidad
+| fondo4 = #DC143C
+| colortexto4 = white
+| HOME4 = Sí
+}}
+
+== Otras apariciones ==
+=== En el anime ===
+{{Pokémon OA|Deoxys usando psicoataque.jpg|448|423|A [[Ash Ketchum|Ash]] y [[Amigos de Ash|sus amigos]] se les aparece un Deoxys herido. En el [[EP449|episodio siguiente]] la [[Ranger (oficio)|ranger]] [[Solana/Selena (anime)]] lo calma y lo captura.|Debut=Sí|DE=de sus formas {{I|Deoxys}}, {{I|Deoxys ataque}}, {{I|Deoxys defensa}} y {{I|Deoxys velocidad}}}}
+{{Pokémon OA|Deoxys.jpg|581|574|Durante una tormenta, un Deoxys que volaba en ella fue alcanzado por dos rayos que lo hirieron y cayó a una isla transformado en piedra. Un [[Corphish]], junto a muchos [[Mantyke]] lo encuentran y lo cuidan, ayudados por el [[Pikachu de Ash]] y el [[Piplup de Dawn/Maya]]. Al final logra regenerarse por completo. En este episodio aparecen sus cuatro formas.}}
+{{Pokémon OA|Deoxys.png|1067|1058|Se le ve combatiendo a [[Rayquaza]] en el espacio, esta pelea ocasiona que un meteorito se dirija hacia [[Alola]].}}
+{{Pokémon OA|Fantasía del espacio.png|1365|1350|Un Deoxys aparece en una fantasía de [[Liko]] sobre el origen de meteoritos en el espacio.}}
+
+=== En las películas ===
+{{Pokémon OAP|Deoxys y Tory.jpg|07|En la película aparecen dos, el de cristal morado es muy agresivo, por eso cuando está con [[Rayquaza (séptima película)|Rayquaza]] usa su forma ataque. El de cristal verde es más sereno y pacífico, y nunca usa su forma ataque.|AP=Deoxys (séptima película)}}
+{{Pokémon OAP|Deoxys.png|10|Deoxys es uno de los Pokémon que aparece brevemente en la introducción de esta película, en un homenaje a todos los Pokémon que han protagonizado las anteriores películas. Aparece junto a una pareja en el espacio.}}
+{{Pokémon OAP|Pokémon voladores.png|13|Es uno de los Pokémon que aparece en el inicio de la película.}}
+
+=== En los cortos ===
+{{Pokémon OA|Deoxys ayudando a Pikachu y sus amigos.jpg|PK15|NE|Aparece repentinamente para salvar a [[Pikachu de Ash|Pikachu]], [[Piplup de Dawn/Maya|Piplup]] y [[Skitty]] de caerse al vacío.|EE=PK}}
+
+=== En otras animaciones ===
+{{Pokémon OAOA|GEN|09|Deoxys.png|El [[Mega-Rayquaza]] de [[Bruno (personaje)|Bruno]] lo libera del meteorito en el que estaba encerrado. Después combaten y es capturado por Bruno. Durante el combate cambia a sus formas {{Imagen pop-up|imagen=GEN09 Deoxys velocidad.png|200px|ver=velocidad}}, {{Imagen pop-up|imagen=GEN09 Deoxys ataque.png|200px|ver=ataque}} y {{Imagen pop-up|imagen=GEN09 Deoxys defensa.png|200px|ver=defensa}}.}}
+{{Pokémon OAOA|VOLT|16|Deoxys.png|Las cuatro formas de Deoxys aparecen aplaudiendo varias veces a lo largo de la canción.}}
+
+=== En el manga ===
+{{Pokémon OAM|PMS270 Deoxys.png|270|Se trata de un Pokémon que {{PMS|Giovanni}} controla gracias a las esferas [[Prisma azul|azul]] y [[Prisma rojo|roja]], aparece atacando a los padres de [[Green/Verde]].|AP = Deoxys (Pocket Monsters Special)}}
+{{Pokémon OAM|PMS274 Deoxys.png|274|[[Ditty|Ditto]] se transforma en Deoxys para que entrenen el [[Saur|Venusaur de Red/Rojo]] y el [[Charizard de Blue/Azul]].}}
+{{Pokémon OAM|PMS287 Deoxys.png|287|Es uno de los Pokémon que menciona [[Nereida (Hoenn)|Nereida]], cuando explica sobre el cambio de forma.}}
+{{Pokémon OAM2|PR01 Deoxys.png|PR01|Derrota a los jefes de los [[Ranger (oficio)|Pokémon Ranger]], es capturado por los [[hermanos Go-Rock]], [[Alberto]] lo puede modificar a su forma defensa, [[David]] lo puede modificar a su forma ataque y [[Emilio]] lo puede modificar su forma velocidad.}}
+
+=== En los videojuegos ===
+* '''[[Pokémon Ranger]]''' y '''[[Pokémon Ranger: Trazos de luz]]''': Aparece en una misión especial.
+* '''[[Pokémon Mundo misterioso: Exploradores del tiempo y Exploradores de la oscuridad]]''': Reclutable con [[pieza enigma]] o [[losa secreta]] en la Colina Trémula (piso 17). También aparece en el Pináculo del Tiempo pero ahí no es reclutable.
+* En '''[[Pokémon Masters EX]]''', Deoxys forma una [[pareja de compis]] con [[Máximo (Masters EX)|Máximo (Traje S)]].
+
+<gallery widths="200px">
+Archivo:Deoxys en Pokémon Ranger 3.png|Deoxys forma ataque en [[Pokémon Ranger: Trazos de luz]].
+Archivo:Deoxys Masters.png|Deoxys en [[Pokémon Masters EX]].
+</gallery>
+
+==== En la [[Super Smash Bros. (serie)|serie Super Smash Bros.]] ====
+{{SmashPedia}}
+* Aparece en [[Super Smash Bros. Brawl]] dentro de las Poké Balls en su forma ataque. Al salir sale volando hacia la parte más alta del escenario y usa [[hiperrayo]] hacia la plataforma, en el centro de la pantalla. También aparece como trofeo y pegatina.
+
+'''Información del trofeo en Brawl:'''
+:''Un Pokémon ADN. Tras estar expuesto a un rayo láser, el ADN de un virus espacial sufrió una mutación y dio origen a DEOXYS. Sus habilidades y técnicas varían según la forma que adopte. Hay cuatro: normal, ataque, defensa y velocidad. Puede cambiar de forma con un meteorito que se encuentra en Ciudad Rocavelo.''
+::*''GBA: Pokémon Rojo Fuego/Verde Hoja''.
+::*''NDS: Pokémon Diamante/Perla''.
+
+<gallery widths="170px">
+Archivo:Deoxys SSBB.jpg|Deoxys en SSBB.
+Archivo:Hiperrayo de Deoxys SSBB.jpg|Deoxys usando hiperrayo en Brawl.
+Archivo:Trofeo Deoxys SSBB.png|Trofeo de Deoxys en Brawl.
+Archivo:Pegatina Deoxys SSBB.png|Pegatina de Deoxys.
+</gallery>
+
+* Aparece en [[Super Smash Bros. para Nintendo 3DS y Wii U]] de las Poké Balls y Master Balls. Así como en Brawl, cuando sale vuela hacia arriba del escenario y usa [[hiperrayo]] en su forma ataque. También aparece como trofeo.
+
+;:Información del trofeo en Super Smash Bros. para Nintendo 3DS y Wii U: ''Deoxys se formó a partir de un virus mutante que llegó a la Tierra en un meteorito. Tiene cuatro formas distintas, pero en este juego aparece en su Forma Ataque. Al entrar en combate se eleva, y desde el cristal que tiene en el pecho dispara hacia abajo su Hiperrayo.''
+::*''GB Advance: Pokémon Rojo Fuego y Verde Hoja (09/2004)''
+::*''NDS: Pokémon Oro HeartGold y Plata SoulSilver (03/2010)''
+
+<gallery widths="170px">
+Archivo:Deoxys usando hiperrayo SSB4 Wii U.png|Deoxys usando hiperrayo en SSB4.
+Archivo:Trofeo de Deoxys SSB4 (Wii U).png|Trofeo de Deoxys en SBB4 para Wii U.
+Archivo:Trofeo de Deoxys SSB4 (3DS).png|Trofeo de Deoxys en SBB4 para Nintendo 3DS.
+</gallery>
+
+=== En el JCC ===
+{{AP|Deoxys (TCG)}}
+
+== Imágenes ==
+<gallery widths="220px">
+Archivo:Artwork Mega-Rayquaza vs Deoxys.png|Ilustración de [[Mega-Rayquaza]] contra Deoxys.
+</gallery>
+
+== Curiosidades ==
+* Deoxys fue diseñado por [[Hironobu Yoshida]].
+* A pesar de ser un [[Pokémon singular]], Deoxys puede ser capturado en [[Pokémon Rubí Omega y Pokémon Zafiro Alfa]]. Además, en [[Pokémon GO]] puede transferirse al [[profesor Willow]].
+* En [[Pokémon Esmeralda]], todas las animaciones de Pokémon fueron diseñadas y animadas para que tengan dos fotogramas de ''sprite'', salvo las de Deoxys, [[Unown]] y [[Spinda]], que tienen solamente uno.
+
+== En otros idiomas ==
+* '''Alemán:''' Deoxys
+* '''Chino simplificado:''' {{idioma|zh|代欧奇希斯|Dài'ōuqíxīsī}}
+* '''Chino tradicional:''' {{idioma|zh|代歐奇希斯|Doih'āukèihhēisī}}
+* '''Coreano:''' {{idioma|ko|테오키스|Teoxys}}
+* '''Francés:''' Deoxys
+* '''Italiano:''' Deoxys
+
+== Anotaciones ==
+<references />
+
+{{Legendario|Singular}}
+
+[[Categoría:Pokémon con diferentes formas]]
+
+[[de:Deoxys]]
+[[en:Deoxys (Pokémon)]]
+[[fr:Deoxys]]
+[[it:Deoxys]]
+[[ja:デオキシス]]
+[[zh:代欧奇希斯]]

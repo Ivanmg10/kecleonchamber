@@ -1,0 +1,1578 @@
+{{Gimnasio
+| nombre = Gimnasio de Ciudad Plateada
+| imagen anime = EE11 Gimnasio Pokémon de Ciudad Plateada.png
+| imagen videojuego = Gimnasio Ciudad Plateada Exterior LGPE.jpg
+| japonés = ニビジム
+| nombrejapo = Nibi Gym
+| nombreinglés = Pewter Gym
+| ubicación = Ciudad Plateada
+| líder = Brock
+| lema = ¡Es fuerte como una roca!
+| medalla = Medalla Roca (Kanto){{!}}Medalla Roca
+| imagenmedalla = Medalla Roca.png
+| tipo = Roca
+| región = Kanto
+| campo de batalla anime = EE11 Campo de batalla del Gimnasio Plateada.png
+| campo de batalla LGPE = Gimnasio Ciudad Plateada Interior LGPE.jpg
+| campo de batalla HGSS = Gimnasio Ciudad Plateada Interior HGSS.png
+| campo de batalla RfVh = Gimnasio Ciudad Plateada Interior RfVh.png
+| campo de batalla OPC = Gimnasio Ciudad Plateada Interior OPC.png
+| campo de batalla RAA = Gimnasio Ciudad Plateada Interior RAAm.png
+| anterior = Verde
+| siguiente = Celeste
+}}
+
+El '''[[Gimnasio Pokémon]] de [[Ciudad Plateada]]''' es el primer gimnasio de [[Kanto]]. Su tipo dominante es el [[Tipo roca|roca]]. El [[líder de gimnasio]] es [[Brock]]. Los entrenadores que lo derrotan reciben la [[Medalla Roca (Kanto)|medalla Roca]].
+
+== Descripción ==
+El gimnasio de Plateada aparece en la [[Primera generación|primera]], [[Segunda generación|segunda]], [[tercera generación|tercera]], [[cuarta generación|cuarta]] y [[séptima generación]]. El gimnasio es un pequeño edificio sin ningún desafío. En la séptima generación para poder enfrentar al gimnasio es necesario presentar a un Pokémon de [[tipo planta]] o [[tipo agua|agua]].
+
+Hay un entrenador y el líder [[Brock]]. En la primera y tercera generación, hay un chico que te lleva directamente al gimnasio.
+
+=== Apariencia ===
+==== Exterior ====
+<gallery widths="190px">
+Archivo:Gimnasio Ciudad Plateada Exterior RAAm.png|Exterior en {{RAAm}}
+Archivo:Gimnasio Ciudad Plateada Exterior OPC.png|Exterior en {{OPC}}
+Archivo:Gimnasio Ciudad Plateada Exterior RFVH.png|Exterior en {{RFVH}}
+Archivo:Gimnasio Ciudad Plateada Exterior HGSS.png|Exterior en {{HGSS}}
+Archivo:Gimnasio Ciudad Plateada Exterior LGPE.jpg|Exterior en {{LGPE}}
+</gallery>
+
+==== Interior ====
+<gallery widths="190px">
+Archivo:Gimnasio Ciudad Plateada Interior RAAm.png|Interior en {{RAAm}}
+Archivo:Gimnasio Ciudad Plateada Interior OPC.png|Interior en {{OPC}}
+Archivo:Gimnasio Ciudad Plateada Interior RfVh.png|Interior en {{RFVH}}
+Archivo:Gimnasio Ciudad Plateada Interior HGSS.png|Interior en {{HGSS}}
+Archivo:Gimnasio Ciudad Plateada Interior LGPE.jpg|Interior en {{LGPE}}
+</gallery>
+
+== Objetos ==
+=== Primera generación ===
+{{TP/Encabezado/Objeto|Tipo = Ciudad}}
+{{TP/Objeto|MT34|Recompensa por derrotar a [[Brock]].|[[Venganza]]|MT = normal|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+=== Tercera generación ===
+{{TP/Encabezado/Objeto|Tipo = Ciudad}}
+{{TP/Objeto|MT39|Recompensa por derrotar a [[Brock]].|[[Tumba rocas]]|MT = roca|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+=== Cuarta generación ===
+{{TP/Encabezado/Objeto|Tipo = Ciudad}}
+{{TP/Objeto|MT80|Recompensa por derrotar a [[Brock]].|[[Avalancha]]|MT = roca|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+=== Séptima generación ===
+{{TP/Encabezado/Objeto|Tipo = Ciudad}}
+{{TP/Objeto|MT01|Recompensa por derrotar a [[Brock]].|[[Golpe cabeza]]|MT = normal|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+== Entrenadores ==
+=== Pokémon Rojo y Azul ===
+{{TE/Encabezado}}
+{{TE/Entrenador
+| EdPok = RA
+| Entrenador = Campista
+| GenEntr = RAA
+| Nombre = 
+| Desafío = {{Cita 2|¡Alto ahí, niño! ¡Todavía estás a años luz de retar a BROCK!}}
+| Perder = {{Cita 2|¡Mm! ¡Años luz no son tiempo! ¡Miden distancia!}}
+| Después = {{Cita 2|¡Eres bastante fuerte, pero no tanto como BROCK!}}
+| Ganancias = 220
+|-
+| P1 = Diglett
+| NvP1 = 11
+| T1P1 = Tierra
+| M1P1 = Arañazo
+| EP1 = 190
+|-
+| P2 = Sandshrew
+| NvP2 = 11
+| T1P2 = Tierra
+| M1P2 = Arañazo
+| M2P2 = Ataque arena
+| EP2 = 219
+}}
+{{TE/Fin}}
+
+==== Líder ====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| EdPok = RA
+| Especialidad = Roca
+| Entrenador = Brock
+| GenEntr = RA
+| Nombre = 
+| Desafío = {{Cita 2|¡Soy BROCK! ¡GIM. LÍDER de la CIUDAD PLATEADA! ¡Creo en la gran resistencia de la roca y en la determinación! ¡Por eso todos mis POKéMON son del tipo-roca! ¿Todavía quieres desafiarme? ¡Muy bien! ¡Enséñame lo que vales!}}
+| Perder = {{Cita 2|No supe apreciar lo que vales. ¡Como prueba de tu victoria, aquí tienes la MEDALLA-ROCA!}} <Tras obtener la medalla> {{Cita 2|¡Es una MEDALLA oficial de la LIGA POKéMON! ¡El POKéMON que la tenga será mucho más fuerte! ¡Y la técnica del DESTELLO podrá ser utilizada en todo momento!}}
+| Después = {{Cita 2|¡Espera! ¡Lleva esto contigo!}} <Tras obtener la MT> {{Cita 2|¡La MT incluye un ataque que puede ser enseñado a los POKéMON! ¡Pero sólo puedes usarla una vez! ¡Cuando vayas a enseñar un nuevo ataque, elige con cuidado a tu POKéMON! ¡La MT34 incluye la VENGANZA! ¡Tu POKéMON absorberá los daños del combate y atacará el doble!}} <Tras explicar la MT> {{Cita 2|¡En el mundo hay todo tipo de entrenadores! ¡Pareces ser muy hábil como entrenador! ¡Vete al GIMNASIO de CELESTE y pon a prueba tus habilidades!}}
+| Ganancias = 1386
+|-
+| P1 = Geodude
+| NvP1 = 12
+| T1P1 = Roca
+| T2P1 = Tierra
+| M1P1 = Placaje
+| M2P1 = Rizo defensa
+| EP1 = 220
+|-
+| P2 = Onix
+| NvP2 = 14
+| T1P2 = Roca
+| T2P2 = Tierra
+| M1P2 = Placaje
+| M2P2 = Chirrido
+| M3P2 = Venganza
+| EP2 = 324
+}}
+{{TE/Fin}}
+
+=== Pokémon Amarillo ===
+{{TE/Encabezado}}
+{{TE/Entrenador
+| EdPok = A
+| Entrenador = Campista
+| GenEntr = Am
+| Nombre = 
+| Desafío = {{Cita 2|¡Alto ahí, niño! ¡Todavía estás a años luz de retar a BROCK!}}
+| Perder = {{Cita 2|¡Mm! ¡Años luz no son tiempo! ¡Miden distancia!}}
+| Después = {{Cita 2|¡Eres bastante fuerte, pero no tanto como BROCK!}}
+| Ganancias = 180
+|-
+| P1 = Diglett
+| NvP1 = 9
+| T1P1 = Tierra
+| M1P1 = Arañazo
+| M2P1 = Gruñido
+| EP1 = 156
+|-
+| P2 = Sandshrew
+| NvP2 = 9
+| T1P2 = Tierra
+| M1P2 = Arañazo
+| EP2 = 178
+}}
+{{TE/Fin}}
+
+==== Líder ====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| EdPok = A
+| Especialidad = Roca
+| Entrenador = Brock
+| GenEntr = Am
+| Nombre = 
+| Desafío = {{Cita 2|¡Soy BROCK! ¡GIM. LÍDER de la CIUDAD PLATEADA! ¡Creo en la gran resistencia de la roca y en la determinación! ¡Por eso todos mis POKéMON son del tipo-roca! ¿Todavía quieres desafiarme? ¡Muy bien! ¡Enséñame lo que vales!}}
+| Perder = {{Cita 2|No supe apreciar lo que vales. ¡Como prueba de tu victoria, aquí tienes la MEDALLA-ROCA!}} <Tras obtener la medalla> {{Cita 2|¡Es una MEDALLA oficial de la LIGA POKéMON! ¡El POKéMON que la tenga será mucho más fuerte! ¡Y la técnica del DESTELLO podrá ser utilizada en todo momento!}}
+| Después = {{Cita 2|¡Espera! ¡Lleva esto contigo!}} <Tras obtener la MT> {{Cita 2|¡La MT incluye un ataque que puede ser enseñado a los POKéMON! ¡Pero sólo puedes usarla una vez! ¡Cuando vayas a enseñar un nuevo ataque, elige con cuidado a tu POKéMON! ¡La MT34 incluye la VENGANZA! ¡Tu POKéMON absorberá los daños del combate y atacará el doble!}} <Tras explicar la MT> {{Cita 2|¡En el mundo hay todo tipo de entrenadores! Algunos entrenan Pokémon para luchar. Otros los tienen como mascotas. Yo me estoy entrenando para ser un criador de Pokémon. ¡Si estás tomando en serio tu entrenamiento, ve al GIMNASIO de CELESTE y pon a prueba tus habilidades!}}
+| Ganancias = 1188|-
+| P1 = Geodude
+| GP1 = 
+| NvP1 = 10
+| T1P1 = Roca
+| T2P1 = Tierra
+| M1P1 = Placaje
+| EP1 = 183|-
+| P2 = Onix
+| NvP2 = 12
+| T1P2 = Roca
+| T2P2 = Tierra
+| M1P2 = Placaje
+| M2P2 = Chirrido
+| M3P2 = Atadura
+| M4P2 = Venganza
+| EP2 = 277
+}}
+{{TE/Fin}}
+
+=== Pokémon Oro, Plata y Cristal ===
+{{TE/Encabezado}}
+{{TE/Entrenador
+| Entrenador = Campista
+| GenEntr = OPC
+| Nombre = Jordán
+| Desafío = {{Cita 2|Los entrenadores de este GIMNASIO usan POKÉMON roca. Éstos tienen mayor DEFENSA. Los combates pueden durar mucho rato. ¿Te sientes con fuerzas?}}
+| Perder = {{Cita 2|Tengo que ganar restos combates...}}
+| Después = {{Cita 2|¡Eh, tú! ¡Joven de JOHTO! BROCK es muy duro. Te castigará si no le tomas en serio.}}
+| Ganancias = 740
+|-
+| P1 = Sandslash
+| GP1 = ♂
+| NvP1 = 37
+| T1P1 = Tierra
+| M1P1 = Rapidez
+| M2P1 = Picotazo veneno
+| M3P1 = Ataque arena
+| EP1 = 1291
+}}
+{{TE/Fin}}
+
+==== Lider ====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| Entrenador = Brock
+| Especialidad = Roca
+| GenEntr = OPC
+| Nombre = 
+| Desafío = {{Cita 2|¡Uau! No todos los días nos desafía alguien de JOHTO. Soy BROCK, LÍDER del GIM. de C. PLATEADA y experto en POKéMON roca. Mis POKéMON son insensibles a la mayoría de ataques físicos. Te será muy difícil hacerles daño. ¡Venga!}}
+| Perder = {{Cita 2|Mi dura defensa no soportó los ataques de tus POKéMON... Eres más fuerte de lo que pensaba... Toma. Coge esta MEDALLA.}}
+| Después = {{Cita 2|Gracias, <nombre del jugador>. Me gustó luchar contigo, aunque estoy un poco triste. La MEDALLA ROCA hará que tus POKéMON sean aún más fuertes.}}<br>{{Cita 2|El mundo es enorme. Hay muchos entrenadores tan fuertes como tú. Espera y verás. Yo también me voy a hacer más fuerte.}}
+| Ganancias = 4200
+|-
+| P1 = Graveler
+| GP1 = ♂
+| NvP1 = 41
+| T1P1 = Roca
+| T2P1 = Tierra
+| M1P1 = Explosión
+| M2P1 = Terremoto
+| M3P1 = Desenrollar
+| EP1 = 1716
+|-
+| P2 = Omastar
+| GP2 = ♂
+| NvP2 = 42
+| T1P2 = Roca
+| T2P2 = Agua
+| M1P2 = Clavo cañón
+| M2P2 = Surf
+| M3P2 = Desenrollar
+| EP2 = 1791
+|-
+| P3 = Rhyhorn
+| GP3 = ♂
+| NvP3 = 41
+| T1P3 = Tierra
+| T2P3 = Roca
+| M1P3 = Perforador
+| M2P3 = Terremoto
+| M3P3 = Desenrollar
+| EP3 = 1185
+|-
+| P4 = Onix
+| GP4 = ♂
+| NvP4 = 44
+| T1P4 = Roca
+| T2P4 = Tierra
+| M1P4 = Portazo
+| M2P4 = Tormenta arena
+| M3P4 = Terremoto
+| EP4 = 1017
+|-
+| P5 = Kabutops
+| GP5 = ♂
+| NvP5 = 42
+| T1P5 = Roca
+| T2P5 = Agua
+| M1P5 = Cuchillada
+| M2P5 = Surf
+| M3P5 = Desenrollar
+| EP5 = 1809
+}}
+{{TE/Fin}}
+
+=== Pokémon Cristal ===
+{{TE/Encabezado}}
+{{TE/Entrenador
+| EdPok = cristal
+| Especialidad = Roca
+| Entrenador = Brock
+| GenEntr = OPC
+| Nombre = 
+| Desafío = {{Cita 2|¡Uau! No todos los días nos desafía alguien de JOHTO. Soy BROCK, LÍDER del GIM. de C. PLATEADA y experto en POKÉMON roca. Mis POKÉMON son insensibles a la mayoría de ataques físicos. Te será muy difícil hacerles daño. ¡Venga!}}
+| Perder = {{Cita 2|Mi dura defensa no soportó los ataques de tus POKÉMON... Eres más fuerte de lo que pensaba... Toma. Coge esta MEDALLA.}}
+| Después = {{Cita 2|<Nombre del jugador>, gracias. Me ha gustado el combate aunque estoy algo molesto. La MEDALLA ROCA hará que tus POKÉMON sean más fuertes.}}<br>{{Cita 2|El mundo es enorme. Hay muchos entrenadores tan fuertes como tú. Espera y verás. Yo también me voy a hacer más fuerte.}}
+| Ganancias = 4200
+|-
+| P1 = Graveler
+| GP1 = ♂
+| NvP1 = 41
+| T1P1 = Roca
+| T2P1 = Tierra
+| M1P1 = Desenrollar
+| EP1 = 1176
+|-
+| P2 = Omastar
+| GP2 = ♂
+| NvP2 = 42
+| T1P2 = Roca
+| T2P2 = Agua
+| M1P2 = Surf
+| M2P2 = Clavo cañón
+| M3P2 = Protección
+| EP2 = 1791
+|-
+| P3 = Rhyhorn
+| GP3 = ♂
+| NvP3 = 41
+| T1P3 = Tierra
+| T2P3 = Roca
+| M1P3 = Terremoto
+| M2P3 = Cara susto
+| M3P3 = Perforador
+| EP3 = 1185
+|-
+| P4 = Onix
+| GP4 = ♂
+| NvP4 = 44
+| T1P4 = Roca
+| T2P4 = Tierra
+| M1P4 = Tormenta arena
+| M2P4 = Avalancha
+| EP4 = 1017
+|-
+| P5 = Kabutops
+| GP5 = ♂
+| NvP5 = 42
+| T1P5 = Roca
+| T2P5 = Agua
+| M1P5 = Cuchillada
+| M2P5 = Surf
+| M3P5 = Aguante
+| EP5 = 1809
+}}
+{{TE/Fin}}
+
+=== Pokémon Rojo Fuego y Pokémon Verde Hoja ===
+{{TE/Encabezado}}
+{{TE/Entrenador
+| Entrenador = Campista
+| GenEntr = RFVH
+| Nombre = Angelito
+| Desafío = {{Cita 2|¡Alto ahí, enclenque! ¡Todavía estás a años luz de retar a BROCK!}}
+| Perder = {{Cita 2|¡Vaya! ¡Años luz no suponen tiempo! ¡Miden distancia!}}
+| Después = {{Cita 2|¡Eres bastante fuerte, pero no tanto como BROCK!}}
+| Ganancias = 220
+|-
+| P1 = Geodude
+| GP1 = ♂
+| NvP1 = 10
+| T1P1 = Roca
+| T2P1 = Tierra
+| HabP1 = Cabeza roca
+| M1P1 = Placaje
+| M2P1 = Rizo defensa
+| EP1 = 183
+|-
+| P2 = Sandshrew
+| GP2 = ♂
+| NvP2 = 11
+| T1P2 = Tierra
+| HabP2 = Velo arena
+| M1P2 = Arañazo
+| M2P2 = Rizo defensa
+| M3P2 = Ataque arena
+| M4P2 = 
+| EP2 = 219
+}}
+{{TE/Fin}}
+
+==== Líder ====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| Entrenador = Brock
+| Especialidad = Roca
+| GenEntr = RFVH
+| Nombre = 
+| Desafío = {{Cita 2|¡Soy BROCK! ¡LÍDER del GIMNASIO de PLATEADA! ¡Creo en la gran resistencia de la roca y en la determinación! ¡Por eso todos mis POKéMON son del tipo ROCA! ¿Todavía quieres desafiarme? Sé que te mueve el orgullo de los ENTRENADORES POKéMON. ¡Muy bien! ¡Enséñame lo que vales!}}
+| Perder = {{Cita 2|Te he subestimado. ¡Como prueba de tu victoria, aquí tienes la MEDALLA ROCA!}}
+| Después = {{Cita 2|¡En el mundo hay todo tipo de ENTRENADORES! ¡Pareces ser muy hábil entrenando POKéMON! ¡Vete al GIMNASIO de CELESTE y pon a prueba tus habilidades!}}
+| Ganancias = 1400
+|-
+| P1 = Geodude
+| GP1 = ♂
+| NvP1 = 12
+| T1P1 = Roca
+| T2P1 = Tierra
+| HabP1 = Cabeza roca
+| M1P1 = Placaje
+| M2P1 = Rizo defensa
+| EP1 = 220
+|-
+| P2 = Onix
+| GP2 = ♂
+| NvP2 = 14
+| T1P2 = Roca
+| T2P2 = Tierra
+| HabP2 = Cabeza roca
+| M1P2 = Placaje
+| M2P2 = Atadura
+| M3P2 = Tumba rocas
+| EP2 = 324
+}}
+{{TE/Fin}}
+
+=== Pokémon Oro HeartGold y Plata SoulSilver ===
+==== Primeros enfrentamientos ====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| Entrenador = Campista
+| GenEntr = HGSS
+| Nombre = Jordán
+| Desafío = {{Cita 2|Los Entrenadores de este Gimnasio usan Pokémon de tipo Roca. Estos tienen mayor Defensa, con lo que los combates pueden durar mucho. ¿Te sientes con fuerzas?}}
+| Perder = {{Cita 2|Tengo que ganar estos combates...}}
+| Después = {{Cita 2|¡Eh, tú! ¡Joven de Johto! Brock es un tipo muy duro. ¡Te castigará si no le tomas en serio!}}
+| Ganancias = 800
+|-
+| P1 = Rhydon
+| GP1 = ♂
+| NvP1 = 50
+| T1P1 = Tierra
+| T2P1 = Roca
+| HabP1 = Pararrayos
+| M1P1 = Avalancha
+| M2P1 = Alud
+| M3P1 = Machada
+| M4P1 = Derribo
+| EP1 = 2185
+}}
+{{TE/Entrenador
+| Entrenador = Montañero
+| GenEntr = HGSS
+| Nombre = Belino
+| Desafío = {{Cita 2|¡Bruuum!}}
+| Perder = {{Cita 2|¡Catacrac!}}
+| Después = {{Cita 2|¡Ay! ¡Me dejas hecho trizas!}}
+| Ganancias = 1600
+|-
+| P1 = Golem
+| GP1 = ♂
+| NvP1 = 50
+| T1P1 = Roca
+| T2P1 = Tierra
+| HabP1 = Robustez
+| M1P1 = Doble filo
+| M2P1 = Avalancha
+| M3P1 = Tormenta arena
+| M4P1 = Rugido
+| EP1 = 1846
+}}
+{{TE/Fin}}
+
+===== Líder =====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| Entrenador = Brock
+| Especialidad = Roca
+| GenEntr = HGSS
+| Nombre = 
+| Desafío = {{Cita 2|¡Guau! No todos los días nos desafía alguien de Johto. Soy Brock, Líder del Gimnasio de Ciudad Plateada y experto en Pokémon de tipo Roca. Mis Pokémon son insensibles a la mayoría de ataques físicos. Te será muy difícil hacerles daño. ¡Venga!}}
+| Perder = {{Cita 2|En esta ocasión tú has sido más fuerte.}}
+| Después = {{Cita 2|Mi dura defensa no soportó los ataques de tu equipo Pokémon... Eres más fuerte de lo que pensaba... Toma. Coge esta Medalla. ¡Gracias, <nombre del jugador>! ¡Ha sido un gran combate! Como agradecimiento, voy a darte el movimiento Avalancha. Es un movimiento que en ocasiones puede hacer retroceder al rival. El mundo es enorme. Hay muchos Entrenadores tan fuertes como tú. Espera y verás. Yo también me voy a hacer más fuerte.}}
+| Ganancias = 6240
+|-
+| P1 = Rhyhorn
+| GP1 = ♂
+| NvP1 = 51
+| T1P1 = Tierra
+| T2P1 = Roca
+| M1P1 = Terremoto
+| M2P1 = Tormenta arena
+| M3P1 = Perforador
+| M4P1 = Cara susto
+| EP1 = 1474
+|-
+| P2 = Omastar
+| GP2 = ♂
+| NvP2 = 53
+| T1P2 = Roca
+| T2P2 = Agua
+| M1P2 = Poder pasado
+| M2P2 = Salmuera
+| M3P2 = Protección
+| M4P2 = Clavo cañón
+| EP2 = 2259
+|-
+| P3 = Onix
+| GP3 = ♂
+| NvP3 = 54
+| T1P3 = Roca
+| T2P3 = Tierra
+| ObjP3 = Baya Zidra
+| M1P3 = Avalancha
+| M2P3 = Cola férrea
+| M3P3 = Tormenta arena
+| M4P3 = Chirrido
+| EP3 = 1249
+|-
+| P4 = Kabutops
+| GP4 = ♂
+| NvP4 = 52
+| T1P4 = Roca
+| T2P4 = Agua
+| M1P4 = Acua jet
+| M2P4 = Aguante
+| M3P4 = Avalancha
+| M4P4 = Gigadrenado
+| EP4 = 2217
+|-
+| P5 = Graveler
+| GP5 = ♂
+| NvP5 = 51
+| T1P5 = Roca
+| T2P5 = Tierra
+| M1P5 = Terremoto
+| M2P5 = Avalancha
+| M3P5 = Rizo defensa
+| M4P5 = Desenrollar
+| EP5 = 1464
+}}
+{{TE/Fin}}
+
+==== Revanchas ====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| Entrenador = Brock
+| Especialidad = Roca
+| GenEntr = HGSS
+| Nombre = 
+| Desafío = {{Cita 2|¡Muy bien! Tal como acordamos. ¡Prepárate!}}
+| Perder = {{Cita 2|En esta ocasión tú has sido más fuerte.}}
+| Después = {{Cita 2|He perdido. Se nota que has aprendido mucho en tus viajes.}}
+| Ganancias = 6840
+|-
+| P1 = Golem
+| GP1 = ♂
+| NvP1 = 55
+| T1P1 = Roca
+| T2P1 = Tierra
+| HabP1 = Robustez
+| M1P1 = Terremoto
+| M2P1 = Tormenta arena
+| M3P1 = Avalancha
+| M4P1 = Pulimento
+| EP1 = 2085
+|-
+| P2 = Kabutops
+| GP2 = ♂
+| NvP2 = 55
+| T1P2 = Roca
+| T2P2 = Agua
+| HabP2 = Armadura batalla
+| M1P2 = Avalancha
+| M2P2 = Acua jet
+| M3P2 = Aguante
+| M4P2 = Gigadrenado
+| EP2 = 2344
+|-
+| P3 = Relicanth
+| GP3 = ♂
+| NvP3 = 54
+| T1P3 = Agua
+| T2P3 = Roca
+| HabP3 = Cabeza roca
+| ObjP3 = Baya Ziuela
+| M1P3 = Testarazo
+| M2P3 = Acua cola
+| M3P3 = Descanso
+| M4P3 = Terremoto
+| EP3 = 2290
+|-
+| P4 = Rampardos
+| GP4 = ♂
+| NvP4 = 57
+| T1P4 = Roca
+| HabP4 = Rompemoldes
+| M1P4 = Roca afilada
+| M2P4 = Alud
+| M3P4 = Terremoto
+| M4P4 = Pulimento
+| EP4 = 2430
+|-
+| P5 = Omastar
+| GP5 = ♂
+| NvP5 = 56
+| T1P5 = Roca
+| T2P5 = Agua
+| HabP5 = Caparazón
+| M1P5 = Protección
+| M2P5 = Salmuera
+| M3P5 = Poder pasado
+| M4P5 = Tormenta arena
+| EP5 = 2388
+|-
+| P6 = Onix
+| GP6 = ♂
+| NvP6 = 61
+| T1P6 = Roca
+| T2P6 = Tierra
+| HabP6 = Robustez
+| ObjP6 = Baya Zidra
+| M1P6 = Tormenta arena
+| M2P6 = Avalancha
+| M3P6 = Trampa rocas
+| M4P6 = Pulimento
+| EP6 = 1411
+}}
+{{TE/Fin}}
+
+=== Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee! ===
+==== Primeros enfrentamientos ====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| Entrenador = Dominguera
+| GenEntr = LGPE
+| Nombre = Amara
+| Desafío = {{Cita 2|Este es el Gimnasio de Ciudad Plateada. Los Entrenadores que estamos aquí no somos como esos que te has ido encontrando hasta ahora.}}
+| Perder = {{Cita 2|Vaya, tú tampoco eres como los demás Entrenadores a los que me había enfrentado hasta ahora.}}
+| Después = {{Cita 2|¿Es el primer gimnasio que visitas? Aunque no lo aparentes, tienes agallas, chaval.}}
+| Ganancias = 140
+|-
+| P1 = Geodude
+| GP1 = ♀
+| NvP1 = 7
+| T1P1 = Roca
+| T2P1 = Tierra
+| M1P1 = Placaje
+| M2P1 = Rizo defensa
+}}
+{{TE/Entrenador
+| Entrenador = Campista
+| GenEntr = LGPE
+| Nombre = Angelito
+| Desafío = {{Cita 2|¡Alto ahí, enclenque! ¡Todavía estás a diez mil años luz de retar a Brock!}}
+| Perder = {{Cita 2|¡Vaya! ¡Los años luz no indican tiempo, sino distancia!}}
+| Después = {{Cita 2|Eres bastante fuerte, pero no tanto como Brock.}}
+| Ganancias = 140
+|-
+| P1 = Geodude
+| GP1 = ♂
+| NvP1 = 7
+| T1P1 = Roca
+| T2P1 = Tierra
+| M1P1 = Placaje
+| M2P1 = Rizo defensa
+}}
+{{TE/Fin}}
+
+===== Líder =====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| Entrenador = Brock
+| Especialidad = Roca
+| GenEntr = LGPE
+| Nombre = 
+| Desafío = {{Cita 2|JE, así que has logrado llegar hasta aquí. Soy Brock, el Líder de Gimnasio de Ciudad Plateada. ¡Mi voluntad y determinación son tan firmes como una montaña! Y me gusta que eso se refleje en mi equipo. ¡por eso todos mis Pokémon son de tipo Roca! ¿Aun así quieres desafiarme? Se nota que te impulsa el orgullo típico de los Entrenadores Pokémon. ¡Muy bien! ¡Demuéstrame lo que vales!}}
+| Perder = {{Cita 2|Te he subestimado, por lo visto.}}
+| Después = {{Cita 2|Como prueba de tu victoria, te entrego una de las medallas oficiales de la Liga Pokémon: ¡La Medalla Roca!}}
+| Ganancias = 1,920
+|-
+| P1 = Geodude
+| GP1 = ♂
+| NvP1 = 11
+| T1P1 = Roca
+| T2P1 = Tierra
+| M1P1 = Placaje
+|-
+| P2 = Onix
+| GP2 = ♂
+| NvP2 = 12
+| T1P2 = Roca
+| T2P2 = Tierra
+| M1P2 = Golpe cabeza
+| M2P2 = Lanzarrocas
+}}
+
+==== Revanchas ====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| Entrenador = Brock
+| Especialidad = Roca
+| GenEntr = LGPE
+| Nombre = 
+| Desafío = {{Cita 2|¡Creo en el poder de la determinación y en la resistencia! Por eso mis Pokémon de tipo Roca y yo haremos frente a cualquier adversario, por duras que nos ponga las cosas.}}
+| Perder = {{Cita 2|Sabía lo duro de pelar que eras pero has vuelto a pillarme por sorpresa.}}
+| Después = {{Cita 2|Me parece que mi sueño de dedicarme a criar Pokémon tendrá que esperar un poco... ¡Mi principal objetivo ahora mismo es volverme lo suficientemente fuerte como para poder vencerte!}}
+| Ganancias = 13,680
+|-
+| P1 = Golem
+| GP1 = ♂
+| NvP1 = 57
+| T1P1 = Roca
+| T2P1 = Tierra
+| M1P1 = Terremoto
+| M2P1 = Puño fuego
+| M3P1 = Avalancha
+| M4P1 = Puño trueno
+|-
+| P2 = Kabutops
+| GP2 = ♀
+| NvP2 = 56
+| T1P2 = Roca
+| T2P2 = Agua
+| M1P2 = Avalancha
+| M2P2 = Tijera X
+| M3P2 = Acua jet
+| M4P2 = Demolición
+|-
+| P3 = Aerodactyl
+| GP3 = ♂
+| NvP3 = 56
+| T1P3 = Roca
+| T2P3 = Volador
+| M1P3 = Cola férrea
+| M2P3 = Mordisco
+| M3P3 = Trampa rocas
+| M4P3 = Terremoto
+|-
+| P4 = Omastar
+| GP4 = ♂
+| NvP4 = 56
+| T1P4 = Roca
+| T2P4 = Agua
+| M1P4 = Reflejo
+| M2P4 = Ventisca
+| M3P4 = Hidrobomba
+| M4P4 = Movimiento sísmico
+|-
+| P5 = Onix
+| GP5 = ♂
+| NvP5 = 56
+| T1P5 = Roca
+| T2P5 = Tierra
+| M1P5 = Cola férrea
+| M2P5 = Avalancha
+| M3P5 = Trampa rocas
+| M4P5 = Terremoto
+}}
+{{TE/Fin}}
+== En otros videojuegos ==
+=== Pokémon Stadium ===
+El Gimnasio de Ciudad Plateada, aparece en [[Pokémon Stadium]] como parte el [[Castillo de Líderes de Gimnasio]].
+==== Ronda 1 ====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| EdPok = St
+| Entrenador = Cazabichos
+| GenEntr = St2
+| Nombre = 
+| Desafío =
+| Perder = 
+| Después =
+| Ganancias =
+|-
+| P1 = Caterpie
+| NvP1 = 50
+| T1P1 = Bicho
+| M1P1 = Tacleada/Placaje{{!}}Placaje
+| M2P1 = Disparo de Seda/Disparo Demora{{!}}Disparo Demora
+|-
+| P2 = Metapod
+| NvP2 = 50
+| T1P2 = Bicho
+| M1P2 = Fortaleza
+|-
+| P3 = Butterfree
+| NvP3 = 50
+| T1P3 = Bicho
+| T2P3 = Volador
+| M1P3 = Viento Cortante
+| M2P3 = Supersónico
+| M3P3 = Fuerza Psíquica/Psíquico{{!}}Psíquico
+| M4P3 = Megadrenado/Megaagotar{{!}}Megaagotar
+|-
+| P4 = Weedle
+| NvP4 = 50
+| T1P4 = Bicho
+| T2P4 = Veneno
+| M1P4 = Piquete Venenoso/Picotazo Veneno{{!}}Picotazo Veneno
+| M2P4 = Disparo de Seda/Disparo Demora{{!}}Disparo Demora
+|-
+| P5 = Kakuna
+| NvP5 = 50
+| T1P5 = Bicho
+| T2P5 = Veneno
+| M1P5 = Piquete Venenoso/Picotazo Veneno{{!}}Picotazo Veneno
+| M2P5 = Disparo de Seda/Disparo Demora{{!}}Disparo Demora
+|-
+| P6 = Beedrill
+| NvP6 = 50
+| T1P6 = Bicho
+| T2P6 = Veneno
+| M1P6 = Fortaleza
+| M2P6 = Ataque Furia
+| M3P6 = Doble Aguijón/Doble Ataque{{!}}Doble Ataque
+| M4P6 = Hiperrayo
+}}
+{{TE/Entrenador
+| EdPok = St
+| Entrenador = Joven
+| GenEntr = St
+| Nombre = 
+| Desafío =
+| Perder = 
+| Después =
+| Ganancias =
+|-
+| P1 = Bulbasaur
+| NvP1 = 50
+| T1P1 = Planta
+| T2P1 = Veneno
+| M1P1 = Drenadoras
+| M2P1 = Látigo Cepa
+| M3P1 = Polvo Venenoso/Polvo Veneno{{!}}Polvo Veneno
+| M4P1 = Megadrenado/Megaagotar{{!}}Megaagotar
+|-
+| P2 = Ekans
+| NvP2 = 50
+| T1P2 = Veneno
+| M1P2 = Megadrenado/Megaagotar{{!}}Megaagotar
+| M2P2 = Fulmirada/Deslumbrar{{!}}Deslumbrar
+| M3P2 = 
+| M4P2 = 
+|-
+| P3 = Zubat
+| NvP3 = 50
+| T1P3 = Veneno
+| T2P3 = Volador
+| M1P3 = Chupavidas
+| M2P3 = Rayo de Confusión/Rayo Confuso{{!}}Rayo Confuso
+| M3P3 = 
+| M4P3 = 
+|-
+| P4 = Oddish
+| NvP4 = 50
+| T1P4 = Planta
+| T2P4 = Veneno
+| M1P4 = Absorción/Absorber{{!}}Absorber
+| M2P4 = Somnífero
+| M3P4 = 
+| M4P4 = 
+|-
+| P5 = Gloom
+| NvP5 = 50
+| T1P5 = Planta
+| T2P5 = Veneno
+| M1P5 = Absorción/Absorber{{!}}Absorber
+| M2P5 = Paralizador
+| M3P5 = 
+| M4P5 = 
+|-
+| P6 = Paras
+| NvP6 = 50
+| T1P6 = Bicho
+| T2P6 = Planta
+| M1P6 = Esporas/Espora{{!}}Espora
+| M2P6 = Chupavidas
+| M3P6 = Megadrenado/Megaagotar{{!}}Megaagotar
+| M4P6 = 
+}}
+{{TE/Entrenador
+| EdPok = St
+| Entrenador = Campista
+| GenEntr = St
+| Nombre = 
+| Desafío =
+| Perder = 
+| Después =
+| Ganancias =
+|-
+| P1 = Pidgey
+| NvP1 = 50
+| T1P1 = normal
+| T2P1 = Volador
+| M1P1 = Ráfaga de Aire/Tornado{{!}}Tornado
+| M2P1 = Ataque Rápido
+| M3P1 = Ataque de Ala/Ataque Ala{{!}}Ataque Ala
+| M4P1 = Espejo
+|-
+| P2 = Sandshrew
+| NvP2 = 50
+| T1P2 = tierra
+| M1P2 = Piquete Venenoso/Picotazo Veneno{{!}}Picotazo Veneno
+| M2P2 = Danza de Espadas/Danza Espada{{!}}Danza Espada
+| M3P2 = Fuerza
+| M4P2 = Terremoto
+|-
+| P3 = Diglett
+| NvP3 = 50
+| T1P3 = tierra
+| M1P3 = Arañazo
+| M2P3 = Excavar
+| M3P3 = Cuchillada
+| M4P3 = Terremoto
+|-
+| P4 = Dugtrio
+| NvP4 = 50
+| T1P4 = tierra
+| M1P4 = Mímica/Mimético{{!}}Mimético
+| M2P4 = Avalancha
+| M3P4 = Hiperrayo
+| M4P4 = Fisura
+|-
+| P5 = Geodude
+| NvP5 = 50
+| T1P5 = roca
+| T2P5 = tierra
+| M1P5 = Sumisión
+| M2P5 = Explosión
+| M3P5 = Lanzarrocas
+| M4P5 = Venganza
+|
+| P6 = Farfetch’d
+| NvP6 = 50
+| T1P6 = normal
+| T2P6 = volador
+| M1P6 = Ataque Arena
+| M2P6 = Tóxico
+| M3P6 = Cuchillada
+| M4P6 = Vuelo
+}}
+{{TE/Fin}}
+
+; Líder
+{{TE/Encabezado}}
+{{TE/Entrenador
+| EdPok = St
+| Especialidad = Roca
+| Entrenador = Brock
+| GenEntr = St
+| Nombre = 
+| Desafío =
+| Perder =
+| Después =
+| Ganancias =
+|-
+| P1 = Graveler
+| NvP1 = 50
+| T1P1 = Roca
+| T2P1 = Tierra
+| M1P1 = Avalancha
+| M2P1 = Excavar
+| M3P1 = Autodestrucción
+| M4P1 = Sísmico{{!}}Movimiento Sísmico
+|-
+| P2 = Onix
+| NvP2 = 50
+| T1P2 = Roca
+| T2P2 = Tierra
+| M1P2 = Atadura
+| M2P2 = Tóxico
+| M3P2 = Terremoto
+| M4P2 = Avalancha 
+|-
+| P3 = Cubone
+| NvP3 = 50
+| T1P3 =Tierra
+| M1P3 = Golpe de Cuerpo/Golpe Cuerpo{{!}}Golpe Cuerpo
+| M2P3 = Fisura
+| M3P3 = Maza de Hueso/Hueso Palo{{!}}Hueso Palo
+| M4P3 = Sumisión
+|-
+| P4 = Vulpix
+| NvP4 = 50
+| T1P4 = Fuego
+| M1P4 = Meteoros{{!}}Rapidez
+| M2P4 = Ataque Rápido
+| M3P4 = Lanzallamas
+| M4P4 = Giro Fuego
+|-
+| P5 = Omanyte
+| NvP5 = 50
+| T1P5 = Roca
+| T2P5 = Agua
+| M1P5 = Ataque Cuerno/Cornada{{!}}Cornada
+| M2P5 = Cañón de Púas/Clavo Cañón{{!}}Clavo Cañón
+| M3P5 = Rayo de Hielo/Rayo Hielo{{!}}Rayo Hielo
+| M4P5 = Surf
+|-
+| P6 = Kabuto
+| NvP6 = 50
+| T1P6 = roca
+| T2P6 = Agua
+| M1P6 = Absorción/Absorber{{!}}Absorber
+| M2P6 = Cuchillada
+| M3P6 = Hidrobomba
+| M4P6 = Ventisca
+}}
+{{TE/Fin}}
+
+==== Ronda 2 ====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| EdPok = St
+| Entrenador = Cazabichos
+| GenEntr = St2
+| Nombre = 
+| Desafío =
+| Perder = 
+| Después =
+| Ganancias =
+|-
+| P1 = Butterfree
+| NvP1 = 50
+| T1P1 = Bicho
+| T2P1 = Volador
+| M1P1 = Paralizador
+| M2P1 = Supersónico
+| M3P1 = Fuerza Psíquica/Psíquico{{!}}Psíquico
+| M4P1 = Megadrenado/Megaagotar{{!}}Megaagotar
+|-
+| P2 = Beedrill
+| NvP2 = 50
+| T1P2 = Bicho
+| T2P2 = Veneno
+| M1P2 = Misil Aguja/Pin Misil{{!}}Pin Misil
+| M2P2 = Ataque Furia
+| M3P2 = Doble Aguijón/Doble Ataque{{!}}Doble Ataque
+| M4P2 = Hiperrayo
+|-
+| P3 = Pidgeotto
+| NvP3 = 50
+| T1P3 = Normal
+| T2P3 = Volador
+| M1P3 = Agilidad
+| M2P3 = Ataque Celestial/Ataque Aéreo{{!}}Ataque Aéreo
+| M3P3 = Ataque Arena
+| M4P3 = Doble Filo
+|-
+| P4 = Rattata
+| NvP4 = 50
+| T1P4 = Normal
+| T2P4 = 
+| M1P4 = Ataque Rápido
+| M2P4 = Hipercolmillo
+| M3P4 = Supercolmillo/Superdiente{{!}}Superdiente
+| M4P4 = Excavar
+|-
+| P5 = Spearow
+| NvP5 = 50
+| T1P5 = Normal
+| T2P5 = Volador
+| M1P5 = Vuelo
+| M2P5 = Derribo
+| M3P5 = Espejo
+| M4P5 = Meteoros{{!}}Rapidez
+|-
+| P6 = Paras
+| NvP6 = 50
+| T1P6 = Bicho
+| T2P6 = Planta
+| M1P6 = Rayo Solar
+| M2P6 = Reflejo
+| M3P6 = Crecimiento/Desarrollo{{!}}Desarrollo
+| M4P6 = Excavar
+}}
+{{TE/Entrenador
+| EdPok = St
+| Entrenador = Joven
+| GenEntr = St
+| Nombre = 
+| Desafío =
+| Perder = 
+| Después =
+| Ganancias =
+|-
+| P1 = Ivysaur
+| NvP1 = 50
+| T1P1 = Planta
+| T2P1 = Veneno
+| M1P1 = Drenadoras
+| M2P1 = Látigo Cepa
+| M3P1 = Polvo Venenoso/Polvo Veneno{{!}}Polvo Veneno
+| M4P1 = Megadrenado/Megaagotar{{!}}Megaagotar
+|-
+| P2 = Arbok
+| NvP2 = 50
+| T1P2 = Veneno
+| T2P2 = 
+| M1P2 = Megadrenado/Megaagotar{{!}}Megaagotar
+| M2P2 = Fulmirada/Deslumbrar{{!}}Deslumbrar
+| M3P2 = Ácido
+| M4P2 =
+|-
+| P3 = Gloom
+| NvP3 = 50
+| T1P3 = Planta
+| T2P3 = Veneno
+| M1P3 = Absorción/Absorber{{!}}Absorber
+| M2P3 = Paralizador
+| M3P3 = Megadrenado/Megaagotar{{!}}Megaagotar
+| M4P3 =
+|-
+| P4 = Zubat
+| NvP4 = 50
+| T1P4 = Veneno
+| T2P4 = Volador
+| M1P4 = Chupavidas
+| M2P4 = Rayo de Confusión/Rayo Confuso{{!}}Rayo Confuso
+| M3P4 = Megadrenado/Megaagotar{{!}}Megaagotar
+| M4P4 =
+|-
+| P5 = Venonat
+| NvP5 = 50
+| T1P5 = Bicho
+| T2P5 = Veneno
+| M1P5 = Chupavidas
+| M2P5 = Megadrenado/Megaagotar{{!}}Megaagotar
+| M3P5 = Supersónico
+| M4P5 = Paralizador
+|-
+| P6 = Hitmonlee
+| NvP6 = 50
+| T1P6 = Lucha
+| T2P6 = 
+| M1P6 = Drenadoras
+| M2P6 = Tóxico
+| M3P6 = Fuerza Psíquica/Psíquico{{!}}Psíquico
+| M4P6 =
+}}
+{{TE/Entrenador
+| EdPok = St
+| Entrenador = Campista
+| GenEntr = St
+| Nombre = 
+| Desafío =
+| Perder = 
+| Después =
+| Ganancias =
+|-
+| P1 = Pidgeot
+| NvP1 = 50
+| T1P1 = Normal
+| T2P1 = Veneno
+| M1P1 = Ataque Arena
+| M2P1 = Ataque Rápido
+| M3P1 = Ataque de Ala/Ataque Ala{{!}}Ataque Ala
+| M4P1 = Espejo
+|-
+| P2 = Sandshrew
+| NvP2 = 50
+| T1P2 = Tierra
+| T2P2 = 
+| M1P2 = Ataque Arena
+| M2P2 = Danza de Espadas/Danza Espada{{!}}Danza Espada
+| M3P2 = Terremoto
+| M4P2 = Fuerza
+|-
+| P3 = Diglett
+| NvP3 = 50
+| T1P3 = Tierra
+| T2P3 = 
+| M1P3 = Avalancha
+| M2P3 = Excavar
+| M3P3 = Cuchillada
+| M4P3 = Terremoto
+|-
+| P4 = Graveler
+| NvP4 = 50
+| T1P4 = Roca
+| T2P4 = Tierra
+| M1P4 = Terremoto
+| M2P4 = Explosión
+| M3P4 = Avalancha
+| M4P4 = Venganza
+|-
+| P5 = Farfetch'd
+| NvP5 = 50
+| T1P5 = Normal
+| T2P5 = Volador
+| M1P5 = Ataque Arena
+| M2P5 = Tóxico
+| M3P5 = Cuchillada
+| M4P5 = Vuelo
+|-
+| P6 = Kabutops
+| NvP6 = 50
+| T1P6 = Roca
+| T2P6 = Agua
+| M1P6 = Cuchillada
+| M2P6 = Rayo de Hielo/Rayo Hielo{{!}}Rayo Hielo
+| M3P6 = Hidrobomba
+| M4P6 = Surf
+}}
+{{TE/Fin}}
+
+; Líder
+{{TE/Encabezado}}
+{{TE/Entrenador
+| EdPok = St
+| Especialidad = Roca
+| Entrenador = Brock
+| GenEntr = St
+| Nombre = 
+| Desafío =
+| Perder =
+| Después =
+| Ganancias =
+|-
+| P1 = Ninetales
+| NvP1 = 50
+| T1P1 = Fuego
+| T2P1 = 
+| M1P1 = Rayo de Confusión/Rayo Confuso{{!}}Rayo Confuso
+| M2P1 = Lanzallamas
+| M3P1 = Giro Fuego
+| M4P1 = Venganza
+|-
+| P2 = Golbat
+| NvP2 = 50
+| T1P2 = Veneno
+| T2P2 = Volador
+| M1P2 = Rayo de Confusión/Rayo Confuso{{!}}Rayo Confuso
+| M2P2 = Ataque de Ala/Ataque Ala{{!}}Ataque Ala
+| M3P2 = Venganza
+| M4P2 = Derribo
+|-
+| P3 = Dugtrio
+| NvP3 = 50
+| T1P3 = Tierra
+| T2P3 = 
+| M1P3 = Excavar
+| M2P3 = Cuchillada
+| M3P3 = Avalancha
+| M4P3 = Ataque Arena
+|-
+| P4 = Golem
+| NvP4 = 50
+| T1P4 = Roca
+| T2P4 = Tierra
+| M1P4 = Avalancha
+| M2P4 = Excavar
+| M3P4 = Explosión
+| M4P4 = Sísmico{{!}}Movimiento Sísmico
+|-
+| P5 = Onix
+| NvP5 = 50
+| T1P5 = Roca
+| T2P5 = Tierra
+| M1P5 = Atadura
+| M2P5 = Terremoto
+| M3P5 = Avalancha
+| M4P5 = Chillido/Chirrido{{!}}Chirrido
+|-
+| P6 = Omastar
+| NvP6 = 50
+| T1P6 = Roca
+| T2P6 = Agua
+| M1P6 = Doble Filo
+| M2P6 = Tóxico
+| M3P6 = Rayo de Hielo/Rayo Hielo{{!}}Rayo Hielo
+| M4P6 = Surf
+}}
+{{TE/Fin}}
+
+=== Pokémon Stadium 2 ===
+El Gimnasio de Ciudad Plateada, aparece en [[Pokémon Stadium 2]] como parte el [[Castillo de Líderes de Gimnasio]].
+
+==== Ronda 1 ====
+{{TE/Encabezado}} 
+{{TE/Entrenador
+| EdPok = St
+| Especialidad = Roca
+| Entrenador = Brock
+| GenEntr = St2
+| Nombre = 
+| Desafío =
+| Perder =
+| Después =
+| Ganancias =
+|-
+| P1 = Golem
+| NvP1 = 50
+| T1P1 = Roca
+| T2P1 = Tierra
+| GP1 = ♂
+| ObjP1= Periscopio
+| M1P1 = Rodada/Rodar{{!}}Desenrollar
+| M2P1 = Lanzarrocas
+| M3P1 = Hacerse Bolita/Rizo Defensa{{!}}Rizo Defensa
+| M4P1 = Magnitud
+|-
+| P2 = Onix	
+| NvP2 = 50
+| T1P2 = Roca
+| T2P2 = Tierra
+| GP2 = ♂
+| ObjP2= Garra Rápida
+| M1P2 = Venganza
+| M2P2 = Lanzarrocas
+| M3P2 = Fuerza
+| M4P2 = Terremoto
+|-
+| P3 = Pinsir
+| NvP3 = 50
+| T1P3 = Bicho
+| GP3 = ♂
+| ObjP3= Cinta Aguante{{!}}Cinta Focus
+| M1P3 = Fuerza
+| M2P3 = [[Sumisión]]
+| M3P3 = Sísmico{{!}}Movimiento Sísmico
+| M4P3 = Corte Furia
+|-
+| P4 = Omastar
+| NvP4 = 50
+| T1P4 = Roca
+| T2P4 = Agua
+| GP4 = ♂
+| ObjP4= Baya Milagro
+| M1P4 = Mordida/Mordisco{{!}}Mordisco
+| M2P4 = Surf
+| M3P4 = Ventisca
+| M4P4 = Poder Antiguo/Poder Pasado{{!}}Poder Pasado
+|-
+| P5 = Kabutops
+| NvP5 = 50
+| T1P5 = Roca
+| T2P5 = Agua
+| GP5 = ♂
+| ObjP5= Antiparabaya
+| M1P5 = Surf
+| M2P5 = Poder Antiguo/Poder Pasado{{!}}Poder Pasado
+| M3P5 = Cuchillada
+| M4P5 = Sonámbulo
+|-
+| P6 = Forretress
+| NvP6 = 50
+| T1P6 = Bicho
+| T2P6 = Acero
+| GP6 = ♀
+| ObjP6= Baya Menta
+| M1P6 = Rodada/Rodar{{!}}Desenrollar
+| M2P6 = Derribo
+| M3P6 = Gigadrenado
+| M4P6 = Hacerse Bolita/Rizo Defensa{{!}}Rizo Defensa
+}}
+{{TE/Fin}}
+
+==== Ronda 2 ====
+{{TE/Encabezado}} 
+{{TE/Entrenador
+| EdPok = St
+| Especialidad = Roca
+| Entrenador = Brock
+| GenEntr = St2
+| Nombre = 
+| Desafío =
+| Perder =
+| Después =
+| Ganancias =
+|-
+| P1 = Slowbro
+| NvP1 = 50
+| T1P1 = Agua
+| T2P1 = Psíquico
+| ObjP1= Polvo Brillo
+| GP1 = ♀
+| M1P1 = Fisura
+| M2P1 = Surf
+| M3P1 = Fuerza Psíquica/Psíquico{{!}}Psíquico
+| M4P1 = Lanzallamas
+|-
+| P2 = Rhydon
+| NvP2 = 50
+| T1P2 =Tierra
+| T2P2 = Roca
+| GP2 = ♀
+| ObjP2= Garra Rápida
+| M1P2 = Fisura
+| M2P2 = Terremoto
+| M3P2 = Doble Filo
+| M4P2 = Avalancha
+|-
+| P3 = Steelix
+| NvP3 = 50
+| T1P3 = Acero
+| T2P3 = Tierra
+| GP3 = ♂
+| ObjP3= Periscopio
+| M1P3 = Fisura
+| M2P3 = Retribución
+| M3P3 = Terremoto
+| M4P3 = Avalancha
+|-
+| P4 = Shuckle
+| NvP4 = 50
+| T1P4 = Bicho
+| T2P4 = Roca
+| GP4 = ♂
+| ObjP4= Restos
+| M1P4 = Constricción
+| M2P4 = Rodada/Rodar{{!}}Desenrollar
+| M3P4 = Velo Sagrado
+| M4P4 = Hacerse Bolita/Rizo Defensa{{!}}Rizo Defensa
+|-
+| P5 = Heracross
+| NvP5 = 50
+| T1P5 = Bicho
+| T2P5 = Lucha
+| GP5 = ♂
+| ObjP5= Cinta Aguante{{!}}Cinta Focus
+| M1P5 = Inversión
+| M2P5 = Contraataque
+| M3P5 = Megacuerno
+| M4P5 = Terremoto
+|-
+| P6 = Ursaring
+| NvP6 = 50
+| T1P6 = Normal
+| GP6 = ♂
+| ObjP6= Baya Menta
+| M1P6 = Rodada/Rodar{{!}}Desenrollar
+| M2P6 = Hacerse Bolita/Rizo Defensa{{!}}Rizo Defensa
+| M3P6 = Centrar Energía/Foco Energía{{!}}Foco Energía
+| M4P6 = Cuchillada
+}}
+{{TE/Fin}}
+
+=== Pokémon Masters EX ===
+El '''Gimnasio de Ciudad Plateada''' ha aparecido en [[Pokémon Masters EX]], como fondos de movimientos compi de [[Brock (Masters EX)|Brock]]
+<gallery widths="200px">
+Archivo:Fondo del movimiento compi de Brock.png|Fondo del movimiento compi de Brock.
+Archivo:Fondo del movimiento compi de Brock (Traje S).png|Fondo del movimiento compi de Brock (Traje S).
+</gallery>
+
+== En el anime ==
+En la [[serie original]], el gimnasio era especializado sólo en [[tipo roca]] y el edificio era todo ambientado a este tipo, cubierto por rocas en todo el lugar, sin ninguna decoración. En {{EE|EH|01|¡La familia que pelea unida se mantiene unida!|¡La familia que lucha junta permanece junta!}}, la madre de Brock, [[Lola]], decide re modelar el gimnasio, haciéndolo de [[tipo agua]] y roca, poniendo un gran estanque en el campo de batalla y decorando gran parte de las rocas de allí, pero en este mismo episodio, toda la reforma fue sacada.
+
+=== Líderes ===
+==== Brock ====
+[[Archivo:EE11 Brock.png|thumb|left|Brock, primer líder de gimnasio.]]
+{{AP|Brock (anime)}}
+Desde la serie original, Brock era el que se estaba haciendo cargo del gimnasio, accediendo al puesto de líder, pero desde que decidió irse de viaje con [[Ash Ketchum|Ash]] y [[Misty (anime)|Misty]], el gimnasio quedó en manos de su padre, el cual había vuelto justo para tomar el puesto de líder del gimnasio. Desde entonces Brock no volvió a hacer el líder de gimnasio, hasta el [[EE11]], donde tiene una batalla contra Joy que era una [[Agencia de inspección Pokémon|agente de inspección Pokémon]].
+
+==== Flint ====
+[[Archivo:EE11 Flint.png|thumb|right|Flint, segundo líder de gimnasio.]]
+{{AP|Flint}}
+Desde que Brock decidió irse de viaje junto a Ash y Misty, ha tomado el puesto como líder de gimnasio. En su cargo, siguió retomando como gimnasio especializado en Pokémon de tipo roca, hasta que perdió una batalla con su esposa, en donde ella decidió cambiar el gimnasio para serlo un gimnasio especializado en Pokémon [[tipo agua]] y roca, decorando también el edificio.
+
+==== Lola ====
+[[Archivo:EE11 Lola.png|thumb|left|Lola, tercera líder de gimnasio.]]
+{{AP|Lola}}
+En {{EE|EH|01|¡La familia que pelea unida se mantiene unida!|¡La familia que lucha junta permanece junta!}}, al ganarle a su esposo en una batalla, accede el puesto como líder de gimnasio y decide hacer una reforma, agregando el tipo agua al gimnasio; a su vez, también cambiando gran parte del edificio por un estanque y rocas pintadas. En este mismo episodio, Brock se enfrenta a su madre para recuperar su antiguo gimnasio, en donde Brock gana, dejando como líder nuevamente a su padre y como aprendiz de éste a su hermano Forrest.
+
+==== Forrest ====
+[[Archivo:EE11 Forrest.png|thumb|right|Forrest, actual líder de gimnasio.]]
+{{AP|Forrest}}
+Forrest. es el hermano menor de Brock. En [[EE11]], el gimnasio es visitado por un agente de inspección Pokémon, para ver si el gimnasio estaba en condiciones de seguir operando con su función, este agente era Joy, la cual se enfrentó a Brock, derrotándolo fácilmente, pero después contra Forrest. Brock decide dejar a cargo el gimnasio en manos de su hermano, ya que su padre estaba de vacaciones y Brock estaba de viaje.
+
+=== Combates ===
+En el [[EP005]] Ash tiene su primera batalla de gimnasio y pierde, después en la revancha gana.
+En [[EE11]], llega al gimnasio una [[enfermera Joy]], que cumple el oficio de ser un [[Agencia de inspección Pokémon|Agente de inspección Pokémon]], la cual fue a retar al líder del gimnasio para ver si sigue condiciones de operar su función como gimnasio. Joy se enfrenta a Brock, que lo logra vencer fácilmente, y luego contra Forrest, que también le gana, pero de todas formas, por haber tenido una gran batalla deja abierto el gimnasio para que siga recibiendo entrenadores.
+
+==== Brock vs. Ash ([[EP005]]) ====
+{{Combate oficial anime
+| ganador = izquierda
+| izquierda = Brock (anime){{!}}Brock
+| vs izquierda = EP005 Brock.png
+| iconos izquierda = {{I|Onix}}
+| derecha = Ash Ketchum
+| vs derecha = EP005 VS Ash.png
+| iconos derecha = {{I|Pikachu}}
+| imagen1 = EP005 Onix de Brock.png
+| imagen2 = EP005.png
+| imagen3 = EP005 Pikachu descansando.png
+| tamaño vs = 200px
+| tamaño imagen = 97px
+}}
+
+==== Brock vs. Ash: revancha ([[EP005]]) ====
+{{Combate oficial anime
+| ganador = derecha
+| izquierda = Brock (anime){{!}}Brock
+| vs izquierda = EP005 VS Brock.png
+| iconos izquierda = {{I|Geodude}} {{I|Onix}}
+| derecha = Ash Ketchum
+| vs derecha = EP005 VS Ash (2).png
+| iconos derecha = {{I|Pidgeotto}} {{I|Pikachu}}
+| imagen1 = EP005 Geodude contra Pidgeotto.png
+| imagen2 = EP005 Geodude VS Pikachu.png
+| imagen3 = EP005 Pikachu usando rayo.png
+| tamaño vs = 200px
+| tamaño imagen = 97px
+}}
+
+==== Brock vs. Joy ([[EE11]]) ====
+{{Combate oficial anime
+| ganador = derecha
+| izquierda = Brock (anime){{!}}Brock
+| vs izquierda = EE11 VS Brock.png
+| iconos izquierda = {{I|Sudowoodo}}
+| derecha = Enfermera Joy{{!}}Joy
+| vs derecha = EE11 VS Joy.png
+| iconos derecha = {{I|Chansey}}
+| imagen1 = EE11 Joy VS Brock.png
+| imagen2 = EE11 Chansey VS Sudowoodo.png
+| imagen3 = EE11 Sudowoodo debilitado.png
+| tamaño vs = 200px
+| tamaño imagen = 103px
+}}
+
+==== Forrest vs. Joy ([[EE11]]) ====
+{{Combate oficial anime
+| ganador = derecha
+| izquierda = Forrest
+| vs izquierda = EE11 VS Forrest.png
+| iconos izquierda = {{I|Rhyperior}}
+| derecha = Enfermera Joy{{!}}Joy
+| vs derecha = EE11 VS Joy.png
+| iconos derecha = {{I|Latias}}
+| imagen1 = EE11 Joy VS Forrest.png
+| imagen2 = EE11 Latias VS Rhyperior.png
+| imagen3 = EE11 Rhyperior debilitado.png
+| tamaño vs = 200px
+| tamaño imagen = 103px
+}}
+
+== En el manga ==
+=== Pocket Monsters Special ===
+[[Archivo:PMS005 Gimnasio Pokémon de Ciudad Plateada.jpg|right|thumb|Gimnasio Pokémon de Ciudad Plateada en el manga Pocker Monsters Special.]]
+El '''Gimnasio Pokémon de Ciudad Plateada''', aparece por primera vez en el capítulo {{CPMS|005|Contra Onix|VS Onix}}, cuando {{EnlaceHaEs|Red/Rojo|Red|Rojo}} intenta enfrentarse a {{PMS|Brock}}, pero al llegar se encuentra a {{EnlaceHaEs|Blue/Azul|Blue|Azul}} enfrentándose a este y le comenta que para poder enfrentarse al líder debe derrotar a otros entrenadores antes.
+;Combates 
+{{Combate oficial anime
+| ganador = derecha
+| izquierda = Brock (Pocket Monsters Special){{!}}Brock
+| vs izquierda = PMS005 Brock y Onix.jpg
+| iconos izquierda = {{I|Onix}}
+| derecha = Red/Rojo{{!}}{{NombreHaEs|Red|Rojo}}
+| vs derecha = PMS005 Rojo obtiene la medalla Roca.png
+| iconos derecha = {{I|Pikachu}}
+| imagen1 = PMS005 Pikachu usando rayo.png
+| imagen2 = PMS005 Rojo VS. Brock.png
+| imagen3 = PMS005 Onix separándose.png 
+| tamaño vs = 200px
+| tamaño imagen = 97px
+}}
+
+=== Pocket Monsters Zensho ===
+El '''Gimnasio Pokémon de Ciudad Plateada''', aparece por primera vez en el [[PMZ02]], en la cual [[Satoshi (Zensho)|Satoshi]] decide retar al lider de gimnasio, [[Brock (Zensho)|Brock]].
+;Combates 
+{{Combate oficial anime
+| ganador = derecha
+| izquierda = Brock (Zensho){{!}}Brock
+| vs izquierda = PMZ02 Brock.png
+| iconos izquierda = {{I|Onix}}
+| derecha = Satoshi (Zensho){{!}}Satoshi
+| vs derecha = PMZ02 Satoshi.png
+| iconos derecha = {{I|Charmander}}
+| imagen1 = PMZ02 Charmander.png
+| imagen2 = PMZ02 Charmander usando arañazo.png 
+| imagen3 = PMZ02 Onix.png
+| tamaño vs = 200px
+| tamaño imagen = 97px
+}}
+
+== En el JCC ==
+Estas son las cartas del [[Juego de Cartas Coleccionables Pokémon|JCC Pokémon]] relacionadas con el Gimnasio Pokémon de Ciudad Plateada:
+
+{{TCG/Encabezado|nombre=Gimnasio Pokémon de Ciudad Plateada|tipo=lucha}}
+{{TCG/Carta|nombre=[[Gimnasio de Ciudad Plateada de Brock (TCG)|Gimnasio de Ciudad Plateada de Brock]]|tipo=estadio|expansión=Destinos Ocultos (TCG)|rareza=Infrecuente|num=54/68}}
+{{TCG/Fin}}
+
+== Curiosidades ==
+* El único entrenador del gimnasio en la [[Primera generación|primera]] y [[segunda generación]] utiliza Pokémon de [[tipo tierra]] puro, a pesar de que el gimnasio es de [[tipo roca]].
+* En el anime, junto al [[Gimnasio Celeste]], es el gimnasio que ha tenido la mayor cantidad de líderes, con un total de 4: [[Brock (anime)|Brock]], [[Flint]], [[Lola]] y [[Forrest]].
+* En el manga [[Pocket Monsters Special]], es el primer gimnasio que se ve que se debe derrotar a otros entrenadores para poder retar el líder.
+* Debido a un fallo de programación, en la primera generación es posible capturar [[Magikarp]] salvajes utilizando la caña vieja en las estatuas de Rhydon. Lo cual aplica al resto de gimnasios de Kanto.
+
+{{Gimnasios de Kanto}}
+[[Categoría:Gimnasios de Kanto|Plateada]]
+
+[[de:Pokémon-Arena von Marmoria City]]
+[[en:Pewter Gym]]
+[[fr:Arène d'Argenta]]
+[[it:Palestra di Plumbeopoli]]
+[[ja:ニビジム]]
+[[zh:深灰道館]]

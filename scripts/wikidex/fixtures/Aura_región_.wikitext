@@ -1,0 +1,137 @@
+{{otros usos|Aura (desambiguación)|otros usos del término Aura}}
+{{Región
+| nombre = Aura
+| imagen = Mapa de Aura XD.jpg
+| japonés = オーレ地方
+| nombrejapo = Ōre-chihō
+| nombreinglés = Orre
+| profesor = [[Profesor Cío]]
+| iniciales = [[Espeon]] a nivel 25 y [[Umbreon]] a nivel 26 ([[Pokémon Colosseum]])<br />[[Eevee]] a nivel 10 ([[Pokémon XD]])
+| villanos = [[Equipo Cepo]]<br />[[Equipo Cífer]]<br />Equipo [[Discal]]
+| liga = [[Coliseo Aura]]
+| localizaciónliga = al suroeste
+| generaciones = {{Gen|3}}
+| videojuegos = 
+<div style="text-align:left;">
+* [[Pokémon Colosseum]]
+* [[Pokémon XD: Tempestad oscura]]
+</div>
+|mapa=Mapa de Aura Colosseum.png}}
+
+'''Aura''' ('''''Orre''''' en inglés; '''{{ja|オーレ|Ōre}} ''Ōre''''' en japonés) es una región introducida en la [[tercera generación]] con desarrollo en [[Pokémon Colosseum]] y [[Pokémon XD: Tempestad oscura]].
+
+Esta región está dividida en un largo y árido desierto y una área completamente verde. Está basada en [[Wikipedia:es:Arizona|Arizona]].
+
+Aura no tiene Pokémon salvajes en Pokémon Colosseum, razón por la que la venta de [[Poké Ball]]s era algo muy poco común en la región. En Pokémon XD sin embargo, el descubrimiento de los [[pokéespacio]]s reveló la existencia de Pokémon salvajes en la región.
+
+En [[Pokémon Colosseum]] un [[Skarmory]] es visto volando sobre el héroe de coliseo y escapa en la escena de apertura, no se sabe si es salvaje o no. En estas circunstancias los entrenadores tienen que usar Pokémon importados de otras regiones (ya que en Aura no existen Pokémon nuevos) principalmente de [[Johto]], [[Hoenn]] y [[Kanto]], aunque también se pueden ver dos Pokémon de [[Sinnoh]]: [[Bonsly]] y [[Munchlax]].
+
+En esta región la mayoría de los combates son dobles. Aquí no existe ninguna [[liga Pokémon]] y por tanto, no existen [[Gimnasios Pokémon]]. Sin embargo, algunas ciudades de la región poseen algo con función similar: los [[coliseo]]s.
+
+== Lugares ==
+=== Ciudades y pueblos ===
+{|width="100%" style="text-align:center; border:1px solid #bbf;" class="wiki"
+|- class="encabezado"
+! width="17%" | Nombre 
+! width="11%" rowspan="2" | Población
+! width="23%" rowspan="2" | Lugares<br />colindantes
+! width="19%" rowspan="2" | Estadios y Coliseos
+! width="30%" rowspan="2" | Edificios
+|- class="encabezado"
+! width="17%" | ''Nombre en inglés''
+|-
+| [[Villa Ágata]]<br />''Agate Village''
+|
+|
+| No tiene
+| style="text-align:left;" |
+* [[Pilar Legendario]]
+* Casa de Mauricio
+* [[Guardería Pokémon]]
+* [[Centro Pokémon]]
+* [[Tienda Pokémon]]
+|-
+| [[Puerto Ancla]]<ref name="XD">Solo en [[Pokémon XD: Tempestad oscura]].</ref><br />''Gateon Port''
+|
+|
+| No tiene
+| style="text-align:left;" |
+* [[Taller de Tornil]]
+* [[Club Krabby]]
+* [[Herbolario]]
+* Faro
+* [[Tienda Pokémon]]
+* [[Centro Pokémon]]
+|-
+| [[Ciudad Oasis]]<br />''Phenac City''
+|
+|
+| style="text-align:left;" |
+* [[Estadio Oasis]]<ref name="Colo">Solo en [[Pokémon Colosseum]].</ref>
+* [[Centro Prepa]]
+| style="text-align:left;" |
+* Casa del alcalde
+* [[Centro Pokémon]]
+* [[Tienda Pokémon]]
+|-
+| [[Pueblo Pirita]]<br />''Pyrite Town''
+|
+| [[Cueva de Pirita]]
+| [[Coliseo Pirita]]
+| style="text-align:left;" |
+* Hotel
+* Casa de la Adivina
+* [[Edificio de Televisión ONBS]]<ref name="EP">Llamado "Edificio Pirita" en Pokémon Colosseum.</ref>
+* Comisaría
+* [[Centro Pokémon]]
+* [[Tienda Pokémon]]
+|-
+| [[Básix]]<ref name="Colo"/><br />''The Under''
+|
+|
+| style="text-align:left;" |
+* [[Coliseo Básix]]
+* [[Coliseo Minérea]]
+| style="text-align:left;" |
+* Hotel
+* Metro subterráneo
+* [[Centro Pokémon]]
+* [[Tienda Pokémon]]
+|}
+
+=== Áreas de interés ===
+* [[Laboratorio Cífer]] (Laboratorio de Pokémon oscuros en Pokémon Colosseum)
+* [[Guarida del Equipo Cepo]]
+* [[Mansión de Mecán]]
+* [[Poké espacio]]s
+* [[S.S. Libra]]
+* [[Fábrica Cífer]]
+* [[Isla Tempesta]]
+
+=== Gimnasios, estadios y coliseos ===
+* [[Monte Batalla]]
+* [[Coliseo Colosal]]
+* [[Coliseo Aura]]
+
+=== Lugares comerciales ===
+* [[Puesto de Servicio]]
+* [[Torre Colosal]]
+* [[Laboratorio Pokémon (Aura)|Laboratorio Pokémon]]
+
+{{Aura}}
+{{Regiones}}
+
+[[de:Orre]]
+[[en:Orre]]
+[[fr:Rhode]]
+[[it:Auros]]
+[[ja:オーレ地方]]
+[[zh:歐雷地區]]
+
+== Curiosidades ==
+
+* En la traducción española de los juegos, suele llamarse a la región incluyendo un artículo determinado: "el Aura" o la "región del Aura".
+* En los videojuegos principales, cualquier Pokémon procedente de esta región muestra su origen como "[[tierra lejana]]". Lo mismo ocurre si se trasladan Pokémon entre Colosseum y XD: Tempestad oscura, a pesar de que tienen lugar en la misma región.
+
+==Anotaciones ==
+<references/>

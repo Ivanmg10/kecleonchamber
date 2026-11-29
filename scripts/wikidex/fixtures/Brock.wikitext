@@ -1,0 +1,1133 @@
+{{otros usos|modo = Redirección|Brock|su contraparte del anime|Brock (anime)}}
+{{Personaje
+| nombre = Brock
+| lema = El hombre más fuerte que la roca<ref>En [[Pokémon Oro HeartGold y Plata SoulSilver]].</ref> / ¡Es invencible como una roca!<ref>En juegos anteriores.</ref>
+| nombrejapo = {{ja|タケシ|Takeshi}} (Takeshi)
+| imagen LGPE = Brock LGPE.png
+| imagen HGSS = Brock en HGSS.png
+| imagen RfVh = Brock en RFVH.png
+| imagen RA = Ilustración de Brock RA.png
+| anchoimagen = 250px
+| pie de foto = Ilustración de Brock
+| género = Masculino
+| hogar = [[Ciudad Plateada]]
+| región = [[Kanto]]
+| clase = [[Líder de Gimnasio]]
+| juego = [[Pokémon Verde]], [[Pokémon Rojo|Rojo]], [[Pokémon Azul|Azul]] y [[Pokémon Amarillo|Amarillo]]; [[Pokémon Oro y Plata|Pokémon Oro, Plata]] y [[Pokémon Cristal|Cristal]]; [[Pokémon Rojo Fuego y Verde Hoja]]; [[Pokémon Oro HeartGold y Plata SoulSilver]]; [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]]; [[Pokémon Masters EX|Masters EX]]
+| contraparteanime = [[Brock (anime)|Brock]]
+| contrapartemanga = {{PMS|Brock}}<br/>{{ETP|Brock}}
+| contrapartemasters = [[Brock (Masters EX)|Brock]]
+| categoría = videojuego
+| imágenes = sí
+}}
+'''Brock''' ('''''Brock''''' en inglés; '''{{ja|タケシ|Takeshi}} ''Takeshi''''' en japonés) es el [[líder de gimnasio]] de [[Ciudad Plateada]]. Hace entrega de la [[Medalla Roca (Kanto)|medalla Roca]] a los que consiguen derrotarle. Se especializa en Pokémon de [[tipo Roca]].
+
+== En los videojuegos ==
+=== Memorín ===
+Esta es una recopilación de la información del [[memorín]] en [[Pokémon Rojo Fuego y Pokémon Verde Hoja]]:
+; Comentario de Brock
+: En este mundo nuestro tan grande, hacen falta fuertes entrenadores. ¡Debemos seguir entrenándonos para ser cada vez más fuertes!
+
+; [[Archivo:Cartel gym sprite decorado RFVH.png|Cartel de gimnasio]] [[Ciudad Plateada]], cartel
+: Líder del Gimnasio Pokémon de Plateada: Brock ¡Es fuerte como una roca!
+; [[Archivo:Brock sprite decorado RFVH.png|Brock]] Gim. Plateada, Brock
+: ¡Creo en la gran resistencia de la roca y en la determinación! ¡Por eso todos mis Pokémon son del tipo Roca!
+; [[Archivo:Chico blanco sprite decorado RFVH.png|Chico ropa blanca]] Ciudad Plateada, chico joven
+: ¡No hay muchos Entrenadores de Pokémon por aquí! ¡Todos parecen cazabichos, salvo Brock, del Gimnasio de Plateada!
+; [[Archivo:Chico verde sprite decorado RFVH.png|Chico ropa verde]] [[Ruta 4 (Kanto)|Ruta 4]], chico
+: Brock es, además de fuerte, guay. Todos lo respetan y admiran mucho. Yo quiero ser Líder de Gimnasio como él.
+; [[Archivo:Hombre calvo sprite decorado RFVH.png|Hombre calvo]] [[Monte Moon|Mt. Moon]], hombre
+: Estoy buscando fósiles en las entrañas del Mt. Moon. A veces me ayuda Brock, del Gimnasio de Plateada.
+; [[Archivo:Diario sprite decorado RFVH.png|Diario Pokémon]] Museo Plateada, Diario Pokémon
+: Según fuentes cercanas, Brock casi nunca se ríe, ¡pero una vez que empieza, no para!
+
+=== Apariencia ===
+==== Diseño ====
+<gallery class="center">
+Archivo:Ilustración de Brock Rojo y Verde.png|Diseño en [[Pokémon Rojo y Pokémon Verde|Pokémon Rojo y Verde]].
+Archivo:Ilustración de Brock RA.png|Diseño en [[Pokémon Rojo y Pokémon Azul|Pokémon Rojo y Azul]].
+Archivo:Brock en RFVH.png|Diseño en [[Pokémon Rojo Fuego y Pokémon Verde Hoja|Pokémon Rojo Fuego y Verde Hoja]].
+Archivo:Brock en HGSS.png|Diseño en [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Pokémon Oro HeartGold y Plata SoulSilver]].
+Archivo:Brock LGPE.png|Diseño en [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!|Pokémon: Let's Go, Pikachu! y Let's Go, Eevee!]].
+</gallery>
+
+==== Sprites ====
+Estos son los sprites de Brock:
+
+<div class="cajaflexible">
+{{Sprite persona|RA|Brock RA.png|Frontal}}
+{{Sprite persona|Am|Brock Am.png|Frontal}}
+{{Sprite persona|RAAm|Bill mini RAAm.png|Mini}}
+{{Sprite persona|OPC|Brock OPC.png|Frontal}}
+{{Sprite persona|OPC|Brock mini OPC.png|Mini}}
+{{Sprite persona|St|Brock St.png|Ilustración}}
+{{Sprite persona|St2|Brock St2.png|Ilustración}}
+{{Sprite persona|RFVH|Brock RFVH.png|Frontal}}
+{{Sprite persona|RFVH|Brock_sprite_decorado_RFVH.png|Mini}}
+{{Sprite persona|HGSS|Brock HGSS.png|Frontal}}
+{{Sprite persona|HGSS|Brock HGSS.gif|Frontal animado}}
+{{Sprite persona|HGSS|VS Brock.png|VS Brock}}
+{{Sprite persona|HGSS|Brock mini HGSS.png|Mini}}
+{{Sprite persona|N2B2|Brock N2B2 mini.png|Mini}}
+{{Sprite persona|N2B2|Brock N2B2.gif|Frontal animado}}
+{{Sprite persona|LGPE|Brock Modelo 3D LGPE.png|ancho=x90px|Modelo}}
+{{Sprite persona|LGPE|Cara de Brock LGPE.png|ancho=64px|Cara}}
+{{Sprite persona|LGPE|VS Brock LGPE.png|ancho=86px|VS}}
+{{Sprite persona|Masters|Brock Masters.png|ancho=x90px|Modelo}}
+{{Sprite persona|Masters|VS Brock Masters.png|ancho=x90px|VS}}
+{{Sprite persona|Masters|Brock Masters EX.png|ancho=x90px|Modelo EX}}
+{{Sprite persona|Masters|VS Brock Masters EX.png|ancho=x90px|VS EX}}
+{{Sprite persona|Masters|Brock (Traje S) Masters.png|ancho=x90px|Modelo (Traje S)}}
+{{Sprite persona|Masters|VS Brock (Traje S) Masters.png|ancho=x90px|VS (Traje S)}}
+{{Sprite persona|Masters|Brock (Traje S) Masters EX.png|ancho=x90px|Modelo (Traje S) EX}}
+{{Sprite persona|Masters|VS Brock (Traje S) Masters EX.png|ancho=x90px|VS (Traje S) EX}}
+</div>
+
+=== Equipo Pokémon ===
+A continuación se muestran los Pokémon que Brock posee en los distintos [[Videojuegos de Pokémon|videojuegos]] en los que aparece.
+
+==== Pokémon Rojo y Pokémon Azul ====
+{{Equipo
+| generación = 1
+| EdPok = RA
+|-
+| P1 = Geodude
+| T1P1 = Roca
+| T2P1 = Tierra
+| NvP1 = 12
+| M1P1 = [[Placaje]]
+| M2P1 = [[Rizo defensa]]
+|-
+| P2 = Onix
+| T1P2 = Roca
+| T2P2 = Tierra
+| NvP2 = 14
+| M1P2 = [[Placaje]]
+| M2P2 = [[Chirrido]]
+| M3P2 = [[Venganza]]
+}}
+
+==== Pokémon Amarillo ====
+{{Equipo
+| generación = 1
+| EdPok = A
+|-
+| P1 = Geodude
+| T1P1 = Roca
+| T2P1 = Tierra
+| NvP1 = 10
+| M1P1 = [[Placaje]]
+|-
+| P2 = Onix
+| T1P2 = Roca
+| T2P2 = Tierra
+| NvP2 = 12
+| M1P2 = [[Placaje]]
+| M2P2 = [[Chirrido]]
+| M3P2 = [[Atadura]]
+| M4P2 = [[Venganza]]
+}}
+
+==== Pokémon Oro, Pokémon Plata y Pokémon Cristal ====
+{{Equipo
+| generación = 2
+| P1 = Graveler
+| T1P1 = Roca
+| T2P1 = Tierra
+| NvP1 = 41
+| SP1 = ♂
+| M1P1 = [[Rizo defensa]]
+| M2P1 = [[Avalancha]]
+| M3P1 = [[Desenrollar]]
+| M4P1 = [[Terremoto]]
+|-
+| P2 = Omastar
+| T1P2 = Roca
+| T2P2 = Agua
+| NvP2 = 42
+| SP2 = ♂
+| M1P2 = [[Mordisco]]
+| M2P2 = [[Surf]]
+| M3P2 = [[Protección]]
+| M4P2 = [[Clavo cañón]]
+|-
+| P3 = Rhyhorn
+| T1P3 = Tierra
+| T2P3 = Roca
+| NvP3 = 41
+| SP3 = ♂
+| M1P3 = [[Ataque furia]]
+| M2P3 = [[Cara susto]]
+| M3P3 = [[Terremoto]]
+| M4P3 = [[Perforador]]
+|-
+| P4 = Onix
+| T1P4 = Roca
+| T2P4 = Tierra
+| NvP4 = 44
+| SP4 = ♂
+| M1P4 = [[Venganza]]
+| M2P4 = [[Avalancha]]
+| M3P4 = [[Chirrido]]
+| M4P4 = [[Tormenta arena]]
+|-
+| P5 = Kabutops
+| T1P5 = Roca
+| T2P5 = Agua
+| NvP5 = 42
+| SP5 = ♂
+| M1P5 = [[Cuchillada]]
+| M2P5 = [[Surf]]
+| M3P5 = [[Aguante]]
+| M4P5 = [[Gigadrenado]]
+}}
+
+==== Pokémon Rojo Fuego y Pokémon Verde Hoja ====
+{{Equipo
+| generación = 3
+| P1 = Geodude
+| T1P1 = Roca
+| T2P1 = Tierra
+| NvP1 = 12
+| SP1 = ♂
+| HabP1 = [[Cabeza roca]]
+| M1P1 = [[Placaje]]
+| M2P1 = [[Rizo defensa]]
+|-
+| P2 = Onix
+| T1P2 = Roca
+| T2P2 = Tierra
+| NvP2 = 14
+| SP2 = ♂
+| HabP2 = [[Cabeza roca]]
+| M1P2 = [[Placaje]]
+| M2P2 = [[Tumba rocas]]
+| M3P2 = [[Atadura]]
+| M4P2 = [[Fortaleza]]
+}}
+
+==== Pokémon Oro HeartGold y Pokémon Plata SoulSilver ====
+;Combate de gimnasio
+{{Equipo
+| generación = 4
+| P1 = Graveler
+| T1P1 = Roca
+| T2P1 = Tierra
+| NvP1 = 51
+| SP1 = ♂
+| HabP1 = [[Cabeza roca]]
+| M1P1 = [[Terremoto]]
+| M2P1 = [[Rizo defensa]]
+| M3P1 = [[Avalancha]]
+| M4P1 = [[Desenrollar]]
+|-
+| P2 = Omastar
+| T1P2 = Roca
+| T2P2 = Agua
+| NvP2 = 53
+| SP2 = ♂
+| HabP2 = [[Nado rápido]]
+| M1P2 = [[Poder pasado]]
+| M2P2 = [[Salmuera]]
+| M3P2 = [[Protección]]
+| M4P2 = [[Clavo cañón]]
+|-
+| P3 = Kabutops
+| T1P3 = Roca
+| T2P3 = Agua
+| NvP3 = 52
+| SP3 = ♂
+| HabP3 = [[Nado rápido]]
+| M1P3 = [[Avalancha]]
+| M2P3 = [[Acua jet]]
+| M3P3 = [[Aguante]]
+| M4P3 = [[Gigadrenado]]
+|-
+| P4 = Rhyhorn
+| T1P4 = Tierra
+| T2P4 = Roca
+| NvP4 = 51
+| SP4 = ♂
+| HabP4 = [[Cabeza roca]]
+| M1P4 = [[Terremoto]]
+| M2P4 = [[Tormenta arena]]
+| M3P4 = [[Perforador]]
+| M4P4 = [[Cara susto]]
+|-
+| P5 = Onix
+| T1P5 = Roca
+| T2P5 = Tierra
+| NvP5 = 54
+| SP5 = ♂
+| HabP5 = [[Robustez]]
+| ObjP5 = {{O|Zidra}} [[Baya Zidra]]
+| M1P5 = [[Avalancha]]
+| M2P5 = [[Cola férrea]]
+| M3P5 = [[Tormenta arena]]
+| M4P5 = [[Chirrido]]
+}}
+
+; Revancha
+[[Archivo:Revancha contra Brock HGSS.png|frame|Paradero donde Brock acepta la revancha.]]
+Para retarlo de nuevo se encuentra todos los días de 12:00 a 15:00 en la [[Cueva Diglett]]. Al hablar con él da su número y si se le llama los sábados por la noche pedirá luchar en el Dojo-Karate de [[Ciudad Azafrán]]. Los miércoles por la noche antes de las 20:00 es posible hacerse una foto con él en la Cueva Diglett. Los sábados entre las 17:00 y las 20:00 en la Cueva Diglett se puede intercambiar con él un [[Bonsly]] a cambio de un [[Rhyhorn]] con [[colmillo rayo]].
+{{-}}
+
+Su equipo en la revancha es:
+
+{{Equipo
+| generación = 4
+| P1 = Golem
+| T1P1 = Roca
+| T2P1 = Tierra
+| NvP1 = 55
+| SP1 = ♂
+| HabP1 = [[Robustez]]
+| M1P1 = [[Terremoto]]
+| M2P1 = [[Avalancha]]
+| M3P1 = [[Pulimento]]
+| M4P1 = [[Tormenta arena]]
+|-
+| P2 = Kabutops
+| T1P2 = Roca
+| T2P2 = Agua
+| NvP2 = 55
+| SP2 = ♂
+| HabP2 = [[Armadura batalla]]
+| M1P2 = [[Avalancha]]
+| M2P2 = [[Acua jet]]
+| M3P2 = [[Aguante]]
+| M4P2 = [[Gigadrenado]]
+|-
+| P3 = Relicanth
+| T1P3 = Agua
+| T2P3 = Roca
+| NvP3 = 54
+| SP3 = ♂
+| HabP3 = [[Cabeza roca]]
+| ObjP3 = {{O|Ziuela}} [[Baya Ziuela]]
+| M1P3 = [[Acua cola]]
+| M2P3 = [[Testarazo]]
+| M3P3 = [[Descanso]]
+| M4P3 = [[Terremoto]]
+|-
+| P4 = Rampardos
+| T1P4 = Roca
+| NvP4 = 57
+| SP4 = ♂
+| HabP4 = [[Rompemoldes]]
+| M1P4 = [[Roca afilada]]
+| M2P4 = [[Alud]]
+| M3P4 = [[Terremoto]]
+| M4P4 = [[Pulimento]]
+|-
+| P5 = Omastar
+| T1P5 = Roca
+| T2P5 = Agua
+| NvP5 = 56
+| SP5 = ♂
+| HabP5 = [[Caparazón]]
+| M1P5 = [[Protección]]
+| M2P5 = [[Tormenta arena]]
+| M3P5 = [[Salmuera]]
+| M4P5 = [[Poder pasado]]
+|-
+| P6 = Onix
+| T1P6 = Roca
+| T2P6 = Tierra
+| NvP6 = 61
+| SP6 = ♂
+| HabP6 = [[Robustez]]
+| ObjP6 = {{O|Zidra}} [[Baya Zidra]]
+| M1P6 = [[Trampa rocas]]
+| M2P6 = [[Avalancha]]
+| M3P6 = [[Tormenta arena]]
+| M4P6 = [[Pulimento]]
+}}
+
+==== Pokémon Negro 2 y Pokémon Blanco 2 ====
+;[[Torneo Líderes de Kanto]]
+{{Equipo
+| generación = 5
+| P1 = Onix
+| T1P1 = Roca
+| T2P1 = Tierra
+| NvP1 = 50
+| SP1 = Aleatorio
+| HabP1 = [[Robustez]] o<br/>[[Cabeza roca]]
+| ObjP1 = {{O|Aslac}} [[Baya Aslac]]
+| M1P1 = [[Trampa rocas]]
+| M2P1 = [[Tormenta arena]]
+| M3P1 = [[Protección]]
+| M4P1 = [[Bucle arena]]
+|-
+| P2 = Kabutops
+| T1P2 = Roca
+| T2P2 = Agua
+| NvP2 = 50
+| SP2 = Aleatorio
+| HabP2 = [[Nado rápido]] o<br/>[[Armadura batalla]]
+| ObjP2 = {{O|Lichi}} [[Baya Lichi]]
+| M1P2 = [[Acua jet]]
+| M2P2 = [[Roca afilada]]
+| M3P2 = [[Fuerza bruta]]
+| M4P2 = [[Danza espada]]
+|-
+| P3 = Relicanth
+| T1P3 = Agua
+| T2P3 = Roca
+| NvP3 = 50
+| SP3 = Aleatorio
+| HabP3 = [[Nado rápido]] o<br/>[[Cabeza roca]]
+| ObjP3 = {{O|Gema roca}} [[Gema roca]]
+| M1P3 = [[Avalancha]]
+| M2P3 = [[Pulimento]]
+| M3P3 = [[Bostezo]]
+| M4P3 = [[Cascada]]
+|-
+| P4 = Golem
+| T1P4 = Roca
+| T2P4 = Tierra
+| NvP4 = 50
+| SP4 = Aleatorio
+| HabP4 = [[Robustez]] o<br/>[[Cabeza roca]]
+| ObjP4 = {{O|Gema siniestro}} [[Gema siniestro]]
+| M1P4 = [[Terremoto]]
+| M2P4 = [[Roca afilada]]
+| M3P4 = [[Defensa férrea]]
+| M4P4 = [[Golpe bajo]]
+|-
+| P5 = Omastar
+| T1P5 = Roca
+| T2P5 = Agua
+| NvP5 = 50
+| SP5 = Aleatorio
+| HabP5 = [[Nado rápido]]<br/>o [[Caparazón]]
+| ObjP5 = {{O|Tamar}} [[Baya Tamar]]
+| M1P5 = [[Hidrobomba]]
+| M2P5 = [[Poder pasado]]
+| M3P5 = [[Rayo hielo]]
+| M4P5 = [[Tierra viva]]
+|-
+| P6 = Aerodactyl
+| T1P6 = Roca
+| T2P6 = Volador
+| NvP6 = 50
+| SP6 = Aleatorio
+| HabP6 = [[Presión]] o<br/>[[Cabeza roca]]
+| ObjP6 = {{O|Alcho}} [[Baya Alcho]]
+| M1P6 = [[Avalancha]]
+| M2P6 = [[Terremoto]]
+| M3P6 = [[Colmillo rayo]]
+| M4P6 = [[Viento afín]]
+}}
+
+; [[Torneo Mundial de Líderes]]
+{{Equipo
+| generación = 5
+| P1 = Onix
+| T1P1 = Roca
+| T2P1 = Tierra
+| NvP1 = 50
+| SP1 = Aleatorio
+| HabP1 = [[Robustez]] o<br/>[[Cabeza roca]]
+| ObjP1 = {{O|Mineral evolutivo}} [[Mineral evolutivo]]
+| M1P1 = [[Roca afilada]]
+| M2P1 = [[Tormenta arena]]
+| M3P1 = [[Cabezahierro]]
+| M4P1 = [[Terremoto]]
+|-
+| P2 = Kabutops
+| T1P2 = Roca
+| T2P2 = Agua
+| NvP2 = 50
+| SP2 = Aleatorio
+| HabP2 = [[Nado rápido]] o<br/>[[Armadura batalla]]
+| ObjP2 = {{O|Banda focus}} [[Banda focus]]
+| M1P2 = [[Tijera X]]
+| M2P2 = [[Cascada]]
+| M3P2 = [[Danza espada]]
+| M4P2 = [[Avalancha]]
+|-
+| P3 = Rhyperior
+| T1P3 = Tierra
+| T2P3 = Roca
+| NvP3 = 50
+| SP3 = Aleatorio
+| HabP3 = [[Pararrayos]] o<br/>[[Roca sólida]]
+| ObjP3 = {{O|Cinta experto}} [[Cinta experto]]
+| M1P3 = [[Terremoto]]
+| M2P3 = [[Roca afilada]]
+| M3P3 = [[Megacuerno]]
+| M4P3 = [[Alud]]
+|-
+| P4 = Golem
+| T1P4 = Roca
+| T2P4 = Tierra
+| NvP4 = 50
+| SP4 = Aleatorio
+| HabP4 = [[Robustez]] o<br/>[[Cabeza roca]]
+| ObjP4 = {{O|Ziuela}} [[Baya Ziuela]]
+| M1P4 = [[Terremoto]]
+| M2P4 = [[Roca afilada]]
+| M3P4 = [[Pulimento]]
+| M4P4 = [[Golpe bajo]]
+|-
+| P5 = Tyranitar
+| T1P5 = Roca
+| T2P5 = Siniestro
+| NvP5 = 50
+| SP5 = Aleatorio
+| HabP5 = [[Chorro arena]]
+| ObjP5 = {{O|Pomaro}} [[Baya Pomaro]]
+| M1P5 = [[Roca afilada]]
+| M2P5 = [[Vendetta]]
+| M3P5 = [[Puño hielo]]
+| M4P5 = [[Puño trueno]]
+|-
+| P6 = Aerodactyl
+| T1P6 = Roca
+| T2P6 = Volador
+| NvP6 = 50
+| SP6 = Aleatorio
+| HabP6 = [[Presión]] o<br/>[[Cabeza roca]]
+| ObjP6 = {{O|Pañuelo elección}} [[Pañuelo elección]]
+| M1P6 = [[Avalancha]]
+| M2P6 = [[Terremoto]]
+| M3P6 = [[Colmillo ígneo]]
+| M4P6 = [[Colmillo hielo]]
+}}
+
+==== Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee! ====
+;Combate de gimnasio
+{{Equipo
+| generación = 7
+| EdPok = LGPE
+|-
+| P1 = Geodude
+| T1P1 = Roca
+| T2P1 = Tierra
+| NvP1 = 11
+| SP1 = ♂
+| M1P1 = [[Placaje]]
+|-
+| P2 = Onix
+| T1P2 = Roca
+| T2P2 = Tierra
+| NvP2 = 12
+| SP2 = ♂
+| M1P2 = [[Golpe cabeza]]
+| M2P2 = [[Atadura]]
+| M3P2 = [[Lanzarrocas]]
+}}
+
+;Revanchas
+Tras haber superado la liga, se puede combatir diariamente con Brock en su gimnasio.
+
+{{Equipo
+| generación = 7
+| EdPok = LGPE
+|-
+| P1 = Onix
+| T1P1 = Roca
+| T2P1 = Tierra
+| NvP1 = 56
+| SP1 = ♂
+| M1P1 = [[Trampa rocas]]
+| M2P1 = [[Cola férrea]]
+| M3P1 = [[Avalancha]]
+| M4P1 = [[Terremoto]]
+|-
+| P2 = Kabutops
+| T1P2 = Roca
+| T2P2 = Agua
+| NvP2 = 56
+| SP2 = ♂
+| M1P2 = [[Tijera X]]
+| M2P2 = [[Avalancha]]
+| M3P2 = [[Acua jet]]
+| M4P2 = [[Demolición]]
+|-
+| P3 = Omastar
+| T1P3 = Roca
+| T2P3 = Agua
+| NvP3 = 56
+| SP3 = ♂
+| M1P3 = [[Ventisca]]
+| M2P3 = [[Hidrobomba]]
+| M3P3 = [[Movimiento sísmico]]
+| M4P3 = [[Reflejo]]
+|-
+| P4 = Aerodactyl
+| T1P4 = Roca
+| T2P4 = Volador
+| NvP4 = 56
+| SP4 = ♂
+| M1P4 = [[Triturar]]
+| M2P4 = [[Avalancha]]
+| M3P4 = [[Terremoto]]
+| M4P4 = [[Cola férrea]]
+|-
+| P5 = Golem
+| T1P5 = Roca
+| T2P5 = Tierra
+| NvP5 = 57
+| SP5 = ♂
+| M1P5 = [[Terremoto]]
+| M2P5 = [[Avalancha]]
+| M3P5 = [[Puño fuego]]
+| M4P5 = [[Puño trueno]]
+}}
+
+==== Pokémon Stadium ====
+; Ronda 1
+{{Equipo
+| generación = 1
+| EdPok = St
+|-
+| P1 = Onix
+| T1P1 = Roca
+| T2P1 = Tierra
+| NvP1 = 50
+| M1P1 = [[Atadura]]
+| M2P1 = [[Tóxico]]
+| M3P1 = [[Terremoto]]
+| M4P1 = [[Avalancha]]
+|-
+| P2 = Graveler
+| T1P2 = Roca
+| T2P2 = Tierra
+| NvP2 = 50
+| M1P2 = [[Avalancha]]
+| M2P2 = [[Excavar]]
+| M3P2 = [[Autodestrucción]]
+| M4P2 = [[Movimiento sísmico]]
+|-
+| P3 = Cubone
+| T1P3 = Tierra
+| NvP3 = 50
+| M1P3 = [[Golpe cuerpo]]
+| M2P3 = [[Fisura]]
+| M3P3 = [[Hueso palo]]
+| M4P3 = [[Sumisión]]
+|-
+| P4 = Vulpix
+| T1P4 = Fuego
+| NvP4 = 50
+| M1P4 = [[Rapidez]]
+| M2P4 = [[Ataque rápido]]
+| M3P4 = [[Lanzallamas]]
+| M4P4 = [[Giro fuego]]
+|-
+| P5 = Omanyte
+| T1P5 = Roca
+| T2P5 = Agua
+| NvP5 = 50
+| M1P5 = [[Cornada]]
+| M2P5 = [[Clavo cañón]]
+| M3P5 = [[Rayo hielo]]
+| M4P5 = [[Surf]]
+|-
+| P6 = Kabuto
+| T1P6 = Roca
+| T2P6 = Agua
+| NvP6 = 50
+| M1P6 = [[Absorber]]
+| M2P6 = [[Cuchillada]]
+| M3P6 = [[Hidrobomba]]
+| M4P6 = [[Ventisca]]
+}}
+
+; Ronda 2
+{{Equipo
+| generación = 1
+| EdPok = St
+|-
+| P1 = Onix
+| T1P1 = Roca
+| T2P1 = Tierra
+| NvP1 = 50
+| M1P1 = [[Atadura]]
+| M2P1 = [[Avalancha]]
+| M3P1 = [[Terremoto]]
+| M4P1 = [[Chirrido]]
+|-
+| P2 = Golbat
+| T1P2 = Veneno
+| T2P2 = Volador
+| NvP2 = 50
+| M1P2 = [[Rayo confuso]]
+| M2P2 = [[Ataque ala]]
+| M3P2 = [[Venganza]]
+| M4P2 = [[Derribo]]
+|-
+| P3 = Golem
+| T1P3 = Roca
+| T2P3 = Tierra
+| NvP3 = 50
+| M1P3 = [[Avalancha]]
+| M2P3 = [[Excavar]]
+| M3P3 = [[Explosión]]
+| M4P3 = [[Movimiento sísmico]]
+|-
+| P4 = Ninetales
+| T1P4 = Fuego
+| NvP4 = 50
+| M1P4 = [[Rayo confuso]]
+| M2P4 = [[Lanzallamas]]
+| M3P4 = [[Giro fuego]]
+| M4P4 = [[Venganza]]
+|-
+| P5 = Dugtrio
+| T1P5 = Tierra
+| NvP5 = 50
+| M1P5 = [[Excavar]]
+| M2P5 = [[Cuchillada]]
+| M3P5 = [[Avalancha]]
+| M4P5 = [[Ataque arena]]
+|-
+| P6 = Omastar
+| T1P6 = Roca
+| T2P6 = Agua
+| NvP6 = 50
+| M1P6 = [[Doble filo]]
+| M2P6 = [[Tóxico]]
+| M3P6 = [[Rayo hielo]]
+| M4P6 = [[Surf]]
+}}
+
+==== Pokémon Stadium 2 ====
+; Ronda 1
+{{Equipo
+| generación = 2
+| EdPok = St
+|-
+| P1 = Onix
+| T1P1 = Roca
+| T2P1 = Tierra
+| NvP1 = 50
+| SP1 = ♂
+| ObjP1 = {{O|Garra rápida}} [[Garra rápida]]
+| M1P1 = [[Venganza]]
+| M2P1 = [[Fuerza]]
+| M3P1 = [[Avalancha]]
+| M4P1 = [[Terremoto]]
+|-
+| P2 = Golem
+| T1P2 = Roca
+| T2P2 = Tierra
+| NvP2 = 50
+| SP2 = ♂
+| ObjP2 = {{O|Periscopio}} [[Periscopio]]
+| M1P2 = [[Desenrollar]]
+| M2P2 = [[Avalancha]]
+| M3P2 = [[Magnitud]]
+| M4P2 = [[Rizo defensa]]
+|-
+| P3 = Pinsir
+| T1P3 = Bicho
+| NvP3 = 50
+| SP3 = ♂
+| ObjP3 = {{O|Cinta focus}} [[Cinta focus]]
+| M1P3 = [[Fuerza]]
+| M2P3 = [[Sumisión]]
+| M3P3 = [[Corte furia]]
+| M4P3 = [[Movimiento sísmico]]
+|-
+| P4 = Omastar
+| T1P4 = Agua
+| T2P4 = Roca
+| NvP4 = 50
+| SP4 = ♂
+| ObjP4 = [[Baya milagro]]
+| M1P4 = [[Surf]]
+| M2P4 = [[Mordisco]]
+| M3P4 = [[Ventisca]]
+| M4P4 = [[Poder pasado]]
+|-
+| P5 = Kabutops
+| T1P5 = Agua
+| T2P5 = Roca
+| NvP5 = 50
+| SP5 = ♂
+| ObjP5 = [[Antiparabaya]]
+| M1P5 = [[Surf]]
+| M2P5 = [[Cuchillada]]
+| M3P5 = [[Ronquido]]
+| M4P5 = [[Poder pasado]]
+|-
+| P6 = Forretress
+| T1P6 = Bicho
+| T2P6 = Acero
+| NvP6 = 50
+| SP6 = ♀
+| ObjP6 = [[Baya menta]]
+| M1P6 = [[Desenrollar]]
+| M2P6 = [[Derribo]]
+| M3P6 = [[Gigadrenado]]
+| M4P6 = [[Rizo defensa]]
+}}
+
+; Ronda 2
+{{Equipo
+| generación = 2
+| EdPok = St
+|-
+| P1 = Steelix
+| T1P1 = Acero
+| T2P1 = Tierra
+| NvP1 = 50
+| SP1 = ♂
+| ObjP1 = {{O|Periscopio}} [[Periscopio]]
+| M1P1 = [[Fisura]]
+| M2P1 = [[Retribución]]
+| M3P1 = [[Terremoto]]
+| M4P1 = [[Avalancha]]
+|-
+| P2 = Rhydon
+| T1P2 = Tierra
+| T2P2 = Roca
+| NvP2 = 50
+| SP2 = ♀
+| ObjP2 = {{O|Garra rápida}} [[Garra rápida]]
+| M1P2 = [[Fisura]]
+| M2P2 = [[Terremoto]]
+| M3P2 = [[Avalancha]]
+| M4P2 = [[Doble filo]]
+|-
+| P3 = Slowbro
+| T1P3 = Agua
+| T2P3 = Psíquico
+| NvP3 = 50
+| SP3 = ♀
+| ObjP3 = {{O|Polvo brillo}} [[Polvo brillo]]
+| M1P3 = [[Fisura]]
+| M2P3 = [[Surf]]
+| M3P3 = [[Psíquico]]
+| M4P3 = [[Lanzallamas]]
+|-
+| P4 = Shuckle
+| T1P4 = Bicho
+| T2P4 = Roca
+| NvP4 = 50
+| SP4 = ♂
+| ObjP4 = {{O|Restos}} [[Restos]]
+| M1P4 = [[Rizo defensa]]
+| M2P4 = [[Desenrollar]]
+| M3P4 = [[Velo sagrado]]
+| M4P4 = [[Constricción]]
+|-
+| P5 = Heracross
+| T1P5 = Bicho
+| T2P5 = Lucha
+| NvP5 = 50
+| SP5 = ♂
+| ObjP5 = {{O|Banda focus}} [[Banda focus]]
+| M1P5 = [[Contraataque]]
+| M2P5 = [[Inversión]]
+| M3P5 = [[Megacuerno]]
+| M4P5 = [[Terremoto]]
+|-
+| P6 = Ursaring
+| T1P6 = Normal
+| NvP6 = 50
+| SP6 = ♂
+| ObjP6 = [[Baya menta]]
+| M1P6 = [[Cuchillada]]
+| M2P6 = [[Desenrollar]]
+| M3P6 = [[Rizo defensa]]
+| M4P6 = [[Foco energía]]
+}}
+
+=== Citas ===
+==== En Pokémon Rojo Fuego y Pokémon Verde Hoja ====
+;Antes del combate:
+{{Cita|¡Soy Brock! ¡Líder del gimnasio de Plateada! ¡Creo en la gran resistencia de la roca y en la determinación! ¡Por eso todos mis Pokémon son del [[tipo Roca]]! ¿Todavía quieres desafiarme? Sé que te mueve el orgullo de los entrenadores Pokémon. ¡Muy bien! ¡Enséñame lo que vales!}}
+
+;Al ganar:
+{{Cita|Te he subestimado. ¡Como prueba de tu victoria, aquí tienes la [[Medalla Roca (Kanto)|Medalla Roca]]! ¡Es una medalla oficial de la [[liga Pokémon]]! ¡Hará que tus Pokémon sean mucho más fuertes! ¡Y la técnica del [[destello]] podrá ser utilizada en todo momento!}}
+
+;Tras el combate:
+{{Cita|¡Espera! ¡Lleva esto contigo! ¡La MT incluye un ataque que puede ser enseñado a los Pokémon! ¡Pero sólo puedes usarla una vez! ¡Así que elige con cuidado a qué Pokémon se la enseñas! ¡La [[MT39]] contiene [[tumba rocas]]! ¡Podrás lanzar rocas al rival y bajar su velocidad!}}
+
+Hablando con el después de todo:
+{{Cita|¡En el mundo hay todo tipo de entrenadores! ¡Pareces ser muy hábil entrenando Pokémon! ¡Vete al gimnasio de Celeste y pon a prueba tus habilidades!}}
+
+==== En Pokémon Oro HeartGold y Pokémon Plata SoulSilver ====
+;En el Gimnasio Pokémon de Ciudad Plateada
+*Antes del combate:
+{{Cita|¡Guau! No todos los días nos desafía alguien de Johto. Soy Brock, Líder del Gimnasio de Ciudad Plateada y experto en Pokémon de tipo Roca. Mis Pokémon son insensibles a la mayoría de ataques físicos. Te será muy difícil hacerles daño. ¡Venga!}}
+
+*Al quedarle un solo Pokémon:
+{{Cita|Ja, ja, ja... ¡Me haces cosquillas!}}
+
+*Al perder:
+{{Cita|En esta ocasión tú has sido más fuerte.}}
+
+*Tras perder:
+{{Cita|Mi dura defensa no soportó los ataques de tu equipo Pokémon... Eres más fuerte de lo que pensaba... Toma. Coge esta Medalla. ¡Gracias, (nombre del jugador)! ¡Ha sido un gran combate! Como agradecimiento, voy a darte el movimiento [[avalancha]]. Es un movimiento que en ocasiones puede hacer retroceder al rival. El mundo es enorme. Hay muchos Entrenadores tan fuertes como tú. Espera y verás. Yo también me voy a hacer más fuerte.}}
+
+*Al volver a hablar con él:
+{{Cita|El mundo es enorme. Hay muchos Entrenadores tan fuertes como tú. Espera y verás. Yo también me voy a hacer más fuerte.}}
+
+;Llamadas de [[Pokégear]]
+* Si se le llama el sábado por la noche
+{{cita|Brock al aparato. ¿Cómo vas? Yo estoy como una roca. ¡Dichosos los oídos! ¡Y justo a tiempo! Me empezaba a rascar la panza. ¡Vamos a echar un combate!
+:'''Al responder "No":''' Esto supone para mí un enorme impacto con una roca enorme. Otra vez será...<br/>
+:'''Al responder "Sí":''' ¡Rock and roll! ¡Hay que empezar ya! ¡Vente al Dojo de Ciudad Azafrán! No te confundas con el Gimnasio de Ciudad Plateada, ¿eh?}}
+
+* Si se le llama sin tener cobertura
+{{cita|Esto no se oye. Estos aparatos modernos... Llámame desde otro sitio.}}
+
+* Si se le llama tras haber aceptado la revancha
+{{cita|Brock al aparato. ¿Cómo vas? Yo estoy como una roca. Espero tu llegada en el Dojo de Ciudad Azafrán. Palabra de Entrenador, ¿eh?}}
+
+* Si se le llama en otro momento
+{{cita|Brock al aparato. ¿Cómo vas? Yo estoy como una roca. Los sábados por la noche me va bien. Llámame.}}
+
+;En el [[Dojo Karate]]
+* Antes del combate
+{{cita|¡Muy bien! Tal como acordamos. ¡Prepárate!}}
+
+* Al sacar su último Pokémon
+{{cita|Ja, ja, ja… ¡Me haces cosquillas!}}
+
+* Cuando a su último Pokémon le queda menos de la mitad de los PS
+{{cita|¡Guau! ¡Eso duele!}}
+
+* Al ser derrotado
+{{cita|En esta ocasión tú has sido más fuerte.}}
+
+*Después del combate
+{{cita|He perdido. Se nota que has aprendido mucho en tus viajes.}}
+
+==== En Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee! ====
+;Antes del combate:
+{{Cita|Je, así que has logrado llegar hasta aquí. Soy Brock, el Líder de Gimnasio de ciudad Plateada. ¡Mi voluntad y determinación son tan firmes como una montaña! Y me gusta que eso se refleje en mi equipo. ¡Por eso todos mis Pokémon son de tipo Roca! ¿Aun así quieres desafiarme? Se nota que te impulsa el orgullo típico de los Entrenadores Pokémon. ¡Muy bien! ¡Demuéstrame lo que vales!}}
+
+;Al perder
+{{Cita|Te he subestimado, por lo visto.}}
+
+;Tras perder
+{{Cita|Como prueba de tu victoria, te entrego una de las medallas oficiales de la Liga Pokémon: ¡La Medalla Roca!}}
+
+;Después
+{{Cita|En el mundo hay todo tipo de Entrenador: algunos crían Pokémon, otros los hacen luchar... Yo voy a esforzarme para aprender a criarlos. Supongo que tú quieres seguir fortaleciéndote, así que sería buena idea que te pasaras por el siguiente gimnasio y pusieras a prueba tus dotes como entrenador.}}
+
+== Pokémon Masters EX ==
+{{AP|Brock (Masters EX)}}
+Brock es uno de los personajes jugables de [[Pokémon Masters EX]], apareció por primera vez el día que se liberó el juego al público. En la actualidad, cuenta con cuatro versiones y puede portar tres atuendos:
+* Brock y [[Onix]].
+* Brock (Traje S) y [[Tyranitar]].
+* Brock y [[Kabutops]].
+* Brock (Architraje) y [[Onix]].
+
+<gallery widths="170px">
+Archivo:Brock Masters.png|Brock en su traje habitual.
+Archivo:Brock (Traje S) Masters.png|Brock (Traje S).
+Archivo:Brock (Architraje) Masters.png|Brock (Architraje).
+</gallery>
+
+== En el anime ==
+=== En la serie principal ===
+[[Archivo:LPA02 Brock.png|thumb|220px|Brock en el anime.]]
+{{AP|Brock (anime)}}
+Brock es compañero de viaje de [[Ash Ketchum]] y uno de los protagonistas del [[anime]]. La primera vez que luchó contra Ash, lo hizo como líder del [[Gimnasio de Ciudad Plateada]], venciendo fácilmente al equipo del retador. Más tarde es derrotado por Ash en un combate de revancha. Después del combate, Brock se reencuentra con su padre, personaje que había ayudado a Ash durante todo el capítulo para que él ganara el combate contra Brock. Su padre lo invita a iniciar su viaje para convertirse en criador Pokémon. De esta manera, Brock se convierte en miembro del grupo que viaja junto a Ash en busca de aventuras, desde la primera hasta la decimotercera temporada. Siempre que viaja con Ash intenta ligar con chicas guapas, especialmente con la [[Oficial Jenny/Agente Mara]] o con la [[enfermera Joy]].
+{{-}}
+
+=== En Pokémon: los orígenes ===
+[[Archivo:PO01 Brock.png|thumb|220px|Brock en [[Pokémon: los orígenes]].]]
+Brock aparece en el especial [[Pokémon: los orígenes]] observando escondido el combate entre [[Rojo (Pokémon: los orígenes)|Rojo]] y [[Azul (Pokémon: los orígenes)|Azul]]. Al ver como Rojo pierde, se acerca a él y le da consejos sobre cómo entrenar a Pokémon y también le dice que debería ir a un [[Gimnasio Pokémon]]. Rojo se va al [[Gimnasio de Ciudad Plateada]] y se encuentra a Brock en él, que le dice que es el [[Líder de gimnasio]] y combaten. Brock usa a dos Pokémon. Primero saca a [[Geodude]] y Rojo a [[Charizard de Rojo|Charmander]], pero al ver que estaba en desventaja lo cambia por [[Nidoran♂]] que usa [[doble patada]] y vence a Geodude. Brock saca a [[Onix]], y Nidoran♂ sigue usando doble patada, pero Onix usa [[venganza]] y vence a Nidoran♂. Rojo va sacando a [[Spearow]], [[Pidgey]], [[Rattata]] y luego [[Metapod]] que usa [[disparo demora]] y es derrotado igual que los otros. Rojo al final saca a Charmander y tenía igual salud que Onix pero Charmander usa [[arañazo]] y gana a Onix debido a los hilos de Metapod, que lo ralentizaron. Entonces Brock le entrega la [[Medalla Roca (Kanto)|Medalla Roca]] y la [[MT]] [[venganza]].
+
+==== Pokémon ====
+{{Pokémon personaje
+| iconos = {{I|Geodude}}
+| Pokémon = Geodude
+| imagen = PO01 Geodude de Brock.png
+| tamaño = 210
+| descripción = Lo usa para combatir con el [[Charizard de Rojo|Charmander de Rojo]], pero Rojo lo cambia por su [[Nidoran♂]] que derrota a Geodude. Conoce [[placaje]] ({{Imagen pop-up|imagen = PO01 Placaje.png|tamaño = 200px|descripción = Geodude usando placaje.}})
+}}
+{{Pokémon personaje
+| iconos = {{I|Onix}}
+| Pokémon = Onix
+| imagen = PO01 Onix de Brock.png
+| tamaño = 210
+| descripción = Lo saca después de Geodude y vence a [[Spearow]], [[Pidgey]], [[Rattata]] y luego [[Metapod]] que usa [[disparo demora]] y es derrotado igual que los otros. Rojo al final saca a Charmander y tenía igual salud que Onix pero Charmander usa [[arañazo]] y gana a Onix debido a los hilos de Metapod, que lo ralentizaron. Conoce [[placaje]] ({{Imagen pop-up|imagen = PO01 Onix usando placaje.jpg|tamaño = 200px|descripción = Onix usando placaje.}}), [[venganza]] ({{Imagen pop-up|imagen = PO01 Onix de Brock usando venganza.png|tamaño = 200px|descripción = Onix usando venganza.}}) y [[golpazo]] ({{Imagen pop-up|imagen = PO01 Onix usando golpazo.jpg|tamaño = 200px|descripción = Onix usando golpazo.}})
+}}
+
+==== Voces ====
+{{voces
+| ja = 杉田智和 ''Tomokazu Sugita''
+| in = Johnny Yong Bosch
+| es = Víctor Martínez
+| ha = No fue doblado
+}}
+
+=== En el tráiler de Pokémon Masters ===
+[[Archivo:TAPM01 Brock.png|thumb|220px|Brock en el tráiler.]]
+{{AP|Brock (Masters EX)}}
+'''Brock''' aparece en el [[Pokémon Masters Tráiler animado|tráiler animado de Pokémon Masters]], este se encontraba junto a [[Scottie]] y [[Nanci (Masters EX)|Nanci]] iniciando su aventura por la [[región]] de [[Passio]], durante su recorrido por un bosque se encontraron con [[Erika (Masters EX)|Erika]], una [[modelo]] y una [[chica]] con las cuales tuvieron un combate triple, después de que el equipo de Brock salió victorioso, Erika se unió a su viaje.
+{{-}}
+
+== En el manga ==
+=== Pocket Monsters Special ===
+{{AP|Brock (Pocket Monsters Special)}}
+Brock aparece en el manga [[Pocket Monsters Special]], en los capítulos de la [[Saga Rojo, Verde y Azul]]. Aparece por primera vez en {{CPMS|005}} donde lucha contra [[Red/Rojo]] en un combate de gimnasio. Brock además de ser líder de gimnasio, trabaja como guardia de seguridad en el [[Museo de la Ciencia de Ciudad Plateada]].
+
+=== Pokémon Pocket Monsters ===
+Brock aparece en el manga [[Pokémon Pocket Monsters]], en el [[PPM003]], siendo el líder de gimnasio de [[Ciudad Plateada]]. En su gimnasio cuenta con una amplia colección de Pokémon.
+
+{{Pokémon personaje
+| iconos = {{I|Onix}}
+| Pokémon = Onix
+| imagen = PPM003 Onix de Brock.png
+| descripción = Es el Pokémon que usa en su combate de gimnasio contra [[Isamu Akai]].
+}}
+{{Pokémon personaje
+| iconos = 
+| varios Pokémon = Desconocidos
+| imagen = PPM003 Pokémon inexistentes.png
+| descripción = Brock tiene una gran colección de Pokémon en su gimnasio. Son Pokémon inexistentes.
+}}
+{{Pokémon personaje
+| iconos = {{I|Pikachu}}
+| Pokémon = Pikachu
+| imagen = PPM003 Pikachu de Isamu Akai.png
+| descripción = {{AP|Pikachu de Isamu}}
+Era uno de los Pokémon que tenía en su colección. [[Isamu Akai|Isamu]] y [[Clefairy de Isamu|Clefairy]] derrotan a Brock y toman a Pikachu para unirlo al equipo.
+}}
+
+=== El Cuento Eléctrico de Pikachu ===
+{{AP|Brock (El Cuento Eléctrico de Pikachu)}}
+Brock aparece en el manga [[El Cuento Eléctrico de Pikachu]], en el capítulo [[ETP02]] donde lucha contra Ash Ketchum en un combate de gimnasio.
+
+=== Pocket Monsters Zensho ===
+Brock aparece en el manga [[Pocket Monsters Zensho]], en el [[PMZ02]], en donde lucha contra [[Satoshi (Zensho)|Satoshi]], durante el combate Brock le dice a Satoshi que los Pokémon de [[tipo Fuego]] son débiles contra los Pokémon de [[tipo Roca]] y que no podría ganarle, pero este se sorprende al ser derrotado.
+
+{{Pokémon personaje
+| iconos = {{I|Geodude}} {{I|Dugtrio}}
+| varios Pokémon = [[Geodude]] y [[Dugtrio]]
+| imagen = PMZ02 Brock junto con su Pokémon.png
+| descripción = Son los primeros Pokémon que presenta Brock, el cual se encuentra en su gimnasio.
+}}
+{{Pokémon personaje
+| iconos = {{I|Onix}}
+| Pokémon = Geodude 
+| imagen = PMZ02 Onix.png
+| descripción = Es el tercer Pokémon que presenta Brock, el cual utiliza para el combate contra [[Satoshi (Zensho)|Satoshi]]. Es derrotado por el [[Charizard de Satoshi|Charmander de Satoshi]]. Conoce: [[placaje]] ({{Imagen pop-up | imagen = PMZ02 Onix usando placaje.png| tamaño = 160px}})
+}}
+
+=== Imágenes ===
+<gallery widths="190px">
+Archivo:PMS004 Brock y la Medalla Roca.jpg|'''Brock''' en el manga [[Pocket Monsters Special]].
+Archivo:PPM003 Brock.png|'''Brock''' en el manga [[Pokémon Pocket Monsters]].
+Archivo:ETP02 Brock.png|'''Brock''' en el manga [[El Cuento Eléctrico de Pikachu]].
+Archivo:PMZ02 Brock.png|'''Brock''' en el manga [[Pocket Monsters Zensho]].
+</gallery>
+
+== En el JCC ==
+=== En el JCC Pokémon ===
+Brock aparece en el [[Juego de Cartas Coleccionables Pokémon]] por primera vez como carta de partidario en la expansión [[Gym Heroes (TCG)|Gym Heroes]]. Las cartas en las que aparece Brock son las siguientes:
+
+{{TCG/Encabezado|nombre=Brock|tipo=lucha}}
+{{TCG/Carta|nombre=[[Brock (TCG)|Brock]]|tipo=entrenador|expansión=Gym Heroes (TCG)|rareza=Rara Holo|num=15/132
+|expansión2=Gym Heroes (TCG)|rareza2=Rara|num2=98/132}}
+{{TCG/Carta|nombre=[[Brock's Training Method (TCG)|Brock's Training Method]]|tipo=entrenador|expansión=Gym Heroes (TCG)|rareza=Infrecuente|num=106/132}}
+{{TCG/Carta|nombre=[[Brock's Protection (TCG)|Brock's Protection]]|tipo=entrenador|expansión=Gym Challenge (TCG)|rareza=Rara|num=101/132}}
+{{TCG/Carta|nombre=[[Medalla de Gimnasio (TCG)|Medalla de Gimnasio]]|tipo=objeto|expansión=XY Black Star Promos (TCG)|rareza=Promo|num=XY203}}
+{{TCG/Carta|nombre=[[Valentía de Brock (TCG)|Valentía de Brock]]|tipo=partidario|expansión=XY (TCG): Evoluciones|rareza=Infrecuente|num=74/108
+|expansión2=XY (TCG): Evoluciones|rareza2=Rara Ultra|num2=107/108
+|expansión3=Sol y Luna (TCG): Unión de Aliados|rareza3=Infrecuente|num3=135/181
+|expansión4=Sol y Luna (TCG): Unión de Aliados|rareza4=Rara Ultra|num4=172/181
+|expansión5=Destinos Ocultos (TCG)|rareza5=Rara|num5=53/68}}
+{{TCG/Carta|nombre=[[Gimnasio de Ciudad Plateada de Brock (TCG)|Gimnasio de Ciudad Plateada de Brock]]|tipo=estadio|expansión=Destinos Ocultos (TCG)|rareza=Infrecuente|num=54/68}}
+{{TCG/Carta|nombre=[[Entrenamiento de Brock (TCG)|Entrenamiento de Brock]]|tipo=partidario|expansión=Destinos Ocultos (TCG)|rareza=Rara Holo|num=55/68}}
+{{TCG/Carta|nombre=[[Exploración de Brock (TCG)|{{N|Expedición de Brock|Exploración de Brock}}]]|tipo=partidario|expansión=Escarlata y Púrpura (TCG): Juntos de Aventuras|rareza=Infrecuente|num=146/159
+|expansión2=Escarlata y Púrpura (TCG): Juntos de Aventuras|rareza2=Rara Ultra|num2=179/159}}
+{{TCG/Fin}}
+
+Además, existen varios Pokémon que pertenecen a Brock:
+
+{{TCG/Encabezado|nombre=Pokémon de Brock|tipo=lucha}}
+{{TCG/Carta|nombre=[[Brock's Rhydon (Gym Heroes TCG)|Brock's Rhydon]]|tipo=lucha|expansión=Gym Heroes (TCG)|rareza=Rara Holo|num=2/132}}
+{{TCG/Carta|nombre=[[Brock's Golem (Gym Heroes TCG)|Brock's Golem]]|tipo=lucha|expansión=Gym Heroes (TCG)|rareza=Rara|num=20/132}}
+{{TCG/Carta|nombre=[[Brock's Onix (Gym Heroes 21 TCG)|Brock's Onix]]|tipo=lucha|expansión=Gym Heroes (TCG)|rareza=Rara|num=21/132}}
+{{TCG/Carta|nombre=[[Brock's Rhyhorn (Gym Heroes 22 TCG)|Brock's Rhyhorn]]|tipo=lucha|expansión=Gym Heroes (TCG)|rareza=Rara|num=22/132}}
+{{TCG/Carta|nombre=[[Brock's Sandslash (Gym Heroes TCG)|Brock's Sandslash]]|tipo=lucha|expansión=Gym Heroes (TCG)|rareza=Rara|num=23/132}}
+{{TCG/Carta|nombre=[[Brock's Zubat (Gym Heroes 24 TCG)|Brock's Zubat]]|tipo=planta|expansión=Gym Heroes (TCG)|rareza=Rara|num=24/132}}
+{{TCG/Carta|nombre=[[Brock's Geodude (Gym Heroes 38 TCG)|Brock's Geodude]]|tipo=lucha|expansión=Gym Heroes (TCG)|rareza=Infrecuente|num=38/132}}
+{{TCG/Carta|nombre=[[Brock's Golbat (Gym Heroes TCG)|Brock's Golbat]]|tipo=planta|expansión=Gym Heroes (TCG)|rareza=Infrecuente|num=39/132}}
+{{TCG/Carta|nombre=[[Brock's Graveler (Gym Heroes TCG)|Brock's Graveler]]|tipo=lucha|expansión=Gym Heroes (TCG)|rareza=Infrecuente|num=40/132}}
+{{TCG/Carta|nombre=[[Brock's Lickitung (Gym Heroes TCG)|Brock's Lickitung]]|tipo=incoloro|expansión=Gym Heroes (TCG)|rareza=Infrecuente|num=41/132}}
+{{TCG/Carta|nombre=[[Brock's Geodude (Gym Heroes 66 TCG)|Brock's Geodude]]|tipo=lucha|expansión=Gym Heroes (TCG)|rareza=Común|num=66/132}}
+{{TCG/Carta|nombre=[[Brock's Mankey (Gym Heroes 67 TCG)|Brock's Mankey]]|tipo=lucha|expansión=Gym Heroes (TCG)|rareza=Común|num=67/132}}
+{{TCG/Carta|nombre=[[Brock's Mankey (Gym Heroes 68 TCG)|Brock's Mankey]]|tipo=lucha|expansión=Gym Heroes (TCG)|rareza=Común|num=68/132}}
+{{TCG/Carta|nombre=[[Brock's Onix (Gym Heroes 69 TCG)|Brock's Onix]]|tipo=lucha|expansión=Gym Heroes (TCG)|rareza=Común|num=69/132}}
+{{TCG/Carta|nombre=[[Brock's Rhyhorn (Gym Heroes 70 TCG)|Brock's Rhyhorn]]|tipo=lucha|expansión=Gym Heroes (TCG)|rareza=Común|num=70/132}}
+{{TCG/Carta|nombre=[[Brock's Sandshrew (Gym Heroes 71 TCG)|Brock's Sandshrew]]|tipo=lucha|expansión=Gym Heroes (TCG)|rareza=Común|num=71/132}}
+{{TCG/Carta|nombre=[[Brock's Sandshrew (Gym Heroes 72 TCG)|Brock's Sandshrew]]|tipo=lucha|expansión=Gym Heroes (TCG)|rareza=Común|num=72/132}}
+{{TCG/Carta|nombre=[[Brock's Vulpix (Gym Heroes TCG)|Brock's Vulpix]]|tipo=fuego|expansión=Gym Heroes (TCG)|rareza=Común|num=73/132}}
+{{TCG/Carta|nombre=[[Brock's Zubat (Gym Heroes 74 TCG)|Brock's Zubat]]|tipo=planta|expansión=Gym Heroes (TCG)|rareza=Común|num=74/132}}
+{{TCG/Carta|nombre=[[Brock's Ninetales (Gym Challenge TCG)|Brock's Ninetales]]|tipo=fuego|expansión=Gym Challenge (TCG)|rareza=Rara Holo|num=3/132}}
+{{TCG/Carta|nombre=[[Brock's Dugtrio (Gym Challenge TCG)|Brock's Dugtrio]]|tipo=lucha|expansión=Gym Challenge (TCG)|rareza=Rara|num=22/132}}
+{{TCG/Carta|nombre=[[Brock's Graveler (Gym Challenge TCG)|Brock's Graveler]]|tipo=lucha|expansión=Gym Challenge (TCG)|rareza=Infrecuente|num=34/132}}
+{{TCG/Carta|nombre=[[Brock's Primeape (Gym Challenge TCG)|Brock's Primeape]]|tipo=lucha|expansión=Gym Challenge (TCG)|rareza=Infrecuente|num=35/132}}
+{{TCG/Carta|nombre=[[Brock's Sandslash (Gym Challenge TCG)|Brock's Sandslash]]|tipo=lucha|expansión=Gym Challenge (TCG)|rareza=Infrecuente|num=36/132}}
+{{TCG/Carta|nombre=[[Brock's Vulpix (Gym Challenge TCG)|Brock's Vulpix]]|tipo=fuego|expansión=Gym Challenge (TCG)|rareza=Infrecuente|num=37/132}}
+{{TCG/Carta|nombre=[[Brock's Diglett (Gym Challenge TCG)|Brock's Diglett]]|tipo=lucha|expansión=Gym Challenge (TCG)|rareza=Común|num=67/132}}
+{{TCG/Carta|nombre=[[Brock's Geodude (Gym Challenge TCG)|Brock's Geodude]]|tipo=lucha|expansión=Gym Challenge (TCG)|rareza=Común|num=68/132|Última=Sí}}
+{{TCG/Fin}}
+
+=== En el JCC Pokémon Pocket ===
+Brock aparece en el [[Juego de Cartas Coleccionables Pokémon Pocket]] como carta de partidario en la expansión [[Genes Formidables]]. Las cartas en las que aparece Brock son las siguientes:
+
+{{TCGP/Encabezado|nombre=Brock|tipo=lucha}}
+{{TCGP/Carta|nombre=[[Brock (TCG Pocket)|Brock]]|tipo=partidario|expansión=Genes Formidables (TCG Pocket)|rareza=Rombo x2|num=224/226
+|expansión2=Genes Formidables (TCG Pocket)|rareza2=Estrella x2|num2=271/226}}
+{{TCGP/Fin}}
+
+== Curiosidades ==
+* En el juego [[Pokémon Ranger: Sombras de Almia]], hay un personaje que es casi idéntico a Brock, quien, en la versión en inglés del juego, se llama ''Brook'' (sin embargo, en español se llama [[Ribero]]).
+* En Pokémon Rojo, Azul, Amarillo, Rojo Fuego y Verde Hoja un hombre en el [[Monte Moon]] dice que Brock suele ir allí a buscar fósiles. Esto explica como Brock obtuvo a [[Kabutops]] y [[Omastar]] en Oro, Plata y Cristal, aunque ya no había laboratorio entonces (encontrando los fósiles y reviviéndolos poco después de haberlo vencido en el gimnasio).
+* En los juegos de [[Pokémon Stadium|Pokémon Stadium 1]] y [[Pokémon Stadium 2|2]] tiene Pokémon en sus equipos que son referencias a Pokémon que ha atrapado o tenido temporalmente su [[Brock (anime)|contraparte]] del anime:
+**[[Onix]]/[[Steelix]].
+**[[Vulpix]]/[[Ninetales]].
+**[[Golbat]]
+**[[Forretress]]
+**[[Dugtrio]] ([[EP985]])
+* En [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver]], pide un [[Bonsly]] por un [[Rhyhorn]], lo cual, es una referencia al [[anime]], ya que [[Brock (anime)|Brock]] atrapa un [[Sudowoodo de Brock|Bonsly]] cerca de [[Ciudad Fucsia]] en la [[novena temporada]] ([[EP433]]).
+* En los primeros diseños de [[Ken Sugimori]], Brock era pelirrojo, y este rasgo se conservó en algunas ilustraciones del manga [[Pocket Monsters Special]].
+* A pesar de ser líder de [[tipo Roca]], la [[MT]] que te entrega en la [[Primera generación|primera]] y [[séptima generación]] es de tipo normal.
+
+== Etimología y otros idiomas ==
+{| class="wiki"
+|- class="encabezado"
+! Idioma
+! Nombre
+! Origen
+|-
+| Japonés || {{ja|タケシ|Takeshi}} (''Takeshi'') || De take {{ja|竹|take}}, bambú en japonés, 岳 ''take'' (pico de montaña), 武し ''takeshi'' (valentía) y 石 ''ishi'' (piedra).
+|-
+| Inglés, español e italiano || Brock || De ''rock'', roca en inglés.
+|-
+| Alemán || Rocko || Igual que en inglés.
+|-
+| Francés || Pierre || De ''pierre'', piedra en francés.
+|-
+| Coreano || 웅 (''Ung'') || De 웅, valiente en coreano.
+|-
+| Chino simplificado || rowspan="2" | 小剛 (''Xiǎo Gāng'') || rowspan="2" | De 剛, duro en chino.
+|-
+| Chino tradicional
+|}
+
+== Anotaciones ==
+<references />
+
+{{Líderes de Kanto|Anime = No}}
+
+[[de:Rocko]]
+[[en:Brock]]
+[[fr:Pierre (Kanto)]]
+[[it:Brock]]
+[[ja:タケシ]]
+[[zh:小剛]]

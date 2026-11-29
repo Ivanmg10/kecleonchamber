@@ -1,0 +1,1589 @@
+{{Artículo destacado beta}}
+{{Cuadro Pokémon
+| nombre = Pikachu
+| nombrejaponés = {{ja|ピカチュウ|Pikachū}} (Pikachu)
+| númeronacional = 025
+| nacionalanterior = Arbok
+| nacionalsiguiente = Raichu
+| númerojohto = 022
+| johtoanterior = Pichu
+| johtosiguiente = Raichu
+| númerohoenn = 156
+| hoennanterior = Pichu
+| hoennsiguiente = Raichu
+| númerohoenn2 = 163
+| hoennanterior2 = Pichu
+| hoennsiguiente2 = Raichu
+| númerosinnoh = 104
+| sinnohanterior = Pichu
+| sinnohsiguiente = Raichu
+| númerojohto2 = 022
+| johtoanterior2 = Pichu
+| johtosiguiente2 = Raichu
+| númerokalos = 036
+| zonakalos = Centro
+| kalosanterior = Pichu
+| kalossiguiente = Raichu
+| númeroalola = 025
+| alolaanterior = Pichu
+| alolasiguiente = Raichu de Alola{{!}}Raichu
+| númeroalola2 = 032
+| alolaanterior2 = Pichu
+| alolasiguiente2 = Raichu de Alola{{!}}Raichu
+| númerogalar = 194
+| galaranterior = Pichu
+| galarsiguiente = Raichu
+| númerogalar2 = 085
+| galaranterior2 = Pichu
+| galarsiguiente2 = Raichu
+| númerohisui = 056
+| hisuianterior = Pichu
+| hisuisiguiente = Raichu
+| númeropaldea = 074
+| paldeaanterior = Pichu
+| paldeasiguiente = Raichu
+| númeropaldea2 = 021
+| paldeaanterior2 = Pichu
+| paldeasiguiente2 = Raichu
+| númeroza = 053
+| zaanterior = Pichu
+| zasiguiente = Raichu
+| pronunciación = /pi.ˈka.chu/<ref>Según la [[Pokédex 3D Pro]].</ref><ref>En el doblaje mexicano de [[EP01|¡Pokémon, yo te elijo!]]</ref><ref>En el doblaje argentino de [[P06|Jirachi y los deseos]] y [[P07| El destino de Deoxys]]</ref> {{ES}}<br>/ˈpi.ka.chu/ {{HA}}
+| categoría = Ratón
+| tipo1 = Eléctrico
+| habilidad1 = [[Electricidad Estática]]
+| habilidad3 = [[Pararrayos]]
+| peso = 6,0
+| altura = 0,4
+| grupohuevo1 = Campo
+| grupohuevo2 = Hada
+| macho = 50
+| hembra = 50
+| color = Amarillo
+| generación = Primera
+| forma corporal = 8
+}}
+
+'''Pikachu''' ('''{{ja|ピカチュウ|Pikachū}} ''Pikachu''''' en japonés) es un Pokémon de [[tipo Eléctrico]] introducido en la [[primera generación]]. Es el Pokémon más conocido de la historia, mayormente por ser el acompañante del protagonista del [[anime]], [[Ash Ketchum]], y la mascota representante de la franquicia [[Pokémon]]. Es el [[Pokémon inicial]] que usan los entrenadores que empiezan su aventura en la región de [[Kanto]] en [[Pokémon Amarillo]] y [[Pokémon: Let's Go, Pikachu!]]. A partir de la [[segunda generación]] es la evolución de [[Pichu]].
+
+== Etimología ==
+Su nombre proviene de las palabras japonesas ピカピカ ''pikapika'' (onomatopeya japonesa de algo chispeante) y también en los pikas de montaña. Y チューチュー ''chuchu'' (onomatopeya japonesa para el sonido de los ratones).
+
+== Biología ==
+[[Archivo:Manada de Pikachu Pokécology.jpg|miniaturadeimagen|left|Manada de Pikachu reunidos en un bosque.]]
+Pikachu es un pequeño Pokémon cuya morfología se encuentra basada en un roedor. Aunque su nombre y su categoría hagan alusión a un ratón, según su diseñadora, sus mejillas están basadas en las de una ardilla. Su cuerpo es de color amarillo con dos rayas marrones en su espalda y en la base de la cola. La punta de sus orejas de color negro, y presenta un gran círculo rojo en cada una de sus mejillas. Tiene una cola con forma de rayo si es macho y en forma de corazón si es hembra.
+
+Pikachu almacena una gran cantidad de electricidad en las bolsas que tiene en sus mejillas. Estas parecen cargarse eléctricamente durante la noche mientras duerme. En ocasiones libera electricidad estando medio dormido, como si soñara que lanza descargas eléctricas. A veces suelta unas pequeñas descargas cuando se acaba de despertar. Las mejillas de Pikachu también pueden ser recargadas mediante una descarga eléctrica dada por otro Pikachu. Es un Pokémon muy curioso, por lo que se puede ver cerca de asentamientos humanos.
+
+El hábitat principal de Pikachu es el bosque, alejado de las poblaciones humanas, donde puede encontrar [[baya]]s las cuales tuesta con su electricidad, por lo que si se encuentra una baya chamuscada tirada en el suelo, es muy probable que haya sido obra de Pikachu. Le gusta vivir en grupos, donde siempre mantienen la cola en alto para vigilar. En esta pose puede ser fácilmente alcanzado por algún rayo y si se siente amenazado o es molestado liberará toda la electricidad almacenada. La energía liberada de varios individuos juntos es capaz de generar tormentas eléctricas.
+{{-|left}}
+
+=== Origen ===
+En una entrevista<ref>[http://www.yomiuri.co.jp/fukayomi/ichiran/20180501-OYT8T50139.html Entrevista original (en japonés)].<br>[http://www.siliconera.com/2018/05/03/pikachu-originally-second-evolution-called-gorochu-large-fangs-two-horns/ Traducción de la entrevista al inglés]<br>[http://web.archive.org/web/20181028035632/https://www.pokemon.com/es/noticias-pokemon/charla-con-los-creadores-de-pikachu/ ''Charla con los creadores de Pikachu'' (entrevista en español)].</ref> el 2 de mayo de 2018, se revela que Pikachu fue concebido inicialmente como un [[wikipedia:es:Daifuku|daifuku]]. [[Atsuko Nishida]], diseñadora gráfica que ha participado en el diseño de algunos personajes de otras franquicias, recibió el encargo de diseñar un Pokémon "adorable", de tipo eléctrico y con 2 evoluciones. Su diseño lo hizo directamente en un programa de dibujo en pixeles y empezó pensando en un daifuku alargado. Para intentar hacerlo más adorable, le incorporó mejillas de ardilla (quería tener una como mascota), ya que las ardillas acostumbran a guardar comida en sus mofletes, y una cola en forma de rayo por su tipo eléctrico. Los juegos de Game Boy no tenían colores, pero pensando en la [[wikipedia:es:Super Game Boy|Super Game Boy]], decidieron usar el color amarillo representando su tipo eléctrico.
+
+No recuerdan el por qué de la terminación ''-chu'' del nombre, pero no tenía relación con los ratones cuando pensaron en el nombre. Sin embargo, otros en el equipo se guiaron por la idea de que era un ratón debido a su nombre, y su diseño final terminó siendo el de un ratón.
+
+[[Kōji Nishino]], encargado del diseño de juego, le gustó tanto Pikachu que quería que pocos jugadores lo pudieran encontrar, de allí que su ratio de aparición en los juegos fue muy bajo, aunque eso hizo que más gente deseara tenerlo.
+
+Inicialmente iba a tener 2 evoluciones: Pikachu, [[Raichu]] y ''Gorochu'', pero esta última evolución se descartó para conservar el equilibrio en la jugabilidad frente a otros Pokémon.
+
+=== Diferencia de sexo ===
+{{Diferencia de sexo|Pikachu|Sí|Las hembras tienen un corte curvo al final de la cola, lo que le da forma similar a un corazón. En los machos, el final de la cola es recto.}}
+
+=== Formas ===
+==== Pikachu coqueta ====
+{{AP|Pikachu coqueta}}
+En [[Pokémon Rubí Omega y Pokémon Zafiro Alfa]] existe una variedad especial y exclusiva de Pikachu llamada [[Pikachu coqueta]], la cual tiene un característico corazón negro al final de su cola. Puede obtenerse tras haber participado en el primer [[Concurso Pokémon]]. Siempre es hembra y posee la habilidad [[Pararrayos]].
+
+Al ser chico se recibe una Pikachu roquera y si es chica, una Pikachu superstar, aunque se puede cambiar de ropa posteriormente en el camerino y con ello el movimiento especial que puede aprender. La Pikachu coqueta es incapaz de evolucionar a Raichu y también es incapaz de criar.
+
+{| class="galeria"
+|- class="encabezado"
+| colspan="6" | '''[[Pikachu]]'''
+|- class="encabezado"
+| width="120px" | '''Coqueta'''
+| width="105px" | '''Roquera'''
+| width="105px" | '''Erudita'''
+| width="105px" | '''Superstar'''
+| width="105px" | '''Aristócrata'''
+| width="105px" | '''Enmascarada'''
+|-
+| [[Archivo:Pikachu coqueta ROZA.png]]
+| [[Archivo:Pikachu roquera.png|105px]]<br>{{cualidad|carisma}}<br>[[Puño meteoro]]
+| [[Archivo:Pikachu erudita.png|105px]]<br>{{cualidad|ingenio}}<br>[[Campo eléctrico]]
+| [[Archivo:Pikachu superstar.png|105px]]<br>{{cualidad|dulzura}}<br>[[Beso drenaje]]
+| [[Archivo:Pikachu aristócrata.png|105px]]<br>{{cualidad|belleza}}<br>[[Chuzos]]
+| [[Archivo:Pikachu enmascarada.png|105px]]<br>{{cualidad|dureza}}<br>[[Plancha voladora]]
+|}
+
+==== Pikachu con gorra ====
+{{AP|Pikachu con gorra}}
+En [[Pokémon Sol y Pokémon Luna]] se introduce una variedad especial de Pikachu llamada [[Pikachu con gorra]], la cual lleva puesta una de las gorras de [[Ash Ketchum]] y puede obtenerse mediante [[Evento Pokémon|evento]].
+
+En [[Pokémon Ultrasol y Pokémon Ultraluna]] se añade el Pikachu compañero.
+
+En [[Pokémon Espada y Pokémon Escudo]] se añade el Pikachu trotamundos.
+
+{| class="galeria"
+|- class="encabezado"
+| colspan="8" | '''[[Pikachu]]'''
+|- class="encabezado"
+| width="105px" | '''Original'''
+| width="105px" | '''Hoenn'''
+| width="105px" | '''Sinnoh'''
+| width="105px" | '''Teselia'''
+|-
+| [[Archivo:Pikachu original.png|105px]]
+| [[Archivo:Pikachu Hoenn.png|105px]]
+| [[Archivo:Pikachu Sinnoh.png|105px]]
+| [[Archivo:Pikachu Teselia.png|105px]]
+|- class="encabezado"
+| width="105px" | '''Kalos'''
+| width="105px" | '''Alola'''
+| width="105px" | '''Compañero'''
+| width="105px" | '''Trotamundos'''
+|-
+| [[Archivo:Pikachu Kalos.png|105px]]
+| [[Archivo:Pikachu Alola.png|105px]]
+| [[Archivo:Pikachu compañero.png|105px]]
+| [[Archivo:Pikachu trotamundos.png|105px]]
+|}
+
+==== Pikachu Gigamax ====
+En [[Pokémon Espada y Pokémon Escudo]], con la introducción del fenómeno [[Gigamax]], algunos Pikachu especiales son capaces de transformarse durante los combates en '''Pikachu Gigamax'''.
+
+Pikachu Gigamax se ha vuelto tan poderoso que puede producir tanta energía como una central eléctrica. Pero usar toda esa energía para abastecer los hogares de Galar no parece viable, pues Pikachu solo puede gigamaxizarse durante un tiempo limitado. Almacena en la cola toda la electricidad que genera en las bolsas de las mejillas. En los combates golpea a sus rivales con la cola y les propicia una descarga eléctrica con la potencia de un rayo.<ref>Teniendo una copia guarda en la Nintendo Switch de [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!|Pokémon: Let's Go, Pikachu!]]</ref>
+
+Todos los movimientos de [[tipo Eléctrico]] usados por Pikachu Gigamax se transformarán en el movimiento [[gigatronada]], que causa daño a un oponente y [[paralizado|paraliza]] a todos los Pokémon rivales.
+
+La apariencia Gigamax de Pikachu se asemeja considerablemente a la que tenía en las ilustraciones de los videojuegos de las dos primeras generaciones.
+
+{| class="evolucion"
+| [[Archivo:Pikachu.png|110px|Pikachu]]<br>'''Pikachu [[Archivo:Icono factor Gigamax.png|25px]]'''<br>Altura: 0,4 m<br/>[[Archivo:Grito de Pikachu.ogg]]
+| class="flecha" | [[Gigamax]]
+| [[Archivo:Pikachu Gigamax.png|180px|Pikachu Gigamax]]<br>'''Pikachu Gigamax'''<br>Altura: Más de 21,0 m<br>Movimiento Gigamax: [[Gigatronada]]<br/>[[Archivo:Grito de Pikachu Gigamax.ogg]]
+|}
+
+==== Palidachu ====
+{{AP|Palidachu}}
+En [[Pokémon Pokopia]] se introduce un Pikachu llamado "[[Palidachu]]". Su piel es pálida y casi fantasmal, además de poseer una cola pequeña.
+
+{| class="galeria"
+|- class="encabezado"
+! Palidachu
+|-
+| [[Archivo:Palidachu.png|150px|[[Palidachu]]]]
+|}
+
+==== {{n|Sr. Vientachu|Sr. Ventachu}} y {{n|Sra. Olachu|Sra. Oleachu}} ====
+En [[Pokémon Viento y Pokémon Oleaje]] se introducen 2 Pikachu que desempeñan un rol desconocido en la historia:
+
+* '''Sr. Vientachu''', en Hispanoamérica, o '''Sr. Ventachu''', en España, ('''''Mr. Windychu''''' en inglés; '''{{ja|カゼピカくん|Kazepika-kun}} ''Kazepika-kun''''' en japonés).
+* '''Sra. Olachu''', en Hispanoamérica, o '''Sra. Oleachu''', en España, ('''''Ms. Wavychu''''' en inglés; '''{{ja|ナミピカちゃん|Namipika-chan}} ''Namipika-chan''''' en japonés).
+
+{| class="galeria"
+|- class="encabezado"
+! {{n|Sr. Vientachu|Sr.Ventachu}}
+! {{n|Sra. Olachu|Sra. Oleachu}}
+|-
+| [[Archivo:Sr. Ventachu.png|150px|{{n|Sr. Vientachu|Sr.Ventachu}}]]
+| [[Archivo:Sra. Oleachu.png|150px|{{n|Sra. Olachu|Sra. Oleachu}}]]
+|}
+
+== Evolución ==
+[[Pichu]] [[Evolución|evoluciona]] a Pikachu subiendo un [[nivel]] y teniendo alta [[amistad]] con su entrenador (220 hasta la [[séptima generación]] y 160 a partir de la [[octava generación]]). Pikachu evoluciona a:
+* [[Raichu]] exponiéndolo a una [[piedra trueno]] fuera de [[Alola]], incluyendo el [[ultraespacio]] (no se puede [[Evolución#Cancelación de la evolución|cancelar]] la evolución). [[Raichu]] no evoluciona.
+* [[Raichu de Alola]] exponiéndolo a una [[piedra trueno]] en [[Alola]] (no se puede [[Evolución#Cancelación de la evolución|cancelar]] la evolución). [[Raichu de Alola]] no evoluciona.
+Los Pikachu con factor Gigamax no pueden evolucionar.
+
+{| class="evolucion"
+|-
+| rowspan="2" style="vertical-align:middle;" | [[Archivo:Pichu.png|65px|Pichu]]<br>[[Pichu]]
+| rowspan="2" class="flecha" | [[Amistad]] + nivel
+| rowspan="2" style="vertical-align:middle;" | [[Archivo:Pikachu.png|90px|Pikachu]]<br>Pikachu
+| class="flecha" | [[Piedra trueno]] {{O|Piedra trueno|Ed=EP}}<br>(fuera de [[Alola]])
+| [[Archivo:Raichu.png|130px|Raichu]]<br>[[Raichu]]
+|-
+| class="flecha" | [[Piedra trueno]] {{O|Piedra trueno|Ed=EP}}<br>(en [[Alola]])
+| [[Archivo:Raichu de Alola.png|120px|Raichu]]<br>[[Raichu de Alola]]
+|}
+
+== Otros datos ==
+
+{{Otros datos
+| generación = 1
+<!-- Videojuegos principales -->
+| iconos = <div style="text-align:right">{{S|Pikachu|Ed = Icono|link = No}} [[Archivo:Pikachu Gigamax icono G8.png|55px]] {{S|Pikachu original|Ed = Icono|link = No}} {{S|Pikachu Hoenn|Ed = Icono|link = No}} {{S|Pikachu Sinnoh|Ed = Icono|link = No}}<br>{{S|Pikachu Teselia|Ed = Icono|link = No}} {{S|Pikachu Kalos|Ed = Icono|link = No}} {{S|Pikachu Alola|Ed = Icono|link = No}} {{S|Pikachu compañero|Ed = Icono|link = No}} {{S|Pikachu trotamundos|Ed = Icono|link = No}}</div>
+| exp = 1.000.000
+| valoración = medio
+| ratioC = 190
+| amistad = 50 (70 antes de la [[octava generación]])
+| eclosión = 2.560
+| hábitat = Bosque
+| objeto = [[Baya (objeto)|Baya]] (100% intercambiado de [[Pokémon Rojo y Pokémon Azul]] a {{OPC}})
+| objeto2 = {{O|Bola luminosa}} [[Bolaluminosa]] (100% intercambiado de [[Pokémon Amarillo]] a {{OPC}})
+| objeto3 = {{O|Aranja}} [[Baya Aranja]] (50% {{RZE}}/{{DPPt}}/{{HGSS}})
+| objeto4 = {{O|Bola luminosa}} [[Bola luminosa]] (5% {{RZE}}/{{DPPt}}/{{HGSS}}/{{XY}}/{{ROZA}}/{{SL}}/{{EpEc}}/{{EsPu}})
+<!-- Pokéathlon -->
+| velocidad = 4
+| poder = 4
+| técnica = 4
+| resistencia = 4
+| salto = 4
+<!-- Pokémon Ranger -->
+| nfloresta = 023
+| nalmia = 002
+| noblivia = 005
+| mcfloresta = Recargar [[Archivo:Movimiento de campo recargar.svg]] [[Archivo:Movimiento de campo recargar.svg]]
+| mcalmia = Recargar P3 [[Archivo:Movimiento de campo recargar de potencia 3.png|Movimiento de campo recargar de potencia 3]]
+| mcoblivia = Recargar P3 [[Archivo:Movimiento de campo recargar de potencia 3.png|Movimiento de campo recargar de potencia 3]]
+| pokéayuda1 = Eléctrico
+| pokéayuda2 = Recargar
+| pokéayuda3 = Recargar 
+| grupo1 = Eléctrico
+| grupo2 = Eléctrico
+| grupo3 = Eléctrico
+<!-- Pokémon Mundo Misterioso -->
+| masa = 1
+| ratioR1 = -19%
+| ratioR2 = 8.2%
+| gci = D
+| difgen = s
+<!-- Pokémon GO -->
+| pokémonGO = Sí
+| tablagoespecial = {{Otros datos/Pokémon GO/Pikachu}}
+<!-- Pokémon Conquest -->
+| conquest = Sí
+| # conquest = 16
+| ataque conquest = 1
+| velocidad conquest = 4
+| defensa conquest = 1
+| PS conquest = 1
+| rango conquest = 3
+| hab1 conquest = Electricidad estática 
+| hab2 conquest =  Celebración 
+| hab3 conquest = Pararrayos
+| mov conquest = Rayo
+| guerrero1 conquest = Akizane
+| guerrero1# conquest =6
+| guerrero2 conquest = Sōrin
+| guerrero2# conquest =2
+| jefe1 conquest = Hanbei 
+}}
+
+== Descripción Pokédex ==
+{{Pokédex
+| rojoyazul = Cuando varios de estos Pokémon se juntan, su energía puede causar fuertes tormentas.
+| amarillo = Mantiene su cola en alto para vigilar. Si das un tirón a su cola, querrá morderte.
+| oro = Este inteligente Pokémon tuesta las duras bayas con electricidad para hacerlas más comestibles.
+| plata = Levanta su cola para vigilar los alrededores. A veces, puede ser alcanzado por un rayo en esa pose.
+| cristal = Cuando se enfada, este Pokémon descarga la energía que almacena en el interior de los mofletes.
+| rubí = Cada vez que Pikachu se encuentra con algo nuevo, le lanza una sacudida eléctrica. Si ves alguna baya chamuscada, seguro que ha sido Pikachu; a veces no controla la intensidad de la descarga.
+| zafiro = Este Pokémon tiene unas bolsas en las mejillas donde almacena electricidad. Parece ser que se recargan por la noche, mientras Pikachu duerme. A veces, cuando se acaba de despertar y está aún medio dormido, descarga un poco.
+| esmeralda = Tiene unas bolsas en las mejillas en las que almacena electricidad. Cuando la libera de golpe, la potencia de la descarga es igual a la de un rayo.
+| rojofuego = Las bolsas de las mejillas están llenas de electricidad, que libera cuando se siente amenazado.
+| verdehoja = rojoyazul
+| diamante = Cuando se siente amenazado, las bolsas de sus mejillas emiten chisporroteos de electricidad.
+| perla = Vive en grupo en los bosques. Almacena electricidad en las bolsas de sus mejillas.
+| platino = A veces utiliza la electricidad de sus mejillas para recargar a un Pikachu amigo que esté débil.
+| oro heartgold = oro
+| plata soulsilver = plata
+| negro = platino
+| blanco = platino
+| negro 2 = platino
+| blanco 2 = platino
+| x = plata
+| y = rojofuego
+| rubí omega = Cada vez que un Pikachu se encuentra con algo nuevo, le lanza una descarga eléctrica. Cuando se ve alguna baya chamuscada, es muy probable que sea obra de un Pikachu, ya que a veces no controlan la intensidad de la descarga.
+| zafiro alfa = zafiro
+| sol = Recientemente se ha presentado un proyecto para reunir numerosos Pikachu y crear con ellos una central eléctrica.
+| luna = Pikachu almacena electricidad en su cuerpo. Si no la libera de vez en cuando y se desfoga, puede sufrir estrés.
+| ultrasol = Acumulan electricidad de forma natural. Los bosques donde habitan en grupos están en peligro constante de ser alcanzados por rayos.
+| ultraluna = Mientras duerme, acumula electricidad en las bolsas de sus mejillas. Si no logra conciliar el sueño, solo puede emitir débiles descargas.
+| lgpe = Los bosques son su hábitat natural. En las bolsas de las mejillas acumula electricidad, por lo que quien las toque puede recibir una descarga.
+| espada = * '''Pikachu:''' Cuanto más potente es la energía eléctrica que genera este Pokémon, más suaves y elásticas se vuelven las bolsas de sus mejillas.
+* '''Pikachu Gigamax:''' La energía del fenómeno Gigamax ha hecho que su cuerpo se expanda y que su cola pueda estirarse hasta alcanzar el cielo.
+| escudo = * '''Pikachu:''' Los miembros de esta especie se saludan entre sí uniendo sus colas y transmitiéndose corriente eléctrica.
+* '''Pikachu Gigamax:''' Un golpe con su cola en forma de rayo puede propinar al rival una descarga eléctrica con una intensidad comparable a la de un relámpago.
+| diamante brillante = Habita en bosques, donde forma grupos con sus congéneres. Almacena electricidad en las bolsas de las mejillas.
+| perla reluciente = Cuando se pone en alerta, las bolsas de sus mejillas emiten chisporroteos de electricidad.
+| leyendas Arceus = Acumula electricidad en las bolsas que tiene en las mejillas. Habita en los bosques, donde tuesta con gran astucia las duras bayas que encuentra para comérselas.
+| escarlata = Cuando se enfada, este Pokémon descarga la energía que almacena en el interior de las bolsas de las mejillas.
+| púrpura = rojoyazul
+| leyendas ZA = {{n|Las bolsas de sus mejillas están llenas de electricidad, que libera cuando se siente amenazado.|Las bolsas de las mejillas están llenas de electricidad, que libera cuando se siente amenazado.}}
+| stadium = Vive en bosques, lejos de la gente. Almacena electricidad en sus carrillos para eliminar a un enemigo si es atacado.
+| stadium 2 = '''Pokémon Oro insertado''': Levanta su cola para vigilar los alrededores. A veces, puede ser alcanzado por un rayo en esa pose.
+'''Pokémon Plata insertado''': Este inteligente Pokémon tuesta las duras bayas con electricidad para hacerlas más comestibles.
+| go = * '''Pikachu:''' Cada vez que un Pikachu se encuentra con algo nuevo, le lanza una descarga eléctrica. Cuando se ve alguna baya chamuscada, es muy probable que sea obra de un Pikachu, ya que a veces no controlan la intensidad de la descarga.
+* '''Pikachu Gigamax:''' {{N|La energía del fenómeno Gigamax hizo que su cuerpo se expandiera tanto que su cola puede alcanzar el cielo.|La energía del fenómeno Gigamax ha hecho que su cuerpo se expanda y que su cola pueda estirarse hasta alcanzar el cielo.}}
+| ranger = Pikachu descarga electricidad para recargar el Capturador.
+| ranger2 = Descarga electricidad para atacar.
+| ranger3 = Restaura la energía del Capturador.
+| pinballrz = rubí
+| new snap = Mientras duermen, generan electricidad y la almacenan en las bolsas que tienen en las mejillas. Son Pokémon de naturaleza curiosa, así que se ven a menudo por el campamento base.
+| masters = Acumulan electricidad de forma natural. Los bosques donde habitan en grupos están en peligro constante de ser alcanzados por rayos.
+| sleep = Mientras duerme, acumula electricidad en las bolsas de las mejillas. En ocasiones, la libera estando medio dormido, como si soñara que lanza descargas eléctricas.
+| pokopia = * '''Pikachu''': Cuanto más potente es la energía eléctrica que genera este Pokémon, más suaves y elásticas se vuelven las bolsas de sus mejillas.
+* '''Palidachu''': Este Pokémon compartía su electricidad a sus amigos cuando se enfermaban. Que su estructura física cambió y dejó de hacer electricidad.
+}}
+
+=== En el anime ===
+{{DA/Encabezado}}
+{{DA/Descripción|Dawn/Maya|471|ES = Pikachu, el Pokémon ratón. Puede generar ataques eléctricos desde los coloretes eléctricos localizados en sus mejillas.|HA = Pikachu, el Pokémon ratón. Puede generar ataques eléctricos en las bolitas que tiene en ambas mejillas.}}
+{{DA/Descripción|Trip|661|ES = Pikachu, el Pokémon ratón y forma evolucionada de [[Pichu]]. La cola de Pikachu a veces es alcanzada por relámpagos, cuando la levanta para investigar su entorno.|HA = Pikachu, el Pokémon ratón y la forma evolucionada de [[Pichu]]. La cola de Pikachu puede ser alcanzada por rayos, ya que la levanta para revisar su entorno.}}
+{{DA/Descripción|Cameron|755|ES = Pikachu, el Pokémon ratón y forma evolucionada de [[Pichu]]. Pikachu puede ayudar a otros Pikachu que se sientan débiles compartiendo su corriente eléctrica.|HA = Pikachu, el Pokémon ratón y la forma evolucionada de [[Pichu]]. Ayuda a otros Pikachu que se sienten débiles compartiendo su corriente eléctrica.}}
+{{DA/Descripción|RotomDex|946|ES = Pikachu, Pokémon ratón. Es de [[tipo Eléctrico]]. Es capaz de analizar su entorno levantando la cola y si le tiras de ella, te pegará un mordisco.|HA = Pikachu, el Pokémon ratón, de [[tipo Eléctrico]]. Levanta su cola para detectar su entorno. Si tiras de su cola, te morderá.}}
+{{DA/Descripción|Goh|1124|ES = Pikachu, Pokémon ratón. Es de [[tipo Eléctrico]]. Los Pikachu poseen unas bolsas en las mejillas donde guardan electricidad que liberan si son amenazados, las colas de los Pikachu machos y hembras son diferentes.|HA = Pikachu, el Pokémon ratón. [[Tipo Eléctrico]]. Las bolsas en las mejillas de Pikachu almacenan electricidad que se libera bajo amenaza. Los Pikachu machos y hembras tienen colas diferentes.|Última=Sí}}
+{{DA/Fin}}
+
+== Localización ==
+{{Localización
+| generación = 1
+| rojo = *'''[[Pokémon salvaje|Salvaje]]:''' [[Bosque Verde]] y [[Central Energía]].
+* '''[[Evento Pokémon|Evento]]:''' Repartido por evento ([[#Eventos|ver más abajo]]).
+| azul = rojo
+| azulJP = *'''[[Pokémon salvaje|Salvaje]]:''' [[Bosque Verde]] y [[Central Energía]]. 
+*'''Especial:''' Canjear en el [[casino de Ciudad Azulona]] por 620 fichas.
+* '''[[Evento Pokémon|Evento]]:''' Repartido por evento ([[#Eventos|ver más abajo]]).
+| amarillo = *'''Especial:''' [[Pokémon inicial]] entregado por el [[profesor Oak]] en [[Pueblo Paleta]] (solo uno).
+* '''[[Evento Pokémon|Evento]]:''' Repartido por evento ([[#Eventos|ver más abajo]]).
+| oro = *'''[[Pokémon salvaje|Salvaje]]:''' [[Ruta 2 (Kanto)|Ruta 2]].
+| plata = oro
+| cristal = *'''[[Pokémon salvaje|Salvaje]]:''' [[Ruta 2 (Kanto)|Ruta 2]] (mañana y día).
+*'''Especial:''' Canjear en el [[Casino de Ciudad Azulona]] por 2222 fichas.
+| rubí = *'''[[Pokémon salvaje|Salvaje]]:''' [[Zona Safari (Hoenn)|Zona Safari]] (entrada y zona oeste).
+* '''[[Evento Pokémon|Evento]]:''' Repartido por evento ([[#Eventos|ver más abajo]]).
+| zafiro = rubí
+| esmeralda = rubí
+| rojofuego = *'''[[Pokémon salvaje|Salvaje]]:''' [[Bosque Verde]] y [[Central Energía]].
+* '''[[Evento Pokémon|Evento]]:''' Repartido por evento ([[#Eventos|ver más abajo]]).
+| verdehoja = rojofuego
+| diamante = *'''[[Pokémon salvaje|Salvaje]]:''' [[Jardín Trofeo]].
+*'''[[Evolución|Evolucionar]]:''' a [[Pichu]] ([[amistad]] + nivel).
+*'''[[Parque Compi]]:''' [[Zona boscosa]].
+| perla = diamante
+| platino = diamante
+| oro heartgold = *'''[[Pokémon salvaje|Salvaje]]:''' [[Bosque Verde]].
+* '''[[Lista de intercambios de los videojuegos|Intercambiar]]:''' por otro Pikachu con el [[Teniente Surge]] en [[Ciudad Azafrán]] después de vencerlo en la [[revancha]].
+*'''[[Parque Compi]]:''' [[Zona boscosa]].
+*'''[[Pokéwalker]]:''' [[Zona Vacacional]], [[Bosque Amarillo]], [[Acontecimiento]] y [[De turismo]].
+| plata soulsilver = oro heartgold
+| negro = *'''[[Pokétransfer]]:''' Transferir desde [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]], [[Pokémon Platino]], [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Pokémon Oro HeartGold o Pokémon Plata SoulSilver]].
+| blanco = negro
+| negro 2 = negro
+| blanco 2 = negro
+| x = * '''[[Pokémon salvaje|Salvaje]]:''' [[Ruta 3 (Kalos)|Ruta 3]] y [[Bosque de Novarte]].
+* '''Especial:''' [[Safari Amistad]], en algunos safaris de [[tipo Eléctrico]].
+* '''[[Evento Pokémon|Evento]]:''' Repartido por evento ([[#Eventos|ver más abajo]]).
+| y = x
+| rubí omega = *'''[[Pokémon salvaje|Salvaje]]:''' [[Zona Safari (Hoenn)|Zona Safari]].
+* '''Especial:''' La [[Pikachu coqueta]] es obtenible tras participar en un [[Concurso Pokémon]] en [[Ciudad Portual]] (solo uno).
+* '''[[Evento Pokémon|Evento]]:''' Repartido por evento ([[#Eventos|ver más abajo]]).
+| zafiro alfa = rubí omega
+| sol = * '''[[Pokémon salvaje|Salvaje]]:''' [[Ruta 1 (Alola)|Ruta 1]] y [[Ciudad Hauoli]] ([[Combate con refuerzos|como refuerzo]] de Pichu).
+*'''[[Evolución|Evolucionar]]:''' a [[Pichu]] ([[amistad]] + nivel).
+* '''[[Evento Pokémon|Evento]]:''' Repartido por evento ([[#Eventos|ver más abajo]]).
+| luna = sol
+| ultrasol = * '''[[Pokémon salvaje|Salvaje]]:''' [[Ruta 1 (Alola)|Ruta 1]] ([[Combate con refuerzos|como refuerzo]] de Pichu).
+*'''[[Evolución|Evolucionar]]:''' a [[Pichu]] ([[amistad]] + nivel).
+* '''Especial:''' Regalo en el Club de Surf de [[Ciudad Kantai]] al obtener la mejor puntuación en el [[Surfeo Mantine]] (solo uno, conoce [[surf]]).
+* '''[[Evento Pokémon|Evento]]:''' Repartido por evento ([[#Eventos|ver más abajo]]).
+| ultraluna = ultrasol
+| lgp = *'''Especial:''' [[Pokémon inicial]] entregado por el [[profesor Oak]] en [[Pueblo Paleta]] (solo uno).
+*'''[[Pokémon salvaje|Salvaje]]:''' [[Bosque Verde]].
+* '''Especial''': En el [[GO Park]] transferir desde [[Pokémon GO]].
+* '''[[Evento Pokémon|Evento]]:''' Repartido por evento ([[#Eventos|ver más abajo]]).
+| lge = *'''[[Pokémon salvaje|Salvaje]]:''' [[Bosque Verde]].
+* '''Especial''': En el [[GO Park]] transferir desde [[Pokémon GO]].
+* '''[[Evento Pokémon|Evento]]:''' Repartido por evento ([[#Eventos|ver más abajo]]).
+| espada = *'''[[Pokémon salvaje|Salvaje]]:''' [[Ruta 4 (Galar)|Ruta 4]], [[Llanura Pétrea]] (con lluvia o tormenta), también en [[Humedal Frescor]], [[Prado Reverencia]] y en el [[Bosque Concentración]] con (Clima de Tormentas) {{IA}}.
+* '''[[Incursión Dinamax|Incursiones Dinamax]]''': [[Cornisa de Artejo#Nido al noroeste|Cornisa de Artejo, nido al noroeste]], [[Espejo del Gigante#Nido al este|Espejo del Gigante, nido al este]], [[Gorro del Gigante#Nido al noroeste|Gorro del Gigante, nido al noroeste]], [[Lago del Enfado#Nido al noreste junto al lago|Lago del Enfado, nido al noreste junto al lago]] y [[Ribera de Pistón#Nido al suroeste|Ribera de Pistón, nido al suroeste]]. Con posible habilidad oculta: [[Espejo del Gigante#Nido al este|Espejo del Gigante, nido al este]].
+*'''[[Lista de Pokémon recibidos en los videojuegos|Regalo]]:''' En el [[Punto de Encuentro]] si jugaste [[Pokémon: Let's Go, Pikachu!]] con anterioridad en la misma consola.
+* '''[[Evento Pokémon|Evento]]:''' Repartido por evento ([[#Eventos|ver más abajo]]).
+| escudo = espada
+| diamante brillante = *'''[[Pokémon salvaje|Salvaje]]:''' [[Jardín Trofeo]].
+*'''[[Evolución|Evolucionar]]:''' a [[Pichu]] ([[amistad]] + nivel).
+| perla reluciente = diamante brillante
+| leyendas Arceus = *'''[[Pokémon salvaje|Salvaje]]:''' [[Pradera Obsidiana]]: [[Alacena del Bosque]]. [[Distorsión espaciotemporal]]: [[Tundra Alba]].
+*'''[[Evolución|Evolucionar]]:''' a [[Pichu]] ([[amistad]] + nivel).
+| escarlata = * '''[[Pokémon salvaje|Salvaje]]:''' [[Área 2 del sur]], [[Área 4 del sur]], [[Área 1 del este]] y [[Área 3 del oeste]] y [[Pueblo Altamía]]; [[Carretera de Noroteo]] {{LMT}}, [[Colina Manzanar]] {{LMT}}, [[Monte Ogro]] {{LMT}}, [[Pradera Glicina]] {{LMT}}, [[Elíseo Baldío]] {{LMT}}, [[Campos Prístinos de Noroteo]] {{LMT}} y [[Soto Sempiterno]] {{LMT}}.
+* '''[[Aparición masiva de Pokémon#Pokémon Escarlata y Pokémon Púrpura|Aparición masiva]]:''' zonas de bosque de Paldea.
+* '''[[Teraincursión|Teraincursiones]]:''' de [[Teraincursiones de 1 estrella|1 estrella]] y [[Teraincursiones de 3 estrellas|3 estrellas]]; [[Teraincursiones de evento/Pikachu|evento de Teraincursiones de Pikachu]].
+* '''[[Evolución|Evolucionar]]:''' a [[Pichu]] ([[amistad]] + nivel).
+* '''[[Evento Pokémon|Evento]]:''' repartido por evento ([[#Eventos|ver más abajo]]).
+| púrpura = escarlata
+| leyendas ZA = 
+* '''[[Pokémon salvaje|Salvaje]]:''' [[Zona salvaje 3]] y [[Distrito Verde]]. [[Zona salvaje dimensional (2 estrellas)]], [[Zona salvaje dimensional (3 estrellas)]], [[Zona salvaje dimensional (4 estrellas)]] y [[Zona salvaje dimensional (5 estrellas)]] {{MD}}.
+* '''[[Pokémon alfa|Alfa]]:''' [[Zona salvaje 6]].
+* '''[[Evolución|Evolucionar]]:''' a [[Pichu]] ([[amistad]] + nivel).
+}}
+
+=== Otros videojuegos ===
+{{Localización en otros videojuegos
+| generación = 1
+| mm1 = *'''Especial''': Es uno de los [[Pokémon inicial]]es en el [[Test de personalidad de Pokémon Mundo Misterioso|test de personalidad]] al inicio del juego, para que te toque debes ser: Chico = Naturaleza agitada / Chica = Naturaleza fuerte.
+*'''[[Pokémon salvaje|Salvaje]]''': [[Campo Centella]] (P6-P10).
+*'''[[Evolución|Evolucionar]]''' a [[Pichu]] ([[Cueva Luminosa#Qué se necesita para evolucionar|teniendo 6 estrellas de CI]]).
+*'''[[Zonas de recreo|Zona de recreo]]''': [[Zonas de recreo#Bosque Elemental|Bosque Elemental]].
+| mm2 = *'''Especial''': Es uno de los [[Pokémon inicial]]es en el [[Test de personalidad de Pokémon Mundo Misterioso 2|test de personalidad]] al inicio del juego, para que te toque debes ser: Chico = Naturaleza audaz / Chica = Naturaleza activa.
+*'''[[Pokémon salvaje|Salvaje]]''': [[Pradera Destello]] (P9-P10), [[Pradera Destello|Corazón Pradera Destello]] (P1-P4) e [[Isla Cero Este]] (P23-P28).
+*'''[[Evolución|Evolucionar]]''': a [[Pichu]] (por [[Manantial Luminoso#Pokémon por felicidad|amistad]]) en el [[Manantial Luminoso]].
+| mm3 = * '''Especial''': Uno de los Pokémon a elección del jugador. Puede elegirse como acompañante si el jugador no lo eligió como protagonista.
+*'''[[Pokémon salvaje|Salvaje]]''': [[Pikalandia]] (P1-P14), [[Cueva Hielonírica]] (P18-P22), [[Tundra Sosiego]] (P1-P26) e [[Isla Ensoñación]] ([[Sendero Ignoto]]).
+| mmm = * '''Especial''': Uno de los 20 Pokémon resultantes del [[Test de personalidad de Pokémon Mundo megamisterioso#Presentación de los resultados|test de personalidad]], aunque también se le deja a elección del jugador.
+* Conexión en [[Pueblo Brisia]], después del epílogo.
+| ranger = * [[Sierra Oscura]], [[Cueva Helada]] y [[Bosque Lila]].
+| ranger2 = * [[Bosque Vento]], [[Cueva Estalagmita]], [[Cueva Volcán]], [[Camino de Croma]], [[Sierra Croma]], [[Ruinas Croma]] y [[Carguero]].
+| ranger3 = * [[Volcán Fascuas]], [[Submarino]] y [[Templos del pasado]].
+| link = *Almacén secreto 4, almacén secreto 20 y nivel eterno 1.
+| linkbattle = *[[Prado Tirano]] (fase 6).
+| shuffle = * [[Lista de fases de Pokémon Shuffle#Feria de la Tinta|Feria de la Tinta]] - fase 23.
+* [[Lista de fases de Pokémon Shuffle#Estancia Azogue|Estancia Azogue]] - fase 477.
+| colosseum =
+*'''Transferir''': desde el [[disco bonus]] (versión japonesa). El disco bonus se pudo obtener reservando el juego antes de su salida.
+* '''[[Intercambio de Pokémon|Intercambiar]]''': de [[Pokémon Rubí y Pokémon Zafiro|Pokémon Rubí, Pokémon Zafiro]], [[Pokémon Rojo Fuego y Verde Hoja|Pokémon Rojo Fuego, Verde Hoja]], o [[Pokémon Esmeralda]]
+| xd = * '''[[Intercambio de Pokémon|Intercambiar]]''': de [[Pokémon Rubí y Pokémon Zafiro|Pokémon Rubí, Pokémon Zafiro]], [[Pokémon Rojo Fuego y Verde Hoja|Pokémon Rojo Fuego, Verde Hoja]], o [[Pokémon Esmeralda]]
+| pinball = * [[Bosque Verde]] (ambos tableros).
+| pinball2 = * Llanura (solo mesa rubí).
+* Zona Safari (mesa rubí).
+| snap = *En [[Playa (Snap)|Playa]], [[Túnel (Snap)|Túnel]], [[Río (Snap)|Río]] y [[Cueva (Snap)|Cueva]].
+| channel = *Es el compañero del protagonista.
+| pokepark = *Es el protagonista controlable.
+| pokepark2 = *Es uno de los protagonistas controlables.
+| conquest = * [[Evolución (Pokémon Conquest)#Guía de evolución|Evolución]]: Evolución de [[Pichu]], teniendo [[Características (Pokémon Conquest)#Vínculo|vínculo]] al 50% o superior.
+* '''[[Pokémon salvaje|Salvaje]]''': En el [[Instalaciones#Jardín del cielo|jardín del cielo]] y [[Instalaciones#Roca flotante|roca flotante]] de [[Violight]] ambos nivel 2.
+* Introduciendo una [[Pokémon Conquest#Contraseñas|contraseña]]: FZP8GqRZRR, urALRZwvRg.
+| rumble = *[[Bosque Sereno]] (Modo Normal Rango C, Rango B y Rango S; Modo Avanzado Rango C y Rango B). Es el primer Pokémon que se puede conseguir.
+| rumble3ds = * Elegido por el Mii como [[Pokémon inicial]].
+| rumbleu = *Museo del transporte: [[Sala de Maquetas]].
+| rumbleworld = *[[Prado Frondoso]]: Bosque de Arbustos.
+*[[Meseta Dorada]]: Fábrica de Artilugios.
+| rumblerush = * [[Mar de Charizard (Isla de Charizard)]], [[Mar de Gengar]], [[Mar de Celebi]], [[Mar de Garchomp]], [[Mar de Mimikyu]], [[Mar de Mewtwo]], [[Mar de Rowlet]], [[Mar de Buzzwole]], [[Mar de Zygarde]], [[Mar de Butterfree]], [[Mar de Charizard (La isla de Charizard y Lugia)]] y [[Mar de Bulbasaur]].
+| picross = * [[Lista de niveles de Pokémon Picross#Zona 04|Zona 04]]: Nivel 04-02.
+| aventuraentreteclas = * Jardín del acento grave, Estación del 4, Senda del tabulador, Museo Bloq Mayús.
+| new snap = * Campamento Base.
+* Parque Natural de Floreo (Noche).
+* Zona Lúmini del Parque Natural de Floreo.
+* Playa Solrosada (Día).
+* Playa Solrosada (Noche).
+* Arrecife de Miriadis (Día).
+| quest = * '''[[Cocina en Pokémon Quest|Atraído mediante una de estas recetas]]:''' Sopa rodacubo, Rodacurri amarillo, Rodarroz eléctrico.
+| smile = * '''Especial:''' Es uno de los Pokémon iniciales.
+| sleep = * '''Especial:''' Es el primer Pokémon disponible desde el inicio del juego.
+* [[Isla Verdegal]], [[Playa Turquesa]], [[Lago Lazulita]], [[Antigua Central Dorada]].
+}}
+
+=== Eventos ===
+En los siguientes eventos se ha repartido un Pikachu:
+
+{| class="tabpokemon" style="text-align: center; margin: auto;"
+|- class="enlacesblancos"
+! Generación
+! Juego
+! Evento
+! Región
+! Fechas
+|-
+| {{Gen|1}}
+| {{RA}}
+| [[Lista de eventos de la primera generación#Pokémon 2 Idea Contest Surfing Pikachu|Pokémon 2 Idea Contest Surfing Pikachu]]
+| Japón
+| 12 de junio de 1997
+|-
+| {{Gen|1}}
+| {{RA}}
+| [[Lista de eventos de la primera generación#Nintendo 64 Surfing Pikachu|Nintendo 64 Surfing Pikachu]]
+| Japón
+| Del 21 de septiembre de 1997 al 31 de octubre de 1997
+|-
+| {{Gen|1}}
+| {{RA}}
+| [[Lista de eventos de la primera generación#Flying Pikachu & Surfing Pikachu|Flying Pikachu & Surfing Pikachu]]
+| Japón
+| Del 15 de octubre de 1997 al 14 de noviembre de 1997<br>Del 30 de noviembre de 1997 al 18 de noviembre de 1997<br>Del 30 de agosto de 1997 al 30 de septiembre de 1997<br>Del 13 de septiembre de 1997 al 14 de octubre de 1997
+|-
+| {{Gen|1}}
+| {{RA}}
+| [[Lista de eventos de la primera generación#Summer 1998 Pokémon Battle Tour Pikachu|Summer 1998 Pokémon Battle Tour Pikachu]]
+| Japón
+| Del 19 de julio de 1998 al 23 de agosto de 1998
+|-
+| {{Gen|1}}
+| {{RAAm}}
+| [[Lista de eventos de la primera generación#Nintendo Power Pikachu|Nintendo Power Pikachu]]
+| Estados Unidos
+| De octubre de 1999 al 1 de noviembre de 1999
+|-
+| {{gen|3}}
+| {{RZE}}/{{RFVH}}
+| [[Lista de eventos de la tercera generación|Pikachu del 10º aniversario (varios eventos)]]
+| América del Norte<br>y Europa
+| América del Norte: Del 22 de febrero de 2006 al 23 de julio de 2006<br>España: [[Moviplaya 2006]]<br>Resto de Europa: Del 23 de junio de 2006 al 19 de noviembre de 2006
+|-
+| {{gen|6}}
+| {{XY}}/{{ROZA}}
+| [[Lista de eventos de la sexta generación#Pokémon de Cumpleaños Pokémon Center|Pokémon de Cumpleaños Pokémon Center]]
+| Japón
+| Del 12 de octubre de 2013 al 31 de diciembre de 2016
+|-
+| {{gen|6}}
+| {{XY}}
+| [[Lista de eventos de la sexta generación#Pikachu del Mundial de fútbol 2014|Pikachu del Mundial de fútbol 2014]]
+| Japón
+| 5 de junio de 2014
+|-
+| {{gen|6}}
+| {{XY}}
+| [[Lista de eventos de la sexta generación#Pikachu Outbreak-chu|Pikachu Outbreak-chu]]
+| Japón
+| Del 9 de agosto de 2014 al 17 de agosto de 2014
+|-
+| {{gen|6}}
+| {{XY}}
+| [[Lista de eventos de la sexta generación#Pikachu Outbreak-chu|Pikachu Outbreak-chu]]
+| Japón
+| Del 9 de agosto de 2014 al 17 de agosto de 2014
+|-
+| {{gen|6}}
+| {{XY}}/{{ROZA}}
+| [[Lista de eventos de la sexta generación#Pikachu y Charizard variocolor|Pikachu y Charizard variocolor]]
+| Japón
+| Del 12 de diciembre de 2014 al 16 de enero de 2015
+|-
+| {{gen|6}}
+| {{XY}}/{{ROZA}}
+| [[Lista de eventos de la sexta generación#Pikachu y Charizard variocolor|Pikachu y Charizard variocolor]]
+| Europa
+| Alemania: Del 1 de abril de 2015 al 21 de abril de 2015<br>Reino Unido: Del 3 de abril de 2015 al 19 de abril de 2015<br>Francia: Del 13 de abril de 2015 al 19 de abril de 2015<br>España: Del 20 de abril de 2015 al 13 de julio de 2015
+|-
+| {{gen|6}}
+| {{ROZA}}
+| [[Lista de eventos de la sexta generación#Pikachu café|Pikachu café]]
+| Japón
+| Del 9 de enero de 2015 al 15 de marzo de 2015
+|-
+| {{gen|6}}
+| {{ROZA}}
+| [[Lista de eventos de la sexta generación#Pikachu, Pancham, Lugia y Latios 7-Eleven|Pikachu de Ash de 7-Eleven]]
+| Japón
+| Del 18 julio de 2015 al 31 de julio de 2015
+|-
+| {{gen|6}}
+| {{ROZA}}
+| [[Lista de eventos de la sexta generación#Pikachu del torneo Copa Pikachu|Pikachu del torneo Copa Pikachu]]
+| Mundial
+| Del 1 de septiembre de 2015 al 29 de octubre de 2015
+|-
+| {{gen|6}}
+| {{XY}}/{{ROZA}}
+| [[Lista de eventos de la sexta generación#Pikachu de Pokémon with You|Pikachu de Pokémon with You]]
+| Japón
+| 20 de diciembre de 2015
+|-
+| {{gen|6}}
+| {{XY}}/{{ROZA}}
+| [[Lista de eventos de la sexta generación#Pikachu de Pokémon Center Online|Pikachu de Pokémon Center Online]]
+| Japón
+| Del 16 de febrero de 2016 al 22 de mayo de 2016
+|-
+| {{gen|6}}
+| {{ROZA}}
+| [[Lista de eventos de la sexta generación#Pikachu con ofrenda|Pikachu con ofrenda]]
+| Japón
+| Del 11 de marzo de 2016 al 21 de abril de 2016
+|-
+| {{gen|7}}
+| {{SL}}
+| [[Lista de eventos de la séptima generación#Pokémon de cumpleaños de Pokémon Center|Pokémon de cumpleaños de Pokémon Center]]
+| Japón
+| Del 18 de noviembre de 2016 al ???
+|-
+| {{gen|7}}
+| {{SL}}
+| [[Lista de eventos de la séptima generación#Pikachu de Pokémon with You 2017|Pikachu de Pokémon with You 2017]]
+| Japón
+| Del 11 de marzo de 2017 al 20 de abril de 2017
+|-
+| {{gen|7}}
+| {{SL}}
+| [[Lista de eventos de la séptima generación#Pikachu con gorra y Ash-Pikastal Z|Pikachu con gorra y Ash-Pikastal Z]]
+| Japón
+| Gorra original: Del 15 de abril de 2017 al 1 de mayo de 2017 y del 19 de julio de 2017 al 31 de julio de 2017<br>Gorra Hoenn: Del 3 de mayo de 2017 al 15 de mayo de 2017 y del 2 de agosto de 2017 al 14 de agosto de 2017<br>Gorra Sinnoh: Del 17 de mayo de 2017 al 29 de mayo de 2017 y del 16 de agosto de 2017 al 28 de agosto de 2017<br>Gorra Teselia: Del 31 de mayo de 2017 al 12 de junio de 2017 y del 30 de agosto de 2017 al 11 de septiembre de 2017<br>Gorra Kalos: Del 14 de junio de 2017 al 26 de junio de 2017 y del 13 de septiembre de 2017 al 25 de septiembre de 2017<br>Gorra Alola: Del 28 de junio de 2017 al 17 de julio de 2017 y del 19 de julio de 2017 al 31 de julio de 2017
+|-
+| {{gen|7}}
+| {{SL}}
+| [[Lista de eventos de la séptima generación#Pikachu con gorra y Ash-Pikastal Z|Pikachu con gorra y Ash-Pikastal Z]]
+| Europa
+| Gorra original: Del 19 de septiembre de 2017 al 25 de septiembre de 2017<br>Gorra Hoenn: Del 26 de septiembre de 2017 al 2 de octubre de 2017<br>Gorra Sinnoh: Del 3 de octubre de 2017 al 9 de octubre de 2017<br>Gorra Teselia: Del 10 de octubre de 2017 al 16 de octubre de 2017<br>Gorra Kalos: Del 17 de octubre de 2017 al 23 de octubre de 2017<br>Gorra Alola: Del 23 de octubre de 2017 al 30 de octubre de 2017
+|-
+| {{gen|7}}
+| {{SL}}
+| [[Lista de eventos de la séptima generación#Pikachu con gorra y Ash-Pikastal Z|Pikachu con gorra y Ash-Pikastal Z]]
+| América
+| Gorra original: Del 19 de septiembre de 2017 al 25 de septiembre de 2017<br>Gorra Hoenn: Del 26 de septiembre de 2017 al 2 de octubre de 2017<br>Gorra Sinnoh: Del 3 de octubre de 2017 al 9 de octubre de 2017<br>Gorra Teselia: Del 10 de octubre de 2017 al 16 de octubre de 2017<br>Gorra Kalos: Del 17 de octubre de 2017 al 23 de octubre de 2017<br>Gorra Alola: Del 23 de octubre de 2017 al 30 de octubre de 2017
+|-
+| {{gen|7}}
+| {{SL}}
+| [[Lista de eventos de la séptima generación#Pokémon de Pikachu Outbreak 2017|Pokémon de Pikachu Outbreak 2017]]
+| Japón
+| Del 9 de agosto de 2017<br>al 15 de agosto de 2017
+|-
+| {{gen|7}}
+| {{USUL}}
+| [[Lista de eventos de la séptima generación#Pikachu con gorra compañero|Pikachu con gorra compañero]]
+| Mundial
+| Desde el 17 de noviembre de 2017 de forma indefinida
+|-
+| {{gen|7}}
+| {{USUL}}
+| [[Lista de eventos de la séptima generación#Pikachu de Pokémon with You 2018|Pikachu de Pokémon with You 2018]]
+| Japón
+| Del 5 de marzo de 2018 al 16 de abril de 2018
+|-
+| {{gen|7}}
+| {{SL}}/{{USUL}}
+| [[Lista de eventos de la séptima generación#Snorlax y Pikachu del Pokémon Center Tokyo DX|Snorlax y Pikachu del Pokémon Center Tokyo DX]]
+| Japón
+| Del 14 de marzo de 2018 al 22 de abril de 2018
+|-
+| {{gen|7}}
+| {{SL}}/{{USUL}}
+| [[Lista de eventos de la séptima generación#Pikachu del Pokémon World Festival 2018|Pikachu del Pokémon World Festival 2018]]
+| Corea
+| Del 27 de abril de 2018 al 7 de mayo de 2018
+|-
+| {{gen|7}}
+| {{LGPE}}
+| [[Lista de eventos de la séptima generación#Eevee y Pikachu variocolor de Pokémon Pass|Eevee y Pikachu variocolor de Pokémon Pass]]
+| América
+| Del 11 de mayo de 2019 al 23 de junio de 2019
+|-
+| {{gen|8}}
+| {{EpEc}}
+| [[Lista de eventos de la octava generación#Pikachu con gorra|Pikachu con gorra]]
+| Mundial
+| Gorra original y compañero: Del 29 de septiembre de 2020 al 30 de noviembre de 2020
+|-
+| {{gen|8}}
+| {{EpEc}}
+| [[Lista de eventos de la octava generación#Pikachu de KIBO|Pikachu de KIBO]]
+| Mundial
+| Pikachu de KIBO: Del 31 de diciembre del 2020 al 15 de enero de 2021
+|-
+| {{gen|8}}
+| {{EpEc}}
+| [[Lista de eventos de la octava generación#Pikachu del 25 aniversario|Pikachu del 25 aniversario]]
+| Mundial
+| Del 25 de febrero de 2021 al 25 de marzo de 2021
+|-
+| {{gen|8}}
+| {{EpEc}}
+| [[Lista de eventos de la octava generación#Pokémon Film fest: Pikachu|Pokémon Film fest: Pikachu]]
+| Japón
+| Del 11 de agosto de 2022 al 30 de septiembre de 2022
+|-
+| {{gen|9}}
+| {{EsPu}}
+| [[Lista de eventos de la novena generación#Pikachu con teratipo volador|Pikachu con teratipo volador]]
+| Mundial
+| Del 18 de noviembre de 2022 al 28 de febrero de 2023
+|}
+
+== Movimientos ==
+Pikachu puede aprender los siguientes [[movimiento]]s:
+
+=== Subiendo de nivel ===
+
+<tabbertransclude>
+Anexo:Pikachu/Movimientos por nivel/LPZA|Leyendas: Z-A
+Anexo:Pikachu/Movimientos por nivel/EP|Escarlata y Púrpura
+Anexo:Pikachu/Movimientos por nivel/LPA|Leyendas: Arceus
+Anexo:Pikachu/Movimientos por nivel/DBPR|Diamante Brillante y Perla Reluciente
+Anexo:Pikachu/Movimientos por nivel/G8|Espada y Escudo
+Anexo:Pikachu/Movimientos por nivel/LGPE|Let's Go, Pikachu! y Let's Go, Eevee!
+Anexo:Pikachu/Movimientos por nivel/G7|Sol, Luna, Ultrasol y Ultraluna
+Anexo:Pikachu/Movimientos por nivel/ROZA|Rubí Omega y Zafiro Alfa
+Anexo:Pikachu/Movimientos por nivel/XY|X e Y
+Anexo:Pikachu/Movimientos por nivel/G5|Negro, Blanco, Negro 2 y Blanco 2
+Anexo:Pikachu/Movimientos por nivel/G4|Diamante, Perla, Platino, Oro HeartGold y Plata SoulSilver
+Anexo:Pikachu/Movimientos por nivel/G3|Rubí, Zafiro, Esmeralda, Rojo Fuego y Verde Hoja
+Anexo:Pikachu/Movimientos por nivel/G2|Oro, Plata y Cristal
+Anexo:Pikachu/Movimientos por nivel/Am|Amarillo
+Anexo:Pikachu/Movimientos por nivel/RA|Rojo y Azul
+</tabbertransclude>
+
+=== MT, DT y MO ===
+
+{{Pokémon aprendizaje MT
+| gen1 = MT01, MT05, MT06, MT08, MT09, MT10, MT16, MT17, MT19, MT20, MT24, MT25, MT31, MT32, MT33, MT34, MT39, MT40, MT44, MT45, MT50, MO05
+| gen2 = MT01, MT02, MT03, MT04, MT06, MT07, MT10, MT13, MT17, MT18, MT20, MT21, MT23, MT25, MT27, MT32, MT34, MT35, MT39, MT40, MT41, MT43, MT44, MT45, MO04, MO05
+| gen3 = MT01, MT06, MT10, MT16, MT17, MT18, MT21, MT23, MT24, MT25, MT27, MT28, MT31, MT32, MT34, MT42, MT43, MT44, MT45, MO04, MO05, MO06
+| gen4 = MT01, MT06, MT10, MT16, MT17, MT18, MT21, MT23, MT24, MT25, MT27, MT28, MT31, MT32, MT34, MT42, MT43, MT44, MT45, MT56, MT57, MT58, MT70, MT73, MT78, MT82, MT83, MT86, MT87, MT90, MO04, MO06
+| gen5 = MT06, MT10, MT16, MT17, MT18, MT21, MT24, MT25, MT27, MT28, MT31, MT32, MT42, MT44, MT45, MT48, MT49, MT56, MT57, MT70, MT72, MT73, MT86, MT87, MT90, MT93, MT94, MO04
+| gen6 = MT06, MT10, MT16, MT17, MT18, MT21, MT24, MT25, MT27, MT28, MT31, MT32, MT42, MT44, MT45, MT48, MT49, MT56, MT57, MT70, MT72, MT73, MT86, MT87, MT88, MT90, MT93, MT94XY, MT94ROZA, MT100, MO04, MO06
+| gen7 = MT06, MT10, MT16, MT17, MT18, MT21, MT24, MT25, MT27, MT31, MT32, MT42, MT44, MT45, MT48, MT49, MT56, MT57, MT72, MT73, MT86, MT87, MT88, MT90, MT93, MT100
+| lgpe = MT01, MT03, MT05, MT06, MT07, MT08, MT09, MT10, MT12, MT13, MT15, MT16, MT19, MT23, MT27, MT33, MT36, MT38, MT57
+| gen8 = MT00, MT01, MT02, MT05, MT14, MT15, MT17, MT18, MT21, MT23, MT24, MT25, MT29, MT31, MT33, MT39, MT40, MT41, MT43, MT59, MT76, MT80, MT82, MT87, MT90, DT01, DT04, DT08, DT09, DT12, DT20, DT21, DT26, DT27, DT30, DT31, DT35, DT68, DT77, DT80, DT86, DT90
+| dbpr = MT01, MT16, MT17, MT18, MT23, MT24, MT25, MT28, MT31, MT32, MT33, MT34, MT42, MT43, MT44, MT45, MT46, MT56, MT57, MT58, MT63, MT70, MT73, MT82, MT86, MT87, MT90, MT95, MT96, MT98
+| gen9 = MT001, MT002, MT003, MT004, MT007, MT018, MT019, MT020, MT023, MT025, MT032, MT037, MT043, MT047, MT048, MT050, MT055, MT058, MT066, MT068, MT070, MT072, MT074, MT075, MT081, MT082, MT085, MT096, MT103, MT122, MT123, MT126, MT127, MT130, MT134, MT136, MT140, MT147, MT166, MT171, MT173, MT181, MT192, MT205, MT211, MT227, MT229
+| lpza = MT008, MT010, MT016, MT017, MT020, MT023, MT027, MT028, MT031, MT032, MT033, MT035, MT039, MT047, MT066, MT067, MT073, MT083, MT085, MT086, MT087, MT101, MT106, MT109, MT115, MT130, MT141, MT146
+}}
+
+=== Tutor ===
+Con la ayuda de un [[tutor de movimientos]] Pikachu es capaz de aprender:
+
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | {{gen|2}}
+! class="edicion unsortable" | {{gen|3}}
+! class="edicion unsortable" | {{gen|4}}
+! class="edicion unsortable" | {{gen|5}}
+! class="edicion unsortable" | {{gen|6}}
+! class="edicion unsortable" | {{gen|7}}
+! class="edicion unsortable" | {{gen|8}}
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| || {{E}} || || || || ||
+| [[Aguante]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| || || || || || {{USUL}} ||
+| [[Aguzar]]
+| {{t|normal}}
+| {{clase|estado}}
+| -
+|-
+| || || || || || || {{EpEc}}
+| [[Alto voltaje]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| -
+|-
+| || || || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Antojo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+|-
+| || {{E}} || {{Pt}}/{{HGSS}} || || || || 
+| [[Bofetón lodo]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| || || || || || || {{LPA}}
+| [[Carantoña]]
+| {{t|hada}}
+| {{clase|físico}}
+| -
+|-
+| || || || {{N2B2}} || {{ROZA}} || {{USUL}} || {{LPA}}
+| [[Cola férrea]] 
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || {{E}}/{{XD}} || || || || ||
+| [[Contoneo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || {{RFVH}}/{{E}}|| || || || ||
+| [[Contraataque]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || || {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Desarme]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+|-
+| || || || || || || {{LPA}}
+| [[Descanso]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| -
+|-
+| || {{RFVH}}/{{E}}/{{XD}}|| || || || ||
+| [[Doble filo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || || {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Doble rayo]]
+| {{t|bicho}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| || || || || {{ROZA}} || {{USUL}} ||
+| [[Electrotela]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| || || {{HGSS}} || || || ||
+| [[Golpe cabeza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || {{RFVH}}/{{E}}/{{XD}}|| || || || ||
+| [[Golpe cuerpo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || || || || || || {{LPA}}
+| [[Golpe roca]]
+| {{t|lucha}}
+| {{clase|físico}}
+| -
+|-
+| || || {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Levitón]]
+| {{t|eléctrico}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || {{RFVH}}/{{E}}|| || || || ||
+| [[Megapatada]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || {{RFVH}}/{{E}}|| || || || ||
+| [[Megapuño]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || {{RFVH}}/{{E}}/{{XD}}|| || || || ||
+| [[Mimético]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || {{RFVH}}/{{E}}/{{XD}}|| || || || ||
+| [[Movimiento sísmico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || || || || || || {{LPA}}
+| [[Ojitos tiernos]]
+| {{t|hada}}
+| {{clase|estado}}
+| -
+|-
+| || {{RFVH}}/{{E}}/{{XD}}|| || || || ||
+| [[Onda trueno]]
+| {{t|eléctrico}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| || || || || {{ROZA}} || {{USUL}} ||
+| [[Onda voltio]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| || || || || || || {{LPA}}
+| [[Paz mental]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| -
+|-
+| || || || || || {{LGPE}} ||
+| [[Pikapicado]]
+| {{t|volador}}
+| {{clase|físico}}
+| -
+|-
+| || || || || || {{LGPE}} ||
+| [[Pikaturbo]]
+| {{t|eléctrico}}
+| {{clase|físico}}
+| -
+|-
+| || || || || || {{SL}}/{{USUL}} || {{LPA}}
+| [[Placaje eléctrico]]
+| {{t|eléctrico}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || || || || {{ROZA}} || {{USUL}} ||
+| [[Puño certero]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || {{E}} || || || || ||
+| [[Puño dinámico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || {{E}} || {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} || {{LPA}}
+| [[Puño trueno]]
+| {{t|eléctrico}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || {{E}} || {{Pt}}/{{HGSS}} || || || || {{LPA}}
+| [[Rapidez]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{C}} || || || || || || {{LPA}}
+| [[Rayo]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| || || || || || || {{LPA}}
+| [[Rayo carga]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| -
+|-
+| || || {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Refuerzo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| || {{E}} || || || || ||
+| [[Rizo defensa]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || {{E}} || {{Pt}}/{{HGSS}} || || || ||
+| [[Rodar]]
+| {{t|roca}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || {{E}} || {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} || {{LPA}}
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| || || || || || {{LGPE}} ||
+| [[Salpikasurf]]
+| {{t|agua}}
+| {{clase|especial}}
+| -
+|-
+|  || {{E}} || || {{N2B2}} || || ||
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || {{RFVH}}/{{E}} || || || || ||
+| [[Sustituto]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || || || || || || {{LPA}}
+| [[Voltio cruel]]
+| {{t|eléctrico}}
+| {{clase|físico}}
+| -
+|}
+
+=== Movimientos de huevo ===
+Pikachu es la evolución de Pichu. Consulta los datos sobre los [[Pichu#Movimientos de huevo|movimientos de huevo de Pichu]] para más información.
+
+=== Movimientos Z exclusivos ===
+Pikachu posee dos [[movimiento Z|movimientos Z]] exclusivos:
+
+{| class="movespecial"
+|- class="enlacesblancos"
+! class="movimiento" | [[Movimiento Z]]
+! class="movimiento" | [[Movimiento]] en el que se basa
+! class="tipo" | [[Cristal Z]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+|-
+| [[Pikavoltio letal]]
+| [[Placaje eléctrico]]
+| {{O|Pikastal Z|Ed=(Dream World)}}<br>[[Pikastal Z]]
+| {{t|eléctrico}}
+| {{clase|físico}}
+|-
+| [[Gigarrayo fulminante]]
+| [[Rayo]]
+| {{O|Ash-Pikastal Z|Ed=(Dream World)}}<br>[[Ash-Pikastal Z]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+|}
+
+=== Movimientos especiales ===
+Mediante métodos especiales Pikachu puede conocer los siguientes movimientos:
+
+{| class="movespecial sortable"
+|- class="enlacesblancos"
+! class="ejemplo" | Forma de aprendizaje
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| Varios Pikachu repartidos por [[Evento Pokémon|evento]]<br>Regalo en [[Pokémon Stadium]] en la Súper Copa Master Ball<br>Regalo en [[Pokémon Battle Revolution]], al superar la primera fase de todos los coliseos<br>Algunos Pikachu hembra capturados en el [[Bosque Amarillo]] del [[Pokéwalker]] ({{HGSS}})<br>Regalo en el el Club de Surf de [[Ciudad Kantai]] tras superar todos los records de Surf Mantine ({{USUL}})
+| [[Surf]]
+| {{t|agua}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| Varios Pikachu repartidos por [[Evento Pokémon|evento]]<br>Algunos Pikachu macho capturados en el [[Bosque Amarillo]] del [[Pokéwalker]] ({{HGSS}})
+| [[Vuelo]]
+| {{t|volador}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+|-
+| Varios Pikachu repartidos por [[Evento Pokémon|evento]]<br>Regalo en [[Pokémon Battle Revolution]], superando la primera fase de todos los coliseos<br>Algunos Pikachu hembra capturados en el [[Bosque Amarillo]] del [[Pokéwalker]] ({{HGSS}})
+| [[Placaje eléctrico]]
+| {{t|eléctrico}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| Algunos Pikachu hembra capturados en el [[Bosque Amarillo]] del [[Pokéwalker]] ({{HGSS}})
+| [[Sorpresa]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+|-
+| Algunos Pikachu macho capturados en el [[Bosque Amarillo]] del [[Pokéwalker]] ({{HGSS}})
+| [[Azote]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+|-
+| Algunos Pikachu macho capturados en el [[Bosque Amarillo]] del [[Pokéwalker]] ({{HGSS}})
+| [[Refuerzo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| Algunos Pikachu macho capturados en el [[Bosque Amarillo]] del [[Pokéwalker]] ({{HGSS}})
+| [[Onda voltio]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| Pikachu coqueta disfrazada de Pikachu roquera ({{ROZA}})
+| [[Puño meteoro]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| Pikachu coqueta disfrazada de Pikachu aristócrata ({{ROZA}})
+| [[Chuzos]]
+| {{t|hielo}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+|-
+| Pikachu coqueta disfrazada de Pikachu superstar ({{ROZA}})
+| [[Beso drenaje]]
+| {{t|hada}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| Pikachu coqueta disfrazada de Pikachu erudita ({{ROZA}})
+| [[Campo eléctrico]]
+| {{t|eléctrico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| Pikachu coqueta disfrazada de Pikachu enmascarada ({{ROZA}})
+| [[Plancha voladora]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| Pikachu inicial por poder especial ({{LGPE}})
+| [[Pikatormenta]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| -
+|}
+
+=== Pokémon Champions ===
+Esta es una lista de los movimientos que Pikachu puede aprender en [[Pokémon Champions]]:
+
+{{:Anexo:Pikachu/Movimientos Champions}}
+
+== Características de combate ==
+=== Pikachu ===
+Las [[características]] de Pikachu son: 
+
+==== A partir de la sexta generación ====
+{{Características
+| PS = 35
+| Ataque = 55
+| Defensa = 40
+| At. especial = 50
+| Def. especial = 50
+| Velocidad = 90
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 0
+| PEDe = 0
+| PEV = 2
+}}
+
+==== De la primera a la quinta generación ====
+{{Características
+| PS = 35
+| Ataque = 55
+| Defensa = 30
+| At. especial = 50
+| Def. especial = 40
+| Velocidad = 90
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 0
+| PEDe = 0
+| PEV = 2
+}}
+
+=== Pikachu inicial ===
+Las [[características]] del Pikachu inicial de [[Pokémon: Let's Go, Pikachu!]] son:
+
+{{Características
+| PS = 45
+| Ataque = 80
+| Defensa = 50
+| At. especial = 75
+| Def. especial = 60
+| Velocidad = 120
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 0
+| PEDe = 0
+| PEV = 2
+}}
+
+== Debilidades y resistencias ==
+Estas son las debilidades y resistencias de Pikachu:
+
+{{Debilidades y resistencias
+| tipo1 = Eléctrico
+| Pararrayos = Sí
+}}
+
+== Iconos ==
+{{AP|Pikachu/Sprites{{!}}Lista de iconos de Pikachu}}
+
+Estos son los iconos de Pikachu:
+
+{{Galería iconos
+| nombre = Pikachu
+| generación = 1
+| G2 = 04
+| LGPE = Sí
+| EpEc = Sí
+| DBPR = Sí
+| EP = Sí
+| LPA = Sí
+| LPZA = Sí
+| sexoAR = Sí
+| gigamax = #F8D030
+| gigatexto = black
+}}
+
+== Sprites ==
+{{AP|Pikachu/Sprites{{!}}Lista de sprites de Pikachu}}
+
+Estos son los sprites de Pikachu:
+
+{{Galería sprites
+| nombre = Pikachu
+| generación = 1
+| sexo = 1
+}}
+
+== Capturas del modelo 3D ==
+{{AP|Pikachu/Sprites{{!}}Lista de capturas del modelo 3D de Pikachu}}
+
+Estas son las capturas del modelo 3D de Pikachu:
+
+{{Galería modelos
+| nombre = Pikachu
+| generación  = 6
+| sexo = 1
+| gigamax = #F8D030
+| gigatexto = black
+| LGPE = Sí
+| EpEc = Sí
+| DBPR = Sí
+| LPA = Sí
+| EP = Sí
+| LPZA = Sí
+}}
+
+== Grito ==
+El grito de Pikachu en los videojuegos ha variado drásticamente desde la [[sexta generación]]. En su grito dice su propio nombre, como en el anime. Ya lo había hecho antes en [[Pokémon Amarillo]] y en los videojuegos de la [[Super Smash Bros. (serie)|serie Super Smash Bros.]] Su voz la hace [[Ikue Ōtani]].
+
+* Grito de la primera generación hasta la quinta generación, y desde Leyendas Pokémon: Arceus: [[Archivo:Grito de Pikachu en la primera generación.ogg|Grito de Pikachu en la primera generación.ogg]]
+* Grito en la sexta generación: [[Archivo:Grito de Pikachu en la sexta generación.ogg|Grito de Pikachu en la sexta generación.ogg]]
+* Grito en la séptima y octava generación (excepto en Leyendas Pokémon: Arceus): [[Archivo:Grito de Pikachu en la séptima generación.ogg|sinmarco]]
+
+== Otras apariciones ==
+=== En el anime ===
+{{Pokémon OA|Pikachu de Ash.png|001|001|Es el [[Pokémon inicial]] que le da el [[Profesor Oak (anime)|profesor Oak]] a [[Ash Ketchum]], protagonista del [[anime]]. Aunque al principio parece ignorarle, no [[Obediencia|obedeciéndolo]] o no entrando en su [[Pokébola/Poké Ball (anime)]], finalmente traban una gran [[amistad]].|AP=Pikachu de Ash|Debut=Sí}}
+{{Pokémon OA|Pikaenergía.png|002|002|El [[Centro Pokémon]] de [[Ciudad Verde]] cuenta con un grupo de Pikachu que podrían generar energía eléctrica, en caso de que el sistema principal fallase para emergencias.}}
+{{Pokémon OA|Pikachu al ataque.png|015|015|Para evitar que el [[Equipo Rocket/Team Rocket (anime)]] robase sus Pokémon, los entrenadores sacaron a sus Pikachu a bordo del [[S. S. Anne|{{n|Santa Ana|St. Anne}}]].}}
+{{Pokémon OA|Falso Pikachu (2).png|037|035|El [[Ditto de Duplica]] se transforma en el [[Pikachu de Ash]], pero no consigue copiar su cara a la perfección. Al final del episodio consigue transformarse en Pikachu de forma perfecta.|AP=Ditto de Duplica}}
+{{Pokémon OA|Manada de Pikachu (2).png|039|036|En busca de su séptima [[medalla]], [[Ash Ketchum|Ash]], [[Misty (anime)|Misty]] y [[Brock (anime)|Brock]] dan con una manada de Pikachu [[Pokémon salvaje|salvajes]]. Aunque al principio no aceptan al [[Pikachu de Ash]], aunque más tarde se hacen amigos. Entre todos los Pikachu, hay uno que destaca entre los demás, ya que siempre tuvo confianza en el Pikachu de Ash.}}
+{{Pokémon OA|Fantasía.png|045|042|Es uno de los Pokémon que el [[Equipo Rocket/Team Rocket (anime)]] se imagina robar usando el [[canto]] de [[Jigglypuff (anime)|Jigglypuff]].}}
+{{Pokémon OA|Pokémon (2).png|047|044|Es uno de los Pokémon que aparecen en una transición entre distintas escenas del episodio. La transición es reutilizada en el {{EP2|062}} y el {{EP2|071}}.}}
+{{Pokémon OA|Pikachu de James.png|056|051|Es uno de los Pokémon que [[James]] obtuvo temporalmente para el examen práctico.}}
+{{Pokémon OA|Puka.png|069|065|Puka es el único Pokémon que se le ve al surfista [[Víctor]]. Tiene la habilidad de predecir cuándo se acercan grandes olas; además, sus ojos, a diferencia del resto de Pikachu, son de color azul.|AP=Puka}}
+{{Pokémon OA|Sparky y Pikachu.png|080|076|[[Richie]], el [[Rivales de Ash|rival]] de [[Ash Ketchum|Ash]] en [[Liga Pokémon de la Meseta Añil]], también tiene uno, llamado [[Sparky]], pero éste tiene un flequillo en la frente que los distingue.|AP=Sparky}}
+{{Pokémon OA|Travis.png|110|104|El hijo de [[Luana]], [[Travis (EP110)|Travis]], tiene un Pikachu.}}
+{{Pokémon OA|Ditto de Drake 3.png|113|107|El [[Ditto]] de [[Drake (Archipiélago Naranja)|Drake]] se transforma en Pikachu durante su combate contra el [[Pikachu de Ash]].|AP=Ditto de Drake}}
+{{Pokémon OA|Pokémon deseados por Casey.png|120|114|Es uno de los Pokémon de amarillos con rayas negras que se imagina [[Casey]].}}
+{{Pokémon OA|Ashachu.jpg|243|240|[[Ash Ketchum|Ash]] fue temporalmente convertido en Pikachu por un hechizo hecho por [[Lily (Johto)|Lily]].}}
+{{Pokémon OA|Pikachu.png|362|358|Pikachu aparece en un corto en el que desempeña el papel de ayudante de [[Plusle]] y [[Minun]].}}
+{{Pokémon OA|Pikachu y Pichu.png|EE05|EE04/02|En este episodio especial de [[Saga Pokémon Mundo misterioso|Pokémon Mundo misterioso]], un [[Pichu]] solicita ayuda para rescatar a su hermano Pikachu, el cual es retenido por un [[Skarmory]].|EE=Sí}}
+{{Pokémon OA|La anciana ve a Ash como el Guardián del Aura.png|525|518|Apareció junto a su Entrenador, el [[Guardián del Aura]], en un flashback.}}
+{{Pokémon OA|Pikachu junto a lectro.png|634|626|[[Volkner/Lectro (anime)]] capturó uno cuando era niño que con el tiempo evolucionó en Raichu, por ser su primer Pokémon es su Pokémon más preciado.|AP=Raichu de Volkner/Lectro}}
+{{Pokémon OA|Pikachu de Ayumi.png|EE13|NE|Le pertenece a una niña llamada [[Ayumi]]. Tenía problemas para lanzar [[Impactrueno]], pero con la ayuda de [[Cilan/Millo (anime)]] y [[Brock (anime)|Brock]] aprende a dominarlo.|EE=Sí}}
+{{Pokémon OA|Pikachu de Ash alterno.png|841|827|El Pikachu de [[Ash alterno]] es un Pokémon travieso. Es capturado por el [[Equipo Rocket/Team Rocket (anime)]] en la [[Cueva de los Reflejos|{{n|Cueva de los Espejos|Cueva de los Reflejos}}]], pero luego es liberado con la ayuda de sus amigos.}}
+{{Pokémon OA|Pikachu de Frank.png|EE16|EP883|Todos los Pikachu son de [[Frank]]. Le llevan acompañando desde hace años y se sienten bien con su compañía. Participan en la película de Pikachu.|EE=Sí}}
+{{Pokémon OA|Pikachu usando rayo.png|916|907|Aparece en la escena extra (solo en Japón) junto con todas las [[Pikachu coqueta]]s usando [[Atactrueno/Rayo]].}}
+{{Pokémon OA|Tongari.png|918|909|[[Jimmy (Kalos)|Jimmy]] es un Entrenador que quiere demostrar que su Pikachu, Tongari, es el más fuerte de todos. En este episodio se enfrenta a [[Serena (anime)|Serena]] y al [[Pikachu de Ash]] porque [[Ash Ketchum|Ash]] estaba enfermo, pero el combate queda inconcluso por la intervención del [[Equipo Rocket/Team Rocket (anime)]].}}
+{{Pokémon OA|Mercado durante el eclipse.png|1033|1024|Es uno de los Pokémon que ayuda en los rituales que hacen los [[Kahuna]].}}
+{{Pokémon OA|Pikachu del valle.png|1034|1025|La Entrenadora Pokémon [[Pikarla/Pikala]] posee múltiples Pikachu, los cuales están en el [[Valle de los Pikachu]]. Algunos de ellos poseen los peinados disponibles para el Pikachu [[Pokémon inicial|inicial]] de [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!|Pokémon: Let's Go, Pikachu!]]}}
+{{Pokémon OA|Pikachu Hembra con un Peinado.png|1034|1025|Le pertenece a [[Pikarla/Pikala]]. Vive junto a sus múltiples Pikachu. Destaca sobre los demás Pikachu por el protagonismo que tiene en el episodio. Es llamado cariñosamente como «Pikarrizi».}}
+{{Pokémon OA|Jefe.png|1034|1025|Es otro de los Pikachu que tiene [[Pikarla/Pikala]]. Este se caracteriza por ser el único que es [[Pokémon brillante/Pokémon variocolor|{{n|brillante|variocolor}}]]. Se llama «Jefe». Entabla una rivalidad con el [[Pikachu de Ash]].}}
+{{Pokémon OA|Pikala y Boruto.png|1072|1063|Es usado por [[Pikarla/Pikala]] para participar en la [[Liga de Alola]], pero es derrotado por el [[Mimikyu de Jessie]] y no consigue entrar en el grupo de los 16 mejores.}}
+{{Pokémon OA|Slowpoke, Oricorio, Butterfree, Slowbro y Ledian.png|1072|1065|Le pertenece a uno de los 151 Entrenadores que participan en el [[Battle Royale]] de la [[Liga de Alola]]. Es derrotado por el [[Mimikyu de Jessie]] antes de entrar en los 16 mejores.}}
+{{Pokémon OA|Pikachu.png|1124|1115|[[Ash Ketchum|Ash]] y [[Goh]] van a investigar un gran grupo de Pikachu y descubren que han ido a las montañas a [[Evolución|evolucionar]], y unos cuantos Pikachu [[Pokémon salvaje|salvajes]] evolucionan a [[Raichu]].}}
+{{Pokémon OA|Pikachu de Goh.png|1124|1115|[[Goh]] captura a uno de los Pikachu [[Pokémon salvaje|salvajes]] del gran grupo de Pikachu que se había reunido para [[Evolución|evolucionar]]. Se trata de una hembra. Evoluciona a [[Raichu]] para rescatar al [[Pikachu de Ash]] y el resto de Pikachu salvajes del [[Equipo Rocket/Team Rocket (anime)]].|AP=Raichu de Goh}}
+{{Pokémon OA|Pikachu Ilusión.png|1172|1160|Este Pikachu es una ilusión creada en base al [[Pikachu de Ash]] por unos [[Unown]] que querían defender a [[Tiara (EP1172)|Tiara]].}}
+{{Pokémon OA|Pikachu de Ash del otro mundo.png|1179|1167|Este Pikachu le pertenece a [[Ash del otro mundo]], este se había convertido en un [[Huevo Pokémon|Huevo]] por culpa de los poderes de [[Dialga (anime)|Dialga]] y [[Palkia (anime)|Palkia]], pero regresa a la normalidad cuando [[Arceus (anime)|Arceus]] detiene el combate entre estos.}}
+{{Pokémon OA|Pikachu salvajes.png|EE20|EP1221|Un grupo de Pikachu aparece cerca de la laguna en la que está bañándose [[Ash Ketchum (universo alternativo)|Ash]] al comienzo del especial, jugando con el [[Pikachu de Ash (universo alternativo)|Pikachu de Ash]].|EE=Sí}}
+{{Pokémon OA|Capitán Pikachu.png|1238|1223|Este Pikachu le pertenece a [[Friede]], se le llama «Capitán Pikachu», y es su Pokémon principal. Lo usa para enfrentar al [[Ceruledge de Amethio]].|AP=Capitán Pikachu}}
+{{Pokémon OA|Capitán Pikachu de Willow.png|1278|promo|Varios de los Pikachu con la gorra del [[Capitán Pikachu]] aparecen en el laboratorio del [[Profesor Willow]] en la escena extra, exclusivamente en la versión de Japón, con motivo de la colaboración entre [[Pokémon GO]] y la [[serie Horizontes Pokémon]].}}
+{{Pokémon OA|Ilusión de Capi.png|1293|1278|Pikachu, concretamente [[Capitán Pikachu|Capi]], es una de las ilusiones que toma el [[Zoroark de Cloe]] como parte de sus travesuras.}}
+{{Pokémon OA|Pikachu.png|1373|1358|[[Rod]], [[Skeledirge de Rod|Skeledirge]] y [[Capitán Pikachu|Capi]] ven la inusual escena de un Pikachu saliendo de los agujeros de unos [[Diglett]].}}
+{{Pokémon OA|Beanie.png|1374|1359|El hijo de {{n|la|los}} [[Tacleada de Voltionautas falsos/Aeronautas del Placaje Eléctrico falsos]] disfrazdo de [[Rod]] tiene un Pikachu llamado Beanie que viste una gorra similar a la de [[Capitán Pikachu|Capi]].}}
+{{Pokémon OA|Ditto transformado en Capi.png|1374|1359|Un [[Ditto de Navi|Ditto]] se cuela en el [[Valiente Olivino]] al final del episodio, transformado en [[Capitán Pikachu|Capi]]. Este Ditto se uniría a los [[Pokémon del Valiente Olivino]], y más tarde sería capturado por [[Navi]].|AP=Ditto de Navi}}
+{{Pokémon OA|Cutie Pikapika.png|1383|1368|Un grupo de idols compuesto por ocho Pikachu hembras llamado [[Cutie Pikapika]] participa en el Concurso Pokémon.}}
+
+;Pikachu coqueta
+{{AP|Pikachu coqueta#En el anime}}
+
+;Pikachu Gigamax
+{{Pokémon OA|Pikachu Gigamax.png|1102|1093|El Pikachu de Ash hace uso de su factor [[Gigamax]] por primera vez para combatir contra un [[Drednaw]] Gigamax [[Pokémon salvaje|salvaje]], al cual consigue derrotar. Luego se enfrenta al [[Charizard de Leon/Lionel]], pero es derrotado.|AP=Pikachu de Ash#Pikachu Gigamax{{!}}Pikachu de Ash|Debut=Sí}}
+
+=== En las películas ===
+{{Pokémon OAP|Pikachutwo.png|01|Un clon del [[Pikachu de Ash]] pelea contra éste, pero acaban los dos agotados.|AP=Pikachutwo}}
+{{Pokémon OAP|Pikachu enmascarada y superstar.png|18|[[Hoopa (anime)|Hoopa]] invoca con sus anillos a cientos de Pikachu en donde se encuentran [[Ash Ketchum|Ash]] y [[Amigos de Ash|sus amigos]], incluidas una Pikachu roquera, erudita, superstar, aristócrata y enmascarada. Todos los Pikachu atacan a los protagonistas con [[Atactrueno/Rayo]], al final [[Meray/Mihrimah]] convence a Hoopa de devolverlos a su hogar.}}
+{{Pokémon OAP|Detective Pikachu.png|DP|Este Pokémon puede comunicarse con [[Tim Goodman (PDP)|Tim Goodman]], los dos se unirán para resolver el caso que envuelve la desaparición de su padre.|AP=Detective Pikachu (PDP)}}
+
+;Pikachu coqueta
+{{AP|Pikachu coqueta#En las películas}}
+
+=== En otras animaciones ===
+{{Pokémon OAOA|PO|04|Pikachu.png|Se encuentra en la [[Zona Safari (Kanto)|Zona Safari]]. Es uno de los Pokémon que [[Rojo (Pokémon: los orígenes)|Rojo]] pretende capturar ahí para completar la [[Pokédex]].}}
+{{Pokémon OAOA|GEN|01|Pikachu de Rojo.png|[[Rojo (personaje)|Rojo]] lo captura en el [[Bosque Verde]] y lo usa para luchar contra un [[Caterpie]]. Desde entonces lo ha acompañado por [[Johto]] y [[Ciudad Iris]], [[Hoenn]] y el [[Instituto Meteorológico]], [[Sinnoh]] y el [[Templo Puntaneva (Sinnoh)|Templo Puntaneva]], [[Unova/Teselia]] y el [[Castillo Ancestral]], y [[Kalos]] y la [[Cueva Terminus/Cueva Desenlace]].}}
+{{Pokémon OAOA|PAC|01|Ciudad Puntera (2).png|Aparece un Pikachu junto a su Entrenador en la entrada del [[Estadio de Puntera]].}} 
+{{Pokémon OAOA|PAC|03|Joven y Estudiantes.png|Una Pikachu se encuentra a los pies de una [[estudiante]] mientras [[Paul]] le pregunta sobre el paradero de su [[Wooloo]].}}
+{{Pokémon OAOA|TOON|02|Pikachu y Charmander.png|Aparecen jugando con [[Pancham]].|tamaño=146px}}
+{{Pokémon OAOA|TOON|02|Pokémon de la mina.png|Aparece como Pokémon atrapado en la mina.}}
+{{Pokémon OAOA|TOON|03|Pikachu.png|Aparece dentro del bosque y [[Melisa]] intenta capturarlo.}}
+{{Pokémon OAOA|TOON|15|Pikachu usando trueno.png|Pikachu es uno de los Pokémon que [[Capsakid]] molesta, enfadándolo y haciendo que lo ataque.}}
+{{Pokémon OAOA|TOON|16|Ceruledge listo para combatir.png|Pikachu es uno de los Pokémon que aparece viendo el combate entre el [[Armarouge]] de [[Yūto]] y el [[Ceruledge]] [[Pokémon brillante/Pokémon variocolor|{{n|brillante|variocolor}}]] en [[Ciudad Meseta]].}}
+{{Pokémon OAOA|TOON|19|Combate Pokémon.png|Aparece un Pikachu viendo el combate entre Yugo y una Entrenadora.}}
+{{Pokémon OAOA|EVO|01|Publico.png|Dos Pikachu con los gorros de [[Victor (personaje)|Victor]] y [[Gloria]] aparecen entre el público, observando la batalla de [[Lionel|{{n|Leon|Leonel}}]].}}
+{{Pokémon OAOA|EVO|02|Pikachu congelado.png|Pikachu es uno de los Pokémon congelados de la colección de [[Samina]].}}
+{{Pokémon OAOA|EVO|02|Iniciales de Alola y Pikachu.png|Dos Pikachu con los gorros de [[Elio]] y [[Selene]] aparecen junto a unos Entrenadores, la Pikachu con el gorro de Selene es una hembra.}}
+{{Pokémon OAOA|EVO|03|Pikachu.png|Dos Pikachu con los gorros de [[Kalm]] y [[Serena (personaje)|Serena]] aparecen en un recuerdo de [[Lysandre/Lysson]], la Pikachu con el gorro de Serena es una hembra.}}
+{{Pokémon OAOA|EVO|04|Pikachu.png|Dos Pikachu con los gorros de [[Lucho]] y [[Liza (personaje)|Liza]] aparecen junto a su Entrenador mientras [[Ghechis]] daba su discurso, la Pikachu con el gorro de Liza es una hembra.}}
+{{Pokémon OAOA|EVO|05|Pikachu y Turtwig.png|Dos Pikachu con los gorros de [[León]] y [[Maya (personaje)|Maya]] aparecen en la entrada de la [[Torre de Batalla/Torre Batalla (Sinnoh/Johto)|{{N|Torre de Batalla|Torre Batalla}}]], la Pikachu con el gorro de Maya es una hembra.}}
+{{Pokémon OAOA|EVO|06|Pikachu.png|Dos Pikachu con los gorros de [[Bruno (personaje)|Bruno]] y [[Aura (personaje)|Aura]] aparecen en [[Pueblo Oromar]], observando el choque de movimientos entre el [[Mega-Salamence]] de [[Tristana]] y el [[Mega-Rayquaza]] de Aura, la Pikachu con el gorro de Aura es una hembra.}}
+{{Pokémon OAOA|EVO|07|Pikachu.png|Dos Pikachu con los gorros de [[Eco]] y [[Lira]] aparecen entre el público, observando la presentación de las [[Chicas Kimono]].}}
+{{Pokémon OAOA|EVO|08|Pikachu de Elaine.png|Esta Pikachu le pertenece a [[Elaine]], es usada en un combate contra el [[Clefable]] de [[Verde (personaje)|{{n|Green|Verde}}]].}}
+{{Pokémon OAOA|EVO|08|Pikachu.png|Dos Pikachu con los gorros de [[Chase]] y [[Elaine]] aparecen cerca del [[Laboratorio del profesor Oak]], la Pikachu con el gorro de Elaine es una hembra.}}
+{{Pokémon OAOA|PQ|01|Pikachu.png|Un pequeño Pikachu llega a una isla.}}
+{{Pokémon OAOA|SC|04|Pikachu burlándose.png|Cuando la [[Padres de Ava|madre de Ava]] le cuenta a [[Ava]] la historia de como perdió un a competición cuando era joven, el Pokémon que su rival usa para derrotarla es un Pikachu.}}
+{{Pokémon OAOA|SC|04|Padres de Ava celebrando la victoria de Ava.png|Cuando [[Ava]] gana el campeonato mundial, aparecen visiones de los Pokémon de la gente. Pikachu es la visión de su [[Padres de Ava|padre]].}}
+{{Pokémon OAOA|TAV|02|Pikachu.png|En el tráiler animado de [[Pokémon Mundo misterioso: Portales al infinito]] esta Pikachu se encuentra con un [[Oshawott]] en un bosque y empiezan una aventura juntos.}}
+{{Pokémon OAOA|TAPM|01|Pikachu de Scottie.png|Este Pikachu le pertenece a [[Scottie]], aparece junto a su Entrenador recorriendo la [[región]] de [[Passio]]. Este se enfrenta a [[Erika]], a una [[modelo]] y a una [[chica]] en un [[combate triple]].}}
+{{Pokémon OAOA|TAPM|01|Pikachu de Bettie.png|Este Pikachu le pertenece a [[Bettie]], aparece junto a su Entrenadora recorriendo la [[región]] de [[Passio]]. Este se enfrenta a [[Gerania]], [[Zarala]] y [[Fausto]] en un [[combate triple]].}}
+{{Pokémon OAOA|VSC||Lapras, Psyduck y Pikachu.png|Este Pikachu le pertenece a Da Ming. Pikachu tiene un enfrentamiento intenso contra [[Mewtwo]] pero pierde el combate.}} 
+{{Pokémon OAOA|TAM|01|Munchlax y Pikachu.jpg|Pikachu es uno de los Pokémon que aparecen en el mundo real antes de que empiece el [[Campeonato Mundial Pokémon|Campeonato Mundial Pokémon 2023]] de Yokohama.}}
+{{Pokémon OAOA|TAM|01||El peluche de Pikachu de una de las Entrenadoras se transforma en un Pikachu al final.|TAM01.jpg}}
+{{Pokémon OAOA|EGVB||Pikachu.png|Aparece al inicio saliendo de unos arbustos, es asustado por un grupo de [[Bidoof]] que cortan leña.}}
+{{Pokémon OAOA|VDH||Voltorb de Hisui, Pikachu, Buneary y Spheal.png|Pikachu se enoja con [[Voltorb de Hisui]] por su actitud, pero al final Voltorb tras darles [[bayas]] Pikachu lo acepta en el grupo.}}
+{{Pokémon OAOA|LHF||Farfetch’d de Galar, Farfetch’d y Sirfetch’d entrenando.png|Aparece un Pikachu ayudando a entrenar a un [[Farfetch’d de Galar]].}} 
+{{Pokémon OAOA|PMC|02|Pikachu.png|Es uno de los Pokémon que aparece junto a los cantantes.}}
+{{Pokémon OAOA|VOLT|01|VS Miku y Pikachu.png|Pikachu es el Pokémon de [[Hatsune Miku]] en esta canción.}}
+{{Pokémon OAOA|VOLT|01.R|Miku y Pikachu.png|Pikachu también acompaña a [[Hatsune Miku|Miku]] en el ''Jewel Remix'' de la canción.}}
+{{Pokémon OAOA|VOLT|02|Miku junto a Pokémon eléctricos.png|Pikachu es uno de los Pokémon de la previsión eléctrica que aparecen junto a [[Hatsune Miku]] en esta canción.}}
+{{Pokémon OAOA|VOLT|02.R|Miku las dos canciones.png|Pikachu también acompaña a la [[Hatsune Miku|Miku]] con el diseño original de '''Denki Yohou''' en el ''bachibachi Remix'' de la canción.}}
+{{Pokémon OAOA|VOLT|03|Pikachu.png|Pikachu es uno de los Pokémon que aparecen en canción cuando [[Hatsune Miku]] piensa sobre el futuro.}}
+{{Pokémon OAOA|VOLT|03|Pokémon de Miku.png|Uno de los Pokémon de [[Hatsune Miku]] que aparecen en la canción es Pikachu.}}
+{{Pokémon OAOA|VOLT|04|Snorlax, Pikachu y mini-Miku Pikachu y Snorlax.png|Un Pikachu aparece junto a una aimaina de [[Hatsune Miku]] disfrazada de Pikachu.}}
+{{Pokémon OAOA|VOLT|07|Pikachu de Len.png|Un Pikachu sale de una [[Poké Ball]] de [[Kagamine Rin]].}}
+{{Pokémon OAOA|VOLT|07|Pikachu.png|Pikachu es uno de los Pokémon salvajes que aparecen en la canción.}}
+{{Pokémon OAOA|VOLT|08|Pikachu.png|Un [[Entrenador Pokémon|Entrenador]] que se enfrenta a [[Hatsune Miku]] tiene uno.}}
+{{Pokémon OAOA|VOLT|19|Miku y Rojo en el Casino Rocket.png|[[Rojo (personaje)|Rojo]] y su Pikachu hacen un cameo en la [[Sala de Juegos Rocket]].}}
+{{Pokémon OAOA|VOLT|19|Miku en Ciudad Meseta.png|Uno de los Entrenadores que aparecen en [[Ciudad Meseta]] tiene un Pikachu.}}
+{{Pokémon OAOA|VHIGH|02|Diferencias Pikachu Mimikyu.png|En una de las pruebas del concurso en el que compiten [[Hatsune Miku|Miku]] y [[Kasane Teto|Teto]], deben encontrar las diferencias entre dos imágenes, siendo una de ellas que el Pokémon que acompaña a Miku es Pikachu, y en la otras Mimikyu acompaña a Teto.}}
+{{Pokémon OAOA|VHIGH|02.R||En el remix de Kuriyama Yuri de [[Facade Question]], un Pikachu aparece como compañero de [[Hatsune Miku|Miku]].|VHIGH02 Kuriyama Yuri Remix.png}}
+{{Pokémon OAOA|VHIGH|04|Len, Pikachu y Miku.png|Pikachu es uno de los Pokémon que aparecen junto al protagonista de la canción, [[Hatsune Miku]] y [[Kagamine Len]]. Más tarde aparece reaccionando a un dulce quemado junto a Miku y Len.}}
+{{Pokémon OAOA|VHIGH|05|Venusaur, Charizard, Blastoise y Pikachu.png|Un Pikachu aparece junto a [[Hatsune Miku]], representando a [[Pokémon Amarillo]] como su mascota. Más tarde {{Imagen pop-up|imagen=VHIGH05 Eevee y Pikachu compañeros.png|tamaño=220px|ver=otro Pikachu}} aparece para representar a [[Pokémon: Let's Go, Pikachu!]] como su mascota.}}
+{{Pokémon OAOA|VHIGH|07|Miku Live con sus Pokémon.png|Pikachu es uno de los Pokémon de [[Hatsune Miku|Miku Live]] que aparecen en los créditos de la canción.}}
+{{Pokémon OAOA|DPR||Dibujo de Pikachu y Tim tomando un café.png|El [[Detective Pikachu (personaje)|Detective Pikachu]] investiga junto a [[Tim Goodman (videojuego)|Tim]] la desaparición del flan de Tim, y gracias a su cámara y al vídeo de su rutina diaria, descubre que el culpable es un [[Applin]].}}
+{{Pokémon OAOA|VP|04|Pikachu.png|Un Pikachu aparece corriendo por los tejados de [[Ciudad Meseta]].}}
+{{Pokémon OAOA|AP|01|Pokémon del Chef.png|Pertenece a un chef que come su comida.|tamaño=146px}}
+{{Pokémon OAOA|LCP|04|Varios Pikachu.png|Se trata de un grupo de Entrenadores con Pikachu que visitan el [[Resort Pokémon/Complejo hotelero Pokémon]].}}
+{{Pokémon OAOA|LCP|04|Pikachu hembra.png|Se trata de una Pikachu hembra que visita el [[Resort Pokémon/Complejo hotelero Pokémon]].}}
+{{Pokémon OAOA|LCP|04|Pikachu de Nao.png|Pertenece a [[Nao]], el cual visita el [[Resort Pokémon/Complejo hotelero Pokémon]]. Este Pikachu no puede hablar fuerte como el resto de Pikachu, ya que es muy tímido y miedoso.}}
+{{Pokémon OAOA|BTS||Pikachu.png|Este Pikachu le pertenece a un Entrenador que viaja en un vagón de tren.}}
+{{Pokémon OAOA|BTS||Karaoke.png|Pikachu es uno de los Pokémon que están en el karaoke junto a sus Entrenadores.}}
+{{Pokémon OAOA|VM|05|Pokémon durmiendo con Snorlax.png|Aparece durmiendo junto a Snorlax y otros Pokémon.}}
+{{Pokémon OAOA|DELIM||Pikachu.png|Este Pikachu es uno de los protagonistas de la Isla Monpoké. Tiene una buena amistad con [[Dedenne]], siempre se preocupa por él.}}
+{{Pokémon OAOA|ECD|02|Pikachu (Halloween).png|Un Pikachu con sombrero de Halloween morado aparece decorando una zona de estudio para Halloween.}}
+{{Pokémon OAOA|ECD|03|Pikachu, Clefairy y Mimikyu.png|Aparece comiendo bayas.}}
+{{Pokémon OAOA|TAJCC|02|Pikachu.png|Un Pikachu [[Pokémon salvaje|salvaje]] aparece en el tráiler animado.}}
+{{Pokémon OAOA|VEP|12|Pikachu.png|Pikachu es uno de los protagonistas del episodio. Pikachu es asustado por un [[Gengar]], lo que provoca que pierda su [[Baya Zanama]]. Más tarde, al observar desde la lejanía que Gengar está zarandeando a un [[Mimikyu]]; Pikachu decide aparecer para amenazar a con atacarlo, pero se detiene al darse cuenta de que Gengar solo quería devolverle su baya. Finalmente la situación se tranquiliza.}}
+{{AP|Amo a Pikachu y a Eevee/Cómo molan Pikachu e Eevee|Véase también:}}
+
+=== En el manga ===
+{{Pokémon OAM|PMS004 Pikachu de Rojo.jpg|004|Este Pikachu es el Pokémon de [[Red/Rojo]], es capturado en [[Ciudad Plateada]].|AP = Pika}}
+{{Pokémon OAM|PMS017 Siluetas de Pokémon.jpg|017|Es mencionado por [[Green/Verde]] al comentar sobre la cantidad de Pokémon que hay en el mundo.}}
+{{Pokémon OAM|PMS039 Entrenadores visitando la Liga de Kanto.png|039|Le pertenece a una entrenadora que visita la {{PMS|Liga Pokémon de Kanto|Liga Pokémon}}.}}
+{{Pokémon OAM|PMS058 Sombra pokémon.png|058|Aparece siendo mencionado por [[Yellow/Amarillo]], cuando explica sobre las [[Piedra evolutiva|piedras evolutivas]].}}
+{{Pokémon OAM|PMS101 Pichu y Pikachu.png|101|Es mencionado por el {{PMS|profesor Elm}} sobre los [[Huevo Pokémon|huevos Pokémon]].}}
+{{Pokémon OAM|PMS111 Pikachu.png|111|Es el Pokémon principal de [[Yellow/Amarillo]].|AP = Chuchu}}
+{{Pokémon OAM|PMS153 Pokémon.png|153|Aparece cerca de su entrenador llegando a la [[Meseta Añil]].}}
+{{Pokémon OAM|PMS251 mención.png|251|Es mencionado por el [[niño ciego]] cuando explica sobre la [[Liga Pokémon (Hoenn)|Liga Pokémon de Hoenn]].}}
+{{Pokémon OAM|PMS367 Pokémon de la mansión.png|367|Aparecen como Pokémon de la [[Mansión Pokémon (Sinnoh)|Mansión Pokémon]].}}
+{{Pokémon OAM|PMS562 Pokémon de tipo eléctrico haciendo descarga.png|562|El [[Gimnasio Pokémon de Ciudad Luminalia|Gimnasio Luminalia]] tiene varios Pikachu y otros Pokémon de [[tipo Eléctrico]] que ayudan a dar energía eléctrica a la ciudad.}}
+{{Pokémon OAM|PMSSM32 Pikachu de Hau.png|SM32|El [[Pichu]] de {{PMS|Tilo}} evolucionó a un Pikachu.}}
+{{Pokémon OAM|PMSSM37 Valle de los Pikachu.png|SM37|Varios Pikachu aparecen en el [[Valle de los Pikachu]], cuando {{PMS|Sol}} y {{PMS|Kiawe}} fueron a entregar un paquete.}}
+{{Pokémon OAM|PMSSwSh11 Pikachu.png|SwSh11|Un Pikachu fue tragado por un [[Cramorant]], el cual es usado contra el [[Bit|Raboot de Casey]] y el [[Snorlax]] de {{PMS|Paul}}.}}
+{{Pokémon OAM|PMSSwSh33 Pokémon envenenados.png|SwSh33|Aparece como uno de los Pokémon salvaje de la [[Isla de la Armadura]], que huyen de algo.}}
+{{Pokémon OAM|PMSSV01 Pikachu.png|SV01|Pertenece a [[Escarlata Cordel|Escarlata]] el cual utiliza para tener un combate contra {{PMS|Mencía}}.|AP = Raichu de Escarlata}}
+
+{{Pokémon OAM2|MP11 Pokémon de los protagonistas.png|MP11|Pertenece a [[Ash Ketchum|Ash]] y aparece en todos los mangas basados en las películas. Siempre está junto a su entrenador.|AP = Pikachu de Ash}}
+<!---{{Pokémon OAM2|MP13 Pikachu junto con Ash, Dawn y Brock.png|MP13|Pertenece a [[Ash Ketchum|Ash]], el cual aparece cerca de su entrenador.|AP = Pikachu de Ash}}
+{{Pokémon OAM2|MP18 Pikachu y Ash.png|MP18|AP = Pikachu de Ash|Pertenece a [[Ash Ketchum|Ash]], el cual aparece cerca de su entrenador.|AP = Pikachu de Ash}}
+{{Pokémon OAM2|MP18 Pikachu.png|MP18|Aparecen al ser llamados por [[Hoopa (anime)|Hoopa]].}}
+{{Pokémon OAM2|MP19 Pikachu de Ash.png|MP19|AP = Pikachu de Ash|Pertenece a [[Ash Ketchum|Ash]], el cual aparece junto con su entrenador.|AP = Pikachu de Ash}}
+{{Pokémon OAM2|MPR20 Ash y Pikachu.png|MP20 Remix|Pertenece a [[Ash Ketchum (universo alternativo)|Ash]], el cual aparece junto con su entrenador.|AP = Pikachu de Ash (universo alternativo)}}
+{{Pokémon OAM2|MP21-00 Pikachu de Ash.png|MP21|AP = Pikachu de Ash|Pertenece a [[Ash Ketchum (universo alternativo)|Ash]], el cual aparece junto con su entrenador investigando sobre Zeraora.|AP = Pikachu de Ash (universo alternativo)}}
+{{Pokémon OAM2|MP22 Pikachu de Ash.png|MP22|Está junto a su entrenador y enfrenta a [[Mewtwo (anime)|Mewtwo]].|AP = Pikachu de Ash}}-->
+{{Pokémon OAM2|PV001 Pikachu de Ash.png|PV001|Le pertenece a [[Ash Ketchum|Ash]]. Aparece junto con su entrenador.|AP = Pikachu de Ash}}
+{{Pokémon OAM2|HP01 Capitán Pikachu.png|HP01|Es el ayudante de [[Friede]], el cual es el líder de la tripulación de los [[Tacleada de Voltionautas/Aeronautas del Placaje Eléctrico]].|AP=Capitán Pikachu}}
+{{Pokémon OAM2|LNT00 Pikachu y Friede.png|LNT00|Aparece cerca de [[Friede]].|AP=Capitán Pikachu}}
+{{Pokémon OAM2|PPM001 Pokémon salvajes.png|PPM001|Aparece junto a un grupo de [[Pokémon salvaje]]s.}}
+{{Pokémon OAM2|PPM003 Pikachu de Isamu Akai.png|PPM003|Es uno de los Pokémon que [[Isamu Akai]] lleva en su aventura, además de ser el primo de [[Clefairy de Isamu|Clefairy]]. Este se encontraba cautivo en el gimnasio de [[Brock]] antes de pertenecer a Isamu.|AP=Pikachu de Isamu}}
+{{Pokémon OAM2|PPM033 Grupo de Pikachu.png|PPM033|Son llamados por el [[Pikachu de Isamu]] para derrotar al [[Lapras]] de [[Lorelei]].}}
+{{Pokémon OAM2|PPM043 Yellow y Pikachu.png|PPM043|Le pertenece a [[Yellow]]. Lo hace pasar como el Pikachu de Isamu para causar caos en la ciudad y así retar Isamu a un combate y demostrar que es mejor entrenador de Pikachu.}}
+{{Pokémon OAM2|PPM045 Pikachu.png|PPM045|Aparecen muchos Pikachu en junto a sus entrenadores, en un parque de atracciones con temática de Pikachu.}}
+{{Pokémon OAM2|ETP01 pikachu.png|ETP01|Le pertenece a {{ETP|Ash Ketchum|Ash}} y al principio no le hace caso.|AP = Pikachu de Ash (El Cuento Eléctrico de Pikachu)}}
+{{Pokémon OAM2|ETP08 Pikachu.png|ETP08|Varios Pikachu aparecen en un bosque.}}
+{{Pokémon OAM2|ETP12 Pikachu de Ash y Richie.png|ETP12|El {{ETP|Pikachu de Ash}} se hace amigo del Pikachu de [[Richie]] durante el almuerzo.|AP = Sparky}}
+{{Pokémon OAM2|MPJ01 Pikachu.jpg|MPJ01|Es uno de los amigos de [[Hazel]] y protagonista del manga.}}
+{{Pokémon OAM2|MPJ Pikachu y Clefairy de Hazel, y Pikachu de Ash.png|Magical Pokémon Journey|Pertenece a [[Ash Ketchum|Ash]]. Aparece en los capítulos especiales interactuando con los Pokémon de [[Hazel]].|AP=Pikachu de Ash}}
+{{Pokémon OAM2|PMZ02 Pikachu.png|PMZ02|Aparece en estado [[Pokémon salvaje|salvaje]] en el [[Bosque Verde]], decide acompañar a [[Satoshi (Zensho)|Satoshi]].|AP = Raichu de Satoshi}}
+{{Pokémon OAM2|GB03 Pikachu de Gold.png|GB03|Pertenece a [[Gold (Golden Boys)|Gold]], el cual lo utiliza en el [[Gimnasio Pokémon de Ciudad Malva|Gimnasio Malva]].}}
+{{Pokémon OAM2|PBF02 Pikachu usando rayo.png|PBF02|Un Pikachu ataca a [[Enta (Pokémon Battle Frontier)|Enta]] dentro de la [[Pirámide Batalla]].}}
+{{Pokémon OAM2|Participantes del Pokéathlon.png|Pokémon HeartGold & SoulSilver Go! Go! Pokéathlon|Pertenece a un entrenador que participa en el [[Pokéathlon]].}}
+{{Pokémon OAM2|PTR05 Pikachu.png|PTR05|Pertenece a [[Toki]], el cual aparece para apoyar a su entrenador.}}
+{{Pokémon OAM2|MPU01.jpg|MPU01|Se trata de uno de los Pokémon que están en la isla [[Æos]].}}
+{{Pokémon OAM2|MPU02 holoatuendo.png|MPU02|Es mencionado por [[Zargun]] sobre los [[Holoatuendo]]s que ha creado.}}
+{{Pokémon OAM2|MPU03 combatientes.png|MPU03|Aparece de un entrenador desconocido, el cual van a combatir en un combate [[Pokémon UNITE|UNITE]].}}
+{{Pokémon OAM2|PNA03 Pikachu.png|PNA03|Aparece sobre un Magikarp.}}
+;Pikachu coqueta
+{{Pokémon OAM2|MPU02.jpg|MPU02|Aparece en una mención.|AP = Pikachu coqueta#En el manga}}
+
+;Pikachu Gigamax
+{{Pokémon OAM|PMSSwSh40 Pikachu Gigamax.png|SwSh40|Un Pikachu aparece sufriendo del factor [[Gigamax]].}}
+{{Pokémon OAM2|PV005 Pikachu Gigamax.png|PV005|El [[Pikachu de Ash]] obtiene el factor [[Gigamax]] al enfrentar a un [[Drednaw]].|AP = Pikachu de Ash}}
+
+=== En los juegos de mesa ===
+{{OAJM|PME|1997|Pikachu ficha (PME).png|Aparece en una de las [[Pokémon Maestro Entrenador#Fichas de Pokémon inicial|fichas de Pokémon inicial]].}}
+{{OAJM|monopoly|1999|Figuras (Monopolio Collect).jpeg|Es una de las [[Monopoly Pokémon: Edición para coleccionistas#Figuras|figuras]] que los jugadores mueven por el tablero.}}
+{{OAJM|monopoly|1999|Figuras metálicas (Monopolio Collect).jpeg|Es una de las [[Monopoly Pokémon: Edición para coleccionistas#Versión con figuras de peltre|figuras de peltre]] de la edición especial.}}
+{{OAJM|monopoly|1999|Billete 500.jpeg |Pikachu aparece junto a [[Ash Ketchum|Ash]] en el centro de todos los [[Monopoly Pokémon: Edición para coleccionistas#Billetes|billetes]].}}
+{{OAJM|monopoly|1999|Ash (Monopolio coleccionista).jpeg|Pikachu aparece junto a [[Ash Ketchum|Ash]] en el fondo de las tarjetas de [[Monopoly Pokémon: Edición para coleccionistas#Baraja de Batalla contra entrenador|Batalla contra Entrenador]].}}
+{{OAJM|monopoly|KE|Pikachu figura (Monopoly Kanto Edition).png|Es una de las [[Monopoly Pokémon: Kanto Edition#Figuras|figuras]] que los jugadores mueven por el tablero.}}
+{{OAJM|monopoly|KE|Pikachu carta de poder (Monopoly Kanto Edition).png|Aparece en el fondo de su [[Monopoly Pokémon: Kanto Edition#Cartas de Poder|carta de poder]].}}
+{{OAJM|monopoly|KE|Billetes (Monopoly Kanto Edition).jpg|Es el Pokémon que aparece en el centro de todos los [[Monopoly Pokémon: Kanto Edition#Billetes|billetes]].}}
+{{OAJM|monopoly|2024|Pikachu figura (Monopoly Pokémon Paldea).jpg|Es una de las [[#Figuras|figuras]] que los jugadores mueven por el tablero.}} 
+{{OAJM|monopoly|2024|Pikachu registro (Monopoly_Pokémon_Paldea).png|Aparece en una de las [[#Hojas de registro|hojas de registro]].}} 
+{{OAJM|monopoly|2024|Pikachu fondo registro (Monopoly_Pokémon_Paldea).png|Se ve su silueta en el fondo de una de las [[#Hojas de registro|hojas de registro]].}}
+{{OAJM|UNO|XY|Fondo (UNO XY).png|Aparecen en el fondo de todas las cartas.}}
+{{OAJM|UNO|XY|Pikachu (UNO XY).png|Es el Pokémon que aparece en la carta especial "Rayo de Pikachu".}}
+{{OAJM|UNO|SL|1 amarillo (UNO SL).png|Aparece en la carta 1 amarillo.}} 
+{{OAJM|UNO|SL|Pikachu (UNO SL).png|Aparece en la carta especial "Gigarrayo fulminante".}} 
+{{OAJM|UNO|EpEc|Fondo (UNO EpEc).png|Aparece en el fondo de todas las cartas.}} 
+{{OAJM|UNO|EpEc|0 amarillo (UNO EpEc).png|Aparece en todas las cartas 0.}} 
+{{OAJM|laberinto|2021|Pikachu peón (laberinto).jpg|Es uno de los [[Pokémon Labyrinth#Peones|peones]] que los jugadores mueven por el tablero.}}
+
+=== En los videojuegos ===
+[[Archivo:Pikachu en Pokémon Dash.png|thumb|168px|Pikachu en [[Pokémon Dash]].]]
+[[Archivo:Pikachu Super Mario Maker.png|thumb|168px|Sprite de Pikachu en ''Super Mario Maker''.]]
+* '''[[Pokémon Amarillo]]''': Es el [[Pokémon inicial]], al estilo del anime, aunque los verdaderos Pokémon iniciales sean [[Squirtle]], [[Charmander]] y [[Bulbasaur]]; pero él se integra a la serie de una manera distinta. Además con el Pikachu que aprendió [[surf]] en [[Pokémon Stadium]] puedes acceder a un minijuego en una casa en la playa de la [[Ruta 19 (Kanto)|Ruta 19]] (al sur de [[Ciudad Fucsia]]). El juego consistirá en hacer piruetas con Pikachu en una tabla de surf mientras pasan las olas.
+* '''[[Pokémon Stadium]]''': Puedes conseguir un Pikachu con el movimiento [[surf]] en [[Pokémon Stadium]]. Para ello debes luchar en el Prime Cup Masterball en R-2 con un equipo de una edición de Game Boy, '''sin registrar''', y teniendo presente en todas las batallas a Pikachu, sin usar ningún ''continuar''.
+* '''[[Saga Pokémon Mundo misterioso|Pokémon Mundo misterioso]]''': Es uno de los Pokémon en los que se puede convertir y también elegir como compañero. La [[zona de recreo]] de Pikachu es el Bosque Elemental.
+
+<gallery widths="169px">
+Archivo:Pikachu en Rojo y Verde.png|Pikachu en [[Pokémon Rojo, Pokémon Verde y Pokémon Azul|Pokémon Rojo y Verde]].
+Archivo:Pikachu en Rojo y Azul.png|Pikachu en [[Pokémon Rojo y Pokémon Azul|Pokémon Rojo y Azul]].
+Archivo:Pikachu en Pokémon Amarillo.png|Pikachu en la carátula japonesa de [[Pokémon Amarillo]].
+Archivo:Pikachu en Pokémon Amarillo (2).png|Pikachu en la carátula fuera de Japón de Pokémon Amarillo.
+Archivo:Pikachu DBPR (Ilustración).png|Pikachu en [[Pokémon Diamante Brillante y Pokémon Perla Reluciente|Pokémon Diamante Brillante y Perla Reluciente]].
+Archivo:Fondo Pikachu para el C-Gear.png|Fondo de Pikachu para el [[C-Gear]] en [[Pokémon Negro y Pokémon Blanco|Pokémon Negro y Blanco]].
+</gallery>
+
+* '''[[Pokémon Puzzle Challenge]]''': Aparece como el Pokémon de un [[caballero]] en el modo "Challenge" en el nivel normal. Al vencerlo te dirá que cuides de su Pikachu.
+* '''[[Hey You, Pikachu!]]''': Es el protagonista del juego.
+* '''[[Pokémon Channel]]''': Es el protagonista de este videojuego. Cuando traen la tele, Pikachu aparece en la puerta de casa junto con un Treecko y un Torchic. Al abrir la puerta, estos últimos huyen, sin embargo, Pikachu entra convirtiéndose en amigo. Aunque al principio lo que le interesa es la tele, poco a poco va cogiendo confianza en el jugador hasta el momento en que puedes ponerle un mote.
+* '''[[Pokémon Dash]]''': Es el único Pokémon controlable del juego.
+* '''[[Pokémon Link!]]''': Durante el vídeo del [[profesor P.]] para explicar el funcionamiento del [[Rayo Link]], un grupo de cuatro Pikachu aparece siendo rescatados por dicho artefacto.
+
+<gallery widths="200px">
+Archivo:Pikachu en Pokémon Mundo Misterioso.png|Pikachu en [[Pokémon Mundo misterioso: Equipo de rescate rojo y Equipo de rescate azul]].
+Archivo:Pikachu en Pokémon Mundo Misterioso 2.png|Pikachu en [[Pokémon Mundo misterioso: Exploradores del tiempo y Exploradores de la oscuridad]].
+Archivo:Art Pikachu MM3D.png|Pikachu en [[Pokémon Mundo misterioso: Portales al infinito]].
+Archivo:Pikachu Pokémon Mundo Megamisterioso.png|Pikachu en [[Pokémon Mundo megamisterioso]].
+Archivo:Pikachu Pokémon Mundo misterioso equipo de rescate DX.png|Pikachu macho en [[Pokémon Mundo misterioso: equipo de rescate DX]]
+Archivo:Pikachu hembra Pokémon Mundo misterioso equipo de rescate DX.png|Pikachu hembra en Pokémon Mundo misterioso: equipo de rescate DX.
+</gallery>
+
+* '''[[Pokémon Battle Revolution]]''': Un Pikachu especial puede ser transferido a los videojuegos de la cuarta generación al derrotar por primera vez al [[Maestro Incógnito]].
+* '''[[PokéPark Wii: La gran aventura de Pikachu]]''': Es el único Pokémon controlable en el [[PokéPark (lugar)|PokéPark]].
+* '''[[PokéPark 2: Un mundo de ilusiones]]''': Es uno de los Pokémon controlables junto a [[Tepig]], [[Oshawott]] y [[Snivy]].
+* '''[[wikipedia:es:Super Mario Maker|Super Mario Maker]]''': [[Archivo:Pikachu SMM.png|50px]]Pikachu hace acto de presencia en el juego. A pesar de ser un personaje ''second party'', no posee efectos de sonido propio a diferencia de personajes ''third party'' como [[wikipedia:es:Sonic the Hedgehog (personaje)|Sonic]] o [[wikipedia:es:Mega Man (personaje)|Mega Man]] que sí tienen.
+* '''[[Pokkén Tournament]]:''' Pikachu aparece como un Pokémon controlable en todas las versiones del videojuego. Aparte de él, en el juego aparece otra luchadora alterna: [[Pikachu coqueta|Pikachu enmascarada]]. Pikachu está clasificado como un Pokémon de tipo Estándar.
+* '''[[Pokémon: Let's Go, Pikachu!]]''': Es el [[Pokémon inicial]], acompaña al jugador estando montado sobre su hombro, además puede usar distintos vestuarios.
+* '''[[Pokémon: Magikarp Jump]]''': es uno de los posibles amistadores y aparece en un evento.
+* En '''[[Pokémon Masters EX]]''', Pikachu forma una [[Pareja de compis]] con [[Scottie]] o [[Bettie]], con [[Rojo (Masters EX)|Rojo (Traje S, Rayo)]], con [[Ash (Masters EX)|Ash]], con [[Chase (Masters EX)|Chase]] y con [[Chus]].
+* En '''[[Pokémon Café ReMix]]''', Pikachu es uno de los Pokémon disponibles que pueden ser [[Lista de Pokémon disponibles en Pokémon Café ReMix|encargados]].
+
+<gallery widths="200px">
+Archivo:Pikachu en Pokémon Ranger 2.png|Pikachu en [[Pokémon Ranger: Sombras de Almia]].
+Archivo:Pikachu (Pokkén Tournament).png|Pikachu en [[Pokkén Tournament]].
+Archivo:Pikachu Masters.png|Pikachu en [[Pokémon Masters EX]].
+Archivo:Pikachu Café Mix.png|Pikachu en [[Pokémon Café ReMix]].
+</gallery>
+
+==== En [[Pokémon UNITE]] ====
+{{AP|Pikachu (Pokémon UNITE)}}
+
+Pikachu es uno de los Pokémon disponibles como luchadores y un Pokémon ofensivo. También estuvo disponible un modo de juego llamado '''[[combate Pika Pika]]''', en el que tan solo se podía utilizar a Pikachu.
+
+<gallery widths="200px">
+Archivo:Artwork Pikachu UNITE.png|Pikachu en [[Pokémon UNITE]].
+</gallery>
+
+==== En la [[Super Smash Bros. (serie)|serie Super Smash Bros.]] ====
+{{SmashPedia}}
+{{AP|Pikachu (Super Smash Bros.)}}
+<gallery>
+Archivo:Pikachu SSB.gif|Pikachu en SSB.
+Archivo:Pikachu SSBM.jpg|Pikachu en SSBM.
+Archivo:Pikachu Brawl.jpg|Pikachu en SSBB.
+Archivo:Pikachu SSB4.png|Pikachu en SSB4.
+Archivo:Pikachu SSBU.png|Pikachu en SSBU.
+</gallery>
+
+=== En productos ===
+{{Navegación a productos
+| color = Am
+| peluche = Pikachu Pokémon Sitting Cuties (primera generación).png
+| figura = Pikachu Pokémon Gallery Figures.jpg
+| producto electrónico = Dock Nintendo Switch edición Pikachu e Eevee.jpg
+| accesorio = Pikachu Anillo triple RL.jpg
+| comida = Pikachu Cupcake Pikachu Sweets.jpg
+}}
+
+=== En el JCC ===
+{{AP|Pikachu (TCG)}}
+{{AP|Pikachu (TCG Pocket)}}
+
+=== Mascotas Pikachu ===
+{{Mascotas Pikachu|No}}
+
+== Imágenes ==
+<gallery widths="200px">
+Archivo:Festivales de Tohoku Artwork.png|Pikachu en los festivales de Tohoku.
+Archivo:Evento Pikachu con surf.png|Ilustración de Pikachu con [[surf]] del [[Lista de eventos de la séptima generación#Pikachu del Pokémon World Festival 2018|Pokémon World Festival 2018]].
+Archivo:Evento Pikachu con vuelo.png|Ilustración de Pikachu con [[vuelo]] del Pokémon World Festival 2018.
+Archivo:Pikachu Pokémon Championships Taiwan.png|Ilustración de Pikachu para el Pokémon Championships Asia 2023.
+Archivo:Pikachu Pokémon Championships 2024.png|Ilustración de Pikachu para el Pokémon Championships Asia 2024.
+Archivo:Pikachu inspirado por Autorretrato con sombrero de fieltro gris.png|Pikachu inspirado por ''Autorretrato con sombrero de fieltro gris'', de [[Pokémon x Museo Van Gogh]].
+Archivo:Pintura Bosque de encuentros P'atelier.jpg|'''Bosque de encuentros''' de [[P'atelier by Pokémon Center]] 
+Archivo:Alto Mando LGPE.png|Pikachu junto a [[Chase]] y [[Elaine]] vs. {{n|la [[Élite Cuatro]]|el [[Alto Mando]]}} de [[Kanto]].
+Archivo:Pikachu Bus en Japón.jpg|Pikachu Bus en Japón.
+</gallery>
+
+== Curiosidades ==
+<div id="Pikachurina"></div>
+* La proteína [[wikipedia:es:Pikachurina|pikachurina]] debe su nombre a Pikachu. Fue descubierta por un equipo de investigadores de la universidad de Osaka, que decidió llamarla así por su función. Esta consiste en la transmisión de información visual de los ojos al cerebro, que se puede comparar a los ágiles y rápidos movimientos de Pikachu.<ref>Información extraída de su artículo en Wikipedia, [[wikipedia:es:Pikachurina|Pikachurina]]</ref>
+* El Pikachu de [[Pokémon Amarillo]] tiene diferentes particularidades:
+** Este Pikachu se niega a evolucionar, así que Raichu solo se puede conseguir por intercambio. En el anime, el [[Pikachu de Ash]] también se negó a evolucionar cuando este le quiso dar una [[Piedra Trueno]] para que evolucionase a [[Raichu]].
+** Este Pikachu, al intentar liberarlo no se va, saliendo el mensaje de: «A Pikachu no le parece bien».
+** Si se envía a [[Pokémon Oro y Pokémon Plata|Pokémon Oro, Pokémon Plata]] y [[Pokémon Cristal]] vendrá equipado con una [[Bola Luminosa]].
+** En el intro no usa su grito habitual de Pikachu, sino que dice su nombre.
+** En [[Pokémon Stadium]] de Nintendo 64, al insertar el cartucho de [[Pokémon Amarillo]] y combatir con este Pikachu, se comportará de manera diferente a un Pikachu normal, moviéndose diferente y gritando su nombre.
+** Tiene un mini-sprite muy específico, en donde se ve qué Pokémon es sin necesidad de leer su nombre, identificación que no adquieren el resto de los Pokémon hasta la tercera generación.
+* El evento del [[Bosque Amarillo]] para el [[Pokéwalker]] fue hecho por el 10.º aniversario de Pokémon Amarillo en Europa, haciendo recordar al Pikachu con globos con el ataque [[Vuelo]] y al Pikachu surfeando con el ataque [[Surf]].
+* El Pikachu que aparece en [[Hey You, Pikachu!]] es el mismo que aparece en otros juegos como [[Pokémon Channel]], [[Pokémon Dash]], y [[Pokémon PC Master]], fácilmente distinguible por tener las mejillas más hinchadas que las de los demás Pikachu.
+* En [[Pokémon Amarillo]] no se pueden encontrar Pikachu en la hierba, aunque el [[profesor Oak]] entrega como primer Pokémon a un Pikachu hallado en ella.
+* Pikachu es el Pokémon 25 tanto en la Pokédex Nacional como en la de Alola (solo en [[Pokémon Sol y Pokémon Luna|Pokémon Sol y Luna]]).
+* Pikachu fue diseñado por [[Atsuko Nishida]].
+** Pikachu [[Gigamax]], por su parte, fue un diseño de [[James Turner]].
+* Pikachu ha aparecido en la mayor parte de las [[Pokédex|Pokédex regionales]], siendo la única en la que no apareció la de [[Lista de Pokémon según la Pokédex de Unova/Teselia|{{N|Unova|Teselia}}]].
+* La forma Gigamax de Pikachu es una referencia a su diseño en la primera y segunda generación.
+* Pikachu es uno de los Pokémon que puede ser tragado por [[Cramorant]].
+* A partir de [[Leyendas Pokémon: Arceus]] el grito de Pikachu vuelve a cambiar, pasando a ser una versión actualizada del de los juegos de [[quinta generación]] y anteriores.
+* Es de los Pokémon con más formas, con un total de 17.
+
+== En otros idiomas ==
+*'''Alemán:''' Pikachu
+*'''Chino simplificado:''' {{idioma|zh|皮卡丘|Píkǎqiū}}
+*'''Chino tradicional:''' {{idioma|zh|皮卡丘|Pèihkāyāu}}
+*'''Coreano:''' {{idioma|ko|피카츄|Pikachu}}
+*'''Francés:''' Pikachu
+*'''Italiano:''' Pikachu
+
+== Anotaciones ==
+<references />
+
+{{Iniciales}}
+
+[[Categoría:Pokémon Gigamax]]
+[[Categoría:Pokémon con diferentes formas]]
+
+[[de:Pikachu]]
+[[en:Pikachu (Pokémon)]]
+[[fr:Pikachu]]
+[[it:Pikachu]]
+[[ja:ピカチュウ]]
+[[zh:皮卡丘]]

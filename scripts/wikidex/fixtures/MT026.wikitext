@@ -1,0 +1,95 @@
+{{MT
+| número = 026
+| primera generación = Terremoto |en1=Earthquake|venta1=2000
+| segunda generación = Terremoto |en2=Earthquake|venta2=1500
+| tercera generación = Terremoto |tipo3=tierra|en3=Earthquake|venta3=1500
+| cuarta generación = Terremoto |tipo4=tierra|en4=Earthquake|venta4=1500
+| quinta generación = Terremoto |tipo5=tierra|en5=Earthquake
+| sexta generación = Terremoto |tipo6=tierra|en6=Earthquake
+| séptima generación = Terremoto |tipo7=tierra|en7=Earthquake
+| séptima generación LGPE = Puya nociva |tipo7 LGPE=veneno|en7 LGPE=Poison Jab
+| octava generación = Cara susto |tipo8=normal|en8=Scary Face
+| octava generación DBPR = Terremoto |tipo8 DBPR= tierra|en8 DBPR= Earthquake|venta8 DBPR = 1500
+| novena generación = Cola veneno|tipo9 = veneno|en9=Poison Tail|venta9=800 
+}}
+
+La '''MT026''' ('''''TM026''''' en inglés; '''{{ja|わざマシン０２６|Waza Mashin 026}} ''Máquina de movimiento 026''''' en japonés), llamada '''MT26''' ('''''TM26''''' en inglés; '''{{ja|わざマシン２６|Waza Mashin 26}} ''Máquina de movimiento 26''''' en japonés) antes de la novena generación, es una [[MT|máquina técnica]] introducida en la [[primera generación]]. Como la mayoría de máquinas, el [[movimiento]] que puede enseñar ha variado a lo largo de las generaciones (''ver ficha derecha''), así como su método de obtención.
+
+== Obtención ==
+; [[Pokémon Rojo y Pokémon Azul|Pokémon Rojo, Pokémon Azul]] y [[Pokémon Amarillo]]
+* En el edificio de [[Silph S. A.]]
+
+; [[Pokémon Oro y Pokémon Plata|Pokémon Oro, Pokémon Plata]] y [[Pokémon Cristal]]
+* En la [[Calle Victoria (Kanto)|Calle Victoria]].
+
+; [[Pokémon Rubí y Pokémon Zafiro|Pokémon Rubí, Pokémon Zafiro]] y [[Pokémon Esmeralda]]
+* En la [[Caverna Abisal]].
+* Recogida por un Pokémon con la habilidad [[recogida]] (al nivel 91-100 con 1% de probabilidad de que la recoja solo en Esmeralda).
+
+; [[Pokémon Rojo Fuego y Pokémon Verde Hoja]]
+* Como recompensa junto a la [[medalla Tierra]] por vencer al [[líder de gimnasio]] [[Giovanni]].
+
+; [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]] y [[Pokémon Platino]]
+* En la zona secreta de la [[Cueva Extravío (Sinnoh)|Cueva Extravío]].
+* Se puede canjear en el Servicio de Intercambio del [[Parque Batalla]] por 80 [[PB]] (solo en Diamante y Perla).
+* Se puede canjear en el Servicio de Intercambio del [[Frente Batalla (cuarta generación)|Frente Batalla]] por 80 [[PB]] (solo en Platino).
+* Recogida por un Pokémon con la habilidad [[recogida]] (al nivel 91-100 con 1% de probabilidad de que la recoja).
+* Se puede canjear en la tienda de [[Pokémon Battle Revolution]] por 12.000 [[Pokévale]]s y transferirla a través de [[Regalo Misterioso]].
+
+; [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver]]
+* En la [[Calle Victoria (Kanto)|Calle Victoria]].
+* Se puede canjear en el Servicio de Intercambio del [[Frente Batalla (cuarta generación)|Frente Batalla]] por 80 [[PB]].
+* Recogida por un Pokémon con la habilidad [[recogida]] (al nivel 91-100 con 1% de probabilidad de que la recoja).
+* Se puede canjear en la tienda de [[Pokémon Battle Revolution]] por 12.000 [[Pokévale]]s y transferirla a través de [[Regalo Misterioso]].
+
+; [[Pokémon Negro y Pokémon Blanco]]
+* En el [[Castillo Ancestral]].
+
+; [[Pokémon Negro 2 y Pokémon Blanco 2]]
+* En la [[Ruta 15 (Teselia)|Ruta 15]], bajando las escaleras. Se necesita [[fuerza]].
+
+; [[Pokémon X y Pokémon Y]]
+* En la [[Ruta 22 (Kalos)|Ruta 22]]. Haciendo [[surf]] y bajando por una cascada (donde se encuentra la [[Estancia Vacua]]). Es necesario usar [[fuerza]], [[surf]] y [[cascada]].
+
+; [[Pokémon Rubí Omega y Pokémon Zafiro Alfa]]
+* En la [[Caverna Abisal]], al oeste de la escalera que lleva a la sección más profunda.
+
+; [[Pokémon Sol y Pokémon Luna|Pokémon Sol, Pokémon Luna]], [[Pokémon Ultrasol y Pokémon Ultraluna]]
+* En la [[Gruta Desenlace]], al romper unas rocas con [[Tauros]].
+
+; [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]]
+* La entrega un viejo en el centro de [[Ciudad Azulona]], situado tras el lago de la misma. Se necesita la [[Técnica Secreta]] surcaaguas.
+
+; [[Pokémon Espada y Pokémon Escudo]]
+* En la [[Mina de Galar]].
+
+; [[Pokémon Diamante Brillante y Pokémon Perla Reluciente]]
+* En la zona secreta de la [[Cueva Extravío (Sinnoh)|Cueva Extravío]].
+* Se puede canjear en el Servicio de Intercambio del [[Parque Batalla]] por 80 [[PB]].
+* A la venta en las [[Grutas del Subsuelo]] por 13 - 15 [[Gema roja|gemas rojas]].
+* A la venta en las [[Grutas del Subsuelo]] por 13 - 15 [[Gema azul|gemas azules]].
+* A la venta en las [[Grutas del Subsuelo]] por 13 - 15 [[Gema verde|gemas verdes]].
+* A la venta en las [[Grutas del Subsuelo]] por 10 - 12 [[Gema prisma|gemas prismas]]{{Sup/8|DB}}.
+* A la venta en las [[Grutas del Subsuelo]] por 8 - 10 [[Gema prisma|gemas prismas]]{{Sup/8|PR}}.
+* A la venta en las [[Grutas del Subsuelo]] por 8 - 10 [[Gema blanca|gemas blancas]]{{Sup/8|DB}}.
+* A la venta en las [[Grutas del Subsuelo]] por 10 - 12 [[Gema blanca|gemas blancas]]{{Sup/8|PR}}.
+
+; [[Pokémon Escarlata y Pokémon Púrpura]]
+* En [[Pueblo Altamía]], [[Sierra Napada]] y [[Área 1 del este]].
+* Se puede fabricar en la [[máquina de MT]] a cambio de 800 [[PL]], 3 de [[colmillo de Seviper]] y 3 de [[tinta de Shroodle]] (la receta para fabricarla se obtiene tras derrotar a [[Anán]]).
+* En la [[Pradera Glicina]]. {{LMT}}
+
+=== En otros videojuegos ===
+; [[Pokémon Colosseum]]
+* En el [[Laboratorio de Pokémon oscuros]], cerca del ascensor por el que escapó [[Ein]] tras derrotarle.
+
+; [[Pokémon XD: Tempestad oscura]]
+* En la [[Fábrica Cífer]].
+* Recogida por un Pokémon con la habilidad [[recogida]] (al nivel 91-100 con 1% de probabilidad de que la recoja).
+
+[[de:TM026]]
+[[en:TM026]]
+[[fr:CT026]]
+[[it:MT026]]
+[[ja:わざマシン026]]
+[[zh:招式学习器０２６]]
