@@ -10,8 +10,9 @@ Game Freak, Creatures Inc. ni The Pokémon Company.
   localizaciones, objetos, eventos y Orre, por juego), extraído con `scripts/wikidex/`
   desde la API de MediaWiki. Licencia **CC BY-SA 3.0** (Reconocimiento-CompartirIgual):
   el contenido derivado se comparte con la misma licencia. Cada entidad guarda el título
-  de su página de origen y el id de revisión. Los archivos de `scripts/wikidex/fixtures/`
-  son copias literales de páginas de WikiDex, con la misma licencia.
+  de su página de origen y el id de revisión. Los archivos de `scripts/wikidex/fixtures/` y
+  `scripts/wikidex/pokemon/fixtures/` (salvo `pokeapi/`) son copias literales de páginas de
+  WikiDex, con la misma licencia.
 
 ## Datos estructurados
 
@@ -26,6 +27,14 @@ Game Freak, Creatures Inc. ni The Pokémon Company.
 - Repositorio **PokeAPI/sprites** (github.com/PokeAPI/sprites), servido vía
   raw.githubusercontent.com: sprites por juego (`versions/generation-i..vi/...`)
   y arte "home"/oficial. Arte de Pokémon: © Nintendo/Creatures Inc./GAME FREAK.
+
+## Datos de PokeAPI
+
+- Repositorio **PokeAPI/pokeapi** (github.com/PokeAPI/pokeapi), tablas CSV de `data/v2/csv/`
+  (licencia BSD-3-Clause): ids de los sprites de formas y variantes, nombres de las
+  variantes, correspondencia de nombres de objetos con sus sprites, en qué juego aparece
+  cada forma y el cruce de `data-report/conflictos.md`. Cuando PokeAPI y WikiDex no
+  coinciden, manda WikiDex.
 
 ## Texto de localizaciones (descripciones/historia)
 
