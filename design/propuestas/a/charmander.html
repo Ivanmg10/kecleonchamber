@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charmander · Kecleon Chamber</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&display=swap">
+<link rel="stylesheet" href="a.css">
+<style>
+
+.evo{display:flex;flex-wrap:nowrap;overflow-x:auto;align-items:center;gap:10px 14px;margin-top:10px;padding-bottom:4px}
+.evo .st{display:flex;flex-direction:column;align-items:center;gap:6px;font-weight:700}
+.evo .st .spr{width:84px;height:84px}
+.evo .ar{color:var(--mut);font-size:14px}
+.stat{display:grid;grid-template-columns:110px 44px minmax(0,1fr);gap:12px;align-items:center;padding:7px 0;border-bottom:1px solid var(--rule)}
+.stat .v{text-align:right;font-weight:700}
+.stat .b{height:8px;border-radius:2px;background:var(--wash);overflow:hidden}
+.stat .b i{display:block;height:100%;background:var(--ink)}
+.typ.fuego{color:#a8380f}
+:root[data-theme="dark"] .typ.fuego{color:#ff9a6b}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .typ.fuego{color:#ff9a6b}}
+.typ{display:inline-block;font:700 12px/1 var(--head);text-transform:uppercase;letter-spacing:.05em;border:1px solid currentColor;border-radius:3px;padding:3px 6px}
+.diffrow td:first-child{box-shadow:none}
+.chg{font-size:13px;font-weight:700;color:var(--ed-link)}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <button class="ib menu" type="button" aria-label="Abrir menú"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2"/></svg></button>
+    <a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 1 0 8.5 8.5c0-3.3-2.4-5.6-5.4-5.6-2.5 0-4.3 1.8-4.3 4 0 1.6 1.2 2.8 2.7 2.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="17.6" cy="5.2" r="1.5" fill="currentColor"/></svg><span class="bn">Kecleon Chamber<small>Enciclopedia Pokémon · Gen I–V</small></span></a>
+    <button class="gen" type="button" aria-haspopup="listbox"><span class="lbl">Generación</span> III <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+    <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2"/></svg><span class="vh">Buscar en la enciclopedia</span><input type="search" placeholder="Buscar Pokémon, lugares, objetos…"><kbd>/</kbd></label>
+    <a class="edpill" href="index.html#partida"><i aria-hidden="true"></i><span class="en">Jugando </span><span data-ed-name>Esmeralda</span></a>
+    <button class="ib" type="button" data-theme-toggle aria-label="Cambiar tema"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="rail" aria-label="Navegación">
+    <h2>Portales</h2>
+    <nav><ul>
+      <li><a href="index.html">Portada</a></li>
+      <li><a href="charmander.html" aria-current="page">Pokémon <span data-dexcount>202</span></a></li>
+      <li><a href="ruta-104.html">Lugares de <i data-region style="font-style:normal">Hoenn</i></a></li>
+      <li><a href="#">Objetos</a></li>
+      <li><a href="#">Movimientos</a></li>
+      <li><a href="#">Eventos</a></li>
+      <li><a href="#">Orre</a></li>
+    </ul></nav>
+    <h2>En este artículo</h2>
+    <nav class="toc"><ul>
+      <li><a href="#obtencion">Obtención</a></li>
+      <li><a href="#evolucion">Evolución</a></li>
+      <li><a href="#movimientos">Movimientos</a></li>
+      <li><a class="sub" href="#mt">MT y MO</a></li>
+      <li><a class="sub" href="#huevo">Huevo y tutor</a></li>
+      <li><a href="#caracteristicas">Características</a></li>
+    </ul></nav>
+  </aside>
+
+  <main class="content">
+    <article class="article">
+      <h1>Charmander</h1>
+      <p class="lead">Pokémon de tipo fuego introducido en la primera generación. Uno de los tres iniciales de Kanto.</p>
+      <p class="meta"><span>Nacional <b class="num">#004</b></span><span>Pokémon Lagartija</span><span>Fuente <a href="#">WikiDex</a></span></p>
+      <div class="mobile-infobox"><div class="switch" id="sw-m"></div></div>
+
+      <div class="tabs" role="tablist" data-tabs>
+        <button type="button" role="tab" data-tab="obt" aria-selected="true">Obtención</button>
+        <button type="button" role="tab" data-tab="mov" aria-selected="false">Movimientos</button>
+        <button type="button" role="tab" data-tab="car" aria-selected="false">Datos</button>
+      </div>
+
+      <section class="panel on" data-panel="obt">
+        <h2 class="sec" id="obtencion">Obtención <small>en <span data-ed-name>Esmeralda</span></small></h2>
+        <div class="statement" id="obt"></div>
+        <table>
+          <thead><tr><th scope="col">Ediciones</th><th scope="col">Cómo</th><th scope="col">Dónde</th><th scope="col" class="r">Nivel</th></tr></thead>
+          <tbody id="obt-all"></tbody>
+        </table>
+        <h2 class="sec" id="evolucion">Evolución</h2>
+        <div class="evo" id="evo"></div>
+      </section>
+
+      <section class="panel" data-panel="mov">
+        <h2 class="sec" id="movimientos">Movimientos por nivel <small id="mov-sum"></small></h2>
+        <table>
+          <thead><tr><th scope="col" class="r">Nv.</th><th scope="col">Movimiento</th><th scope="col">Tipo</th><th scope="col">Clase</th></tr></thead>
+          <tbody id="mov"></tbody>
+        </table>
+        <h3 class="sub" id="mt">MT y MO en la tercera generación</h3>
+        <div class="chips" id="mt-list"></div>
+        <h3 class="sub" id="huevo">Huevo y tutor</h3>
+        <p class="note">Sin cargar en este prototipo: WikiDex los guarda en subpáginas aparte.</p>
+      </section>
+
+      <section class="panel" data-panel="car">
+        <h2 class="sec" id="caracteristicas">Características <small>Total 309</small></h2>
+        <div id="stats"></div>
+      </section>
+
+      <aside class="infobox" aria-label="Ficha de Charmander">
+        <div class="ib-head"><b>Charmander</b><span>#004 · Pokémon Lagartija</span></div>
+        <div class="switch" id="sw"></div>
+        <div class="ib-fig"><span class="spr" role="img" aria-label="Sprite de Charmander en tu edición"><span><b>#004</b>sprite de <span data-ed-name>Esmeralda</span></span></span></div>
+        <dl class="ib-rows">
+          <dt>Tipo</dt><dd><span class="typ fuego">Fuego</span></dd>
+          <dt>Habilidad</dt><dd><a href="#">Mar Llamas</a></dd>
+          <dt>Grupos huevo</dt><dd>Monstruo, Dragón</dd>
+          <dt>Sexo</dt><dd>87,5 % ♂ · 12,5 % ♀</dd>
+          <dt>Peso · altura</dt><dd class="num">8,5 kg · 0,6 m</dd>
+          <dt>Pokédex regional</dt><dd id="ib-dex"></dd>
+        </dl>
+      </aside>
+    </article>
+
+    <nav class="navbox" aria-label="Relacionados con Charmander">
+      <h2>Charmander en las Pokédex</h2>
+      <div class="nav-g"><b>Familia</b><ul><li><a href="charmander.html" aria-current="page">Charmander</a></li><li><a href="#">Charmeleon</a> · nv. 16</li><li><a href="#">Charizard</a> · nv. 36</li></ul></div>
+      <div class="nav-g"><b>Pokédex regional</b><ul id="nav-reg"></ul></div>
+      <div class="nav-g"><b>Pokédex nacional</b><ul><li><a href="#">#003 Venusaur</a></li><li><a href="charmander.html" aria-current="page">#004 Charmander</a></li><li><a href="#">#005 Charmeleon</a></li></ul></div>
+    </nav>
+  </main>
+</div>
+
+<script src="../datos.js"></script>
+<script src="a.js"></script>
+<script>
+const C = KC.charmander;
+const grp = (ed) => (ed === "rojofuego" || ed === "verdehoja" ? "rfvh" : "rze");
+function render(ed) {
+  const o = C.obtencion[ed];
+  const el = document.getElementById("obt");
+  el.className = "statement" + (o.esta ? " yes" : "");
+  el.innerHTML = o.esta
+    ? `<b>${o.metodo} · nivel ${o.nivel}</b><p>${o.donde}</p>`
+    : `<b>No está en ${A.ED[ed].n}</b><p>Solo por intercambio desde Rojo Fuego o Verde Hoja, donde es uno de los iniciales.</p>`;
+  const groups = [];
+  KC.ediciones.forEach((e) => {
+    const x = C.obtencion[e.k], key = x.metodo + x.donde + x.nivel;
+    let g = groups.find((y) => y.key === key);
+    if (!g) { g = { key, x, eds: [] }; groups.push(g); }
+    g.eds.push(e);
+  });
+  document.getElementById("obt-all").innerHTML = groups.map((g) => {
+    const mine = g.eds.some((e) => e.k === ed);
+    return `<tr ${mine ? 'style="background:var(--ed-wash)"' : ""}><td><span class="pres">${g.eds.map((e) => `<i class="on ${e.k === ed ? "me" : ""}">${e.ab}</i>`).join("")}</span></td><td>${g.x.metodo}</td><td>${g.x.donde}</td><td class="r num">${g.x.nivel || "—"}</td></tr>`;
+  }).join("");
+  const mine = C.movimientos[grp(ed)], other = C.movimientos[grp(ed) === "rze" ? "rfvh" : "rze"];
+  const otherName = grp(ed) === "rze" ? "Rojo Fuego y Verde Hoja" : "Rubí, Zafiro y Esmeralda";
+  let diffs = 0;
+  document.getElementById("mov").innerHTML = mine.map(([lv, n, t, c]) => {
+    const o2 = other.find((m) => m[1] === n);
+    const note = !o2 ? `No lo aprende en ${otherName}` : o2[0] !== lv ? `A nivel ${o2[0]} en ${otherName}` : "";
+    if (note) diffs++;
+    return `<tr><td class="r num">${lv}</td><td><b><a href="#">${n}</a></b>${note ? `<span class="alt chg">${note}</span>` : ""}</td><td>${t}</td><td>${c}</td></tr>`;
+  }).join("");
+  const onlyOther = other.filter((m) => !mine.some((x) => x[1] === m[1]));
+  onlyOther.forEach(() => diffs++);
+  document.getElementById("mov").innerHTML += onlyOther.map(([lv, n]) => `<tr><td class="r num" style="color:var(--mut)">${lv}</td><td style="color:var(--mut)">${n}<span class="alt chg">Solo en ${otherName}</span></td><td></td><td></td></tr>`).join("");
+  document.getElementById("mov-sum").textContent = (grp(ed) === "rze" ? "Rubí, Zafiro y Esmeralda" : "Rojo Fuego y Verde Hoja") + " · " + diffs + " diferencias";
+  document.getElementById("ib-dex").textContent = grp(ed) === "rfvh" ? "Kanto #004" : "No está en la de Hoenn";
+  document.getElementById("nav-reg").innerHTML = grp(ed) === "rfvh" ? `<li>Kanto <b>#004</b></li>` : `<li>No aparece en la Pokédex de Hoenn</li>`;
+}
+document.getElementById("evo").innerHTML = C.evolucion.map(([n, num, how], i) => (i ? `<span class="ar">${how} →</span>` : "") + `<span class="st"><span class="spr" role="img" aria-label="Sprite de ${n}"><b>#${String(num).padStart(3, "0")}</b></span><a href="#">${n}</a></span>`).join("");
+document.getElementById("stats").innerHTML = C.stats.map(([k, v]) => `<div class="stat"><span>${k}</span><span class="v num">${v}</span><span class="b" aria-hidden="true"><i style="width:${Math.round(v / 160 * 100)}%"></i></span></div>`).join("");
+document.getElementById("mt-list").innerHTML = KC.charmander.mtGen3.map((m) => `<span>${m}</span>`).join("");
+document.getElementById("sw").innerHTML = A.switchHTML();
+document.getElementById("sw-m").innerHTML = A.switchHTML();
+A.onEd((ed) => { render(ed); A.paintSwitches(); });
+</script>
+</body>
+</html>

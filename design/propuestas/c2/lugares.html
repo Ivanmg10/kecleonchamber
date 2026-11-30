@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lugares de Hoenn · The Kecleon Chamber</title>
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+</head>
+<body>
+<header class="top" id="bar"></header>
+<main class="page">
+  <h1>Lugares de Hoenn</h1>
+  <p class="sub">Rubí, Zafiro y Esmeralda</p>
+  <div id="groups"></div>
+  <p class="foot">Categorías de WikiDex (CC BY-SA 3.0). «Bosques, islas y otros» es una muestra: WikiDex mezcla ahí lugares de Rubí Omega y Zafiro Alfa que el dataset (#1) tiene que filtrar.</p>
+</main>
+<script src="../datos.js"></script>
+<script src="datos-r2.js"></script>
+<script src="datos-t2.js"></script>
+<script src="c.js"></script>
+<script>
+const L = KC.t2.lugares;
+document.getElementById("groups").innerHTML = Object.entries(L).map(([cat, list]) => {
+  const routes = cat === "Rutas";
+  return `<section class="placegroup"><h2>${cat}<span>${list.length}</span></h2><div class="places ${routes ? "routes" : ""}">`
+    + list.map((n) => {
+      const cur = n === "Ruta 104", href = cur ? "ruta-104.html" : "#";
+      return routes ? `<a href="${href}" class="${cur ? "cur" : ""}" aria-label="${n}"><span class="rno">${n.slice(5)}</span></a>` : `<a href="${href}">${C.svg(C.I.lugar)}${n}</a>`;
+    }).join("") + `</div></section>`;
+}).join("");
+C.mountBar({ search: true, eds: ["rubi", "zafiro", "esmeralda"] });
+if (!["rubi", "zafiro", "esmeralda"].includes(C.ed)) C.setEd("esmeralda");
+C.onEd(() => C.paint());
+</script>
+</body>
+</html>

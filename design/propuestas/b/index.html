@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tu partida / Recorrido / Kecleon Chamber</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="b.css">
+<style>
+.stat3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--rule);border-radius:2px;margin-top:12px}
+.stat3 div{padding:14px 16px;border-right:1px solid var(--rule)}
+.stat3 div:last-child{border-right:0}
+.stat3 b{display:block;font:800 32px/1 var(--sans);letter-spacing:-0.02em}
+.stat3 span{font-size:14px;color:var(--mut)}
+.ex{font-size:12px;color:var(--mut);margin:8px 0 0}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="util">
+    <a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 1 0 8.5 8.5c0-3.3-2.4-5.6-5.4-5.6-2.5 0-4.3 1.8-4.3 4 0 1.6 1.2 2.8 2.7 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="17.6" cy="5.2" r="1.6" fill="currentColor"/></svg><span>Kecleon Chamber</span></a>
+    <button class="chip" type="button" aria-haspopup="listbox"><span class="lbl">Generación</span> III <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button>
+    <div class="eds" role="group" aria-label="Edición" id="eds"></div>
+    <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2"/></svg><span class="vh">Buscar</span><input type="search" placeholder="Buscar en tu partida"></label>
+    <button class="ib" type="button" data-theme-toggle aria-label="Cambiar tema"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+  </div>
+  <div class="title">
+    <div>
+      <p class="where">Tu partida / Hoenn / capítulo 1 de 8 / Pokédex 31 de 202 (ejemplo)</p>
+      <h1 data-ed-name>Esmeralda</h1>
+      <p>Estás en la <b>Ruta 104 (norte)</b>, camino de tu primera medalla.</p>
+    </div>
+    <nav class="stops" aria-label="Continuar">
+      <a class="stop prev" href="ruta-104.html"><small>SEGUIR EN</small><b>Ruta 104 (norte)</b></a>
+      <span class="stop next"><small>PRÓXIMO GIMNASIO</small><b id="next-gym">Petra / Roca</b></span>
+    </nav>
+  </div>
+</header>
+<details class="itin-bar"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20c3-4 3-8 0-12M19 20c-3-4-3-8 0-12M9 4h6" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>Capítulo 1 / parada 9 de 11 / Ruta 104 (norte)<span class="more">Itinerario</span></summary><div class="itin-in" data-itin></div></details>
+
+<div class="grid">
+  <aside class="rail" id="rail" aria-label="Itinerario"></aside>
+  <main class="main">
+    <div class="tabs" role="tablist" data-tabs>
+      <button type="button" role="tab" data-tab="cap" aria-selected="true">Capítulo</button>
+      <button type="button" role="tab" data-tab="med" aria-selected="false">Medallas</button>
+      <button type="button" role="tab" data-tab="pend" aria-selected="false">Pendiente</button>
+    </div>
+
+    <section class="section panel on" data-panel="cap">
+      <div class="sh"><h2>Capítulo 1 / hacia la Medalla Piedra</h2><p>Estás en la parada 9 de 11</p></div>
+      <table class="board">
+        <thead><tr><th scope="col">Parada</th><th scope="col">Qué hay</th><th scope="col">Te falta</th></tr></thead>
+        <tbody id="board"></tbody>
+      </table>
+      <p class="ex">La posición es de una partida de ejemplo. Los objetos son los que marques en la Ruta 104. Las paradas sin datos aún esperan al dataset de lugares.</p>
+    </section>
+
+    <section class="section panel" data-panel="med">
+      <div class="sh"><h2>Medallas</h2><p>0 de 8</p></div>
+      <div class="medals" id="medals"></div>
+    </section>
+
+    <section class="section panel" data-panel="pend">
+      <div class="sh"><h2>Vuelve más tarde</h2><p>Lo que dejaste porque pedía una MO</p></div>
+      <div class="cols">
+        <div class="later"><h3><span id="p-corte"></span>Con Corte</h3><ul><li><a href="ruta-104.html">Ruta 104</a>: Precisión X, pasada la Chica Herminia.</li></ul></div>
+        <div class="later"><h3><span id="p-surf"></span>Con Surf</h3><ul><li><a href="ruta-104.html">Ruta 104</a>: Más PP, al este del lago.</li><li><a href="ruta-104.html">Ruta 104</a>: Wingull y Pelipper surfeando.</li><li>Ruta 105, por mar desde la Ruta 104.</li></ul></div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script src="../datos.js"></script>
+<script src="b.js"></script>
+<script>
+function render(ed) {
+  const gyms = KC.hoenn.gimnasios, hoenn = ["rubi", "zafiro", "esmeralda"].includes(ed);
+  document.getElementById("medals").innerHTML = hoenn ? gyms.map((g) => {
+    const diff = typeof g.lider === "string" ? "" : `<span class="diff">${ed === "esmeralda" ? "En R y Z: Plubio" : "En E: Galano"}</span>`;
+    return `<div class="medal ${g.n === 1 ? "next" : ""}"><span class="n">${g.n}</span><b>${B.leader(g, ed)}</b><span>${g.medalla.replace("Medalla ", "")} / ${g.tipo}</span><span>${g.ciudad}</span>${diff}</div>`;
+  }).join("") : `<p class="note">Las medallas de Kanto llegan con el dataset de Rojo Fuego y Verde Hoja.</p>`;
+  const c1 = KC.hoenn.capitulo1, here = c1.indexOf(KC.ejemploPartida.paradaActual), O = KC.ruta104.objetos;
+  const got = (z) => O.filter((o, i) => o[0] === z && B.marks["r104-o" + i]).length, tot = (z) => O.filter((o) => o[0] === z).length;
+  const trSet = ed === "esmeralda" ? "e" : "rz", trN = KC.ruta104.entrenadores[trSet].length, trGot = KC.ruta104.entrenadores[trSet].filter((_, i) => B.marks[`r104-t-${trSet}-${i}`]).length;
+  const info = {
+    "Ruta 104 (sur)": [`${tot("Sur")} objetos`, `${tot("Sur") - got("Sur")} objetos`],
+    "Ruta 104 (norte)": [`${tot("Norte")} objetos / ${trN} combates / 7 especies`, `${tot("Norte") - got("Norte")} objetos / ${trN - trGot} combates / 1 con Corte / 1 con Surf`]
+  };
+  document.getElementById("board").innerHTML = c1.map((s, i) => {
+    const d = info[s], name = s.startsWith("Ruta 104") ? `<a href="ruta-104.html">${s}</a>` : `<span>${s}</span>`;
+    return `<tr class="${i < here ? "done" : ""} ${i === here ? "here" : ""}"><td><span class="s"><span class="dot" aria-hidden="true"></span>${name}</span></td><td>${d ? d[0] : '<span class="none">sin datos aún</span>'}</td><td>${d ? `<span class="left">${d[1]}</span>` : '<span class="none">—</span>'}</td></tr>`;
+  }).join("") + `<tr class="gym"><td><span class="s"><span class="dot" aria-hidden="true"></span>Gimnasio de ${gyms[0].ciudad}</span></td><td>${gyms[0].lider} / ${gyms[0].tipo} / ${gyms[0].medalla}</td><td><span class="left">la medalla</span></td></tr>`;
+  document.getElementById("p-corte").innerHTML = B.PIC.Corte;
+  document.getElementById("p-surf").innerHTML = B.PIC.Surf;
+  document.getElementById("rail").innerHTML = B.railHTML();
+  B.fillItin();
+}
+function counts() {}
+document.getElementById("eds").innerHTML = B.edsHTML();
+B.onEd((ed) => { render(ed); counts(); B.paint(); });
+</script>
+</body>
+</html>

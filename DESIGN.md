@@ -1,0 +1,571 @@
+---
+name: The Kecleon Chamber
+description: Referencia de Gen I–V y Orre organizada por el juego que juegas; la interfaz toma el color de esa edición.
+colors:
+  ground-oscuro: "#0f1311"
+  panel-oscuro: "#161b18"
+  panel2-oscuro: "#1c221f"
+  ink-oscuro: "#eef1ee"
+  mut-oscuro: "#a4ada7"
+  rule-oscuro: "#2a322d"
+  diff-oscuro: "#e3b04b"
+  diff-wash-oscuro: "#2e2512"
+  ground-claro: "#eef0ee"
+  panel-claro: "#ffffff"
+  panel2-claro: "#f6f7f5"
+  ink-claro: "#141a16"
+  mut-claro: "#56605a"
+  rule-claro: "#d9ddd9"
+  diff-claro: "#8a5a00"
+  diff-wash-claro: "#fbedcd"
+  esmeralda-ed-oscuro: "#2a9d68"
+  esmeralda-ed-ink-oscuro: "#04140c"
+  esmeralda-ed-text-oscuro: "#6fd3a4"
+  esmeralda-ed-wash-oscuro: "#16291f"
+  esmeralda-ed-claro: "#177a4f"
+  esmeralda-ed-ink-claro: "#ffffff"
+  esmeralda-ed-text-claro: "#11663f"
+  esmeralda-ed-wash-claro: "#e3f0e8"
+  tinta-tipo-oscura: "#111511"
+  tinta-tipo-clara: "#ffffff"
+typography:
+  portada:
+    fontFamily: "Epilogue, system-ui, sans-serif"
+    fontSize: "clamp(34px, 5vw, 56px)"
+    fontWeight: 800
+    lineHeight: 1
+    letterSpacing: "-0.03em"
+  registro:
+    fontFamily: "Epilogue, system-ui, sans-serif"
+    fontSize: "52px"
+    fontWeight: 800
+    lineHeight: 1
+    letterSpacing: "-0.025em"
+  pagina:
+    fontFamily: "Epilogue, system-ui, sans-serif"
+    fontSize: "44px"
+    fontWeight: 800
+    lineHeight: 1
+    letterSpacing: "-0.025em"
+  bloque:
+    fontFamily: "Epilogue, system-ui, sans-serif"
+    fontSize: "26px"
+    fontWeight: 800
+    lineHeight: 1.1
+    letterSpacing: "-0.015em"
+  subbloque:
+    fontFamily: "Epilogue, system-ui, sans-serif"
+    fontSize: "18px"
+    fontWeight: 700
+    lineHeight: 1.2
+  texto:
+    fontFamily: "Albert Sans, system-ui, sans-serif"
+    fontSize: "15px"
+    fontWeight: 400
+    lineHeight: 1.5
+  secundario:
+    fontFamily: "Albert Sans, system-ui, sans-serif"
+    fontSize: "13px"
+    fontWeight: 400
+    lineHeight: 1.5
+  catalogo:
+    fontFamily: "Fragment Mono, ui-monospace, monospace"
+    fontSize: "72px"
+    fontWeight: 400
+    lineHeight: 0.9
+    letterSpacing: "-0.05em"
+  cifra:
+    fontFamily: "Fragment Mono, ui-monospace, monospace"
+    fontSize: "12px"
+    fontWeight: 400
+    fontFeature: "tnum"
+rounded:
+  sm: "6px"
+  md: "10px"
+  lg: "14px"
+  pildora: "999px"
+spacing:
+  xs: "4px"
+  sm: "8px"
+  md: "12px"
+  lg: "24px"
+  xl: "36px"
+  bloque: "44px"
+components:
+  chip-tipo:
+    backgroundColor: "{colors.tinta-tipo-oscura}"
+    textColor: "{colors.tinta-tipo-clara}"
+    rounded: "{rounded.sm}"
+    padding: "0 10px"
+    height: "24px"
+  cabecera-registro:
+    backgroundColor: "{colors.esmeralda-ed-wash-oscuro}"
+    textColor: "{colors.ink-oscuro}"
+    rounded: "{rounded.lg}"
+    padding: "24px 28px 34px"
+  tarjeta:
+    backgroundColor: "{colors.panel-oscuro}"
+    textColor: "{colors.ink-oscuro}"
+    rounded: "{rounded.lg}"
+    padding: "10px 14px"
+  estado:
+    textColor: "{colors.mut-oscuro}"
+    rounded: "{rounded.md}"
+    padding: "12px 16px"
+  pestana-companero:
+    backgroundColor: "{colors.esmeralda-ed-oscuro}"
+    textColor: "{colors.esmeralda-ed-ink-oscuro}"
+    rounded: "{rounded.sm}"
+    height: "44px"
+---
+
+# Design System: The Kecleon Chamber
+
+Este documento describe el sistema **tal como está construido** en los prototipos aprobados de `design/propuestas/c2/` (`c.css`, `c.js`, `catsym.js`, `ficha.js` y las páginas). Cuando el texto y los prototipos no coincidan, mandan los prototipos; avisa y se corrige este documento. Lo que no está construido se marca como **pendiente**: no se inventa aquí.
+
+Los nombres de token (`--ground`, `--ed-wash`…) son los de `c.css`. La #2 los lleva a la app con los mismos nombres.
+
+## Overview
+
+**Creative North Star: «La piel de Kecleon»**
+
+Kecleon cambia de color según dónde está. La web hace lo mismo: una base neutra y sobria, casi verde-negra, que toma el color de la edición que juegas (Esmeralda, Rubí, Rojo Fuego, Colosseum…). Cambias de juego en la barra y cambian a la vez la cola del logo, el fondo de las cabeceras, los números de catálogo, los sprites y todo dato que se enseña. Lo que no cambia es la forma: el zigzag de su barriga, usado como motivo gráfico en unos pocos sitios fijos.
+
+Es una herramienta para consultar con el juego en marcha, así que la base es muy legible y densa donde hace falta (encuentros, objetos, entrenadores, movimientos) y con más aire en lo que se lee con calma (cabecera de ficha, evolución). El alma de juego la ponen los sprites pixelados del juego elegido, a tamaños enteros, y los símbolos oficiales; nunca una fuente pixel en el texto.
+
+Todo se limita a la edición elegida. No hay tablas que comparen ediciones: si algo no existe en tu juego, se dice.
+
+**Key Characteristics:**
+
+- Base neutra en dos temas; el color lo pone la edición (`--ed`, `--ed-ink`, `--ed-text`, `--ed-wash`).
+- Zigzag de Kecleon como motivo: borde dentado de cabeceras, subrayado del buscador, barras de características y de progreso.
+- Sprites del juego elegido a escala entera (32, 64, 128) con `image-rendering: pixelated`.
+- Tres familias con papeles fijos: Epilogue para títulos, Albert Sans para texto, Fragment Mono solo para cifras y números de catálogo.
+- Datos a la vista, sin desplegables. Lo que se recorta se ve entero al pasar el ratón o al enfocar.
+- Modo compañero para pantallas de 480 px de alto o menos (AYN Thor, móvil en horizontal).
+
+## Colors
+
+Neutros verdosos muy apagados en los dos temas; un solo acento, el de la edición, que cambia entero con ella. El oscuro es el tema por defecto.
+
+### Neutral (por tema)
+
+| Token | Oscuro | Claro | Uso |
+|---|---|---|---|
+| `--ground` | `#0f1311` | `#eef0ee` | Fondo de la página |
+| `--panel` | `#161b18` | `#ffffff` | Tarjetas, tablas, barra (degradado del fondo bajo la barra) |
+| `--panel2` | `#1c221f` | `#f6f7f5` | Hover de filas y botones, cabecera de tabla, popovers |
+| `--ink` | `#eef1ee` | `#141a16` | Texto principal, anillo de foco |
+| `--mut` | `#a4ada7` | `#56605a` | Texto secundario, iconos en reposo |
+| `--rule` | `#2a322d` | `#d9ddd9` | Bordes y separadores (decorativos, no informativos) |
+| `--diff` | `#e3b04b` | `#8a5a00` | Ocre de «distinto»: hoy solo lo usan restos de comparación y la nota «Movimiento oscuro» |
+| `--diff-wash` | `#2e2512` | `#fbedcd` | Fondo del ocre |
+
+`body` lleva un degradado: `--panel` en los primeros 32 px que se funde con `--ground` a los 200 px. Es el «paso suave» de la barra a la página que pidió el propietario en lugar de una franja.
+
+### Color de la edición
+
+Cada edición define cuatro tokens. `--ed` es el color de la edición (relleno de barras, borde de lo actual, cola del logo); `--ed-ink` es el texto sobre `--ed`; `--ed-text` es `--ed` ajustado para texto (números de catálogo, enlaces); `--ed-wash` es el fondo tintado (cabeceras, elemento actual).
+
+| Edición | Tema | `--ed` | `--ed-ink` | `--ed-text` | `--ed-wash` |
+|---|---|---|---|---|---|
+| **Esmeralda** (por defecto) | oscuro | `#2a9d68` | `#04140c` | `#6fd3a4` | `#16291f` |
+| | claro | `#177a4f` | `#ffffff` | `#11663f` | `#e3f0e8` |
+| **Rubí** | oscuro | `#dc555b` | `#1c0405` | `#ff9196` | `#2c1416` |
+| | claro | `#b8282f` | `#ffffff` | `#a3222a` | `#f8e3e4` |
+| **Zafiro** | oscuro | `#4a7fd6` | `#040a18` | `#93b6ff` | `#121e33` |
+| | claro | `#2756a6` | `#ffffff` | `#2756a6` | `#e2e9f6` |
+| **Rojo Fuego** | oscuro | `#e0653f` | `#1a0803` | `#ff9e7e` | `#2c1810` |
+| | claro | `#c2401f` | `#ffffff` | `#a8361a` | `#fae6df` |
+| **Verde Hoja** | oscuro | `#5fa83a` | `#081204` | `#a6dc83` | `#18260f` |
+| | claro | `#3f7f22` | `#ffffff` | `#356b1c` | `#e6f1df` |
+| **Colosseum** (Orre) | oscuro | `#c08a3e` | `#1a1004` | `#e8b86a` | `#2a2014` |
+| | claro | `#8f5f17` | `#ffffff` | `#7a4f10` | `#f6ecdc` |
+| **XD** (Orre) | oscuro | `#4f7fb8` | `#050c16` | `#8fb6e6` | `#152031` |
+| | claro | `#2f5f99` | `#ffffff` | `#2a5489` | `#e3ebf5` |
+
+Se aplican con `:root[data-ed="…"]` y `:root[data-theme="light"][data-ed="…"]`. Esmeralda vive en `:root` sin selector.
+
+**Pendiente para la #2:** las ediciones de Gen I, II, IV y V no tienen color todavía (en el prototipo salen en el panel de juegos pero deshabilitadas). Se definen con la misma receta y deben cumplir los mismos mínimos de la tabla de contraste de abajo.
+
+### Bandas por método de encuentro
+
+Fondos de fila de la tabla de encuentros, mezclados con `--panel` en oklab, así que funcionan en los dos temas:
+
+| Token | Mezcla | Método |
+|---|---|---|
+| `--m-hierba` | `#86a23e` al 14 % | Hierba (verde apagado) |
+| `--m-surf` | `#2f80d6` al 22 % | Surf (azul) |
+| `--m-buceo` | `#1c3f8f` al 38 % (18 % en claro) | Buceo (azul oscuro). Definido, aún sin usar en ninguna página |
+| `--m-pesca` | `#57b2ec` al 13 % | Pesca (azul claro) |
+
+### Tipos Pokémon
+
+Colores canónicos, con la tinta comprobada para cada uno. Son **datos**, no interfaz: por eso Dragón, Veneno, Fantasma y Volador pueden ser morados aunque el morado esté prohibido en la interfaz.
+
+| Tipo | `--t` | `--t-ink` | Contraste | | Tipo | `--t` | `--t-ink` | Contraste |
+|---|---|---|---|---|---|---|---|---|
+| Normal | `#A8A878` | `#111511` | 7,49 | | Volador | `#A890F0` | `#111511` | 6,95 |
+| Fuego | `#F08030` | `#111511` | 6,88 | | Psíquico | `#F85888` | `#111511` | 5,92 |
+| Agua | `#6890F0` | `#111511` | 6,00 | | Bicho | `#A8B820` | `#111511` | 8,38 |
+| Planta | `#78C850` | `#111511` | 8,93 | | Roca | `#B8A038` | `#111511` | 7,13 |
+| Eléctrico | `#F8D030` | `#111511` | 12,34 | | Fantasma | `#705898` | `#ffffff` | 5,94 |
+| Hielo | `#98D8D8` | `#111511` | 11,54 | | Dragón | `#7038F8` | `#ffffff` | 5,82 |
+| Lucha | `#C03028` | `#ffffff` | 5,68 | | Siniestro | `#705848` | `#ffffff` | 6,61 |
+| Veneno | `#A040A0` | `#ffffff` | 5,62 | | Acero | `#B8B8D0` | `#111511` | 9,48 |
+| Tierra | `#E0C068` | `#111511` | 10,45 | | | | | |
+
+El helper `C.type(nombre)` (en `c.js`) acepta el nombre en cualquier caja y pinta `<span class="type" style="--t:…;--t-ink:…">`.
+
+### Contraste comprobado
+
+Medido con la fórmula WCAG sobre los valores de arriba (las mezclas `color-mix` calculadas en oklab).
+
+| Par | Oscuro | Claro |
+|---|---|---|
+| `--ink` sobre `--ground` / `--panel` | 16,45 / 15,32 | 15,42 / 17,66 |
+| `--mut` sobre `--ground` / `--panel` / `--panel2` | 8,13 / 7,57 / 7,02 | 5,70 / 6,53 / 6,08 |
+| `--ed-text` sobre `--ed-wash` (peor edición) | 7,80 (XD) | 5,44 (Rojo Fuego) |
+| `--mut` sobre `--ed-wash` (peor edición) | 6,65 (Esmeralda) | 5,32 (Rubí) |
+| `--ed-ink` sobre `--ed` (peor edición) | 4,73 (XD) | 4,92 (Verde Hoja) |
+| `--ed` sobre `--panel`, como gráfico (peor edición) | 4,20 (XD) | 4,92 (Verde Hoja) |
+| `--mut` sobre las bandas hierba / surf / pesca | ≥ 5,91 | ≥ 5,02 |
+| `--mut` sobre la banda de buceo | 6,27 | 4,71 |
+| `--ink` sobre tarjeta de movimiento (peor tipo) | 10,83 | 13,57 |
+
+Todo cumple AA. Los puntos de tipo de 10px de la Pokédex llevan un borde interior de `--ink` al 55 % para llegar a 3:1 como gráfico sobre el fondo (sin él, 12 de 17 tipos no llegaban en claro).
+
+### Named Rules
+
+**La regla de la piel.** El único acento es el de la edición. Ningún componente tiene un color propio fuera de `--ed*`, los tipos, las bandas de método y las marcas de Orre.
+
+**La regla del morado.** Nada de morado en la interfaz. Solo aparece en los chips y tarjetas de tipo, porque es el color canónico del dato.
+
+**La regla del rojo retirado.** El rojo del zigzag (`--kz`: `#e0524a` en oscuro, `#c0352d` en claro) sigue en `c.css`, pero ya no se ve en la interfaz: el propietario lo quitó de la franja bajo la barra, del buscador y de todos los hovers. Toda regla que lo usaba la pisa la iteración 4 (`--ink` o `--ed`). En la #2 no se porta. El único rojo que queda es el de Orre (Pokémon oscuro y «Movimiento oscuro»), y es un dato.
+
+**La regla sin etiqueta invertida.** Ningún bloque de fondo claro sobre el tema oscuro (la antigua `.label`), en ningún tema.
+
+## Typography
+
+**Títulos:** Epilogue 600–800 (respaldo `system-ui, sans-serif`)
+**Texto:** Albert Sans 400–700 (respaldo `system-ui, sans-serif`)
+**Cifras:** Fragment Mono 400 (respaldo `ui-monospace, monospace`)
+
+**Carácter:** Epilogue, ancha y prieta, da a los títulos y los nombres un peso de catálogo. Albert Sans es neutra y clara a 13–15 px. Fragment Mono convierte cada número (nacional, de ruta, nivel, potencia) en un elemento de diseño.
+
+### Hierarchy
+
+| Papel | Estilo | Dónde | ≤ 760 px de ancho | Compañero |
+|---|---|---|---|---|
+| Portada | Epilogue 800, `clamp(34px, 5vw, 56px)`/1, −0,03em | «The Kecleon Chamber» en la portada | igual | oculto |
+| Registro | Epilogue 800, 52px/1, −0,025em | h1 de ficha (Pokémon, lugar, objeto, movimiento) | 36px | 24px |
+| Página | Epilogue 800, 44px/1, −0,025em | h1 de listados y herramientas (Pokédex, Lugares, Cría, Capturas) | 32px (Capturas 30) | 24px (Capturas 22) |
+| Número de catálogo | Fragment Mono 400, 72px/0,9, −0,05em, `--ed-text` | 004, 104, contador de capturas (64px) | 40px | 26px |
+| Bloque | Epilogue 800, 26px/1,1, −0,015em; 44px arriba, 12 abajo | h2 de sección | igual | oculto (lo sustituye la pestaña) |
+| Grupo | Epilogue 800, 22px/1,1 | h2 de grupos de lugares, nombre en resultado de búsqueda | igual | igual |
+| Sub-bloque | Epilogue 700, 18px/1,2; 24px arriba, 8 abajo | h3 («Por nivel», «Revanchas», «Sur») | igual | 15px |
+| Texto | Albert Sans 400, 15px/1,5 | Todo el texto corrido; párrafos a 60–70ch como máximo | igual | igual |
+| Secundario | Albert Sans 13px, `--mut` | Rótulos de datos, «dónde», pies | igual | igual |
+| Cifra | Fragment Mono 11–14px | Niveles, `#004`, Pot./Prec./PP, dinero, recuentos | igual | igual |
+| Marca | Epilogue 800, 18px | «The Kecleon Chamber» en la barra | oculto | oculto |
+| Buscador grande | Epilogue 700, 34px/1,2 | Campo de la portada | 24px | 20px |
+
+### Named Rules
+
+**La regla de la cifra.** Fragment Mono solo para números (catálogo, niveles, potencia, dinero, recuentos, numerales de generación). Nunca para palabras.
+
+**La regla de la tabla.** Toda tabla lleva `font-variant-numeric: tabular-nums`.
+
+**La regla sin pixel en el texto.** Lo pixelado son los sprites y los símbolos de clase. El texto, nunca.
+
+**La regla sin antetítulo.** Ningún rótulo pequeño encima de un título. El número de catálogo va al lado, como elemento propio.
+
+## Layout
+
+- **Explorador** (fichas de Pokémon y de lugar): rejilla `300px | 1fr`. La lista lateral es `sticky`, con scroll propio (`max-height: calc(100vh - 72px)`), filas de 44px con icono de 32px, número y nombre. A ≤ 1100px de ancho la lista se oculta y aparece encima del registro el enlace «Pokédex nacional» / «Lugares de Hoenn» con el icono volver.
+- **Registro:** `padding: 24px 36px 48px`. Bloques separados 44px.
+- **Página** (listados y herramientas): `max-width: 1360px`, centrada, `padding: 28px 36px 48px`.
+- **Facetas:** fila de píldoras bajo la barra (`padding: 12px 24px`). A ≤ 760px es una fila con scroll horizontal sin barra; en compañero se ocultan.
+- **Ficha de Pokémon, de arriba abajo:** cabecera → evolución y características lado a lado (`2fr | 1fr` a ≥ 1301px; apiladas por debajo) → obtención en tu edición → movimientos en tu edición (por nivel, MT y MO, huevo, tutor) → pie de fuentes.
+- **Ficha de lugar:** cabecera con la imagen del lugar → encuentros → entrenadores → objetos (por zonas: Sur, Norte) → pie.
+- **Rejillas de tarjetas:** `repeat(auto-fill, minmax(N, 1fr))` con N = 330 (movimientos), 300 (entrenadores), 280 (fichas de evento), 260 (Pokédex, padres), 220 (objetos), 180 (Pokémon que aprenden), 190 (lugares), 96 (rutas), 76 (capturas). Hueco: 6–8px en listas densas y 12px en tarjetas.
+
+### Espaciado
+
+No hay escala con nombre en `c.css`; estos son los valores que se repiten: 4 y 6 (dentro de chips y filas densas), 8 (hueco de rejilla densa), 12 (hueco de tarjetas, padding de celdas), 16, 24 (padding de página en móvil y escritorio, separación de columnas), 28–36 (padding de cabecera y página), 44 (entre bloques). La #2 puede formalizarlos como escala sin cambiar los valores.
+
+### Puntos de corte
+
+| Condición | Qué cambia |
+|---|---|
+| ancho ≤ 1300 | Evolución y características se apilan |
+| ancho ≤ 1100 | Fuera la lista lateral; aparece el enlace de vuelta |
+| ancho ≤ 900 | Columnas dobles (`.two`, pasos de Cría) a una |
+| ancho ≤ 760 | Barra en dos filas (buscador a todo el ancho debajo); cabecera en dos columnas (escenario 96px); logotipo oculto; padding 16/12 |
+| ancho ≤ 620 | El cruce de Cría pasa a vertical |
+| ancho ≤ 480 | El control de juego enseña solo el Pokémon de portada |
+| **alto ≤ 480** | **Modo compañero** (ver Components) |
+| alto ≤ 480 y ancho ≥ 700 | Vuelve la lista lateral, a 240px |
+| alto ≤ 480 y ancho ≤ 620 | El buscador de la barra pasa a botón |
+
+Tamaños de referencia: 1440×900 (y 1280×800), 390×844, AYN Thor 832×412 (arriba) y 537×412 (abajo). Ninguno desborda en horizontal (comprobado en las 17 páginas, en los dos temas).
+
+## Elevation & Depth
+
+Plano por defecto. La profundidad la dan el tono (`--ground` → `--panel` → `--panel2`) y los bordes de 1px `--rule`. Las sombras aparecen solo en dos casos: lo que flota encima (panel de juegos, popovers) y la respuesta al pasar el ratón.
+
+### Shadow Vocabulary
+
+| Papel | Valor | Dónde |
+|---|---|---|
+| Panel flotante | `0 16px 40px rgb(0 0 0 / .4)` + fondo `color-mix(--panel2 92%, transparent)` + `backdrop-filter: blur(10px)` | Panel de juegos |
+| Popover | `0 8px 24px rgb(0 0 0 / .35)` | Movimientos del equipo de un entrenador, nota de objeto recortado |
+| Elevación al pasar el ratón | `0 6px 18px rgb(0 0 0 / .22)` con `translateY(-2px)` | Ficha de entrenador, evento |
+| Elevación de evolución | `0 8px 20px rgb(0 0 0 / .25)` con `translateY(-3px)` | Tarjeta de evolución |
+
+### Named Rules
+
+**La regla plana.** En reposo nada tiene sombra. Una sombra significa «esto flota» o «esto responde al ratón».
+
+## Shapes
+
+- **Radios:** `--r-sm` 6px (botones, chips de tipo, filas de lista), `--r` 10px (tarjetas de objeto y movimiento, tablas, popovers), `--r-lg` 14px (cabeceras, fichas de entrenador, resultados, paneles), 999px (píldoras: facetas, recientes, condiciones de evolución, etiquetas «Oculto»). Excepciones: 12px en la tarjeta de evolución y la imagen de lugar, 4px en `kbd` y etiquetas de juego.
+- **El zigzag de Kecleon** es la forma de la marca. Hay dos piezas en `:root`:
+  - `--zz`: trazo en zigzag de 16×8 (`M0 6 8 2 16 6`, trazo 2,5) que se usa como **máscara** repetida en horizontal; el color lo pone `background`.
+  - `--teeth`: triángulo de 20×10 que se usa como máscara del **borde inferior dentado**.
+- **Bordes discontinuos** (1,5px `--rule`) = hueco o ausencia: estados, sprite que falta (`.px-miss`), hueco del padre en Cría, «Sin datos en origen» dentro de tablas.
+- **Píxel:** todo sprite y símbolo de clase con `image-rendering: pixelated` y a múltiplos enteros del original: Pokémon 64 o 128, iconos de menú 32, objetos 30 (MT de la ficha de movimiento a 120), entrenador 80, iconos del panel de juegos 40×30.
+
+### El zigzag: dónde sí y dónde no
+
+| Sí | Cómo |
+|---|---|
+| Borde inferior de la cabecera de registro y de Capturas | `--teeth` en máscara; los dientes son del color de la propia cabecera (`--ed-wash`) |
+| Subrayado del buscador (barra y portada) | `--zz` a 12×6 (barra) o 20×10 (portada); se dibuja de izquierda a derecha al pasar el ratón |
+| Barras de características | `.zb`: zigzag de 8px; pista `--ink` al 14 %, relleno `--ed` |
+| Barra de progreso de Capturas | `.trk-bar`: zigzag de 10px con el mismo esquema |
+
+| No | Por qué |
+|---|---|
+| Franja bajo la barra superior | La quitó el propietario: paso suave con el degradado del `body` |
+| Control de juego de la barra | `.gen.game .zz{display:none}` |
+| En rojo, en ningún sitio | Ver «La regla del rojo retirado» |
+| Como relleno o fondo de bloques | Es una línea o un borde, nunca una textura de fondo |
+
+## Components
+
+### Barra superior (`C.mountBar`)
+
+Sobria y baja; el único color es el del juego elegido.
+
+- **Escritorio:** una fila de 64px de alto como mínimo, `padding: 0 24px`, `gap: 16px`, sin fondo propio (el degradado del `body` hace de fondo). En orden: marca, buscador (flexible, máx. 520px), y a la derecha el control de juego y el botón de tema.
+- **Marca:** la cola de Kecleon (`logo.svg`, `fill="currentColor"`) a 28px en `--ed` + «The Kecleon Chamber» en Epilogue 800 18px. Al pasar el ratón la cola gira −14° y crece 1,08. Enlace a la portada, ≥ 44×44, `aria-label="The Kecleon Chamber, portada"`. El logotipo se oculta a ≤ 760px de ancho y en compañero.
+- **Tema:** botón 44×44 sin borde; en oscuro, el sol con `aria-label="Cambiar a tema claro"`; en claro, la luna con «Cambiar a tema oscuro».
+- **≤ 760px:** dos filas; el buscador baja a la segunda a todo el ancho y pierde el `kbd`.
+- **Compañero:** una fila de 48px. Con menos de 621px de ancho, el buscador es un botón (lupa, `aria-label="Buscar"`) que abre un campo sobre la barra con botón «Cerrar búsqueda»; Esc lo cierra y devuelve el foco al botón.
+- **Portada:** sin buscador en la barra en ningún tamaño; lo sustituye el grande, que en compañero baja a 20px.
+
+### Control de juego y su panel
+
+Un solo control: **el juego que estás jugando**. Sustituye al antiguo selector de generación + ediciones (decisión del propietario).
+
+- **Botón:** sin caja. Icono de menú de Gen III del Pokémon de portada de la edición a 32px (Rubí → Groudon 383, Zafiro → Kyogre 382, Esmeralda → Rayquaza 384, Rojo Fuego → Charizard 6, Verde Hoja → Venusaur 3, Colosseum → Espeon 196, XD → Lugia 249) + nombre del juego en Epilogue 800 16px + chevron de 16px que gira 180° al abrir. Al pasar el ratón el sprite sube 2px. Es un botón de divulgación: `aria-expanded`, `aria-controls="games-panel"`, `aria-label="Juego: Esmeralda. Cambiar de juego"`. A ≤ 480px de ancho, solo el sprite.
+- **Panel** (`.menu.games`, `#games-panel`, una lista sin `role` de menú): flota bajo el botón alineado a la derecha, `width: min(620px, 100vw − 24px)`, radio 14px, fondo `--panel2` al 92 % con desenfoque de 10px y la sombra de panel flotante. Agrupa los juegos por generación: una fila por grupo con el numeral (I, II, III, IV, V en Fragment Mono 20px; «Orre») y los juegos en línea. Cada grupo es `role="group"` con `aria-label="Generación III"` (el numeral lleva `aria-hidden`). Cada juego es un botón con `aria-pressed` de 44px de alto con el icono de Gen VII de su Pokémon de portada (40×30) y el nombre en 600 14px. El elegido: fondo `--ed-wash` y borde interior 1px `--ed`. Los que no existen en el prototipo o no aplican en la página: `aria-disabled="true"`, gris y con el sprite desaturado al 35 %, con `title` explicativo. El numeral de un grupo con juegos activos va en `--ink`; el de uno sin ninguno, en `--mut`.
+- **≤ 760px y compañero:** el panel pasa a `position: fixed` a todo el ancho (12px de margen) desde `top: 54px`, con scroll propio.
+- Se cierra con Esc, con clic fuera y al elegir; si el foco estaba dentro, vuelve al botón. Elegir un juego cambia `data-ed` en `<html>` y vuelve a pintar todo lo que depende de la edición (`C.onEd`).
+
+### Buscador sin caja
+
+- Sin borde ni fondo. Lupa de 20px en `--mut` (la lupa lleva pupila: el ojo de Kecleon) + `<input type="search">` de 16px + `kbd` «/» (Fragment Mono 12px, borde `--rule`). Placeholder: «Busca Pokémon, lugares u objetos». `aria-label="Buscar"`. Pulsar «/» fuera de un campo lo enfoca.
+- **El subrayado es el zigzag**: invisible en reposo (`clip-path: inset(0 100% 0 0)`); al pasar el ratón se dibuja de izquierda a derecha en 1,1s (`cubic-bezier(.22,1,.36,1)`) en `--mut`; con el campo enfocado se queda dibujado y pasa a `--ink`, y la lupa también. Sin rojo y sin contorno blanco: ese zigzag en tinta es el indicador de foco.
+- **Portada:** el mismo lenguaje en grande: lupa de 28px, campo en Epilogue 700 34px, zigzag de 10px. Placeholder «Charmander, Ruta 104, Piedra Trueno…», `aria-label="Buscar en {edición}"`.
+
+### Cabecera de registro
+
+La pieza que más identidad lleva: el cuerpo de Kecleon del color de la edición, con los dientes de su barriga.
+
+- Banda con fondo `--ed-wash` (transición de color 250ms al cambiar de edición), esquinas superiores de 14px y **borde inferior dentado** (máscara: rectángulo hasta `100% − 10px` + `--teeth` de 20×10 en el borde). `padding: 24px 28px 34px`.
+- Rejilla `escenario 160px | contenido | número de catálogo`.
+- **Contenido:** h1 de registro, línea secundaria en `--mut` («Pokémon Lagartija», «Ruta de Hoenn · terrestre y marítima»), chips de tipo, una descripción opcional (máx. 60ch) y los datos en `<dl class="facts">` (rejilla `auto-fit, minmax(110px, 1fr)`; `dt` 13px `--mut`, `dd` 600). Sin cajas entre datos.
+- **Número de catálogo:** Fragment Mono 72px en `--ed-text`, alineado arriba a la derecha, con su rótulo debajo («Nacional», «Ruta») en 13px `--mut`. Lleva `aria-label` («Número nacional 004»).
+- **Escenarios:**
+  - `dex` (Pokémon y objeto): una pantalla de Pokédex. Borde 1px `--ed` al 40 %, resplandor radial de `--ed` al 26 %, rejilla de puntos de 6px en `--ink` al 9 %, anillo interior. Sprite de la edición a 128px.
+  - `map` (lugar): la imagen del lugar de **WikiDex**, entera y sin recortar (320px de ancho, `object-fit: contain`, pixelada). Solo se enseña en su juego. Al pasar el ratón aparece su pie.
+  - `move` (movimiento): el icono de MT del color de su tipo (`tm-fire` para Lanzallamas) a 120px sobre la pantalla `dex`.
+  - `shadow` (Pokémon oscuro de Orre): núcleo negro con halo rojo y el sprite con sombra roja. Es un dato del juego, no un color de interfaz.
+- **≤ 760px:** dos columnas (escenario de 96px y sprite a 64; la imagen de lugar a todo el ancho), número a la derecha en 40px sin rótulo, h1 a 36px.
+- **Compañero:** `padding: 6px 12px 18px`; sprite a 64px, sin imagen de lugar, sin línea secundaria ni descripción ni datos; h1 24px y número 26px en la misma fila.
+- **Capturas** usa la misma banda con dientes (`.trk-head`) con su contador y la barra de progreso en zigzag.
+
+### Chips de tipo
+
+- `display: inline-flex`, 24px de alto, `padding: 0 10px`, radio 6px, Albert Sans 600 12px, fondo `--t` y texto `--t-ink` (tabla de Colors). Nunca se parten de línea.
+- Versión pequeña en tarjetas de evolución: 20px de alto, 11px.
+- Variantes de dato: punto de 10×10 del color del tipo (Pokédex, movimientos huevo en Cría). En Cría va con el nombre al lado. En la Pokédex lleva borde interior de `--ink` al 55 % y el grupo es `role="img"` con `aria-label="Planta y Veneno"`.
+- `.tag-shadow` (Orre): fondo `#1b1111`, texto `#f3d6d3`, borde interior `#6b2a26`; marca «Pokémon oscuro».
+
+### Tarjetas de movimiento
+
+Un movimiento es una tarjeta teñida de su tipo con el símbolo de su clase en grande (propuesta D, la elegida).
+
+- Lista `ol.mvd`, rejilla `minmax(330px, 1fr)`, hueco 8px.
+- Tarjeta: fondo `color-mix(--t 17%, --panel)`, borde 1px `--t` al 32 %, radio 10px, mínimo 72px de alto, `padding: 10px 92px 10px 14px`.
+- Columna izquierda (si hay): rótulo 10px («Nv.», «MT») sobre la cifra en Fragment Mono 22px («7», «MT35»).
+- Nombre en 600 15px; debajo «Fuego · Especial» en 12px; debajo «Pot. 95 · Prec. 100 · PP 15» con los valores en Fragment Mono 13px y los rótulos en 10px. Valor ausente: «—»; potencia variable: «Var.»; sin dato: «Sin datos en origen».
+- **Símbolo de clase oficial sin fondo** (`catsym.js`): los tres símbolos (Físico, Especial, Estado) sacados píxel a píxel de las insignias de Diamante y Perla (vía Pokémon Showdown), en SVG `crispEdges`. Se pinta como máscara (`--sym`) en el `::after`: 104×80 en la esquina superior derecha (desplazado −10/−12px, se sale por el borde), color `color-mix(--t 55%, --ink)`, opacidad .3. Al pasar el ratón: opacidad .55 y escala 1,06; la tarjeta sube 2px y el borde pasa al 65 %.
+- En Gen III la clase depende del tipo (los juegos no enseñaban insignia): Normal, Lucha, Volador, Tierra, Roca, Bicho, Fantasma, Veneno y Acero son físicos; el resto, especiales; los de estado, Estado. El pie de la ficha lo dice.
+
+### Evolución
+
+- Una columna por etapa; cada tarjeta enlaza a su ficha. Tarjeta: 216px de alto (150 a ≤ 760), borde 2px `--rule`, radio 12px, fondo `--panel`; sprite de la edición a 128px (64 por debajo de 640px), nombre 600 14px, `#004` en Fragment Mono 11px, chips de tipo pequeños. La de la ficha actual: borde `--ed`, fondo `--ed-wash`, `aria-current="page"`. Al pasar el ratón sube 3px con la sombra de evolución y el sprite sube 4px más.
+- Entre etapas, una columna de flechas: la flecha normal de 22px (`ArrowRight`) en `--mut` y debajo la condición en 600 12px `--ink` («Nv. 16»), con el sprite del objeto a 30px («Piedra Trueno», «Intercambio con Roca del Rey») o el sol o la luna («Amistad de día», «Amistad de noche»). Máximo 150px de ancho; se parte en líneas.
+- **Ramas:** cada rama es una fila dentro de la columna, con su flecha alineada a su tarjeta (Slowpoke → Slowbro / Slowking).
+- **Cinco ramas o más: estrella.** La forma base en el centro y las ramas alrededor a 210px de radio (lienzo de 620×600), con rayos punteados en `--rule` y la condición bajo cada satélite; los sprites de la estrella a 64px. A ≤ 760px la estrella se escala al 58 %. En la ficha ocupa todo el ancho y las características bajan (`evoluciones.html`: Eevee en Gen III).
+
+### Características
+
+Caja con borde `--rule`, radio 10px, fondo `--panel`. Una fila por estadística: rejilla `96px | 48px | 1fr`, nombre, valor en Fragment Mono 16px y la barra en zigzag `.zb` (8px de alto, ancho = valor / 160). Sin «Total».
+
+### Obtención en tu edición
+
+Lista `.obt-list` de filas de 60px: icono del método (44×44: hierba, Poké Ball para inicial, flechas de intercambio, poste de lugar), lugar en 600 con su zona en 13px debajo, y a la derecha la probabilidad (con barra) y el nivel en Fragment Mono. Las filas de hierba llevan la banda de hierba. Si no se consigue: estado «No está en este juego». Debajo, en 13px `--mut`: «Pokédex regional de Esmeralda: no aparece» o su número.
+
+### Tabla de encuentros
+
+Densa, sin desplegables y solo de tu edición.
+
+- Contenedor con borde `--rule`, radio 10px, fondo `--panel`. Cabecera `--panel2` en Fragment Mono 12px `--mut`: «Especie», «Nivel», «Probabilidad». Celdas `padding: 8px 12px`.
+- Un `<tbody>` por método con su **banda de color** en todas las celdas (hierba, surf, pesca; buceo cuando lo haya) y 2px de `--ground` encima del primero de cada grupo para separar las bandas.
+- Primera columna de 56px con solo el icono del método, centrado arriba: hierba y surf en SVG de 24px con `<title>` («En la hierba», «Surfeando»); cada caña es su propio `<tbody>` con el sprite de la caña a 30px (Caña vieja, Caña buena, Supercaña) y su `alt`.
+- Especie: icono de 32px + nombre en 600 + `#263` en 12px `--mut` debajo. Nivel en Fragment Mono 13px `--mut` («4–5»). Probabilidad: «40 %» en 600 y una barra de 160×4px (pista `--ink` al 14 %, relleno `--ed`).
+- Al pasar el ratón la fila se tiñe un 6 % de `--ink` con un `box-shadow` interior.
+- **Compañero: vista rápida.** Una fila por método con su banda (radio 10px): icono del método en 40×40 y chips de 40px de alto (icono de 32 + nombre en 12px 600 + «40 % · nv. 4–5» en Fragment Mono 11px). La pesca va en una sola fila y cada chip empieza por el sprite de su caña. En 537×412 caben los encuentros de Esmeralda de la Ruta 104 sin desplazarse.
+
+### Fichas de entrenador con popover
+
+- Rejilla `minmax(300px, 1fr)`, hueco 12px. Ficha: borde `--rule`, radio 14px, fondo `--panel`, rejilla `80px | 1fr`. Al pasar el ratón sube 2px con sombra.
+- A la izquierda el sprite del entrenador a 80px en una caja `--panel2` de radio 10px. **Fuente: Pokémon Showdown, solo en el prototipo**; la app lo sacará de donde decida la #1/#2.
+- Arriba: clase en 13px `--mut` sobre el nombre en 600 16px; el dinero en Fragment Mono 13px `--mut` («1.400 ₽»), en segundo plano; la casilla «Vencido» de 44px (`aria-label="Vencido: Joven Berto"`). Marcado: nombre tachado y en `--mut`.
+- **El equipo es lo principal:** un botón `.mon` por Pokémon, mínimo 72×84, sin borde: sprite de la edición a 64px y «Nv. 6 ♂» en Fragment Mono 12px con el sexo en `--mut`. Al pasar el ratón o abierto: fondo `--panel2` y el sprite sube 4px.
+- **Popover de movimientos** (`.pop`): hermano del botón, posicionado sobre la ficha (`left/right: 12px; top: calc(100% − 8px)`), fondo `--panel2`, borde `--rule`, radio 10px, sombra de popover. Contiene «Seedot ♂ · Nv. 6» en 600, los movimientos a dos columnas, «Habilidad: …» y, si lleva objeto, «Lleva: …» con su sprite a 30px. Se abre al pasar el ratón (y sigue abierto si el ratón pasa al popover), con el foco de teclado y con clic o toque (alterna `aria-expanded` y cierra los demás); Esc y clic fuera lo cierran, también el abierto por foco. La ficha con el popover abierto sube de capa (`z-index:1`) para que la de debajo no lo tape. `aria-label="Seedot, nivel 6: ver movimientos"`.
+- Debajo, h3 «Revanchas» con sus fichas, o el estado «Sin datos en origen» si la fuente no las trae.
+
+### Objetos de altura fija con nota
+
+- Por zonas (h3 «Sur», «Norte»), rejilla `minmax(220px, 1fr)`, hueco 8px, `align-items: start`.
+- Tarjeta de **112px de alto fijo**: rejilla `40px | 1fr | 44px`, borde `--rule`, radio 10px, fondo `--panel`. Sprite del objeto a 30px; nombre en 600 en una línea con puntos suspensivos («Baya Aranja ×2»); «dónde» en 13px `--mut` cortado a dos líneas; etiqueta en píldora Fragment Mono 12px si la hay («Oculto», «Regalo», «Corte», «Surf»); casilla «Recogido» de 44px.
+- **Nota:** si el texto está cortado (`.clamped`), la tarjeta se vuelve enfocable (`tabindex="0"`, `aria-describedby` hacia la nota) y al pasar el ratón o al enfocarla aparece debajo `.tip` (`role="tooltip"`) con el nombre y el «dónde» enteros, con la sombra de popover. Así se lee también en táctil sin marcar el objeto.
+- Al pasar el ratón: borde `--mut`, fondo `--panel2`, sprite a escala 1,15.
+- La **baya del día** ocupa toda la fila, sin altura fija ni casilla, con los 8 sprites de bayas.
+
+### Capturas
+
+Tracker por edición; la lista de cada juego se guarda aparte (en la app, base de datos local sin cuentas).
+
+- **Por defecto, la Pokédex regional del juego que juegas:** Hoenn (202) en Rubí, Zafiro y Esmeralda; Kanto (los 151 primeros) en Rojo Fuego y Verde Hoja. Con la faceta «Nacional» se ve la nacional. Lo que marcas cuenta en las dos.
+- Cabecera con dientes: «Capturas en Esmeralda», «Pokédex de Hoenn», contador en Fragment Mono 64px `--ed-text` («0» y «de 202» debajo) y la barra de progreso en zigzag de 10px.
+- Barra de herramientas: facetas «Regional (Hoenn)» / «Nacional» y «Todos» / «Capturados» / «Faltan», el indicador «Guardado» (punto `--ed`) y el filtro «Filtrar por nombre o número» (buscador sin caja).
+- Rejilla de casillas de `minmax(76px, 1fr)`, 84px de alto: el sprite de 64px **camuflado** (silueta: `brightness(0) invert(1)` al 16 % en oscuro, `brightness(0)` al 18 % en claro) y el número en Fragment Mono 11px. Al pasar el ratón se ve en color al 75 %. Capturado (`aria-pressed="true"`): fondo `--ed-wash`, borde `--ed` al 45 %, sprite en color y un punto `--ed` en la esquina.
+- Pulsar marca o desmarca; arrastrar marca varios seguidos. Debajo: «Pulsa para marcar o desmarcar. Arrastra para marcar varios seguidos.»
+
+### Cadena de cría
+
+Rescatada de la app actual, en el mismo sistema.
+
+- Dos pasos lado a lado (`1fr | 1,4fr`; apilados a ≤ 900px): «Pokémon que quieres criar» (tarjeta elegida con borde `--ed` y fondo `--ed-wash`: sprite, nombre en Epilogue 800 22px, «Grupos huevo: Monstruo · Dragón» y un buscador sin caja «Cambiar») y «Movimiento huevo en {edición}» (píldoras de 44px con el punto del color del tipo; la elegida se tiñe de su tipo al 18 %).
+- **El cruce:** panel con `Padre ♂ + Madre ♀ = cría`: el padre que sabe el movimiento (hueco discontinuo de 96px «Elige un padre abajo» si no hay), la madre de la línea evolutiva, y la cría con un halo del color del tipo y «nace con Danza dragón». A ≤ 620px va en vertical; en compañero se oculta.
+- **Padres posibles:** rejilla `minmax(260px, 1fr)` de botones: sprite de 64px, nombre en 600, grupo en 13px `--mut` y el nivel al que lo aprende en Fragment Mono 22px `--ed-text`. Elegido: borde `--ed` y fondo `--ed-wash`.
+
+### Portada «camuflaje»
+
+La cámara de Kecleon: los Pokémon de la generación están escondidos en la pared y el cursor los descubre.
+
+- **Pared:** los 386 iconos de Gen III (64px en celdas de 72; 48 en 56 a ≤ 760px), en un orden mezclado pero estable, en dos capas fijas a toda la pantalla (`pointer-events: none`, `aria-hidden`):
+  - silueta (`ghost`): `brightness(0) invert(1)` al 5,5 % en oscuro, `brightness(0)` al 8 % en claro;
+  - color (`seen`): enmascarada con un círculo de 150px que sigue al puntero (`--x`, `--y`).
+  - Una máscara elíptica deja el centro limpio para el contenido.
+- **Puerta** (centrada, máx. 760px): la cola del logo a 96px en `--ed` (gira −12° al pasar el ratón), h1 «The Kecleon Chamber», el buscador grande, «Abiertos hace poco» (13px `--mut`) con píldoras de recientes (icono o sprite + nombre; se oculta si no hay ninguno) y la navegación: Pokédex, Lugares, Objetos, Movimientos, Eventos, Orre, Capturas, Cría, en 500 `--mut`; al pasar el ratón o con foco pasan a 800 `--ink` sin mover el resto (el ancho en negrita se reserva con un `::after` invisible).
+- La capa de color se apaga con el panel de juegos abierto (`body:has(.menu:not([hidden])) .camo .seen`) y con `prefers-reduced-motion`.
+- **Compañero:** sin pared, sin logo, sin h1 ni navegación: el buscador a 20px y los recientes.
+- **Fallo conocido para la #2:** comprobar en la app que el panel de juegos abierto también apaga la capa de color de la pared.
+
+### Estados
+
+Caja `.state`: borde discontinuo 1,5px `--rule`, radio 10px, `padding: 12px 16px`, texto en `--mut` y el título en negrita `--ink` en su propia línea. El título dice qué pasa y la frase, por qué o en qué juego:
+
+| Estado | Título | Ejemplo de frase | Dónde |
+|---|---|---|---|
+| No existe en el juego | «No está en este juego» | «{Pokémon} no se puede conseguir en {edición}.» | Obtención, tutores, objeto, MT |
+| La fuente no lo trae | «Sin datos en origen» | «WikiDex no recoge revanchas de Esmeralda en esta ruta.» | Revanchas, movimientos, MT |
+| Búsqueda vacía | «Sin resultados» | «Prueba con otro nombre.» | Buscador |
+
+Dentro de tablas y tarjetas, «Sin datos en origen» va en línea: píldora discontinua `.nd` (12px `--mut`) o texto centrado `.nd-row`.
+
+Las dos cajas comparten forma y se distinguen por el título. **Pendiente** (en la spec, no construido en c2): «Texto original (sin estructurar)» y el estado de carga.
+
+En la lista de eventos, cada evento enlaza a su ficha, que enseña las fechas de reparto enteras (en el prototipo solo existe la de Mew del aura).
+
+### Movimiento y `prefers-reduced-motion`
+
+| Qué | Duración y curva |
+|---|---|
+| Color de cabecera y logo al cambiar de edición | 250ms `ease-out` |
+| Hover de color y borde (filas, botones, tarjetas) | 150ms |
+| Elevación al pasar el ratón (2–4px) | 200–250ms `cubic-bezier(.2,.8,.2,1)` o `(.22,1,.36,1)` |
+| Zigzag del buscador que se dibuja | 1,1s `cubic-bezier(.22,1,.36,1)` |
+| Barra de características | 600ms, misma curva |
+| Barra de progreso de Capturas | 500ms, misma curva |
+| Cola del logo al pasar el ratón | 300ms (barra), 600ms (portada) |
+
+Nada se mueve solo: todo responde al ratón, al foco o a un cambio de edición. Con `prefers-reduced-motion: reduce`, `c.css` anula todas las transiciones y animaciones (también en `::before` y `::after`), y la portada apaga la capa de color de la pared. Los `transform` no se anulan: los estados de hover saltan sin animar y la estrella de evolución, que se coloca con `transform`, sigue en su sitio.
+
+### Modo compañero (alto ≤ 480px)
+
+Para la AYN Thor (832×412 y 537×412) y el móvil en horizontal. Lo útil en partida, primero y sin desplazarse.
+
+- Barra de una fila de 48px (ver Barra superior). Sin facetas.
+- Cabecera compacta (ver Cabecera de registro).
+- **Pestañas** en lugar de bloques: botones de 44px de alto que reparten el ancho, Epilogue 700 14px; la elegida con fondo `--ed`, borde `--ed` y texto `--ed-ink`. Se ve un bloque cada vez y su h2 se oculta.
+  - Ficha de Pokémon: «Obtención» (abierta), «Movimientos», «Datos» (evolución y características).
+  - Lugar: «Encuentros» (abierta, con la vista rápida), «Entrenadores», «Objetos».
+- Lista lateral de 240px cuando el ancho es de 700px o más.
+- Capturas: cabecera de una fila (h1 22px, contador 26px), sin filtro ni ayuda, casillas de 56px con sprite de 32.
+- Eventos: las fechas de reparto ocupan varias líneas en lugar de cortarse.
+
+### Accesibilidad
+
+- **Contraste:** AA en los dos temas y en las siete ediciones (tabla de Colors).
+- **Foco:** `:focus-visible` con contorno 2px `--ink` y separación 2px en todo. Casillas: el contorno va en la caja dibujada. Buscadores: el zigzag dibujado en `--ink` y la lupa en `--ink`.
+- **Teclado:** todo es botón o enlace nativo. Esc cierra el panel de juegos, los popovers y la búsqueda en pantalla baja. «/» enfoca el buscador. Las pestañas de compañero usan `role="tablist"`/`tab` con `aria-selected` y `aria-controls`, y cada bloque es `role="tabpanel"`. El foco nunca se pierde al repintar: el botón de tema se actualiza en su sitio, los filtros devuelven el foco al botón pulsado y el panel de juegos lo devuelve a su botón. Las facetas que son enlaces marcan la actual con `aria-current`, no con `aria-pressed`.
+- **Táctil:** objetivos de 44×44 como mínimo (botones de icono, control de juego, facetas, recientes, filas de lista y nombres de la Pokédex, casillas, Poké Ball de la Pokédex, pestañas); los Pokémon del equipo, 72×84.
+- **El color nunca va solo:** los tipos llevan su nombre; las ediciones, su nombre; los métodos, icono con título; los estados, su título.
+- **Sprites:** `alt` con el nombre salvo que el nombre ya esté escrito al lado (`alt=""`). Si un sprite no carga, un hueco discontinuo del mismo tamaño con `title="Sin sprite"`.
+- `lang="es"` y textos solo en español.
+
+## Do's and Don'ts
+
+### Do:
+
+- **Do** filtrar todo por la edición elegida en la barra: sprites, encuentros, entrenadores, objetos, movimientos, obtención y búsqueda.
+- **Do** sacar todo color de interfaz de `--ed`, `--ed-ink`, `--ed-text` y `--ed-wash`, y comprobar el contraste de cada edición nueva con la tabla de Colors.
+- **Do** usar el zigzag solo en sus cuatro sitios: dientes de cabecera, subrayado del buscador, barras de características y barra de progreso de Capturas.
+- **Do** poner a la izquierda de todo Pokémon nombrado su icono de 32px, y de todo objeto su sprite de 30px.
+- **Do** escalar sprites a múltiplos enteros (32, 64, 128; objetos 30) con `image-rendering: pixelated`.
+- **Do** decir lo que falta: «No está en este juego» si no existe; «Sin datos en origen» si la fuente no lo trae.
+- **Do** citar las fuentes en el pie de cada página («Datos: WikiDex (CC BY-SA 3.0). Sprites: PokeAPI…»).
+- **Do** recortar con nota: lo que se corta por altura fija se ve entero al pasar el ratón o al enfocar.
+- **Do** probar cada pantalla en 1440×900, 390×844, 832×412 y 537×412, en los dos temas.
+
+### Don't:
+
+- **Don't** usar morado en la interfaz (sí en los chips y tarjetas de tipo).
+- **Don't** usar el rojo del zigzag (`--kz`) en ningún elemento de interfaz ni en hovers.
+- **Don't** poner una franja en zigzag bajo la barra superior.
+- **Don't** hacer tablas o matrices que comparen ediciones; tampoco botones «Comparar». (En `c.js` y `c.css` quedan restos de las rondas anteriores, como `.mx-all`, `C.cells`, `.eds` y las variantes de movimientos A, B y C: no se portan.)
+- **Don't** usar bloques invertidos de fondo claro sobre el tema oscuro.
+- **Don't** esconder datos de partida en desplegables.
+- **Don't** usar fuente pixel en el texto, ni Fragment Mono para palabras.
+- **Don't** poner antetítulos sobre los títulos ni barras laterales de color en las cajas.
+- **Don't** usar glifos Unicode como iconos (flechas incluidas): iconos SVG de 24×24 con trazo 2 y extremos redondeados.
+- **Don't** enseñar la imagen de un lugar fuera del juego al que pertenece.
+- **Don't** añadir movimiento que no responda a algo que hace la persona.

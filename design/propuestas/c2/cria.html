@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cadena de cría · The Kecleon Chamber</title>
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+<style>
+.steps{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px;margin-top:24px}
+.step h2{margin:0 0 10px;font:700 15px var(--text);color:var(--mut)}
+.pick{display:flex;align-items:center;gap:14px;padding:10px 16px 10px 10px;border:1px solid var(--ed);border-radius:var(--r-lg);background:var(--ed-wash)}
+.pick b{display:block;font:800 22px/1.1 var(--head)}
+.pick small{color:var(--mut)}
+.pick .q{flex:1;margin:0 0 0 auto;max-width:220px}
+.egg{display:flex;flex-wrap:wrap;gap:6px}
+.egg button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:999px;background:transparent;font-weight:600;transition:border-color .15s,background-color .15s}
+.egg button:hover{border-color:var(--mut)}
+.egg button[aria-pressed="true"]{border-color:var(--t);background:color-mix(in srgb,var(--t) 18%,var(--panel))}
+.egg button i{width:10px;height:10px;border-radius:3px;background:var(--t)}
+/* El cruce: padre (macho, sabe el movimiento) + madre (decide la especie) = cría con el movimiento */
+.cross{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:12px;margin-top:28px;padding:20px;border-radius:var(--r-lg);background:var(--panel);border:1px solid var(--rule)}
+.cross .who{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
+.cross .who b{font-size:15px}
+.cross .who small{font-size:12px;color:var(--mut)}
+.cross .op{font:400 28px/1 var(--mono);color:var(--mut)}
+.cross .slot{display:grid;place-items:center;width:96px;height:96px;border:1.5px dashed var(--rule);border-radius:var(--r);color:var(--mut);font-size:12px;padding:8px}
+.cross .egg-out{position:relative}
+.cross .egg-out .px{filter:drop-shadow(0 0 10px color-mix(in srgb,var(--t) 60%,transparent))}
+.parents{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}
+.par{display:grid;grid-template-columns:64px minmax(0,1fr) auto;align-items:center;gap:12px;padding:8px 14px 8px 8px;border:1px solid var(--rule);border-radius:var(--r-lg);background:var(--panel);text-align:left;font:inherit;color:inherit;cursor:pointer;transition:border-color .15s,transform .2s cubic-bezier(.22,1,.36,1)}
+.par:hover{border-color:var(--mut);transform:translateY(-2px)}
+.par[aria-pressed="true"]{border-color:var(--ed);background:var(--ed-wash)}
+.par b{display:block}
+.par small{display:block;font-size:13px;color:var(--mut)}
+.par .lv{font:400 22px/1 var(--mono);color:var(--ed-text);letter-spacing:-0.04em;text-align:right}
+.par .lv small{font:600 10px var(--text);letter-spacing:0}
+@media (max-width:900px){.steps{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:620px){.cross{grid-template-columns:1fr;justify-items:center}.cross .op{transform:rotate(90deg)}}
+@media (max-height:480px){.cross{display:none}.steps{margin-top:8px;gap:10px}}
+</style>
+</head>
+<body>
+<header class="top" id="bar"></header>
+<main class="page">
+  <h1>Cadena de cría</h1>
+  <p class="sub">El padre enseña el movimiento huevo; la madre decide la especie.</p>
+
+  <div class="steps">
+    <section class="step" aria-labelledby="s1"><h2 id="s1">Pokémon que quieres criar</h2>
+      <div class="pick"><span id="tgt-spr"></span><span><b>Charmander</b><small>Grupos huevo: Monstruo · Dragón</small></span>
+        <label class="q"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/><circle cx="11.6" cy="9.4" r="2" fill="currentColor" stroke="none"/></svg><input type="search" data-local placeholder="Cambiar" aria-label="Cambiar de Pokémon"><span class="zz" aria-hidden="true"></span></label>
+      </div>
+    </section>
+    <section class="step" aria-labelledby="s2"><h2 id="s2">Movimiento huevo en <span data-ed-name>Esmeralda</span></h2>
+      <div class="egg" id="egg" role="group" aria-labelledby="s2"></div>
+    </section>
+  </div>
+
+  <div class="cross" id="cross" aria-live="polite"></div>
+
+  <section class="block" aria-labelledby="h-par">
+    <div class="bh"><h2 id="h-par">Padres posibles</h2><span class="count" id="n"></span></div>
+    <div id="parents"></div>
+  </section>
+  <p class="foot">Movimientos huevo de Charmander: WikiDex. Padres y niveles: los datos de la app actual (PokeAPI, sin separar por juego), filtrados a los 386 de Gen III y a los que comparten grupo huevo; en la app saldrán de WikiDex por juego. Solo está calculado Danza dragón.</p>
+</main>
+<script src="../datos.js"></script>
+<script src="datos-r2.js"></script>
+<script src="c.js"></script>
+<script>
+const $ = (id) => document.getElementById(id);
+const EGG = KC.r2.charmander.huevo;
+const GRP = { dragon: "Dragón", water1: "Agua 1", water2: "Agua 2", flying: "Volador" };
+/* [nacional, nombre, método, nivel, grupos compartidos, grupos del padre] — de src/data/move-learners.json y egg-groups.json */
+const PAR = { "Danza dragón": [[334, "Altaria", "nivel", 30, ["dragon"], ["dragon", "flying"]], [148, "Dragonair", "nivel", 53, ["dragon"], ["dragon", "water1"]], [149, "Dragonite", "nivel", 53, ["dragon"], ["dragon", "water1"]], [147, "Dratini", "nivel", 45, ["dragon"], ["dragon", "water1"]], [130, "Gyarados", "nivel", 44, ["dragon"], ["dragon", "water2"]], [116, "Horsea", "nivel", 38, ["dragon"], ["dragon", "water1"]], [230, "Kingdra", "nivel", 48, ["dragon"], ["dragon", "water1"]], [117, "Seadra", "nivel", 48, ["dragon"], ["dragon", "water1"]]] };
+const tcol = (t) => { const s = document.createElement("span"); s.innerHTML = C.type(t); return s.firstChild.style.getPropertyValue("--t"); };
+let move = "Danza dragón", father = null;
+function render(ed) {
+  $("tgt-spr").innerHTML = C.img(C.sprite(4, ed), "", 64);
+  $("egg").innerHTML = EGG.map(([n, t]) => `<button type="button" data-move="${n}" aria-pressed="${n === move}" style="--t:${tcol(t)}"><i></i>${n}</button>`).join("");
+  const list = (PAR[move] || []).slice().sort((a, b) => a[3] - b[3]);
+  const t = (EGG.find((x) => x[0] === move) || [])[1];
+  $("cross").style.setProperty("--t", tcol(t || "Normal"));
+  const f = list.find((p) => p[0] === father);
+  $("cross").innerHTML = `<div class="who">${f ? C.img(C.sprite(f[0], ed), "", 96) : `<span class="slot">Elige un padre abajo</span>`}<b>${f ? f[1] + " ♂" : "Padre ♂"}</b><small>${f ? `sabe ${move} desde el nv. ${f[3]}` : `que sepa ${move}`}</small></div>
+    <span class="op" aria-hidden="true">+</span>
+    <div class="who">${C.img(C.sprite(4, ed), "", 96)}<b>Charmander ♀</b><small>de su línea evolutiva</small></div>
+    <span class="op" aria-hidden="true">=</span>
+    <div class="who egg-out">${C.img(C.sprite(4, ed), "", 96)}<b>Charmander</b><small>nace con ${move}</small></div>`;
+  $("n").textContent = list.length ? `${list.length} en Gen III` : "";
+  $("parents").innerHTML = list.length
+    ? `<div class="parents">` + list.map(([n, nm, m, lv, shared, all]) => `<button type="button" class="par" data-par="${n}" aria-pressed="${n === father}">${C.img(C.sprite(n, ed), "", 64)}<span><b>${nm}</b><small>Grupo ${shared.map((g) => GRP[g]).join(", ")} · también ${all.filter((g) => !shared.includes(g)).map((g) => GRP[g]).join(", ")}</small></span><span class="lv"><small>Nv.</small><br>${lv}</span></button>`).join("") + `</div>`
+    : `<p class="state"><b>Sin calcular en el prototipo</b>Prueba con Danza dragón.</p>`;
+}
+document.addEventListener("click", (e) => {
+  const m = e.target.closest("[data-move]"); if (m) { move = m.dataset.move; father = null; render(C.ed); document.querySelector(`[data-move="${move}"]`).focus(); }
+  const p = e.target.closest("[data-par]"); if (p) { father = +p.dataset.par === father ? null : +p.dataset.par; render(C.ed); document.querySelector(`[data-par="${p.dataset.par}"]`).focus(); }
+});
+C.mountBar({ search: true });
+C.onEd((ed) => { render(ed); C.paint(); });
+</script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kecleon Chamber · Portada</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&display=swap">
+<link rel="stylesheet" href="a.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <button class="ib menu" type="button" aria-label="Abrir menú"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2"/></svg></button>
+    <a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 1 0 8.5 8.5c0-3.3-2.4-5.6-5.4-5.6-2.5 0-4.3 1.8-4.3 4 0 1.6 1.2 2.8 2.7 2.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="17.6" cy="5.2" r="1.5" fill="currentColor"/></svg><span class="bn">Kecleon Chamber<small>Enciclopedia Pokémon · Gen I–V</small></span></a>
+    <button class="gen" type="button" aria-haspopup="listbox"><span class="lbl">Generación</span> III <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+    <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2"/></svg><span class="vh">Buscar en la enciclopedia</span><input type="search" placeholder="Buscar Pokémon, lugares, objetos…"><kbd>/</kbd></label>
+    <a class="edpill" href="#partida"><i aria-hidden="true"></i><span class="en">Jugando </span><span data-ed-name>Esmeralda</span></a>
+    <button class="ib" type="button" data-theme-toggle aria-label="Cambiar tema"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="rail" aria-label="Navegación">
+    <h2>Portales</h2>
+    <nav><ul>
+      <li><a href="index.html" aria-current="page">Portada</a></li>
+      <li><a href="charmander.html">Pokémon <span data-dexcount>202</span></a></li>
+      <li><a href="ruta-104.html">Lugares de <i data-region style="font-style:normal">Hoenn</i></a></li>
+      <li><a href="#">Objetos</a></li>
+      <li><a href="#">Movimientos</a></li>
+      <li><a href="#">Eventos</a></li>
+      <li><a href="#">Orre</a></li>
+    </ul></nav>
+    <h2>Generación III</h2>
+    <nav><ul>
+      <li><a href="#">Rubí y Zafiro</a></li>
+      <li><a href="#">Esmeralda</a></li>
+      <li><a href="#">Rojo Fuego y Verde Hoja</a></li>
+      <li><a href="#">Colosseum y XD</a></li>
+    </ul></nav>
+  </aside>
+
+  <main class="content">
+    <section class="hero">
+      <div>
+        <h1>Kecleon Chamber</h1>
+        <p>La enciclopedia de Pokémon de la Generación I a la V, ordenada por el juego al que juegas. Cambia de edición y cambia toda la wiki.</p>
+      </div>
+      <aside class="party" id="partida" aria-label="Tu partida">
+        <div class="ib-head"><b>Tu partida</b><span data-ed-name>Esmeralda</span></div>
+        <div class="switch" id="sw"></div>
+        <dl>
+          <dt>Región</dt><dd id="p-reg">Hoenn</dd>
+          <dt>Pokédex regional</dt><dd class="num" id="p-dex">202 Pokémon</dd>
+          <dt>Capturados</dt><dd class="num">31</dd>
+          <dt>Medallas</dt><dd class="num">0 de 8</dd>
+        </dl>
+        <p class="example">Capturados y medallas son un ejemplo de partida guardada en el navegador.</p>
+      </aside>
+    </section>
+
+    <section class="dir">
+      <div class="idx">
+        <h2><span>Índice de <span data-region>Hoenn</span></span> <small>según WikiDex</small></h2>
+        <div class="idx-cols" id="idx"></div>
+      </div>
+      <div class="sections">
+        <h2>Secciones</h2>
+        <dl>
+          <dt><a href="charmander.html">Pokémon</a></dt><dd><a href="#">Pokédex de <span data-region>Hoenn</span></a><a href="#">Nacional</a><a href="charmander.html">Charmander</a></dd>
+          <dt><a href="#">Objetos</a></dt><dd><a href="#">MT y MO</a><a href="#">Bayas</a><a href="#">Piedras evolutivas</a></dd>
+          <dt><a href="#">Movimientos</a></dt><dd>Con sus valores de la tercera generación. <a href="#">Por tipo</a></dd>
+          <dt><a href="#">Eventos</a></dt><dd><a href="#">Lista de eventos de la tercera generación</a></dd>
+          <dt><a href="#">Orre</a></dt><dd><a href="#">Colosseum</a><a href="#">XD</a><a href="#">Pueblo Pirita</a></dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="two">
+      <div>
+        <h2 class="sec"><span>Solo en <span data-ed-name>Esmeralda</span></span> <small>comparado con su generación</small></h2>
+        <ul class="facts" id="facts"></ul>
+      </div>
+      <div>
+        <h2 class="sec">Gimnasios de Hoenn <small>en orden</small></h2>
+        <ol class="gyms" id="gyms"></ol>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script src="../datos.js"></script>
+<script src="a.js"></script>
+<script>
+const FACTS = {
+  esmeralda: [
+    ["El octavo líder es Galano", "En Rubí y Zafiro el Gimnasio de Arrecípolis lo dirige Plubio.", "#"],
+    ["Poochyena y Marill salen en la Ruta 104", "Solo en Esmeralda; a cambio, ahí no sale Zigzagoon.", "ruta-104.html"],
+    ["Charmander no está en Hoenn", "Se consigue por intercambio desde Rojo Fuego o Verde Hoja.", "charmander.html"]
+  ],
+  rubi: [
+    ["El octavo líder es Plubio", "En Esmeralda el Gimnasio de Arrecípolis lo dirige Galano.", "#"],
+    ["Zigzagoon sale en la Ruta 104", "Es el encuentro más común, al 50 %. En Esmeralda no aparece.", "ruta-104.html"],
+    ["Charmander no está en Hoenn", "Se consigue por intercambio desde Rojo Fuego o Verde Hoja.", "charmander.html"]
+  ],
+  rojofuego: [
+    ["Charmander es uno de los iniciales", "Te lo da el Profesor Oak en Pueblo Paleta, a nivel 5.", "charmander.html"],
+    ["Aprende Garra metal a nivel 13", "En Rubí, Zafiro y Esmeralda aprende Pantalla de humo a ese nivel.", "charmander.html"]
+  ]
+};
+FACTS.zafiro = FACTS.rubi; FACTS.verdehoja = FACTS.rojofuego;
+function render(ed) {
+  document.getElementById("facts").innerHTML = (FACTS[ed] || []).map(([t, p, href]) => `<li><b><a href="${href}">${t}</a></b><p>${p}</p></li>`).join("");
+  const hoenn = ["rubi", "zafiro", "esmeralda"].includes(ed);
+  document.getElementById("p-reg").textContent = hoenn ? "Hoenn" : "Kanto";
+  document.getElementById("p-dex").textContent = hoenn ? "202 Pokémon" : "Kanto: en preparación";
+  document.getElementById("gyms").innerHTML = hoenn
+    ? KC.hoenn.gimnasios.map((g) => {
+        const lider = typeof g.lider === "string" ? g.lider : g.lider[ed];
+        const diff = typeof g.lider === "string" ? "" : `<span class="diff">${ed === "esmeralda" ? "Plubio en Rubí y Zafiro" : "Galano en Esmeralda"}</span>`;
+        return `<li><span class="n">${g.n}</span><span><a href="#"><b>${lider}</b></a> · ${g.ciudad}${diff}</span><span class="t">${g.tipo}</span></li>`;
+      }).join("")
+    : "";
+  document.getElementById("gyms").closest("div").hidden = !hoenn;
+  const NG = KC.hoennLugares, li = (n) => `<li><a href="${n === "Ruta 104" ? "ruta-104.html" : "#"}">${n}</a></li>`;
+  document.getElementById("idx").innerHTML = hoenn ? [
+    ["Ciudades", NG.ciudades], ["Pueblos", NG.pueblos], ["Bosques e islas", NG.bosquesIslas], ["Cuevas y montañas", NG.cuevas]
+  ].map(([t, l]) => `<div class="idx-g"><h3>${t} <span>${l.length}</span></h3><ul>${l.map(li).join("")}</ul></div>`).join("")
+    + `<div class="idx-g"><h3>Rutas <span>${KC.hoenn.rutas.length}</span></h3><ul class="runs">${KC.hoenn.rutas.map((n) => `<li><a href="${n === "Ruta 104" ? "ruta-104.html" : "#"}">${n.replace("Ruta ", "")}</a></li>`).join("")}</ul></div>`
+    : `<div class="idx-g"><h3>Kanto</h3><ul><li>Pueblo Paleta</li></ul></div>`;
+}
+document.getElementById("sw").innerHTML = A.switchHTML();
+A.onEd((ed) => { render(ed); A.paintSwitches(); });
+</script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charmander / Recorrido / Kecleon Chamber</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="b.css">
+<style>
+.verdict{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;padding:18px 20px;border:1px solid var(--rule);border-radius:2px;margin-top:14px}
+.verdict.yes{background:var(--ed-wash);border-color:var(--ed)}
+.verdict.no{background:var(--wash)}
+.verdict b{display:block;font:800 26px/1.1 var(--sans);letter-spacing:-0.01em}
+.verdict p{margin:6px 0 0}
+.frame{display:grid;place-items:center;width:96px;height:96px;border:2px dashed var(--mut);border-radius:2px;font:800 15px var(--sans);color:var(--mut)}
+.frame.s{width:64px;height:64px;font-size:13px}
+.evo{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:12px}
+.evo div{display:flex;flex-direction:column;align-items:center;gap:6px;font-weight:800}
+.evo .ar{font-size:14px;color:var(--mut);font-weight:700}
+.st{display:grid;grid-template-columns:100px 40px minmax(0,1fr);gap:12px;align-items:center;padding:7px 0;border-bottom:1px solid var(--rule)}
+.st .v{text-align:right;font-weight:800}
+.st .b{height:10px;background:var(--wash)}
+.st .b i{display:block;height:100%;background:var(--ink)}
+.chg{display:block;font-size:13px;font-weight:800;color:var(--ed-text)}
+tr.me td{background:var(--ed-wash)}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="util">
+    <a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 1 0 8.5 8.5c0-3.3-2.4-5.6-5.4-5.6-2.5 0-4.3 1.8-4.3 4 0 1.6 1.2 2.8 2.7 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="17.6" cy="5.2" r="1.6" fill="currentColor"/></svg><span>Kecleon Chamber</span></a>
+    <button class="chip" type="button" aria-haspopup="listbox"><span class="lbl">Generación</span> III <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button>
+    <div class="eds" role="group" aria-label="Edición" id="eds"></div>
+    <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2"/></svg><span class="vh">Buscar</span><input type="search" placeholder="Buscar en tu partida"></label>
+    <button class="ib" type="button" data-theme-toggle aria-label="Cambiar tema"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+  </div>
+  <div class="title">
+    <div>
+      <p class="where">Pokémon / nacional <b>#004</b> / Fuego / Pokémon Lagartija</p>
+      <h1>Charmander</h1>
+      <p id="band-p"></p>
+      <p class="evoline" aria-label="Línea evolutiva"><span>Charmander</span><span class="ar">nv. 16</span><span class="nolink" style="color:#dcdbd5">Charmeleon</span><span class="ar">nv. 36</span><span class="nolink" style="color:#dcdbd5">Charizard</span></p>
+    </div>
+    <nav class="stops" aria-label="Pokédex">
+      <a class="stop next" href="ruta-104.html"><small>VOLVER A TU PARADA</small><b>Ruta 104 (norte)</b></a>
+    </nav>
+  </div>
+</header>
+<details class="itin-bar"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20c3-4 3-8 0-12M19 20c-3-4-3-8 0-12M9 4h6" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>Tu partida: capítulo 1 / Ruta 104 (norte)<span class="more">Itinerario</span></summary><div class="itin-in" data-itin></div></details>
+
+<div class="grid">
+  <aside class="rail" id="rail" aria-label="Itinerario"></aside>
+  <main class="main">
+    <div class="tabs" role="tablist" data-tabs>
+      <button type="button" role="tab" data-tab="par" aria-selected="true">En tu partida</button>
+      <button type="button" role="tab" data-tab="mov" aria-selected="false">Movimientos</button>
+      <button type="button" role="tab" data-tab="dat" aria-selected="false">Datos</button>
+    </div>
+
+    <section class="section panel on" data-panel="par">
+      <div class="sh"><h2>En tu partida</h2><p data-ed-name>Esmeralda</p></div>
+      <div class="verdict" id="verdict"></div>
+      <table style="margin-top:14px">
+        <thead><tr><th scope="col">Edición</th><th scope="col">Cómo</th><th scope="col" class="alt-col">Dónde</th><th scope="col" class="r">Nivel</th></tr></thead>
+        <tbody id="all"></tbody>
+      </table>
+    </section>
+
+    <section class="section panel" data-panel="mov">
+      <div class="sh"><h2>Al subir de nivel</h2><p id="mov-sum"></p></div>
+      <table>
+        <thead><tr><th scope="col" class="r">Nv.</th><th scope="col">Movimiento</th><th scope="col">Tipo</th><th scope="col" class="alt-col">Clase</th></tr></thead>
+        <tbody id="mov"></tbody>
+      </table>
+    </section>
+
+    <section class="section panel" data-panel="dat">
+      <div class="sh"><h2>Datos</h2><p>Total 309</p></div>
+      <div class="cols">
+        <div id="stats"></div>
+        <div>
+          <div class="evo" id="evo"></div>
+          <table style="margin-top:14px"><tbody>
+            <tr><td>Habilidad</td><td><b>Mar Llamas</b></td></tr>
+            <tr><td>Grupos huevo</td><td><b>Monstruo, Dragón</b></td></tr>
+            <tr><td>Sexo</td><td><b>87,5 % macho / 12,5 % hembra</b></td></tr>
+            <tr><td>Peso / altura</td><td><b>8,5 kg / 0,6 m</b></td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script src="../datos.js"></script>
+<script src="b.js"></script>
+<script>
+const C = KC.charmander;
+const grp = (ed) => (ed === "rojofuego" || ed === "verdehoja" ? "rfvh" : "rze");
+function render(ed) {
+  const o = C.obtencion[ed], v = document.getElementById("verdict");
+  v.className = "verdict " + (o.esta ? "yes" : "no");
+  v.innerHTML = `<span class="frame" role="img" aria-label="Sprite de Charmander">#004</span><div>${o.esta
+    ? `<b>Lo tienes al empezar</b><p>${o.metodo}, nivel ${o.nivel}. ${o.donde}</p>`
+    : `<b>No aparece en ${B.ED[ed].n}</b><p>Tráelo por intercambio desde Rojo Fuego o Verde Hoja, donde es uno de los tres iniciales.</p>`}</div>`;
+  document.getElementById("band-p").textContent = o.esta ? "Inicial en tu partida: te lo da el Profesor Oak al empezar." : "No está en tu partida: solo por intercambio.";
+  document.getElementById("all").innerHTML = KC.ediciones.map((e) => {
+    const x = C.obtencion[e.k];
+    return `<tr class="${e.k === ed ? "me" : ""}"><td><b>${e.n}</b></td><td>${x.metodo}</td><td class="alt-col">${x.donde}</td><td class="r">${x.nivel || "—"}</td></tr>`;
+  }).join("");
+  const mine = C.movimientos[grp(ed)], other = C.movimientos[grp(ed) === "rze" ? "rfvh" : "rze"];
+  const on = grp(ed) === "rze" ? "Rojo Fuego y Verde Hoja" : "Rubí, Zafiro y Esmeralda";
+  let d = 0;
+  document.getElementById("mov").innerHTML = mine.map(([lv, n, t, c]) => {
+    const x = other.find((m) => m[1] === n), note = !x ? `No en ${on}` : x[0] !== lv ? `A nivel ${x[0]} en ${on}` : "";
+    if (note) d++;
+    return `<tr><td class="r"><b>${lv}</b></td><td><b>${n}</b>${note ? `<span class="chg">${note}</span>` : ""}</td><td>${t}</td><td class="alt-col">${c}</td></tr>`;
+  }).join("");
+  const onlyOther = other.filter((m) => !mine.some((x) => x[1] === m[1]));
+  d += onlyOther.length;
+  document.getElementById("mov").innerHTML += onlyOther.map(([lv, n]) => `<tr><td class="r" style="color:var(--mut)">${lv}</td><td style="color:var(--mut)">${n}<span class="chg">Solo en ${on}</span></td><td></td><td class="alt-col"></td></tr>`).join("");
+  document.getElementById("mov-sum").textContent = (grp(ed) === "rze" ? "Rubí, Zafiro y Esmeralda" : "Rojo Fuego y Verde Hoja") + " / " + d + " cambios";
+  document.getElementById("rail").innerHTML = B.railHTML();
+  B.fillItin();
+}
+document.getElementById("stats").innerHTML = C.stats.map(([k, v]) => `<div class="st"><span>${k}</span><span class="v">${v}</span><span class="b" aria-hidden="true"><i style="width:${Math.round(v / 160 * 100)}%"></i></span></div>`).join("");
+document.getElementById("evo").innerHTML = C.evolucion.map(([n, num, how], i) => (i ? `<span class="ar">${how} →</span>` : "") + `<div><span class="frame s" role="img" aria-label="Sprite de ${n}">#${String(num).padStart(3, "0")}</span>${n}</div>`).join("");
+document.getElementById("eds").innerHTML = B.edsHTML();
+B.onEd((ed) => { render(ed); B.paint(); });
+</script>
+</body>
+</html>

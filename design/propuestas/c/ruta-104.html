@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruta 104 · La Cámara · Kecleon Chamber</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 1 0 8.5 8.5c0-3.3-2.4-5.6-5.4-5.6-2.5 0-4.3 1.8-4.3 4 0 1.6 1.2 2.8 2.7 2.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="17.6" cy="5.2" r="1.5" fill="currentColor"/></svg><span>Kecleon Chamber</span></a>
+  <label class="q"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2"/></svg><span class="vh">Buscar en la colección</span><input type="search" placeholder="Busca en la colección: Pokémon, lugar, objeto…"><kbd>/</kbd></label>
+  <div class="right">
+    <button class="gen" type="button" aria-haspopup="listbox"><span class="lbl">Gen</span> III</button>
+    <div class="eds" role="group" aria-label="Edición" id="eds"></div>
+    <button class="ib" type="button" data-theme-toggle aria-label="Cambiar tema"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+  </div>
+</header>
+<nav class="facets" aria-label="Filtros">
+  <a class="facet" href="#" aria-pressed="true">Lugares <b>74</b></a>
+  <a class="facet" href="#">Solo en mi edición</a>
+  <a class="facet" href="#">Necesitan Surf</a>
+  <a class="facet" href="#">Con objetos ocultos</a>
+  <a class="facet" href="#">Rutas <b>34</b></a>
+  <a class="facet" href="#">Cuevas y montañas <b>19</b></a>
+</nav>
+
+<div class="explorer">
+  <aside class="list" aria-label="Lugares de Hoenn" id="list"></aside>
+  <main class="record">
+    <a class="backlist" href="#">← Lugares de Hoenn</a>
+    <section class="label" aria-label="Registro">
+      <span class="frame" aria-hidden="true">mapa<br>del juego</span>
+      <div>
+        <h1>Ruta 104</h1>
+        <p>Ruta terrestre y marítima. Une Ciudad Petalia con Ciudad Férrica; el Bosque Petalia la parte en dos.</p>
+        <p class="src">Fuente: WikiDex</p>
+      </div>
+      <span class="catno">104<small>Ruta de Hoenn</small></span>
+    </section>
+    <dl class="fields">
+      <div><dt>Ediciones</dt><dd>Rubí · Zafiro · Esmeralda</dd></div>
+      <div><dt>Conecta con</dt><dd><a href="#">Ciudad Férrica</a> · <a href="#">Ciudad Petalia</a> · <a href="#">Ruta 105</a></dd></div>
+      <div><dt>Dentro</dt><dd><a href="#">Bosque Petalia</a> · <a href="#">Floristería Pitiminí</a> · <a href="#">Casa del Sr. Arenque</a></dd></div>
+      <div><dt>MO útiles</dt><dd>Corte · Surf</dd></div>
+    </dl>
+
+    <div class="tabs" role="tablist" data-tabs>
+      <button type="button" role="tab" data-tab="enc" aria-selected="true">Encuentros</button>
+      <button type="button" role="tab" data-tab="tr" aria-selected="false">Entrenadores</button>
+      <button type="button" role="tab" data-tab="obj" aria-selected="false">Objetos</button>
+    </div>
+
+    <section class="block on" data-panel="enc">
+      <div class="bh"><h2>Encuentros por edición</h2><span class="legend"><i></i>distinto a tu edición</span></div>
+      <div class="mx-wrap"><table class="mx" id="mx-enc"></table></div>
+    </section>
+
+    <section class="block" data-panel="tr">
+      <div class="bh"><h2>Entrenadores por edición</h2><p id="tr-sum"></p></div>
+      <div class="mx-wrap"><table class="mx" id="mx-tr"></table></div>
+    </section>
+
+    <section class="block" data-panel="obj">
+      <div class="bh"><h2>Objetos</h2><p id="obj-sum"></p></div>
+      <ul class="recs" id="obj"></ul>
+    </section>
+  </main>
+</div>
+
+<script src="../datos.js"></script>
+<script src="c.js"></script>
+<script>
+const R = KC.ruta104, IDX = { rubi: 0, zafiro: 1, esmeralda: 2 }, AB = ["R", "Z", "E"];
+const METH = { hierba: "En la hierba", surf: "Surfeando", pesca: "Pescando" };
+function renderMx(ed) {
+  const i = IDX[ed] ?? 2, rows = C.groupEnc(R.encuentros);
+  let h = `<thead><tr><th scope="col">Especie</th>${AB.map((a, k) => `<th scope="col" class="${k === i ? "me" : "other"}">${a}</th>`).join("")}</tr></thead><tbody>`;
+  for (const m of ["hierba", "surf", "pesca"]) {
+    h += `<tr class="grp"><th colspan="4" scope="colgroup">${METH[m]}</th></tr>`;
+    h += rows.filter((r) => r.m === m).map((r) => {
+      const vals = r.per.map((x) => (x ? x.p + "|" + x.lv : "—"));
+      return `<tr><th scope="row">${C.esc(r.name)}<small>#${String(r.num).padStart(3, "0")}${r.cond ? ", " + r.cond : ""}</small></th>${C.cells(vals, i, (v, k) => (r.per[k] ? `${r.per[k].p} %<span class="sub">nv. ${r.per[k].lv}</span>` : "—"))}</tr>`;
+    }).join("");
+  }
+  document.getElementById("mx-enc").innerHTML = h + "</tbody>";
+}
+function renderTr(ed) {
+  const i = IDX[ed] ?? 2, rows = [];
+  const add = (t, slots) => {
+    let r = rows.find((x) => x.cls === t[0] && x.nm === t[1]);
+    if (!r) { r = { cls: t[0], nm: t[1], per: [null, null, null] }; rows.push(r); }
+    slots.forEach((k) => { r.per[k] = t; });
+  };
+  R.entrenadores.rz.forEach((t) => add(t, [0, 1]));
+  R.entrenadores.e.forEach((t) => add(t, [2]));
+  document.getElementById("tr-sum").textContent = `${R.entrenadores.rz.length} en Rubí y Zafiro, ${R.entrenadores.e.length} en Esmeralda`;
+  document.getElementById("mx-tr").innerHTML = `<thead><tr><th scope="col">Entrenador</th>${AB.map((a, k) => `<th scope="col" class="${k === i ? "me" : "other"}">${a}</th>`).join("")}</tr></thead><tbody>`
+    + rows.map((r, n) => {
+      const key = `r104-t-${r.cls}-${r.nm}`, done = !!C.marks[key], mine = r.per[i];
+      const team = mine ? mine[3].map(([p, lv]) => `${p} nv. ${lv}`).join(", ") : "No está en tu edición";
+      return `<tr class="${done ? "done" : ""}"><th scope="row"><span class="trow"><input type="checkbox" id="${key}" data-mark="${key}" ${done ? "checked" : ""}><label class="box" for="${key}" aria-label="Vencido: ${r.cls} ${C.esc(r.nm)}"><i>${C.TICK}</i></label><span><span class="t">${r.cls} ${C.esc(r.nm)}</span><small>${team}</small></span></span></th>${C.cells(r.per.map((t) => (t ? t[2] + " ₽" : "—")), i)}</tr>`;
+    }).join("") + "</tbody>";
+}
+document.getElementById("obj").innerHTML = R.objetos.map(([zona, n, w, req], i) => {
+  const key = "r104-o" + i, done = !!C.marks[key];
+  return `<li class="${done ? "done" : ""}"><input type="checkbox" id="${key}" data-mark="${key}" ${done ? "checked" : ""}><label class="box" for="${key}" aria-label="Recogido: ${C.esc(n)}"><i>${C.TICK}</i></label><span><span class="t">${C.esc(n)}</span><span class="w">${zona} · ${C.esc(w)}</span></span>${req ? `<span class="pill">${req}</span>` : "<span></span>"}</li>`;
+}).join("");
+document.getElementById("obj-sum").textContent = `${R.objetos.length}, iguales en las tres ediciones`;
+const NG = KC.hoennLugares, item = (n, tag) => `<li><a href="${n === "Ruta 104" ? "ruta-104.html" : "#"}" ${n === "Ruta 104" ? 'aria-current="page"' : ""}><span class="no">${(n.match(/^Ruta (\d+)/) || [])[1] || ""}</span><span class="nm">${n}</span><span class="tag"></span></a></li>`;
+document.getElementById("list").innerHTML = `<h2>Lugares de Hoenn <span class="mono">74</span></h2><ul>`
+  + `<li class="gr">Rutas</li>` + KC.hoenn.rutas.slice(0, 8).map((n) => item(n, "ruta")).join("")
+  + `<li class="gr">Ciudades</li>` + NG.ciudades.slice(0, 5).map((n) => item(n, "ciudad")).join("")
+  + `<li class="gr">Cuevas y montañas</li>` + NG.cuevas.slice(0, 4).map((n) => item(n, "cueva")).join("") + `</ul>`;
+document.getElementById("eds").innerHTML = C.edsHTML(R.ediciones);
+if (!R.ediciones.includes(C.ed)) C.setEd("esmeralda");
+C.onEd((ed) => { renderMx(ed); renderTr(ed); C.paint(); });
+</script>
+</body>
+</html>

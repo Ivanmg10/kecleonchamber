@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Furret oscuro · The Kecleon Chamber</title>
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+</head>
+<body>
+<header class="top" id="bar"></header>
+<main class="page">
+  <a class="backlist" style="display:inline-flex" href="orre-pirita.html" id="back"></a>
+  <section class="head" aria-labelledby="nm">
+    <div class="stage shadow" id="stage"></div>
+    <div class="main">
+      <h1 id="nm">Furret</h1>
+      <p class="sub">Pokémon oscuro de Colosseum</p>
+      <div class="chips" id="chips"></div>
+      <dl class="facts">
+        <div><dt>Nivel</dt><dd>33</dd></div>
+        <div><dt>Entrenador</dt><dd>Granuja Cail</dd></div>
+        <div><dt>Dónde</dt><dd><a href="orre-pirita.html">Pueblo Pirita</a></dd></div>
+        <div><dt>Si se escapa</dt><dd>Se recupera contra Discal en el Coliseo Pirita</dd></div>
+      </dl>
+    </div>
+    <p class="catno" aria-label="Número nacional 162">162<small>Nacional</small></p>
+  </section>
+
+  <section class="block">
+    <h2>Movimientos al capturarlo</h2>
+    <div class="mx-wrap" style="margin-top:12px"><table class="mx plain mt-a" id="mv"></table></div>
+  </section>
+  <section class="block">
+    <h2>Equipo de Granuja Cail</h2>
+    <div class="trs" id="team" style="margin-top:12px"></div>
+  </section>
+  <p class="foot">Datos: WikiDex (CC BY-SA 3.0). Sprite: PokeAPI (el de Esmeralda; no hay sprites de Colosseum). WikiDex no da potencia ni PP de Ataque oscuro.</p>
+</main>
+<script src="../datos.js"></script>
+<script src="datos-r2.js"></script>
+<script src="c.js"></script>
+<script>
+document.getElementById("back").innerHTML = C.svg(C.I.volver) + "Pueblo Pirita";
+document.getElementById("chips").innerHTML = `<span class="tag-shadow">Oscuro</span>` + C.type("Normal");
+document.getElementById("stage").innerHTML = C.img(C.sprite(162, "esmeralda"), "Furret", 128);
+const MV = [["Ataque oscuro", "", "", "", "", 1], ["Refuerzo", "Normal", "Estado", "—", "—", 0, 20], ["Ataque rápido", "Normal", "Físico", 40, 100, 0, 30], ["Fuerza", "Normal", "Físico", 80, 100, 0, 15]];
+document.getElementById("mv").innerHTML = `<thead><tr><th scope="col" class="l">Movimiento</th><th scope="col" class="l">Tipo</th><th scope="col" class="l">Clase</th><th scope="col" class="n">Pot.</th><th scope="col" class="n">Prec.</th><th scope="col" class="n">PP</th></tr></thead><tbody>`
+  + MV.map(([n, t, c, p, a, sh, pp]) => sh
+    ? `<tr><th scope="row"><span class="mv-shadow">${n}</span><span class="dnote" style="--diff:#c0352d">Movimiento oscuro</span></th><td colspan="5" class="nd-row">Sin datos en origen</td></tr>`
+    : `<tr><th scope="row">${n}</th><td><span class="tsw" style="--t:#A8A878">${t}</span></td><td class="cl">${c}</td><td class="n">${p}</td><td class="n">${a}</td><td class="n">${pp}</td></tr>`).join("") + "</tbody>";
+const TEAM = [["Ralts", 280, 29, "♀", "Rastro", ["Confusión", "Cerca"]], ["Seedot", 273, 29, "♂", "Madrugar", ["Golpe roca", "Venganza"]], ["Machop", 66, 29, "♂", "Agallas", ["Golpe kárate", "Foco energía", "Fuerza"]], ["Furret", 162, 33, "", "", ["Ataque oscuro", "Refuerzo", "Ataque rápido", "Fuerza"], 1]];
+document.getElementById("team").innerHTML = `<article class="tr" style="grid-template-columns:minmax(0,1fr);padding-left:14px"><div class="tr-top" style="grid-template-columns:minmax(0,1fr) auto"><div><span class="cls">Granuja</span><span class="t">Cail</span></div><span class="money">528 ₽</span></div><div class="team" style="margin-left:-6px">`
+  + TEAM.map(([p, n, lv, sx, hab, mov, sh], k) => `<button type="button" class="mon" aria-expanded="false" aria-controls="pop${k}" aria-label="${p}, nivel ${lv}${sh ? ", oscuro" : ""}: ver movimientos">${C.img(C.sprite(n, "esmeralda"), "", 64)}<span>Nv. ${lv}<em>${sx}</em></span></button><div class="pop" id="pop${k}"><b>${p}${sh ? " oscuro" : ""} · Nv. ${lv}</b><ul>${mov.map((m) => `<li${m === "Ataque oscuro" ? ' class="mv-shadow"' : ""}>${m}</li>`).join("")}</ul>${hab ? `<p>Habilidad: ${hab}</p>` : ""}</div>`).join("")
+  + `</div></article>`;
+C.mountBar({ search: true, list: C.ORRE, eds: ["colosseum"] });
+C.setEd("colosseum", true);
+C.visit({ href: "oscuro-furret.html", name: "Furret oscuro", kind: "Colosseum", icon: 162 });
+C.onEd(() => C.paint());
+</script>
+</body>
+</html>

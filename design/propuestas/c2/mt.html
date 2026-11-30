@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MT09 Recurrente · The Kecleon Chamber</title>
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+</head>
+<body>
+<header class="top" id="bar"></header>
+<main class="page">
+  <section class="head" aria-labelledby="nm">
+    <div class="stage dex item" id="stage"></div>
+    <div class="main">
+      <h1 id="nm">MT09</h1>
+      <p class="sub">Máquina técnica · enseña <a href="#">Recurrente</a></p>
+      <div class="chips" id="chips"></div>
+      <dl class="facts">
+        <div><dt>Clase en Gen III</dt><dd>Especial</dd></div>
+        <div><dt>Venta</dt><dd>1500 ₽</dd></div>
+        <div><dt>Potencia · precisión · PP</dt><dd><span class="mut">Sin datos en origen</span></dd></div>
+      </dl>
+    </div>
+    <p class="catno" aria-label="MT 09">09<small>MT</small></p>
+  </section>
+
+  <section class="block">
+    <h2>Dónde se consigue en <span data-ed-name>Esmeralda</span></h2>
+    <div id="mx" style="margin-top:12px"></div>
+  </section>
+
+  <section class="block">
+    <h2>Quién la aprende</h2>
+    <p class="state" style="margin-top:12px"><b>Sin datos en origen</b>La página de Recurrente aún no está en la caché de WikiDex. Mira cómo queda esta lista en <a href="movimiento.html">Lanzallamas</a>.</p>
+  </section>
+  <p class="foot">Datos: WikiDex (CC BY-SA 3.0). Sprites: PokeAPI (los de objetos, de la quinta generación). En Gen III la clase física o especial depende del tipo: Planta es especial.</p>
+</main>
+<script src="../datos.js"></script>
+<script src="datos-r2.js"></script>
+<script src="c.js"></script>
+<script>
+const EDS = KC.ediciones, GIFT = '<path d="M4 10h16v10H4zM3 7h18v3H3zM12 7v13M12 7c-2-4-6-3-5 0M12 7c2-4 6-3 5 0"/>';
+const ROWS = [
+  { ic: C.svg(GIFT, "ic", "Regalo"), t: "Ruta 104", href: "ruta-104.html", d: "La entrega un chico al sur de la Floristería Pitiminí", per: ["rubi", "zafiro", "esmeralda"] },
+  { ic: C.svg(C.I.lugar, "ic", "En el suelo"), t: "Monte Moon", href: "#", d: "En la zona suroeste de la planta baja", per: ["rojofuego", "verdehoja"] }
+];
+const tick = `<span class="tick" role="img" aria-label="Sí">${C.TICK}</span>`;
+document.getElementById("chips").innerHTML = C.type("Planta");
+function render(ed) {
+  document.getElementById("stage").innerHTML = C.img(C.item("tm-grass"), "", 120);
+  const rows = ROWS.filter((r) => r.per.includes(ed));
+  document.getElementById("mx").innerHTML = rows.length
+    ? `<ul class="obt-list">` + rows.map((r) => `<li><span class="oi">${r.ic}</span><span><b><a href="${r.href || "#"}">${r.t}</a></b>${r.d ? `<small>${r.d}</small>` : ""}</span><span class="ov"></span></li>`).join("") + `</ul>`
+    : `<p class="state"><b>No está en este juego</b>No se consigue en ${C.ED[ed].n}.</p>`;
+}
+C.mountBar({ search: true });
+C.visit({ href: "mt.html", name: "MT09 Recurrente", kind: "MT", item: "tm-grass" });
+C.onEd((ed) => { render(ed); C.paint(); });
+</script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pueblo Pirita · The Kecleon Chamber</title>
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+</head>
+<body>
+<header class="top" id="bar"></header>
+<main class="page">
+  <section class="head place wide" aria-labelledby="nm">
+    <a class="stage map wide" href="https://images.wikidexcdn.net/mwuploads/wikidex/1/11/Pueblo_Pirita.jpg" target="_blank" rel="noopener" aria-label="Pueblo Pirita: ver la imagen completa"><img src="https://images.wikidexcdn.net/mwuploads/wikidex/1/11/Pueblo_Pirita.jpg" alt="" style="image-rendering:auto;object-position:50% 50%"><span>Ver completa</span></a>
+    <div class="main">
+      <h1 id="nm">Pueblo Pirita</h1>
+      <p class="sub">Pueblo de Aura (Orre) · Colosseum y XD</p>
+      <p class="desc">Un pueblo en una zona de cañones, con mala fama: muchos de sus habitantes son gente conflictiva a favor de usar Pokémon oscuros. No tiene Centro Pokémon; la Plaza Liza está en el centro.</p>
+      <dl class="facts">
+        <div><dt>Coliseo</dt><dd>Coliseo Pirita · nivel medio 50</dd></div>
+        <div><dt>Descanso</dt><dd>Gran Hotel de Pirita · 100 ₽</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="bh"><h2>Pokémon oscuros</h2><span class="count" id="sh-n"></span></div>
+    <div id="shadow"></div>
+  </section>
+  <section class="block">
+    <h2>Objetos</h2>
+    <div class="items" id="obj" style="margin-top:12px"></div>
+  </section>
+  <section class="block">
+    <h2>Lugares de interés</h2>
+    <div class="places" id="pois" style="margin-top:12px"></div>
+  </section>
+  <p class="foot">Datos: WikiDex (CC BY-SA 3.0). Imagen: WikiDex. Sprites: PokeAPI (los de Esmeralda: PokeAPI no tiene sprites de Colosseum ni de XD).</p>
+</main>
+<script src="../datos.js"></script>
+<script src="datos-r2.js"></script>
+<script src="datos-t2.js"></script>
+<script src="c.js"></script>
+<script>
+const NUM = Object.fromEntries(KC.t2.dex.map(([n, nm]) => [nm, n]));
+const COL = [["Furret", "Granuja Cail", "Pueblo Pirita", ["Ataque oscuro", "Refuerzo", "Ataque rápido", "Fuerza"]], ["Skiploom", "Motorista Arrate", "Plaza Liza", ["Ataque oscuro", "Esporagodón", "Síntesis"]], ["Noctowl", "Motorista Santiago", "Plaza Liza", ["Ataque oscuro", "Vuelo", "Hipnosis"]], ["Flaaffy", "Artista Carmen", "Plaza Liza", ["Ataque oscuro", "Rayo", "Esporagodón"]], ["Quagsire", "Chico banda Ariel", "Plaza Liza", ["Ataque oscuro", "Amnesia", "Portazo", "Surf"]], ["Misdreavus", "Motorista Nino", "Plaza Liza", ["Ataque oscuro", "Rayo confuso", "Bola sombra"]], ["Slugma", "Patinador Basilio", "Plaza Liza", ["Ataque oscuro", "Lanzallamas"]]];
+const XD = [["Vulpix", "Mesina", "Edificio ONBS, segunda planta", "18"], ["Makuhita", "Torkin", "Edificio ONBS, segunda planta", "18"], ["Duskull", "", "Edificio ONBS, tercera planta", ""], ["Ralts", "", "Edificio ONBS, tejado", ""], ["Mawile", "", "Edificio ONBS, combate final", ""]];
+const OBJ = { colosseum: [["Llave Celdas", "En la mesa de la comisaría"], ["MT46", "Bajo la cama del prisionero (entrenador Ladrón)"], ["Llave Ascensor", "Coliseo"], ["Flauta tiempo", "Desde el ovni de Básix, con el Disco S"]], xd: [["Disco de combate 40", "Segunda casa a la derecha"], ["Disco de combate 24", "Primera planta"], ["Disco de combate 21", "Segunda planta"], ["Disco de combate 38", "Tercera planta"], ["Disco de combate 36", "Parte superior, cuando te roban la Cepo Ball"], ["Disco de combate 22", "Segunda casa a la izquierda"], ["MT31", ""], ["MT12", ""], ["MT41", ""], ["MT05", ""]] };
+const POIS = ["Coliseo Pirita", "Gran Hotel de Pirita", "Plaza Liza", "Edificio Pirita", "Cueva Pirita", "Comisaría", "Casa de Germán", "Casa de Fortunata", "Molino"];
+document.getElementById("pois").innerHTML = POIS.map((n) => `<a href="#">${C.svg(C.I.lugar)}${n}</a>`).join("");
+function render(ed) {
+  const isC = ed !== "xd";
+  document.getElementById("sh-n").textContent = isC ? `${COL.length} en Colosseum` : `${XD.length} en XD`;
+  document.getElementById("shadow").innerHTML = `<div class="mx-wrap"><table class="mx plain">` + (isC
+    ? `<thead><tr><th scope="col" class="l">Pokémon</th><th scope="col" class="l">Entrenador</th><th scope="col" class="l">Dónde</th><th scope="col" class="l">Movimientos</th></tr></thead><tbody>`
+      + COL.map(([p, t, w, m]) => `<tr><th scope="row"><a class="sp" href="${p === "Furret" ? "oscuro-furret.html" : "#"}">${C.img(C.icon(NUM[p]), "", 32)}${p}</a></th><td>${t}</td><td>${w}</td><td>${m.map((x) => (x === "Ataque oscuro" ? `<span class="mv-shadow">${x}</span>` : x)).join(" · ")}</td></tr>`).join("")
+    : `<thead><tr><th scope="col" class="l">Pokémon</th><th scope="col" class="l">Nivel</th><th scope="col" class="l">Se arrebata a</th><th scope="col" class="l">Dónde</th></tr></thead><tbody>`
+      + XD.map(([p, t, w, lv]) => `<tr><th scope="row"><span class="sp">${C.img(C.icon(NUM[p]), "", 32)}${p}</span></th><td class="mono">${lv || '<span class="mut">—</span>'}</td><td>${t || '<span class="mut">Sin datos en origen</span>'}</td><td>${w}</td></tr>`).join(""))
+    + `</tbody></table></div>` + (isC ? "" : `<p class="also">Si se escapó alguno, se puede conseguir luchando contra Discal en el Coliseo Pirita.</p>`);
+  document.getElementById("obj").innerHTML = OBJ[isC ? "colosseum" : "xd"].map(([n, w]) => `<div class="it" style="grid-template-columns:minmax(0,1fr)"><div><span class="t">${n}</span><span class="w">${w || '<span class="mut">Sin ubicación en origen</span>'}</span></div></div>`).join("");
+}
+C.mountBar({ search: true, list: C.ORRE });
+C.setEd("colosseum", true);
+C.visit({ href: "orre-pirita.html", name: "Pueblo Pirita", kind: "Lugar de Orre" });
+C.onEd((ed) => { render(ed); C.paint(); });
+</script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruta 104 · Kecleon Chamber</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&display=swap">
+<link rel="stylesheet" href="a.css">
+<style>
+.dim td{color:var(--mut)}
+.dim .who b{font-weight:400}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <button class="ib menu" type="button" aria-label="Abrir menú"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2"/></svg></button>
+    <a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 1 0 8.5 8.5c0-3.3-2.4-5.6-5.4-5.6-2.5 0-4.3 1.8-4.3 4 0 1.6 1.2 2.8 2.7 2.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="17.6" cy="5.2" r="1.5" fill="currentColor"/></svg><span class="bn">Kecleon Chamber<small>Enciclopedia Pokémon · Gen I–V</small></span></a>
+    <button class="gen" type="button" aria-haspopup="listbox"><span class="lbl">Generación</span> III <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+    <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2"/></svg><span class="vh">Buscar en la enciclopedia</span><input type="search" placeholder="Buscar Pokémon, lugares, objetos…"><kbd>/</kbd></label>
+    <a class="edpill" href="index.html#partida"><i aria-hidden="true"></i><span class="en">Jugando </span><span data-ed-name>Esmeralda</span></a>
+    <button class="ib" type="button" data-theme-toggle aria-label="Cambiar tema"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="rail" aria-label="Navegación">
+    <h2>Portales</h2>
+    <nav><ul>
+      <li><a href="index.html">Portada</a></li>
+      <li><a href="charmander.html">Pokémon <span data-dexcount>202</span></a></li>
+      <li><a href="ruta-104.html" aria-current="page">Lugares de <i data-region style="font-style:normal">Hoenn</i></a></li>
+      <li><a href="#">Objetos</a></li>
+      <li><a href="#">Movimientos</a></li>
+      <li><a href="#">Eventos</a></li>
+      <li><a href="#">Orre</a></li>
+    </ul></nav>
+    <h2>En este artículo</h2>
+    <nav class="toc"><ul>
+      <li><a href="#encuentros">Encuentros</a></li>
+      <li><a class="sub" href="#hierba">En la hierba</a></li>
+      <li><a class="sub" href="#agua">Surf y pesca</a></li>
+      <li><a href="#objetos">Objetos</a></li>
+      <li><a href="#entrenadores">Entrenadores</a></li>
+      <li><a href="#lugares">Lugares dentro</a></li>
+    </ul></nav>
+  </aside>
+
+  <main class="content">
+    <article class="article">
+      <h1>Ruta 104</h1>
+      <p class="lead">Ruta terrestre y marítima del oeste de Hoenn. Une Ciudad Petalia con Ciudad Férrica, y el Bosque Petalia la parte en dos.</p>
+      <p class="meta"><span>Región <b>Hoenn</b></span><span>Existe en <b>Rubí, Zafiro y Esmeralda</b></span><span>Fuente <a href="#">WikiDex</a></span></p>
+      <div class="mobile-infobox"><div class="switch" id="sw-m"></div><span class="meta" style="display:block;margin:0">Viendo <b data-ed-name>Esmeralda</b></span></div>
+
+      <div class="tabs" role="tablist" data-tabs>
+        <button type="button" role="tab" data-tab="enc" aria-selected="true">Encuentros</button>
+        <button type="button" role="tab" data-tab="obj" aria-selected="false">Objetos</button>
+        <button type="button" role="tab" data-tab="tr" aria-selected="false">Entrenadores</button>
+        <button type="button" role="tab" data-tab="lug" aria-selected="false">Lugares</button>
+      </div>
+
+      <section class="panel on" data-panel="enc">
+        <h2 class="sec" id="encuentros">Encuentros <small id="enc-sum"></small></h2>
+        <table>
+          <thead><tr><th scope="col">Pokémon</th><th scope="col" class="r">Nivel</th><th scope="col" class="r">Prob.</th><th scope="col" class="r col-ed">Ediciones</th></tr></thead>
+          <tbody id="enc"></tbody>
+        </table>
+        <p class="note">Probabilidad y nivel de <b data-ed-name>Esmeralda</b>. Las especies que no salen en tu edición aparecen atenuadas.</p>
+      </section>
+
+      <section class="panel" data-panel="obj">
+        <h2 class="sec" id="objetos">Objetos <small>Iguales en las tres ediciones</small></h2>
+        <ol class="items" id="obj"></ol>
+      </section>
+
+      <section class="panel" data-panel="tr">
+        <h2 class="sec" id="entrenadores">Entrenadores <small id="tr-sum"></small></h2>
+        <ul class="trs" id="tr"></ul>
+      </section>
+
+      <section class="panel" data-panel="lug">
+        <h2 class="sec" id="lugares">Lugares dentro</h2>
+        <ul class="trs" id="lug"></ul>
+      </section>
+
+      <aside class="infobox" aria-label="Ficha de la Ruta 104">
+        <div class="ib-head"><b>Ruta 104</b><span>Hoenn · Ruta terrestre y marítima</span></div>
+        <div class="switch" id="sw"></div>
+        <div class="compass" aria-label="Conexiones">
+          <span></span><a href="#">Ciudad Férrica<small>norte</small></a><span></span>
+          <span></span><span class="here">Ruta 104<small>estás aquí</small></span><a href="#">Ciudad Petalia<small>este</small></a>
+          <span></span><a href="#">Ruta 105<small>sur, con Surf</small></a><span></span>
+        </div>
+        <dl class="ib-rows">
+          <dt>Especies</dt><dd class="num" id="ib-sp"></dd>
+          <dt>Objetos</dt><dd class="num">15 <span style="font-weight:400;color:var(--mut)">· 5 ocultos</span></dd>
+          <dt>Entrenadores</dt><dd class="num" id="ib-tr"></dd>
+          <dt>MO útiles</dt><dd>Corte, Surf</dd>
+          <dt>Clima</dt><dd>Despejado</dd>
+        </dl>
+      </aside>
+    </article>
+
+    <nav class="navbox" aria-label="Lugares de Hoenn">
+      <h2>Lugares de Hoenn <small>según WikiDex, de todas las ediciones</small></h2>
+      <div class="nav-g"><b>Ciudades</b><ul id="ng-ciu"></ul></div>
+      <div class="nav-g"><b>Pueblos</b><ul id="ng-pue"></ul></div>
+      <div class="nav-g"><b>Rutas</b><ul id="ng-rut"></ul></div>
+      <div class="nav-g"><b>Cuevas y montañas</b><ul id="ng-cue"></ul></div>
+      <div class="nav-g"><b>Bosques e islas</b><ul id="ng-bos"></ul></div>
+    </nav>
+  </main>
+</div>
+
+<script src="../datos.js"></script>
+<script src="a.js"></script>
+<script>
+const R = KC.ruta104, IDX = { rubi: 0, zafiro: 1, esmeralda: 2 }, AB = ["R", "Z", "E"], N3 = ["Rubí", "Zafiro", "Esmeralda"];
+const METH = { hierba: "En la hierba", surf: "Surfeando", pesca: "Pescando" };
+// Group rows by method + species + condition, so presence is per species (never per rate row).
+function grouped() {
+  const out = [];
+  for (const r of R.encuentros) {
+    const key = r[0] + r[1] + r[6];
+    let g = out.find((x) => x.key === key);
+    if (!g) { g = { key, m: r[0], name: r[1], num: r[2], cond: r[6], per: [null, null, null] }; out.push(g); }
+    r[3].forEach((on, i) => { if (on) g.per[i] = { lv: r[4], p: r[5] }; });
+  }
+  return out;
+}
+function renderEnc(ed) {
+  const i = IDX[ed] ?? 2;
+  const rows = grouped();
+  let html = "";
+  for (const m of ["hierba", "surf", "pesca"]) {
+    const rs = rows.filter((r) => r.m === m);
+    html += `<tr><th colspan="4" scope="colgroup" id="${m === "hierba" ? "hierba" : m === "surf" ? "agua" : ""}">${METH[m]}</th></tr>`;
+    html += rs.map((r) => {
+      const me = r.per[i];
+      const byRate = {};
+      r.per.forEach((x, k) => { if (x && k !== i && (!me || x.p !== me.p)) (byRate[x.p] = byRate[x.p] || []).push(N3[k]); });
+      const uniq = Object.entries(byRate).map(([p, eds]) => `${p} % en ${eds.join(" y ")}`);
+      const inAll = r.per.every(Boolean), inOne = r.per.filter(Boolean).length === 1;
+      const flag = !me ? `<span class="flag no">No sale en ${N3[i]}</span>` : inOne ? `<span class="flag">Solo en ${N3[i]}</span>` : "";
+      return `<tr class="${me ? "" : "dim"}">
+        <td><div class="who"><span class="spr sm" role="img" aria-label="Sprite de ${A.esc(r.name)}"><b>${r.num}</b></span><span><b>${A.esc(r.name)}</b>${r.cond ? ` <span style="color:var(--mut)">· ${r.cond}</span>` : ""}${flag}${uniq.length ? `<span class="alt">${uniq.join(" · ")}</span>` : ""}<span class="pres pres-in" aria-hidden="true">${r.per.map((x, k) => `<i class="${x ? "on" : ""} ${k === i ? "me" : ""}">${AB[k]}</i>`).join("")}</span></span></div></td>
+        <td class="r num">${me ? me.lv : "—"}</td>
+        <td class="r num">${me ? me.p + " %" : "—"}</td>
+        <td class="r col-ed"><span class="pres" aria-label="Sale en: ${r.per.map((x, k) => x ? N3[k] : "").filter(Boolean).join(", ")}">${r.per.map((x, k) => `<i class="${x ? "on" : ""} ${k === i ? "me" : ""}">${AB[k]}</i>`).join("")}</span></td>
+      </tr>`;
+    }).join("");
+  }
+  document.getElementById("enc").innerHTML = html;
+  const n = new Set(rows.filter((r) => r.per[i]).map((r) => r.name)).size;
+  document.getElementById("enc-sum").textContent = n + " especies en " + N3[i];
+  document.getElementById("ib-sp").textContent = n + " en " + N3[i];
+}
+function renderTr(ed) {
+  const list = ed === "esmeralda" ? R.entrenadores.e : R.entrenadores.rz;
+  document.getElementById("tr").innerHTML = list.map(([cls, nm, money, team]) => `<li><span><b>${cls} ${A.esc(nm)}</b></span><span class="num">${money} ₽</span><span class="tm">${team.map(([p, lv]) => `${p} <b>nv. ${lv}</b>`).join(" · ")}</span></li>`).join("");
+  const s = list.length + " en " + (ed === "esmeralda" ? "Esmeralda" : "Rubí y Zafiro");
+  document.getElementById("tr-sum").textContent = s;
+  document.getElementById("ib-tr").textContent = s;
+}
+document.getElementById("obj").innerHTML = R.objetos.map(([zona, n, w, req]) => `<li><span><b>${A.esc(n)}</b><span class="w">${zona} · ${A.esc(w)}</span></span>${req ? `<span class="req ${req === "Oculto" || req === "Regalo" ? "plain" : ""}">${req === "Corte" || req === "Surf" ? "Necesita " + req : req}</span>` : "<span></span>"}</li>`).join("");
+document.getElementById("lug").innerHTML = R.dentro.map((d) => `<li><span><a href="#"><b>${d.a}</b></a></span><span></span><span class="tm">${d.nota}</span></li>`).join("");
+const NG = KC.hoennLugares, li = (n) => `<li><a href="${n === "Ruta 104" ? "ruta-104.html" : "#"}" ${n === "Ruta 104" ? 'aria-current="page"' : ""}>${n}</a></li>`;
+document.getElementById("ng-ciu").innerHTML = NG.ciudades.map(li).join("");
+document.getElementById("ng-pue").innerHTML = NG.pueblos.map(li).join("");
+document.getElementById("ng-rut").innerHTML = KC.hoenn.rutas.map((n) => `<li><a href="${n === "Ruta 104" ? "ruta-104.html" : "#"}" ${n === "Ruta 104" ? 'aria-current="page"' : ""}>${n.replace("Ruta ", "")}</a></li>`).join("");
+document.getElementById("ng-cue").innerHTML = NG.cuevas.map(li).join("");
+document.getElementById("ng-bos").innerHTML = NG.bosquesIslas.map(li).join("");
+const allowed = R.ediciones;
+document.getElementById("sw").innerHTML = A.switchHTML(allowed);
+document.getElementById("sw-m").innerHTML = A.switchHTML(allowed);
+if (!allowed.includes(A.ed)) A.setEd("esmeralda");
+A.onEd((ed) => { renderEnc(ed); renderTr(ed); A.paintSwitches(); });
+</script>
+</body>
+</html>
