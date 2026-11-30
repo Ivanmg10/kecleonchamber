@@ -159,12 +159,15 @@ export async function ejecutarOpencode(modelo: string, prompt: string): Promise<
   }
   const cwd = path.resolve(process.cwd(), ".wikidex-cache", "llm-workdir")
   await mkdir(cwd, { recursive: true })
-  const { stdout } = await execFileP(bin, ["run", "--model", modelo, prompt], {
+  const promesa = execFileP(bin, ["run", "--model", modelo, prompt], {
     cwd,
     timeout: 300000,
     maxBuffer: 10 * 1024 * 1024,
     encoding: "utf8",
     windowsHide: true,
   })
+  // Sin esto, opencode espera a que se cierre stdin y no responde nunca.
+  promesa.child.stdin?.end()
+  const { stdout } = await promesa
   return stdout
 }
