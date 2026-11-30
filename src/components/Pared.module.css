@@ -1,0 +1,12 @@
+.camo{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;
+  -webkit-mask:radial-gradient(ellipse 44% 50% at 50% 54%,transparent 58%,#000 100%);mask:radial-gradient(ellipse 44% 50% at 50% 54%,transparent 58%,#000 100%)}
+.wall{position:absolute;inset:-36px;display:grid;grid-template-columns:repeat(auto-fill,72px);grid-auto-rows:72px;justify-content:center;align-content:start}
+.wall img{width:64px;height:64px;margin:4px;image-rendering:pixelated}
+.ghost img{filter:brightness(0) invert(1);opacity:.055}
+:global(:root[data-theme="light"]) .ghost img{filter:brightness(0);opacity:.08}
+.seen{-webkit-mask:radial-gradient(circle 150px at var(--x,-999px) var(--y,-999px),#000 35%,transparent 100%);mask:radial-gradient(circle 150px at var(--x,-999px) var(--y,-999px),#000 35%,transparent 100%)}
+/* Con el panel de juegos abierto, la capa que sigue al puntero se apaga. */
+:global(body):has(:global(#games-panel):not([hidden])) .seen{display:none}
+@media (max-width:760px){.wall{grid-template-columns:repeat(auto-fill,56px);grid-auto-rows:56px}.wall img{width:48px;height:48px}}
+@media (max-height:480px){.camo{display:none}}
+@media (prefers-reduced-motion:reduce){.seen{display:none}}

@@ -1,0 +1,12 @@
+.genw{position:relative}
+.gen{display:flex;align-items:center;gap:8px;min-height:44px;min-width:44px;padding:0 8px 0 4px;border:0;border-radius:var(--r-sm);background:transparent;font:700 14px var(--text)}
+.icono{width:32px;height:32px}
+.gen:hover .icono{transform:translateY(-2px);transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.gname{font:800 16px/1 var(--head);letter-spacing:-0.01em}
+.chevron{width:16px;height:16px;color:var(--mut);transition:transform .2s}
+.gen[aria-expanded="true"] .chevron{transform:rotate(180deg)}
+@media (max-width:480px){
+  .gen{justify-content:center}
+  .gen .chevron,.gname{display:none}
+}
+@media (max-height:480px){.gname{font-size:14px}}
