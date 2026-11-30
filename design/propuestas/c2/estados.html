@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clave y estados · The Kecleon Chamber</title>
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+<style>
+.demo{margin-top:36px}
+.demo > h2{margin:0 0 6px;font:800 24px/1.1 var(--head);letter-spacing:-0.015em}
+.demo > p{margin:0 0 14px;color:var(--mut);max-width:70ch}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.items.one{max-width:460px}
+</style>
+</head>
+<body>
+<header class="top" id="bar"></header>
+<main class="page">
+  <h1>Clave y estados</h1>
+  <p class="sub">Piezas de la base de la app (#2) que no tenían prototipo. Las marcas de esta página no se guardan en ningún sitio.</p>
+
+  <section class="demo">
+    <h2>Marcar sin clave</h2>
+    <p>La primera vez que marcas algo en un dispositivo, la app pide la clave. En el prototipo, la clave de ejemplo es «kecleon».</p>
+    <div class="items one" id="items"></div>
+  </section>
+
+  <section class="demo">
+    <h2>Sin conexión</h2>
+    <p>Con la clave puesta, corta la conexión y marca la casilla de arriba: la marca se queda y la barra avisa de lo que falta por guardar. Al volver la conexión se guarda sola.</p>
+    <div class="tools"><button type="button" class="facet" id="net" aria-pressed="false">Simular sin conexión</button></div>
+  </section>
+
+  <section class="demo">
+    <h2>Texto original (sin estructurar)</h2>
+    <p>Cuando el extractor no puede convertir un texto de WikiDex en datos, la página enseña el texto tal cual, limpio, con su enlace.</p>
+    <div class="raw">
+      <b>Texto original (sin estructurar)</b>
+      <blockquote>
+        <p>Especial: Lo entrega una chica en Ciudad Celeste en la casa de la izquierda del centro Pokémon solo si Pikachu está al nivel 16 o más y tiene un alto grado de amistad (solo uno).</p>
+        <p>Especial: Regalo entregado al azar de Pokémon Stadium tras derrotar al alto mando.</p>
+      </blockquote>
+      <small>Bulbasaur en Amarillo, de <a href="https://www.wikidex.net/wiki/Bulbasaur" target="_blank" rel="noopener">WikiDex</a>.</small>
+    </div>
+  </section>
+
+  <section class="demo">
+    <h2>Cargando</h2>
+    <p>Mientras llega una ficha, se ve su cabecera vacía.</p>
+    <div class="head loading" role="status" aria-busy="true"><span class="vh">Cargando ficha</span>
+      <div class="stage"></div>
+      <div class="main"><span class="skel" style="width:min(320px,70%);height:44px;margin-top:6px"></span><span class="skel" style="width:160px;height:14px;margin-top:14px"></span><span class="skel" style="width:64px;height:24px;margin-top:14px"></span></div>
+      <span class="skel" style="width:120px;height:60px"></span>
+    </div>
+  </section>
+
+  <section class="demo">
+    <h2>Error al cargar</h2>
+    <p>Si una página no se puede cargar, lo dice y deja reintentar.</p>
+    <div class="state err" role="alert"><b>No se ha podido cargar esta página</b>Comprueba la conexión y vuelve a intentarlo.<br><button type="button" class="retry">Reintentar</button></div>
+  </section>
+
+  <section class="demo">
+    <h2>Página que no existe</h2>
+    <p><a href="404.html">Ver la página 404</a>.</p>
+  </section>
+
+  <p class="foot">Texto de ejemplo: WikiDex (CC BY-SA 3.0). Sprites: PokeAPI (los de objetos, de la quinta generación).</p>
+</main>
+
+<div class="keyp" id="keyp" role="dialog" aria-modal="false" aria-labelledby="keyp-t" hidden>
+  <button type="button" class="ib x" id="keyp-x" aria-label="Cerrar"></button>
+  <h2 id="keyp-t">Escribe tu clave para guardar</h2>
+  <p>Se recuerda en este dispositivo.</p>
+  <form id="keyf"><input type="password" id="keyi" aria-label="Clave" autocomplete="current-password" aria-describedby="keye"><button type="submit">Guardar</button></form>
+  <p class="err" id="keye" role="alert" hidden>Esa clave no es correcta.</p>
+</div>
+
+<script src="../datos.js"></script>
+<script src="datos-r2.js"></script>
+<script src="datos-t2.js"></script>
+<script src="c.js"></script>
+<script>
+C.mountBar({ search: false });
+const $ = (id) => document.getElementById(id);
+/* Indicador de la barra, antes del botón de tema. */
+document.querySelector(".top .right [data-theme-toggle]").insertAdjacentHTML("beforebegin", `<button type="button" class="pend" id="pend" hidden><i></i><span class="pl">Pendiente de guardar</span><b id="pendn"></b></button>`);
+$("keyp-x").innerHTML = C.svg(C.I.cerrar);
+
+let hasKey = false, offline = false, pending = 0, waiting = null;
+const it = { n: "Poción", slug: "potion", donde: "Al noroeste de los pescadores, a un lado de las escaleras.", tag: "Oculto" };
+$("items").innerHTML = `<div class="it" data-row>${C.img(C.item(it.slug), "", 30)}<div><span class="t">${it.n}</span><span class="w">${it.donde}</span><span class="pill">${it.tag}</span></div><input class="chk" type="checkbox" id="demo-o"><label class="box" for="demo-o" aria-label="Recogido: ${it.n}"><i>${C.TICK}</i></label></div>`;
+
+function paintPend() {
+  const b = $("pend"); b.hidden = !pending; $("pendn").textContent = pending;
+  b.setAttribute("aria-label", `${pending} ${pending === 1 ? "marca pendiente" : "marcas pendientes"} de guardar${offline ? ". Sin conexión" : ". Reintentar ahora"}`);
+  b.setAttribute("aria-disabled", String(offline));
+}
+function save() { if (offline) { pending++; paintPend(); } }
+function openKey(box) { waiting = box; $("keyp").hidden = false; $("keye").hidden = true; $("keyi").removeAttribute("aria-invalid"); $("keyi").value = ""; $("keyi").focus(); }
+function closeKey(keepMark) { $("keyp").hidden = true; if (waiting && !keepMark) waiting.checked = !waiting.checked; const back = waiting; waiting = null; if (back) back.focus(); }
+
+document.addEventListener("change", (e) => {
+  if (!e.target.matches("#demo-o")) return;
+  if (!hasKey) { openKey(e.target); return; }
+  e.target.closest("[data-row]").classList.toggle("done", e.target.checked); save();
+});
+$("keyf").addEventListener("submit", (e) => {
+  e.preventDefault();
+  if ($("keyi").value.trim() !== "kecleon") { $("keye").hidden = false; $("keyi").setAttribute("aria-invalid", "true"); $("keyi").select(); return; }
+  hasKey = true; const box = waiting; closeKey(true);
+  box.closest("[data-row]").classList.toggle("done", box.checked); save();
+});
+$("keyp-x").addEventListener("click", () => closeKey(false));
+document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("keyp").hidden) closeKey(false); });
+$("net").addEventListener("click", () => {
+  offline = !offline; $("net").setAttribute("aria-pressed", String(offline));
+  $("net").textContent = offline ? "Volver a conectar" : "Simular sin conexión";
+  paintPend();
+  if (!offline && pending) setTimeout(() => { if (document.activeElement === $("pend")) $("net").focus(); pending = 0; paintPend(); }, 900);
+});
+$("pend").addEventListener("click", () => { if (offline) return; $("net").focus(); pending = 0; paintPend(); });
+C.onEd(() => C.paint());
+</script>
+</body>
+</html>

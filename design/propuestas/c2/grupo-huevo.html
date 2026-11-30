@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+<title>Grupo huevo · The Kecleon Chamber</title>
+</head>
+<body>
+<header class="top" id="bar"></header>
+<main class="page">
+  <a class="backlist eg-back" href="grupos-huevo.html" id="back"></a>
+  <h1 id="nm"></h1>
+  <p class="sub" id="sub"></p>
+  <div class="mons egm" id="grid"></div>
+  <p class="foot">Datos: WikiDex (CC BY-SA 3.0); grupos actuales de cada Pokémon. Sprites: PokeAPI.</p>
+</main>
+<script src="../datos.js"></script>
+<script src="datos-r2.js"></script>
+<script src="datos-t2.js"></script>
+<script src="datos-t3.js"></script>
+<script src="c.js"></script>
+<script>
+const g = new URLSearchParams(location.search).get("g") || "Dragón";
+const list = T3.mons.filter((m) => (m.g.length ? m.g : ["No pueden criar"]).includes(g));
+const PAGE = { 4: "charmander.html", 25: "pikachu.html" };
+document.title = `Grupo ${g} · The Kecleon Chamber`;
+document.getElementById("nm").textContent = g === "No pueden criar" ? g : `Grupo ${g}`;
+document.getElementById("sub").textContent = `${list.length} Pokémon hasta la tercera generación. A la derecha, su otro grupo si tiene dos.`;
+document.getElementById("back").innerHTML = C.svg(C.I.volver) + "Grupos huevo";
+document.getElementById("grid").innerHTML = list.map((m) => { const o = m.g.find((x) => x !== g);
+  return `<a href="${PAGE[m.n] || "#"}">${C.img(C.icon(m.n), "", 32)}<span>${m.p}</span>${o ? `<small class="ego">${o}</small>` : ""}</a>`; }).join("");
+C.mountBar({ search: true });
+C.onEd(() => C.paint());
+</script>
+</body>
+</html>

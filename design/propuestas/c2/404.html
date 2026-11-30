@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página no encontrada · The Kecleon Chamber</title>
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+</head>
+<body>
+<header class="top" id="bar"></header>
+<main class="nf">
+  <div>
+    <span id="mark"></span>
+    <h1>Esta página no existe</h1>
+    <p>Puede que la dirección esté mal escrita o que no exista en <span data-ed-name>Esmeralda</span>.</p>
+    <a class="go" href="index.html">Volver a la portada de&nbsp;<span data-ed-name>Esmeralda</span></a>
+  </div>
+</main>
+<script src="../datos.js"></script>
+<script src="datos-r2.js"></script>
+<script src="datos-t2.js"></script>
+<script src="c.js"></script>
+<script>
+C.mountBar({ search: false });
+document.getElementById("mark").outerHTML = document.querySelector(".brand svg").outerHTML.replace("<svg", '<svg class="mark"');
+C.onEd(() => C.paint());
+</script>
+</body>
+</html>

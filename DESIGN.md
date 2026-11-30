@@ -183,10 +183,42 @@ Cada edición define cuatro tokens. `--ed` es el color de la edición (relleno d
 | | claro | `#8f5f17` | `#ffffff` | `#7a4f10` | `#f6ecdc` |
 | **XD** (Orre) | oscuro | `#4f7fb8` | `#050c16` | `#8fb6e6` | `#152031` |
 | | claro | `#2f5f99` | `#ffffff` | `#2a5489` | `#e3ebf5` |
+| **Rojo** | oscuro | `#d95446` | `#210503` | `#feb5aa` | `#341915` |
+| | claro | `#b63328` | `#ffffff` | `#a52018` | `#ffebe8` |
+| **Azul** | oscuro | `#288dd4` | `#001120` | `#9cd1fe` | `#0d2436` |
+| | claro | `#036eae` | `#ffffff` | `#015f98` | `#e4f2fe` |
+| **Amarillo** | oscuro | `#e5c226` | `#140f00` | `#e1ca72` | `#282105` |
+| | claro | `#7c6702` | `#ffffff` | `#6c5901` | `#f6f0da` |
+| **Oro** | oscuro | `#dea645` | `#170d00` | `#ebc486` | `#2d1f05` |
+| | claro | `#8b6001` | `#ffffff` | `#785305` | `#fceeda` |
+| **Plata** | oscuro | `#7b8895` | `#0b1015` | `#c2ccd6` | `#1f2226` |
+| | claro | `#5e6a77` | `#ffffff` | `#505c69` | `#edf0f4` |
+| **Cristal** | oscuro | `#0a999f` | `#001314` | `#8cdade` | `#052729` |
+| | claro | `#02787d` | `#ffffff` | `#08686c` | `#dcf6f7` |
+| **Diamante** | oscuro | `#4790b3` | `#01121b` | `#a2d3ed` | `#11242e` |
+| | claro | `#267194` | `#ffffff` | `#116384` | `#e2f3fd` |
+| **Perla** | oscuro | `#bd687d` | `#20050c` | `#f7b6c4` | `#31191f` |
+| | claro | `#9c4b60` | `#ffffff` | `#8c3d52` | `#feebee` |
+| **Platino** | oscuro | `#91856b` | `#130f06` | `#d3cab6` | `#25211a` |
+| | claro | `#74674f` | `#ffffff` | `#655941` | `#f3f0e9` |
+| **Oro HeartGold** | oscuro | `#e09036` | `#1a0b00` | `#f7be86` | `#301d08` |
+| | claro | `#965802` | `#ffffff` | `#824c03` | `#ffeddc` |
+| **Plata SoulSilver** | oscuro | `#698c9b` | `#051117` | `#b6cfda` | `#1a2327` |
+| | claro | `#4c6f7d` | `#ffffff` | `#3e606e` | `#e9f2f6` |
+| **Negro** | oscuro | `#81878d` | `#0e1012` | `#c7cbd0` | `#202224` |
+| | claro | `#646970` | `#ffffff` | `#565b62` | `#eff0f2` |
+| **Blanco** | oscuro | `#8c857f` | `#110f0d` | `#cfc9c5` | `#232120` |
+| | claro | `#6e6762` | `#ffffff` | `#605954` | `#f2f0ee` |
+| **Negro 2** | oscuro | `#5d8ea2` | `#011219` | `#aed1df` | `#172429` |
+| | claro | `#407083` | `#ffffff` | `#326274` | `#e6f3f8` |
+| **Blanco 2** | oscuro | `#ae785a` | `#1d0901` | `#eac1ab` | `#2d1e15` |
+| | claro | `#8e5b3d` | `#ffffff` | `#7f4d30` | `#fcede5` |
+| **Battle Revolution (Orre)** | oscuro | `#6a88b0` | `#05101e` | `#b6cdeb` | `#1a222d` |
+| | claro | `#4e6b91` | `#ffffff` | `#405c82` | `#e9f1fc` |
 
-Se aplican con `:root[data-ed="…"]` y `:root[data-theme="light"][data-ed="…"]`. Esmeralda vive en `:root` sin selector.
+Se aplican con `:root[data-ed="…"]` y `:root[data-theme="light"][data-ed="…"]`. Esmeralda vive en `:root` sin selector. En la app (#2) el color va en un contenedor `[data-ed]` dentro del layout del juego, y los selectores pasan a `[data-ed="…"]` y `[data-theme="light"] [data-ed="…"]`.
 
-**Pendiente para la #2:** las ediciones de Gen I, II, IV y V no tienen color todavía (en el prototipo salen en el panel de juegos pero deshabilitadas). Se definen con la misma receta y deben cumplir los mismos mínimos de la tabla de contraste de abajo.
+Las 16 ediciones de Gen I, II, IV, V y Battle Revolution se aprobaron en la #2 (`c2/ediciones.html`): salen de un tono por juego y cumplen los mismos mínimos que las siete primeras (tinta sobre `--ed` ≥ 4,7; `--ed` sobre `--panel` ≥ 4,2; `--ed-text` sobre `--ed-wash` ≥ 5,4). Negro y Blanco son grises, como sus carátulas.
 
 ### Bandas por método de encuentro
 
@@ -335,6 +367,7 @@ Plano por defecto. La profundidad la dan el tono (`--ground` → `--panel` → `
   - `--teeth`: triángulo de 20×10 que se usa como máscara del **borde inferior dentado**.
 - **Bordes discontinuos** (1,5px `--rule`) = hueco o ausencia: estados, sprite que falta (`.px-miss`), hueco del padre en Cría, «Sin datos en origen» dentro de tablas.
 - **Píxel:** todo sprite y símbolo de clase con `image-rendering: pixelated` y a múltiplos enteros del original: Pokémon 64 o 128, iconos de menú 32, objetos 30 (MT de la ficha de movimiento a 120), entrenador 80, iconos del panel de juegos 40×30.
+- **Sprites por juego** (PokeAPI/sprites): los del juego elegido. Iconos de menú de 32 px: los de Gen III, IV y V; en Gen I y II, que no tienen, los de Gen III. Colosseum y XD usan los sprites de Esmeralda y Battle Revolution los de Platino, porque PokeAPI no tiene los suyos. El pie de cada página dice de dónde salen.
 
 ### El zigzag: dónde sí y dónde no
 
@@ -367,7 +400,7 @@ Sobria y baja; el único color es el del juego elegido.
 
 ### Control de juego y su panel
 
-Un solo control: **el juego que estás jugando**. Sustituye al antiguo selector de generación + ediciones (decisión del propietario).
+Un solo control: **el juego que estás jugando**. Orre agrupa Colosseum, XD y Battle Revolution (Pokémon de portada: Empoleon). Sustituye al antiguo selector de generación + ediciones (decisión del propietario).
 
 - **Botón:** sin caja. Icono de menú de Gen III del Pokémon de portada de la edición a 32px (Rubí → Groudon 383, Zafiro → Kyogre 382, Esmeralda → Rayquaza 384, Rojo Fuego → Charizard 6, Verde Hoja → Venusaur 3, Colosseum → Espeon 196, XD → Lugia 249) + nombre del juego en Epilogue 800 16px + chevron de 16px que gira 180° al abrir. Al pasar el ratón el sprite sube 2px. Es un botón de divulgación: `aria-expanded`, `aria-controls="games-panel"`, `aria-label="Juego: Esmeralda. Cambiar de juego"`. A ≤ 480px de ancho, solo el sprite.
 - **Panel** (`.menu.games`, `#games-panel`, una lista sin `role` de menú): flota bajo el botón alineado a la derecha, `width: min(620px, 100vw − 24px)`, radio 14px, fondo `--panel2` al 92 % con desenfoque de 10px y la sombra de panel flotante. Agrupa los juegos por generación: una fila por grupo con el numeral (I, II, III, IV, V en Fragment Mono 20px; «Orre») y los juegos en línea. Cada grupo es `role="group"` con `aria-label="Generación III"` (el numeral lleva `aria-hidden`). Cada juego es un botón con `aria-pressed` de 44px de alto con el icono de Gen VII de su Pokémon de portada (40×30) y el nombre en 600 14px. El elegido: fondo `--ed-wash` y borde interior 1px `--ed`. Los que no existen en el prototipo o no aplican en la página: `aria-disabled="true"`, gris y con el sprite desaturado al 35 %, con `title` explicativo. El numeral de un grupo con juegos activos va en `--ink`; el de uno sin ninguno, en `--mut`.
@@ -501,9 +534,33 @@ Caja `.state`: borde discontinuo 1,5px `--rule`, radio 10px, `padding: 12px 16px
 
 Dentro de tablas y tarjetas, «Sin datos en origen» va en línea: píldora discontinua `.nd` (12px `--mut`) o texto centrado `.nd-row`.
 
-Las dos cajas comparten forma y se distinguen por el título. **Pendiente** (en la spec, no construido en c2): «Texto original (sin estructurar)» y el estado de carga.
+Las dos cajas comparten forma y se distinguen por el título. - **Texto original (sin estructurar)** (`.raw`): caja de borde **continuo** (hay dato, en bruto), fondo `--panel`, título «Texto original (sin estructurar)», el texto limpio en párrafos (máx. 70ch) y «{entidad} en {juego}, de WikiDex» con enlace. Prototipo: `c2/estados.html`.
+- **Cargando**: la cabecera de registro vacía, con bloques `.skel` (tinta al 10 %) que laten de 0,55 a 1 de opacidad en 1,6 s; quietos con movimiento reducido. `role="status"` con «Cargando ficha» oculto.
+- **Error al cargar**: `.state` con borde continuo, «No se ha podido cargar esta página», «Comprueba la conexión y vuelve a intentarlo.» y el botón «Reintentar» (44 px).
 
 En la lista de eventos, cada evento enlaza a su ficha, que enseña las fechas de reparto enteras (en el prototipo solo existe la de Mew del aura).
+
+### Panel de la clave y «Pendiente de guardar»
+
+- **Panel de la clave** (`.keyp`, `role="dialog"`): cae de la barra (fijo, 68 px desde arriba, alineado a la derecha, 380 px; a todo el ancho con 12 px de margen en móvil y compañero), con el fondo y la sombra del panel de juegos. Título «Escribe tu clave para guardar», «Se recuerda en este dispositivo.», campo de contraseña (Fragment Mono 16px, borde `--mut`, `aria-label="Clave"`) y botón «Guardar» en `--ed`/`--ed-ink`. El foco va al campo; Esc o «Cerrar» lo cierran y la marca que lo abrió se deshace. Clave mala: borde `--diff`, `aria-invalid` y «Esa clave no es correcta.» con `role="alert"`.
+- **«Pendiente de guardar»** (`.pend`): botón de 44 px en la barra, antes del tema, solo si hay marcas sin guardar: punto `--diff` con halo, «Pendiente de guardar» y el número en Fragment Mono. En ≤ 620 px y compañero, solo punto y número. Pulsarlo reintenta; sin conexión lleva `aria-disabled`. Prototipo: `c2/estados.html`.
+
+### Página 404
+
+Centrada: la cola del logo a 80 px en `--ed`, «Esta página no existe» (Epilogue 800, `clamp(30px, 4.4vw, 48px)`), «Puede que la dirección esté mal escrita o que no exista en {juego}.» en `--mut` y el botón «Volver a la portada de {juego}» en `--ed`/`--ed-ink`. Prototipo: `c2/404.html`.
+
+### Portada con pocas secciones
+
+Sin buscador hasta la #3 y con la navegación limitada a las secciones construidas; sin ninguna, quedan el logo, el nombre y la pared. En compañero, el nombre se queda visible (28 px). Prototipo: `c2/index.html?secciones=`.
+
+### Grupos huevo
+
+- **Lista** (`/<juego>/cria/grupos`): una fila por grupo (56 px, borde `--rule`, radio 10px): nombre en Epilogue 800 20px, número de Pokémon en Fragment Mono 22px `--ed-text` y sus primeros iconos de 32 px, con la fila fundida a la derecha. Los que no pueden criar van al final, en «No pueden criar».
+- **Grupo** (`/<juego>/cria/grupos/<grupo>`): rejilla `minmax(220px, 1fr)` de Pokémon (icono, nombre y su otro grupo a la derecha). Prototipos: `c2/grupos-huevo.html`, `c2/grupo-huevo.html`.
+
+### Lista de MT y MO
+
+`/<juego>/mt`: dos bloques, «Máquinas técnicas» y «Máquinas ocultas», con su recuento. Una fila por máquina: número en Fragment Mono 22px `--ed-text`, movimiento (enlace en `--ed-text` si tiene ficha) con su chip de tipo, y dónde se consigue en el juego elegido en 13px `--mut`. En compañero, sin el «dónde». Prototipo: `c2/mt-lista.html`.
 
 ### Movimiento y `prefers-reduced-motion`
 
@@ -534,7 +591,7 @@ Para la AYN Thor (832×412 y 537×412) y el móvil en horizontal. Lo útil en pa
 
 ### Accesibilidad
 
-- **Contraste:** AA en los dos temas y en las siete ediciones (tabla de Colors).
+- **Contraste:** AA en los dos temas y en las 23 ediciones (tabla de Colors).
 - **Foco:** `:focus-visible` con contorno 2px `--ink` y separación 2px en todo. Casillas: el contorno va en la caja dibujada. Buscadores: el zigzag dibujado en `--ink` y la lupa en `--ink`.
 - **Teclado:** todo es botón o enlace nativo. Esc cierra el panel de juegos, los popovers y la búsqueda en pantalla baja. «/» enfoca el buscador. Las pestañas de compañero usan `role="tablist"`/`tab` con `aria-selected` y `aria-controls`, y cada bloque es `role="tabpanel"`. El foco nunca se pierde al repintar: el botón de tema se actualiza en su sitio, los filtros devuelven el foco al botón pulsado y el panel de juegos lo devuelve a su botón. Las facetas que son enlaces marcan la actual con `aria-current`, no con `aria-pressed`.
 - **Táctil:** objetivos de 44×44 como mínimo (botones de icono, control de juego, facetas, recientes, filas de lista y nombres de la Pokédex, casillas, Poké Ball de la Pokédex, pestañas); los Pokémon del equipo, 72×84.

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MT y MO en Esmeralda · The Kecleon Chamber</title>
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+</head>
+<body>
+<header class="top" id="bar"></header>
+<main class="page">
+  <h1>MT y MO en <span data-ed-name>Esmeralda</span></h1>
+  <section class="block"><div class="bh"><h2>Máquinas técnicas</h2><span class="count" id="nmt"></span></div><ul class="mtl" id="mt"></ul></section>
+  <section class="block"><div class="bh"><h2>Máquinas ocultas</h2><span class="count" id="nmo"></span></div><ul class="mtl" id="mo"></ul></section>
+  <p class="foot">Datos: WikiDex (CC BY-SA 3.0), apartado «Obtención» de cada MT y MO para Rubí, Zafiro y Esmeralda. Algunos textos todavía mezclan ediciones («en Rubí y Zafiro… en Esmeralda»): el dataset (#8) los separa por juego.</p>
+</main>
+<script src="../datos.js"></script>
+<script src="datos-r2.js"></script>
+<script src="datos-t2.js"></script>
+<script src="datos-t3.js"></script>
+<script src="c.js"></script>
+<script>
+const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+const LINK = { MT09: "mt.html", MT35: "movimiento.html" };
+const row = (m) => `<li><span class="no">${m.k}</span><span class="mv">${LINK[m.k] ? `<a href="${LINK[m.k]}">${m.mov}</a>` : `<b>${m.mov}</b>`}${m.tipo ? C.type(cap(m.tipo)) : ""}</span><ul class="dn">${m.donde.map((d) => `<li>${C.esc(d)}</li>`).join("")}</ul></li>`;
+const mt = T3.mts.filter((m) => m.k.startsWith("MT")), mo = T3.mts.filter((m) => m.k.startsWith("MO"));
+document.getElementById("mt").innerHTML = mt.map(row).join("");
+document.getElementById("mo").innerHTML = mo.map(row).join("");
+document.getElementById("nmt").textContent = mt.length;
+document.getElementById("nmo").textContent = mo.length;
+C.mountBar({ search: true, eds: ["rubi", "zafiro", "esmeralda"] });
+if (!["rubi", "zafiro", "esmeralda"].includes(C.ed)) C.setEd("esmeralda");
+C.onEd(() => C.paint());
+</script>
+</body>
+</html>

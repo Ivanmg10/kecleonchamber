@@ -847,3 +847,112 @@ body:has(.menu:not([hidden])) .camo .seen{display:none}
 .res-top:focus-visible{outline-offset:-2px}
 @media (max-height:480px){.ev .reg dd{white-space:normal;overflow:visible;text-overflow:clip}}
 :root[data-theme="light"]{--m-buceo:color-mix(in oklab,#1c3f8f 18%,var(--panel))}
+
+/* ═══ #2 fase 3 · colores de las ediciones de Gen I, II, IV, V y Battle Revolution (aprobados 2026-11-30) ═══ */
+:root[data-ed="rojo"]{--ed:#d95446;--ed-ink:#210503;--ed-text:#feb5aa;--ed-wash:#341915}
+:root[data-ed="azul"]{--ed:#288dd4;--ed-ink:#001120;--ed-text:#9cd1fe;--ed-wash:#0d2436}
+:root[data-ed="amarillo"]{--ed:#e5c226;--ed-ink:#140f00;--ed-text:#e1ca72;--ed-wash:#282105}
+:root[data-ed="oro"]{--ed:#dea645;--ed-ink:#170d00;--ed-text:#ebc486;--ed-wash:#2d1f05}
+:root[data-ed="plata"]{--ed:#7b8895;--ed-ink:#0b1015;--ed-text:#c2ccd6;--ed-wash:#1f2226}
+:root[data-ed="cristal"]{--ed:#0a999f;--ed-ink:#001314;--ed-text:#8cdade;--ed-wash:#052729}
+:root[data-ed="diamante"]{--ed:#4790b3;--ed-ink:#01121b;--ed-text:#a2d3ed;--ed-wash:#11242e}
+:root[data-ed="perla"]{--ed:#bd687d;--ed-ink:#20050c;--ed-text:#f7b6c4;--ed-wash:#31191f}
+:root[data-ed="platino"]{--ed:#91856b;--ed-ink:#130f06;--ed-text:#d3cab6;--ed-wash:#25211a}
+:root[data-ed="heartgold"]{--ed:#e09036;--ed-ink:#1a0b00;--ed-text:#f7be86;--ed-wash:#301d08}
+:root[data-ed="soulsilver"]{--ed:#698c9b;--ed-ink:#051117;--ed-text:#b6cfda;--ed-wash:#1a2327}
+:root[data-ed="negro"]{--ed:#81878d;--ed-ink:#0e1012;--ed-text:#c7cbd0;--ed-wash:#202224}
+:root[data-ed="blanco"]{--ed:#8c857f;--ed-ink:#110f0d;--ed-text:#cfc9c5;--ed-wash:#232120}
+:root[data-ed="negro2"]{--ed:#5d8ea2;--ed-ink:#011219;--ed-text:#aed1df;--ed-wash:#172429}
+:root[data-ed="blanco2"]{--ed:#ae785a;--ed-ink:#1d0901;--ed-text:#eac1ab;--ed-wash:#2d1e15}
+:root[data-ed="battle-revolution"]{--ed:#6a88b0;--ed-ink:#05101e;--ed-text:#b6cdeb;--ed-wash:#1a222d}
+:root[data-theme="light"][data-ed="rojo"]{--ed:#b63328;--ed-ink:#ffffff;--ed-text:#a52018;--ed-wash:#ffebe8}
+:root[data-theme="light"][data-ed="azul"]{--ed:#036eae;--ed-ink:#ffffff;--ed-text:#015f98;--ed-wash:#e4f2fe}
+:root[data-theme="light"][data-ed="amarillo"]{--ed:#7c6702;--ed-ink:#ffffff;--ed-text:#6c5901;--ed-wash:#f6f0da}
+:root[data-theme="light"][data-ed="oro"]{--ed:#8b6001;--ed-ink:#ffffff;--ed-text:#785305;--ed-wash:#fceeda}
+:root[data-theme="light"][data-ed="plata"]{--ed:#5e6a77;--ed-ink:#ffffff;--ed-text:#505c69;--ed-wash:#edf0f4}
+:root[data-theme="light"][data-ed="cristal"]{--ed:#02787d;--ed-ink:#ffffff;--ed-text:#08686c;--ed-wash:#dcf6f7}
+:root[data-theme="light"][data-ed="diamante"]{--ed:#267194;--ed-ink:#ffffff;--ed-text:#116384;--ed-wash:#e2f3fd}
+:root[data-theme="light"][data-ed="perla"]{--ed:#9c4b60;--ed-ink:#ffffff;--ed-text:#8c3d52;--ed-wash:#feebee}
+:root[data-theme="light"][data-ed="platino"]{--ed:#74674f;--ed-ink:#ffffff;--ed-text:#655941;--ed-wash:#f3f0e9}
+:root[data-theme="light"][data-ed="heartgold"]{--ed:#965802;--ed-ink:#ffffff;--ed-text:#824c03;--ed-wash:#ffeddc}
+:root[data-theme="light"][data-ed="soulsilver"]{--ed:#4c6f7d;--ed-ink:#ffffff;--ed-text:#3e606e;--ed-wash:#e9f2f6}
+:root[data-theme="light"][data-ed="negro"]{--ed:#646970;--ed-ink:#ffffff;--ed-text:#565b62;--ed-wash:#eff0f2}
+:root[data-theme="light"][data-ed="blanco"]{--ed:#6e6762;--ed-ink:#ffffff;--ed-text:#605954;--ed-wash:#f2f0ee}
+:root[data-theme="light"][data-ed="negro2"]{--ed:#407083;--ed-ink:#ffffff;--ed-text:#326274;--ed-wash:#e6f3f8}
+:root[data-theme="light"][data-ed="blanco2"]{--ed:#8e5b3d;--ed-ink:#ffffff;--ed-text:#7f4d30;--ed-wash:#fcede5}
+:root[data-theme="light"][data-ed="battle-revolution"]{--ed:#4e6b91;--ed-ink:#ffffff;--ed-text:#405c82;--ed-wash:#e9f1fc}
+
+/* ═══ #2 fase 3 · clave, pendiente de guardar, estados, 404 ═══ */
+/* Indicador en la barra: solo aparece si hay marcas sin guardar. */
+.pend{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 10px;border:0;border-radius:var(--r-sm);background:transparent;font:600 13px var(--text);color:var(--ink)}
+.pend[hidden]{display:none}
+.pend i{width:8px;height:8px;border-radius:50%;background:var(--diff);box-shadow:0 0 0 3px color-mix(in srgb,var(--diff) 25%,transparent)}
+.pend b{font:400 13px var(--mono);color:var(--mut)}
+.pend:hover{background:var(--panel2)}
+@media (max-width:620px),(max-height:480px){.pend .pl{display:none}}
+/* Panel de la clave: cae de la barra, como el panel de juegos. */
+.keyp{position:fixed;top:68px;right:24px;z-index:40;width:min(380px,calc(100vw - 24px));padding:16px 16px 14px;border-radius:var(--r-lg);background:color-mix(in srgb,var(--panel2) 94%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 16px 40px rgb(0 0 0 / .4)}
+.keyp[hidden]{display:none}
+.keyp h2{margin:0;font:800 18px/1.2 var(--head)}
+.keyp p{margin:4px 0 12px;font-size:13px;color:var(--mut)}
+.keyp form{display:flex;gap:8px}
+.keyp input{flex:1;min-width:0;min-height:44px;padding:0 12px;border:1px solid var(--mut);border-radius:var(--r-sm);background:var(--ground);font:400 16px var(--mono);letter-spacing:.08em}
+.keyp input:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+.keyp input[aria-invalid="true"]{border-color:var(--diff)}
+.keyp button[type=submit]{min-height:44px;padding:0 16px;border:0;border-radius:var(--r-sm);background:var(--ed);color:var(--ed-ink);font:700 14px var(--head)}
+.keyp button[type=submit]:hover{filter:brightness(1.08)}
+.keyp .err{margin:8px 0 0;color:var(--ink);font-size:13px;display:flex;align-items:center;gap:6px}
+.keyp .err::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--diff);flex:none}
+.keyp .err[hidden]{display:none}
+.keyp .x{position:absolute;top:6px;right:6px}
+@media (max-width:760px),(max-height:480px){.keyp{left:12px;right:12px;top:58px;width:auto}}
+/* Texto original sin estructurar: hay dato, pero en bruto. Borde continuo (los discontinuos son ausencia). */
+.raw{margin:0;border:1px solid var(--rule);border-radius:var(--r);background:var(--panel);padding:12px 16px}
+.raw b{display:block;font-weight:700}
+.raw blockquote{margin:6px 0 8px;padding:0;max-width:70ch;color:var(--ink)}
+.raw blockquote p{margin:0 0 4px}
+.raw small{font-size:13px;color:var(--mut)}
+/* Carga: la cabecera vacía, sin brillo; con movimiento reducido, quieta. */
+.skel{display:block;border-radius:6px;background:color-mix(in srgb,var(--ink) 10%,transparent);animation:skel 1.6s ease-in-out infinite alternate}
+@keyframes skel{from{opacity:.55}to{opacity:1}}
+.head.loading .stage{background:color-mix(in srgb,var(--ink) 6%,transparent);border-radius:14px}
+.head.loading .stage::after{display:none}
+/* Error de carga */
+.state.err{border-style:solid}
+.state .retry{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;padding:0 14px;border:1px solid var(--rule);border-radius:var(--r-sm);background:transparent;font:600 14px var(--text);color:var(--ink)}
+.state .retry:hover{background:var(--panel2);border-color:var(--mut)}
+/* 404 */
+.nf{min-height:calc(100vh - 64px);display:grid;place-items:center;padding:24px 20px 56px;text-align:center}
+.nf .mark{width:80px;height:80px;color:var(--ed)}
+.nf h1{margin:16px 0 0;font:800 clamp(30px,4.4vw,48px)/1.05 var(--head);letter-spacing:-0.025em}
+.nf p{margin:10px auto 0;max-width:46ch;color:var(--mut)}
+.nf a.go{display:inline-flex;align-items:center;min-height:44px;margin-top:20px;padding:0 16px;border-radius:var(--r-sm);background:var(--ed);color:var(--ed-ink);font:700 15px var(--head);text-decoration:none}
+.nf a.go:hover{filter:brightness(1.08)}
+@media (max-height:480px){.door:not(:has(.bigq)) h1{display:block;margin-top:24px;font-size:28px}.nf{min-height:0;padding:16px 12px}.nf .mark{width:48px;height:48px}.nf h1{font-size:24px}}
+
+/* ═══ #2 fase 3 · grupos huevo y lista de MT y MO ═══ */
+.egl{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:6px}
+.egl a{display:grid;grid-template-columns:minmax(0,180px) 48px minmax(0,1fr);align-items:center;gap:16px;min-height:56px;padding:6px 16px;border:1px solid var(--rule);border-radius:var(--r);background:var(--panel);color:var(--ink);text-decoration:none;transition:border-color .15s,background-color .15s}
+.egl a:hover{border-color:var(--mut);background:var(--panel2)}
+.egl a:hover .egn{color:var(--ed-text)}
+.egn{font:800 20px/1.1 var(--head);letter-spacing:-0.01em}
+.egc{font:400 22px/1 var(--mono);color:var(--ed-text);letter-spacing:-0.04em;text-align:right}
+.egi{display:flex;overflow:hidden;gap:2px;-webkit-mask:linear-gradient(90deg,#000 85%,transparent);mask:linear-gradient(90deg,#000 85%,transparent)}
+.eg-back{display:inline-flex}
+.egm{margin-top:20px}
+.ego{font:600 12px var(--text);color:var(--mut);white-space:nowrap}
+@media (max-width:760px){.egl a{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}.egi{grid-column:1/-1}}
+@media (max-height:480px){.egl{margin-top:8px}.egl a{min-height:48px}.egi{display:none}.egl a{grid-template-columns:minmax(0,1fr) auto}}
+.mtl{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.mtl li{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,1.6fr);align-items:center;gap:16px;min-height:60px;padding:8px 16px 8px 12px;border:1px solid var(--rule);border-radius:var(--r);background:var(--panel)}
+.mtl .no{font:400 22px/1 var(--mono);letter-spacing:-0.04em;color:var(--ed-text)}
+.mtl .mv{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.mtl .mv a{color:var(--ed-text);font-weight:600}
+.mtl .mv a:hover{color:var(--ed-text);text-decoration:underline}
+.mtl .mv b{font-weight:600}
+.mtl .dn{margin:0;padding:0;list-style:none;font-size:13px;color:var(--mut)}
+.mtl .dn li{display:block;min-height:0;padding:0;border:0;background:none}
+.mtl .dn li + li{margin-top:2px}
+@media (max-width:900px){.mtl li{grid-template-columns:56px minmax(0,1fr)}.mtl .dn{grid-column:2}}
+@media (max-height:480px){.mtl li{grid-template-columns:52px minmax(0,1fr);min-height:48px;padding:6px 10px}.mtl .no{font-size:18px}.mtl .dn{display:none}}
+.egm{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}

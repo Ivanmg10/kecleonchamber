@@ -70,6 +70,14 @@ const seen = document.getElementById("seen");
 seen.innerHTML = wall;
 addEventListener("pointermove", (e) => { seen.style.setProperty("--x", e.clientX + 36 + "px"); seen.style.setProperty("--y", e.clientY + 36 + "px"); }, { passive: true });
 C.mountBar({ search: false });
+/* Muestra de la portada con pocas secciones construidas: index.html?secciones=pokedex,capturas (vacío = solo la base). Sin #3, sin buscador. */
+const sp = new URLSearchParams(location.search);
+if (sp.has("secciones")) {
+  const ok = sp.get("secciones").split(",").filter(Boolean);
+  document.querySelector(".door .bigq").remove();
+  document.querySelectorAll(".door nav a").forEach((a) => { if (!ok.includes(a.getAttribute("href").replace(".html", "").replace("objeto", "objetos").replace("movimiento", "movimientos").replace("orre-pirita", "orre"))) a.remove(); });
+  if (!document.querySelector(".door nav a")) document.querySelector(".door nav").remove();
+}
 document.getElementById("mark").outerHTML = document.querySelector(".brand svg").outerHTML.replace("<svg", '<svg class="mark"');
 C.onEd(() => C.paint());
 </script>

@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colores de las ediciones · The Kecleon Chamber</title><link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+<style>
+/* Muestra de los colores por edición (#2, fase 3). Las siete aprobadas, tal cual; las nuevas, propuestas. */
+.page{max-width:1400px}
+section{margin-top:36px}section h2{margin:0 0 12px;font:800 26px/1.1 var(--head);letter-spacing:-0.015em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(520px,1fr));gap:12px}
+.ed{border:1px solid var(--rule);border-radius:var(--r-lg);background:var(--panel);overflow:hidden}
+.ed header{display:flex;align-items:center;gap:8px;padding:8px 14px}
+.ed header img{image-rendering:pixelated}.ed h3{margin:0;font:700 16px var(--head)}
+.tag{margin-left:auto;font:600 12px var(--mono);color:var(--mut);border:1px solid var(--rule);border-radius:999px;padding:1px 8px}.tag.new{color:var(--ink);border-color:var(--mut)}
+.two{display:grid;grid-template-columns:1fr 1fr}
+.h{padding:12px 14px 12px;background:var(--g);color:var(--i)}
+.dk{--g:#0f1311;--p:#161b18;--i:#eef1ee;--m:#a4ada7;--rl:#2a322d}
+.lt{--g:#eef0ee;--p:#ffffff;--i:#141a16;--m:#56605a;--rl:#d9ddd9}
+.band{display:flex;align-items:flex-start;justify-content:space-between;padding:10px 12px 20px;border-radius:10px 10px 0 0;background:var(--ed-wash);
+ -webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - 8px) no-repeat,var(--teeth) bottom/16px 8px repeat-x;mask:linear-gradient(#000 0 0) top/100% calc(100% - 8px) no-repeat,var(--teeth) bottom/16px 8px repeat-x}
+.band b{font:800 20px/1 var(--head);letter-spacing:-0.02em}.band .cat{font:400 30px/.9 var(--mono);color:var(--ed-text);letter-spacing:-0.05em}
+.row{display:flex;align-items:center;gap:12px;margin-top:10px}
+.tab{display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border-radius:6px;background:var(--ed);color:var(--ed-ink);font:700 13px var(--head)}
+.h .lk{color:var(--ed-text);font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.h .zb{flex:1;height:8px;background:color-mix(in srgb,var(--i) 14%,transparent)}.h .zb i{--w:62%}
+.sw{display:flex;flex-wrap:wrap;gap:4px 10px;margin:10px 0 0;font:12px var(--mono);color:var(--m)}
+.sw span{display:inline-flex;align-items:center;gap:4px}.sw i{width:10px;height:10px;border-radius:3px;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--i) 30%,transparent)}
+.ck{margin:4px 0 0;font:12px var(--mono);color:var(--m)}
+@media (max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}}
+</style></head>
+<body><header class="top" id="bar"></header>
+<main class="page"><h1>Colores de las ediciones</h1>
+<p class="sub">Las 23 ediciones, en oscuro y en claro, con el contraste medido de cada una. Battle Revolution lleva a Empoleon.</p>
+<section><h2>Generación I</h2><div class="grid"><article class="ed"><header><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/icons/6.png" alt="" width="40" height="30"><h3>Rojo</h3><span class="tag">Aprobada</span></header><div class="two"><div class="h dk" style="--ed:#d95446;--ed-ink:#210503;--ed-text:#feb5aa;--ed-wash:#341915">
+<div class="band"><b>Rojo</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#d95446"></i>#d95446</span><span title="--ed-ink"><i style="background:#210503"></i>#210503</span><span title="--ed-text"><i style="background:#feb5aa"></i>#feb5aa</span><span title="--ed-wash"><i style="background:#341915"></i>#341915</span></p>
+<p class="ck">tinta/ed 4.88 · ed/panel 4.41 · texto/fondo 9.57 · sec./fondo 7.03</p></div><div class="h lt" style="--ed:#b63328;--ed-ink:#ffffff;--ed-text:#a52018;--ed-wash:#ffebe8">
+<div class="band"><b>Rojo</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#b63328"></i>#b63328</span><span title="--ed-ink"><i style="background:#ffffff"></i>#ffffff</span><span title="--ed-text"><i style="background:#a52018"></i>#a52018</span><span title="--ed-wash"><i style="background:#ffebe8"></i>#ffebe8</span></p>
+<p class="ck">tinta/ed 6.01 · ed/panel 6.01 · texto/fondo 6.49 · sec./fondo 5.69</p></div></div></article><article class="ed"><header><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/icons/9.png" alt="" width="40" height="30"><h3>Azul</h3><span class="tag">Aprobada</span></header><div class="two"><div class="h dk" style="--ed:#288dd4;--ed-ink:#001120;--ed-text:#9cd1fe;--ed-wash:#0d2436">
+<div class="band"><b>Azul</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#288dd4"></i>#288dd4</span><span title="--ed-ink"><i style="background:#001120"></i>#001120</span><span title="--ed-text"><i style="background:#9cd1fe"></i>#9cd1fe</span><span title="--ed-wash"><i style="background:#0d2436"></i>#0d2436</span></p>
+<p class="ck">tinta/ed 5.31 · ed/panel 4.86 · texto/fondo 9.80 · sec./fondo 6.89</p></div><div class="h lt" style="--ed:#036eae;--ed-ink:#ffffff;--ed-text:#015f98;--ed-wash:#e4f2fe">
+<div class="band"><b>Azul</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#036eae"></i>#036eae</span><span title="--ed-ink"><i style="background:#ffffff"></i>#ffffff</span><span title="--ed-text"><i style="background:#015f98"></i>#015f98</span><span title="--ed-wash"><i style="background:#e4f2fe"></i>#e4f2fe</span></p>
+<p class="ck">tinta/ed 5.46 · ed/panel 5.46 · texto/fondo 5.96 · sec./fondo 5.73</p></div></div></article><article class="ed"><header><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/icons/25.png" alt="" width="40" height="30"><h3>Amarillo</h3><span class="tag">Aprobada</span></header><div class="two"><div class="h dk" style="--ed:#e5c226;--ed-ink:#140f00;--ed-text:#e1ca72;--ed-wash:#282105">
+<div class="band"><b>Amarillo</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#e5c226"></i>#e5c226</span><span title="--ed-ink"><i style="background:#140f00"></i>#140f00</span><span title="--ed-text"><i style="background:#e1ca72"></i>#e1ca72</span><span title="--ed-wash"><i style="background:#282105"></i>#282105</span></p>
+<p class="ck">tinta/ed 11.00 · ed/panel 10.03 · texto/fondo 9.84 · sec./fondo 6.96</p></div><div class="h lt" style="--ed:#7c6702;--ed-ink:#ffffff;--ed-text:#6c5901;--ed-wash:#f6f0da">
+<div class="band"><b>Amarillo</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#7c6702"></i>#7c6702</span><span title="--ed-ink"><i style="background:#ffffff"></i>#ffffff</span><span title="--ed-text"><i style="background:#6c5901"></i>#6c5901</span><span title="--ed-wash"><i style="background:#f6f0da"></i>#f6f0da</span></p>
+<p class="ck">tinta/ed 5.53 · ed/panel 5.53 · texto/fondo 6.00 · sec./fondo 5.72</p></div></div></article></div></section><section><h2>Generación II</h2><div class="grid"><article class="ed"><header><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/icons/250.png" alt="" width="40" height="30"><h3>Oro</h3><span class="tag">Aprobada</span></header><div class="two"><div class="h dk" style="--ed:#dea645;--ed-ink:#170d00;--ed-text:#ebc486;--ed-wash:#2d1f05">
+<div class="band"><b>Oro</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#dea645"></i>#dea645</span><span title="--ed-ink"><i style="background:#170d00"></i>#170d00</span><span title="--ed-text"><i style="background:#ebc486"></i>#ebc486</span><span title="--ed-wash"><i style="background:#2d1f05"></i>#2d1f05</span></p>
+<p class="ck">tinta/ed 8.82 · ed/panel 8.01 · texto/fondo 9.75 · sec./fondo 6.96</p></div><div class="h lt" style="--ed:#8b6001;--ed-ink:#ffffff;--ed-text:#785305;--ed-wash:#fceeda">
+<div class="band"><b>Oro</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#8b6001"></i>#8b6001</span><span title="--ed-ink"><i style="background:#ffffff"></i>#ffffff</span><span title="--ed-text"><i style="background:#785305"></i>#785305</span><span title="--ed-wash"><i style="background:#fceeda"></i>#fceeda</span></p>
+<p class="ck">tinta/ed 5.57 · ed/panel 5.57 · texto/fondo 6.05 · sec./fondo 5.71</p></div></div></article><article class="ed"><header><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/icons/249.png" alt="" width="40" height="30"><h3>Plata</h3><span class="tag">Aprobada</span></header><div class="two"><div class="h dk" style="--ed:#7b8895;--ed-ink:#0b1015;--ed-text:#c2ccd6;--ed-wash:#1f2226">
+<div class="band"><b>Plata</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#7b8895"></i>#7b8895</span><span title="--ed-ink"><i style="background:#0b1015"></i>#0b1015</span><span title="--ed-text"><i style="background:#c2ccd6"></i>#c2ccd6</span><span title="--ed-wash"><i style="background:#1f2226"></i>#1f2226</span></p>
+<p class="ck">tinta/ed 5.27 · ed/panel 4.82 · texto/fondo 9.81 · sec./fondo 6.93</p></div><div class="h lt" style="--ed:#5e6a77;--ed-ink:#ffffff;--ed-text:#505c69;--ed-wash:#edf0f4">
+<div class="band"><b>Plata</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#5e6a77"></i>#5e6a77</span><span title="--ed-ink"><i style="background:#ffffff"></i>#ffffff</span><span title="--ed-text"><i style="background:#505c69"></i>#505c69</span><span title="--ed-wash"><i style="background:#edf0f4"></i>#edf0f4</span></p>
+<p class="ck">tinta/ed 5.52 · ed/panel 5.52 · texto/fondo 5.97 · sec./fondo 5.71</p></div></div></article><article class="ed"><header><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/icons/245.png" alt="" width="40" height="30"><h3>Cristal</h3><span class="tag">Aprobada</span></header><div class="two"><div class="h dk" style="--ed:#0a999f;--ed-ink:#001314;--ed-text:#8cdade;--ed-wash:#052729">
+<div class="band"><b>Cristal</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#0a999f"></i>#0a999f</span><span title="--ed-ink"><i style="background:#001314"></i>#001314</span><span title="--ed-text"><i style="background:#8cdade"></i>#8cdade</span><span title="--ed-wash"><i style="background:#052729"></i>#052729</span></p>
+<p class="ck">tinta/ed 5.50 · ed/panel 5.04 · texto/fondo 9.93 · sec./fondo 6.86</p></div><div class="h lt" style="--ed:#02787d;--ed-ink:#ffffff;--ed-text:#08686c;--ed-wash:#dcf6f7">
+<div class="band"><b>Cristal</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#02787d"></i>#02787d</span><span title="--ed-ink"><i style="background:#ffffff"></i>#ffffff</span><span title="--ed-text"><i style="background:#08686c"></i>#08686c</span><span title="--ed-wash"><i style="background:#dcf6f7"></i>#dcf6f7</span></p>
+<p class="ck">tinta/ed 5.27 · ed/panel 5.27 · texto/fondo 5.79 · sec./fondo 5.77</p></div></div></article></div></section><section><h2>Generación III</h2><div class="grid"><article class="ed ok"><header><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/icons/383.png" alt="" width="40" height="30"><h3>Rubí</h3><span class="tag">Aprobada</span></header><div class="two"><div class="h dk" style="--ed:#dc555b;--ed-ink:#1c0405;--ed-text:#ff9196;--ed-wash:#2c1416">
+<div class="band"><b>Rubí</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#dc555b"></i>#dc555b</span><span title="--ed-ink"><i style="background:#1c0405"></i>#1c0405</span><span title="--ed-text"><i style="background:#ff9196"></i>#ff9196</span><span title="--ed-wash"><i style="background:#2c1416"></i>#2c1416</span></p>
+<p class="ck">aprobada</p></div><div class="h lt" style="--ed:#b8282f;--ed-ink:#ffffff;--ed-text:#a3222a;--ed-wash:#f8e3e4">
+<div class="band"><b>Rubí</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#b8282f"></i>#b8282f</span><span title="--ed-ink"><i style="background:#ffffff"></i>#ffffff</span><span title="--ed-text"><i style="background:#a3222a"></i>#a3222a</span><span title="--ed-wash"><i style="background:#f8e3e4"></i>#f8e3e4</span></p>
+<p class="ck">aprobada</p></div></div></article><article class="ed ok"><header><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/icons/382.png" alt="" width="40" height="30"><h3>Zafiro</h3><span class="tag">Aprobada</span></header><div class="two"><div class="h dk" style="--ed:#4a7fd6;--ed-ink:#040a18;--ed-text:#93b6ff;--ed-wash:#121e33">
+<div class="band"><b>Zafiro</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#4a7fd6"></i>#4a7fd6</span><span title="--ed-ink"><i style="background:#040a18"></i>#040a18</span><span title="--ed-text"><i style="background:#93b6ff"></i>#93b6ff</span><span title="--ed-wash"><i style="background:#121e33"></i>#121e33</span></p>
+<p class="ck">aprobada</p></div><div class="h lt" style="--ed:#2756a6;--ed-ink:#ffffff;--ed-text:#2756a6;--ed-wash:#e2e9f6">
+<div class="band"><b>Zafiro</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#2756a6"></i>#2756a6</span><span title="--ed-ink"><i style="background:#ffffff"></i>#ffffff</span><span title="--ed-text"><i style="background:#2756a6"></i>#2756a6</span><span title="--ed-wash"><i style="background:#e2e9f6"></i>#e2e9f6</span></p>
+<p class="ck">aprobada</p></div></div></article><article class="ed ok"><header><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/icons/384.png" alt="" width="40" height="30"><h3>Esmeralda</h3><span class="tag">Aprobada</span></header><div class="two"><div class="h dk" style="--ed:#2a9d68;--ed-ink:#04140c;--ed-text:#6fd3a4;--ed-wash:#16291f">
+<div class="band"><b>Esmeralda</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#2a9d68"></i>#2a9d68</span><span title="--ed-ink"><i style="background:#04140c"></i>#04140c</span><span title="--ed-text"><i style="background:#6fd3a4"></i>#6fd3a4</span><span title="--ed-wash"><i style="background:#16291f"></i>#16291f</span></p>
+<p class="ck">aprobada</p></div><div class="h lt" style="--ed:#177a4f;--ed-ink:#ffffff;--ed-text:#11663f;--ed-wash:#e3f0e8">
+<div class="band"><b>Esmeralda</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#177a4f"></i>#177a4f</span><span title="--ed-ink"><i style="background:#ffffff"></i>#ffffff</span><span title="--ed-text"><i style="background:#11663f"></i>#11663f</span><span title="--ed-wash"><i style="background:#e3f0e8"></i>#e3f0e8</span></p>
+<p class="ck">aprobada</p></div></div></article><article class="ed ok"><header><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/icons/6.png" alt="" width="40" height="30"><h3>Rojo Fuego</h3><span class="tag">Aprobada</span></header><div class="two"><div class="h dk" style="--ed:#e0653f;--ed-ink:#1a0803;--ed-text:#ff9e7e;--ed-wash:#2c1810">
+<div class="band"><b>Rojo Fuego</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#e0653f"></i>#e0653f</span><span title="--ed-ink"><i style="background:#1a0803"></i>#1a0803</span><span title="--ed-text"><i style="background:#ff9e7e"></i>#ff9e7e</span><span title="--ed-wash"><i style="background:#2c1810"></i>#2c1810</span></p>
+<p class="ck">aprobada</p></div><div class="h lt" style="--ed:#c2401f;--ed-ink:#ffffff;--ed-text:#a8361a;--ed-wash:#fae6df">
+<div class="band"><b>Rojo Fuego</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#c2401f"></i>#c2401f</span><span title="--ed-ink"><i style="background:#ffffff"></i>#ffffff</span><span title="--ed-text"><i style="background:#a8361a"></i>#a8361a</span><span title="--ed-wash"><i style="background:#fae6df"></i>#fae6df</span></p>
+<p class="ck">aprobada</p></div></div></article><article class="ed ok"><header><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/icons/3.png" alt="" width="40" height="30"><h3>Verde Hoja</h3><span class="tag">Aprobada</span></header><div class="two"><div class="h dk" style="--ed:#5fa83a;--ed-ink:#081204;--ed-text:#a6dc83;--ed-wash:#18260f">
+<div class="band"><b>Verde Hoja</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#5fa83a"></i>#5fa83a</span><span title="--ed-ink"><i style="background:#081204"></i>#081204</span><span title="--ed-text"><i style="background:#a6dc83"></i>#a6dc83</span><span title="--ed-wash"><i style="background:#18260f"></i>#18260f</span></p>
+<p class="ck">aprobada</p></div><div class="h lt" style="--ed:#3f7f22;--ed-ink:#ffffff;--ed-text:#356b1c;--ed-wash:#e6f1df">
+<div class="band"><b>Verde Hoja</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#3f7f22"></i>#3f7f22</span><span title="--ed-ink"><i style="background:#ffffff"></i>#ffffff</span><span title="--ed-text"><i style="background:#356b1c"></i>#356b1c</span><span title="--ed-wash"><i style="background:#e6f1df"></i>#e6f1df</span></p>
+<p class="ck">aprobada</p></div></div></article></div></section><section><h2>Generación IV</h2><div class="grid"><article class="ed"><header><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/icons/483.png" alt="" width="40" height="30"><h3>Diamante</h3><span class="tag">Aprobada</span></header><div class="two"><div class="h dk" style="--ed:#4790b3;--ed-ink:#01121b;--ed-text:#a2d3ed;--ed-wash:#11242e">
+<div class="band"><b>Diamante</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#4790b3"></i>#4790b3</span><span title="--ed-ink"><i style="background:#01121b"></i>#01121b</span><span title="--ed-text"><i style="background:#a2d3ed"></i>#a2d3ed</span><span title="--ed-wash"><i style="background:#11242e"></i>#11242e</span></p>
+<p class="ck">tinta/ed 5.35 · ed/panel 4.91 · texto/fondo 9.94 · sec./fondo 6.93</p></div><div class="h lt" style="--ed:#267194;--ed-ink:#ffffff;--ed-text:#116384;--ed-wash:#e2f3fd">
+<div class="band"><b>Diamante</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#267194"></i>#267194</span><span title="--ed-ink"><i style="background:#ffffff"></i>#ffffff</span><span title="--ed-text"><i style="background:#116384"></i>#116384</span><span title="--ed-wash"><i style="background:#e2f3fd"></i>#e2f3fd</span></p>
+<p class="ck">tinta/ed 5.42 · ed/panel 5.42 · texto/fondo 5.88 · sec./fondo 5.74</p></div></div></article><article class="ed"><header><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/icons/484.png" alt="" width="40" height="30"><h3>Perla</h3><span class="tag">Aprobada</span></header><div class="two"><div class="h dk" style="--ed:#bd687d;--ed-ink:#20050c;--ed-text:#f7b6c4;--ed-wash:#31191f">
+<div class="band"><b>Perla</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#bd687d"></i>#bd687d</span><span title="--ed-ink"><i style="background:#20050c"></i>#20050c</span><span title="--ed-text"><i style="background:#f7b6c4"></i>#f7b6c4</span><span title="--ed-wash"><i style="background:#31191f"></i>#31191f</span></p>
+<p class="ck">tinta/ed 5.00 · ed/panel 4.52 · texto/fondo 9.65 · sec./fondo 7.07</p></div><div class="h lt" style="--ed:#9c4b60;--ed-ink:#ffffff;--ed-text:#8c3d52;--ed-wash:#feebee">
+<div class="band"><b>Perla</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#9c4b60"></i>#9c4b60</span><span title="--ed-ink"><i style="background:#ffffff"></i>#ffffff</span><span title="--ed-text"><i style="background:#8c3d52"></i>#8c3d52</span><span title="--ed-wash"><i style="background:#feebee"></i>#feebee</span></p>
+<p class="ck">tinta/ed 5.85 · ed/panel 5.85 · texto/fondo 6.31 · sec./fondo 5.70</p></div></div></article><article class="ed"><header><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/icons/487.png" alt="" width="40" height="30"><h3>Platino</h3><span class="tag">Aprobada</span></header><div class="two"><div class="h dk" style="--ed:#91856b;--ed-ink:#130f06;--ed-text:#d3cab6;--ed-wash:#25211a">
+<div class="band"><b>Platino</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#91856b"></i>#91856b</span><span title="--ed-ink"><i style="background:#130f06"></i>#130f06</span><span title="--ed-text"><i style="background:#d3cab6"></i>#d3cab6</span><span title="--ed-wash"><i style="background:#25211a"></i>#25211a</span></p>
+<p class="ck">tinta/ed 5.25 · ed/panel 4.79 · texto/fondo 9.83 · sec./fondo 6.95</p></div><div class="h lt" style="--ed:#74674f;--ed-ink:#ffffff;--ed-text:#655941;--ed-wash:#f3f0e9">
+<div class="band"><b>Platino</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#74674f"></i>#74674f</span><span title="--ed-ink"><i style="background:#ffffff"></i>#ffffff</span><span title="--ed-text"><i style="background:#655941"></i>#655941</span><span title="--ed-wash"><i style="background:#f3f0e9"></i>#f3f0e9</span></p>
+<p class="ck">tinta/ed 5.53 · ed/panel 5.53 · texto/fondo 6.03 · sec./fondo 5.74</p></div></div></article><article class="ed"><header><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/icons/250.png" alt="" width="40" height="30"><h3>Oro HeartGold</h3><span class="tag">Aprobada</span></header><div class="two"><div class="h dk" style="--ed:#e09036;--ed-ink:#1a0b00;--ed-text:#f7be86;--ed-wash:#301d08">
+<div class="band"><b>Oro HeartGold</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#e09036"></i>#e09036</span><span title="--ed-ink"><i style="background:#1a0b00"></i>#1a0b00</span><span title="--ed-text"><i style="background:#f7be86"></i>#f7be86</span><span title="--ed-wash"><i style="background:#301d08"></i>#301d08</span></p>
+<p class="ck">tinta/ed 7.52 · ed/panel 6.82 · texto/fondo 9.71 · sec./fondo 6.98</p></div><div class="h lt" style="--ed:#965802;--ed-ink:#ffffff;--ed-text:#824c03;--ed-wash:#ffeddc">
+<div class="band"><b>Oro HeartGold</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#965802"></i>#965802</span><span title="--ed-ink"><i style="background:#ffffff"></i>#ffffff</span><span title="--ed-text"><i style="background:#824c03"></i>#824c03</span><span title="--ed-wash"><i style="background:#ffeddc"></i>#ffeddc</span></p>
+<p class="ck">tinta/ed 5.69 · ed/panel 5.69 · texto/fondo 6.17 · sec./fondo 5.72</p></div></div></article><article class="ed"><header><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/icons/249.png" alt="" width="40" height="30"><h3>Plata SoulSilver</h3><span class="tag">Aprobada</span></header><div class="two"><div class="h dk" style="--ed:#698c9b;--ed-ink:#051117;--ed-text:#b6cfda;--ed-wash:#1a2327">
+<div class="band"><b>Plata SoulSilver</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#698c9b"></i>#698c9b</span><span title="--ed-ink"><i style="background:#051117"></i>#051117</span><span title="--ed-text"><i style="background:#b6cfda"></i>#b6cfda</span><span title="--ed-wash"><i style="background:#1a2327"></i>#1a2327</span></p>
+<p class="ck">tinta/ed 5.30 · ed/panel 4.84 · texto/fondo 9.84 · sec./fondo 6.94</p></div><div class="h lt" style="--ed:#4c6f7d;--ed-ink:#ffffff;--ed-text:#3e606e;--ed-wash:#e9f2f6">
+<div class="band"><b>Plata SoulSilver</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#4c6f7d"></i>#4c6f7d</span><span title="--ed-ink"><i style="background:#ffffff"></i>#ffffff</span><span title="--ed-text"><i style="background:#3e606e"></i>#3e606e</span><span title="--ed-wash"><i style="background:#e9f2f6"></i>#e9f2f6</span></p>
+<p class="ck">tinta/ed 5.42 · ed/panel 5.42 · texto/fondo 5.96 · sec./fondo 5.75</p></div></div></article></div></section><section><h2>Generación V</h2><div class="grid"><article class="ed"><header><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/icons/643.png" alt="" width="40" height="30"><h3>Negro</h3><span class="tag">Aprobada</span></header><div class="two"><div class="h dk" style="--ed:#81878d;--ed-ink:#0e1012;--ed-text:#c7cbd0;--ed-wash:#202224">
+<div class="band"><b>Negro</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#81878d"></i>#81878d</span><span title="--ed-ink"><i style="background:#0e1012"></i>#0e1012</span><span title="--ed-text"><i style="background:#c7cbd0"></i>#c7cbd0</span><span title="--ed-wash"><i style="background:#202224"></i>#202224</span></p>
+<p class="ck">tinta/ed 5.25 · ed/panel 4.80 · texto/fondo 9.79 · sec./fondo 6.93</p></div><div class="h lt" style="--ed:#646970;--ed-ink:#ffffff;--ed-text:#565b62;--ed-wash:#eff0f2">
+<div class="band"><b>Negro</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#646970"></i>#646970</span><span title="--ed-ink"><i style="background:#ffffff"></i>#ffffff</span><span title="--ed-text"><i style="background:#565b62"></i>#565b62</span><span title="--ed-wash"><i style="background:#eff0f2"></i>#eff0f2</span></p>
+<p class="ck">tinta/ed 5.53 · ed/panel 5.53 · texto/fondo 6.00 · sec./fondo 5.73</p></div></div></article><article class="ed"><header><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/icons/644.png" alt="" width="40" height="30"><h3>Blanco</h3><span class="tag">Aprobada</span></header><div class="two"><div class="h dk" style="--ed:#8c857f;--ed-ink:#110f0d;--ed-text:#cfc9c5;--ed-wash:#232120">
+<div class="band"><b>Blanco</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#8c857f"></i>#8c857f</span><span title="--ed-ink"><i style="background:#110f0d"></i>#110f0d</span><span title="--ed-text"><i style="background:#cfc9c5"></i>#cfc9c5</span><span title="--ed-wash"><i style="background:#232120"></i>#232120</span></p>
+<p class="ck">tinta/ed 5.26 · ed/panel 4.80 · texto/fondo 9.78 · sec./fondo 6.96</p></div><div class="h lt" style="--ed:#6e6762;--ed-ink:#ffffff;--ed-text:#605954;--ed-wash:#f2f0ee">
+<div class="band"><b>Blanco</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#6e6762"></i>#6e6762</span><span title="--ed-ink"><i style="background:#ffffff"></i>#ffffff</span><span title="--ed-text"><i style="background:#605954"></i>#605954</span><span title="--ed-wash"><i style="background:#f2f0ee"></i>#f2f0ee</span></p>
+<p class="ck">tinta/ed 5.56 · ed/panel 5.56 · texto/fondo 6.05 · sec./fondo 5.74</p></div></div></article><article class="ed"><header><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/icons/646.png" alt="" width="40" height="30"><h3>Negro 2</h3><span class="tag">Aprobada</span></header><div class="two"><div class="h dk" style="--ed:#5d8ea2;--ed-ink:#011219;--ed-text:#aed1df;--ed-wash:#172429">
+<div class="band"><b>Negro 2</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#5d8ea2"></i>#5d8ea2</span><span title="--ed-ink"><i style="background:#011219"></i>#011219</span><span title="--ed-text"><i style="background:#aed1df"></i>#aed1df</span><span title="--ed-wash"><i style="background:#172429"></i>#172429</span></p>
+<p class="ck">tinta/ed 5.32 · ed/panel 4.86 · texto/fondo 9.83 · sec./fondo 6.90</p></div><div class="h lt" style="--ed:#407083;--ed-ink:#ffffff;--ed-text:#326274;--ed-wash:#e6f3f8">
+<div class="band"><b>Negro 2</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#407083"></i>#407083</span><span title="--ed-ink"><i style="background:#ffffff"></i>#ffffff</span><span title="--ed-text"><i style="background:#326274"></i>#326274</span><span title="--ed-wash"><i style="background:#e6f3f8"></i>#e6f3f8</span></p>
+<p class="ck">tinta/ed 5.44 · ed/panel 5.44 · texto/fondo 5.91 · sec./fondo 5.76</p></div></div></article><article class="ed"><header><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/icons/646.png" alt="" width="40" height="30"><h3>Blanco 2</h3><span class="tag">Aprobada</span></header><div class="two"><div class="h dk" style="--ed:#ae785a;--ed-ink:#1d0901;--ed-text:#eac1ab;--ed-wash:#2d1e15">
+<div class="band"><b>Blanco 2</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#ae785a"></i>#ae785a</span><span title="--ed-ink"><i style="background:#1d0901"></i>#1d0901</span><span title="--ed-text"><i style="background:#eac1ab"></i>#eac1ab</span><span title="--ed-wash"><i style="background:#2d1e15"></i>#2d1e15</span></p>
+<p class="ck">tinta/ed 5.16 · ed/panel 4.68 · texto/fondo 9.72 · sec./fondo 6.97</p></div><div class="h lt" style="--ed:#8e5b3d;--ed-ink:#ffffff;--ed-text:#7f4d30;--ed-wash:#fcede5">
+<div class="band"><b>Blanco 2</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#8e5b3d"></i>#8e5b3d</span><span title="--ed-ink"><i style="background:#ffffff"></i>#ffffff</span><span title="--ed-text"><i style="background:#7f4d30"></i>#7f4d30</span><span title="--ed-wash"><i style="background:#fcede5"></i>#fcede5</span></p>
+<p class="ck">tinta/ed 5.65 · ed/panel 5.65 · texto/fondo 6.11 · sec./fondo 5.72</p></div></div></article></div></section><section><h2>Orre</h2><div class="grid"><article class="ed ok"><header><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/icons/196.png" alt="" width="40" height="30"><h3>Colosseum</h3><span class="tag">Aprobada</span></header><div class="two"><div class="h dk" style="--ed:#c08a3e;--ed-ink:#1a1004;--ed-text:#e8b86a;--ed-wash:#2a2014">
+<div class="band"><b>Colosseum</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#c08a3e"></i>#c08a3e</span><span title="--ed-ink"><i style="background:#1a1004"></i>#1a1004</span><span title="--ed-text"><i style="background:#e8b86a"></i>#e8b86a</span><span title="--ed-wash"><i style="background:#2a2014"></i>#2a2014</span></p>
+<p class="ck">aprobada</p></div><div class="h lt" style="--ed:#8f5f17;--ed-ink:#ffffff;--ed-text:#7a4f10;--ed-wash:#f6ecdc">
+<div class="band"><b>Colosseum</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#8f5f17"></i>#8f5f17</span><span title="--ed-ink"><i style="background:#ffffff"></i>#ffffff</span><span title="--ed-text"><i style="background:#7a4f10"></i>#7a4f10</span><span title="--ed-wash"><i style="background:#f6ecdc"></i>#f6ecdc</span></p>
+<p class="ck">aprobada</p></div></div></article><article class="ed ok"><header><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/icons/249.png" alt="" width="40" height="30"><h3>XD</h3><span class="tag">Aprobada</span></header><div class="two"><div class="h dk" style="--ed:#4f7fb8;--ed-ink:#050c16;--ed-text:#8fb6e6;--ed-wash:#152031">
+<div class="band"><b>XD</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#4f7fb8"></i>#4f7fb8</span><span title="--ed-ink"><i style="background:#050c16"></i>#050c16</span><span title="--ed-text"><i style="background:#8fb6e6"></i>#8fb6e6</span><span title="--ed-wash"><i style="background:#152031"></i>#152031</span></p>
+<p class="ck">aprobada</p></div><div class="h lt" style="--ed:#2f5f99;--ed-ink:#ffffff;--ed-text:#2a5489;--ed-wash:#e3ebf5">
+<div class="band"><b>XD</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#2f5f99"></i>#2f5f99</span><span title="--ed-ink"><i style="background:#ffffff"></i>#ffffff</span><span title="--ed-text"><i style="background:#2a5489"></i>#2a5489</span><span title="--ed-wash"><i style="background:#e3ebf5"></i>#e3ebf5</span></p>
+<p class="ck">aprobada</p></div></div></article><article class="ed"><header><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-vii/icons/395.png" alt="" width="40" height="30"><h3>Battle Revolution</h3><span class="tag">Aprobada</span></header><div class="two"><div class="h dk" style="--ed:#6a88b0;--ed-ink:#05101e;--ed-text:#b6cdeb;--ed-wash:#1a222d">
+<div class="band"><b>Battle Revolution</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#6a88b0"></i>#6a88b0</span><span title="--ed-ink"><i style="background:#05101e"></i>#05101e</span><span title="--ed-text"><i style="background:#b6cdeb"></i>#b6cdeb</span><span title="--ed-wash"><i style="background:#1a222d"></i>#1a222d</span></p>
+<p class="ck">tinta/ed 5.24 · ed/panel 4.78 · texto/fondo 9.86 · sec./fondo 6.95</p></div><div class="h lt" style="--ed:#4e6b91;--ed-ink:#ffffff;--ed-text:#405c82;--ed-wash:#e9f1fc">
+<div class="band"><b>Battle Revolution</b><span class="cat">004</span></div>
+<div class="row"><span class="tab">Encuentros</span><span class="lk">Ciudad Petalia</span></div>
+<div class="row"><span class="zb"><i></i></span></div>
+<p class="sw"><span title="--ed"><i style="background:#4e6b91"></i>#4e6b91</span><span title="--ed-ink"><i style="background:#ffffff"></i>#ffffff</span><span title="--ed-text"><i style="background:#405c82"></i>#405c82</span><span title="--ed-wash"><i style="background:#e9f1fc"></i>#e9f1fc</span></p>
+<p class="ck">tinta/ed 5.47 · ed/panel 5.47 · texto/fondo 6.01 · sec./fondo 5.74</p></div></div></article></div></section>
+<p class="foot">Contraste WCAG medido con los neutros de DESIGN.md. Mínimos: tinta sobre ed ≥ 4,5; ed sobre panel ≥ 3; texto de edición y secundario sobre su fondo ≥ 4,5. Iconos: PokeAPI.</p></main>
+<script src="../datos.js"></script><script src="datos-r2.js"></script><script src="datos-t2.js"></script><script src="c.js"></script>
+<script>C.mountBar({ search: false });</script></body></html>

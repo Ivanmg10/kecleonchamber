@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+<title>Grupos huevo · The Kecleon Chamber</title>
+</head>
+<body>
+<header class="top" id="bar"></header>
+<main class="page">
+  <h1>Grupos huevo</h1>
+  <p class="sub">Dos Pokémon pueden criar si comparten grupo. Ditto cría con cualquiera que pueda criar, salvo con otro Ditto.</p>
+  <ul class="egl" id="list"></ul>
+  <p class="foot">Datos: WikiDex (CC BY-SA 3.0); grupos actuales de cada Pokémon, sin separar por generación (el dataset de la #6 los dará por juego). Sprites: PokeAPI.</p>
+</main>
+<script src="../datos.js"></script>
+<script src="datos-r2.js"></script>
+<script src="datos-t2.js"></script>
+<script src="datos-t3.js"></script>
+<script src="c.js"></script>
+<script>
+const { mons } = T3, G = {};
+mons.forEach((m) => (m.g.length ? m.g : ["No pueden criar"]).forEach((g) => (G[g] = G[g] || []).push(m)));
+const slug = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/\s+/g, "-");
+document.getElementById("list").innerHTML = Object.keys(G).sort((a, b) => (a === "No pueden criar") - (b === "No pueden criar") || a.localeCompare(b, "es", { numeric: true })).map((g) =>
+  `<li><a href="grupo-huevo.html?g=${encodeURIComponent(g)}"><span class="egn">${g}</span><span class="egc">${G[g].length}<span class="vh"> Pokémon</span></span><span class="egi">${G[g].slice(0, 10).map((m) => C.img(C.icon(m.n), "", 32)).join("")}</span></a></li>`).join("");
+C.mountBar({ search: true });
+C.onEd(() => C.paint());
+</script>
+</body>
+</html>
