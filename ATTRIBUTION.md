@@ -13,57 +13,18 @@ Game Freak, Creatures Inc. ni The Pokémon Company.
   de su página de origen y el id de revisión. Los archivos de `scripts/wikidex/fixtures/`
   son copias literales de páginas de WikiDex, con la misma licencia.
 
-## Datos estructurados
-
-- **PokeAPI** (pokeapi.co) — fuente principal de datos Pokémon, movimientos,
-  habilidades, ítems, localizaciones. Los JSON de `src/data/*.json` generados por
-  `scripts/generate-*.ts` son transformados/derivados de PokeAPI (licencia:
-  datos de juegos y contenido con copyright de sus publishers; PokeAPI se sirve
-  para uso no comercial). Sprites y arte: ver abajo.
-
 ## Sprites e imágenes de Pokémon
 
 - Repositorio **PokeAPI/sprites** (github.com/PokeAPI/sprites), servido vía
-  raw.githubusercontent.com: sprites por juego (`versions/generation-i..vi/...`)
-  y arte "home"/oficial. Arte de Pokémon: © Nintendo/Creatures Inc./GAME FREAK.
+  raw.githubusercontent.com: sprites por juego. Arte de Pokémon: © Nintendo/Creatures
+  Inc./GAME FREAK.
 
-## Texto de localizaciones (descripciones/historia)
+## Fuentes tipográficas
 
-- **Bulbapedia** (bulbagarden.net) — los campos `description`/`text` de
-  `src/data/location-details.json` se extrajeron de páginas de Bulbapedia vía
-  `scripts/generate-location-details.ts`. Licencia: **CC BY-NC-SA**
-  (reconocimiento, no comercial, compartir igual). Uso no comercial local.
-- **Wikidex** (wiki-dex.com) — fuente de las notas ES curadas de
-  `src/data/encounter-notes.ts` y de validación de datos.
-
-## Imágenes/mapas de localizaciones
-
-- **Serebii / Pokéarth** (serebii.net) y **Fandom** (es.pokemon.fandom.com) —
-  mapa de la zona y arte de localizaciones descargados a `public/locations/<slug>/`
-  vía `scripts/download-location-images.ts` y `scripts/generate-*-images.ts`.
-  Son mapas oficiales de los juegos reproducidos por estas wikis fan; copyright
-  último de Nintendo/Game Freak/Creatures. Uso no comercial local.
-- Las imágenes que fallan la descarga no se incluyen; la UI muestra un
-  placeholder "Sin imagen".
-
-## Nombres en español
-
-- Nombres de especies/movimientos/habilidades/ítems en ES: translations
-  comunitarias expuestas por PokeAPI. Los nombres de localizaciones son un mapa
-  manual (`MANUAL_ES` en `scripts/generate-location-names.ts`) contrastado con
-  los juegos en español; fallback al inglés cuando no hay traducción fiable
-  (nunca se inventa un nombre, se marca el fallback).
-
-## Spin-offs (Orre)
-
-- `src/data/spinoff-data.json` es **curado a mano** (no proviene de PokeAPI, que
-  no tiene datos de Colosseum/XD/Battle Revolution). Cada entrada lleva su
-  array `sources` (Bulbapedia, Serebii, pokemon.com, Wikipedia) con la
-  verificación puntual hecha a mano. Lo no verificado se representa como
-  "sin datos" en la UI, no como dato.
+- **Epilogue**, **Albert Sans** y **Fragment Mono**, servidas con `next/font/google`
+  (Google Fonts). Licencia **SIL Open Font License 1.1**.
 
 ## Criterio del proyecto
 
-Nada en `src/data` debe ser inventado. Si un dato no tiene fuente, se omite o
-se marca explícitamente ("Sin datos de encuentros en PokeAPI", "Sin imagen",
-"en sin traducir"). El gate `npm run validate:data` vigila las invariantes.
+Nada se inventa. Si un dato no existe en un juego se dice, y si WikiDex no lo trae
+se marca como «sin datos en origen».

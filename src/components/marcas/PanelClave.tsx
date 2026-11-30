@@ -1,5 +1,3 @@
-"use client"
-
 import { useEffect, useId, useRef, useState } from "react"
 import Icono from "../Icono"
 import s from "./PanelClave.module.css"
@@ -26,7 +24,7 @@ export default function PanelClave({ onAceptar, onCerrar }: Props) {
     return () => document.removeEventListener("keydown", alTeclear)
   }, [onCerrar])
 
-  async function enviar(e: React.FormEvent) {
+  async function enviar(e: React.SubmitEvent<HTMLFormElement>) {
     e.preventDefault()
     if (enviando) return
     setEnviando(true)

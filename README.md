@@ -1,68 +1,48 @@
-# PokéWiki (Gen I–VI)
+# The Kecleon Chamber
 
-Wiki personal de Pokémon centrada en **Generaciones I–VI** (Kanto → Kalos) y en los
-**spin-offs de GameCube/Wii** (Colosseum, XD: Gale of Darkness, Battle Revolution).
-Pensada como referencia para playthroughs retro: seguimiento de capturas por juego,
-obtenibles por título, localizaciones de Orre, niveles/movimientos de tu generación.
-
-Fuera de alcance por decisión del proyecto: Gen VII–IX (los datasets y el gate las
-excluyen activamente), SEO/sitemap, y soporte multi-usuario. Ver
-[`docs/plans/improvement-plan.md`](docs/plans/improvement-plan.md) para el plan vigente.
+Una referencia de Gen I–V organizada por juego (rutas, Pokémon, objetos, MT, entrenadores, eventos y Orre) con un tracker de capturas por partida. Uso personal. Ver [`PRODUCT.md`](PRODUCT.md).
 
 ## Stack
 
-- Next.js 16 (App Router, Turbopack) + React 19 + TypeScript + Tailwind 4
-- next-intl 4 (es/en, `src/proxy.ts` escribe la cookie `pokewiki-last-gen`)
-- Caché de datos: `src/lib/api/ttl-cache.ts` (TTL en memoria, reemplazo del
-  `unstable_cache` deprecado; no se activa `cacheComponents` a propósito)
-- Fuentes de datos: PokeAPI (`pokedex-promise-v2` + fetch) para runtime; JSON
-  estáticos generados offline (ver abajo)
+- Next.js 16 (App Router) + React 19 + TypeScript
+- CSS propio: tokens de [`DESIGN.md`](DESIGN.md) y CSS Modules, sin librerías de estilos
+- Neon (Postgres) para las capturas y marcas, tras una clave privada
 
 ## Comandos
 
 | Comando | Qué hace |
 |---|---|
-| `npm run dev` / `build` / `start` | Ciclo Next estándar |
-| `npm run lint` | ESLint (flat config; `no-unused-vars` = advertencias) |
-| `npx tsc --noEmit` | Typecheck (debe salir 0) |
-| `npm run validate:data` | **Gate de datos**: las invariantes Gen I–VI (721 especies exactas, sin Gen VII+, conexiones válidas, imágenes locales, ítems/spin-offs cuando existan). Debe salir OK. |
-| `npm run data:gen6` | Re-aplica el recorte Gen I–VI sobre los JSON existentes (offline, idempotente) |
-| `npm run data:spotlight` | Regenera `spotlight-index.json` (búsqueda ligera de objetos+movimientos para el spotlight `/`), offline desde los datasets |
-| `npm run data:images` | Descarga imágenes de localizaciones (Serebii/Bulbapedia/Fandom) a `public/locations/` y reescribe `location-details.json` a rutas locales |
-| `npx tsx scripts/generate-search-index.ts` | pokemon-search.json (721 especies, slugs=SPECIE) |
-| `npx tsx scripts/generate-obtainable.ts` | game-obtainable.json (obtenibles por juego, cache en `.obtainable-cache.json`) |
-| `npx tsx scripts/generate-egg-group-data.ts` | egg-groups.json |
-| `npx tsx scripts/generate-base-forms.ts` | species-base-form.json |
-| `npx tsx scripts/generate-move-learners.ts` | move-learners.json (solo version groups ≤ Gen VI) |
-| `npx tsx scripts/generate-move-data.ts` | move-data.json (nameEs + filtro por move-learners) |
-| `npx tsx scripts/generate-item-data.ts` | item-data.json + sprites a `public/items/` |
-| `npx tsx scripts/generate-location-names.ts` | location-names.json (ES manual + `region` desde PokeAPI) |
-| `npx tsx scripts/generate-location-details.ts` | location-details.json (scrape Bulbapedia/Serebii/Fandom) |
-| `npx tsx scripts/generate-encounter-notes.ts` | encounter-notes.json (notas curadas ES; fuente: Wikidex) |
+| `npm run dev` | Servidor de desarrollo. Es el único modo en que existe `/<juego>/prueba-marcas` |
+| `npm run build` | Compila la app |
+| `npm run start` | Sirve lo compilado |
+| `npm run lint` | ESLint |
+| `npm test` | Tests de `src/` y de `scripts/wikidex/` |
+| `npm run db:migrar` | Crea la tabla `marcas` en Neon (lee `.env.local`) |
+| `npm run data:wikidex` | Extractor de WikiDex (`scripts/wikidex/`) |
 
-Flujo de regeneración tras cambiar el alcance: correr generadores → `data:gen6` →
-`validate:data`. Los JSON generados se **commitean** (el sitio no necesita red para
-funcionar; PokeAPI runtime alimenta fichas locales con TTL cache).
+La comprobación de tipos es `npx tsc --noEmit`.
 
-## Arquitectura de datos (resumen)
+## Variables
 
-- **Runtime por petición** (servidor, TTL cache): fichas de Pokémon, evolución,
-  encuentros, pokedex regionales, regiones/localizaciones — vía PokeAPI.
-- **Datasets estáticos commiteados** (`src/data/*.json`): lo que PokeAPI no da
-  (nombres ES de localizaciones, notas de obtención curadas, grupos huevo,
-  aprendices de movimientos, obtenibles por juego) y los **spin-offs**
-  (`spinoff-data.json`, 100% curado con `sources` por entrada — nunca se inventa:
-  lo que no tiene fuente se marca como "sin datos").
-- **Assets locales**: sprites remotos estables de GitHub (PokeAPI/sprites);
-  imágenes de localizaciones descargadas a `public/locations/`; ítems a
-  `public/items/`. Sin hotlinks frágiles en producción.
-- **Tracking del usuario**: `localStorage` (`pokewiki-caught`, clave global por
-  species-id). El rediseño a **por-juego (v2)** con migración llega en la tarea
-  T6.A del plan (es prerequisito de la sección de logros F7).
+Van en `.env.local` (fuera de git) y no se documentan con valores aquí.
 
-## Notas
+- `DATABASE_URL`: conexión de Neon que usa la app.
+- `DATABASE_URL_UNPOOLED`: conexión directa que usa `npm run db:migrar`.
+- `KC_CLAVE`: clave privada para guardar marcas (mínimo 8 caracteres). Va en `.env.local` y en Vercel, en los entornos Production y Development.
 
-- Los spin-offs de Orre no tienen datos de encuentros en PokeAPI: la UI muestra
-  el estado curado de `spinoff-data.json` y declara "sin datos" donde no lo hay.
-- Ver `ATTRIBUTION.md` para fuentes y licencias del contenido derivado.
-- Idiomas: español por defecto, inglés disponible (`/en/...`).
+La página `/<juego>/prueba-marcas` solo existe con `npm run dev`; en producción da 404.
+
+## Estructura
+
+- `src/`: la app (rutas por juego en `src/app/`, componentes, utilidades en `src/lib/`).
+- `data/`: catálogo de juegos y tipos del dataset por juego.
+- `scripts/wikidex/`: extractor de WikiDex y sus pruebas; `scripts/db.ts` crea la tabla de marcas.
+- `db/`: esquema SQL de Neon.
+- `design/`: propuestas y prototipos del diseño.
+- `docs/archivo/`: documentos de la app anterior, solo de consulta.
+
+## Más
+
+- [`DESIGN.md`](DESIGN.md): sistema visual.
+- [`PRODUCT.md`](PRODUCT.md): qué es y para quién.
+- [`ATTRIBUTION.md`](ATTRIBUTION.md): fuentes y licencias.
