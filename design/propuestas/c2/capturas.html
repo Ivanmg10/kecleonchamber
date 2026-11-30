@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capturas · The Kecleon Chamber</title>
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+<style>
+/* Capturas: lo que no tienes está camuflado; lo que capturas aparece con su color. */
+.trk-head{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:18px 32px;padding:24px 28px 34px;border-radius:var(--r-lg) var(--r-lg) 0 0;background:var(--ed-wash);transition:background-color .25s ease-out;
+  -webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - 10px) no-repeat,var(--teeth) bottom/20px 10px repeat-x;mask:linear-gradient(#000 0 0) top/100% calc(100% - 10px) no-repeat,var(--teeth) bottom/20px 10px repeat-x}
+.trk-head h1{margin:0;font:800 44px/1 var(--head);letter-spacing:-0.025em}
+.trk-head .sub{margin:8px 0 0;color:var(--mut)}
+.trk-n{margin:0;font:400 64px/.9 var(--mono);letter-spacing:-0.05em;color:var(--ed-text);text-align:right}
+.trk-n small{display:block;margin-top:6px;font:600 13px var(--text);letter-spacing:0;color:var(--mut)}
+.trk-bar{grid-column:1/-1;position:relative;height:10px;background:color-mix(in srgb,var(--ink) 14%,transparent);-webkit-mask:var(--zz) repeat-x 0 0/20px 10px;mask:var(--zz) repeat-x 0 0/20px 10px}
+.trk-bar i{position:absolute;left:0;top:0;bottom:0;width:var(--w);background:var(--ed);transition:width .5s cubic-bezier(.22,1,.36,1)}
+.trk-tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:20px 0 14px}
+.trk-tools .q{flex:0 1 320px;margin:0 0 0 auto}
+.saved{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--mut)}
+.saved i{width:8px;height:8px;border-radius:50%;background:var(--ed)}
+.cells{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:4px;user-select:none;touch-action:pan-y}
+.cell{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:84px;padding:4px;border:1px solid transparent;border-radius:var(--r);background:var(--panel);cursor:pointer;font:inherit;color:var(--mut);transition:background-color .15s,border-color .15s}
+.cell img{width:64px;height:64px;image-rendering:pixelated;filter:brightness(0) invert(1);opacity:.16;transition:filter .3s ease,opacity .3s ease,transform .25s cubic-bezier(.22,1,.36,1)}
+:root[data-theme="light"] .cell img{filter:brightness(0);opacity:.18}
+.cell span{font:11px var(--mono)}
+.cell:hover{border-color:var(--mut)}
+.cell:hover img{filter:none;opacity:.75}
+.cell[aria-pressed="true"]{background:var(--ed-wash);border-color:color-mix(in srgb,var(--ed) 45%,transparent);color:var(--ink)}
+.cell[aria-pressed="true"] img{filter:none;opacity:1}
+.cell[aria-pressed="true"]:hover img{transform:translateY(-3px)}
+.cell[aria-pressed="true"]::after{content:"";position:absolute;top:6px;right:6px;width:8px;height:8px;border-radius:50%;background:var(--ed)}
+.hint{margin:10px 0 0;font-size:13px;color:var(--mut)}
+@media (max-width:760px){.trk-head{grid-template-columns:minmax(0,1fr);padding:16px 16px 30px}.trk-head h1{font-size:30px}.trk-n{text-align:left;font-size:44px}.trk-tools .q{flex-basis:100%;margin:0}.cells{grid-template-columns:repeat(auto-fill,minmax(64px,1fr))}.cell{min-height:72px}.cell img{width:48px;height:48px}}
+@media (max-height:480px){.trk-head{padding:8px 12px 18px;grid-template-columns:minmax(0,1fr) auto;align-items:center}.trk-head h1{font-size:22px}.trk-head .sub{display:none}.trk-n{font-size:26px}.trk-n small{display:none}.trk-tools{margin:8px 0;flex-wrap:nowrap;overflow-x:auto}.trk-tools .q,.saved,.hint{display:none}.cell{min-height:56px}.cell img{width:32px;height:32px}.cells{grid-template-columns:repeat(auto-fill,minmax(52px,1fr))}}
+</style>
+</head>
+<body>
+<header class="top" id="bar"></header>
+<main class="page">
+  <section class="trk-head" aria-labelledby="h">
+    <div><h1 id="h">Capturas en <span data-ed-name>Esmeralda</span></h1><p class="sub" id="dexname"></p></div>
+    <p class="trk-n" id="n" aria-live="polite"></p>
+    <span class="trk-bar" aria-hidden="true"><i id="bar-i"></i></span>
+  </section>
+  <div class="trk-tools">
+    <div role="group" aria-label="Pokédex" id="dexsel"></div><div role="group" aria-label="Mostrar" id="show"></div>
+    <span class="saved" id="saved"><i></i>Guardado</span>
+    <label class="q"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/><circle cx="11.6" cy="9.4" r="2" fill="currentColor" stroke="none"/></svg><input type="search" id="find" data-local placeholder="Filtrar por nombre o número" aria-label="Filtrar capturas"><span class="zz" aria-hidden="true"></span></label>
+  </div>
+  <div class="cells" id="cells"></div>
+  <p class="hint">Pulsa para marcar o desmarcar. Arrastra para marcar varios seguidos.</p>
+  <p class="foot">Una lista por edición: lo que marcas cuenta en la regional y en la nacional. Orden de la Pokédex de Hoenn: PokeAPI (en la app, WikiDex). En el prototipo se guarda en este navegador; en la app, en tu base de datos local (sin cuentas).</p>
+</main>
+<script src="../datos.js"></script>
+<script src="datos-r2.js"></script>
+<script src="datos-t2.js"></script>
+<script src="c.js"></script>
+<script>
+const DEX = KC.t2.dex, $ = (id) => document.getElementById(id);
+let show = "all", q = "", dex = "reg";
+/* Pokédex regional del juego: Hoenn (202) en R/Z/E; Kanto (los 151 primeros) en RF/VH. */
+const REG = () => (["rojofuego", "verdehoja"].includes(C.ed) ? { name: "Kanto", list: DEX.slice(0, 151).map(([n]) => n) } : { name: "Hoenn", list: KC.t2.hoenn });
+const NAME = Object.fromEntries(DEX.map(([n, nm]) => [n, nm]));
+const key = () => "kc-capt-" + C.ed;
+const load = () => { try { return new Set(JSON.parse(localStorage.getItem(key()) || "[]")); } catch { return new Set(); } };
+let got = load();
+const save = () => { localStorage.setItem(key(), JSON.stringify([...got])); const s = $("saved"); s.style.opacity = 0; requestAnimationFrame(() => { s.style.transition = "opacity .4s"; s.style.opacity = 1; }); };
+const view = () => (dex === "reg" ? REG().list : DEX.map(([n]) => n));
+function count() { const v = view(), k = v.filter((n) => got.has(n)).length; $("n").innerHTML = `${k}<small>de ${v.length}</small>`; $("bar-i").style.setProperty("--w", (k / v.length * 100).toFixed(1) + "%"); $("dexname").textContent = dex === "reg" ? `Pokédex de ${REG().name}` : "Pokédex nacional"; }
+function render() {
+  $("dexsel").innerHTML = [["reg", `Regional (${REG().name})`], ["nac", "Nacional"]].map(([k, l]) => `<button type="button" class="facet" data-dex="${k}" aria-pressed="${dex === k}">${l}</button>`).join(" ");
+  $("show").innerHTML = [["all", "Todos"], ["got", "Capturados"], ["miss", "Faltan"]].map(([k, l]) => `<button type="button" class="facet" data-show="${k}" aria-pressed="${show === k}">${l}</button>`).join(" ");
+  const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  $("cells").innerHTML = view().map((n, i) => [n, NAME[n], dex === "reg" ? i + 1 : n]).filter(([n, nm, no]) => (show === "all" || (show === "got") === got.has(n)) && (!q || norm(nm).includes(norm(q)) || String(no) === q.replace(/^#?0*/, "")))
+    .map(([n, nm, no]) => `<button type="button" class="cell" data-n="${n}" aria-pressed="${got.has(n)}" aria-label="${nm}" title="${nm}"><img src="${C.icon(n)}" alt="" width="64" height="64" loading="lazy"><span>#${String(no).padStart(3, "0")}</span></button>`).join("");
+  count();
+}
+/* Marcar con clic o arrastrando: el modo lo decide la primera casilla. */
+let painting = null, moved = false;
+$("cells").addEventListener("pointerdown", (e) => { const c = e.target.closest(".cell"); if (!c) return; painting = c.getAttribute("aria-pressed") !== "true"; moved = false; });
+$("cells").addEventListener("pointerover", (e) => { if (painting === null || !(e.buttons & 1)) return; const c = e.target.closest(".cell"); if (!c) return; moved = true; set(c, painting); });
+addEventListener("pointerup", () => { if (moved) save(); painting = null; });
+$("cells").addEventListener("click", (e) => { const c = e.target.closest(".cell"); if (!c) return; if (moved) { moved = false; return; } set(c, c.getAttribute("aria-pressed") !== "true"); save(); });
+function set(c, on) { const n = +c.dataset.n; on ? got.add(n) : got.delete(n); c.setAttribute("aria-pressed", String(on)); count(); }
+document.addEventListener("click", (e) => { const b = e.target.closest("[data-show]"); if (b) { show = b.dataset.show; render(); document.querySelector(`[data-show="${show}"]`).focus(); } const d = e.target.closest("[data-dex]"); if (d) { dex = d.dataset.dex; render(); document.querySelector(`[data-dex="${dex}"]`).focus(); } });
+$("find").addEventListener("input", (e) => { q = e.target.value.trim(); render(); });
+C.mountBar({ search: true });
+C.onEd(() => { got = load(); render(); C.paint(); });
+</script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buscar · The Kecleon Chamber</title>
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+</head>
+<body class="is-home">
+<header class="top" id="bar"></header>
+<main class="page">
+  <h1 class="vh">Resultados de búsqueda</h1>
+  <label class="bigq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/><circle cx="11.6" cy="9.4" r="2" fill="currentColor" stroke="none"/></svg><input type="search" id="q" data-ed-label="Buscar en {ed}"><span class="zz" aria-hidden="true"></span></label>
+  <p class="sub" id="summary" aria-live="polite"></p>
+  <section class="block" aria-labelledby="h-pk"><h2 id="h-pk">Pokémon</h2><div class="results" id="pk"></div></section>
+  <section class="block" aria-labelledby="h-more" id="more-wrap"><h2 id="h-more">También</h2><div class="res-mini" id="more"></div></section>
+  <p class="foot">Datos: WikiDex (CC BY-SA 3.0). Sprites: PokeAPI.</p>
+</main>
+<script src="../datos.js"></script>
+<script src="datos-r2.js"></script>
+<script src="datos-t2.js"></script>
+<script src="c.js"></script>
+<script src="fichas.js"></script>
+<script>
+const params = new URLSearchParams(location.search), Q = (params.get("q") || "charmander").trim();
+const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+document.getElementById("q").value = Q;
+/* Resumen por edición: sale de la obtención de cada ficha. */
+const SUM = {
+  4: { rubi: "Intercambio desde RF o VH", zafiro: "Intercambio desde RF o VH", esmeralda: "Intercambio desde RF o VH", rojofuego: "Inicial en Pueblo Paleta · nv. 5", verdehoja: "Inicial en Pueblo Paleta · nv. 5" },
+  25: { rubi: "Zona Safari · 5 % · nv. 25–27", zafiro: "Zona Safari · 5 % · nv. 25–27", esmeralda: "Zona Safari · 5 % · nv. 25–27", rojofuego: "Bosque Verde · 5 % · nv. 3–5", verdehoja: "Bosque Verde · 5 % · nv. 3–5" }
+};
+const PAGE = { 4: "charmander.html", 25: "pikachu.html" };
+function render(ed) {
+  const hits = KC.t2.dex.filter(([, nm]) => norm(nm).includes(norm(Q)));
+  const full = hits.filter(([n]) => SUM[n]), rest = hits.filter(([n]) => !SUM[n]);
+  document.getElementById("summary").textContent = hits.length ? `${hits.length} ${hits.length === 1 ? "resultado" : "resultados"} para «${Q}» en la Gen III` : `Nada para «${Q}» en la Gen III.`;
+  document.getElementById("pk").innerHTML = full.map(([n, nm, t]) => `<article class="res">
+      <a class="res-top" href="${PAGE[n]}">${C.img(C.sprite(n, ed), "", 64)}<span><b>${nm}</b><small>#${String(n).padStart(3, "0")}</small></span><span class="chips">${t.map(C.type).join("")}</span></a>
+      <div class="res-eds">${KC.ediciones.map((e) => `<div class="${e.k === ed ? "me" : ""}"><b style="--sw:${e.color}"><i></i>${e.n}</b>${SUM[n][e.k]}</div>`).join("")}</div>
+    </article>`).join("") || `<p class="state"><b>Sin resultados</b>Prueba con otro nombre.</p>`;
+  document.getElementById("more").innerHTML = rest.map(([n, nm]) => `<a href="#">${C.img(C.icon(n), "", 32)}${nm}<small>#${String(n).padStart(3, "0")}</small></a>`).join("");
+  document.getElementById("more-wrap").hidden = !rest.length;
+}
+C.mountBar({ search: true });
+C.onEd((ed) => { render(ed); C.paint(); });
+</script>
+</body>
+</html>

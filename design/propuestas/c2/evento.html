@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mew del aura · The Kecleon Chamber</title>
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+</head>
+<body>
+<header class="top" id="bar"></header>
+<main class="page">
+  <a class="backlist" style="display:inline-flex" href="eventos.html" id="back"></a>
+  <section class="head" aria-labelledby="nm">
+    <div class="stage dex" id="stage"></div>
+    <div class="main">
+      <h1 id="nm">Mew del aura</h1>
+      <p class="sub">Evento · Película 8 · Rubí, Zafiro, Esmeralda, Rojo Fuego y Verde Hoja</p>
+      <div class="chips" id="chips"></div>
+      <dl class="facts">
+        <div><dt>Nivel</dt><dd>10</dd></div>
+        <div><dt>Ball</dt><dd>Poké Ball</dd></div>
+        <div><dt>Naturaleza</dt><dd>Aleatoria</dd></div>
+        <div><dt>Habilidad</dt><dd>Sincronía</dd></div>
+      </dl>
+    </div>
+    <p class="catno" aria-label="Número nacional 151">151<small>Nacional</small></p>
+  </section>
+
+  <section class="block">
+    <h2>Dónde y cuándo</h2>
+    <div class="regions" id="regions" style="margin-top:12px"></div>
+  </section>
+  <section class="block">
+    <h2>Lo que se recibía</h2>
+    <div class="fichas" id="fichas" style="margin-top:12px"></div>
+  </section>
+  <p class="foot">Datos: WikiDex (CC BY-SA 3.0). Sprites: PokeAPI.</p>
+</main>
+<script src="../datos.js"></script>
+<script src="datos-r2.js"></script>
+<script src="datos-t2.js"></script>
+<script src="c.js"></script>
+<script>
+const E = KC.t2.mewAura;
+document.getElementById("back").innerHTML = C.svg(C.I.volver) + "Eventos de la tercera generación";
+document.getElementById("chips").innerHTML = C.type("Psíquico");
+document.getElementById("regions").innerHTML = [["Europa", E.eu], ["Japón", E.jp], ["América", E.am]].map(([r, d], k) => `<div class="${k === 0 ? "me" : ""}"><b>${r}</b>${d}</div>`).join("");
+document.getElementById("fichas").innerHTML = [...E.fichas].sort((a) => (a.grupo === "Europa" ? -1 : 0)).map((f) => `<article class="fi ${f.grupo === "Europa" ? "me" : ""}"><h3>${C.img(C.icon(f.n), "", 32)}${f.grupo}</h3><dl>
+  <dt>EO</dt><dd>${f.eo}</dd><dt>ID</dt><dd class="mono">${f.id}</dd><dt>Movimientos</dt><dd>${f.mov.join(" · ")}</dd><dt>Objeto</dt><dd>${f.objeto || '<span class="mut">Ninguno</span>'}</dd></dl></article>`).join("");
+C.mountBar({ search: true });
+C.visit({ href: "evento.html", name: "Mew del aura", kind: "Evento", icon: 151 });
+C.onEd((ed) => { document.getElementById("stage").innerHTML = C.img(C.sprite(151, ed), "Mew", 128); C.paint(); });
+</script>
+</body>
+</html>

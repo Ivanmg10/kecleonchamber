@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ramas de evolución · The Kecleon Chamber</title>
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+<style>.demo{margin-top:36px}.demo h2{margin:0 0 6px;font:800 24px/1.1 var(--head)}.demo p{margin:0 0 14px;color:var(--mut)}.demo .dbox{padding:20px;border:1px solid var(--rule);border-radius:var(--r-lg);overflow-x:auto}</style>
+</head>
+<body>
+<header class="top" id="bar"></header>
+<main class="page">
+  <h1>Ramas de evolución</h1>
+  <p class="sub">Cómo se ve el bloque de evolución de la ficha según cuántas ramas tenga la línea.</p>
+  <section class="demo"><h2>Una línea</h2><p>Charmander: etapa tras etapa.</p><div class="dbox evo" id="d1"></div></section>
+  <section class="demo"><h2>Dos ramas</h2><p>Slowpoke: cada rama con su flecha y su condición, una encima de otra.</p><div class="dbox evo" id="d2"></div></section>
+  <section class="demo"><h2>Cinco ramas o más</h2><p>Eevee en Gen III: estrella alrededor de la forma base, como en la app actual. En la ficha ocupa todo el ancho y las características bajan.</p><div class="dbox evo" id="d3"></div></section>
+  <p class="foot">Datos: WikiDex (CC BY-SA 3.0); solo las evoluciones que existen en la tercera generación. Sprites: PokeAPI.</p>
+</main>
+<script src="../datos.js"></script>
+<script src="datos-r2.js"></script>
+<script src="c.js"></script>
+<script src="catsym.js"></script>
+<script src="fichas.js"></script>
+<script src="ficha.js"></script>
+<script>
+C.mountBar({ search: true });
+C.onEd((ed) => {
+  document.getElementById("d1").innerHTML = evoTree(FICHAS.charmander.stages, ed, 4);
+  document.getElementById("d2").innerHTML = evoTree(EVO_DEMO.slowpoke, ed, 79);
+  document.getElementById("d3").innerHTML = evoTree(EVO_DEMO.eevee, ed, 133);
+  C.paint();
+});
+</script>
+</body>
+</html>

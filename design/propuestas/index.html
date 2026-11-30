@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kecleon Chamber · tres propuestas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Overpass:wght@700;800&family=Epilogue:wght@800&display=swap">
+<style>
+:root{--bg:#f3f2ee;--ink:#161816;--mut:#5a5e5a;--rule:#d6d5cf;--panel:#ffffff;--link:#11663f;color-scheme:light}
+@media (prefers-color-scheme: dark){:root{--bg:#131513;--ink:#ecefeb;--mut:#a3aaa4;--rule:#2d322e;--panel:#1b1e1b;--link:#6fd3a0;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Albert Sans",system-ui,sans-serif}
+main{max-width:1240px;margin:0 auto;padding:48px max(20px,env(safe-area-inset-left,0px)) 72px}
+h1{margin:0;font:800 clamp(34px,5vw,52px)/1.05 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.02em;text-wrap:balance}
+.lead{max-width:66ch;color:var(--mut);margin:12px 0 0;font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}
+article{background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:24px;display:flex;flex-direction:column}
+.k{font:700 13px "Albert Sans",sans-serif;color:var(--mut);margin:0}
+h2{margin:2px 0 10px;font-size:30px;line-height:1.05;letter-spacing:-.02em}
+.a h2{font-family:"Bricolage Grotesque",sans-serif;font-weight:800}
+.b h2{font-family:"Overpass",sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.01em}
+.c h2{font-family:"Epilogue",sans-serif;font-weight:800}
+article p{margin:0 0 12px}
+dl{margin:4px 0 16px;display:grid;gap:10px}
+dt{font-weight:700;font-size:14px}
+dd{margin:0;color:var(--mut);font-size:15px}
+.links{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px;padding-top:12px;border-top:1px solid var(--rule)}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:8px;color:var(--link);font-weight:600;text-decoration:none}
+.links a:hover{border-color:currentColor}
+section.open{margin-top:48px;max-width:78ch}
+section.open h2{font-family:"Bricolage Grotesque",sans-serif;font-size:26px}
+section.open li{margin-bottom:8px}
+.r2{margin-top:40px;background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:24px}
+.r2 h2,h2.r1{margin:0 0 10px;font:800 30px/1.1 "Epilogue",sans-serif;letter-spacing:-.02em}
+h2.r1{margin-top:56px;font-size:24px}
+.r2 h3{margin:0 0 4px;font-size:15px}
+.r2 .cmp{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:16px 0}
+.r2 .links{border-top:0;padding-top:0}
+.r2 ul{margin:0;padding-left:20px}
+.r2 li{margin-bottom:6px}
+h2.r1 + .grid{margin-top:16px}
+@media (max-width: 980px){.r2 .cmp{grid-template-columns:1fr}}
+@media (max-width: 980px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Tres formas de organizar Kecleon Chamber</h1>
+  <p class="lead">Las tres usan los mismos datos reales de WikiDex (Hoenn, Ruta 104, Charmander), funcionan en escritorio, móvil y las dos pantallas de la Thor, y no llevan ninguna imagen del juego. Lo que cambia es cómo se organiza la wiki: qué es la portada, cómo se llega a cada cosa y cómo se lee una ficha. Edición por defecto: Esmeralda; el selector de edición se recuerda entre las tres.</p>
+
+  <section class="r2">
+    <h2>Ronda 2 · C: todas las pantallas</h2>
+    <p>El sistema de C aplicado a cada sección, con datos reales de WikiDex. Cambia la edición arriba y todo se rehace con sus sprites y sus datos.</p>
+    <div class="cmp">
+      <div><h3>Fichas y lugares</h3><div class="links"><a href="c2/index.html">Portada</a><a href="c2/charmander.html">Charmander</a><a href="c2/pikachu.html">Pikachu</a><a href="c2/evoluciones.html">Ramas de evolución</a><a href="c2/ruta-104.html">Ruta 104</a><a href="c2/buscar.html?q=charmander">Buscador</a></div></div>
+      <div><h3>Listados y herramientas</h3><div class="links"><a href="c2/pokedex.html">Pokédex</a><a href="c2/lugares.html">Lugares</a><a href="c2/eventos.html">Eventos</a><a href="c2/capturas.html">Capturas</a><a href="c2/cria.html">Cadena de cría</a></div></div>
+      <div><h3>Objetos, MT y movimientos</h3><div class="links"><a href="c2/objeto.html">Piedra Trueno</a><a href="c2/mt.html">MT09</a><a href="c2/movimiento.html">Lanzallamas</a></div></div>
+      <div><h3>Eventos y Orre</h3><div class="links"><a href="c2/evento.html">Mew del aura</a><a href="c2/orre-pirita.html">Pueblo Pirita</a><a href="c2/oscuro-furret.html">Furret oscuro</a></div></div>
+    </div>
+    <p>Ronda 1 de C, para comparar: <a href="c/index.html">portada</a>, <a href="c/ruta-104.html">Ruta 104</a>, <a href="c/charmander.html">Charmander</a>.</p>
+  </section>
+
+  <h2 class="r1">Ronda 1: las tres propuestas</h2>
+  <div class="grid">
+    <article class="a">
+      <p class="k">Propuesta A</p>
+      <h2>Enciclopedia</h2>
+      <p>Cada cosa es un artículo con la misma anatomía: entradilla, infobox, secciones con índice y navboxes al pie.</p>
+      <dl>
+        <div><dt>El gesto propio</dt><dd>El interruptor de edición de la infobox cambia el artículo entero a la vez, y los enlaces de toda la wiki toman el color de tu edición.</dd></div>
+        <div><dt>Portada</dt><dd>Tu partida, portales con recuentos, lo que solo pasa en tu edición y el índice de Hoenn.</dd></div>
+        <div><dt>Riesgo</dt><dd>Es la más cercana a una wiki conocida: gana por limpieza, no por sorpresa.</dd></div>
+      </dl>
+      <div class="links"><a href="a/index.html">Portada</a><a href="a/ruta-104.html">Ruta 104</a><a href="a/charmander.html">Charmander</a></div>
+    </article>
+
+    <article class="b">
+      <p class="k">Propuesta B</p>
+      <h2>Recorrido</h2>
+      <p>La wiki se ordena como juegas: capítulos de medalla en medalla y cada lugar como una parada del itinerario.</p>
+      <dl>
+        <div><dt>El gesto propio</dt><dd>Anterior y siguiente parada, contadores por parada y «Vuelve más tarde»: lo que te dejaste porque pedía Corte o Surf.</dd></div>
+        <div><dt>Portada</dt><dd>Tablero del capítulo actual, las ocho medallas y lo pendiente agrupado por MO.</dd></div>
+        <div><dt>Riesgo</dt><dd>Necesita el orden de la partida, que hay que extraer de WikiDex en la #7; eventos y Orre van fuera del itinerario.</dd></div>
+      </dl>
+      <div class="links"><a href="b/index.html">Portada</a><a href="b/ruta-104.html">Ruta 104</a><a href="b/charmander.html">Charmander</a></div>
+    </article>
+
+    <article class="c">
+      <p class="k">Propuesta C</p>
+      <h2>La Cámara</h2>
+      <p>Un catálogo: todo es un registro numerado y se navega como un explorador, con filtros arriba, la lista a un lado y el registro al otro.</p>
+      <dl>
+        <div><dt>El gesto propio</dt><dd>La matriz de ediciones: filas de datos por columnas R, Z, E, RF y VH, con lo que cambia entre juegos marcado en ocre.</dd></div>
+        <div><dt>Portada</dt><dd>Buscador grande, cajones con su recuento y una matriz de lo que cambia en tu edición.</dd></div>
+        <div><dt>Riesgo</dt><dd>La matriz es densa; en móvil y en la Thor de abajo se queda en «tu edición» con un botón para comparar.</dd></div>
+      </dl>
+      <div class="links"><a href="c/index.html">Portada</a><a href="c/ruta-104.html">Ruta 104</a><a href="c/charmander.html">Charmander</a></div>
+    </article>
+  </div>
+
+  <section class="open">
+    <h2>Queda abierto</h2>
+    <ul>
+      <li><strong>El logo.</strong> La espiral es provisional y, según el crítico, recuerda a un icono de recargar. Falta el dibujo a línea de Kecleon.</li>
+      <li><strong>Nombres de Gen III.</strong> WikiDex usa nombres dobles («Pueblo Raíz Chica/Villa Raíz»); hay que decidir cuál se enseña por edición en la #7.</li>
+      <li><strong>Movimientos de tutor y huevo.</strong> Aún no se han cargado; las fichas solo enseñan nivel y MT.</li>
+      <li><strong>El orden de la partida</strong> (B) y los equipos de los líderes: no están extraídos; donde aparecen van rotulados como ejemplo.</li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>

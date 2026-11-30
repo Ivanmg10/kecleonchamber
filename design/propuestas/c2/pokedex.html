@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pokédex · The Kecleon Chamber</title>
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+</head>
+<body>
+<header class="top" id="bar"></header>
+<main class="page">
+  <h1>Pokédex nacional</h1>
+  <p class="sub"><span id="caught"></span> capturados en <span data-ed-name>Esmeralda</span></p>
+  <div class="toolbar" role="group" aria-label="Filtrar por tipo" id="types"></div>
+  <div class="dexgrid" id="dex"></div>
+  <p class="foot">Nombres y tipos de Gen III (el tipo Hada no existe aún). Sprites: PokeAPI. Las capturas se guardan en este navegador, una lista por edición.</p>
+</main>
+<script src="../datos.js"></script>
+<script src="datos-r2.js"></script>
+<script src="datos-t2.js"></script>
+<script src="c.js"></script>
+<script>
+const DEX = KC.t2.dex, PAGE = { 4: "charmander.html", 25: "pikachu.html" };
+const TYPES = ["Normal", "Fuego", "Agua", "Planta", "Eléctrico", "Hielo", "Lucha", "Veneno", "Tierra", "Volador", "Psíquico", "Bicho", "Roca", "Fantasma", "Dragón", "Siniestro", "Acero"];
+let filter = "";
+const tcol = (t) => { const s = document.createElement("span"); s.innerHTML = C.type(t); return s.firstChild.style.getPropertyValue("--t"); };
+const key = () => "kc-capt-" + C.ed;
+const caught = () => { try { return JSON.parse(localStorage.getItem(key()) || "[]"); } catch { return []; } };
+function render() {
+  const got = caught();
+  document.getElementById("caught").textContent = `${got.length} de 386`;
+  document.getElementById("types").innerHTML = `<button type="button" class="facet" aria-pressed="${!filter}" data-ty="">Todos</button>`
+    + TYPES.map((t) => `<button type="button" class="facet" aria-pressed="${filter === t}" data-ty="${t}"><span class="tsw" style="--t:${tcol(t)}">${t}</span></button>`).join("");
+  document.getElementById("dex").innerHTML = DEX.filter(([, , t]) => !filter || t.includes(filter)).map(([n, nm, t]) => {
+    const id = "cap-" + n, on = got.includes(n);
+    return `<div class="dexrow ${on ? "done" : ""}"><input class="chk" type="checkbox" id="${id}" data-cap="${n}" ${on ? "checked" : ""}><label class="ball" for="${id}" aria-label="Capturado: ${nm}"><i></i></label>${C.img(C.icon(n), "", 32)}<span class="no">#${String(n).padStart(3, "0")}</span><a href="${PAGE[n] || "#"}">${nm}</a><span class="ty" role="img" aria-label="${t.join(" y ")}">${t.map((x) => `<i style="--t:${tcol(x)}" title="${x}"></i>`).join("")}</span></div>`;
+  }).join("");
+}
+document.addEventListener("click", (e) => { const b = e.target.closest("[data-ty]"); if (b) { filter = b.dataset.ty; render(); document.querySelector(`[data-ty="${filter}"]`).focus(); } });
+document.addEventListener("change", (e) => {
+  const n = +e.target.dataset.cap; if (!n) return;
+  const got = caught().filter((x) => x !== n); if (e.target.checked) got.push(n);
+  localStorage.setItem(key(), JSON.stringify(got)); e.target.closest(".dexrow").classList.toggle("done", e.target.checked);
+  document.getElementById("caught").textContent = `${got.length} de 386`;
+});
+C.mountBar({ search: true });
+C.onEd(() => { render(); C.paint(); });
+</script>
+</body>
+</html>

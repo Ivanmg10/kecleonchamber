@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pokémon · The Kecleon Chamber</title>
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+</head>
+<body data-poke="pikachu">
+<header class="top" id="bar"></header>
+<nav class="facets" aria-label="Filtros">
+  <a class="facet" href="#" aria-current="true">Pokémon <b>386</b></a>
+  <a class="facet" href="#">En la Pokédex de mi edición</a>
+  <a class="facet" href="#">Solo por intercambio</a>
+  <a class="facet" href="#">Iniciales</a>
+  <a class="facet" href="evoluciones.html">Ejemplos de ramas</a>
+</nav>
+
+<div class="explorer">
+  <aside class="list" aria-label="Pokédex nacional" id="list"></aside>
+  <main class="record">
+    <a class="backlist" href="#" id="back"></a>
+    <section class="head" aria-labelledby="nm">
+      <div class="stage dex" id="stage"></div>
+      <div class="main">
+        <h1 id="nm"></h1>
+        <p class="sub" id="cat"></p>
+        <div class="chips" id="chips"></div>
+        <dl class="facts" id="facts"></dl>
+      </div>
+      <p class="catno" id="catno"></p>
+    </section>
+
+    <div class="tabs" role="tablist" data-tabs>
+      <button type="button" role="tab" id="tab-obt" aria-controls="panel-obt" data-tab="obt" aria-selected="true">Obtención</button>
+      <button type="button" role="tab" id="tab-mov" aria-controls="panel-mov" data-tab="mov" aria-selected="false">Movimientos</button>
+      <button type="button" role="tab" id="tab-dat" aria-controls="panel-dat" data-tab="dat" aria-selected="false">Datos</button>
+    </div>
+
+    <div class="block evostats" id="panel-dat" role="tabpanel" aria-labelledby="tab-dat" data-panel="dat">
+      <section class="sub">
+        <h2>Evolución</h2>
+        <div class="evo" id="evo"></div>
+      </section>
+      <section class="sub">
+        <h2>Características</h2>
+        <div class="statbox" id="stats"></div>
+      </section>
+    </div>
+
+    <section class="block on" id="panel-obt" role="tabpanel" aria-labelledby="tab-obt" data-panel="obt">
+      <div class="bh"><h2>Obtención en <span data-ed-name>Esmeralda</span></h2></div>
+      <div id="obt"></div>
+    </section>
+
+    <section class="block" id="panel-mov" role="tabpanel" aria-labelledby="tab-mov" data-panel="mov">
+      <div class="bh"><h2>Movimientos en <span data-ed-name>Esmeralda</span></h2></div>
+      <div id="moves"></div>
+    </section>
+
+    <p class="foot">Datos: WikiDex (CC BY-SA 3.0). Sprites: PokeAPI (los de objetos, de la quinta generación). Insignias de clase: las de Diamante y Perla, vía Pokémon Showdown; en Gen III los juegos no las enseñaban y la clase física o especial depende del tipo.</p>
+  </main>
+</div>
+
+<script src="../datos.js"></script>
+<script src="datos-r2.js"></script>
+<script src="c.js"></script>
+<script src="catsym.js"></script>
+<script src="fichas.js"></script>
+<script src="ficha.js"></script>
+</body>
+</html>

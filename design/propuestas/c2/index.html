@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Kecleon Chamber</title>
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+<style>
+/* Portada: la cámara de Kecleon. Los Pokémon de la generación están camuflados en la pared; el cursor los descubre. */
+body.home2{overflow-x:hidden}
+.camo{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;
+  -webkit-mask:radial-gradient(ellipse 44% 50% at 50% 54%,transparent 58%,#000 100%);mask:radial-gradient(ellipse 44% 50% at 50% 54%,transparent 58%,#000 100%)}
+.camo .wall{position:absolute;inset:-36px;display:grid;grid-template-columns:repeat(auto-fill,72px);grid-auto-rows:72px;justify-content:center;align-content:start}
+.camo .wall img{width:64px;height:64px;margin:4px;image-rendering:pixelated}
+.camo .ghost img{filter:brightness(0) invert(1);opacity:.055}
+:root[data-theme="light"] .camo .ghost img{filter:brightness(0);opacity:.08}
+.camo .seen{-webkit-mask:radial-gradient(circle 150px at var(--x,-999px) var(--y,-999px),#000 35%,transparent 100%);mask:radial-gradient(circle 150px at var(--x,-999px) var(--y,-999px),#000 35%,transparent 100%)}
+.home2 header.top,.home2 main{position:relative;z-index:1}
+.home2 main{min-height:calc(100vh - 64px);display:grid;place-items:center;padding:24px 20px 56px}
+.door{width:min(760px,100%);display:flex;flex-direction:column;align-items:center;text-align:center}
+.door .mark{width:96px;height:96px;color:var(--ed);transition:color .25s ease-out,transform .6s cubic-bezier(.22,1,.36,1)}
+.door .mark:hover{transform:rotate(-12deg) scale(1.05)}
+.door h1{margin:14px 0 0;font:800 clamp(34px,5vw,56px)/1 var(--head);letter-spacing:-0.03em}
+.door .bigq{width:100%;margin-top:36px;text-align:left}
+.door .rec{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:10px 0 0;padding:0;list-style:none}
+.door .rec a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px 0 6px;border:1px solid var(--rule);border-radius:999px;background:color-mix(in srgb,var(--panel) 85%,transparent);color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;transition:border-color .15s,transform .2s}
+.door .rec a:hover{border-color:var(--mut);transform:translateY(-2px)}
+.door .rec .ic{width:18px;height:18px;margin:0 2px 0 6px;color:var(--mut)}
+.door .rec-l{margin:28px 0 0;font-size:13px;color:var(--mut)}
+.door nav{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 4px;margin-top:40px}
+.door nav a{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-height:44px;padding:0 10px;color:var(--mut);text-decoration:none;font-weight:500;transition:color .2s}
+.door nav a::after{content:attr(data-t);height:0;overflow:hidden;visibility:hidden;font-weight:800}
+.door nav a:hover,.door nav a:focus-visible{color:var(--ink);font-weight:800}
+@media (max-width:760px){.camo .wall{grid-template-columns:repeat(auto-fill,56px);grid-auto-rows:56px}.camo .wall img{width:48px;height:48px}.door .mark{width:72px;height:72px}.door .bigq{margin-top:24px}.door .bigq input{font-size:24px}}
+@media (max-height:480px){.camo{display:none}.home2 main{min-height:0;place-items:start center;padding:8px 12px}.door .mark,.door h1,.door nav{display:none}.door .bigq{margin-top:4px}.door .bigq input{font-size:20px}.door .rec-l{margin-top:10px}}
+@media (prefers-reduced-motion:reduce){.camo .seen{display:none}}
+</style>
+</head>
+<body class="home2">
+<div class="camo" aria-hidden="true"><div class="wall ghost" id="ghost"></div><div class="wall seen" id="seen"></div></div>
+<header class="top" id="bar"></header>
+<main>
+  <div class="door">
+    <span id="mark"></span>
+    <h1>The Kecleon Chamber</h1>
+    <label class="bigq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/><circle cx="11.6" cy="9.4" r="2" fill="currentColor" stroke="none"/></svg><input type="search" placeholder="Charmander, Ruta 104, Piedra Trueno…" data-ed-label="Buscar en {ed}"><span class="zz" aria-hidden="true"></span></label>
+    <p class="rec-l" id="rec-l">Abiertos hace poco</p>
+    <ul class="rec" id="recent" aria-labelledby="rec-l"></ul>
+    <nav aria-label="Secciones">
+      <a href="pokedex.html" data-t="Pokédex">Pokédex</a><a href="lugares.html" data-t="Lugares">Lugares</a><a href="objeto.html" data-t="Objetos">Objetos</a><a href="movimiento.html" data-t="Movimientos">Movimientos</a><a href="eventos.html" data-t="Eventos">Eventos</a><a href="orre-pirita.html" data-t="Orre">Orre</a><a href="capturas.html" data-t="Capturas">Capturas</a><a href="cria.html" data-t="Cría">Cría</a>
+    </nav>
+  </div>
+</main>
+<script src="../datos.js"></script>
+<script src="datos-r2.js"></script>
+<script src="datos-t2.js"></script>
+<script src="c.js"></script>
+<script>
+const rec = C.recent();
+document.getElementById("recent").innerHTML = rec.map((r) => `<li><a href="${r.href}">${r.item ? C.img(C.item(r.item), "", 30) : r.icon ? C.img(C.icon(r.icon), "", 32) : r.kind === "Lugar" || r.kind === "Lugar de Orre" ? C.svg(C.I.lugar) : ""}${C.esc(r.name)}</a></li>`).join("");
+document.getElementById("rec-l").hidden = !rec.length;
+/* La pared: los 386 de la generación, en un orden mezclado pero estable. */
+const ids = KC.t2.dex.map(([n]) => n).sort((a, b) => ((a * 7919) % 386) - ((b * 7919) % 386));
+const wall = ids.concat(ids).map((n) => `<img src="${C.icon(n)}" alt="" width="64" height="64">`).join("");
+document.getElementById("ghost").innerHTML = wall;
+const seen = document.getElementById("seen");
+seen.innerHTML = wall;
+addEventListener("pointermove", (e) => { seen.style.setProperty("--x", e.clientX + 36 + "px"); seen.style.setProperty("--y", e.clientY + 36 + "px"); }, { passive: true });
+C.mountBar({ search: false });
+document.getElementById("mark").outerHTML = document.querySelector(".brand svg").outerHTML.replace("<svg", '<svg class="mark"');
+C.onEd(() => C.paint());
+</script>
+</body>
+</html>

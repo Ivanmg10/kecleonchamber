@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanzallamas · The Kecleon Chamber</title>
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+</head>
+<body>
+<header class="top" id="bar"></header>
+<main class="page">
+  <section class="head" aria-labelledby="nm">
+    <div class="stage dex item" id="stage"></div>
+    <div class="main">
+      <h1 id="nm">Lanzallamas</h1>
+      <p class="sub">Movimiento · primera generación</p>
+      <div class="chips" id="chips"></div>
+      <p class="desc">Causa daño y tiene una probabilidad del 10 % de quemar al objetivo.</p>
+      <dl class="facts">
+        <div><dt>Clase</dt><dd>Especial</dd></div>
+        <div><dt>Potencia</dt><dd>95</dd></div>
+        <div><dt>Precisión</dt><dd>100</dd></div>
+        <div><dt>PP</dt><dd>15 (máx. 24)</dd></div>
+        <div><dt>MT</dt><dd><a href="#">MT35</a></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>MT35 en <span data-ed-name>Esmeralda</span></h2>
+    <div id="mx" style="margin-top:12px"></div>
+  </section>
+
+  <section class="block">
+    <div class="bh"><h2>Lo aprenden por nivel</h2><span class="count" id="n-lv"></span></div>
+    <div class="mons" id="lv"></div>
+  </section>
+  <section class="block">
+    <div class="bh"><h2>Lo aprenden con la MT35</h2><span class="count" id="n-mt"></span></div>
+    <div class="mons" id="mt"></div>
+  </section>
+  <p class="foot">Datos: WikiDex (CC BY-SA 3.0); potencia de Gen III (desde la sexta generación es 90). Sprites: PokeAPI.</p>
+</main>
+<script src="../datos.js"></script>
+<script src="datos-r2.js"></script>
+<script src="datos-t2.js"></script>
+<script src="c.js"></script>
+<script>
+const EDS = KC.ediciones, D = KC.t2.lanzallamas, PAGE = { 4: "charmander.html", 25: "pikachu.html" };
+const CHIP = '<path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>';
+document.getElementById("chips").innerHTML = C.type("Fuego");
+document.getElementById("stage").style.setProperty("--t", "#F08030");
+document.getElementById("stage").innerHTML = C.img(C.item("tm-fire"), "MT de tipo fuego", 120);
+const mon = ([n, nm, lv]) => `<a href="${PAGE[n] || "#"}">${C.img(C.icon(n), "", 32)}<span>${nm}</span>${lv ? `<small>nv. ${lv}</small>` : ""}</a>`;
+document.getElementById("lv").innerHTML = D.lv.sort((a, b) => +a[2] - +b[2]).map(mon).join("");
+document.getElementById("mt").innerHTML = D.mt.map(mon).join("");
+document.getElementById("n-lv").textContent = D.lv.length + " Pokémon";
+document.getElementById("n-mt").textContent = D.mt.length + " Pokémon";
+const tick = `<span class="tick" role="img" aria-label="Sí">${C.TICK}</span>`;
+function render(ed) {
+  const ok = ["rubi", "zafiro", "esmeralda"].includes(ed);
+  document.getElementById("mx").innerHTML = ok
+    ? `<ul class="obt-list"><li><span class="oi">${C.svg(CHIP, "ic", "Fichas del casino")}</span><span><b><a href="#">Ciudad Malvalona</a></b><small>Casa de cambio junto al Casino, por 4000 fichas</small></span><span class="ov"></span></li></ul>`
+    : `<p class="state"><b>Sin datos en origen</b>WikiDex no dice dónde está la MT35 en ${C.ED[ed].n}.</p>`;
+}
+C.mountBar({ search: true });
+C.visit({ href: "movimiento.html", name: "Lanzallamas", kind: "Movimiento" });
+C.onEd((ed) => { render(ed); C.paint(); });
+</script>
+</body>
+</html>

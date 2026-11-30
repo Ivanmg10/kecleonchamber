@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruta 104 / Recorrido / Kecleon Chamber</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="b.css">
+</head>
+<body>
+<header class="band">
+  <div class="util">
+    <a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 1 0 8.5 8.5c0-3.3-2.4-5.6-5.4-5.6-2.5 0-4.3 1.8-4.3 4 0 1.6 1.2 2.8 2.7 2.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="17.6" cy="5.2" r="1.6" fill="currentColor"/></svg><span>Kecleon Chamber</span></a>
+    <button class="chip" type="button" aria-haspopup="listbox"><span class="lbl">Generación</span> III <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button>
+    <div class="eds" role="group" aria-label="Edición" id="eds"></div>
+    <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2"/></svg><span class="vh">Buscar</span><input type="search" placeholder="Buscar en tu partida"></label>
+    <button class="ib" type="button" data-theme-toggle aria-label="Cambiar tema"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+  </div>
+  <div class="title">
+    <div>
+      <p class="where">Capítulo 1 / hacia la <b>Medalla Piedra</b> / parada 9 de 11, tramo norte (el sur fue la 7)</p>
+      <h1>Ruta 104</h1>
+      <p>Se cruza dos veces: el tramo sur antes del Bosque Petalia y el tramo norte después, camino de Ciudad Férrica.</p>
+    </div>
+    <nav class="stops" aria-label="Paradas">
+      <span class="stop prev"><small>VIENES DE</small><b>Bosque Petalia</b></span>
+      <span class="stop next"><small>SIGUIENTE</small><b>Ciudad Férrica</b></span>
+    </nav>
+  </div>
+</header>
+<details class="itin-bar"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20c3-4 3-8 0-12M19 20c-3-4-3-8 0-12M9 4h6" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>Capítulo 1 / parada 9 de 11 / Ruta 104 (norte)<span class="more">Itinerario</span></summary><div class="itin-in" data-itin></div></details>
+
+<div class="grid">
+  <aside class="rail" id="rail" aria-label="Itinerario"></aside>
+  <main class="main">
+    <div class="tabs" role="tablist" data-tabs>
+      <button type="button" role="tab" data-tab="enc" aria-selected="true">Al llegar</button>
+      <button type="button" role="tab" data-tab="obj" aria-selected="false">Objetos</button>
+      <button type="button" role="tab" data-tab="tr" aria-selected="false">Combates</button>
+    </div>
+
+    <section class="section panel on" data-panel="enc">
+      <div class="sh"><h2>Al llegar: qué sale</h2><p id="enc-sum"></p></div>
+      <table>
+        <thead><tr><th scope="col">Pokémon</th><th scope="col" class="r">Nivel</th><th scope="col" class="r">Prob.</th></tr></thead>
+        <tbody id="enc"></tbody>
+      </table>
+    </section>
+
+    <section class="section panel" data-panel="obj">
+      <div class="sh"><h2>Objetos por tramo</h2><p id="obj-sum"></p></div>
+      <div class="cols">
+        <div><h3 style="margin:14px 0 2px;font:800 17px/1.2 var(--sans)">Tramo sur <span style="font-weight:600;color:var(--mut)">(parada 7, antes del bosque)</span></h3><ul class="check" id="obj-sur"></ul></div>
+        <div><h3 style="margin:14px 0 2px;font:800 17px/1.2 var(--sans)">Tramo norte <span style="font-weight:600;color:var(--mut)">(parada 9, estás aquí)</span></h3><ul class="check" id="obj-norte"></ul></div>
+      </div>
+      <div class="later">
+        <h3>Vuelve más tarde</h3>
+        <ul>
+          <li>${B.PIC.Corte}<b>Precisión X</b>: pasada la Chica Herminia.</li>
+          <li>${B.PIC.Surf}<b>Más PP</b>: al este del lago.</li>
+          <li>${B.PIC.Surf}<b>Ruta 105</b> y los encuentros de agua.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section panel" data-panel="tr">
+      <div class="sh"><h2>Combates</h2><p id="tr-sum"></p></div>
+      <ul class="check" id="tr"></ul>
+    </section>
+    <nav class="stopfoot" aria-label="Seguir el itinerario">
+      <div><small>VIENES DE / PARADA 8</small><b>Bosque Petalia</b><span>Sin página en el prototipo</span></div>
+      <div><small>SIGUIENTE / PARADA 10</small><b>Ciudad Férrica</b><span>Sin página en el prototipo</span></div>
+      <div><small>FIN DEL CAPÍTULO / PARADA 11</small><b>Gimnasio de Ciudad Férrica</b><span>Petra / Roca / Medalla Piedra</span></div>
+    </nav>
+  </main>
+</div>
+
+<script src="../datos.js"></script>
+<script src="b.js"></script>
+<script>
+const R = KC.ruta104, IDX = { rubi: 0, zafiro: 1, esmeralda: 2 }, N3 = ["Rubí", "Zafiro", "Esmeralda"];
+const METH = { hierba: "Hierba", surf: "Agua / con Surf", pesca: "Agua / con caña" };
+function grouped() {
+  const out = [];
+  for (const r of R.encuentros) {
+    const key = r[0] + r[1] + r[6];
+    let g = out.find((x) => x.key === key);
+    if (!g) { g = { key, m: r[0], name: r[1], cond: r[6], per: [null, null, null] }; out.push(g); }
+    r[3].forEach((on, i) => { if (on) g.per[i] = { lv: r[4], p: r[5] }; });
+  }
+  return out;
+}
+function renderEnc(ed) {
+  const i = IDX[ed] ?? 2, rows = grouped().filter((r) => r.per[i]);
+  let html = "";
+  for (const m of ["hierba", "surf", "pesca"]) {
+    const rs = rows.filter((r) => r.m === m);
+    html += `<tr><th colspan="3" scope="colgroup">${B.PIC[m]}${METH[m]}</th></tr>` + rs.map((r) => {
+      const n = r.per.filter(Boolean).length, me = r.per[i];
+      const tag = n === 1 ? `<span class="tag">solo aquí en ${N3[i]}</span>` : "";
+      const by = {}; r.per.forEach((x, k) => { if (x && k !== i && x.p !== me.p) (by[x.p] = by[x.p] || []).push(N3[k]); });
+      const alt = Object.entries(by).map(([p, e]) => `${p} % en ${e.join(" y ")}`).join(" / ");
+      return `<tr><td class="nm"><b>${r.name}</b>${tag}${r.cond ? `<span class="alt">${r.cond}</span>` : ""}${alt ? `<span class="alt">${alt}</span>` : ""}</td><td class="r">${me.lv}</td><td class="r"><b>${me.p} %</b></td></tr>`;
+    }).join("");
+  }
+  const miss = grouped().filter((r) => !r.per[i]).map((r) => r.name);
+  if (miss.length) html += `<tr><td colspan="3" class="nm"><span class="alt">No salen en ${N3[i]}: ${[...new Set(miss)].join(", ")}.</span></td></tr>`;
+  document.getElementById("enc").innerHTML = html;
+  document.getElementById("enc-sum").textContent = new Set(rows.map((r) => r.name)).size + " especies en " + N3[i];
+}
+const itemRow = (it, i) => {
+  const key = "r104-o" + i, done = !!B.marks[key];
+  const [zona, n, w, req] = it;
+  return `<li class="${done ? "done" : ""}"><input type="checkbox" id="${key}" data-mark="${key}" ${done ? "checked" : ""}><label class="box" for="${key}" aria-label="Recogido: ${B.esc(n)}"><i>${B.TICK}</i></label><span><span class="t">${B.esc(n)}</span><span class="w">${B.esc(w)}</span></span>${req ? `<span class="req">${B.PIC[req] || ""}${req}</span>` : "<span></span>"}</li>`;
+};
+function renderObj() {
+  document.getElementById("obj-sur").innerHTML = R.objetos.map((o, i) => (o[0] === "Sur" ? itemRow(o, i) : "")).join("");
+  document.getElementById("obj-norte").innerHTML = R.objetos.map((o, i) => (o[0] === "Norte" ? itemRow(o, i) : "")).join("");
+  counts();
+}
+function renderTr(ed) {
+  const set = ed === "esmeralda" ? "e" : "rz", list = R.entrenadores[set];
+  document.getElementById("tr").innerHTML = list.map(([cls, nm, money, team], i) => {
+    const key = `r104-t-${set}-${i}`, done = !!B.marks[key];
+    return `<li class="${done ? "done" : ""}"><input type="checkbox" id="${key}" data-mark="${key}" ${done ? "checked" : ""}><label class="box" for="${key}" aria-label="Vencido: ${cls} ${B.esc(nm)}"><i>${B.TICK}</i></label><span><span class="t">${cls} ${B.esc(nm)}</span><span class="team">${team.map(([p, lv]) => `${p} nv. ${lv}`).join(" / ")}</span></span><span class="money">${money} ₽</span></li>`;
+  }).join("");
+  counts();
+}
+function counts() {
+  const o = R.objetos.filter((_, i) => B.marks["r104-o" + i]).length;
+  document.getElementById("obj-sum").textContent = `${o} de ${R.objetos.length} recogidos`;
+  const set = B.ed === "esmeralda" ? "e" : "rz", n = R.entrenadores[set].length;
+  const t = R.entrenadores[set].filter((_, i) => B.marks[`r104-t-${set}-${i}`]).length;
+  document.getElementById("tr-sum").textContent = `${t} de ${n} vencidos en ${set === "e" ? "Esmeralda" : "Rubí y Zafiro"}`;
+}
+document.addEventListener("marks", counts);
+document.getElementById("eds").innerHTML = B.edsHTML(R.ediciones);
+if (!R.ediciones.includes(B.ed)) B.setEd("esmeralda");
+document.querySelector(".later ul").innerHTML = document.querySelector(".later ul").innerHTML.replace(/\$\{B\.PIC\.(\w+)\}/g, (_, k) => B.PIC[k]);
+B.onEd((ed) => { renderEnc(ed); renderTr(ed); document.getElementById("rail").innerHTML = B.railHTML("Ruta 104"); B.fillItin("Ruta 104"); B.paint(); });
+document.addEventListener("marks", () => { document.getElementById("rail").innerHTML = B.railHTML("Ruta 104"); B.fillItin("Ruta 104"); B.paint(); });
+renderObj();
+</script>
+</body>
+</html>

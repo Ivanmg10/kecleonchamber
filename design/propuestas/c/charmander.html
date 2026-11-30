@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charmander · La Cámara · Kecleon Chamber</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+<style>
+.st{display:grid;grid-template-columns:100px 44px minmax(0,1fr);gap:12px;align-items:center;padding:8px 14px;border-bottom:1px solid var(--rule)}
+.st:last-child{border-bottom:0}
+.st .v{text-align:right;font-family:var(--mono)}
+.st .b{height:8px;border-radius:4px;background:var(--panel2);overflow:hidden}
+.st .b i{display:block;height:100%;background:var(--ink)}
+.statbox{border:1px solid var(--rule);border-radius:10px;background:var(--panel)}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 1 0 8.5 8.5c0-3.3-2.4-5.6-5.4-5.6-2.5 0-4.3 1.8-4.3 4 0 1.6 1.2 2.8 2.7 2.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="17.6" cy="5.2" r="1.5" fill="currentColor"/></svg><span>Kecleon Chamber</span></a>
+  <label class="q"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2"/></svg><span class="vh">Buscar en la colección</span><input type="search" placeholder="Busca en la colección: Pokémon, lugar, objeto…"><kbd>/</kbd></label>
+  <div class="right">
+    <button class="gen" type="button" aria-haspopup="listbox"><span class="lbl">Gen</span> III</button>
+    <div class="eds" role="group" aria-label="Edición" id="eds"></div>
+    <button class="ib" type="button" data-theme-toggle aria-label="Cambiar tema"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+  </div>
+</header>
+<nav class="facets" aria-label="Filtros">
+  <a class="facet" href="#" aria-pressed="true">Pokémon <b>386</b></a>
+  <a class="facet" href="#">En la Pokédex de mi edición</a>
+  <a class="facet" href="#">Solo por intercambio</a>
+  <a class="facet" href="#">Tipo fuego</a>
+  <a class="facet" href="#">Iniciales</a>
+</nav>
+
+<div class="explorer">
+  <aside class="list" aria-label="Pokédex nacional" id="list"></aside>
+  <main class="record">
+    <a class="backlist" href="#">← Pokédex nacional</a>
+    <section class="label" aria-label="Registro">
+      <span class="frame" aria-hidden="true">sprite<br><span data-ed-name>Esmeralda</span></span>
+      <div>
+        <h1>Charmander</h1>
+        <p>Pokémon Lagartija, tipo fuego. Uno de los tres iniciales de Kanto.</p>
+        <p class="src">Fuente: WikiDex</p>
+      </div>
+      <span class="catno">004<small>Pokédex nacional</small></span>
+    </section>
+    <dl class="fields">
+      <div><dt>Tipo</dt><dd>Fuego</dd></div>
+      <div><dt>Habilidad</dt><dd>Mar Llamas</dd></div>
+      <div><dt>Grupos huevo</dt><dd>Monstruo · Dragón</dd></div>
+      <div><dt>Evolución</dt><dd>→ <a href="#">Charmeleon</a> nv. 16 → <a href="#">Charizard</a> nv. 36</dd></div>
+    </dl>
+
+    <div class="tabs" role="tablist" data-tabs>
+      <button type="button" role="tab" data-tab="obt" aria-selected="true">Obtención</button>
+      <button type="button" role="tab" data-tab="mov" aria-selected="false">Movimientos</button>
+      <button type="button" role="tab" data-tab="dat" aria-selected="false">Datos</button>
+    </div>
+
+    <section class="block on" data-panel="obt">
+      <div class="bh"><h2>Obtención por edición</h2><span class="legend"><i></i>distinto a tu edición</span></div>
+      <div class="mx-wrap"><table class="mx" id="mx-obt"></table></div>
+    </section>
+
+    <section class="block" data-panel="mov">
+      <div class="bh"><h2>Movimientos por nivel</h2><p id="mov-sum"></p></div>
+      <div class="mx-wrap"><table class="mx" id="mx-mov"></table></div>
+    </section>
+
+    <section class="block" data-panel="dat">
+      <div class="bh"><h2>Características</h2><p id="stat-sum"></p></div>
+      <div class="cols2">
+        <div class="statbox" id="stats"></div>
+        <dl class="fields" style="grid-template-columns:repeat(2,minmax(0,1fr));margin-top:0">
+          <div><dt>Sexo</dt><dd>87,5 % ♂ · 12,5 % ♀</dd></div>
+          <div><dt>Peso · altura</dt><dd>8,5 kg · 0,6 m</dd></div>
+          <div><dt>Categoría</dt><dd>Pokémon Lagartija</dd></div>
+          <div><dt>MT y MO en Gen III</dt><dd id="mt-n"></dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script src="../datos.js"></script>
+<script src="c.js"></script>
+<script>
+const CH = KC.charmander, EDS = KC.ediciones;
+const grp = (k) => (k === "rojofuego" || k === "verdehoja" ? "rfvh" : "rze");
+function head(ed, label) { return `<thead><tr><th scope="col">${label}</th>${EDS.map((e) => `<th scope="col" class="${e.k === ed ? "me" : "other"}">${e.ab}</th>`).join("")}</tr></thead>`; }
+const cells = (vals, ed) => C.cells(vals, EDS.findIndex((e) => e.k === ed));
+function render(ed) {
+  const ob = EDS.map((e) => CH.obtencion[e.k]);
+  document.getElementById("mx-obt").innerHTML = head(ed, "Dato") + "<tbody>"
+    + `<tr><th scope="row">Método</th>${cells(ob.map((o) => o.metodo), ed)}</tr>`
+    + `<tr><th scope="row">Dónde</th>${cells(ob.map((o) => (o.esta ? "Pueblo Paleta" : "desde RF o VH")), ed)}</tr>`
+    + `<tr><th scope="row">Nivel</th>${cells(ob.map((o) => o.nivel || "—"), ed)}</tr>`
+    + `<tr><th scope="row">En su Pokédex regional</th>${cells(EDS.map((e) => (grp(e.k) === "rfvh" ? "#004" : "no")), ed)}</tr></tbody>`;
+  const names = [];
+  [...CH.movimientos.rze, ...CH.movimientos.rfvh].forEach((m) => { if (!names.includes(m[1])) names.push(m[1]); });
+  const lvl = (k, n) => { const m = CH.movimientos[grp(k)].find((x) => x[1] === n); return m ? String(m[0]) : "—"; };
+  const rows = names.map((n) => ({ n, vals: EDS.map((e) => lvl(e.k, n)) })).sort((a, b) => (parseInt(a.vals.find((v) => v !== "—")) || 0) - (parseInt(b.vals.find((v) => v !== "—")) || 0));
+  const diffs = rows.filter((r) => !r.vals.every((v) => v === r.vals[0])).length;
+  document.getElementById("mx-mov").innerHTML = head(ed, "Movimiento · nivel") + "<tbody>" + rows.map((r) => `<tr><th scope="row">${r.n}</th>${cells(r.vals, ed)}</tr>`).join("") + "</tbody>";
+  document.getElementById("mov-sum").textContent = diffs + " movimientos cambian entre ediciones";
+}
+function once() {
+  document.getElementById("stat-sum").textContent = "Total " + CH.stats.reduce((a, [, v]) => a + v, 0);
+  document.getElementById("mt-n").textContent = CH.mtGen3.length;
+}
+document.getElementById("stats").innerHTML = CH.stats.map(([k, v]) => `<div class="st"><span>${k}</span><span class="v">${v}</span><span class="b" aria-hidden="true"><i style="width:${Math.round(v / 160 * 100)}%"></i></span></div>`).join("");
+const DEX = [[1, "Bulbasaur"], [2, "Ivysaur"], [3, "Venusaur"], [4, "Charmander"], [5, "Charmeleon"], [6, "Charizard"], [7, "Squirtle"], [8, "Wartortle"], [9, "Blastoise"]];
+document.getElementById("list").innerHTML = `<h2>Pokédex nacional <span class="mono">386</span></h2><ul>` + DEX.map(([n, nm]) => `<li><a href="${n === 4 ? "charmander.html" : "#"}" ${n === 4 ? 'aria-current="page"' : ""}><span class="no">#${String(n).padStart(3, "0")}</span><span class="nm">${nm}</span><span class="tag"></span></a></li>`).join("") + `</ul>`;
+document.getElementById("eds").innerHTML = C.edsHTML();
+once();
+C.onEd((ed) => { render(ed); C.paint(); });
+</script>
+</body>
+</html>

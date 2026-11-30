@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piedra Trueno · The Kecleon Chamber</title>
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+</head>
+<body>
+<header class="top" id="bar"></header>
+<main class="page">
+  <section class="head" aria-labelledby="nm">
+    <div class="stage dex item" id="stage"></div>
+    <div class="main">
+      <h1 id="nm">Piedra Trueno</h1>
+      <p class="sub">Objeto · se usa desde la Bolsa</p>
+      <p class="desc">Al ser usada desde la bolsa con ciertas especies de Pokémon, la Piedra Trueno permite que estas evolucionen, tras lo cual se consume. No se puede cancelar la evolución.</p>
+      <dl class="facts">
+        <div><dt>Compra</dt><dd>2100 ₽ en RF y VH</dd></div>
+        <div><dt>Venta</dt><dd>1500 ₽</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>Dónde se consigue en <span data-ed-name>Esmeralda</span></h2>
+    <div id="mx" style="margin-top:12px"></div>
+  </section>
+
+  <section class="block">
+    <h2>Hace evolucionar</h2>
+    <div class="evo" style="margin-top:12px"><div class="evo-row" id="evoobj" style="justify-content:flex-start;gap:24px;flex-wrap:wrap"></div></div>
+  </section>
+  <p class="foot">Datos: WikiDex (CC BY-SA 3.0). Sprites: PokeAPI (los de objetos, de la quinta generación).</p>
+</main>
+<script src="../datos.js"></script>
+<script src="datos-r2.js"></script>
+<script src="c.js"></script>
+<script>
+const EDS = KC.ediciones, SHOP = '<path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>', TRADE = '<path d="M4 8h14m-4-4 4 4-4 4M20 16H6m4-4-4 4 4 4"/>';
+const ROWS = [
+  { ic: C.svg(C.I.lugar, "ic", "En el suelo"), t: "Malvalanova", d: "Junto al generador principal", per: ["rubi", "zafiro", "esmeralda"] },
+  { ic: C.svg(TRADE, "ic", "Intercambio"), t: "Ruta 124", d: "Intercambio por una parte amarilla con el cazatesoros", per: ["rubi", "zafiro", "esmeralda"] },
+  { ic: C.svg(SHOP, "ic", "Tienda"), t: "Centro Comercial de Azulona", d: "A la venta por 2100 ₽", per: ["rojofuego", "verdehoja"] },
+  { ic: C.svg(C.I.lugar, "ic", "En el suelo"), t: "Central Energía", d: "", per: ["rojofuego", "verdehoja"] }
+];
+const tick = `<span class="tick" role="img" aria-label="Sí">${C.TICK}</span>`;
+function render(ed) {
+  document.getElementById("stage").innerHTML = C.img(C.item("thunder-stone"), "", 120);
+  const rows = ROWS.filter((r) => r.per.includes(ed));
+  document.getElementById("mx").innerHTML = rows.length
+    ? `<ul class="obt-list">` + rows.map((r) => `<li><span class="oi">${r.ic}</span><span><b><a href="${r.href || "#"}">${r.t}</a></b>${r.d ? `<small>${r.d}</small>` : ""}</span><span class="ov"></span></li>`).join("") + `</ul>`
+    : `<p class="state"><b>No está en este juego</b>No se consigue en ${C.ED[ed].n}.</p>`;
+  const pair = (a, an, b, bn) => `<a class="evo-card" href="${an === 25 ? "pikachu.html" : "#"}">${C.img(C.sprite(an, ed), "", 64)}<span class="evo-n"><b>${a}</b></span></a><div class="evo-link"><span class="evo-cond">${C.img(C.item("thunder-stone"), "", 30)}Piedra Trueno</span><span class="evo-zz" aria-hidden="true"><span class="zz"></span>${C.svg(C.I.flecha)}</span></div><a class="evo-card" href="#">${C.img(C.sprite(bn, ed), "", 64)}<span class="evo-n"><b>${b}</b></span></a>`;
+  document.getElementById("evoobj").innerHTML = `<div class="evo-row">${pair("Pikachu", 25, "Raichu", 26)}</div><div class="evo-row">${pair("Eevee", 133, "Jolteon", 135)}</div>`;
+}
+C.mountBar({ search: true });
+C.visit({ href: "objeto.html", name: "Piedra Trueno", kind: "Objeto", item: "thunder-stone" });
+C.onEd((ed) => { render(ed); C.paint(); });
+</script>
+</body>
+</html>

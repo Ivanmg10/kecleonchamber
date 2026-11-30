@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eventos de la tercera generación · The Kecleon Chamber</title>
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+</head>
+<body>
+<header class="top" id="bar"></header>
+<main class="page">
+  <h1>Eventos de la tercera generación</h1>
+  <p class="sub">Muestra de 12 de los 53 que recoge WikiDex</p>
+  <div class="toolbar" role="group" aria-label="Filtrar por región" id="filters"></div>
+  <div class="evlist" id="list"></div>
+  <p class="foot">Datos: WikiDex (CC BY-SA 3.0). Sprites: PokeAPI.</p>
+</main>
+<script src="../datos.js"></script>
+<script src="datos-r2.js"></script>
+<script src="datos-t2.js"></script>
+<script src="c.js"></script>
+<script>
+const EV = KC.t2.eventos;
+const GAMES = { RZE: "R Z E", RZ: "R Z", E: "E", RfVh: "RF VH", Channel: "Channel" };
+const no = (s) => !s || /^(No realizado|No disponible|Desconocido)$/i.test(s);
+let reg = "";
+function render() {
+  document.getElementById("filters").innerHTML = [["", "Todas las regiones"], ["eu", "Repartidos en Europa"], ["jp", "En Japón"], ["am", "En América"]]
+    .map(([k, l]) => `<button type="button" class="facet" data-reg="${k}" aria-pressed="${reg === k}">${l}</button>`).join("");
+  document.getElementById("list").innerHTML = EV.filter((e) => !reg || !no(e[reg])).map((e) => {
+    const mons = [...new Map(e.fichas.filter((f) => f.n).map((f) => [f.n, f])).values()];
+    const lv = [...new Set(mons.map((f) => f.nivel))];
+    return `<a class="ev" href="${e.nombre.startsWith("Mew del aura") ? "evento.html" : "#"}">
+      <span><b>${e.nombre}</b><span class="games">${e.flags.map((f) => `<span class="gtag">${GAMES[f] || f}</span>`).join("")}</span></span>
+      <span class="icons">${mons.slice(0, 8).map((f) => C.img(C.icon(f.n), f.p, 32)).join("")}${mons.length > 8 ? `<em>+${mons.length - 8}</em>` : ""}${mons.length ? `<em>${lv.length === 1 ? "nv. " + lv[0] : ""}</em>` : `<em>Objeto de evento</em>`}</span>
+      <dl class="reg"><dt>EU</dt><dd class="${no(e.eu) ? "no" : "eu"}" title="${e.eu || ""}">${no(e.eu) ? "No se repartió" : e.eu}</dd><dt>JP</dt><dd class="${no(e.jp) ? "no" : ""}" title="${e.jp || ""}">${no(e.jp) ? "No se repartió" : e.jp}</dd><dt>AM</dt><dd class="${no(e.am) ? "no" : ""}" title="${e.am || ""}">${no(e.am) ? "No se repartió" : e.am}</dd></dl>
+    </a>`;
+  }).join("");
+}
+document.addEventListener("click", (e) => { const b = e.target.closest("[data-reg]"); if (b) { reg = b.dataset.reg; render(); document.querySelector(`[data-reg="${reg}"]`).focus(); } });
+C.mountBar({ search: true });
+C.onEd(() => { render(); C.paint(); });
+</script>
+</body>
+</html>

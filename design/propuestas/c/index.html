@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kecleon Chamber · La Cámara</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<link rel="stylesheet" href="c.css">
+<style>
+.bigq{display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:0 18px;min-height:60px;margin-top:22px;max-width:820px}
+.bigq svg{width:22px;height:22px;color:var(--mut)}
+.bigq input{flex:1;min-width:0;border:0;background:transparent;outline:none;font-size:19px}
+.duo{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;margin-top:40px}
+.recent ul{list-style:none;margin:0;padding:0;border:1px solid var(--rule);border-radius:10px;background:var(--panel);overflow:hidden}
+.recent li a{display:grid;grid-template-columns:90px minmax(0,1fr);gap:10px;padding:12px 16px;border-bottom:1px solid var(--rule);color:var(--ink);text-decoration:none}
+.recent li:last-child a{border-bottom:0}
+.recent li a:hover{background:var(--panel2)}
+.recent .no{font-size:13px;color:var(--mut)}
+.recent b{display:block}
+.recent span.w{font-size:13px;color:var(--mut)}
+.duo .recent{margin-top:0}
+body.is-home .top .q{visibility:hidden}
+@media (max-width: 900px){.duo{grid-template-columns:minmax(0,1fr)}}
+@media (max-height: 480px){.bigq{display:none}.duo{display:none}body.is-home .top .q{visibility:visible}}
+@media (max-width: 760px){body.is-home .top .q{display:none}}
+@media (max-height: 480px) and (max-width: 620px){.bigq{display:flex;min-height:42px;margin-top:6px}.drawers{margin-top:16px}.bigq input{font-size:16px}}
+</style>
+</head>
+<body class="is-home">
+<header class="top">
+  <a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 1 0 8.5 8.5c0-3.3-2.4-5.6-5.4-5.6-2.5 0-4.3 1.8-4.3 4 0 1.6 1.2 2.8 2.7 2.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="17.6" cy="5.2" r="1.5" fill="currentColor"/></svg><span>Kecleon Chamber</span></a>
+  <label class="q"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2"/></svg><span class="vh">Buscar en la colección</span><input type="search" placeholder="Busca en la colección"><kbd>/</kbd></label>
+  <div class="right">
+    <button class="gen" type="button" aria-haspopup="listbox"><span class="lbl">Gen</span> III</button>
+    <div class="eds" role="group" aria-label="Edición" id="eds"></div>
+    <button class="ib" type="button" data-theme-toggle aria-label="Cambiar tema"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+  </div>
+</header>
+
+<main class="home">
+  <h1>La Cámara</h1>
+  <p class="intro">Toda la Generación III catalogada, juego a juego. Abre un cajón o busca, y compara lo que cambia entre <span data-ed-name>Esmeralda</span> y el resto.</p>
+  <label class="bigq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2"/></svg><span class="vh">Buscar</span><input type="search" placeholder="Charmander, Ruta 104, Piedra Trueno…"></label>
+
+  <nav class="edfilters" aria-label="Filtros de tu edición">
+    <span>En <span data-ed-name>Esmeralda</span>:</span>
+    <a class="facet" href="ruta-104.html">Solo en tu edición</a>
+    <a class="facet" href="charmander.html">Por intercambio</a>
+    <a class="facet" href="ruta-104.html">Necesitan Surf</a>
+    <a class="facet" href="ruta-104.html">Objetos ocultos</a>
+  </nav>
+
+  <ol class="register" aria-label="Cajones de la colección">
+    <li><span class="rn" aria-hidden="true">01</span><div><h2><a href="charmander.html">Pokémon</a></h2><p class="what">Cómo se consigue en cada edición, movimientos y lo que cambia.</p></div><p class="cnt"><b>202</b>en la Pokédex de Hoenn</p><ul><li><a href="charmander.html">Charmander</a></li><li><a href="#">Poochyena</a></li><li><a href="#">Marill</a></li></ul></li>
+    <li><span class="rn" aria-hidden="true">02</span><div><h2><a href="ruta-104.html">Lugares</a></h2><p class="what">Encuentros, objetos y entrenadores por edición.</p></div><p class="cnt"><b>74</b>en Hoenn</p><ul><li><a href="ruta-104.html">Ruta 104</a></li><li><a href="#">Bosque Petalia</a></li><li><a href="#">Cueva Granito</a></li></ul></li>
+    <li><span class="rn" aria-hidden="true">03</span><div><h2><a href="#">Objetos</a></h2><p class="what">Dónde se consigue cada uno en cada juego.</p></div><p class="cnt"><b>196</b>nuevos en Gen III</p><ul><li><a href="#">MT y MO</a></li><li><a href="#">Bayas</a></li><li><a href="#">Piedras evolutivas</a></li></ul></li>
+    <li><span class="rn" aria-hidden="true">04</span><div><h2><a href="#">Movimientos</a></h2><p class="what">Con sus valores de la tercera generación.</p></div><p class="cnt"><b>354</b>en Gen III</p><ul><li><a href="#">Por tipo</a></li><li><a href="#">De tutor</a></li></ul></li>
+    <li><span class="rn" aria-hidden="true">05</span><div><h2><a href="#">Eventos</a></h2><p class="what">Distribuciones: fechas, región y Pokémon repartidos.</p></div><p class="cnt">Lista pendiente de cargar</p><ul><li><a href="#">Eventos de la tercera generación</a></li></ul></li>
+    <li><span class="rn" aria-hidden="true">06</span><div><h2><a href="#">Orre</a></h2><p class="what">Pokémon oscuros, lugares y entrenadores.</p></div><p class="cnt"><b>2</b>juegos: Colosseum y XD</p><ul><li><a href="#">Pueblo Pirita</a></li><li><a href="#">Pokémon oscuros</a></li></ul></li>
+  </ol>
+
+  <section class="duo">
+    <div>
+      <div class="bh"><h2>Lo que cambia en tu edición</h2><span class="legend"><i></i>distinto a tu edición</span></div>
+      <div class="mx-wrap"><table class="mx" id="mx-diff"></table></div>
+    </div>
+    <div class="recent">
+      <div class="bh"><h2>Abiertos hace poco</h2></div>
+      <ul>
+        <li><a href="ruta-104.html"><span class="no">Lugar</span><span><b>Ruta 104</b><span class="w">Ruta de Hoenn</span></span></a></li>
+        <li><a href="charmander.html"><span class="no">Pokémon 004</span><span><b>Charmander</b><span class="w">No está en Hoenn</span></span></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<script src="../datos.js"></script>
+<script src="c.js"></script>
+<script>
+function render(ed) {
+  const i = { rubi: 0, zafiro: 1, esmeralda: 2 }[ed];
+  const R = KC.ruta104, lider = KC.hoenn.gimnasios[7].lider;
+  const rows = [["Líder del octavo gimnasio", ["rubi", "zafiro", "esmeralda"].map((k) => lider[k])]];
+  for (const g of C.groupEnc(R.encuentros)) {
+    const v = g.per.map((x) => (x ? x.p + " %" : "—"));
+    if (!v.every((x) => x === v[0])) rows.push([`Ruta 104: ${g.name}`, v]);
+  }
+  rows.push(["Ruta 104: entrenadores", [R.entrenadores.rz.length, R.entrenadores.rz.length, R.entrenadores.e.length].map(String)]);
+  document.getElementById("mx-diff").innerHTML = `<thead><tr><th scope="col">Dato</th>${["R", "Z", "E"].map((c, k) => `<th scope="col" class="${k === i ? "me" : "other"}">${c}</th>`).join("")}</tr></thead><tbody>`
+    + rows.map(([n, v]) => `<tr><th scope="row">${n}</th>${C.cells(v, i)}</tr>`).join("") + `</tbody>`;
+}
+document.getElementById("eds").innerHTML = C.edsHTML(["rubi", "zafiro", "esmeralda"]);
+if (!["rubi", "zafiro", "esmeralda"].includes(C.ed)) C.setEd("esmeralda");
+C.onEd((ed) => { render(ed); C.paint(); });
+</script>
+</body>
+</html>
