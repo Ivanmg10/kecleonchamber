@@ -39,7 +39,7 @@ Coge el contenido de WikiDex y lo reorganiza alrededor de **la partida que está
 - Nunca se inventa un dato. Lo que no existe en un juego se dice ("no está en este juego"); lo que WikiDex no trae se dice ("sin datos en origen"); lo que no se pudo estructurar se muestra con su texto original.
 - Las imágenes de localizaciones pertenecen a un juego concreto y solo se enseñan en ese juego.
 - Sprites por juego de PokeAPI/sprites.
-- Stack actual: Next.js 16 (App Router) + React 19 + TypeScript + Tailwind 4. La app se rehace desde cero en este repo (issue #2).
+- Stack: Next.js 16.4 (App Router) + React 19 + TypeScript, con CSS propio (tokens de `DESIGN.md` y CSS Modules). Capturas y marcas en Neon (Postgres) vía Vercel, tras una clave privada. La app se rehace desde cero en este repo (issue #2).
 
 ## Brand Commitments
 
