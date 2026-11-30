@@ -168,3 +168,17 @@ test("juegosDeCelda: formatos de columna y de «Edición»", () => {
   assert.deepEqual(lista("{{gen|2}} {{gen|3}}", null), ["cristal", "esmeralda", "oro", "plata", "rojofuego", "rubi", "verdehoja", "zafiro"])
   assert.deepEqual(lista("", 3), [])
 })
+
+test("Charizard: una fila de tutor solo de juegos posteriores a Gen V ni se resuelve ni avisa", () => {
+  const pedidos = new Set<string>()
+  const { avisos } = parsearAprendizaje(
+    { titulo: "Charizard", revid: 1, wikitext: fixture("Charizard") }, null, new Map(), mtVacio(), (n) => (pedidos.add(n), null), () => true, 1,
+  )
+  // «Despejar» solo lleva {{USUL}}, «Ala bis» solo {{EpEc}} y «Puño certero» solo {{ROZA}}/{{USUL}}.
+  for (const n of ["Despejar", "Ala bis", "Puño certero"]) {
+    assert.ok(!pedidos.has(n), n)
+    assert.ok(!avisos.some((a) => a.includes(n)), n)
+  }
+  // Las filas que sí cubren Gen I-V siguen avisando si no se resuelven.
+  assert.ok(pedidos.size > 0 && avisos.some((a) => a.includes("movimiento sin resolver")))
+})

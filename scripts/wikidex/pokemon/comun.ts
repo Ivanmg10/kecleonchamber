@@ -42,7 +42,7 @@ function sinPlantillas(s: string): string {
     out += s.slice(cursor, p.inicio)
     cursor = p.fin
     const elegido =
-      p.nombre === "N" ? p.posicionales[1] : p.nombre === "EnlaceHaEs" ? p.posicionales[2] : p.nombre === "T" ? p.posicionales[0] : ""
+      p.nombre === "N" || p.nombre === "NombreHaEs" ? p.posicionales[1] : p.nombre === "EnlaceHaEs" ? p.posicionales[2] : p.nombre === "T" ? p.posicionales[0] : ""
     if (elegido) out += sinPlantillas(elegido)
   }
   return out + s.slice(cursor)
@@ -76,6 +76,7 @@ export function rango(titulo: string): { desde: number; hasta: number | null } |
   // Los rangos se buscan en cualquier punto del título (p. ej. el title de un <sup>); una sola generación, solo si es el título entero.
   if ((m = new RegExp(`\\ba partir de (?:la )?${ORD}\\b`).exec(t))) return { desde: o(m[1]), hasta: null }
   if ((m = new RegExp(`\\b(?:de|desde) (?:la )?${ORD} (?:a|hasta) (?:la )?${ORD}\\b`).exec(t))) return { desde: o(m[1]), hasta: o(m[2]) }
+  if ((m = new RegExp(`\\bdesde (?:la )?${ORD}(?: generacion)? hasta (?!(?:la )?${ORD}\\b)`).exec(t))) return { desde: o(m[1]), hasta: null }
   if ((m = new RegExp(`\\b${ORD} y (?:la )?${ORD}\\b`).exec(t))) return { desde: o(m[1]), hasta: o(m[2]) }
   if ((m = new RegExp(`\\bhasta (?:la )?${ORD}\\b`).exec(t))) return { desde: 1, hasta: o(m[1]) }
   if ((m = new RegExp(`\\bantes de (?:la )?${ORD}\\b`).exec(t))) return { desde: 1, hasta: o(m[1]) - 1 }
@@ -206,8 +207,8 @@ export function tablas(wikitexto: string, clase: string): { inicio: number; cabe
   for (let i = 0; i < lineas.length; i++) {
     const t = lineas[i].trimStart()
     if (!t.startsWith("{|")) continue
-    const cl = /class\s*=\s*"([^"]*)"/.exec(t)
-    if (!cl || !cl[1].includes(clase)) continue
+    const cl = /class\s*=\s*"([^"]*)"/i.exec(t)
+    if (!cl || !cl[1].toLowerCase().includes(clase.toLowerCase())) continue
     let prof = 1
     let j = i + 1
     for (; j < lineas.length; j++) {

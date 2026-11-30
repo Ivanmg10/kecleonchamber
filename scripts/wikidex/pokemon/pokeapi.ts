@@ -8,6 +8,7 @@ import { normalizar } from "./comun"
 export const ARCHIVOS = [
   "version_groups", "pokemon", "pokemon_forms", "pokemon_form_names", "pokemon_species", "pokemon_stats",
   "pokemon_types", "pokemon_types_past", "moves", "move_names", "move_changelog", "pokemon_moves", "items", "item_names",
+  "pokemon_dex_numbers",
 ] as const
 export type Archivo = (typeof ARCHIVOS)[number]
 
@@ -113,6 +114,8 @@ export interface PokeApi {
   nombresForma: Map<number, Map<number, string>>
   /** item_names idioma 7, normalizado → items.identifier. */
   objetoPorNombre: Map<string, string>
+  /** pokemon_dex_numbers: "especie:pokedex" → número. */
+  numerosRegionales: Map<string, number>
 }
 
 export async function cargarPokeApi(dir: string = DIR_POKEAPI): Promise<PokeApi> {
@@ -132,6 +135,7 @@ export async function cargarPokeApi(dir: string = DIR_POKEAPI): Promise<PokeApi>
     const identificador = identificadorObjeto.get(f.item_id)
     if (f.local_language_id === "7" && identificador) objetoPorNombre.set(normalizar(f.name), identificador)
   }
+  const numerosRegionales = new Map(tablas.pokemon_dex_numbers.map((f) => [f.species_id + ":" + f.pokedex_id, Number(f.pokedex_number)]))
   return {
     tablas,
     versionGroups,
@@ -140,6 +144,7 @@ export async function cargarPokeApi(dir: string = DIR_POKEAPI): Promise<PokeApi>
     formaPorIdentificador: new Map(tablas.pokemon_forms.map((f) => [f.identifier, f])),
     nombresForma,
     objetoPorNombre,
+    numerosRegionales,
   }
 }
 
@@ -201,4 +206,18 @@ export function variantes(api: PokeApi, nacional: number): { nombre: string; spr
 
 export function spriteObjeto(api: PokeApi, nombreEs: string): string | null {
   return api.objetoPorNombre.get(normalizar(nombreEs)) ?? null
+}
+
+/** pokedex_id de PokeAPI que corresponde a la pokédex regional de cada juego. */
+export const POKEDEX_JUEGO: Partial<Record<ClaveJuego, number>> = {
+  rojo: 2, azul: 2, amarillo: 2, rojofuego: 2, verdehoja: 2,
+  oro: 3, plata: 3, cristal: 3,
+  rubi: 4, zafiro: 4, esmeralda: 4,
+  diamante: 5, perla: 5, platino: 6,
+  heartgold: 7, soulsilver: 7,
+  negro: 8, blanco: 8, negro2: 9, blanco2: 9,
+}
+
+export function numeroRegional(api: PokeApi, especieId: number, pokedexId: number): number | null {
+  return api.numerosRegionales.get(especieId + ":" + pokedexId) ?? null
 }

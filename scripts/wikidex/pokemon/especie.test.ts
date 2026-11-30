@@ -177,3 +177,15 @@ test("una nota que la regex no resuelve va al modelo; con respuesta se aplica y 
   assert.deepEqual(datos(p, 2).tipos, ["normal"])
   assert.equal(con.avisos.length, 0)
 })
+
+test("Meditite: «En todos los juegos excepto…» es un título neutro y «En Leyendas…» sigue descartado", () => {
+  const p = parsear("Meditite").r.pokemon[0]
+  assert.deepEqual(stats(p, 3), { ps: 30, ataque: 40, defensa: 55, velocidad: 60, ataqueEsp: 40, defensaEsp: 55 })
+  assert.equal(stats(p, 5).ataque, 40)
+})
+
+test("Medicham: «Características habituales» es neutro y la Mega queda fuera", () => {
+  const p = parsear("Medicham").r.pokemon[0]
+  assert.deepEqual(stats(p, 3), { ps: 60, ataque: 60, defensa: 75, velocidad: 80, ataqueEsp: 60, defensaEsp: 75 })
+  assert.deepEqual(stats(p, 5), stats(p, 3))
+})

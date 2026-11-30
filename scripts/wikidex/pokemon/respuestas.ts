@@ -160,6 +160,10 @@ export function tramosPorRegex(nota: string, campo: CampoNota, actual: unknown):
       const v = normalizarTipo(m[2])
       return v ? [{ desde: o(m[1]), hasta: o(m[1]), valor: v }] : null
     }
+    if ((m = new RegExp(`^antes de la ${ORD} generacion\\b.*tipo (\\w+)`).exec(t))) {
+      const v = normalizarTipo(m[2])
+      return v ? [{ desde: 1, hasta: o(m[1]) - 1, valor: v }] : null
+    }
     return null
   }
   if (campo === "tipos") {
@@ -171,15 +175,16 @@ export function tramosPorRegex(nota: string, campo: CampoNota, actual: unknown):
       if (!x || !y || !hoy.includes(y)) return null
       return [{ desde: 1, hasta: o(m[3]) - 1, valor: hoy.map((v) => (v === y ? x : v)) }]
     }
-    if ((m = new RegExp(`el tipo (\\w+) se (?:agrego|agrega|anadio) (?:a partir de|en) la ${ORD}`).exec(t))) {
+    if ((m = new RegExp(`el tipo (\\w+) se (?:le )?(?:agrego|agrega|anadio) (?:a partir de|en) la ${ORD}`).exec(t))) {
       const x = normalizarTipo(m[1])
       if (!x || !hoy.includes(x)) return null
       return [{ desde: 1, hasta: o(m[2]) - 1, valor: hoy.filter((v) => v !== x) }]
     }
     return null
   }
-  // habilidad, grupohuevo
-  if ((m = new RegExp(`^(antes de|hasta) la ${ORD} generacion`).exec(t))) {
+  // habilidad, grupohuevo. Un "antes de" en una habilidad dice cuál tenía, no que no la tuviera: va al modelo.
+  // En grupohuevo solo vale si la nota dice "solo" (antes pertenecía únicamente a otro grupo).
+  if (campo === "grupohuevo" && /\bsolo\b/.test(t) && (m = new RegExp(`^(antes de|hasta) la ${ORD} generacion`).exec(t))) {
     return [{ desde: 1, hasta: m[1] === "hasta" ? o(m[2]) : o(m[2]) - 1, valor: null }]
   }
   if (!/\d/.test(t) && (m = new RegExp(`\\b(?:a partir de|en) la ${ORD}\\b`).exec(t))) {

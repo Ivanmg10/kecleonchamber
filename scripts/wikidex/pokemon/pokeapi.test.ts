@@ -4,7 +4,7 @@ import os from "node:os"
 import path from "node:path"
 import { test } from "node:test"
 import {
-  ARCHIVOS, cargarPokeApi, descargarCsv, generacionForma, idPokemon, leerCsv, ordenVersionForma, spriteObjeto, variantes,
+  ARCHIVOS, cargarPokeApi, descargarCsv, generacionForma, idPokemon, leerCsv, numeroRegional, ordenVersionForma, POKEDEX_JUEGO, spriteObjeto, variantes,
 } from "./pokeapi"
 
 const DIR = path.join(__dirname, "fixtures", "pokeapi")
@@ -17,7 +17,7 @@ test('leerCsv: comillas, "" y saltos dentro de comillas', () => {
   ])
 })
 
-test("fixtures de PokeAPI: los 14 archivos, con su cabecera", async () => {
+test("fixtures de PokeAPI: los 15 archivos, con su cabecera", async () => {
   for (const n of ARCHIVOS) assert.ok((await readFile(path.join(DIR, `${n}.csv`), "utf8")).length > 10, n)
 })
 
@@ -47,6 +47,16 @@ test("id, generación y orden de las formas", async () => {
   assert.equal(generacionForma(api, "no-existe"), null)
 })
 
+test("numeroRegional y POKEDEX_JUEGO", async () => {
+  const api = await cargarPokeApi(DIR)
+  assert.equal(numeroRegional(api, 426, 9), 209)
+  assert.equal(numeroRegional(api, 494, 9), 0)
+  assert.equal(numeroRegional(api, 24, 7), 51)
+  assert.equal(numeroRegional(api, 24, 8), null)
+  assert.equal(POKEDEX_JUEGO.heartgold, 7)
+  assert.equal(POKEDEX_JUEGO.blanco2, 9)
+})
+
 test("descargarCsv: solo los que faltan, con reintentos", async () => {
   const dir = await mkdtemp(path.join(os.tmpdir(), "wikidex-pokeapi-"))
   const urls: string[] = []
@@ -58,11 +68,11 @@ test("descargarCsv: solo los que faltan, con reintentos", async () => {
     return new Response("id\n1\n", { status: 200 })
   }) as unknown as typeof fetch
   const dormir = async (ms: number) => void esperas.push(ms)
-  assert.equal(await descargarCsv({ dir, fetch: falso, dormir }), 14)
-  assert.equal(urls.length, 15)
+  assert.equal(await descargarCsv({ dir, fetch: falso, dormir }), 15)
+  assert.equal(urls.length, 16)
   assert.ok(urls[0].startsWith("https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/"))
-  assert.equal(esperas.filter((e) => e === 2000).length, 13)
+  assert.equal(esperas.filter((e) => e === 2000).length, 14)
   assert.ok(esperas.includes(5000))
   assert.equal(await descargarCsv({ dir, fetch: falso, dormir }), 0)
-  assert.equal(urls.length, 15)
+  assert.equal(urls.length, 16)
 })

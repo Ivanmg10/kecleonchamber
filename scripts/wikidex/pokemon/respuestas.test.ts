@@ -31,11 +31,24 @@ test("tramosPorRegex: tipos de Pokémon", () => {
   ])
 })
 
+test("tramosPorRegex: Gardevoir (se le agregó) y Encanto (antes de, tipo del movimiento)", () => {
+  assert.deepEqual(tramosPorRegex("El tipo Hada se le agregó a partir de la [[sexta generación]]", "tipos", ["psiquico", "hada"]), [
+    { desde: 1, hasta: 5, valor: ["psiquico"] },
+  ])
+  assert.deepEqual(tramosPorRegex("Antes de la [[sexta generación]], Encanto era de [[tipo Normal]].", "tipo", "hada"), [
+    { desde: 1, hasta: 5, valor: "normal" },
+  ])
+})
+
 test("tramosPorRegex: habilidades y grupos huevo", () => {
   assert.deepEqual(tramosPorRegex("Tiene la habilidad [[Normalidad]] a partir de la [[cuarta generación]].", "habilidad", "Normalidad"), [
     { desde: 1, hasta: 3, valor: null },
   ])
-  assert.deepEqual(tramosPorRegex("Hasta la tercera generación no pertenecía a ningún grupo.", "grupohuevo", []), [{ desde: 1, hasta: 3, valor: null }])
+  assert.deepEqual(tramosPorRegex("Antes de la [[octava generación]] Trapinch pertenece solo al grupo de huevo bicho.", "grupohuevo", ["bicho"]), [
+    { desde: 1, hasta: 7, valor: null },
+  ])
+  assert.equal(tramosPorRegex("Antes de la octava generación pertenecía al grupo de huevo bicho.", "grupohuevo", ["monstruo"]), null)
+  assert.equal(tramosPorRegex("Antes de la [[novena generación]] su habilidad oculta era [[Competitivo]].", "habilidad", "Competitivo"), null)
   assert.equal(tramosPorRegex("Algo raro sin ordinal.", "habilidad", ""), null)
   assert.equal(tramosPorRegex("Antes de la sexta generación su potencia era de 95.", "tipos", ["fuego"]), null)
 })

@@ -5,10 +5,9 @@ import type { Gen, IgualQue, Marca, Metodo, Obtencion, PorJuego, Via } from "../
 import { enlaces, plantillasLlamadas } from "../wikitext"
 import { limpiar, normalizar } from "./comun"
 import { pedir } from "./respuestas"
+import type { EntradaEspecie } from "./especie"
 import type { Contexto, RespuestaVia } from "./respuestas"
 
-// Estructuralmente igual que EntradaEspecie de especie.ts (solo se usan estos dos campos).
-interface Entrada { titulo: string; wikitext: string }
 
 interface Vineta { n: number; texto: string; negrita: string; candidatos: string[]; nivel: string | null }
 
@@ -57,7 +56,7 @@ function ausente(j: ClaveJuego, genEspecie: Gen): Marca {
   return { estado: genDe(j) < genEspecie ? "no_disponible" : "sin_datos_en_origen" }
 }
 
-export function parsearObtencion(e: Entrada, ctx: Contexto, lugares: Set<string>, genEspecie: Gen): PorJuego<Obtencion> {
+export function parsearObtencion(e: EntradaEspecie, ctx: Contexto, lugares: Set<string>, genEspecie: Gen): PorJuego<Obtencion> {
   const out = {} as PorJuego<Obtencion>
   for (const j of JUEGOS) out[j.clave] = { estado: "sin_datos_en_origen" }
 

@@ -6,7 +6,7 @@ import { parsearObtencion } from "./obtencion"
 import { nuevoContexto } from "./respuestas"
 import type { RespuestaVia } from "./respuestas"
 
-const entrada = (titulo: string) => ({ titulo, wikitext: readFileSync(path.join(__dirname, "fixtures", titulo + ".wikitext"), "utf8") })
+const entrada = (titulo: string) => ({ titulo, revid: 1, wikitext: readFileSync(path.join(__dirname, "fixtures", titulo + ".wikitext"), "utf8") })
 const lugares = new Set(["zona safari (johto)", "guarida dragon", "ruta 45"])
 
 test("Charmander: alias, Especial al modelo y respuesta inyectada", () => {
@@ -75,7 +75,7 @@ test("Rotom (Gen 4): juegos anteriores no_disponible", () => {
 })
 
 test("sin plantilla Localización", () => {
-  const r = parsearObtencion({ titulo: "X", wikitext: "nada" }, nuevoContexto(), lugares, 2)
+  const r = parsearObtencion({ titulo: "X", revid: 1, wikitext: "nada" }, nuevoContexto(), lugares, 2)
   assert.deepEqual(r.rojo, { estado: "no_disponible" })
   assert.deepEqual(r.oro, { estado: "sin_datos_en_origen" })
 })

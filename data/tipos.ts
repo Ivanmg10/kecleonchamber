@@ -75,8 +75,10 @@ export interface DatosMov { tipo: Tipo; clase: Clase; potencia: number | null; p
 export interface Aprenden { nivel: [string, number][]; mt: string[]; huevo: string[]; tutor: string[] }
 export interface Movimiento {
   slug: string
-  nombre: string
+  nombre: string // nombre en Gen V (o en la última gen ≤ 5 en que existe); de él sale el slug
+  nombreActual: string
   nombreHispano: string | null
+  nombrePorGen: PorGen<string>
   nombreIngles: string
   generacion: Gen
   porGen: PorGen<DatosMov>
@@ -94,5 +96,5 @@ export interface PokemonIndice {
   regional: Partial<Record<ClaveJuego, number>>
   porGen: PorGen<{ tipos: Tipo[]; gruposHuevo: string[] | null }>
 }
-export interface MovimientoIndice { slug: string; nombre: string; porGen: PorGen<DatosMov> }
+export interface MovimientoIndice { slug: string; nombre: string; nombrePorGen: PorGen<string>; porGen: PorGen<DatosMov> }
 export type MtJson = Record<GrupoMt, [string, string][]> // [código, slug del movimiento]

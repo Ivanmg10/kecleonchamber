@@ -8,14 +8,14 @@ import type { Celda, Resolver } from "./comun"
 import { formaPorTexto } from "./formas"
 import type { FormaDef } from "./formas"
 import { enlaceMovimiento, refsNombradas } from "./movimientos"
-import type { EntradaPagina } from "./movimientos"
+import type { EntradaEspecie } from "./especie"
 
 type Tabla = ReturnType<typeof tablas>[number]
 
 const SIN_DATOS: Marca = { estado: "sin_datos_en_origen" }
 const NO_DISPONIBLE: Marca = { estado: "no_disponible" }
 
-export function subpaginas(e: EntradaPagina): { titulo: string; sufijo: string }[] {
+export function subpaginas(e: EntradaEspecie): { titulo: string; sufijo: string }[] {
   const out: { titulo: string; sufijo: string }[] = []
   let dentro = false
   for (const linea of e.wikitext.split("\n")) {
@@ -170,6 +170,8 @@ function filasMov(tabla: Tabla, resolver: Resolver, nombradas: Map<string, strin
     if (columnasGen.length > 0) {
       for (const { i, n } of columnasGen) for (const x of juegosDeCelda(fila[i]?.contenido ?? "", n, nombradas)) juegos.add(x)
     } else for (const x of juegosDeCelda(fila[iEdicion]?.contenido ?? "", null, nombradas)) juegos.add(x)
+    // Una fila que no cubre ningún juego principal de Gen I-V se descarta sin resolver su movimiento ni avisar.
+    if (juegos.size === 0) continue
     const celda = fila[iMov]?.contenido ?? ""
     const s = enlaceMovimiento(celda, resolver)
     if (s) out.push({ slug: s, juegos })
@@ -246,7 +248,7 @@ function entradasMt(crudo: string, nombradas: Map<string, string>, especie: stri
 // ---------------------------------------------------------------------------------------------
 
 export function parsearAprendizaje(
-  e: EntradaPagina,
+  e: EntradaEspecie,
   forma: FormaDef | null,
   subs: Map<string, string | null>,
   mt: MtJson,

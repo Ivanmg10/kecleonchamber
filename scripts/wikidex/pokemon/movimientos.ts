@@ -1,12 +1,10 @@
-import type { ClaveGen, Clase, DatosMov, Gen, Marca, Movimiento, Tipo } from "../../../data/tipos"
+import type { ClaveGen, Clase, DatosMov, Gen, Marca, Movimiento, PorGen, Tipo } from "../../../data/tipos"
 import { plantillasLlamadas, secciones } from "../wikitext"
 import { claseEnGen, limpiar, nombres, normalizar, normalizarTipo, numero, ORDINALES, rango, slug } from "./comun"
 import type { Resolver } from "./comun"
 import { pedir, tramosPorRegex } from "./respuestas"
 import type { Contexto, Tramo } from "./respuestas"
-
-// Estructuralmente igual que EntradaEspecie de especie.ts.
-export interface EntradaPagina { titulo: string; revid: number; wikitext: string }
+import type { EntradaEspecie } from "./especie"
 
 const GENS: readonly Gen[] = [1, 2, 3, 4, 5]
 const RE_REF = /<ref\b[^>]*?\/>|<ref\b[^>]*>([\s\S]*?)<\/ref>/gi
@@ -48,20 +46,64 @@ export function enlaceMovimiento(contenido: string, resolver: Resolver): string 
   return null
 }
 
-/** Claves normalizadas (título, nombre de España y nombre hispano). Si dos movimientos chocan, ganan el título y el nombre sobre el hispano. */
-export function resolutor(movs: { slug: string; nombre: string; nombreHispano: string | null; titulo: string }[]): Resolver {
+/** Lo que `alias` y `resolutor` necesitan de un movimiento ya parseado. */
+export type MovConNombres = Pick<Movimiento, "slug" | "nombre" | "nombreActual" | "nombreHispano" | "nombrePorGen"> & { fuente: { titulo: string } }
+
+const nombresPorGen = (m: MovConNombres): string[] =>
+  Object.values(m.nombrePorGen).filter((n): n is string => typeof n === "string")
+
+/**
+ * Todos los nombres con que se conoce un movimiento, por prioridad: título completo y nombres de hoy y de Gen V;
+ * sus dos partes y el hispano; y los antiguos (los de `nombrePorGen`).
+ */
+export function alias(m: MovConNombres): string[] {
+  const partes = m.fuente.titulo.split("/")
+  const todos = [m.fuente.titulo, m.nombreActual, m.nombre, ...partes, ...(m.nombreHispano ? [m.nombreHispano] : []), ...nombresPorGen(m)]
+  return [...new Set(todos)]
+}
+
+/**
+ * Claves normalizadas de `alias`. Si dos movimientos chocan, ganan el título y los nombres actuales sobre el hispano
+ * y este sobre los antiguos. `extra` (nombre normalizado → slug, p. ej. redirecciones) solo se consulta si no hay otra.
+ */
+export function resolutor(movs: MovConNombres[], extra?: Map<string, string>): Resolver {
   const mapa = new Map<string, string>()
-  const poner = (clave: string | null, s: string) => {
-    if (clave === null) return
+  const poner = (clave: string | null | undefined, s: string) => {
+    if (!clave) return
     const k = normalizar(clave)
     if (!mapa.has(k)) mapa.set(k, s)
   }
-  for (const m of movs) {
-    poner(m.titulo, m.slug)
-    poner(m.nombre, m.slug)
+  for (const m of movs) for (const n of [m.fuente.titulo, m.nombreActual, m.nombre]) poner(n, m.slug)
+  for (const m of movs) for (const n of [...m.fuente.titulo.split("/"), m.nombreHispano]) poner(n, m.slug)
+  for (const m of movs) for (const n of nombresPorGen(m)) poner(n, m.slug)
+  return (nombre) => mapa.get(normalizar(nombre)) ?? extra?.get(normalizar(nombre)) ?? null
+}
+
+/** Nombre de hoy y hispano, de la introducción de la página («'''H''', en Hispanoamérica, o '''E''', en España»). */
+function nombresDeIntro(intro: string, titulo: string): { actual: string; hispano: string | null } {
+  const a = /'''([^']+)''',? en Hispanoamérica,? (?:y|o) '''([^']+)''',? en España/.exec(intro)
+  if (a) return { actual: a[2].trim(), hispano: a[1].trim() }
+  const b = /'''([^']+)''',? llamad[oa] así tanto en Hispanoamérica como en España/.exec(intro)
+  if (b) return { actual: b[1].trim(), hispano: null }
+  const n = nombres(titulo)
+  return { actual: n.nombre, hispano: n.hispano }
+}
+
+const ORD_ANTIGUO = Object.keys(ORDINALES).join("|")
+
+/** «llamado '''X''' … antes de la [[ORD generación]]»: X y la última gen en que vale (5 si lo que sigue no es un ordinal). */
+function nombresAntiguos(intro: string): { nombre: string; hasta: number }[] {
+  const re = new RegExp(
+    String.raw`(?:llamad|escrit)[oa]s? '''([^']+)'''(?:(?!''')[\s\S]){0,60}?\b(antes de|hasta)\b\s*(?:la\s+)?(?:\[\[)?(?:(${ORD_ANTIGUO})\s+generaci[oó]n)?`,
+    "gi",
+  )
+  const out: { nombre: string; hasta: number }[] = []
+  for (const m of intro.matchAll(re)) {
+    const ord = m[3] ? ORDINALES[m[3].toLowerCase()] : undefined
+    const hasta = ord === undefined ? 5 : Math.min(m[2].toLowerCase() === "hasta" ? ord : ord - 1, 5)
+    if (hasta >= 1) out.push({ nombre: m[1].trim(), hasta })
   }
-  for (const m of movs) poner(m.nombreHispano, m.slug)
-  return (nombre) => mapa.get(normalizar(nombre)) ?? null
+  return out
 }
 
 type Campo = "potencia" | "precision" | "pp" | "tipo"
@@ -130,17 +172,30 @@ function efectos(wikitext: string, generacion: Gen, titulo: string, ctx: Context
   )
 }
 
-export function parsearMovimiento(e: EntradaPagina, ctx: Contexto): Omit<Movimiento, "aprenden"> | null {
+export function parsearMovimiento(e: EntradaEspecie, ctx: Contexto): Omit<Movimiento, "aprenden"> | null {
   const cuadro = plantillasLlamadas(e.wikitext, "Cuadro Movimiento")[0]
   if (!cuadro) return null
   const p = cuadro.nombrados
   const falla = (campo: string): never => {
     throw new Error(`${e.titulo}: ${campo} no reconocido en el Cuadro Movimiento`)
   }
-  const { nombre, hispano } = nombres(e.titulo)
   const generacion = ORDINALES[normalizar(limpiar(p["generación"] ?? ""))] as Gen | undefined
   if (generacion === undefined || generacion > 5) falla("generación")
   const gen = generacion as Gen
+
+  // Nombres: los de la introducción (entre el Cuadro y la primera sección), no los del título.
+  const finCuadro = cuadro.fin
+  const sigSeccion = e.wikitext.indexOf("\n==", finCuadro)
+  const intro = e.wikitext.slice(finCuadro, sigSeccion < 0 ? undefined : sigSeccion)
+  const { actual, hispano } = nombresDeIntro(intro, e.titulo)
+  const antiguos = nombresAntiguos(intro)
+  const nombrePorGen = {} as PorGen<string>
+  for (const g of GENS) {
+    // En cada gen gana el nombre antiguo de cota más baja que la cubra.
+    const vale = antiguos.filter((a) => a.hasta >= g).sort((x, y) => x.hasta - y.hasta)[0]
+    nombrePorGen[String(g) as ClaveGen] = g < gen ? { estado: "no_disponible" } : (vale?.nombre ?? actual)
+  }
+  const nombre = nombrePorGen["5"] as string
 
   const tipo = normalizarTipo(p.tipo ?? "") ?? falla("tipo")
   // Algunas páginas escriben `categoría` en lugar de `clase`.
@@ -181,7 +236,9 @@ export function parsearMovimiento(e: EntradaPagina, ctx: Contexto): Omit<Movimie
   return {
     slug: slug(nombre),
     nombre,
+    nombreActual: actual,
     nombreHispano: hispano,
+    nombrePorGen,
     nombreIngles: limpiar(p["nombreinglés"] ?? ""),
     generacion: gen,
     porGen,

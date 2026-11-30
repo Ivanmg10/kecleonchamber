@@ -139,7 +139,7 @@ function bloquesDeStats(e: EntradaEspecie, nombre: string, especie: string): Blo
       const t = limpiar(s.titulo)
       const f = formaPorTexto(especie, t)
       const rg = rango(t)
-      if (normalizar(t) === "caracteristicas de combate") continue
+      if (["caracteristicas de combate", "caracteristicas habituales"].includes(normalizar(t)) || normalizar(t).startsWith("en todos los juegos")) continue
       else if (f) formas = [f.slug]
       else if (normalizar(t) === normalizar(nombre)) continue
       else if (rg) r = rg

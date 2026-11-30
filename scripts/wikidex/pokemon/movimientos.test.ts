@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs"
 import path from "node:path"
 import { test } from "node:test"
 import { nombres, slug } from "./comun"
-import { enlaceMovimiento, parsearMovimiento, resolutor } from "./movimientos"
+import { alias, enlaceMovimiento, parsearMovimiento, resolutor } from "./movimientos"
 import { nuevoContexto } from "./respuestas"
 
 const fixture = (n: string) => readFileSync(path.join(__dirname, "fixtures", n + ".wikitext"), "utf8")
@@ -47,20 +47,69 @@ test("parsearMovimiento devuelve null sin Cuadro Movimiento", () => {
   assert.equal(parsearMovimiento({ titulo: "Charmander", revid: 1, wikitext: fixture("Charmander") }, nuevoContexto()), null)
 })
 
-test("resolutor: título, nombre e hispano; el nombre gana al hispano", () => {
-  const r = resolutor([
-    { slug: "mordisco", nombre: "Mordisco", nombreHispano: "Mordida", titulo: "Mordida/Mordisco" },
-    { slug: "remolino", nombre: "Remolino", nombreHispano: "Torbellino", titulo: "Torbellino/Remolino" },
-    { slug: "torbellino", nombre: "Torbellino", nombreHispano: "Remolino", titulo: "Remolino/Torbellino" },
-    { slug: "lanzallamas", nombre: "Lanzallamas", nombreHispano: null, titulo: "Lanzallamas" },
-  ])
+test("Meteoros: de Gen I a V se llama Rapidez", () => {
+  const { m } = parsear("Meteoros", "Meteoros")
+  assert.equal(m.nombre, "Rapidez")
+  assert.equal(m.slug, "rapidez")
+  assert.equal(m.nombreActual, "Meteoros")
+  assert.equal(m.nombreHispano, null)
+  assert.equal(m.nombrePorGen["1"], "Rapidez")
+  assert.equal(m.nombrePorGen["5"], "Rapidez")
+})
+
+test("Fanfarronear: «antes de Leyendas Pokémon: Z-A» no es un ordinal y vale en las cinco gens", () => {
+  const { m } = parsear("Fanfarronear", "Fanfarronear")
+  assert.equal(m.nombreActual, "Fanfarronear")
+  assert.equal(m.nombreHispano, null)
+  assert.equal(m.nombre, "Contoneo")
+  assert.equal(m.slug, "contoneo")
+  assert.deepEqual(m.nombrePorGen, { "1": { estado: "no_disponible" }, "2": "Contoneo", "3": "Contoneo", "4": "Contoneo", "5": "Contoneo" })
+})
+
+test("Hiperrayo: Híper Rayo en Gen I y II y Hiperrayo desde la III", () => {
+  const { m } = parsear("Hiperrayo", "Hiperrayo")
+  assert.equal(m.nombrePorGen["1"], "Híper Rayo")
+  assert.equal(m.nombrePorGen["2"], "Híper Rayo")
+  assert.equal(m.nombrePorGen["3"], "Hiperrayo")
+  assert.equal(m.nombre, "Hiperrayo")
+  assert.equal(m.slug, "hiperrayo")
+})
+
+test("Mordisco: sus nombres salen de la introducción", () => {
+  const { m } = parsear("Mordida/Mordisco", "Mordida_Mordisco")
+  assert.equal(m.nombreActual, "Mordisco")
+  assert.deepEqual(m.nombrePorGen, { "1": "Mordisco", "2": "Mordisco", "3": "Mordisco", "4": "Mordisco", "5": "Mordisco" })
+})
+
+test("alias y resolutor: título, nombres de hoy, hispano y antiguos", () => {
+  const movs = [
+    ["Mordida/Mordisco", "Mordida_Mordisco"], ["Meteoros", "Meteoros"], ["Fanfarronear", "Fanfarronear"],
+    ["Hiperrayo", "Hiperrayo"], ["Lanzallamas", "Lanzallamas"],
+  ].map(([t, f]) => parsear(t, f).m)
+  assert.deepEqual(alias(movs[0]), ["Mordida/Mordisco", "Mordisco", "Mordida"])
+  assert.deepEqual(alias(movs[3]), ["Hiperrayo", "Híper Rayo"])
+  const r = resolutor(movs)
   assert.equal(r("Mordida/Mordisco"), "mordisco")
   assert.equal(r("Mordida"), "mordisco")
   assert.equal(r("  mordisco "), "mordisco")
   assert.equal(r("LANZALLAMAS"), "lanzallamas")
-  assert.equal(r("Remolino"), "remolino")
-  assert.equal(r("Torbellino"), "torbellino")
+  assert.equal(r("Contoneo"), "contoneo")
+  assert.equal(r("Fanfarronear"), "contoneo")
+  assert.equal(r("Rapidez"), "rapidez")
+  assert.equal(r("Meteoros"), "rapidez")
+  assert.equal(r("Híper Rayo"), "hiperrayo")
   assert.equal(r("Inventado"), null)
+  // `extra` solo se consulta cuando nadie más conoce el nombre.
+  const conExtra = resolutor(movs, new Map([["inventado", "rapidez"], ["mordida", "otro"]]))
+  assert.equal(conExtra("Inventado"), "rapidez")
+  assert.equal(conExtra("Mordida"), "mordisco")
+})
+
+test("resolutor: un nombre actual gana al hispano (prioridades)", () => {
+  // Hispano de Mordisco = «Mordida»; si otra página lo tuviera como nombre actual, esa ganaría.
+  const a = parsear("Mordida/Mordisco", "Mordida_Mordisco").m
+  const b = { ...parsear("Lanzallamas", "Lanzallamas").m, slug: "otro", nombreActual: "Mordida", nombre: "Mordida", fuente: { titulo: "Otro" } }
+  assert.equal(resolutor([a, b])("Mordida"), "otro")
 })
 
 test("enlaceMovimiento: primer enlace o EnlaceHaEs, sin archivos", () => {
@@ -68,4 +117,12 @@ test("enlaceMovimiento: primer enlace o EnlaceHaEs, sin archivos", () => {
   assert.equal(enlaceMovimiento("[[Archivo:MT.png|link=MT01]] [[Corte]]<br />(''[[Corte|Cut]]'')", r), "corte")
   assert.equal(enlaceMovimiento("{{EnlaceHaEs|Remolino (tipo normal)|Torbellino|Remolino}}", r), "remolino")
   assert.equal(enlaceMovimiento("sin enlaces", r), null)
+})
+
+test("Megapatada: «escrito Mega Patada antes de la tercera generación»", () => {
+  const { m } = parsear("Megapatada", "Megapatada")
+  assert.equal(m.nombrePorGen["2"], "Mega Patada")
+  assert.equal(m.nombrePorGen["3"], "Megapatada")
+  assert.equal(m.slug, "megapatada")
+  assert.equal(resolutor([m])("Mega patada"), "megapatada")
 })

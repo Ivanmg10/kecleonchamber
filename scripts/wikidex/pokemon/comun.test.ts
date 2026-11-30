@@ -24,6 +24,7 @@ test("nombres", () => {
 test("limpiar", () => {
   assert.equal(limpiar("{{N|Mordida|Mordisco}} causa"), "Mordisco causa")
   assert.equal(limpiar("de {{EnlaceHaEs|Amedrentado|atemorizar|amedrentar}} al"), "de amedrentar al")
+  assert.equal(limpiar("{{NombreHaEs|Pokémon planta|Pokémon hierba}}"), "Pokémon hierba")
   assert.equal(limpiar("[[Piedra agua]] {{O|Piedra agua|Ed=EP}}"), "Piedra agua")
   assert.equal(limpiar("{{t|fuego}} y {{Algo|{{N|a|b}}|c}}  fin"), "fuego y fin")
 })
@@ -49,6 +50,8 @@ test("rango", () => {
   assert.deepEqual(rango("A partir de la séptima generación"), { desde: 7, hasta: null })
   assert.deepEqual(rango("Tipos de la forma calor (a partir de la quinta generación)"), { desde: 5, hasta: null })
   assert.equal(rango("Tipos de Rotom sin cambiar de forma (y solo en la cuarta generación, sus otras formas también tienen este mismo tipo)"), null)
+  assert.deepEqual(rango("Desde tercera generación hasta Pokémon Escarlata y Pokémon Púrpura"), { desde: 3, hasta: null })
+  assert.deepEqual(rango("Desde la primera hasta la quinta generación"), { desde: 1, hasta: 5 })
   assert.equal(rango("Pikachu inicial"), null)
   assert.equal(rango("Forma ataque"), null)
 })
@@ -107,6 +110,7 @@ test("tablas: celdas con || y atributos", () => {
     { atributos: "", contenido: "[[A|B]]" },
   ])
   assert.deepEqual(tablas(w, "z"), [])
+  assert.equal(tablas('{| Class="Evolucion"\n|-\n| a\n|}', "evolucion").length, 1)
 })
 
 test("tablas: tabpokemon de la lista de Gen I", () => {
