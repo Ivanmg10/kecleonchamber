@@ -7,7 +7,7 @@ import s from "./NoEncontrado.module.css"
 export default function NoEncontrado({ juego }: { juego?: ClaveJuego }) {
   const nombre = juego && nombreJuego(juego)
   return (
-    <main className={juego ? s.nf : `${s.nf} ${s.sinBarra}`}>
+    <main className={s.nf}>
       <div>
         <Logo className={s.mark} />
         <h1>Esta página no existe</h1>

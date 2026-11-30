@@ -1,5 +1,4 @@
 .nf{min-height:calc(100vh - 64px);display:grid;place-items:center;padding:24px 20px 56px;text-align:center}
-.sinBarra{min-height:100vh}
 .mark{width:80px;height:80px;color:var(--ed)}
 .nf h1{margin:16px 0 0;font:800 clamp(30px,4.4vw,48px)/1.05 var(--head);letter-spacing:-0.025em}
 .nf p{margin:10px auto 0;max-width:46ch;color:var(--mut)}
