@@ -64,19 +64,26 @@ export function alias(m: MovConNombres): string[] {
 
 /**
  * Claves normalizadas de `alias`. Si dos movimientos chocan, ganan el título y los nombres actuales sobre el hispano
- * y este sobre los antiguos. `extra` (nombre normalizado → slug, p. ej. redirecciones) solo se consulta si no hay otra.
+ * y este sobre los antiguos. Si la clave exacta no casa se prueba la compacta (sin espacios, guiones ni puntos);
+ * `extra` (nombre normalizado → slug, p. ej. redirecciones) se consulta la última.
  */
 export function resolutor(movs: MovConNombres[], extra?: Map<string, string>): Resolver {
   const mapa = new Map<string, string>()
+  const compacto = new Map<string, string>() // sin espacios, guiones ni puntos: «Hiper colmillo» → Hipercolmillo
   const poner = (clave: string | null | undefined, s: string) => {
     if (!clave) return
     const k = normalizar(clave)
     if (!mapa.has(k)) mapa.set(k, s)
+    const c = k.replace(/[\s.-]/g, "")
+    if (!compacto.has(c)) compacto.set(c, s)
   }
   for (const m of movs) for (const n of [m.fuente.titulo, m.nombreActual, m.nombre]) poner(n, m.slug)
   for (const m of movs) for (const n of [...m.fuente.titulo.split("/"), m.nombreHispano]) poner(n, m.slug)
   for (const m of movs) for (const n of nombresPorGen(m)) poner(n, m.slug)
-  return (nombre) => mapa.get(normalizar(nombre)) ?? extra?.get(normalizar(nombre)) ?? null
+  return (nombre) => {
+    const k = normalizar(nombre)
+    return mapa.get(k) ?? compacto.get(k.replace(/[\s.-]/g, "")) ?? extra?.get(k) ?? null
+  }
 }
 
 /** Nombre de hoy y hispano, de la introducción de la página («'''H''', en Hispanoamérica, o '''E''', en España»). */

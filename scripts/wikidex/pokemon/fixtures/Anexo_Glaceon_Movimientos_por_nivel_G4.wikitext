@@ -1,0 +1,92 @@
+{| class="movnivel"
+|- class="enlacesblancos"
+! class="nivel" | Nivel
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| 1
+| [[Placaje]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| {{cualidad|dureza|DP}}
+|-
+| 1
+| [[Látigo]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| {{cualidad|dulzura|DP}}
+|-
+| 1
+| [[Refuerzo]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| {{cualidad|ingenio|DP}}
+|-
+| 8
+| [[Ataque arena]]
+| {{t|tierra|DP}}
+| {{clase|estado|HGSS}}
+| {{cualidad|dulzura|DP}}
+|-
+| 15
+| [[Viento hielo]]
+| {{t|hielo|DP}}
+| {{clase|especial|HGSS}}
+| {{cualidad|belleza|DP}}
+|-
+| 22
+| [[Ataque rápido]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| {{cualidad|carisma|DP}}
+|-
+| 29
+| [[Mordisco]]
+| {{t|siniestro|DP}}
+| {{clase|físico|HGSS}}
+| {{cualidad|dureza|DP}}
+|-
+| 36
+| [[Canto helado]]
+| {{t|hielo|DP}}
+| {{clase|físico|HGSS}}
+| {{cualidad|belleza|DP}}
+|-
+| 43
+| [[Colmillo hielo]]
+| {{t|hielo|DP}}
+| {{clase|físico|HGSS}}
+| {{cualidad|carisma|DP}}
+|-
+| 50
+| [[Última baza]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| {{cualidad|dulzura|DP}}
+|-
+| 57
+| [[Manto espejo]]
+| {{t|psíquico|DP}}
+| {{clase|especial|HGSS}}
+| {{cualidad|belleza|DP}}
+|-
+| 64
+| [[Granizo]]
+| {{t|hielo|DP}}
+| {{clase|estado|HGSS}}
+| {{cualidad|belleza|DP}}
+|-
+| 71
+| [[Ventisca]]
+| {{t|hielo|DP}}
+| {{clase|especial|HGSS}}
+| {{cualidad|belleza|DP}}
+|-
+| {{ed|78|Pt / HG / SS|Solo en}}
+| [[Barrera]]
+| {{t|psíquico|DP}}
+| {{clase|estado|HGSS}}
+| {{cualidad|carisma|DP}}
+|}

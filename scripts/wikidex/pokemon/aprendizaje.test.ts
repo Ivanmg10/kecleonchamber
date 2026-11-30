@@ -182,3 +182,48 @@ test("Charizard: una fila de tutor solo de juegos posteriores a Gen V ni se resu
   // Las filas que sí cubren Gen I-V siguen avisando si no se resuelven.
   assert.ok(pedidos.size > 0 && avisos.some((a) => a.includes("movimiento sin resolver")))
 })
+
+test("Wormadam: en la subpágina de nivel, las filas con icono son solo de su forma", () => {
+  const pagina = fixture("Anexo_Wormadam_Movimientos_por_nivel_DP")
+  const nivel = (s: string) => parsearNivel(pagina, resolver, [], { especie: "wormadam", forma: FORMAS.wormadam.find((f) => f.slug === s)! }) as [number, string][]
+  const planta = nivel("wormadam")
+  const arena = nivel("wormadam-arena")
+  assert.ok(planta.some(([n, m]) => n === 26 && m === "hoja-afilada"))
+  assert.ok(!planta.some(([, m]) => m === "pedrada"))
+  assert.ok(arena.some(([n, m]) => n === 26 && m === "pedrada"))
+  assert.ok(!arena.some(([, m]) => m === "hoja-afilada"))
+  assert.ok(planta.some(([, m]) => m === "placaje") && arena.some(([, m]) => m === "placaje"))
+  // Sin forma, no se filtra.
+  assert.ok((parsearNivel(pagina, resolver) as [number, string][]).length > planta.length)
+})
+
+test("Nivel: las filas «{{ed|N|MARCAS|Solo en}}» valen solo en esos juegos", () => {
+  const sub = (titulo: string, archivo: string) => new Map<string, string | null>([[titulo, fixture(archivo)]])
+  const nivelDe = (titulo: string, archivo: string, j: ClaveJuego, gen: number) => {
+    const { movimientos, avisos } = parsearAprendizaje(
+      { titulo: titulo.split("/")[0].replace("Anexo:", ""), revid: 1, wikitext: `<tabbertransclude>\n${titulo}|x\n</tabbertransclude>` },
+      null, sub(titulo, archivo), mtVacio(), resolver, () => true, gen,
+    )
+    return { nivel: aprendizaje(enJuego(movimientos, j)).nivel as [number, string][], avisos }
+  }
+  const seaking = ["Anexo:Seaking/Movimientos por nivel/G3", "Anexo_Seaking_Movimientos_por_nivel_G3"] as const
+  const rf = nivelDe(...seaking, "rojofuego", 3)
+  assert.ok(rf.nivel.some(([n, m]) => n === 69 && m === "megacuerno"))
+  assert.equal(rf.avisos.length, 0)
+  assert.ok(!nivelDe(...seaking, "rubi", 3).nivel.some(([, m]) => m === "megacuerno"))
+
+  const magneton = ["Anexo:Magneton/Movimientos por nivel/G2", "Anexo_Magneton_Movimientos_por_nivel_G2"] as const
+  assert.ok(nivelDe(...magneton, "cristal", 2).nivel.some(([n, m]) => n === 35 && m === "triataque"))
+  assert.ok(!nivelDe(...magneton, "oro", 2).nivel.some(([, m]) => m === "triataque"))
+  assert.ok(nivelDe(...magneton, "oro", 2).nivel.some(([n, m]) => n === 35 && m === "rapidez"))
+  assert.ok(!nivelDe(...magneton, "cristal", 2).nivel.some(([, m]) => m === "rapidez"))
+
+  // «Pt / HG / SS»: HG y SS son los alias de HeartGold y SoulSilver.
+  const leafeon = ["Anexo:Leafeon/Movimientos por nivel/G4", "Anexo_Leafeon_Movimientos_por_nivel_G4"] as const
+  for (const j of ["platino", "heartgold", "soulsilver"] as ClaveJuego[]) assert.ok(nivelDe(...leafeon, j, 4).nivel.some(([n, m]) => n === 78 && m === "danza-espada"), j)
+  assert.ok(!nivelDe(...leafeon, "diamante", 4).nivel.some(([, m]) => m === "danza-espada"))
+
+  // parsearNivel sin juego devuelve todas las filas.
+  const todas = parsearNivel(fixture(seaking[1]), resolver) as [number, string][]
+  assert.ok(todas.some(([n, m]) => n === 69 && m === "megacuerno"))
+})

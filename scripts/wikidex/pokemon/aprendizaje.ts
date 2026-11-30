@@ -30,7 +30,27 @@ export function subpaginas(e: EntradaEspecie): { titulo: string; sufijo: string 
   return out
 }
 
-export function parsearNivel(wikitext: string, resolver: Resolver, avisos: string[] = []): [number, string][] | { estado: "sin_estructurar"; texto: string } {
+/** Forma a la que se limita una fila por un icono «[[Archivo:… icon.png|22px|Solo Wormadam tronco basura]]», si lo lleva. */
+function formaDeIcono(fila: Celda[], especie: string): FormaDef | undefined {
+  return [...fila.map((c) => c.contenido).join(" ").matchAll(/\[\[(?:archivo|imagen|file):[^\]]*\|([^|\]]*)\]\]/gi)]
+    .map((m) => m[1])
+    .filter((t) => /^solo\b/i.test(t.trim()))
+    .map((t) => formaPorTexto(especie, t))
+    .find((f) => f !== null) ?? undefined
+}
+
+/** Fila de una subpágina de nivel; `solo` = juegos a los que se limita (`{{ed|N|MARCAS|Solo en}}`) o null si vale en todos. */
+interface FilaNivel { nivel: number; movimiento: string; solo: Set<ClaveJuego> | null }
+
+const RE_SOLO_EN = /^\{\{\s*ed\s*\|\s*(\d+)\s*\|([^|{}]*)\|\s*Solo en\s*\}\}$/i
+
+/** `de` = especie y forma que se están extrayendo: las filas con icono de otra forma se descartan. */
+function leerNivel(
+  wikitext: string,
+  resolver: Resolver,
+  avisos: string[],
+  de?: { especie: string; forma: FormaDef | null },
+): FilaNivel[] | { estado: "sin_estructurar"; texto: string } {
   const ts = tablas(wikitext, "movnivel")
   const sinEstructurar = () => ({ estado: "sin_estructurar" as const, texto: limpiar(wikitext) })
   if (ts.length !== 1) return sinEstructurar() // Con varias tablas no sabemos cuál es la buena.
@@ -38,20 +58,48 @@ export function parsearNivel(wikitext: string, resolver: Resolver, avisos: strin
   const niveles = cabecera.flatMap((c, i) => (normalizar(limpiar(c.contenido)).includes("nivel") ? [i] : []))
   if (niveles.length !== 1) return sinEstructurar()
   const i = niveles[0]
-  const out: [number, string][] = []
+  const out: FilaNivel[] = []
   for (const fila of filas) {
-    const crudo = limpiar(fila[i]?.contenido ?? "")
+    const solo = de?.forma ? formaDeIcono(fila, de.especie) : undefined
+    if (solo && solo.slug !== de?.forma?.slug) continue
+    const restringida = RE_SOLO_EN.exec((fila[i]?.contenido ?? "").trim())
+    const crudo = restringida ? restringida[1] : limpiar(fila[i]?.contenido ?? "")
     const nivel = /^\d+$/.test(crudo) ? Number(crudo) : /^(inicio|inicial|—|-)$/i.test(crudo) ? 1 : null
     if (nivel === null) {
       avisos.push(`nivel: fila descartada, nivel no numérico «${crudo}»`)
       continue
     }
+    let juegos: Set<ClaveJuego> | null = null
+    if (restringida) {
+      juegos = new Set(restringida[2].split("/").flatMap((m) => marca(m) ?? []))
+      if (juegos.size === 0) {
+        avisos.push(`nivel: fila descartada, marcas de juego desconocidas «${restringida[2].trim()}»`)
+        continue
+      }
+    }
     const movimiento = fila[i + 1]?.contenido ?? ""
     const s = enlaceMovimiento(movimiento, resolver)
-    if (s) out.push([nivel, s])
+    if (s) out.push({ nivel, movimiento: s, solo: juegos })
     else avisos.push(`nivel: movimiento sin resolver «${limpiar(movimiento)}»`)
   }
   return out
+}
+
+const filasDeJuego = (filas: FilaNivel[], j?: ClaveJuego): [number, string][] =>
+  filas.filter((f) => !f.solo || j === undefined || f.solo.has(j)).map((f) => [f.nivel, f.movimiento])
+
+/**
+ * Niveles de una subpágina. Las filas «Solo en» (`{{ed|N|MARCAS|Solo en}}`) valen solo en los juegos de sus marcas:
+ * con `de.juego` se filtran por él y sin él se devuelven todas.
+ */
+export function parsearNivel(
+  wikitext: string,
+  resolver: Resolver,
+  avisos: string[] = [],
+  de?: { especie: string; forma: FormaDef | null; juego?: ClaveJuego },
+): [number, string][] | { estado: "sin_estructurar"; texto: string } {
+  const r = leerNivel(wikitext, resolver, avisos, de)
+  return Array.isArray(r) ? filasDeJuego(r, de?.juego) : r
 }
 
 // ---------------------------------------------------------------------------------------------
@@ -160,11 +208,7 @@ function filasMov(tabla: Tabla, resolver: Resolver, nombradas: Map<string, strin
   const out: FilaMov[] = []
   for (const fila of tabla.filas) {
     // Iconos «Solo Wormadam tronco basura»: la fila es solo de esa forma.
-    const solo = [...fila.map((c: Celda) => c.contenido).join(" ").matchAll(/\[\[(?:archivo|imagen|file):[^\]]*\|([^|\]]*)\]\]/gi)]
-      .map((m) => m[1])
-      .filter((t) => /^solo\b/i.test(t.trim()))
-      .map((t) => formaPorTexto(especie, t))
-      .find((f) => f !== null)
+    const solo = formaDeIcono(fila, especie)
     if (forma && solo && solo.slug !== forma.slug) continue
     const juegos = new Set<ClaveJuego>()
     if (columnasGen.length > 0) {
@@ -264,7 +308,7 @@ export function parsearAprendizaje(
   // nivel: la subpágina de la forma (si hay) y, si no, una sin forma.
   const paginas = subpaginas(e).map((s) => ({ ...s, ...juegosDeSufijo(s.sufijo)! }))
   const delaForma = (f: string | null) => f !== null && forma !== null && formaPorTexto(especie, f)?.slug === forma.slug
-  const cacheNivel = new Map<string, ReturnType<typeof parsearNivel>>()
+  const cacheNivel = new Map<string, ReturnType<typeof leerNivel>>()
   const nivelDe = (j: ClaveJuego): [number, string][] | Marca => {
     const candidatas = paginas.filter((p) => p.juegos.includes(j))
     const elegida = candidatas.find((p) => delaForma(p.forma)) ?? candidatas.find((p) => p.forma === null)
@@ -273,11 +317,11 @@ export function parsearAprendizaje(
     let r = cacheNivel.get(elegida.titulo)
     if (!r) {
       const av: string[] = []
-      r = parsearNivel(wikitext, resolver, av)
+      r = leerNivel(wikitext, resolver, av, { especie, forma })
       avisos.push(...av.map((a) => `${pagina} · ${elegida.titulo}: ${a}`))
       cacheNivel.set(elegida.titulo, r)
     }
-    return r
+    return Array.isArray(r) ? filasDeJuego(r, j) : r
   }
 
   // mt

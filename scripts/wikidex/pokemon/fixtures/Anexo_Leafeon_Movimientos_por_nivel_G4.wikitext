@@ -1,0 +1,92 @@
+{| class="movnivel"
+|- class="enlacesblancos"
+! class="nivel" | Nivel
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| 1
+| [[Placaje]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| {{cualidad|dureza|DP}}
+|-
+| 1
+| [[Látigo]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| {{cualidad|dulzura|DP}}
+|-
+| 1
+| [[Refuerzo]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| {{cualidad|ingenio|DP}}
+|-
+| 8
+| [[Ataque arena]]
+| {{t|tierra|DP}}
+| {{clase|estado|HGSS}}
+| {{cualidad|dulzura|DP}}
+|-
+| 15
+| [[Hoja afilada]]
+| {{t|planta|DP}}
+| {{clase|físico|HGSS}}
+| {{cualidad|carisma|DP}}
+|-
+| 22
+| [[Ataque rápido]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| {{cualidad|carisma|DP}}
+|-
+| 29
+| [[Síntesis]]
+| {{t|planta|DP}}
+| {{clase|estado|HGSS}}
+| {{cualidad|ingenio|DP}}
+|-
+| 36
+| [[Hoja mágica]]
+| {{t|planta|DP}}
+| {{clase|especial|HGSS}}
+| {{cualidad|belleza|DP}}
+|-
+| 43
+| [[Gigadrenado]]
+| {{t|planta|DP}}
+| {{clase|especial|HGSS}}
+| {{cualidad|ingenio|DP}}
+|-
+| 50
+| [[Última baza]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| {{cualidad|dulzura|DP}}
+|-
+| 57
+| [[Silbato]]
+| {{t|planta|DP}}
+| {{clase|estado|HGSS}}
+| {{cualidad|ingenio|DP}}
+|-
+| 64
+| [[Día soleado]]
+| {{t|fuego|DP}}
+| {{clase|estado|HGSS}}
+| {{cualidad|belleza|DP}}
+|-
+| 71
+| [[Hoja aguda]]
+| {{t|planta|DP}}
+| {{clase|físico|HGSS}}
+| {{cualidad|carisma|DP}}
+|-
+| {{ed|78|Pt / HG / SS|Solo en}}
+| [[Danza espada]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| {{cualidad|belleza|DP}}
+|}

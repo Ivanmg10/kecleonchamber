@@ -126,3 +126,13 @@ test("Megapatada: «escrito Mega Patada antes de la tercera generación»", () =
   assert.equal(m.slug, "megapatada")
   assert.equal(resolutor([m])("Mega patada"), "megapatada")
 })
+
+test("resolutor: clave compacta («Hiper colmillo» → Hipercolmillo) solo si la normal no casa", () => {
+  const { m } = parsear("Hipercolmillo", "Hipercolmillo")
+  const r = resolutor([m])
+  assert.equal(r("Hipercolmillo"), m.slug)
+  assert.equal(r("Hiper colmillo"), m.slug)
+  assert.equal(r("Hiper-colmillo"), m.slug)
+  assert.equal(r("Hip.Colmillo"), m.slug) // antiguo nombre de Gen I-V
+  assert.equal(r("Hiper colmillos"), null)
+})

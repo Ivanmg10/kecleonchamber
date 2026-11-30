@@ -1,0 +1,74 @@
+{| class="movnivel"
+|- class="enlacesblancos"
+! class="nivel" | Nivel
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| 1
+| [[Hidrochorro]]
+| {{t|agua|E}}
+| {{clase|estado|HGSS}}
+| {{cualidad|dulzura|E}}
+|-
+| 1
+| [[Picotazo]]
+| {{t|volador|E}}
+| {{clase|físico|HGSS}}
+| {{cualidad|carisma|E}}
+|-
+| 1
+| [[Látigo]]
+| {{t|normal|E}}
+| {{clase|estado|HGSS}}
+| {{cualidad|dulzura|E}}
+|-
+| 10
+| [[Supersónico]]
+| {{t|normal|E}}
+| {{clase|estado|HGSS}}
+| {{cualidad|ingenio|E}}
+|-
+| 15
+| [[Cornada]]
+| {{t|normal|E}}
+| {{clase|físico|HGSS}}
+| {{cualidad|carisma|E}}
+|-
+| 24
+| [[Azote]]
+| {{t|normal|E}}
+| {{clase|físico|HGSS}}
+| {{cualidad|dulzura|E}}
+|-
+| 29
+| [[Ataque furia]]
+| {{t|normal|E}}
+| {{clase|físico|HGSS}}
+| {{cualidad|carisma|E}}
+|-
+| 38
+| [[Cascada]]
+| {{t|agua|E}}
+| {{clase|físico|HGSS}}
+| {{cualidad|dureza|E}}
+|-
+| 43
+| [[Perforador]]
+| {{t|normal|E}}
+| {{clase|físico|HGSS}}
+| {{cualidad|carisma|E}}
+|-
+| 52
+| [[Agilidad]]
+| {{t|psíquico|E}}
+| {{clase|estado|HGSS}}
+| {{cualidad|carisma|E}}
+|-
+| {{ed|57|RFVH|Solo en}}
+| [[Megacuerno]]
+| {{t|bicho|E}}
+| {{clase|físico|HGSS}}
+| {{cualidad|carisma|E}}
+|}
