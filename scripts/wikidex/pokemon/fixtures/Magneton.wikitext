@@ -1,0 +1,679 @@
+{{Cuadro Pokémon
+| nombre = Magneton
+| nombrejaponés = {{ja|レアコイル|Reakoiru}} (Rarecoil)
+| númeronacional = 082
+| nacionalanterior = Magnemite
+| nacionalsiguiente = Farfetch’d
+| númerojohto = 119
+| johtoanterior = Magnemite
+| johtosiguiente = Voltorb
+| númerojohto2 = 120
+| johtoanterior2 = Magnemite
+| johtosiguiente2 = Voltorb
+| númerohoenn = 083
+| hoennanterior = Magnemite
+| hoennsiguiente = Voltorb
+| númerohoenn2 = 085
+| hoennanterior2 = Magnemite
+| hoennsiguiente2 = Magnezone
+| númerosinnoh = 179<ref>Solo en [[Pokémon Platino]], gracias a la [[Lista de Pokémon según la Pokédex de Sinnoh#Pokémon Platino|expansión de la Pokédex]].</ref>
+| sinnohanterior = Magnemite
+| sinnohsiguiente = Magnezone
+| númeroteselia2 = 049
+| teseliaanterior2 = Magnemite
+| teseliasiguiente2 = Magnezone
+| númerokalos = 070
+| zonakalos = Montaña
+| kalosanterior = Magnemite
+| kalossiguiente = Magnezone
+| númeroalola = 048
+| alolaanterior = Magnemite
+| alolasiguiente = Magnezone
+| númeroalola2 = 055
+| alolaanterior2 = Magnemite
+| alolasiguiente2 = Magnezone
+| númerogalar2 = 106
+| galaranterior2 = Magnemite
+| galarsiguiente2 = Magnezone
+| númerohisui = 178
+| hisuianterior = Magnemite
+| hisuisiguiente = Magnezone
+| númeropaldea = 210
+| paldeaanterior = Magnemite
+| paldeasiguiente = Magnezone
+| númeropaldea3 = 117
+| paldeaanterior3 = Magnemite
+| paldeasiguiente3 = Magnezone
+| pronunciación = /'mag.ne.ton/
+| categoría = Imán
+| tipo1 = Eléctrico
+| tipo2 = Acero
+| tipo2raw = <ref name="tipo-Acero">El tipo acero se agregó a partir de la [[segunda generación]], antes era solamente [[tipo Eléctrico]].</ref>
+| habilidad1 = [[Imán (habilidad)|Imán]]
+| habilidad2 = [[Robustez]]
+| habilidad3 = [[Cálculo Final]]
+| peso = 60,0
+| altura = 1,0
+| grupohuevo1 = Mineral
+| generación = Primera
+| forma corporal = 11
+| color = Gris
+}}
+
+'''Magneton''' ('''{{ja|レアコイル|Reakoiru}} ''Rarecoil''''' en japonés) es un Pokémon de [[tipo Eléctrico]] y [[tipo Acero]]<ref name="tipo-Acero" /> introducido en la [[primera generación]]. Es la evolución de [[Magnemite]].
+
+== Etimología ==
+*Su nombre puede venir de ''magnetron'' (un tubo eléctrico) y ''ton'' (tonelada). O también puede derivarse de ''magnet'' (imán en inglés) y también  ''ton''.
+*Su nombre japonés, Rarecoil, puede provenir de ''rare'' (raro en inglés), y ''coil'' (bobina en inglés).
+
+== Biología ==
+[[Archivo:EP813 Magneton separado.jpg|miniaturadeimagen|izquierda|Magneton puede separarse por pequeños periodos de tiempo.]]
+Cuando las cargas de atracción magnéticas de los [[Magnemite]] son demasiado fuertes, tres de ellos se unen para dar lugar a un Magneton. Estas cargas son tan fuertes que pueden repeler a la humedad que hay a su alrededor. Esta unión hace que sus cerebros se conviertan en uno, no obstante, eso no significa que su inteligencia aumente o se multiplique por tres. Aunque su poder eléctrico sí es tres veces más poderoso que el de Magnemite, por lo que puede descargar potentes ondas magnéticas de alto voltaje. Al dormir, se ha observado que la distancia con la que se mantienen unidos fluctúa, quizás en esta situación su magnetismo sea inestable. Tiene una fuerza antigravitacional que le permite flotar en el aire.
+
+Estos Pokémon suelen aparecer en gran cantidad cuando arden las manchas solares. Generan unas extrañas ondas de radio que hacen doler los oídos, estas ondas son capaces de elevar la temperatura a su alrededor entre 2 y 3 °C a 1 km a la redonda. Cuando Magneton se une en grupo pueden crear una onda magnética tan fuerte que trastorna las ondas de radio de la zona. Usando estas ondas puede examinar su entorno.
+
+No se recomienda tener a este Pokémon cerca de instrumentos mecánicos, electrónicos y de precisión, pues debido a la fuerte energía magnética que emite, puede causar estragos en estos o dejarlos totalmente inservibles. En algunas ciudades, incluso han colocado sirenas que suenan cuando hay grandes concentraciones de estos, es por ello que muchas personas prefieren mantenerlos recluidos en su [[Poké Ball]].
+
+Este Pokémon habita en zonas cercanas a grandes fuentes de electricidad, como centrales eléctricas, y se les ha visto agrupados en grandes cantidades en las alturas, cuando se comienzan a formar nubes de tormenta, esperando a que caigan rayos.
+
+=== Diferencia de sexo ===
+{{Diferencia de sexo especial|Magneton|Sin sexo}}
+
+== Evolución ==
+[[Magnemite]] [[evolución|evoluciona]] a Magneton al nivel 30. A partir de la [[cuarta generación]], Magneton evoluciona a [[Magnezone]] subiendo un nivel en un [[campo magnético especial]] y a partir de la [[octava generación]] lo hace con una [[piedra trueno]] (no se puede [[Evolución#Cancelación de la evolución|cancelar]] la evolución). Magnezone no evoluciona.
+
+{| class="evolucion"
+|-
+| [[Archivo:Magnemite.png|90px|Magnemite]]<br>[[Magnemite]]
+| class="flecha" | Nivel 30
+| [[Archivo:Magneton.png|110px|Magneton]]<br>Magneton
+| class="flecha" | Subir un nivel en un [[campo magnético especial]]<ref>Antes de la octava generación</ref>;<br>o [[piedra trueno]]<ref>A partir de la octava generación</ref> {{O|Piedra trueno|Ed=EP}}
+| [[Archivo:Magnezone.png|150px|Magnezone]]<br>[[Magnezone]]
+|}
+
+== Otros datos ==
+
+{{Otros datos
+| generación = 1
+<!-- Videojuegos principales -->
+| exp = 1.000.000
+| valoración = medio
+| ratioC = 60
+| amistad = 50 (70 antes de la [[octava generación]])
+| eclosión = 5120
+| hábitat = Campo
+| objeto = {{O|Hoja de plata}} [[Hoja de plata]] (intercambiado de la [[primera generación]] a {{OPC}})
+| objeto2 = {{O|Revestimiento metálico}} [[Revestimiento metálico]] (100% {{XD}}, 5% {{RZE}}/{{DPPt}}/{{HGSS}}/{{NB}}/{{N2B2}}/{{XY}})
+| objeto3 = {{O|Imán}} [[Imán (objeto)|Imán]] (5% {{RFVH}})
+<!-- Pokéthlon -->
+| velocidad = 3
+| poder = 3
+| técnica = 4
+| resistencia = 4
+| salto = 4
+<!-- Pokémon Ranger -->
+| nfloresta = 057
+| nalmia = 063
+| mcfloresta = Recargar [[Archivo:Movimiento de campo recargar.svg]] [[Archivo:Movimiento de campo recargar.svg]]
+| mcalmia = [[Archivo:Movimiento de campo recargar de potencia 5.png]]
+| pokéayuda1 = Eléctrico
+| pokéayuda2 = Recargar
+| grupo1 = Eléctrico
+| grupo2 = Eléctrico
+<!-- Pokémon Mundo Misterioso -->
+| masa = 1
+| ratioR1 = No se puede reclutar
+| ratioR2 = -10%
+| gci = A
+<!-- Pokémon GO -->
+| pokémonGO = Sí
+| ataqueGO = 223
+| defensaGO = 169
+| PSGO = 137
+| pcmáx = 2.810
+| discompañero = 3
+| caramelos1 = 100/90<ref>Si ha sido purificado</ref> + [[Archivo:Módulo Cebo Magnético GO.png|25px|link=Módulo Señuelo Magnético/Módulo Cebo Magnético]]
+| ataquerápido = [[Chispa]], [[Sonido Metálico/Eco Metálico]], [[Impactrueno]], [[Rayo Carga]], [[Cambiavoltaje/Voltiocambio]]
+| ataquecargado = [[Magnetobomba/Bomba Imán]], [[Chispazo]], [[Electrocañón]], [[Cañón Resplandor|{{N|Cañón Resplandor|Foco Resplandor}}]]
+}}
+
+== Descripción Pokédex ==
+{{Pokédex
+| generación = 1
+| rojoyazul = Están formados por Magnemite unidos. Suelen aparecer cuando arden las manchas solares.
+| amarillo = Genera extrañas señales de radio. Es capaz de elevar la temperatura 3º centígrados.
+| oro = Tres Magnemite se enlazan por una intensa fuerza magnética. Si te acercas, te dolerán los oídos.
+| plata = Los Magnemite están unidos por un magnetismo tan fuerte, que repele la humedad que hay a su alrededor.
+| cristal = Al unirse varios Magneton, se crea una tormenta magnética que trastorna las ondas de radio.
+| rubí = Magneton emite una fuerte energía magnética que causa estragos en los instrumentos mecánicos. Por ello, en las ciudades se avisa con sirenas cuando hay concentraciones de estos Pokémon.
+| zafiro = Magneton emite una fuerte energía magnética, fatal para los instrumentos electrónicos y de precisión. Éste es el motivo por el que, dicen, mucha gente mantiene a este Pokémon en Poké Ball.
+| esmeralda = Son tres Magnemite que se atraen entre sí. Genera ondas de radio de gran alcance que provocan que la temperatura suba 2 grados centígrados en un radio de 1 km.
+| rojofuego = Lo constituye un grupo de Magnemite. Descarga potentes ondas magnéticas de alto voltaje.
+| verdehoja = rojoyazul
+| diamante = Realmente son tres Magnemite unidos por un campo magnético. Provocan tormentas magnéticas.
+| perla = diamante
+| platino = Surgen cuando aparecen manchas en el sol. Los televisores no funcionan bien en su presencia.
+| oro heartgold = oro
+| plata soulsilver = plata
+| negro = platino
+| blanco = platino
+| negro 2 = Los tres Magmemite unidos generan unas fuertes ondas electromagnéticas que secan la humedad a su alrededor.
+| blanco 2 = negro 2
+| x = rojofuego
+| y = Es capaz de elevar 2 ºC la temperatura en un radio de un kilómetro emitiendo extrañas ondas electromagnéticas.
+| rubí omega = rubí
+| zafiro alfa = Magneton emite una fuerte energía magnética, fatal para los instrumentos electrónicos y de precisión. Este es el motivo por el que, dicen, mucha gente mantiene a este Pokémon en su Poké Ball.
+| sol = Cuando tres Magnemite se unen, sus cerebros se convierten en uno. No obstante, su inteligencia no se multiplica por tres.
+| luna = Su poder eléctrico es unas tres veces superior al de Magnemite. Aparecen en gran cantidad cuando se vislumbran muchas manchas solares.
+| ultrasol = Las misteriosas ondas eléctricas que emiten provocan toda clase de averías en la electrónica de precisión allí donde viven.
+| ultraluna = Cuando se forman nubes de tormenta, se congregan en las alturas aguardando a que caigan rayos.
+| lgpe = Es capaz de elevar 2 °C la temperatura en un radio de 1 km emitiendo extrañas ondas electromagnéticas.
+| espada = Este Pokémon, surgido de la unión de tres Magnemite, genera potentes ondas de radio con las que examina el entorno.
+| escudo = Emite de forma constante una potente fuerza magnética que causa estragos en prácticamente cualquier ordenador al que se acerque.
+| diamante brillante = Realmente son tres Magnemite unidos por un campo magnético. Cuando se juntan varios, provocan tormentas magnéticas.
+| perla reluciente = diamante brillante
+| leyendas Arceus = Son tres Magnemite que evolucionaron al unirse. Su fuerte magnetismo puede causar averías en el equipo de investigación, lo que es un engorro.
+| escarlata = Tres Magnemite se enlazan mediante una intensa fuerza magnética. Provoca un fuerte pitido en los oídos a quien se le acerque.
+| púrpura = Están formados por Magnemite unidos. Se dice que aparecen en gran número cuando hay muchas manchas solares.
+| stadium = Formado por MAGNEMITE que se unen cuando el número de puntos negros del sol aumenta. Desprende energía de alto voltaje.
+| stadium 2 = '''Pokémon Oro insertado:''' Los Magnemite están unidos por un magnetismo tan fuerte, que repele la humedad que hay a su alrededor.
+'''Pokémon Plata insertado:''' Tres Magnemite se enlazan por una intensa fuerza magnética. Si te acercas, te dolerán los oídos.
+| go = rubí
+| sleep = Una intensa fuerza magnética suele mantener unidos a los tres Magnemite, pero al dormir se ha observado que la distancia fluctúa. Quizás en ese contexto su magnetismo sea inestable.
+| ranger = Magneton genera electricidad con su magnetismo para recargar tu Capturador.
+| ranger2 = Libera electricidad con el cuerpo y se protege con una barrera eléctrica.
+| pinballrz = zafiro
+| masters = ultrasol
+| pokopia = espada
+}}
+
+=== En el anime ===
+{{DA/Encabezado}}
+{{DA/Descripción|Ash|103|ES = Magneton, Pokémon imán. La forma evolucionada de [[Magnemite]]. Su fuerza antigravitatoria le permite flotar y es capaz de generar potentes campos electromagnéticos.|HA = Magneton, el Pokémon magneto. La forma evolucionada de [[Magnemite]]. Sus poderes antigravitacionales le permiten flotar y pueden emitir poderosos campos eléctricos y magnéticos.|Última = Sí}}
+{{DA/Fin}}
+
+== Localización ==
+{{Localización
+| generación = 1
+| rojo = *'''[[Pokémon salvaje|Salvaje]]:''' [[Central Energía]], [[Cueva Celeste|<span title="Mazmorra Rara">Mazmorra Rara</span>]] (planta baja).
+*'''[[Evolución|Evolucionar]]:''' a [[Magnemite]] (nivel 30).
+| azul = rojo
+| azulJP = rojo
+| amarillo = *'''[[Pokémon salvaje|Salvaje]]:''' [[Central Energía]].
+*'''[[Evolución|Evolucionar]]:''' a [[Magnemite]] (nivel 30).
+| oro = *'''[[Evolución|Evolucionar]]:''' a [[Magnemite]] (nivel 30).
+| plata = oro
+| cristal = *'''[[Lista de intercambios de los videojuegos|Intercambiar]]:''' por un [[Dugtrio]] al lado de la [[Central Energía]].
+*'''[[Evolución|Evolucionar]]:''' a [[Magnemite]] (nivel 30).
+| rubí = *'''[[Pokémon salvaje|Salvaje]]:''' [[Malvalanova]].
+*'''[[Evolución|Evolucionar]]:''' a [[Magnemite]] (nivel 30).
+| zafiro = rubí
+| esmeralda = rubí
+| rojofuego = *'''[[Pokémon salvaje|Salvaje]]:''' [[Central Energía]] y [[Cueva Celeste]].
+*'''[[Evolución|Evolucionar]]:''' a [[Magnemite]] (nivel 30).
+| verdehoja = rojofuego
+| diamante = *'''[[Evolución|Evolucionar]]:''' a [[Magnemite]] (nivel 30).
+*'''[[Parque Compi]]:''' [[Zona rocosa]].
+| perla = diamante
+| platino = *'''[[Pokémon salvaje|Salvaje]]:''' [[Ruta 222]] y [[Calle Victoria (Sinnoh)|Calle Victoria]].
+*'''[[Evolución|Evolucionar]]:''' a [[Magnemite]] (nivel 30).
+*'''[[Parque Compi]]:''' [[Zona rocosa]].
+| oro heartgold = *'''[[Pokémon salvaje|Salvaje]]:''' [[Cueva Celeste]] y [[Zona Safari (Johto)|Zona Safari]] (Peña y Montaña).
+* '''[[Lista de intercambios de los videojuegos|Intercambiar]]:''' por un [[Dugtrio]] al lado de la [[Central Energía]].
+*'''[[Evolución|Evolucionar]]:''' a [[Magnemite]] (nivel 30).
+*'''[[Parque Compi]]:''' [[Zona rocosa]].
+| plata soulsilver = oro heartgold
+| negro = *'''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Negro y Pokémon Blanco|Pokémon Blanco]], [[Pokémon Negro 2 y Pokémon Blanco 2|Pokémon Negro 2 o Pokémon Blanco 2]].
+| blanco = *'''[[Lista de Pokémon según evolución|Evolucionar]]:''' a [[Magnemite]] (nivel 30).
+| negro 2 = *'''[[Pokémon salvaje|Salvaje]]:''' [[Laboratorio P+P]].
+*'''[[Evolución|Evolucionar]]:''' a [[Magnemite]] (nivel 30).
+| blanco 2 = negro 2
+| x = *'''[[Pokémon salvaje|Salvaje]]:''' [[Hotel Desolación]].
+*'''Especial:''' [[Safari Amistad]], en algunos safaris de [[tipo Acero]].
+*'''[[Evolución|Evolucionar]]:''' a [[Magnemite]] (nivel 30).
+| y = x
+| rubí omega = *'''[[Evolución|Evolucionar]]:''' a [[Magnemite]] (nivel 30).
+| zafiro alfa = rubí omega
+| sol = rubí omega
+| luna = rubí omega
+| ultrasol = rubí omega
+| ultraluna = rubí omega
+| lgp = *'''[[Pokémon salvaje|Salvaje]]:''' [[Central Energía]].
+*'''[[Evolución|Evolucionar]]:''' a [[Magnemite]] (nivel 30).
+| lge = lgp
+| espada = * '''[[Pokémon salvaje|Salvaje]]:''' [[Playa Desafío]], [[Llano Entrenamiento]] y [[Ruta Desafío]] {{IA}}
+* '''[[Incursión Dinamax|Incursiones Dinamax]]:''' [[Prado Reverencia]], [[Bosque Concentración]], [[Playa Desafío]], [[Cueva Contienda]], [[Cueva Tenacidad]], [[Mar Andana]] y [[Mar Meloso]] {{IA}}
+* '''[[Aventura Dinamax]]''' {{NC}}
+*'''[[Evolución|Evolucionar]]:''' a [[Magnemite]] (nivel 30).
+| escudo = espada
+| diamante brillante = *'''[[Evolución|Evolucionar]]:''' a [[Magnemite]] (nivel 30).
+| perla reluciente = diamante brillante
+| leyendas Arceus = * '''[[Pokémon salvaje|Salvaje]]:''' [[Distorsión espaciotemporal]] en [[Costa Cobalto]].
+*'''[[Evolución|Evolucionar]]:''' a [[Magnemite]] (nivel 30).
+| escarlata = * '''[[Pokémon salvaje|Salvaje]]:''' [[Sierra Napada]] y [[Sierra Napada]]; [[Área Escarpada]] {{EDI}}, [[Área Polar]] {{EDI}} y [[Gruta Electrorroca]] {{EDI}}
+* '''[[Evolución|Evolucionar]]:''' a [[Magnemite]] (nivel 30).
+* '''[[Aparición masiva de Pokémon#Pokémon Escarlata y Pokémon Púrpura|Aparición masiva de Pokémon]]:''' montaña.
+* '''[[Teraincursión]]:''' [[Teraincursiones de 4 estrellas|de 4 estrellas]].
+| púrpura = escarlata
+}}
+
+=== Otros videojuegos ===
+{{Localización en otros videojuegos
+| generación = 1
+| mm1 = * '''[[Evolución|Evolucionar]]:''' a [[Magnemite]] al nivel 30 en [[Cueva Luminosa]].
+* '''[[Pokémon salvaje|Salvaje]]:''' [[Campo Centella]] (P20-P28).
+* '''[[Campamentos|Zona de recreo/Campamento]]:''' [[Campamentos#Central Energía|Central Energía]].
+| mm2 = * '''[[Evolución|Evolucionar]]:''' a [[Magnemite]] al nivel 30 en el [[Manantial Luminoso]].
+* '''[[Pokémon salvaje|Salvaje]]:''' [[Isla Cero]] (P21-25).
+| mmm = * Se une automáticamente en [[Villa Serena]], después del epílogo.
+| ranger = 
+| ranger2 = [[Guarida Petrolífera]], [[Desierto Haruba]], [[Templo Hippowdon]], [[Edificio Altru]], [[Torre Altru]].
+| link = 
+| linkbattle = * Isla Distorsión (Fase 02)
+| shuffle = * [[Lista de fases de Pokémon Shuffle#Desierto Chai|Desierto Chai]]: Fase 328
+| colosseum = 
+| xd = Arrebatar a Porcento en [[Fábrica Cífer]]
+| pinball = *Evolucionar a [[Magnemite]].
+| pinball2 = 
+| snap = * [[Túnel (Snap)|Túnel]].
+| rumble3ds = [[Montaña Ígnea]] (3-3), Zona Fábrica
+| rumbleu = 
+| rumbleworld = 
+| rumblerush = * [[Mar de Zapdos]], [[Mar de Garchomp]], [[Mar de Aegislash]] y [[Mar de Bulbasaur]].
+| aventuraentreteclas = Islas Z.
+| quest = * '''Evolucionar''' a [[Magnemite]] (alcanzando el nivel 30).
+| smile = * Ciudad
+| sleep = 
+}}
+
+== Movimientos ==
+Magneton puede aprender los siguientes [[movimiento]]s:
+
+=== Subiendo de nivel ===
+<tabbertransclude>
+Anexo:Magneton/Movimientos por nivel/EP|Escarlata y Púrpura
+Anexo:Magneton/Movimientos por nivel/LPA|Leyendas: Arceus
+Anexo:Magneton/Movimientos por nivel/DBPR|Diamante Brillante y Perla Reluciente
+Anexo:Magneton/Movimientos por nivel/G8|Espada y Escudo
+Anexo:Magneton/Movimientos por nivel/LGPE|Let's Go, Pikachu! y Let's Go, Eevee!
+Anexo:Magneton/Movimientos por nivel/USUL|Ultrasol y Ultraluna
+Anexo:Magneton/Movimientos por nivel/SL|Sol y Luna
+Anexo:Magneton/Movimientos por nivel/ROZA|Rubí Omega y Zafiro Alfa
+Anexo:Magneton/Movimientos por nivel/XY|X e Y
+Anexo:Magneton/Movimientos por nivel/N2B2|Negro 2 y Blanco 2
+Anexo:Magneton/Movimientos por nivel/NB|Negro y Blanco
+Anexo:Magneton/Movimientos por nivel/G4|Diamante, Perla, Platino, Oro HeartGold y Plata SoulSilver
+Anexo:Magneton/Movimientos por nivel/G3|Rubí, Zafiro, Esmeralda, Rojo Fuego y Verde Hoja
+Anexo:Magneton/Movimientos por nivel/G2|Oro, Plata y Cristal
+Anexo:Magneton/Movimientos por nivel/G1|Rojo, Verde, Azul y Amarillo
+</tabbertransclude>
+
+=== MT, DT y MO ===
+{{Pokémon aprendizaje MT
+| gen1 = MT06, MT09, MT10, MT15, MT20, MT24, MT25, MT30, MT31, MT32, MT33, MT34, MT39, MT44, MT45, MT50, MO05
+| gen2 = MT03, MT04, MT06, MT07, MT10, MT13, MT15, MT17, MT18, MT20, MT21, MT25, MT27, MT32, MT34, MT35, MT39, MT44, MO05
+| gen3 = MT06, MT10, MT11, MT15, MT17, MT18, MT21, MT24, MT25, MT27, MT32, MT33, MT34, MT42, MT43, MT44, MO05
+| gen4 = MT06, MT10, MT11, MT15, MT16, MT17, MT18, MT21, MT24, MT25, MT27, MT32, MT33, MT34, MT42, MT43, MT44, MT57, MT58, MT64, MT67, MT68, MT70, MT73, MT74, MT77, MT82, MT83, MT87, MT90, MT91
+| gen5 = MT06, MT10, MT11, MT15, MT16, MT17, MT18, MT21, MT24, MT25, MT27, MT32, MT33, MT42, MT44, MT48, MT57, MT64, MT68, MT70, MT72, MT73, MT74, MT77, MT87, MT90, MT91, MT93
+| gen6 = MT06, MT10, MT11, MT15, MT16, MT17, MT18, MT21, MT24, MT25, MT27, MT32, MT33, MT42, MT44, MT48, MT57, MT64, MT68, MT70, MT72, MT73, MT74, MT77, MT87, MT88, MT90, MT91, MT93, MT94ROZA, MT100
+| gen7 = MT06, MT10, MT11, MT15, MT16, MT17, MT18, MT21, MT24, MT25, MT27, MT32, MT33, MT42, MT44, MT48, MT57, MT64, MT68, MT72, MT73, MT74, MT77, MT87, MT88, MT90, MT91, MT93, MT100
+| lgpe = MT01, MT04, MT05, MT06, MT07, MT08, MT09, MT12, MT16, MT27, MT28, MT36, MT38, MT48, MT54
+| gen8 = MT08, MT09, MT14, MT16, MT17, MT18, MT21, MT24, MT25, MT33, MT34, MT39, MT40, MT76, MT80, MT82, MT90, DT08, DT09, DT19, DT20, DT26, DT27, DT46, DT52, DT70, DT80, DT86
+| dbpr = MT11, MT15, MT16, MT17, MT18, MT24, MT25, MT32, MT33, MT34, MT42, MT43, MT44, MT57, MT58, MT64, MT67, MT68, MT70, MT73, MT74, MT77, MT82, MT87, MT90, MT91
+| gen9 = MT001, MT007, MT017, MT023, MT025, MT032, MT047, MT048, MT049, MT050, MT051, MT070, MT072, MT074, MT075, MT082, MT085, MT093, MT096, MT099, MT103, MT104, MT121, MT126, MT130, MT136, MT147, MT163, MT166, MT170, MT171, MT173, MT178, MT180, MT211, MT223
+}}
+
+=== Tutor ===
+Con la ayuda de un [[tutor de movimientos]] Magneton es capaz de aprender:
+
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | Edición
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| {{E}}
+| [[Aguante]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| {{EpEc}}
+| [[Alto voltaje]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| -
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Capa mágica]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+|-
+| {{E}}/{{XD}}
+| [[Contoneo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Defensa férrea]]
+| {{t|acero}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| {{LPA}}
+| [[Descanso]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| -
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Doble filo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Doble rayo]]
+| {{t|bicho}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Electrotela]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{LPA}}
+| [[Foco resplandor]]
+| {{t|acero}}
+| {{clase|especial}}
+| -
+|-
+| {{LPA}}
+| [[Gigaimpacto]]
+| {{t|normal}}
+| {{clase|físico}}
+| -
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Gravedad]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}<ref>En los concursos, [[gravedad]] era de tipo belleza antes de la [[sexta generación]].</ref>
+|-
+| {{LPA}}
+| [[Hiperrayo]]
+| {{t|normal}}
+| {{clase|especial}}
+| -
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Levitón]]
+| {{t|eléctrico}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{EpEc}}/{{LPA}}
+| [[Metaláser]]
+| {{t|acero}}
+| {{clase|especial}}
+| -
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Mimético]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Onda trueno]]
+| {{t|eléctrico}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Onda voltio]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{LPA}}
+| [[Rapidez]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{C}}/{{LPA}}
+| [[Rayo]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{LPA}}
+| [[Rayo carga]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| -
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Reciclaje]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}
+| [[Rodar]]
+| {{t|roca}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{N2B2}}
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Sustituto]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{LPA}}
+| [[Triataque]]
+| {{t|normal}}
+| {{clase|especial}}
+| -
+|-
+| {{LPA}}
+| [[Voltio cruel]]
+| {{t|eléctrico}}
+| {{clase|físico}}
+| -
+|}
+
+=== Movimientos de huevo ===
+Magneton es la evolución de [[Magnemite]], pero este no aprende movimientos de huevo porque no tiene sexo.
+
+=== Movimientos especiales ===
+{| class="movespecial sortable"
+|- class="enlacesblancos"
+! class="ejemplo" | Forma de aprendizaje
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| Tras ser purificado en [[Pokémon XD: Tempestad oscura|Pokémon XD]]
+| [[Alivio]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|}
+
+== Características de combate ==
+Las [[características]] de Magneton son:
+
+{{Características
+| PS = 50
+| Ataque = 60
+| Defensa = 95
+| At. especial = 120
+| Def. especial = 70
+| Velocidad = 70
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 2
+| PEDe = 0
+| PEV = 0
+}}
+
+== Debilidades y resistencias ==
+Estas son las debilidades y resistencias de Magneton:
+
+{{Debilidades y resistencias
+| tipo1 = Eléctrico
+| tipo2 = Acero
+}}
+
+== Iconos ==
+Estos son los iconos de Magneton:
+
+{{Galería iconos
+| nombre = Magneton
+| generación = 1
+| G1 = 01
+| G2 = 20
+| LGPE = Sí
+| EpEc = Sí
+| LPA = Sí
+| DBPR = Sí
+| EP = Sí
+}}
+
+== Sprites ==
+Estos son los sprites de Magneton:
+
+{{Galería sprites
+| nombre = Magneton
+| generación = 1
+| sexo = no
+}}
+
+== Capturas del modelo 3D ==
+Estas son las capturas del modelo 3D de Magneton:
+
+{{Galería modelos
+| nombre = Magneton
+| generación = 6
+| LGPE = Sí
+| EpEc = Sí
+| DBPR = Sí
+| LPA = Sí
+| EP = Sí
+}}
+
+== Otras apariciones ==
+=== En el anime ===
+{{Pokémon OA|Magneton.png|030|029|Cuando [[Ash Ketchum|Ash]], [[Misty (anime)|Misty]] y [[Brock (anime)|Brock]] se ven atrapados por los [[Grimer]] en la central hidroeléctrica de [[Ciudad Gringey]], el [[Magnemite]] que les había estado siguiendo sale a su rescate llamando a varios Magneton.|Debut=Sí}}
+{{Pokémon OA|Magneton.png|103|097|Pertenece a [[Ethan]]. El Magnemite nº6 evoluciona para proteger a la manada del [[Equipo Rocket/Team Rocket (anime)]].|AP=Número 6}}
+{{Pokémon OA|Magneton.jpg|197|194|Varios Magneton le pertenecen a los [[falsos intérpretes Pokémon]].}}
+{{Pokémon OA|Magneton.jpg|201|198|Forma parte de la seguridad de la Central Eléctrica.}}
+{{Pokémon OA|Magneton de Jackson.jpg|270|266|[[Jackson/Vincent]] usa uno en la [[Conferencia Plateada/Congreso Plata]].|AP=Magneton de Jackson/Vincent}}
+{{Pokémon OA|Pokémon salvajes.png|316|311|Varios Magneton junto con [[Magnemite]] y [[Voltorb]] viven en la [[Malvalanova|{{n|Planta Eléctrica|Central Eléctrica}}]] de [[Ciudad Malvavilla/Ciudad Malvalona]].}}
+{{Pokémon OA|Magneton de Erico.png|316|312|Pertenece a [[Wattson]]. Según él es su Pokémon más poderoso aunque fue derrotado de un solo golpe por el sobrecargado [[Pikachu de Ash|Pikachu]] al igual que su Magnemite y su [[Voltorb]].}}
+{{Pokémon OA|Magneton (2).png|334|330|Son miembros de una pandilla en el [[Valle del/de Acero]] junto a unos [[Skarmory]], [[Magnemite]] y [[Steelix]]. Atacan al [[Torkoal de Ash]] y a los protagonistas.}}
+{{Pokémon OA|Magneton.png|437|431|Es uno de los Pokémon que aparecen brevemente en la primera ronda del [[Concurso Pokémon de Wisteria]].}}
+{{Pokémon OA|Coordinadores y Pokémon.png|495|489|Un Koffing se ve a las afuera  del [[Concurso Pokémon de Pueblo Floaroma/Aromaflor]].}}
+{{Pokémon OA|Magneton.png|496|490|Uno de los participantes del [[Concurso Pokémon de Pueblo Floaroma/Aromaflor]] usa un Magneton.}}
+{{Pokémon OA|Magneton de Lem.png|813|803|Este Magneton es de [[Clemont/Lem (anime)]]. Se encuentra en el [[Gimnasio Pokémon de Ciudad Luminalia|{{n|Gimnasio Lumiose|Gimnasio Luminalia}}]].|AP = Magneton de Clemont/Lem}}
+{{Pokémon OA|Magneton.png|852|842|Aparece uno en el colegio de Pokémon eléctricos en el que [[Clemont/Lem (anime)]] estudió, siendo estudiado por los científicos.}}
+{{Pokémon OA|Pokémon eléctricos (1).png|866|856|Es uno de los muchos Pokémon de tipo eléctrico que el [[Equipo Rocket/Team Rocket (anime)]] logra controlar por medio de unas ondas enviadas desde la [[Central de Kalos]].}}
+{{Pokémon OA|Magneton del científico.png|870|860|Es usado por [[Clembot/Lembot negro]] para provocar daños a unos electrodomésticos.}}
+{{Pokémon OA|Lickitung, Magneton y Electabuzz.png|985|976|Aparece en el [[laboratorio del profesor Oak]].}}
+{{Pokémon OA|Magneton de Lario.png|1022|1010|Le pertenece a [[Molayne/Lario]]. Trabaja con su entrenador en el [[Observatorio de Hokulani]].}}
+{{Pokémon OA|Pokémon eléctricos.png|1129|1117|Unos Magneton aparecen en la [[Central de Energía]] donde se reúnen y reciben la descarga eléctrica de [[Zapdos]].}}
+{{Pokémon OA|Linea evolutiva de Magnemite.png|1182|1170|Un Magneton aparece en una fantasía de [[Ren]] cuando menciona que los [[Magnemite]] pueden evolucionar a Magneton y posteriormente a [[Magnezone]] si se juntan, pero en esta ocasión son demasiados.}}
+{{Pokémon OA|Magnemite y Magneton.png|1225|1213|Unos Magneton aparecen en una ciudad mientras [[Lugia (serie Viajes Pokémon)|Lugia]] sobrevuela [[Kanto]] con [[Ash Ketchum|Ash]] y [[Goh]] en su espalda.}}
+{{Pokémon OA|Magneton causando problemas de cobertura.png|1248|1236|Este Magneton le pertenece a [[Espinel/Espinela]], miembro de los [[Exploradores]]. Causa problemas con la cobertura de los [[SmartRotom]] usando ondas electromagnéticas.|AP=Magnezone de Espinel/Espinela}}
+{{Pokémon OA|Magneton.png|1275|1260|Aparecen varios Magneton en [[Pueblo Ferromoldado/Aceralia]] cuando [[Liko]], [[Rod]] y [[Doti]] van a comprar componentes electrónicos.}}
+
+=== En las películas ===
+{{Pokémon OAP|Magneton.png|01|Magneton es uno de los Pokémon a los que [[Mewtwo (anime)|Mewtwo]] derrota fácilmente en el [[Gimnasio Pokémon de Ciudad Verde|Gimnasio de Ciudad Verde]].}}
+{{Pokémon OAP|Pokémon en el risco.png|02|Magneton es uno de los Pokémon que buscan viajar a las [[Islas Shamouti]] para ayudar a restaurar el orden.}}
+{{Pokémon OAP|Magneton de Zero.png|11|Magneton es uno de los tantos Magneton que posee [[Zero]]. Su función principal es acorralar, aprisionar y perseguir a los objetivos.}}
+{{Pokémon OAP|Magneton.png|20|Aparece siendo controlado por [[Marshadow (vigésima película)|Marshadow]] para detener a [[Ash Ketchum (universo alternativo)|Ash]] y [[Amigos de Ash|sus amigos]].}}
+
+=== En otras animaciones ===
+{{Pokémon OAOA|GEN|18|Gran guerra de Kalos (2).png|Magneton es uno de los Pokémon usados en la guerra de [[Kalos]] en el pasado.}}
+{{Pokémon OAOA|EVO|07|Magneton usando rayo.png|Magneton es uno de los Pokémon del espectáculo del [[Teatro de Danza]]. Los usan para simular una tormenta.}}
+{{Pokémon OAOA|TOON|15|Pokémon enfadados (1).png|Magneton es uno de los Pokémon que [[Capsakid]] molesta, enfadándolo y haciendo que lo ataque.}}
+
+=== En el manga ===
+{{Pokémon OAM|PMS011 Magneton.jpg|011|Magneton es uno de los Pokémon del [[Teniente Surge/Lt. Surge]]. Lo utiliza para encontrar a [[Red/Rojo]], que se había colado en el [[S.S. Anne]].}}
+{{Pokémon OAM|PMS051 Magneton.png|051|Un grupo de [[Magnemite]] y Magneton atacan a [[Blue/Azul]] y [[Phil/Pablo]] dentro de la [[Central de Energía]].}}
+{{Pokémon OAM|PMS108 Yasmine y Magneton.png|108|Aparece cerca de su entrenadora, {{PMS|Yasmina}}.}}
+{{Pokémon OAM|PMS179 Pokémon 4.png|179|Aparecen varios Pokémon tratando de calmar a {{PMS|Lugia}} y {{PMS|Ho-Oh}}.}}
+{{Pokémon OAM|PMS349 Pokémon de Helio.png|349|Pertenece a {{PMS|Helio}}, el cual lo utiliza para evolucionar en el [[Monte Corona]].}}
+{{Pokémon OAM|PMSSM23 Pokémon de la Fundación Æther.png|SM23|Es uno de los Pokémon que se encuentran con los miembros de la [[Fundación Æther]] en el [[Cañón de Poni]].}}
+{{Pokémon OAM2|PR02 Varios Pokémon (2).png|PR02|[[Helio (Pokémon Ranger - El Cómic)|Helio]] captura un Magneton para que le ayude en su misión.}}
+{{Pokémon OAM2|PRB03 Magneton y Ariados.png|PRB03|Es uno de los Pokémon que utiliza [[Silvano]] para tener un combate contra los [[Ranger (oficio)|Rangers]].}}
+{{Pokémon OAM2|PPM021 Magnetone.png|PPM021|Es lanzado por [[Clefairy de Isamu|Clefairy]] hacia [[Charmander]] para que le sea imposible batear.}}
+{{Pokémon OAM2|GB17 Yasmine y Magneton.png|GB17|Aparece cerca de [[Yasmina]].}}
+{{Pokémon OAM2|PMZ04 Pokémon del Teniente Surge.png|PMZ04|Pertenece al [[Teniente Surge (Zensho)|Teniente Surge]] el cual es uno de los Pokémon que se sabe que tenia.}}
+
+=== En los juegos de mesa ===
+{{OAJM|PME|1997|Magneton ficha (PME).png|Aparece en una de las [[Pokémon Maestro Entrenador#Fichas de Pokémon|fichas de Pokémon]].}}
+
+=== En los videojuegos ===
+* '''[[Pokkén Tournament]]:''' Magneton aparece como un Pokémon de apoyo en todas las versiones del videojuego. Pertenece al Set 14 junto a [[Quagsire]]. Está clasificado como un Pokémon de tipo Ataque y tiene un tiempo de carga lento. Utiliza el movimiento [[Triataque]], un ataque diagonal hacia arriba de gran alcance que duplica los efectos de los estados negativos provocados en el oponente.
+* En '''[[Pokémon Masters EX]]''', Magneton forma una [[pareja de compis]] con [[Lem (Masters EX)|Lem]].
+
+<gallery widths="200px">
+Archivo:Magneton en Rojo y Verde.png|Magneton en [[Pokémon Rojo, Pokémon Verde y Pokémon Azul|Pokémon Rojo y Verde]].
+Archivo:Magneton (Pokkén Tournament).png|Magneton en [[Pokkén Tournament]].
+Archivo:Magneton Masters.png|Magneton en [[Pokémon Masters EX]].
+</gallery>
+
+=== En productos ===
+{{Navegación a productos}} 
+
+=== En el JCC ===
+{{AP|Magneton (TCG)}}
+{{AP|Magneton (TCG Pocket)}}
+
+== Curiosidades ==
+* Magneton fue diseñado por [[Ken Sugimori]].
+* En algunos videojuegos como [[Pokémon Battle Revolution]], [[Pokémon Snap]], la animación de ataque especial de Magneton en [[Pokémon X y Pokémon Y]], el manga y en el episodio {{EP|813|¡Lem tiene un secreto!|¡Clemont tiene un secreto!}}, los Magnemite pueden separarse y volverse a unir.
+* A pesar de que Magneton es la fusión de 3 Magnemite, pesan 10 veces más que un Magnemite.
+* Junto a [[Eevee]], son los únicos Pokémon con un método evolutivo existente desde su introducción que no puede [[evolución|evolucionar]] hasta generaciones posteriores.
+
+== En otros idiomas ==
+* '''Alemán:''' Magneton
+* '''Chino simplificado:''' {{idioma|zh|三合一磁怪|Sānhéyīcíguài}}
+* '''Chino tradicional:''' {{idioma|zh|三合一磁怪|Sāamhahpyātchìhgwaai}}
+* '''Coreano:''' {{idioma|ko|레어코일|Reeokoil}}
+* '''Francés:''' Magnéton
+* '''Italiano:''' Magneton
+
+== Anotaciones ==
+<references />
+
+[[de:Magneton]]
+[[en:Magneton (Pokémon)]]
+[[fr:Magnéton]]
+[[it:Magneton]]
+[[ja:レアコイル]]
+[[zh:三合一磁怪]]

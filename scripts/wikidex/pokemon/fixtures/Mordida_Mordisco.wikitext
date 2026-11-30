@@ -1,0 +1,2547 @@
+{{TítuloHaEs|Mordida|Mordisco}}
+{{Cuadro Movimiento
+| nombre es = Mordisco
+| nombre ha = Mordida
+| nombreinglés = Bite
+| nombrejaponés = {{ja|かみつく|Mordisco}}
+| nombrejaponésrom = Kamitsuku
+| generación = Primera
+| tipo = Siniestro
+| tipo_ = <ref name="tipo">En la primera generación este movimiento es de tipo Normal.</ref>
+| clase = Físico
+| potencia = 60
+| precisión = 100
+| pp = 25 (40)
+| blanco = Elegido
+| secundario = {{N|Atemorizar|Amedrentar}} al objetivo (30%<ref>10% en la [[primera generación]].</ref>)
+| contacto = 1
+| capamágica = 0
+| detección = 1
+| robo = 0
+| rocarey = 0
+| mordiscos = 1
+| tipoconcurso = Dureza
+| exhibición = 1
+| inhibición = 3
+| puntosdeatracción4 = 3
+| tipoconcurso6 = Dureza
+| exhibición6 = 2
+| interferencia6 = 3
+| puntosdegala8 = 2
+}}
+
+'''Mordida''', en Hispanoamérica, o '''Mordisco''', en España ('''''Bite''''' en inglés; '''{{ja|かみつく|Kamitsuku}} ''Mordisco''''' en japonés), es un [[movimiento]] de [[tipo Siniestro]]<ref name="tipo"/> introducido en la [[primera generación]].
+
+== Efecto ==
+=== En combate ===
+;Primera generación
+:{{N|Mordida|Mordisco}} es un movimiento de [[tipo Normal]] que causa daño y tiene una probabilidad del 10% de {{EnlaceHaEs|Amedrentado|atemorizar|amedrentar}} al objetivo.
+
+;A partir de la segunda generación
+:{{N|Mordida|Mordisco}} pasa a ser de [[tipo Siniestro]] y ahora la probabilidad de {{EnlaceHaEs|Amedrentado|atemorizar|amedrentar}} al objetivo es del 30%.
+
+=== Movimiento Z ===
+{{Efecto movimiento Z
+| movimiento Z = Agujero Negro Aniquilador
+| cristal = Nictostal Z
+| tipo = siniestro
+| potencia = 120
+}}
+
+=== En concursos ===
+;Concurso
+:Asusta a los que ya se han exhibido.
+
+;Súper concurso
+:Tan solo se muestra el movimiento.
+
+;Gran concurso
+:Asusta al último Pokémon que se exhibió.
+
+;Gala superconcurso
+:Si el Pokémon está entusiasmado, se añaden 2 puntos adicionales a los puntos de gala que obtengas.
+
+== Imágenes ==
+<gallery widths="200px">
+Archivo:Mordisco Am.png|{{N|Mordida|Mordisco}} en la [[primera generación]].
+Archivo:Mordisco OPC.png|{{N|Mordida|Mordisco}} en la [[segunda generación]].
+Archivo:Mordisco RFVH.png|{{N|Mordida|Mordisco}} en la [[tercera generación]].
+Archivo:Mordisco Pt.png|{{N|Mordida|Mordisco}} en la [[cuarta generación]].
+Archivo:Mordisco NB.gif|{{N|Mordida|Mordisco}} en la [[quinta generación]].
+Archivo:Mordisco XY.gif|{{N|Mordida|Mordisco}} en la [[sexta generación]].
+Archivo:Mordisco USUL.png|{{N|Mordida|Mordisco}} en {{USUL}}.
+Archivo:Mordisco LGPE.png|{{N|Mordida|Mordisco}} en {{LGPE}}.
+Archivo:Mordisco St.png|{{N|Mordida|Mordisco}} en [[Pokémon Stadium]].
+Archivo:Mordisco MM1.gif|{{N|Mordida|Mordisco}} en [[Pokémon Mundo misterioso: Equipo de rescate rojo y Equipo de rescate azul]].
+</gallery>
+
+== Aprendizaje ==
+Estos son los Pokémon que, en las diferentes generaciones y mediante distintos métodos, pueden aprender {{N|Mordida|Mordisco}}:
+
+=== Por nivel ===
+Estos son los Pokémon que pueden aprender {{N|Mordida|Mordisco}} de manera natural, es decir, subiendo de [[nivel]]:
+
+{| class="tabmov" style="text-align:center;"
+|- class="enlacesblancos"
+! rowspan="2" class="movnumero" | [[Lista de Pokémon|#]]
+! rowspan="2" class="movpokemon" colspan="2" | Pokémon
+! rowspan="2" class="movtipo" | [[Tipo|Tipo(s)]]
+! colspan="10" class="movnivel" | [[Nivel]]
+|- class="enlacesblancos"
+! {{gen|1}}
+! {{gen|2}}
+! {{gen|3}}
+! {{gen|4}}
+! {{gen|5}}
+! {{gen|6}}
+! {{gen|7}}
+! {{LGPE}}
+! {{gen|8}}
+! {{gen|9}}
+|-
+| 0007
+| {{I|Squirtle}}
+| [[Squirtle]]
+| {{t|agua}}
+| 22 || 18 || 18 || 16 || 16 || 16 || 16 || 23 || 12 || 12
+|-
+| 0008
+| {{I|Wartortle}}
+| [[Wartortle]]
+| {{t|agua}}
+| 24 || 19 || 19 || 16 || 16 || 16 || 17 || 27 || 12 || 12
+|-
+| 0009
+| {{I|Blastoise}}
+| [[Blastoise]]
+| {{t|agua}}
+| 1; 24 || 19 || 19 || 16 || 16 || 16 || 17 || 27 || 12 || 12
+|-
+| 0019
+| {{I|Rattata}}
+| [[Rattata]]
+| {{t|normal}}
+| || || || 10 || 10 || 10 || 10 || 12 || 10 || —
+|-
+| 0019
+| {{I|Rattata de Alola}}
+| [[Rattata de Alola|Rattata<br/>de Alola]]
+| {{t|siniestro}} {{t|normal}}
+| || || || || || || 10 || 12 || — || —
+|-
+| 0020
+| {{I|Raticate}}
+| [[Raticate]]
+| {{t|normal}}
+| || || || 10 || 10 || 10 || 10 || 12 || 10 || —
+|-
+| 0020
+| {{I|Raticate de Alola}}
+| [[Raticate de Alola|Raticate<br/>de Alola]]
+| {{t|siniestro}} {{t|normal}}
+| || || || || || || 10 || 12 || — || —
+|-
+| 0023
+| {{I|Ekans}}
+| [[Ekans]]
+| {{t|veneno}}
+| 17 || 15 || 13 || 9 || 9 || 9 || 9 || 12 || 9 || 9
+|-
+| 0024
+| {{I|Arbok}}
+| [[Arbok]]
+| {{t|veneno}}
+| 17 || 1; 15 || 1; 13 || 1; 9 || 1; 9 || 1; 9 || 1; 9 || 12 || 1; 9 || {{ed|1|EP}} / {{ed|9|LPZA}}
+|-
+| 0029
+| {{I|Nidoran hembra}}
+| [[Nidoran♀]]
+| {{t|veneno}}
+| {{ed|29|RA}} / {{ed|30|Am}} || 30 || 20 || 21 || 21 || 21 || 21 || 12 || 30 || —
+|-
+| 0030
+| {{I|Nidorina}}
+| [[Nidorina]]
+| {{t|veneno}}
+| {{ed|32|RA}} / {{ed|36|Am}} || 36 || 22 || 23 || 23 || 23 || 23 || 12 || 36 || —
+|-
+| 0031
+| {{I|Nidoqueen}}
+| [[Nidoqueen]]
+| {{t|veneno}} {{t|tierra}}
+| || || || || || || || || 1 || —
+|-
+| 0041
+| {{I|Zubat}}
+| [[Zubat]]
+| {{t|veneno}} {{t|volador}}
+| 15 || 12 || 16 || 13 || {{ed|13|NB}} / {{ed|12|N2B2}} || {{ed|12|XY}} / {{ed|11|ROZA}} || 11 || 9 || {{ed|30|Pokémon Espada, Pokémon Escudo, Pokémon Diamante Brillante y Pokémon Perla Reluciente}} / {{ed|11|LPA}} || —
+|-
+| 0042
+| {{I|Golbat}}
+| [[Golbat]]
+| {{t|veneno}} {{t|volador}}
+| 1; 15 || 12 || 16 || 13 || {{ed|13|NB}} / {{ed|12|N2B2}} || {{ed|12|XY}} / {{ed|1; 11|ROZA}} || 1; 11 || 1; 8 || {{ed|34|Pokémon Espada, Pokémon Escudo, Pokémon Diamante Brillante y Pokémon Perla Reluciente}} / {{ed|11|LPA}} || —
+|-
+| 0052
+| {{I|Meowth}}
+| [[Meowth]]
+| {{t|normal}}
+| 12 || 11 || {{ed|11|RZE}} / {{ed|10|RFVH}} || 6 || 6 || 6 || 6 || 1; 3 || 16 || 16
+|-
+| 0052
+| {{I|Meowth de Alola}}
+| [[Meowth de Alola|Meowth<br/>de Alola]]
+| {{t|siniestro}}
+| || || || || || || 6 || 1; 3 || 16 || 16
+|-
+| 0053
+| {{I|Persian}}
+| [[Persian]]
+| {{t|normal}}
+| 1; 12 || 1; 11 || {{ed|1; 11|RZE}} / {{ed|1; 10|RFVH}} || 1; 6 || 1; 6 || 1; 6 || 1; 6 || 1; 3 || 16 || 16
+|-  
+| 0053
+| {{I|Persian de Alola}}
+| [[Persian de Alola|Persian<br/>de Alola]]
+| {{t|siniestro}}
+| || || || || || || 1; 6 || 1; 3 || 16 || 16
+|-
+| 0058
+| {{I|Growlithe}}
+| [[Growlithe]]
+| {{t|fuego}}
+| 1 || 1 || 1 || 1 || 1 || 1 || 1 || 1 || 8 || 8
+|-
+| 0058
+| {{I|Growlithe de Hisui}}
+| [[Growlithe de Hisui|Growlithe<br/>de Hisui]]
+| {{t|fuego}} {{t|roca}}
+| || || || || || || || || 9 || 8
+|-
+| 0059
+| {{I|Arcanine}}
+| [[Arcanine]]
+| {{t|fuego}}
+| || || 1 || 1 || 1 || 1 || 1 || 1 || 1 || 1
+|-
+| 0059
+| {{I|Arcanine de Hisui}}
+| [[Arcanine de Hisui|Arcanine<br/>de Hisui]]
+| {{t|fuego}} {{t|roca}}
+| || || || || || || || || 9 || 1
+|-
+| 0088
+| {{I|Grimer de Alola}}
+| [[Grimer de Alola|Grimer<br/>de Alola]]
+| {{t|veneno}} {{t|siniestro}}
+| || || || || || || 7 || 24 || — || 7
+|-
+| 0089
+| {{I|Muk de Alola}}
+| [[Muk de Alola|Muk<br/>de Alola]]
+| {{t|veneno}} {{t|siniestro}}
+| || || || || || || 1; 7 || 24 || — || 1
+|-
+| 0115
+| {{I|Kangaskhan}}
+| [[Kangaskhan]]
+| {{t|normal}}
+| 26 || 13 || 7 || 13 || 13 || 13 || 13 || 17 || 12 || —
+|-
+| 0130
+| {{I|Gyarados}}
+| [[Gyarados]]
+| {{t|agua}} {{t|volador}}
+| 20 || 20 || 20 || 20 || 20 || 20 || {{Evol}} || {{Evol}}; 1 || {{Evol}}; {{ed|1|Pokémon Espada, Pokémon Escudo, Pokémon Diamante Brillante y Pokémon Perla Reluciente}} / {{ed|9|LPA}} || {{Evol}}
+|-
+| 0133
+| {{I|Eevee}}
+| [[Eevee]]
+| {{t|normal}}
+| 40 || 30 || 30 || 29 || {{ed|29|NB}} / {{ed|17|N2B2}} || 17 || 17 || 17 || 25 || 25
+|-
+| 0134
+| {{I|Vaporeon}}
+| [[Vaporeon]]
+| {{t|agua}}
+| {{ed|40|RA}} / {{ed|30|Am}} || 30 || 30 || 29 || {{ed|29|NB|Solo en}} || - || - || - || 1 || 1
+|-
+| 0135
+| {{I|Jolteon}}
+| [[Jolteon]]
+| {{t|eléctrico}}
+| || || || || || || || || 1 || 1
+|-
+| 0136
+| {{I|Flareon}}
+| [[Flareon]]
+| {{t|fuego}}
+| {{ed|40|RA}} / {{ed|30|Am}} || 30 || 30 || 29 || {{ed|29|NB}} / {{ed|17|N2B2}} || 17 || 17 || - || 25 || 25
+|-
+| 0138
+| {{I|Omanyte}}
+| [[Omanyte]]
+| {{t|roca}} {{t|agua}}
+| || 13 || 13 || 7 || 7 || 7 || 7 || 22 || - || —
+|-
+| 0139
+| {{I|Omastar}}
+| [[Omastar]]
+| {{t|roca}} {{t|agua}}
+| || 1; 13 || 1; 13 || 1; 7 || 1; 7 || 1; 7 || 1; 7 || 22 || - || —
+|-
+| 0142
+| {{I|Aerodactyl}}
+| [[Aerodactyl]]
+| {{t|roca}} {{t|volador}}
+| 45 || 45 || 15 || 1 || 1 || 1 || 1 || 1 || 1 || —
+|-
+| 0143
+| {{I|Snorlax}}
+| [[Snorlax]]
+| {{t|normal}}
+| || || || || || || || || {{ed|16|Pokémon Espada, Pokémon Escudo, Pokémon Diamante Brillante y Pokémon Perla Reluciente}} / {{ed|21|LPA}} || 16
+|-
+| 0158
+| {{I|Totodile}}
+| [[Totodile]]
+| {{t|agua}}
+| || 20 || 20 || 13 || 13 || 13 || 13 || — || 13 || 9
+|-
+| 0159
+| {{I|Croconaw}}
+| [[Croconaw]]
+| {{t|agua}}
+| || 21 || 21 || 13 || 13 || 13 || 13 || — || 13 || 13
+|-
+| 0160
+| {{I|Feraligatr}}
+| [[Feraligatr]]
+| {{t|agua}}
+| || 21 || 21 || 13 || 13 || 13 || 13 || — || 13 || 13
+|-
+| 0169
+| {{I|Crobat}}
+| [[Crobat]]
+| {{t|veneno}} {{t|volador}}
+| || 12 || 16 || 13 || {{ed|13|NB}} / {{ed|12|N2B2}} || {{ed|12|XY}} / {{ed|1; 11|ROZA}} || 1; 11 || — || {{ed|34|Pokémon Espada, Pokémon Escudo, Pokémon Diamante Brillante y Pokémon Perla Reluciente}} / {{ed|11|LPA}} || —
+|-
+| 0196
+| {{I|Espeon}}
+| [[Espeon]]
+| {{t|psíquico}}
+| || || || || || || || || 1 || 1
+|-
+| 0197
+| {{I|Umbreon}}
+| [[Umbreon]]
+| {{t|siniestro}}
+| || || || || || || || || 1 || 1
+|-
+| 0209
+| {{I|Snubbull}}
+| [[Snubbull]]
+| {{t|hada}}
+| || 13 || 13 || 7 || 7 || 7 || 7 || — || 7 || 7
+|-
+| 0210
+| {{I|Granbull}}
+| [[Granbull]]
+| {{t|hada}}
+| || 13 || 13 || 7 || 7 || 7 || 7 || — || 7 || 7
+|-
+| 0211
+| {{I|Qwilfish de Hisui}}
+| [[Qwilfish de Hisui|Qwilfish<br/>de Hisui]]
+| {{t|siniestro}} {{t|veneno}}
+| || || || || || || |||| || 8
+|-
+| 0228
+| {{I|Houndour}}
+| [[Houndour]]
+| {{t|siniestro}} {{t|fuego}}
+| || 20 || 25 || 17 || 16 || 16 || 16 || — || 16 || 16
+|-
+| 0229
+| {{I|Houndoom}}
+| [[Houndoom]]
+| {{t|siniestro}} {{t|fuego}}
+| || 20 || 27 || 17 || 16 || 16 || 16 || — || 16 || 16
+|-
+| 0243
+| {{I|Raikou}}
+| [[Raikou]]
+| {{t|eléctrico}}
+| || 1 || 1 || 1 || 1 || 1 || 1 || — || 12 || 12
+|-
+| 0244
+| {{I|Entei}}
+| [[Entei]]
+| {{t|fuego}}
+| || 1 || 1 || 1 || 1 || 1 || 1 || — || 12 || 12
+|-
+| 0245
+| {{I|Suicune}}
+| [[Suicune]]
+| {{t|agua}}
+| || 1 || 1 || 1 || 1 || 1 || 1 || — || 12 || 12
+|-
+| 0246
+| {{I|Larvitar}}
+| [[Larvitar]]
+| {{t|roca}} {{t|tierra}}
+| || 1 || 1 || 1 || 1 || 1 || 1 || — || 9 || 9
+|-
+| 0247
+| {{I|Pupitar}}
+| [[Pupitar]]
+| {{t|roca}} {{t|tierra}}
+| || 1 || 1 || 1 || 1 || 1 || 1 || — || 9 || 9
+|-
+| 0248
+| {{I|Tyranitar}}
+| [[Tyranitar]]
+| {{t|roca}} {{t|siniestro}}
+| || 1 || 1 || 1 || 1 || 1 || 1 || — || 9 || 9
+|-
+| 0261
+| {{I|Poochyena}}
+| [[Poochyena]]
+| {{t|siniestro}}
+| || || 13 || 13 || 13 || {{ed|13|XY}} / {{ed|10|ROZA}} || 10 || — || 10 || 10
+|-
+| 0262
+| {{I|Mightyena}}
+| [[Mightyena]]
+| {{t|siniestro}}
+| || || 1; 13 || 1; 13 || 1; 13 || {{ed|1; 13|XY}} / {{ed|1; 10|ROZA}} || 1; 10 || — || 1; 10 || 1
+|-
+| 0294
+| {{I|Loudred}}
+| [[Loudred]]
+| {{t|normal}}
+| || || || 20 || 20 || 20 || {{Evol}} || — || {{Evol}}; 1 || —
+|-
+| 0295
+| {{I|Exploud}}
+| [[Exploud]]
+| {{t|normal}}
+| || || || 20 || 20 || 20 || 1 || — || 1 || —
+|-
+| 0303
+| {{I|Mawile}}
+| [[Mawile]]
+| {{t|acero}} {{t|hada}}
+| || || 11 || 11 || 11 || {{ed|11|XY}} / {{ed|9|ROZA}} || 9 || — || 12 || —
+|-
+| 0309
+| {{I|Electrike}}
+| [[Electrike]]
+| {{t|eléctrico}}
+| || || 33 || 28 || 28 || {{ed|28|XY}} / {{ed|24|ROZA}} || 24 || — || 20 || —
+|-
+| 0310
+| {{I|Manectric}}
+| [[Manectric]]
+| {{t|eléctrico}}
+| || || 39 || 30 || 30 || {{ed|30|XY}} / {{ed|24|ROZA}} || 24 || — || 20 || —
+|-
+| 0318
+| {{I|Carvanha}}
+| [[Carvanha]]
+| {{t|agua}} {{t|siniestro}}
+| || || 1 || 1 || 1 || 1 || 1 || — || 16 || —
+|-
+| 0319
+| {{I|Sharpedo}}
+| [[Sharpedo]]
+| {{t|agua}} {{t|siniestro}}
+| || || 1 || 1 || 1 || 1 || 1 || — || 16 || —
+|-
+| 0328
+| {{I|Trapinch}}
+| [[Trapinch]]
+| {{t|tierra}}
+| || || 1 || 1 || 1 || 1 || 1 || — || 8 || 8
+|-
+| 0329
+| {{I|Vibrava}}
+| [[Vibrava]]
+| {{t|tierra}} {{t|dragón}}
+| || || 1 || - || - || - || - || — || 1 || 1
+|-
+| 0330
+| {{I|Flygon}}
+| [[Flygon]]
+| {{t|tierra}} {{t|dragón}}
+| || || 1 || - || - || - || - || — || 1 || {{Rec}}
+|-
+| 0336
+| {{I|Seviper}}
+| [[Seviper]]
+| {{t|veneno}}
+| || || 10 || 10 || {{ed|10|NB}} / {{ed|5|N2B2}} || {{ed|5|XY}} / {{ed|4|ROZA}} || 4 || — || 4 || 4
+|-
+| 0359
+| {{I|Absol}}
+| [[Absol]]
+| {{t|siniestro}}
+| || || 21 || 28 || {{ed|28|NB}} / {{ed|20|N2B2}} || {{ed|20|XY}} / {{ed|16|ROZA}} || 16 || — || - || —
+|-
+| 0361
+| {{I|Snorunt}}
+| [[Snorunt]]
+| {{t|hielo}}
+| || || 10 || 10 || 10 || {{ed|10|XY}} / {{ed|19|ROZA}} || 19 || — || {{ed|35|Pokémon Espada, Pokémon Escudo, Pokémon Diamante Brillante y Pokémon Perla Reluciente}} / {{ed|11|LPA}} || 35
+|-
+| 0362
+| {{I|Glalie}}
+| [[Glalie]]
+| {{t|hielo}}
+| || || 1; 10 || 1; 10 || 1; 10 || {{ed|1; 10|XY}} / {{ed|19|ROZA}} || 19 || — || {{ed|35|Pokémon Espada, Pokémon Escudo, Pokémon Diamante Brillante y Pokémon Perla Reluciente}} / {{ed|11|LPA}} || 35
+|-
+| 0367
+| {{I|Huntail}}
+| [[Huntail]]
+| {{t|agua}}
+| || || 8 || 6 || 6 || {{ed|6|XY}} / {{ed|1|ROZA}} || 1 || — || 1 || —
+|-
+| 0371
+| {{I|Bagon}}
+| [[Bagon]]
+| {{t|dragón}}
+| || || 5 || 5 || 5 || {{ed|5|XY}} / {{ed|10|ROZA}} || 10 || — || 5 || 5
+|- 
+| 0372
+| {{I|Shelgon}}
+| [[Shelgon]]
+| {{t|dragón}}
+| || || 1; 5 || 1; 5 || 1; 5 || {{ed|1; 5|XY}} / {{ed|1; 10|ROZA}} || 1; 10 || — || 1 || 1 
+|-
+| 0373
+| {{I|Salamence}}
+| [[Salamence]]
+| {{t|dragón}} {{t|volador}}
+| || || 1; 5 || 1; 5 || 1; 5 || {{ed|1; 5|XY}} / {{ed|1; 10|ROZA}} || 1; 10 || — || 1 || 1
+|-
+| 0387
+| {{I|Turtwig}}
+| [[Turtwig]]
+| {{t|planta}}
+| || || || 21 || 21 || 21 || 21 || — || 21 / {{ed|11|LPA}} || 21
+|-
+| 0388
+| {{I|Grotle}}
+| [[Grotle]]
+| {{t|planta}}
+| || || || 21 || 21 || 22 || 22 || — || 22 / {{ed|11|LPA}} || 22
+|-
+| 0389
+| {{I|Torterra}}
+| [[Torterra]]
+| {{t|planta}} {{t|tierra}}
+| || || || 22 || 22 || 22 || 22 || — || 22 / {{ed|11|LPA}} || 22
+|-
+| 0399
+| {{I|Bidoof}}
+| [[Bidoof]]
+| {{t|normal}}
+| || || || || || || || || {{ed|10|LPA}} || —
+|-
+| 0400
+| {{I|Bibarel}}
+| [[Bibarel]]
+| {{t|normal}} {{t|agua}}
+| || || || || || || || || {{ed|10|LPA}} || —
+|-
+| 0403
+| {{I|Shinx}}
+| [[Shinx]]
+| {{t|eléctrico}}
+| || || || {{ed|13|DP}} / {{ed|17|PtHGSS}} || 17 || 17 || 17 || — || {{ed|12|Pokémon Espada, Pokémon Escudo, Pokémon Diamante Brillante y Pokémon Perla Reluciente}} / {{ed|9|LPA}} || 12
+|-
+| 0404
+| {{I|Luxio}}
+| [[Luxio]]
+| {{t|eléctrico}}
+| || || || {{ed|13|DP}} / {{ed|18|PtHGSS}} || 18 || 18 || 18 || — || {{ed|12|Pokémon Espada, Pokémon Escudo, Pokémon Diamante Brillante y Pokémon Perla Reluciente}} / {{ed|9|LPA}} || 12
+|-
+| 0405
+| {{I|Luxray}}
+| [[Luxray]]
+| {{t|eléctrico}}
+| || || || {{ed|13|DP}} / {{ed|18|PtHGSS}} || 18 || 18 || 18 || — || {{ed|12|Pokémon Espada, Pokémon Escudo, Pokémon Diamante Brillante y Pokémon Perla Reluciente}} / {{ed|9|LPA}} || 12
+|-
+| 0408
+| {{I|Cranidos}}
+| [[Cranidos]]
+| {{t|roca}}
+| || || || || || || || || {{ed|9|LPA}} || -
+|-
+| 0409
+| {{I|Rampardos}}
+| [[Rampardos]]
+| {{t|roca}}
+| || || || || || || || || {{ed|9|LPA}} || -
+|-
+| 0417
+| {{I|Pachirisu}}
+| [[Pachirisu]]
+| {{t|eléctrico}}
+| || || || || || || || || {{ed|9|LPA}} || -
+|-
+| 0418
+| {{I|Buizel}}
+| [[Buizel]]
+| {{t|agua}}
+| || || || || || || || || 18 || 18
+|-
+| 0419
+| {{I|Floatzel}}
+| [[Floatzel]]
+| {{t|agua}}
+| || || || || || || || || 18 || 18
+|-
+| 0434
+| {{I|Stunky}}
+| [[Stunky]]
+| {{t|veneno}} {{t|siniestro}}
+| || || || || || || 21 || — || 18 || 18
+|-
+| 0435
+| {{I|Skuntank}}
+| [[Skuntank]]
+| {{t|veneno}} {{t|siniestro}}
+| || || || || || || 21 || — || 18 || 18
+|-
+| 0443
+| {{I|Gible}}
+| [[Gible]]
+| {{t|dragón}} {{t|tierra}}
+| || || || || || || || || 25 || 25
+|-
+| 0444
+| {{I|Gabite}}
+| [[Gabite]]
+| {{t|dragón}} {{t|tierra}}
+| || || || || || || || || 27 || 27
+|-
+| 0445
+| {{I|Garchomp}}
+| [[Garchomp]]
+| {{t|dragón}} {{t|tierra}}
+| || || || || || || || || 27 || 27
+|-
+| 0446
+| {{I|Munchlax}}
+| [[Munchlax]]
+| {{t|normal}}
+| || || || || || || || || {{ed|16|Pokémon Espada, Pokémon Escudo, Pokémon Diamante Brillante y Pokémon Perla Reluciente}} / {{ed|21|LPA}} || 16
+|-
+| 0447
+| {{I|Riolu}}
+| [[Riolu]]
+| {{t|lucha}}
+| || || || || || || || || {{ed|9|LPA|Solo en}} || -
+|-
+| 0448
+| {{I|Lucario}}
+| [[Lucario]]
+| {{t|lucha}} {{t|acero}}
+| || || || || || || || || {{ed|9|LPA|Solo en}} || -
+|-
+| 0449
+| {{I|Hippopotas}}
+| [[Hippopotas]]
+| {{t|tierra}}
+| || || || 7 || 7 || 7 || 7 || — || {{ed|4|Pokémon Espada, Pokémon Escudo, Pokémon Diamante Brillante y Pokémon Perla Reluciente}} / {{ed|11|LPA}} || 4
+|-
+| 0450
+| {{I|Hippowdon}}
+| [[Hippowdon]]
+| {{t|tierra}}
+| || || || 1; 7 || 1; 7 || 1; 7 || 1; 7 || — || {{ed|1|Pokémon Espada, Pokémon Escudo, Pokémon Diamante Brillante y Pokémon Perla Reluciente}} / {{ed|11|LPA}} || 1
+|-
+| 0451
+| {{I|Skorupi}}
+| [[Skorupi]]
+| {{t|veneno}} {{t|bicho}}
+| || || || 1 || 1 || 1 || 1 || — || {{ed|12|Pokémon Espada, Pokémon Escudo, Pokémon Diamante Brillante y Pokémon Perla Reluciente}} / {{ed|6|LPA}} || —
+|-
+| 0452
+| {{I|Drapion}}
+| [[Drapion]]
+| {{t|veneno}} {{t|siniestro}}
+| || || || 1 || 1 || 1 || 1 || — || {{ed|12|Pokémon Espada, Pokémon Escudo, Pokémon Diamante Brillante y Pokémon Perla Reluciente}} / {{ed|6|LPA}} || —
+|-
+| 0455
+| {{I|Carnivine}}
+| [[Carnivine]]
+| {{t|planta}}
+| || || || 7 || 7 || 7 || 7 || — || 7 / {{ed|11|LPA}} || —
+|-
+| 0470
+| {{I|Leafeon}}
+| [[Leafeon]]
+| {{t|planta}}
+| || || || || || || || || 1 || 1
+|-
+| 0471
+| {{I|Glaceon}}
+| [[Glaceon]]
+| {{t|hielo}}
+| || || || 29 || {{ed|29|NB}} / {{ed|17|N2B2}} || 17 || 17 || — || 25 || 25
+|-
+| 0478
+| {{I|Froslass}}
+| [[Froslass]]
+| {{t|hielo}} {{t|fantasma}}
+| || || || || || || || || {{ed|1|Pokémon Espada, Pokémon Escudo, Pokémon Diamante Brillante y Pokémon Perla Reluciente}} / {{ed|11|LPA}} || 1
+|-
+| 0504
+| {{I|Patrat}}
+| [[Patrat]]
+| {{t|normal}}
+| || || || || 6 || 6 || 6 || — || — || —
+|-
+| 0505
+| {{I|Watchog}}
+| [[Watchog]]
+| {{t|normal}}
+| || || || || 1; 6 || 1; 6 || 1; 6 || — || — || —
+|-
+| 0506
+| {{I|Lillipup}}
+| [[Lillipup]]
+| {{t|normal}}
+| || || || || 8 || 8 || 8 || — || 8 || —
+|-
+| 0507
+| {{I|Herdier}}
+| [[Herdier]]
+| {{t|normal}}
+| || || || || 1; 8 || 1; 8 || 1; 8 || — || 1 || —
+|-
+| 0508
+| {{I|Stoutland}}
+| [[Stoutland]]
+| {{t|normal}}
+| || || || || 1; 8 || 1; 8 || 1; 8 || — || 1 || —
+|-
+| 0511
+| {{I|Pansage}}
+| [[Pansage]]
+| {{t|planta}}
+| || || || || 19 || 19 || 19 || — || — || —
+|-
+| 0513
+| {{I|Pansear}}
+| [[Pansear]]
+| {{t|fuego}}
+| || || || || 19 || 19 || 19 || — || — || —
+|-
+| 0515
+| {{I|Panpour}}
+| [[Panpour]]
+| {{t|agua}}
+| || || || || 19 || 19 || 19 || — || — || —
+|-
+| 0550
+| {{I|Basculin roja}}
+| [[Basculin]]<br/><small>(raya roja)</small>
+| {{t|agua}}
+| || || || || 10 || 10 || 7 || — || 16 || 16
+|-
+| 0550
+| {{I|Basculin azul}}
+| [[Basculin]]<br/><small>(raya azul)</small>
+| {{t|agua}}
+| || || || || 10 || 10 || 7 || — || 16 || 16
+|-
+| 0550
+| {{I|Basculin blanca}}
+| [[Basculin]]<br/><small>(raya blanca)</small>
+| {{t|agua}}
+| || || || || || || || || 11 || 16
+|-
+| 0551
+| {{I|Sandile}}
+| [[Sandile]]
+| {{t|tierra}} {{t|siniestro}}
+| || || || || 4 || 4 || 4 || — || 15 || 15
+|-
+| 0552
+| {{I|Krokorok}}
+| [[Krokorok]]
+| {{t|tierra}} {{t|siniestro}}
+| || || || || 1 || 1; 4 || 1; 4 || — || 15 || 15
+|-
+| 0553
+| {{I|Krookodile}}
+| [[Krookodile]]
+| {{t|tierra}} {{t|siniestro}}
+| || || || || 1 || 1; 4 || 1; 4 || — || 15 || 15
+|-
+| 0554
+| {{I|Darumaka}}
+| [[Darumaka]]
+| {{t|fuego}}
+| || || || || || || || || 8 || —
+|-
+| 0554
+| {{I|Darumaka de Galar}}
+| [[Darumaka de Galar|Darumaka<br/>de Galar]]
+| {{t|hielo}}
+| || || || || || || || || 8 || —
+|-
+| 0555
+| {{I|Darmanitan}}
+| [[Darmanitan]]
+| {{t|fuego}}
+| || || || || || || || || 1 || —
+|-
+| 0555
+| {{I|Darmanitan de Galar}}
+| [[Darmanitan de Galar|Darmanitan<br/>de Galar]]
+| {{t|hielo}}
+| || || || || || || || || 1 || —
+|-
+| 0564
+| {{I|Tirtouga}}
+| [[Tirtouga]]
+| {{t|agua}} {{t|roca}}
+| || || || || 8 || 8 || 8 || — || 15 || —
+|-
+| 0565
+| {{I|Carracosta}}
+| [[Carracosta]]
+| {{t|agua}} {{t|roca}}
+| || || || || 8 || 8 || 8 || — || 15 || —
+|-
+| 0610
+| {{I|Axew}}
+| [[Axew]]
+| {{t|dragón}}
+| || || || || || || || || 3 || 3
+|-
+| 0611
+| {{I|Fraxure}}
+| [[Fraxure]]
+| {{t|dragón}}
+| || || || || || || || || 1 || 1
+|-
+| 0612
+| {{I|Haxorus}}
+| [[Haxorus]]
+| {{t|dragón}}
+| || || || || || || || || 1 || 1
+|-
+| 0621
+| {{I|Druddigon}}
+| [[Druddigon]]
+| {{t|dragón}}
+| || || || || 9 || 9 || 9 || — || 5 || —
+|-
+| 0632
+| {{I|Durant}}
+| [[Durant]]
+| {{t|bicho}} {{t|acero}}
+| || || || || 11 || 11 || 1 || — || 20 || —
+|-
+| 0633
+| {{I|Deino}}
+| [[Deino]]
+| {{t|siniestro}} {{t|dragón}}
+| || || || || 9 || 9 || 9 || — || 8 || 8
+|-
+| 0634
+| {{I|Zweilous}}
+| [[Zweilous]]
+| {{t|siniestro}} {{t|dragón}}
+| || || || || 1 || 1; 9 || 1; 9 || — || 1 || 1
+|-
+| 0635
+| {{I|Hydreigon}}
+| [[Hydreigon]]
+| {{t|siniestro}} {{t|dragón}}
+| || || || || 1 || 1; 9 || 1; 9 || — || 1 || 1
+|-
+| 0641
+| {{I|Tornadus}}
+| [[Tornadus]]
+| {{t|volador}}
+| || || || || 13 || 13 || 7 || — ||  {{ed|15|EpEc}} / {{ed|7|LPA}} || 15
+|-
+| 0642
+| {{I|Thundurus}}
+| [[Thundurus]]
+| {{t|eléctrico}} {{t|volador}}
+| || || || || 13 || 13 || 7 || — || {{ed|15|EpEc}} / {{ed|7|LPA}} || 15
+|-
+| 0645
+| {{I|Landorus}}
+| [[Landorus]]
+| {{t|tierra}} {{t|volador}}
+| || || || || || || || || {{ed|7|LPA|Solo en}} || -
+|-
+| 0650
+| {{I|Chespin}}
+| [[Chespin]]
+| {{t|planta}}
+| || || || || || 11 || 11 || — || — || 11
+|-
+| 0651
+| {{I|Quilladin}}
+| [[Quilladin]]
+| {{t|planta}}
+| || || || || || 11 || 11 || — || — || 11
+|-
+| 0652
+| {{I|Chesnaught}}
+| [[Chesnaught]]
+| {{t|planta}} {{t|lucha}}
+| || || || || || 11 || 11 || — || — || 11
+|-
+| 0676
+| {{I|Furfrou}}
+| [[Furfrou]]
+| {{t|normal}}
+| || || || || || 22 || 22 || — || — || —
+|-
+| 0696
+| {{I|Tyrunt}}
+| [[Tyrunt]]
+| {{t|roca}} {{t|dragón}}
+| || || || || || 17 || 17 || — || 16 || —
+|-
+| 0697
+| {{I|Tyrantrum}}
+| [[Tyrantrum]]
+| {{t|roca}} {{t|dragón}}
+| || || || || || 17 || 17 || — || 16 || —
+|-
+| 0700
+| {{I|Sylveon}}
+| [[Sylveon]]
+| {{t|hada}}
+| || || || || || || || || 1 || 1
+|-
+| 0712
+| {{I|Bergmite}}
+| [[Bergmite]]
+| {{t|hielo}}
+| || || || || || 1 || 1 || — || {{ed|21|EpEc}} / {{ed|15|LPA}} || 21
+|-
+| 0713
+| {{I|Avalugg}}
+| [[Avalugg]]
+| {{t|hielo}}
+| || || || || || 1 || 1 || — || 21 || 21
+|-
+| 0713
+| {{I|Avalugg de Hisui}}
+| [[Avalugg de Hisui|Avalugg<br/>de Hisui]]
+| {{t|hielo}} {{t|roca}}
+| || || || || || || || || 15 || 21
+|-
+| 0714
+| {{I|Noibat}}
+| [[Noibat]]
+| {{t|volador}} {{t|dragón}}
+| || || || || || 13 || 13 || — || 20 || 20
+|-
+| 0715
+| {{I|Noivern}}
+| [[Noivern]]
+| {{t|volador}} {{t|dragón}}
+| || || || || || 13 || 13 || — || 20 || 20
+|-
+| 0718
+| {{I|Zygarde}}
+| [[Zygarde]]
+| {{t|dragón}} {{t|tierra}}
+| || || || || || 1 || 1 || — || 1 || —
+|-
+| 0725
+| {{I|Litten}}
+| [[Litten]]
+| {{t|fuego}}
+| || || || || || || 22 || — || 15 || 15
+|-
+| 0726
+| {{I|Torracat}}
+| [[Torracat]]
+| {{t|fuego}}
+| || || || || || || 24 || — || 15 || 15
+|-
+| 0727
+| {{I|Incineroar}}
+| [[Incineroar]]
+| {{t|fuego}} {{t|siniestro}}
+| || || || || || || 24 || — || 15 || 15
+|-
+| 0734
+| {{I|Yungoos}}
+| [[Yungoos]]
+| {{t|normal}}
+| || || || || || || 19 || — || — || 19
+|-
+| 0735
+| {{I|Gumshoos}}
+| [[Gumshoos]]
+| {{t|normal}}
+| || || || || || || 19 || — || — || 19
+|-
+| 0736
+| {{I|Grubbin}}
+| [[Grubbin]]
+| {{t|bicho}}
+| || || || || || || 10 || — || 15 || 15
+|-
+| 0737
+| {{I|Charjabug}}
+| [[Charjabug]]
+| {{t|bicho}} {{t|eléctrico}}
+| || || || || || || 1; 10 || — || 15 || 15
+|-
+| 0738
+| {{I|Vikavolt}}
+| [[Vikavolt]]
+| {{t|bicho}} {{t|eléctrico}}
+| || || || || || || 1; 10 || — || 15 || 15
+|-
+| 0744
+| {{I|Rockruff}}
+| [[Rockruff]]
+| {{t|roca}}
+| || || || || || || 7 || — || 20 || 20
+|-
+| 0745
+| {{I|Lycanroc diurno}}
+| [[Lycanroc]]<br/><small>(forma diurna)</small>
+| {{t|roca}}
+| || || || || || || 1; 7 || — || 20 || 20
+|-
+| 0745
+| {{I|Lycanroc nocturno}}
+| [[Lycanroc]]<br/><small>(forma nocturna)</small>
+| {{t|roca}}
+| || || || || || || 1; 7 || — || 20 || 20
+|-
+| 0745
+| {{I|Lycanroc crepuscular}}
+| [[Lycanroc]]<br/><small>(forma crepuscular)</small>
+| {{t|roca}}
+| || || || || || || 1; 7 || — || 20 || 20
+|-
+| 0747
+| {{I|Mareanie}}
+| [[Mareanie]]
+| {{t|veneno}} {{t|agua}}
+| || || || || || || 9 || — || 10 || 10
+|-
+| 0748
+| {{I|Toxapex}}
+| [[Toxapex]]
+| {{t|veneno}} {{t|agua}}
+| || || || || || || 1; 9 || — || 1 || 1
+|-
+| 0751
+| {{I|Dewpider}}
+| [[Dewpider]]
+| {{t|agua}} {{t|bicho}}
+| || || || || || || 21 || — || 8 || 8
+|-
+| 0752
+| {{I|Araquanid}}
+| [[Araquanid]]
+| {{t|agua}} {{t|bicho}}
+| || || || || || || 21 || — || 1 || 1
+|-
+| 0773
+| {{I|Silvally}}
+| [[Silvally]]
+| {{t|normal}}
+| || || || || || || 15 || — || 1 || —
+|-
+| 0779
+| {{I|Bruxish}}
+| [[Bruxish]]
+| {{t|agua}} {{t|psíquico}}
+| || || || || || || 12 || — || — || 12
+|-
+| 0799
+| {{I|Guzzlord}}
+| [[Guzzlord]]
+| {{t|siniestro}} {{t|dragón}}
+| || || || || || || 1 || — || 1 || —
+|-
+| 0819
+| {{I|Skwovet}}
+| [[Skwovet]]
+| {{t|normal}}
+| || || || || || || || || 5 || 5
+|-
+| 0820
+| {{I|Greedent}}
+| [[Greedent]]
+| {{t|normal}}
+| || || || || || || || || 1 || 1
+|-
+| 0833
+| {{I|Chewtle}}
+| [[Chewtle]]
+| {{t|agua}}
+| || || || || || || || || 7 || 7
+|-
+| 0834
+| {{I|Drednaw}}
+| [[Drednaw]]
+| {{t|agua}} {{t|roca}}
+| || || || || || || || || 1 || 1
+|-
+| 0835
+| {{I|Yamper}}
+| [[Yamper]]
+| {{t|eléctrico}}
+| || || || || || || || || 10 || —
+|-
+| 0836
+| {{I|Boltund}}
+| [[Boltund]]
+| {{t|eléctrico}}
+| || || || || || || || || 1 || —
+|-
+| 0846
+| {{I|Arrokuda}}
+| [[Arrokuda]]
+| {{t|agua}}
+| || || || || || || || || 12 || 12
+|-
+| 0847
+| {{I|Barraskewda}}
+| [[Barraskewda]]
+| {{t|agua}}
+| || || || || || || || || 1 || 1
+|-
+| 0850
+| {{I|Sizzlipede}}
+| [[Sizzlipede]]
+| {{t|fuego}} {{t|bicho}}
+| || || || || || || || || 10 || —
+|-
+| 0851
+| {{I|Centiskorch}}
+| [[Centiskorch]]
+| {{t|fuego}} {{t|bicho}}
+| || || || || || || || || 1 || —
+|-
+| 0859
+| {{I|Impidimp}}
+| [[Impidimp]]
+| {{t|siniestro}} {{t|hada}}
+| || || || || || || || || 4 || 4
+|-
+| 0860
+| {{I|Morgrem}}
+| [[Morgrem]]
+| {{t|siniestro}} {{t|hada}}
+| || || || || || || || || 1 || 1
+|-
+| 0861
+| {{I|Grimmsnarl}}
+| [[Grimmsnarl]]
+| {{t|siniestro}} {{t|hada}}
+| || || || || || || || || 1 || 1
+|-
+| 0877
+| {{I|Morpeko}}
+| [[Morpeko]]
+| {{t|eléctrico}} {{t|siniestro}}
+| || || || || || || || || 25 || 25
+|-
+| 0882
+| {{I|Dracovish}}
+| [[Dracovish]]
+| {{t|agua}} {{t|dragón}}
+| || || || || || || || || 28 || —
+|-
+| 0883
+| {{I|Arctovish}}
+| [[Arctovish]]
+| {{t|agua}} {{t|hielo}}
+| || || || || || || || || 28 || —
+|-
+| 0885
+| {{I|Dreepy}}
+| [[Dreepy]]
+| {{t|dragón}} {{t|fantasma}}
+| || || || || || || || || 1 || 1
+|-
+| 0886
+| {{I|Drakloak}}
+| [[Drakloak]]
+| {{t|dragón}} {{t|fantasma}}
+| || || || || || || || || 1 || 1
+|-
+| 0887
+| {{I|Dragapult}}
+| [[Dragapult]]
+| {{t|dragón}} {{t|fantasma}}
+| || || || || || || || || 1 || 1
+|-
+| 0888
+| {{I|Zacian}}
+| [[Zacian]]
+| {{t|hada}}
+| || || || || || || || || 1 || 1 
+|-
+| 0889
+| {{I|Zamazenta}}
+| [[Zamazenta]]
+| {{t|lucha}}
+| || || || || || || || || 1 || 1
+|-
+| 0893
+| {{I|Zarude}}
+| [[Zarude]]
+| {{t|siniestro}} {{t|planta}}
+| || || || || || || || || 42 || 42
+|-
+| 0895
+| {{I|Regidrago}}
+| [[Regidrago]]
+| {{t|dragón}}
+| || || || || || || || || 6 || 6
+|-
+| 0902
+| {{I|Basculegion}}
+| [[Basculegion]]
+| {{t|agua}} {{t|fantasma}}
+| || || || || || || || || 11 || 16
+|-
+| 0904
+| {{I|Overqwil}}
+| [[Overqwil]]
+| {{t|siniestro}} {{t|veneno}}
+| || || || || || || || || || 8
+|-
+| 0905
+| {{I|Enamorus avatar}}
+| [[Enamorus]]
+| {{t|hada}} {{t|volador}}
+| || || || || || || || || 7 || -
+|-
+| 0906
+| {{I|Sprigatito}}
+| [[Sprigatito]]
+| {{t|planta}}
+| || || || || || || || || || 7
+|-
+| 0907
+| {{I|Floragato}}
+| [[Floragato]]
+| {{t|planta}}
+| || || || || || || || || || 7
+|-
+| 0908
+| {{I|Meowscarada}}
+| [[Meowscarada]]
+| {{t|planta}}  {{t|siniestro}}
+| || || || || || || || || || 7
+|-
+| 0909
+| {{I|Fuecoco}}
+| [[Fuecoco]]
+| {{t|fuego}}
+| || || || || || || || || || 12
+|-
+| 0910
+| {{I|Crocalor}}
+| [[Crocalor]]
+| {{t|fuego}}
+| || || || || || || || || || 12
+|-
+| 0911
+| {{I|Skeledirge}}
+| [[Skeledirge]]
+| {{t|fuego}} {{t|fantasma}}
+| || || || || || || || || || 15
+|-
+| 0921
+| {{I|Pawmi}}
+| [[Pawmi]]
+| {{t|eléctrico}}
+| || || || || || || || || || 19
+|-
+| 0922
+| {{I|Pawmo}}
+| [[Pawmo]]
+| {{t|eléctrico}} {{t|lucha}}
+| || || || || || || || || || 19
+|-
+| 0923
+| {{I|Pawmot}}
+| [[Pawmot]]
+| {{t|eléctrico}} {{t|lucha}}
+| || || || || || || || || || 19
+|-
+| 0926
+| {{I|Fidough}}
+| [[Fidough]]
+| {{t|hada}}
+| || || || || || || || || || 11
+|-
+| 0927
+| {{I|Dachsbun}}
+| [[Dachsbun]]
+| {{t|hada}}
+| || || || || || || || || || 11
+|-
+| 0942
+| {{I|Maschiff}}
+| [[Maschiff]]
+| {{t|siniestro}}
+| || || || || || || || || || 14
+|-
+| 0943
+| {{I|Mabosstiff}}
+| [[Mabosstiff]]
+| {{t|siniestro}}
+| || || || || || || || || || 14
+|-
+| 0944
+| {{I|Shroodle}}
+| [[Shroodle]]
+| {{t|Veneno}} {{t|Normal}}
+| || || || || || || || || || 8
+|-
+| 0951
+| {{I|Capsakid}}
+| [[Capsakid]]
+| {{t|planta}}
+| || || || || || || || || || 4
+|-
+| 0952
+| {{I|Scovillain}}
+| [[Scovillain]]
+| {{t|planta}} {{t|fuego}}
+| || || || || || || || || || 4
+|-
+| 0967
+| {{I|Cyclizar}}
+| [[Cyclizar]]
+| {{t|dragón}} {{t|normal}}
+| || || || || || || || || || 23
+|-
+| 0971
+| {{I|Greavard}}
+| [[Greavard]]
+| {{t|fantasma}}
+| || || || || || || || || || 6
+|-
+| 0972
+| {{I|Houndstone}}
+| [[Houndstone]]
+| {{t|fantasma}}
+| || || || || || || || || || 6
+|-
+| 0985
+| {{I|Colagrito}}
+| [[Colagrito]]
+| {{t|hada}} {{t|psíquico}}
+| || || || || || || || || || 21
+|-
+| 0995
+| {{I|Ferropúas}}
+| [[Ferropúas]]
+| {{t|roca}} {{t|eléctrico}}
+| || || || || || || || || || 28
+|-
+| 0996
+| {{I|Frigibax}}
+| [[Frigibax]]
+| {{t|dragón}} {{t|hielo}}
+| || || || || || || || || || 24
+|-
+| 0997
+| {{I|Arctibax}}
+| [[Arctibax]]
+| {{t|dragón}} {{t|hielo}}
+| || || || || || || || || || 24
+|-
+| 0998
+| {{I|Baxcalibur}}
+| [[Baxcalibur]]
+| {{t|dragón}} {{t|hielo}}
+| || || || || || || || || || 24
+|-
+| 1005
+| {{I|Bramaluna}}
+| [[Bramaluna]]
+| {{t|dragón}} {{t|siniestro}}
+| || || || || || || || || || 1
+|-
+| 1009
+| {{I|Ondulagua}}
+| [[Ondulagua]]
+| {{t|agua}} {{t|dragón}}
+| || || || || || || || || || 7
+|-
+| 1014
+| {{I|Okidogi}}
+| [[Okidogi]]
+| {{t|veneno}} {{t|lucha}}
+| || || || || || || || || || 1
+|-
+| 1020
+| {{I|Flamariete}}
+| [[Flamariete]]
+| {{t|fuego}} {{t|dragón}}
+| || || || || || || || || || 21
+|}
+
+=== Por movimiento de Huevo ===
+Estos son los Pokémon que pueden aprender {{N|Mordida|Mordisco}} como [[movimiento de Huevo]]:
+
+<tabber>
+9ª gen=
+{| class="tabmov" style="text-align:center;"
+|- class="enlacesblancos"
+! class="movnumero" | [[Lista de Pokémon|#]]
+! class="movpokemon" colspan="2" | Pokémon
+! class="movtipo" | [[Tipo|Tipo(s)]]
+! Padres
+|-
+| 0004
+| {{I|Charmander}}
+| [[Charmander]]
+| {{t|fuego}}
+| [[Squirtle]], [[Wartortle]], [[Blastoise]], [[Ekans]], [[Arbok]], [[Gyarados]], [[Snorlax]], [[Totodile]], [[Croconaw]], [[Feraligatr]], [[Larvitar]], [[Pupitar]], [[Tyranitar]], [[Trapinch]], [[Vibrava]], [[Flygon]], [[Seviper]], [[Bagon]], [[Shelgon]], [[Salamence]], [[Turtwig]], [[Grotle]], [[Torterra]], [[Gible]], [[Gabite]], [[Garchomp]], [[Axew]], [[Fraxure]], [[Haxorus]], [[Deino]], [[Zweilous]], [[Hydreigon]], [[Bergmite]], [[Avalugg]], [[Avalugg de Hisui]], [[Noibat]], [[Noivern]], [[Chewtle]], [[Drednaw]], [[Dreepy]], [[Drakloak]], [[Dragapult]], [[Frigibax]], [[Arctibax]], [[Baxcalibur]]; ''[[Hierba Copia]]''
+|-
+| 0206
+| {{I|Dunsparce}}
+| [[Dunsparce]]
+| {{t|normal}}
+| [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Meowth de Alola]], [[Persian de Alola]], [[Growlithe]], [[Arcanine]], [[Growlithe de Hisui]], [[Arcanine de Hisui]], [[Eevee]], [[Vaporeon]], [[Jolteon]], [[Flareon]], [[Espeon]], [[Umbreon]], [[Leafeon]], [[Glaceon]], [[Sylveon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Seviper]], [[Shinx]], [[Luxio]], [[Luxray]], [[Buizel]], [[Floatzel]], [[Stunky]], [[Skuntank]], [[Hippopotas]], [[Hippowdon]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Chespin]], [[Quilladin]], [[Chesnaught]], [[Litten]], [[Torracat]], [[Incineroar]], [[Yungoos]], [[Gumshoos]], [[Rockruff]], [[Lycanroc]], [[Skwovet]], [[Greedent]], [[Morpeko]], [[Sprigatito]], [[Floragato]], [[Meowscarada]], [[Fuecoco]], [[Crocalor]], [[Skeledirge]], [[Pawmi]], [[Pawmo]], [[Pawmot]], [[Fidough]], [[Dachsbun]], [[Maschiff]], [[Mabosstiff]], [[Shroodle]], [[Cyclizar]], [[Greavard]], [[Houndstone]]; [[Smeargle]]; ''[[Hierba Copia]]''
+|-
+| 0215
+| {{I|Sneasel}}
+| [[Sneasel]]
+| {{t|siniestro}} {{t|hielo}}
+| [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Meowth de Alola]], [[Persian de Alola]], [[Growlithe]], [[Arcanine]], [[Growlithe de Hisui]], [[Arcanine de Hisui]], [[Eevee]], [[Vaporeon]], [[Jolteon]], [[Flareon]], [[Espeon]], [[Umbreon]], [[Leafeon]], [[Glaceon]], [[Sylveon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Seviper]], [[Shinx]], [[Luxio]], [[Luxray]], [[Buizel]], [[Floatzel]], [[Stunky]], [[Skuntank]], [[Hippopotas]], [[Hippowdon]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Chespin]], [[Quilladin]], [[Chesnaught]], [[Litten]], [[Torracat]], [[Incineroar]], [[Yungoos]], [[Gumshoos]], [[Rockruff]], [[Lycanroc]], [[Skwovet]], [[Greedent]], [[Morpeko]], [[Sprigatito]], [[Floragato]], [[Meowscarada]], [[Fuecoco]], [[Crocalor]], [[Skeledirge]], [[Pawmi]], [[Pawmo]], [[Pawmot]], [[Fidough]], [[Dachsbun]], [[Maschiff]], [[Mabosstiff]], [[Shroodle]], [[Cyclizar]], [[Greavard]], [[Houndstone]]; [[Smeargle]]; ''[[Hierba Copia]]''
+|-
+| 0220
+| {{I|Swinub}}
+| [[Swinub]]
+| {{t|hielo}} {{t|tierra}}
+| [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Meowth de Alola]], [[Persian de Alola]], [[Growlithe]], [[Arcanine]], [[Growlithe de Hisui]], [[Arcanine de Hisui]], [[Eevee]], [[Vaporeon]], [[Jolteon]], [[Flareon]], [[Espeon]], [[Umbreon]], [[Leafeon]], [[Glaceon]], [[Sylveon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Seviper]], [[Shinx]], [[Luxio]], [[Luxray]], [[Buizel]], [[Floatzel]], [[Stunky]], [[Skuntank]], [[Hippopotas]], [[Hippowdon]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Chespin]], [[Quilladin]], [[Chesnaught]], [[Litten]], [[Torracat]], [[Incineroar]], [[Yungoos]], [[Gumshoos]], [[Rockruff]], [[Lycanroc]], [[Skwovet]], [[Greedent]], [[Morpeko]], [[Sprigatito]], [[Floragato]], [[Meowscarada]], [[Fuecoco]], [[Crocalor]], [[Skeledirge]], [[Pawmi]], [[Pawmo]], [[Pawmot]], [[Fidough]], [[Dachsbun]], [[Maschiff]], [[Mabosstiff]], [[Shroodle]], [[Cyclizar]], [[Greavard]], [[Houndstone]]; [[Smeargle]]; ''[[Hierba Copia]]''
+|-
+| 0234
+| {{I|Stantler}}
+| [[Stantler]]
+| {{t|normal}}
+| [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Meowth de Alola]], [[Persian de Alola]], [[Growlithe]], [[Arcanine]], [[Growlithe de Hisui]], [[Arcanine de Hisui]], [[Eevee]], [[Vaporeon]], [[Jolteon]], [[Flareon]], [[Espeon]], [[Umbreon]], [[Leafeon]], [[Glaceon]], [[Sylveon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Seviper]], [[Shinx]], [[Luxio]], [[Luxray]], [[Buizel]], [[Floatzel]], [[Stunky]], [[Skuntank]], [[Hippopotas]], [[Hippowdon]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Chespin]], [[Quilladin]], [[Chesnaught]], [[Litten]], [[Torracat]], [[Incineroar]], [[Yungoos]], [[Gumshoos]], [[Rockruff]], [[Lycanroc]], [[Skwovet]], [[Greedent]], [[Morpeko]], [[Sprigatito]], [[Floragato]], [[Meowscarada]], [[Fuecoco]], [[Crocalor]], [[Skeledirge]], [[Pawmi]], [[Pawmo]], [[Pawmot]], [[Fidough]], [[Dachsbun]], [[Maschiff]], [[Mabosstiff]], [[Shroodle]], [[Cyclizar]], [[Greavard]], [[Houndstone]]; [[Smeargle]]; ''[[Hierba Copia]]''
+|-
+| 0258
+| {{I|Mudkip}}
+| [[Mudkip]]
+| {{t|agua}}
+| [[Squirtle]], [[Wartortle]], [[Blastoise]], [[Snorlax]], [[Totodile]], [[Croconaw]], [[Feraligatr]], [[Larvitar]], [[Pupitar]], [[Tyranitar]], [[Turtwig]], [[Grotle]], [[Torterra]], [[Buizel]], [[Floatzel]], [[Gible]], [[Gabite]], [[Garchomp]], [[Axew]], [[Fraxure]], [[Haxorus]], [[Bergmite]], [[Avalugg]], [[Avalugg de Hisui]], [[Mareanie]], [[Toxapex]], [[Dewpider]], [[Araquanid]], [[Chewtle]], [[Drednaw]]; ''[[Hierba Copia]]''
+|-
+| 0417
+| {{I|Pachirisu}}
+| [[Pachirisu]]
+| {{t|eléctrico}}
+| [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Meowth de Alola]], [[Persian de Alola]], [[Growlithe]], [[Arcanine]], [[Growlithe de Hisui]], [[Arcanine de Hisui]], [[Eevee]], [[Vaporeon]], [[Jolteon]], [[Flareon]], [[Espeon]], [[Umbreon]], [[Leafeon]], [[Glaceon]], [[Sylveon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Seviper]], [[Snorunt]], [[Glalie]], [[Shinx]], [[Luxio]], [[Luxray]], [[Buizel]], [[Floatzel]], [[Stunky]], [[Skuntank]], [[Hippopotas]], [[Hippowdon]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Chespin]], [[Quilladin]], [[Chesnaught]], [Litten]], [[Torracat]], [[Incineroar]], [[Yungoos]], [[Gumshoos]], [[Rockruff]], [[Lycanroc]], [[Skwovet]], [[Greedent]], [[Impidimp]], [[Morgrem]], [[Grimmsnarl]], [[Morpeko]], [[Sprigatito]], [[Floragato]], [[Meowscarada]], [[Fuecoco]], [[Crocalor]], [[Skeledirge]], [[Pawmi]], [[Pawmo]], [[Pawmot]], [[Fidough]], [[Dachsbun]], [[Maschiff]], [[Mabosstiff]], [[Shroodle]], [[Cyclizar]], [[Greavard]], [[Houndstone]]; [[Smeargle]]; ''[[Hierba Copia]]''
+|-
+| 0447
+| {{I|Riolu}}
+| [[Riolu]]
+| {{t|lucha}}
+| [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Meowth de Alola]], [[Persian de Alola]], [[Growlithe]], [[Arcanine]], [[Growlithe de Hisui]], [[Arcanine de Hisui]], [[Eevee]], [[Vaporeon]], [[Jolteon]], [[Flareon]], [[Espeon]], [[Umbreon]], [[Leafeon]], [[Glaceon]], [[Sylveon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Seviper]], [[Shinx]], [[Luxio]], [[Luxray]], [[Buizel]], [[Floatzel]], [[Stunky]], [[Skuntank]], [[Hippopotas]], [[Hippowdon]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Chespin]], [[Quilladin]], [[Chesnaught]], [[Litten]], [[Torracat]], [[Incineroar]], [[Yungoos]], [[Gumshoos]], [[Rockruff]], [[Lycanroc]], [[Skwovet]], [[Greedent]], [[Impidimp]], [[Morgrem]], [[Grimmsnarl]], [[Morpeko]], [[Sprigatito]], [[Floragato]], [[Meowscarada]], [[Fuecoco]], [[Crocalor]], [[Skeledirge]], [[Pawmi]], [[Pawmo]], [[Pawmot]], [[Fidough]], [[Dachsbun]], [[Maschiff]], [[Mabosstiff]], [[Shroodle]], [[Cyclizar]], [[Greavard]], [[Houndstone]]; [[Smeargle]]; ''[[Hierba Copia]]''
+|-
+| 0924
+| {{I|Tandemaus}}
+| [[Tandemaus]]
+| {{t|normal}}
+| ''[[Hierba Copia]]''
+|}
+
+|-|
+8ª gen=
+{| class="tabmov" style="text-align:center;"
+|- class="enlacesblancos"
+! class="movnumero" | [[Lista de Pokémon|#]]
+! class="movpokemon" colspan="2" | Pokémon
+! class="movtipo" | [[Tipo|Tipo(s)]]
+! Padres
+|-
+| 0004
+| {{I|Charmander}}
+| [[Charmander]]
+| {{t|fuego}}
+| [[Squirtle]], [[Wartortle]], [[Blastoise]], [[Gyarados]], [[Snorlax]], [[Larvitar]], [[Pupitar]], [[Tyranitar]], [[Loudred]], [[Exploud]], [[Trapinch]], [[Vibrava]], [[Flygon]], [[Bagon]], [[Shelgon]], [[Salamence]], [[Gible]], [[Gabite]], [[Garchomp]], [[Axew]], [[Fraxure]], [[Haxorus]], [[Druddigon]], [[Deino]], [[Zweilous]], [[Hydreigon]], [[Tyrunt]], [[Tyrantrum]], [[Bergmite]], [[Avalugg]], [[Noibat]], [[Noivern]], [[Chewtle]], [[Drednaw]], [[Dreepy]], [[Drakloak]], [[Dragapult]]
+|-
+| 0138
+| {{I|Omanyte}}
+| [[Omanyte]]
+| {{t|roca}} {{t|agua}}
+| [[Squirtle]], [[Wartortle]], [[Blastoise]], [[Skorupi]], [[Drapion]], [[Tirtouga]], [[Carracosta]], [[Mareanie]], [[Toxapex]], [[Dewpider]], [[Araquanid]], [[Chewtle]], [[Drednaw]]
+|-
+| 0206
+| {{I|Dunsparce}}
+| [[Dunsparce]]
+| {{t|normal}}
+| [[Meowth]], [[Persian]], [[Meowth de Alola]], [[Persian de Alola]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Jolteon]], [[Flareon]], [[Espeon]], [[Umbreon]], [[Leafeon]], [[Glaceon]], [[Sylveon]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Shinx]], [[Luxio]], [[Luxray]], [[Stunky]], [[Skuntank]], [[Hippopotas]], [[Hippowdon]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Darumaka]], [[Darmanitan]], [[Darumaka de Galar]], [[Darmanitan de Galar]], [[Litten]], [[Torracat]], [[Incineroar]], [[Rockruff]], [[Lycanroc]], [[Skwovet]], [[Greedent]], [[Yamper]], [[Boltund]], [[Morpeko]]
+|-
+| 0215
+| {{I|Sneasel}}
+| [[Sneasel]]
+| {{t|siniestro}} {{t|hielo}}
+| [[Meowth]], [[Persian]], [[Meowth de Alola]], [[Persian de Alola]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Jolteon]], [[Flareon]], [[Espeon]], [[Umbreon]], [[Leafeon]], [[Glaceon]], [[Sylveon]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Shinx]], [[Luxio]], [[Luxray]], [[Stunky]], [[Skuntank]], [[Hippopotas]], [[Hippowdon]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Darumaka]], [[Darmanitan]], [[Darumaka de Galar]], [[Darmanitan de Galar]], [[Litten]], [[Torracat]], [[Incineroar]], [[Rockruff]], [[Lycanroc]], [[Skwovet]], [[Greedent]], [[Yamper]], [[Boltund]], [[Morpeko]]
+|-
+| 0220
+| {{I|Swinub}}
+| [[Swinub]]
+| {{t|hielo}} {{t|tierra}}
+| [[Meowth]], [[Persian]], [[Meowth de Alola]], [[Persian de Alola]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Jolteon]], [[Flareon]], [[Espeon]], [[Umbreon]], [[Leafeon]], [[Glaceon]], [[Sylveon]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Shinx]], [[Luxio]], [[Luxray]], [[Stunky]], [[Skuntank]], [[Hippopotas]], [[Hippowdon]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Darumaka]], [[Darmanitan]], [[Darumaka de Galar]], [[Darmanitan de Galar]], [[Litten]], [[Torracat]], [[Incineroar]], [[Rockruff]], [[Lycanroc]], [[Skwovet]], [[Greedent]], [[Yamper]], [[Boltund]], [[Morpeko]]
+|-
+| 0258
+| {{I|Mudkip}}
+| [[Mudkip]]
+| {{t|agua}}
+| [[Squirtle]], [[Wartortle]], [[Blastoise]], [[Snorlax]], [[Larvitar]], [[Pupitar]], [[Tyranitar]], [[Loudred]], [[Exploud]], [[Gible]], [[Gabite]], [[Garchomp]], [[Tirtouga]], [[Carracosta]], [[Axew]], [[Fraxure]], [[Haxorus]], [[Druddigon]], [[Tyrunt]], [[Tyrantrum]], [[Bergmite]], [[Avalugg]], [[Mareanie]], [[Toxapex]], [[Dewpider]], [[Araquanid]], [[Chewtle]], [[Drednaw]]
+|-
+| 0359
+| {{I|Absol}}
+| [[Absol]]
+| {{t|siniestro}}
+| [[Meowth]], [[Persian]], [[Meowth de Alola]], [[Persian de Alola]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Jolteon]], [[Flareon]], [[Espeon]], [[Umbreon]], [[Leafeon]], [[Glaceon]], [[Sylveon]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Shinx]], [[Luxio]], [[Luxray]], [[Stunky]], [[Skuntank]], [[Hippopotas]], [[Hippowdon]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Darumaka]], [[Darmanitan]], [[Darumaka de Galar]], [[Darmanitan de Galar]], [[Litten]], [[Torracat]], [[Incineroar]], [[Rockruff]], [[Lycanroc]], [[Skwovet]], [[Greedent]], [[Yamper]], [[Boltund]], [[Morpeko]]
+|-
+| 0447
+| {{I|Riolu}}
+| [[Riolu]]
+| {{t|lucha}}
+| [[Meowth]], [[Persian]], [[Meowth de Alola]], [[Persian de Alola]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Jolteon]], [[Flareon]], [[Espeon]], [[Umbreon]], [[Leafeon]], [[Glaceon]], [[Sylveon]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Shinx]], [[Luxio]], [[Luxray]], [[Stunky]], [[Skuntank]], [[Hippopotas]], [[Hippowdon]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Darumaka]], [[Darmanitan]], [[Darumaka de Galar]], [[Darmanitan de Galar]], [[Litten]], [[Torracat]], [[Incineroar]], [[Rockruff]], [[Lycanroc]], [[Skwovet]], [[Greedent]], [[Yamper]], [[Boltund]], [[Impidimp]], [[Morgrem]], [[Grimmsnarl]], [[Morpeko]]
+|-
+| 0543
+| {{I|Venipede}}
+| [[Venipede]]
+| {{t|bicho}} {{t|veneno}}
+| [[Trapinch]], [[Vibrava]], [[Flygon]], [[Skorupi]], [[Drapion]], [[Durant]], [[Grubbin]], [[Charjabug]], [[Vikavolt]], [[Dewpider]], [[Araquanid]], [[Sizzlipede]], [[Centiskorch]]
+|-
+| 0566
+| {{I|Archen}}
+| [[Archen]]
+| {{t|roca}} {{t|volador}}
+| [[Zubat]], [[Golbat]], [[Crobat]], [[Aerodactyl]], [[Skorupi]], [[Drapion]], [[Tirtouga]], [[Carracosta]], [[Noibat]], [[Noivern]]
+|}
+
+|-|
+7ª gen=
+{| class="tabmov" style="text-align:center;"
+|- class="enlacesblancos"
+! class="movnumero" | [[Lista de Pokémon|#]]
+! class="movpokemon" colspan="2" | Pokémon
+! class="movtipo" | [[Tipo|Tipo(s)]]
+! Padres
+|-
+| 0004
+| {{I|Charmander}}
+| [[Charmander]]
+| {{t|fuego}}
+| [[Squirtle]], [[Wartortle]], [[Blastoise]], [[Ekans]], [[Arbok]], [[Gyarados]], [[Totodile]], [[Croconaw]], [[Feraligatr]], [[Larvitar]], [[Pupitar]], [[Tyranitar]], [[Loudred]], [[Exploud]], [[Seviper]], [[Bagon]], [[Shelgon]], [[Salamence]], [[Turtwig]], [[Grotle]], [[Torterra]], [[Druddigon]], [[Deino]], [[Zweilous]], [[Hydreigon]], [[Tyrunt]], [[Tyrantrum]], [[Bergmite]], [[Avalugg]],
+|-
+| 0019
+| {{I|Rattata}}
+| [[Rattata]]
+| {{t|normal}}
+| [[Rattata]], [[Rattata de Alola]], [[Raticate]], [[Raticate de Alola]], [[Ekans]], [[Arbok]], [[Meowth]], [[Meowth de Alola]], [[Persian]], [[Persian de Alola]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Stunky]], [[Skuntank]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Chespin]], [[Quilladin]], [[Chesnaught]], [[Furfrou]], [[Litten]], [[Torracat]], [[Incineroar]], [[Yungoos]], [[Gumshoos]], [[Rockruff]], [[Lycanroc]]; [[Smeargle]]
+|-
+| 0206
+| {{I|Dunsparce}}
+| [[Dunsparce]]
+| {{t|normal}}
+| [[Rattata]], [[Rattata de Alola]], [[Raticate]], [[Raticate de Alola]], [[Ekans]], [[Arbok]], [[Meowth]], [[Meowth de Alola]], [[Persian]], [[Persian de Alola]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Stunky]], [[Skuntank]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Chespin]], [[Quilladin]], [[Chesnaught]], [[Furfrou]], [[Litten]], [[Torracat]], [[Incineroar]], [[Yungoos]], [[Gumshoos]], [[Rockruff]], [[Lycanroc]]; [[Smeargle]]
+|-
+| 0215
+| {{I|Sneasel}}
+| [[Sneasel]]
+| {{t|siniestro}} {{t|hielo}}
+| [[Rattata]], [[Rattata de Alola]], [[Raticate]], [[Raticate de Alola]], [[Ekans]], [[Arbok]], [[Meowth]], [[Meowth de Alola]], [[Persian]], [[Persian de Alola]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Stunky]], [[Skuntank]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Chespin]], [[Quilladin]], [[Chesnaught]], [[Furfrou]], [[Litten]], [[Torracat]], [[Incineroar]], [[Yungoos]], [[Gumshoos]], [[Rockruff]], [[Lycanroc]]; [[Smeargle]]
+|-
+| 0220
+| {{I|Swinub}}
+| [[Swinub]]
+| {{t|hielo}} {{t|tierra}}
+| [[Rattata]], [[Rattata de Alola]], [[Raticate]], [[Raticate de Alola]], [[Ekans]], [[Arbok]], [[Meowth]], [[Meowth de Alola]], [[Persian]], [[Persian de Alola]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Stunky]], [[Skuntank]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Chespin]], [[Quilladin]], [[Chesnaught]], [[Furfrou]], [[Litten]], [[Torracat]], [[Incineroar]], [[Yungoos]], [[Gumshoos]], [[Rockruff]], [[Lycanroc]]; [[Smeargle]]
+|-
+| 0234
+| {{I|Stantler}}
+| [[Stantler]]
+| {{t|normal}}
+| [[Rattata]], [[Rattata de Alola]], [[Raticate]], [[Raticate de Alola]], [[Ekans]], [[Arbok]], [[Meowth]], [[Meowth de Alola]], [[Persian]], [[Persian de Alola]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Stunky]], [[Skuntank]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Chespin]], [[Quilladin]], [[Chesnaught]], [[Furfrou]], [[Litten]], [[Torracat]], [[Incineroar]], [[Yungoos]], [[Gumshoos]], [[Rockruff]], [[Lycanroc]]; [[Smeargle]]
+|-
+| 0258
+| {{I|Mudkip}}
+| [[Mudkip]]
+| {{t|agua}}
+| [[Squirtle]], [[Wartortle]], [[Blastoise]], [[Omanyte]], [[Omastar]], [[Totodile]], [[Croconaw]], [[Feraligatr]], [[Larvitar]], [[Pupitar]], [[Tyranitar]], [[Loudred]], [[Exploud]], [[Huntail]], [[Turtwig]], [[Grotle]], [[Torterra]], [[Tirtouga]], [[Carracosta]], [[Druddigon]], [[Tyrunt]], [[Tyrantrum]], [[Bergmite]], [[Avalugg]], [[Mareanie]], [[Toxapex]], [[Dewpider]], [[Araquanid]]
+|-
+| 0417
+| {{I|Pachirisu}}
+| [[Pachirisu]]
+| {{t|eléctrico}}
+| [[Rattata]], [[Rattata de Alola]], [[Raticate]], [[Raticate de Alola]], [[Ekans]], [[Arbok]], [[Meowth]], [[Meowth de Alola]], [[Persian]], [[Persian de Alola]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Snorunt]], [[Glalie]], [[Shinx]], [[Luxio]], [[Luxray]], [[Stunky]], [[Skuntank]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Chespin]], [[Quilladin]], [[Chesnaught]], [[Furfrou]], [[Litten]], [[Torracat]], [[Incineroar]], [[Yungoos]], [[Gumshoos]], [[Rockruff]], [[Lycanroc]]; [[Smeargle]]
+|-
+| 0431
+| {{I|Glameow}}
+| [[Glameow]]
+| {{t|normal}}
+| [[Rattata]], [[Rattata de Alola]], [[Raticate]], [[Raticate de Alola]], [[Ekans]], [[Arbok]], [[Meowth]], [[Meowth de Alola]], [[Persian]], [[Persian de Alola]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Stunky]], [[Skuntank]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Chespin]], [[Quilladin]], [[Chesnaught]], [[Furfrou]], [[Litten]], [[Torracat]], [[Incineroar]], [[Yungoos]], [[Gumshoos]], [[Rockruff]], [[Lycanroc]]; [[Smeargle]]
+|-
+| 0447
+| {{I|Riolu}}
+| [[Riolu]]
+| {{t|lucha}}
+| [[Rattata]], [[Rattata de Alola]], [[Raticate]], [[Raticate de Alola]], [[Ekans]], [[Arbok]], [[Meowth]], [[Meowth de Alola]], [[Persian]], [[Persian de Alola]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Stunky]], [[Skuntank]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Chespin]], [[Quilladin]], [[Chesnaught]], [[Furfrou]], [[Litten]], [[Torracat]], [[Incineroar]], [[Yungoos]], [[Gumshoos]], [[Rockruff]], [[Lycanroc]]; [[Smeargle]]
+|-
+| 0566
+| {{I|Archen}}
+| [[Archen]]
+| {{t|roca}} {{t|volador}}
+| [[Zubat]], [[Golbat]], [[Crobat]], [[Omanyte]], [[Omastar]], [[Aerodactyl]], [[Skorupi]], [[Drapion]], [[Tirtouga]], [[Carracosta]], [[Noibat]], [[Noivern]]
+|}
+
+|-|
+6ª gen=
+{| class="tabmov" style="text-align:center;"
+|- class="enlacesblancos"
+! class="movnumero" | [[Lista de Pokémon|#]]
+! class="movpokemon" colspan="2" | Pokémon
+! class="movtipo" | [[Tipo|Tipo(s)]]
+! Padres
+|-
+| 0004
+| {{I|Charmander}}
+| [[Charmander]]
+| {{t|fuego}}
+| [[Squirtle]], [[Wartortle]], [[Blastoise]], [[Ekans]], [[Arbok]], [[Gyarados]], [[Totodile]], [[Croconaw]], [[Feraligatr]], [[Larvitar]], [[Pupitar]], [[Tyranitar]], [[Loudred]], [[Exploud]], [[Seviper]], [[Bagon]], [[Shelgon]], [[Salamence]], [[Turtwig]], [[Grotle]], [[Torterra]], [[Druddigon]], [[Deino]], [[Zweilous]], [[Hydreigon]], [[Tyrunt]], [[Tyrantrum]], [[Bergmite]], [[Avalugg]]
+|-
+| 0019
+| {{I|Rattata}}
+| [[Rattata]]
+| {{t|normal}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Chespin]], [[Quilladin]], [[Chesnaught]], [[Furfrou]]; [[Smeargle]]
+|-
+| 0206
+| {{I|Dunsparce}}
+| [[Dunsparce]]
+| {{t|normal}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Chespin]], [[Quilladin]], [[Chesnaught]], [[Furfrou]]; [[Smeargle]]
+|-
+| 0215
+| {{I|Sneasel}}
+| [[Sneasel]]
+| {{t|siniestro}} {{t|hielo}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Chespin]], [[Quilladin]], [[Chesnaught]], [[Furfrou]]; [[Smeargle]]
+|-
+| 0220
+| {{I|Swinub}}
+| [[Swinub]]
+| {{t|hielo}} {{t|tierra}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Chespin]], [[Quilladin]], [[Chesnaught]], [[Furfrou]]; [[Smeargle]]
+|-
+| 0234
+| {{I|Stantler}}
+| [[Stantler]]
+| {{t|normal}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Chespin]], [[Quilladin]], [[Chesnaught]], [[Furfrou]]; [[Smeargle]]
+|-
+| 0258
+| {{I|Mudkip}}
+| [[Mudkip]]
+| {{t|agua}}
+| [[Squirtle]], [[Wartortle]], [[Blastoise]], [[Omanyte]], [[Omastar]], [[Totodile]], [[Croconaw]], [[Feraligatr]], [[Larvitar]], [[Pupitar]], [[Tyranitar]], [[Loudred]], [[Exploud]], [[Huntail]], [[Turtwig]], [[Grotle]], [[Torterra]], [[Tirtouga]], [[Carracosta]], [[Druddigon]], [[Tyrunt]], [[Tyrantrum]], [[Bergmite]], [[Avalugg]]
+|-
+| 0417
+| {{I|Pachirisu}}
+| [[Pachirisu]]
+| {{t|eléctrico}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Snorunt]], [[Glalie]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Chespin]], [[Quilladin]], [[Chesnaught]], [[Furfrou]]; [[Smeargle]]
+|-
+| 0431
+| {{I|Glameow}}
+| [[Glameow]]
+| {{t|normal}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Chespin]], [[Quilladin]], [[Chesnaught]], [[Furfrou]]; [[Smeargle]]
+|-
+| 0447
+| {{I|Riolu}}
+| [[Riolu]]
+| {{t|lucha}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]], [[Chespin]], [[Quilladin]], [[Chesnaught]], [[Furfrou]]; [[Smeargle]]
+|-
+| 0566
+| {{I|Archen}}
+| [[Archen]]
+| {{t|roca}} {{t|volador}}
+| [[Zubat]], [[Golbat]], [[Crobat]], [[Omanyte]], [[Omastar]], [[Aerodactyl]], [[Skorupi]], [[Drapion]], [[Tirtouga]], [[Carracosta]], [[Noibat]], [[Noivern]]
+|}
+
+|-|
+5ª gen=
+{| class="tabmov" style="text-align:center;"
+|- class="enlacesblancos"
+! class="movnumero" | [[Lista de Pokémon|#]]
+! class="movpokemon" colspan="2" | Pokémon
+! class="movtipo" | [[Tipo|Tipo(s)]]
+! Padres
+|-
+| 0004
+| {{I|Charmander}}
+| [[Charmander]]
+| {{t|fuego}}
+| [[Squirtle]], [[Wartortle]], [[Blastoise]], [[Ekans]], [[Arbok]], [[Gyarados]], [[Totodile]], [[Croconaw]], [[Feraligatr]], [[Larvitar]], [[Pupitar]], [[Tyranitar]], [[Loudred]], [[Exploud]], [[Seviper]], [[Bagon]], [[Shelgon]], [[Salamence]], [[Turtwig]], [[Grotle]], [[Torterra]], [[Druddigon]], [[Deino]], [[Zweilous]], [[Hydreigon]]
+|-
+| 0019
+| {{I|Rattata}}
+| [[Rattata]]
+| {{t|normal}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]]; [[Smeargle]]
+|-
+| 0206
+| {{I|Dunsparce}}
+| [[Dunsparce]]
+| {{t|normal}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]]; [[Smeargle]]
+|-
+| 0215
+| {{I|Sneasel}}
+| [[Sneasel]]
+| {{t|siniestro}} {{t|hielo}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]]; [[Smeargle]]
+|-
+| 0220
+| {{I|Swinub}}
+| [[Swinub]]
+| {{t|hielo}} {{t|tierra}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]]; [[Smeargle]]
+|-
+| 0234
+| {{I|Stantler}}
+| [[Stantler]]
+| {{t|normal}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]]; [[Smeargle]]
+|-
+| 0258
+| {{I|Mudkip}}
+| [[Mudkip]]
+| {{t|agua}}
+| [[Squirtle]], [[Wartortle]], [[Blastoise]], [[Omanyte]], [[Omastar]], [[Totodile]], [[Croconaw]], [[Feraligatr]], [[Larvitar]], [[Pupitar]], [[Tyranitar]], [[Loudred]], [[Exploud]], [[Huntail]], [[Turtwig]], [[Grotle]], [[Torterra]], [[Tirtouga]], [[Carracosta]], [[Druddigon]]
+|-
+| 0417
+| {{I|Pachirisu}}
+| [[Pachirisu]]
+| {{t|eléctrico}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Snorunt]], [[Glalie]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]]; [[Smeargle]]
+|-
+| 0431
+| {{I|Glameow}}
+| [[Glameow]]
+| {{t|normal}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]]; [[Smeargle]]
+|-
+| 0447
+| {{I|Riolu}}
+| [[Riolu]]
+| {{t|lucha}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]], [[Patrat]], [[Watchog]], [[Lillipup]], [[Herdier]], [[Stoutland]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Krokorok]], [[Krookodile]]; [[Smeargle]]
+|-
+| 0566
+| {{I|Archen}}
+| [[Archen]]
+| {{t|roca}} {{t|volador}}
+| [[Zubat]], [[Golbat]], [[Crobat]], [[Omanyte]], [[Omastar]], [[Aerodactyl]], [[Skorupi]], [[Drapion]], [[Tirtouga]], [[Carracosta]]
+|}
+
+|-|
+4ª gen=
+{| class="tabmov" style="text-align:center;"
+|- class="enlacesblancos"
+! class="movnumero" | [[Lista de Pokémon|#]]
+! class="movpokemon" colspan="2" | Pokémon
+! class="movtipo" | [[Tipo|Tipo(s)]]
+! Padres
+|-
+| 0004
+| {{I|Charmander}}
+| [[Charmander]]
+| {{t|fuego}}
+| [[Squirtle]], [[Wartortle]], [[Blastoise]], [[Ekans]], [[Arbok]], [[Gyarados]], [[Totodile]], [[Croconaw]], [[Feraligatr]], [[Larvitar]], [[Pupitar]], [[Tyranitar]], [[Loudred]], [[Exploud]], [[Seviper]], [[Bagon]], [[Shelgon]], [[Salamence]], [[Turtwig]], [[Grotle]], [[Torterra]]
+|-
+| 0019
+| {{I|Rattata}}
+| [[Rattata]]
+| {{t|normal}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]]; [[Smeargle]]
+|-
+| 0206
+| {{I|Dunsparce}}
+| [[Dunsparce]]
+| {{t|normal}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]]; [[Smeargle]]
+|-
+| 0215
+| {{I|Sneasel}}
+| [[Sneasel]]
+| {{t|siniestro}} {{t|hielo}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]]; [[Smeargle]]
+|-
+| 0220
+| {{I|Swinub}}
+| [[Swinub]]
+| {{t|hielo}} {{t|tierra}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]]; [[Smeargle]]
+|-
+| 0234
+| {{I|Stantler}}
+| [[Stantler]]
+| {{t|normal}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]]; [[Smeargle]]
+|-
+| 0258
+| {{I|Mudkip}}
+| [[Mudkip]]
+| {{t|agua}}
+| [[Squirtle]], [[Wartortle]], [[Blastoise]], [[Omanyte]], [[Omastar]], [[Totodile]], [[Croconaw]], [[Feraligatr]], [[Larvitar]], [[Pupitar]], [[Tyranitar]], [[Loudred]], [[Exploud]], [[Huntail]], [[Turtwig]], [[Grotle]], [[Torterra]]
+|-
+| 0417
+| {{I|Pachirisu}}
+| [[Pachirisu]]
+| {{t|eléctrico}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Snorunt]], [[Glalie]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]]; [[Smeargle]]
+|-
+| 0431
+| {{I|Glameow}}
+| [[Glameow]]
+| {{t|normal}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]]; [[Smeargle]]
+|-
+| 0447
+| {{I|Riolu}}
+| [[Riolu]]
+| {{t|lucha}}
+| [[Rattata]], [[Raticate]], [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Glaceon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Loudred]], [[Exploud]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]], [[Shinx]], [[Luxio]], [[Luxray]], [[Hippopotas]], [[Hippowdon]]; [[Smeargle]]
+|}
+
+|-|
+3ª gen=
+{| class="tabmov" style="text-align:center;"
+|- class="enlacesblancos"
+! class="movnumero" | [[Lista de Pokémon|#]]
+! class="movpokemon" colspan="2" | Pokémon
+! class="movtipo" | [[Tipo|Tipo(s)]]
+! Padres
+|-
+| 0004
+| {{I|Charmander}}
+| [[Charmander]]
+| {{t|fuego}}
+| [[Squirtle]], [[Wartortle]], [[Blastoise]], [[Ekans]], [[Arbok]], [[Gyarados]], [[Totodile]], [[Croconaw]], [[Feraligatr]], [[Larvitar]], [[Pupitar]], [[Tyranitar]], [[Seviper]], [[Bagon]], [[Shelgon]], [[Salamence]]
+|-
+| 0019
+| {{I|Rattata}}
+| [[Rattata]]
+| {{t|normal}}
+| [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]]; [[Smeargle]]
+|-
+| 0206
+| {{I|Dunsparce}}
+| [[Dunsparce]]
+| {{t|normal}}
+| [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]]; [[Smeargle]]
+|-
+| 0215
+| {{I|Sneasel}}
+| [[Sneasel]]
+| {{t|siniestro}} {{t|hielo}}
+| [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]]; [[Smeargle]]
+|-
+| 0220
+| {{I|Swinub}}
+| [[Swinub]]
+| {{t|hielo}} {{t|tierra}}
+| [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]]; [[Smeargle]]
+|-
+| 0234
+| {{I|Stantler}}
+| [[Stantler]]
+| {{t|normal}}
+| [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Arcanine]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]], [[Poochyena]], [[Mightyena]], [[Mawile]], [[Electrike]], [[Manectric]], [[Seviper]], [[Absol]]; [[Smeargle]]
+|}
+
+|-|
+2ª gen=
+{| class="tabmov" style="text-align:center;"
+|- class="enlacesblancos"
+! class="movnumero" | [[Lista de Pokémon|#]]
+! class="movpokemon" colspan="2" | Pokémon
+! class="movtipo" | [[Tipo|Tipo(s)]]
+! Padres
+|-
+| 0004
+| {{I|Charmander}}
+| [[Charmander]]
+| {{t|fuego}}
+| [[Squirtle]], [[Wartortle]], [[Blastoise]], [[Ekans]], [[Arbok]], [[Gyarados]], [[Totodile]], [[Croconaw]], [[Feraligatr]], [[Larvitar]], [[Pupitar]], [[Tyranitar]]
+|-
+| 0019
+| {{I|Rattata}}
+| [[Rattata]]
+| {{t|normal}}
+| [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]] [[Eevee]], [[Vaporeon]], [[Flareon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]]; [[Smeargle]]
+|-
+| 0206
+| {{I|Dunsparce}}
+| [[Dunsparce]]
+| {{t|normal}}
+| [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]]; [[Smeargle]]
+|-
+| 0215
+| {{I|Sneasel}}
+| [[Sneasel]]
+| {{t|siniestro}} {{t|hielo}}
+| [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]]; [[Smeargle]]
+|-
+| 0220
+| {{I|Swinub}}
+| [[Swinub]]
+| {{t|hielo}} {{t|tierra}}
+| [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]]; [[Smeargle]]
+|-
+| 0234
+| {{I|Stantler}}
+| [[Stantler]]
+| {{t|normal}}
+| [[Ekans]], [[Arbok]], [[Meowth]], [[Persian]], [[Growlithe]], [[Eevee]], [[Vaporeon]], [[Flareon]], [[Snubbull]], [[Granbull]], [[Houndour]], [[Houndoom]]; [[Smeargle]]
+|}
+</tabber>
+
+=== Movimiento especial ===
+Los siguientes Pokémon pueden conocer {{N|Mordida|Mordisco}} mediante algún método especial:
+
+{| class="tabmov" style="text-align:center;"
+|- class="enlacesblancos"
+! class="movnumero" | [[Lista de Pokémon|#]]
+! class="movpokemon" colspan="2" | Pokémon
+! class="movtipo" | [[Tipo|Tipo(s)]]
+! Aprendizaje
+|-
+| 0133
+| {{I|Eevee}}
+| [[Eevee]]
+| {{t|normal}}
+| Pokémon inicial en [[Pokémon Colosseum]]
+|-
+| 0197
+| {{I|Umbreon}}
+| [[Umbreon]]
+| {{t|siniestro}}
+| Pokémon inicial en [[Pokémon XD: Tempestad oscura|Pokémon XD]]
+|}
+
+=== Por evento ===
+Los siguientes Pokémon de evento conocen {{N|Mordida|Mordisco}} de forma exclusiva:
+
+{| class="tabmov" style="text-align:center;"
+|- class="enlacesblancos"
+! class="movnumero" | [[Lista de Pokémon|#]]
+! class="movpokemon" colspan="2" | Pokémon
+! class="movtipo" | [[Tipo|Tipo(s)]]
+! Evento
+|-
+| 0131
+| {{I|Lapras}}
+| [[Lapras]]
+| {{t|agua}} {{t|hielo}}
+| [[Lista de eventos de la primera y segunda generación|Evento de huevos Pokémon Center NY]]
+|}
+
+=== En Pokémon Champions ===
+Estos son los Pokémon que pueden aprender {{N|Mordida|Mordisco}} en [[Pokémon Champions]]:
+
+{| class="tabmov" style="text-align:center;"
+|- class="enlacesblancos"
+! class="movnumero" | [[Lista de Pokémon|#]]
+! class="movpokemon" colspan="2" | Pokémon
+! class="movtipo" | [[Tipo|Tipo(s)]]
+! Champions
+|-
+| 0006
+| {{I|Charizard|Champions}}
+| [[Charizard]]
+| {{t|fuego|LPZA}} {{t|volador|LPZA}}
+| ✔
+|-
+| 0009
+| {{I|Blastoise|Champions}}
+| [[Blastoise]]
+| {{t|agua|LPZA}}
+| ✔
+|-
+| 0024
+| {{I|Arbok|Champions}}
+| [[Arbok]]
+| {{t|veneno|LPZA}}
+| ✔
+|-
+| 0053
+| {{I|Persian|Champions}}
+| [[Persian]]
+| {{t|normal|LPZA}}
+| ✔
+|-
+| 0053
+| {{I|Persian de Alola|Champions}}
+| [[Persian de Alola|Persian<br/>de Alola]]
+| {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0059
+| {{I|Arcanine|Champions}}
+| [[Arcanine]]
+| {{t|fuego|LPZA}}
+| ✔
+|-
+| 0059
+| {{I|Arcanine de Hisui|Champions}}
+| [[Arcanine de Hisui|Arcanine<br/>de Hisui]]
+| {{t|fuego|LPZA}} {{t|roca|LPZA}}
+| ✔
+|-
+| 0115
+| {{I|Kangaskhan|Champions}}
+| [[Kangaskhan]]
+| {{t|normal|LPZA}}
+| ✔
+|-
+| 0130
+| {{I|Gyarados|Champions}}
+| [[Gyarados]]
+| {{t|agua|LPZA}} {{t|volador|LPZA}}
+| ✔
+|-
+| 0134
+| {{I|Vaporeon|Champions}}
+| [[Vaporeon]]
+| {{t|agua|LPZA}}
+| ✔
+|-
+| 0135
+| {{I|Jolteon|Champions}}
+| [[Jolteon]]
+| {{t|eléctrico|LPZA}}
+| ✔
+|-
+| 0136
+| {{I|Flareon|Champions}}
+| [[Flareon]]
+| {{t|fuego|LPZA}}
+| ✔
+|-
+| 0142
+| {{I|Aerodactyl|Champions}}
+| [[Aerodactyl]]
+| {{t|roca|LPZA}} {{t|volador|LPZA}}
+| ✔
+|-
+| 0143
+| {{I|Snorlax|Champions}}
+| [[Snorlax]]
+| {{t|normal|LPZA}}
+| ✔
+|-
+| 0160
+| {{I|Feraligatr|Champions}}
+| [[Feraligatr]]
+| {{t|agua|LPZA}}
+| ✔
+|-
+| 0196
+| {{I|Espeon|Champions}}
+| [[Espeon]]
+| {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0197
+| {{I|Umbreon|Champions}}
+| [[Umbreon]]
+| {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0229
+| {{I|Houndoom|Champions}}
+| [[Houndoom]]
+| {{t|siniestro|LPZA}} {{t|fuego|LPZA}}
+| ✔
+|-
+| 0248
+| {{I|Tyranitar|Champions}}
+| [[Tyranitar]]
+| {{t|roca|LPZA}} {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0260
+| {{I|Swampert|Champions}}
+| [[Swampert]]
+| {{t|agua|LPZA}} {{t|tierra|LPZA}}
+| ✔
+|-
+| 0303
+| {{I|Mawile|Champions}}
+| [[Mawile]]
+| {{t|acero|LPZA}} {{t|hada|LPZA}}
+| ✔
+|-
+| 0310
+| {{I|Manectric|Champions}}
+| [[Manectric]]
+| {{t|eléctrico|LPZA}}
+| ✔
+|-
+| 0319
+| {{I|Sharpedo|Champions}}
+| [[Sharpedo]]
+| {{t|agua|LPZA}} {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0359
+| {{I|Absol|Champions}}
+| [[Absol]]
+| {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0362
+| {{I|Glalie|Champions}}
+| [[Glalie]]
+| {{t|hielo|LPZA}}
+| ✔
+|-
+| 0373
+| {{I|Salamence|Champions}}
+| [[Salamence]]
+| {{t|dragón|LPZA}} {{t|volador|LPZA}}
+| ✔
+|-
+| 0389
+| {{I|Torterra|Champions}}
+| [[Torterra]]
+| {{t|planta|LPZA}} {{t|tierra|LPZA}}
+| ✔
+|-
+| 0405
+| {{I|Luxray|Champions}}
+| [[Luxray]]
+| {{t|eléctrico|LPZA}}
+| ✔
+|-
+| 0445
+| {{I|Garchomp|Champions}}
+| [[Garchomp]]
+| {{t|dragón|LPZA}} {{t|tierra|LPZA}}
+| ✔
+|-
+| 0448
+| {{I|Lucario|Champions}}
+| [[Lucario]]
+| {{t|lucha|LPZA}} {{t|acero|LPZA}}
+| ✔
+|-
+| 0450
+| {{I|Hippowdon|Champions}}
+| [[Hippowdon]]
+| {{t|tierra|LPZA}}
+| ✔
+|-
+| 0461
+| {{I|Weavile|Champions}}
+| [[Weavile]]
+| {{t|siniestro|LPZA}} {{t|hielo|LPZA}}
+| ✔
+|-
+| 0470
+| {{I|Leafeon|Champions}}
+| [[Leafeon]]
+| {{t|planta|LPZA}}
+| ✔
+|-
+| 0471
+| {{I|Glaceon|Champions}}
+| [[Glaceon]]
+| {{t|hielo|LPZA}}
+| ✔
+|-
+| 0473
+| {{I|Mamoswine|Champions}}
+| [[Mamoswine]]
+| {{t|hielo|LPZA}} {{t|tierra|LPZA}}
+| ✔
+|-
+| 0478
+| {{I|Froslass|Champions}}
+| [[Froslass]]
+| {{t|hielo|LPZA}} {{t|fantasma|LPZA}}
+| ✔
+|-
+| 0505
+| {{I|Watchog|Champions}}
+| [[Watchog]]
+| {{t|normal|LPZA}}
+| ✔
+|-
+| 0510
+| {{I|Liepard|Champions}}
+| [[Liepard]]
+| {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0512
+| {{I|Simisage|Champions}}
+| [[Simisage]]
+| {{t|planta|LPZA}}
+| ✔
+|-
+| 0514
+| {{I|Simisear|Champions}}
+| [[Simisear]]
+| {{t|fuego|LPZA}}
+| ✔
+|-
+| 0516
+| {{I|Simipour|Champions}}
+| [[Simipour]]
+| {{t|agua|LPZA}}
+| ✔
+|-
+| 0545
+| {{I|Scolipede|Champions}}
+| [[Scolipede]]
+| {{t|bicho|LPZA}} {{t|veneno|LPZA}}
+| ✔
+|-
+| 0553
+| {{I|Krookodile|Champions}}
+| [[Krookodile]]
+| {{t|tierra|LPZA}} {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0635
+| {{I|Hydreigon|Champions}}
+| [[Hydreigon]]
+| {{t|siniestro|LPZA}} {{t|dragón|LPZA}}
+| ✔
+|-
+| 0652
+| {{I|Chesnaught|Champions}}
+| [[Chesnaught]]
+| {{t|planta|LPZA}} {{t|lucha|LPZA}}
+| ✔
+|-
+| 0676
+| {{I|Furfrou|Champions}}
+| [[Furfrou]]
+| {{t|normal|LPZA}}
+| ✔
+|-
+| 0697
+| {{I|Tyrantrum|Champions}}
+| [[Tyrantrum]]
+| {{t|roca|LPZA}} {{t|dragón|LPZA}}
+| ✔
+|-
+| 0700
+| {{I|Sylveon|Champions}}
+| [[Sylveon]]
+| {{t|hada|LPZA}}
+| ✔
+|-
+| 0713
+| {{I|Avalugg|Champions}}
+| [[Avalugg]]
+| {{t|hielo|LPZA}}
+| ✔
+|-
+| 0713
+| {{I|Avalugg de Hisui|Champions}}
+| [[Avalugg de Hisui|Avalugg<br/>de Hisui]]
+| {{t|hielo|LPZA}} {{t|roca|LPZA}}
+| ✔
+|-
+| 0715
+| {{I|Noivern|Champions}}
+| [[Noivern]]
+| {{t|volador|LPZA}} {{t|dragón|LPZA}}
+| ✔
+|-
+| 0727
+| {{I|Incineroar|Champions}}
+| [[Incineroar]]
+| {{t|fuego|LPZA}} {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0745
+| {{I|Lycanroc diurno|Champions}}
+| [[Lycanroc]]<br/><small>(Forma Diurna)</small>
+| {{t|roca|LPZA}}
+| ✔
+|-
+| 0745
+| {{I|Lycanroc nocturno|Champions}}
+| [[Lycanroc]]<br/><small>(Forma Nocturna)</small>
+| {{t|roca|LPZA}}
+| ✔
+|-
+| 0745
+| {{I|Lycanroc crepuscular|Champions}}
+| [[Lycanroc]]<br/><small>(Forma Crepuscular)</small>
+| {{t|roca|LPZA}}
+| ✔
+|-
+| 0748
+| {{I|Toxapex|Champions}}
+| [[Toxapex]]
+| {{t|veneno|LPZA}} {{t|agua|LPZA}}
+| ✔
+|-
+| 0752
+| {{I|Araquanid|Champions}}
+| [[Araquanid]]
+| {{t|agua|LPZA}} {{t|bicho|LPZA}}
+| ✔
+|-
+| 0861
+| {{I|Grimmsnarl|Champions}}
+| [[Grimmsnarl]]
+| {{t|siniestro|LPZA}} {{t|hada|LPZA}}
+| ✔
+|-
+| 0863
+| {{I|Perrserker|Champions}}
+| [[Perrserker]]
+| {{t|acero|LPZA}}
+| ✔
+|-
+| 0877
+| {{I|Morpeko|Champions}}
+| [[Morpeko]]
+| {{t|eléctrico|LPZA}} {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0887
+| {{I|Dragapult|Champions}}
+| [[Dragapult]]
+| {{t|dragón|LPZA}} {{t|fantasma|LPZA}}
+| ✔
+|-
+| 0899
+| {{I|Wyrdeer|Champions}}
+| [[Wyrdeer]]
+| {{t|normal|LPZA}} {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0902
+| {{I|Basculegion|Champions}}
+| [[Basculegion]]
+| {{t|agua|LPZA}} {{t|fantasma|LPZA}}
+| ✔
+|-
+| 0904
+| {{I|Overqwil|Champions}}
+| [[Overqwil]]
+| {{t|siniestro|LPZA}} {{t|veneno|LPZA}}
+| ✔
+|-
+| 0908
+| {{I|Meowscarada|Champions}}
+| [[Meowscarada]]
+| {{t|planta|LPZA}} {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0911
+| {{I|Skeledirge|Champions}}
+| [[Skeledirge]]
+| {{t|fuego|LPZA}} {{t|fantasma|LPZA}}
+| ✔
+|-
+| 0923
+| {{I|Pawmot|Champions}}
+| [[Pawmot]]
+| {{t|eléctrico|LPZA}} {{t|lucha|LPZA}}
+| ✔
+|-
+| 0925
+| {{I|Maushold|Champions}}
+| [[Maushold]]
+| {{t|normal|LPZA}}
+| ✔
+|-
+| 0943
+| {{I|Mabosstiff|Champions}}
+| [[Mabosstiff]]
+| {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0952
+| {{I|Scovillain|Champions}}
+| [[Scovillain]]
+| {{t|planta|LPZA}} {{t|fuego|LPZA}}
+| ✔
+|-
+| 0972
+| {{I|Houndstone|Champions}}
+| [[Houndstone]]
+| {{t|fantasma|LPZA}}
+| ✔
+|-
+| 0998
+| {{I|Baxcalibur|Champions}}
+| [[Baxcalibur]]
+| {{t|dragón|LPZA}} {{t|hielo|LPZA}}
+| ✔
+|}
+
+== En otros videojuegos ==
+
+=== En la saga Pokémon Mundo misterioso ===
+En la [[saga Pokémon Mundo misterioso]], {{N|Mordida|Mordisco}} causa daño y puede dejar {{N|atemorizado|amedrentado}} al objetivo, incapaz de usar objetos o realizar ataques y movimientos. Se cura en el siguiente turno.
+
+=== Pokémon Conquest ===
+{{Movimiento Conquest 
+| nombre = Mordisco
+|área = 1
+|potencia = 36
+|estrellas = 3
+|efecto = Puede de hacer retroceder al objetivo. 
+|Pokémon1 = Krokorok
+}}
+
+=== Pokémon GO ===
+
+{{Movimiento GO
+| nombre = {{N|Mordida|Mordisco}}
+| tipo = Siniestro
+| clase = Ataque rápido
+| potencia = 6
+| duración = 0,5
+| incremento energía = 4
+| potencia2 = 2
+| duración2 = 1
+| incremento energía2 = 4
+| Pokémon = {{I|Wartortle}} {{I|Blastoise}} {{I|Raticate}} {{I|Raticate de Alola}} {{I|Arbok}} {{I|Nidoran♀}} {{I|Nidorina}} {{I|Nidoqueen}} {{I|Zubat}} {{I|Golbat}} {{I|Meowth}} {{I|Meowth de Alola}} {{I|Growlithe}} {{I|Growlithe de Hisui}} {{I|Grimer de Alola}} {{I|Muk de Alola}} {{I|Gyarados}} {{I|Aerodactyl}} {{I|Feraligatr}} {{I|Crobat}} {{I|Dunsparce}} {{I|Snubbull}} {{I|Granbull}} {{I|Smeargle}} {{I|Larvitar}} {{I|Pupitar}} {{I|Tyranitar}} {{I|Mightyena}} {{I|Loudred}} {{I|Exploud}} {{I|Mawile}} {{I|Carvanha}} {{I|Sharpedo}} {{I|Huntail}} {{I|Bagon}} {{I|Salamence}} {{I|Grotle}} {{I|Torterra}} {{I|Luxio}} {{I|Stunky}} {{I|Skuntank}} {{I|Hippopotas}} {{I|Hippowdon}} {{I|Drapion}} {{I|Carnivine}} {{I|Patrat}} {{I|Watchog}} {{I|Simisage}} {{I|Simisear}} {{I|Simipour}} {{I|Sandile}} {{I|Krokorok}} {{I|Tirtouga}} {{I|Druddigon}} {{I|Zweilous}} {{I|Hydreigon}} {{I|Tornadus avatar}} {{I|Thundurus tótem}} {{I|Furfrou salvaje}} {{I|Furfrou corazón}} {{I|Furfrou estrella}} {{I|Furfrou rombo}} {{I|Furfrou señorita}} {{I|Furfrou dama}} {{I|Furfrou caballero}} {{I|Furfrou aristocrático}} {{I|Furfrou kabuki}} {{I|Furfrou faraónico}} {{I|Bergmite}} {{I|Avalugg}} {{I|Avalugg de Hisui}} {{I|Noibat}} {{I|Noivern}} {{I|Zygarde al 10%}} {{I|Zygarde al 50%}} {{I|Zygarde completo}} {{I|Torracat}} {{I|Yungoos}} {{I|Gumshoos}} {{I|Mareanie}} {{I|Toxapex}} {{I|Bruxish}} {{I|Skwovet}} {{I|Greedent}} {{I|Yamper}} {{I|Boltund}} {{I|Arrokuda}} {{I|Barraskewda}} {{I|Impidimp}} {{I|Morgrem}} {{I|Grimmsnarl}} {{I|Morpeko saciada}} {{I|Morpeko voraz}} {{I|Zarude}} {{I|Regidrago}} {{I|Fuecoco}} {{I|Crocalor}} {{I|Skeledirge}} {{I|Fidough}} {{I|Dachsbun}} {{I|Maschiff}} {{I|Mabosstiff}} {{I|Greavard}} {{I|Houndstone}} {{I|Dudunsparce binodular}} {{I|Dudunsparce trinodular}}
+| legado = {{I|Shedinja}}
+| élite = {{I|Arcanine}}
+}}
+
+=== Pokémon UNITE ===
+{{Movimiento UNITE
+| nombre = Mordisco
+| Pokémon = Tyranitar
+| recarga = 5
+| tipo = Corto alcance
+| descripción = Daña a los rivales que tenga enfrente. Si los PS de los rivales están por debajo de cierto porcentaje o este movimiento los reduce por debajo de dicho porcentaje, quedan inmovilizados temporalmente.
+| aprendizaje = Nivel 1 o Nivel 3
+| etapa = Larvitar
+}}
+
+== En el anime ==
+El movimiento '''Mordida'''<sup>[[#Variaciones del nombre|[*]]]</sup>, en Hispanoamérica, o '''Mordisco'''<sup>[[#Variaciones del nombre|[*]]]</sup>, en España, ha aparecido en varias ocasiones en el anime:
+
+<gallery widths="200px">
+Archivo:EP112 Meowth usando mordisco.png|[[Meowth (Equipo Rocket/Team Rocket)]] usando {{N|Mordida|Mordisco}}.
+Archivo:EP273 Sneasel de Harrison vs Totodile de Ash.png|[[Totodile de Ash]] usando {{N|Mordida|Mordisco}}.
+Archivo:EP382 Mawile usando mordisco.png|[[Mawile de Samantha]] usando {{N|Mordida|Mordisco}}.
+Archivo:EP590 Grotle usando mordisco.png|[[Torterra de Ash|Grotle de Ash]] usando {{N|Mordida|Mordisco}}.
+Archivo:EP723 Krokorok usando mordisco.png|[[Krokorok de Clay/Yakón]] usando {{N|Mordida|Mordisco}}.
+Archivo:EP890 Tyrunt usando mordisco.png|Un [[Tyrunt]] usando {{N|Mordida|Mordisco}}.
+Archivo:EP1082 Lycanroc usando mordisco.png|[[Lycanroc de Ash]] usando {{N|Mordida|Mordisco}}.
+Archivo:EP1165 Bruxish usando mordisco.png|[[Bruxish de Goh]] usando {{N|Mordida|Mordisco}}.
+Archivo:EP1222 Aerodactyl usando mordisco.png|Un [[Aerodactyl]] usando {{N|Mordida|Mordisco}}.
+Archivo:EP1290 Watchog usando mordisco.png|Un [[Watchog]] usando {{N|Mordida|Mordisco}}.
+Archivo:P04 Croconaw usando mordisco.png|[[Croconaw]] de [[Dundee]] usando {{N|Mordida|Mordisco}} en la {{P2|04}}.
+Archivo:TAV01 Arcanine usando mordisco.png|[[Arcanine]] de [[Rizzo]] usando {{N|Mordida|Mordisco}} en el [[Pokémon Negro 2 y Pokémon Blanco 2 Tráiler animado|tráiler animado de N2B2]].
+Archivo:PO01 Squirtle usando mordisco.png|[[Blastoise de Azul|Squirtle de Azul]] usando {{N|Mordida|Mordisco}} en el [[PO01]].
+Archivo:TOON03 Arbok usando mordisco.png|Un [[Arbok]] salvaje usando {{N|Mordida|Mordisco}} en el [[TOON03]].
+</gallery>
+
+=== Variaciones del nombre ===
+;En España
+* '''Mordisco''' (actual): llamado así en la mayoría de sus apariciones.
+* '''Colmillo''': llamado así en {{EP|231}} y en {{EP|190}}.
+
+=== Variaciones del nombre ===
+;En Hispanoamérica
+* '''Mordida''' (actual): llamado así desde {{EP|084}}.
+* '''Mordisco''': llamado así en {{EP|665}}, en {{EP|348}}, en {{EP|264}} y en {{EP|262}}.
+* '''Bocado''': llamado así ocasionalmente durante la [[serie Oro y Plata]] y la [[séptima temporada]], y en {{EP|106}}.
+* '''Colmillo''': llamado así en {{EP|231}} y en {{EP|190}}.
+* '''Embestida''' (erróneamente): llamado así en {{EP|088}}.
+
+== En el manga ==
+El movimiento '''Mordida''', en Hispanoamérica, o '''Mordisco''', en España, ha aparecido en varias ocasiones en el manga:
+
+<gallery widths="200px">
+Archivo:PMS067 Gyarados usando mordisco.png|{{EnlaceHaEs|Gyara|Gyarados de Red|Gyarados de Rojo}} usando {{N|Mordida|Mordisco}}.
+Archivo:PMS173 Snubbull usando mordida.png|{{EnlaceHaEs|Bull|Snubbull de Green|Snubbull de Verde}} usando {{N|Mordida|Mordisco}}.
+Archivo:PMS213 Lairon le rompe los dientes a Sharpedo.png|[[Sharpedo de Matías]] usando {{N|Mordida|Mordisco}}.
+Archivo:PMS268 Pokémon atacando.png|[[Umbreon de Karen|Eevee de Karen]] usando {{N|Mordida|Mordisco}}.
+Archivo:PMS493 Krokorok usando mordisco.png|{{PMS|Krokorok de Clay/Yakón|Krokorok de {{n|Clay|Yakón}}}} usando {{N|Mordida|Mordisco}}.
+Archivo:PMS550 Houndoom usando mordisco.png|[[Houndoom]] de {{PMSHaEs|Mable|Melia}} usando {{N|Mordida|Mordisco}}.
+Archivo:PMSSM27 Zygarde usando mordisco.png|[[Zygarde|Zygarde al 10%]] usando {{N|Mordida|Mordisco}}.
+Archivo:PMSSwSh18 Dracovish usando mordisco.png|[[Drakey|Dracovish de Luis]] usando {{N|Mordida|Mordisco}}.
+Archivo:PMSSV16 Crocalor usando mordisco.png|[[Crocalor de Púrpura]] usando {{N|Mordida|Mordisco}}.
+Archivo:MPJ02 Ekans usando mordisco.png|Los [[Hermanos Ekans]] usando {{N|Mordida|Mordisco}} en el [[MPJ02]].
+Archivo:DPA10 Shinx usando mordisco.png|[[Luxray de Hareta|Shinx de Hareta]] usando {{N|Mordida|Mordisco}} en el [[DPA10]].
+Archivo:GB22 Croconaw utilizando mordisco.png|[[Croconaw de Gold]] usando {{N|Mordida|Mordisco}} en el [[GB22]].
+Archivo:PH01 Rockruff usando mordisco.png|[[Rockruff de Akira]] usando {{N|Mordida|Mordisco}} en el [[PH01]].
+</gallery>
+
+== En los juegos de mesa ==
+En [[Pokémon Maestro Entrenador]] se hace referencia a {{N|Mordida|Mordisco}} en las fichas de [[Ekans]], [[Nidorina]], [[Meowth]] y [[Eevee]].
+
+<gallery widths="100px">
+Archivo:Ekans ficha (PME).png|Ficha de [[Ekans]]
+Archivo:Nidorina ficha (PME).png|Ficha de [[Nidorina]]
+Archivo:Meowth ficha (PME).png|Ficha de [[Meowth]]
+Archivo:Eevee ficha (PME).png|Ficha de [[Eevee]]
+</gallery>
+
+== Curiosidades ==
+* Es el único movimiento que, a lo largo de las generaciones, ha cambiado dos veces de [[Movimiento#Clase|clase]]:
+** En la [[primera generación]], al ser un movimiento de [[tipo Normal]], era de clase físico como todos los de su tipo.
+** A partir de la [[segunda generación]], su tipo cambia a [[tipo Siniestro]] y pasa a ser de clase especial como todos los de dicho tipo.
+** A partir de la [[cuarta generación]], la clase de los movimientos se desliga de su [[tipo elemental]] y vuelve a ser de clase físico.
+
+== En otros idiomas ==
+* '''Alemán:''' Biss
+* '''Chino simplificado:''' {{idioma|zh|咬住|Yǎozhù}}
+* '''Chino tradicional:''' {{idioma|zh|咬住|Yǎozhù}}
+* '''Coreano:''' {{idioma|ko|물기|Mulgi}}
+* '''Francés:''' Morsure
+* '''Italiano:''' Morso
+
+== Similitudes ==
+* [[Sello de Corazón/Arrumaco]]
+* [[Brazo Aguja/Brazo Pincho]]
+
+== Anotaciones ==
+<references />
+
+[[de:Biss]]
+[[en:Bite (move)]]
+[[fr:Morsure]]
+[[it:Morso]]
+[[ja:かみつく]]
+[[zh:咬住（招式）]]

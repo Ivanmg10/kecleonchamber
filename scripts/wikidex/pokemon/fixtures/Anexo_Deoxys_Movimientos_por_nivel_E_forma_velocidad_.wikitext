@@ -1,0 +1,80 @@
+{| class="movnivel"
+|- class="enlacesblancos"
+! class="nivel" | Nivel
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| 1
+| [[Malicioso]]
+| {{t|normal|E}}
+| {{clase|estado|HGSS}}
+| {{cualidad|carisma|E}}
+|-
+| 1
+| [[Constricción]]
+| {{t|normal|E}}
+| {{clase|físico|HGSS}}
+| {{cualidad|dureza|E}}
+|-
+| 5
+| [[Tinieblas]]
+| {{t|fantasma|E}}
+| {{clase|especial|HGSS}}
+| {{cualidad|ingenio|E}}
+|-
+| 10
+| [[Doble equipo]]
+| {{t|normal|E}}
+| {{clase|estado|HGSS}}
+| {{cualidad|carisma|E}}
+|-
+| 15
+| [[Desarme]]
+| {{t|siniestro|E}}
+| {{clase|físico|HGSS}}
+| {{cualidad|ingenio|E}}
+|-
+| 20
+| [[Persecución]]
+| {{t|siniestro|E}}
+| {{clase|físico|HGSS}}
+| {{cualidad|ingenio|E}}
+|-
+| 25
+| [[Psíquico]]
+| {{t|psíquico|E}}
+| {{clase|especial|HGSS}}
+| {{cualidad|ingenio|E}}
+|-
+| 30
+| [[Rapidez]]
+| {{t|normal|E}}
+| {{clase|especial|HGSS}}
+| {{cualidad|carisma|E}}
+|-
+| 35
+| [[Agilidad]]
+| {{t|psíquico|E}}
+| {{clase|estado|HGSS}}
+| {{cualidad|carisma|E}}
+|-
+| 40
+| [[Recuperación]]
+| {{t|normal|E}}
+| {{clase|estado|HGSS}}
+| {{cualidad|ingenio|E}}
+|-
+| 45
+| [[Psicoataque]]
+| {{t|psíquico|E}}
+| {{clase|especial|HGSS}}
+| {{cualidad|ingenio|E}}
+|-
+| 50
+| [[Velocidad extrema]]
+| {{t|normal|E}}
+| {{clase|físico|HGSS}}
+| {{cualidad|carisma|E}}
+|}

@@ -1,0 +1,38 @@
+{| class="movnivel"
+|- class="enlacesblancos"
+! class="nivel" | Nivel
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+|-
+| 1
+| [[Arañazo]]
+| {{t|normal|RA}}
+|-
+| 1
+| [[Gruñido]]
+| {{t|normal|RA}}
+|-
+| 9
+| [[Ascuas]]
+| {{t|fuego|RA}}
+|-
+| 15
+| [[Malicioso]]
+| {{t|normal|RA}}
+|-
+| 22
+| [[Furia]]
+| {{t|normal|RA}}
+|-
+| 30
+| [[Cuchillada]]
+| {{t|normal|RA}}
+|-
+| 38
+| [[Lanzallamas]]
+| {{t|fuego|RA}}
+|-
+| 46
+| [[Giro fuego]]
+| {{t|fuego|RA}}
+|}

@@ -1,0 +1,766 @@
+{{Cuadro Pokémon
+| nombre = Dratini
+| nombrejaponés = {{ja|ミニリュウ|Miniryū}} (Miniryu)
+| númeronacional = 147
+| nacionalanterior = Moltres
+| nacionalsiguiente = Dragonair
+| númerojohto = 241
+| johtoanterior = Suicune
+| johtosiguiente = Dragonair
+| númerojohto2 = 246
+| johtoanterior2 = Suicune
+| johtosiguiente2 = Dragonair
+| númerokalos = 145
+| zonakalos = Montaña
+| kalosanterior = Hydreigon
+| kalossiguiente = Dragonair
+| númeroalola = 281
+| alolaanterior = Lucario
+| alolasiguiente = Dragonair
+| númeroalola2 = 379
+| alolaanterior2 = Lucario
+| alolasiguiente2 = Dragonair
+| númerogalar3 = 194
+| galaranterior3 = Aggron
+| galarsiguiente3 = Dragonair
+| númeropaldea = 347
+| paldeaanterior = Flamigo
+| paldeasiguiente = Dragonair
+| númeroza = 145
+| zaanterior = Eelektross
+| zasiguiente = Dragonair
+| pronunciación = /dra.'ti.ni/
+| categoría = Dragón
+| tipo1 = Dragón
+| habilidad1 = [[Mudar]]
+| habilidad3 = [[Escama Especial]]
+| peso = 3,3
+| altura = 1,8
+| grupohuevo1 = Agua 1
+| grupohuevo2 = Dragón
+| macho = 50 
+| hembra = 50 
+| generación = Primera
+| forma corporal = 2
+| color = Azul
+}}
+
+'''Dratini''' ('''{{ja|ミニリュウ|Miniryū}} ''Miniryu''''' en japonés) es un Pokémon de [[tipo Dragón]] introducido en la [[primera generación]].
+
+== Etimología ==
+*Su nombre proviene de las palabras inglesas ''dragon'' (dragón) y ''tiny'' (diminuto).
+*Su nombre japonés, Miniryu, procede de la palabra inglesa ''miniature'' (miniatura) y 竜 ''ryū'' (dragón).
+*Su nombre francés, Minidraco, proviene de la palabra francesa ''miniature'' (miniatura) y de la palabra latina ''draco'' (dragón).
+
+== Biología ==
+[[Archivo:EP1099 Dratini cambiando de piel.png|thumb|left|200px|Un Dratini [[mudar|mudando]] la piel.]]
+Dratini está basado en una [[wikipedia:es:serpiente marina (mitología)|serpiente marina mitológica]].
+
+Al nacer ya tiene un tamaño considerable, ya que pueden medir algo menos de 2 metros. Mientras todavía es débil, lleva una vida discreta oculto en el lecho marino y se alimenta de lo que cae al agua. Frecuentemente también se protege escondiéndose junto a fuertes corrientes de agua, como cascadas y rápidos. Durante la etapa de crecimiento, muda muchas veces de piel. El Pokémon crece a gran ritmo y muda la piel casi a diario. La piel nueva es muy suave al tacto. Estas mudas es algo que necesita hacer porque la energía que tiene en su interior alcanza niveles que resultan incontrolables. La muda que deja atrás es un producto considerado muy valioso y las botas y otros productos fabricados con la piel de un Dratini son considerados un producto de lujo. La pequeña protuberancia de la frente es en realidad un cuerno incipiente.
+
+Conocido como el "Pokémon espejismo", se trata de un Pokémon muy raro, del cual se pensaba que era un mito, dudándose de su existencia durante muchos años, hasta que se encontró una colonia submarina de estos. Más recientemente también fue confirmada su existencia cuando un pescador que batalló más de diez horas logró pescar a uno de ellos. Debido a esta naturaleza, los humanos desconocían sus hábitos de sueño, no fue hasta que pudo convivir con entrenadores que se reveló que duerme en muchas diferentes posturas.
+{{-|left}}
+
+=== Diferencia de sexo ===
+{{Diferencia de sexo|Dratini|No}}
+
+== Evolución ==
+Dratini [[evolución|evoluciona]] a [[Dragonair]] al nivel 30. Dragonair evoluciona a [[Dragonite]] al nivel 55. Dragonite no evoluciona.
+
+{| class="evolucion"
+|-
+| [[Archivo:Dratini.png|90px|Dratini]]<br/>Dratini
+| class="flecha" | Nivel 30
+| [[Archivo:Dragonair.png|110px|Dragonair]]<br/>[[Dragonair]]
+| class="flecha" | Nivel 55
+| [[Archivo:Dragonite.png|150px|Dragonite]]<br/>[[Dragonite]]
+|}
+
+== Otros datos ==
+
+{{Otros datos
+| generación = 1
+<!-- Videojuegos principales -->
+| exp = 1.250.000
+| valoración = lento
+| ratioC = 45
+| amistad = 35
+| eclosión = 10.240
+| hábitat = Agua dulce
+| objeto = [[Bayamarga]] (intercambiado de la [[primera generación]] a {{OPC}})
+| objeto2 = {{O|Escama dragón}} [[Escama dragón]] (8% {{OPC}}; 5% {{DPPt}}/{{HGSS}}/{{NB}}/{{N2B2}}/{{XY}}/{{SL}}/{{USUL}}/{{EpEc}})
+<!-- Pokéthlon -->
+| velocidad = 5
+| poder = 3
+| técnica = 3
+| resistencia = 4
+| salto = 3
+<!-- Pokémon Ranger -->
+| nfloresta = 
+| nalmia = 218
+| mcfloresta = 
+| mcalmia = Placaje P1 [[Archivo:Movimiento de campo placaje de potencia 1.png|Movimiento de campo placaje de potencia 1]]
+| pokéayuda1 = 
+| pokéayuda2 = Dragón
+| grupo1 = 
+| grupo2 = Dragón
+<!-- Pokémon Mundo Misterioso -->
+| masa = 1
+| ratioR1 = 11%
+| ratioR2 = 8.2%
+| gci = D
+<!-- Pokémon GO -->
+| pokémonGO = Sí
+| ataqueGO = 119
+| defensaGO = 91
+| PSGO = 121
+| pcmáx = 1.136
+| discompañero = 5
+| caramelos1 = 25/22<ref>Si ha sido purificado</ref>
+| ataquerápido = [[Cola de Hierro/Cola Férrea]], [[Aliento Dragón/Dragoaliento]]
+| ataquecargado = [[Cola de Agua/Acua Cola]], [[Tornado/Ciclón]], [[Constricción]]
+}}
+
+== Descripción Pokédex ==
+{{Pokédex
+| generación = 1
+| rojoyazul = Considerado como un mítico Pokémon durante años hasta que fue encontrada una colonia submarina.
+| amarillo = La existencia de este Pokémon ha sido confirmada recientemente por un pescador que cogió uno.
+| oro = Al nacer ya tiene un tamaño considerable. Muda continuamente de piel a la vez que crece.
+| plata = Este Pokémon está lleno de vida. Muda su piel continuamente y crece cada vez más.
+| cristal = Durante la etapa de crecimiento, muda muchas veces de piel y se protege mediante la [[Cascada]].
+| rubí = Dratini muda y se despoja de la vieja piel continuamente. Es algo que necesita hacer porque la energía que tiene en su interior no para de alcanzar niveles incontrolables.
+| zafiro = rubí
+| esmeralda = Está mudando la piel continuamente. Es algo que necesita hacer porque la energía que tiene en su interior alcanza niveles que resultan incontrolables.
+| rojofuego = Las crías pueden medir más de 2 m y crecen más mudando muchas veces la piel.
+| verdehoja = Durante años se dudó de su existencia, hasta que se encontró una colonia submarina.
+| diamante = Se le llama el Pokémon Espejismo porque son muy pocos los que lo han visto. Se encontró su muda.
+| perla = diamante
+| platino = diamante
+| oro heartgold = oro
+| plata soulsilver = plata
+| negro = diamante
+| blanco = diamante
+| negro 2 = diamante
+| blanco 2 = diamante
+| x = diamante
+| y = plata
+| rubí omega = rubí
+| zafiro alfa = rubí
+| sol = Cada vez que muda la piel, se hace más grande. Las botas fabricadas con la piel de Dratini son un producto de lujo.
+| luna = La existencia de este Pokémon fue confirmada por un pescador que batalló durante más de diez horas hasta que consiguió apresar a uno.
+| ultrasol = Mientras todavía es débil, lleva una vida discreta oculto en el lecho marino y se alimenta de lo que cae al agua.
+| ultraluna = Crece a gran ritmo y muda la piel casi a diario. La piel nueva es muy suave al tacto.
+| lgpe = La existencia de este mítico Pokémon fue confirmada no hace mucho por un pescador que capturó uno.
+| espada = Habita en orillas junto a fuertes corrientes de agua, como bajo cascadas. Muda la piel una y otra vez a medida que crece.
+| escudo = Durante mucho tiempo se dudó de su existencia. La pequeña protuberancia de la frente es en realidad un cuerno incipiente.
+| diamante brillante = Lo llaman el Pokémon Espejismo porque son muy pocos los que lo han visto, aunque se han encontrado ejemplares de su muda.
+| perla reluciente = diamante brillante
+| escarlata = Durante la etapa de crecimiento, muda muchas veces de piel y se protege mediante una cascada.
+| púrpura = oro
+| leyendas ZA = {{NombreHaEs|Este Pokémon está lleno de vida. Muda de piel continuamente y crece cada vez más.|Este Pokémon está lleno de vida. Muda su piel continuamente y crece cada vez más.}}
+| stadium = Se sabe que incluso los jóvenes superan los 2 metros. Es raro y se ha considerado que su existencia era sólo un mito.
+| go = {{N|Dratini muda y se despoja de su piel vieja continuamente. Es algo que necesita hacer porque la energía que tiene en su interior se acumula y alcanza niveles incontrolables.|Dratini muda y se despoja de la vieja piel continuamente. Es algo que necesita hacer porque la energía que tiene en su interior no para de alcanzar niveles incontrolables.}}
+| sleep = Un Pokémon tan inusual que durante mucho tiempo se dudó de su existencia. Sus hábitos de sueño eran un misterio, pero al convivir con sus Entrenadores, se los ha observado durmiendo en posturas variadas.
+| ranger2 = Ataca lanzando llamas azules que solo poseen los Pokémon del grupo Dragón.
+| masters = ultrasol
+| pokopia = diamante brillante
+}}
+
+=== En el anime ===
+{{DA/Encabezado}}
+{{DA/Descripción|Ash|253|ES = Dratini, el Pokémon dragón. Dratini muda la piel cuando crece, a menudo lo hace mientras se esconde detrás de grandes y espectaculares cataratas.|HA = Dratini, el Pokémon dragón. Dratini cambia de piel conforme crece, a menudo lo hace mientras se esconde tras una cascada grande y poderosa.|Última=Sí}}
+{{DA/Fin}}
+
+== Localización ==
+{{Localización
+| generación = 1
+| rojo = * '''[[Pesca]]ndo con [[supercaña]]:''' [[Zona Safari (Kanto)|Zona Safari]]
+* '''Especial:''' Canjear en el [[Casino Rocket]] por 2.800 fichas
+| azul = * '''[[Pesca]]ndo con [[supercaña]]:''' [[Zona Safari (Kanto)|Zona Safari]]
+* '''Especial:''' Canjear en el [[Casino Rocket]] por 4.600 fichas
+| azulJP = * '''[[Pesca]]ndo con [[supercaña]]:''' [[Zona Safari (Kanto)|Zona Safari]]
+| amarillo = azulJP
+| oro = * '''[[Pesca]]ndo con [[caña buena]]:''' [[Ruta 45]] y [[Guarida Dragón]]
+* '''[[Pesca]]ndo con [[supercaña]]:''' [[Ruta 45]] y [[Guarida Dragón]]
+* '''[[Surf]]eando:''' [[Guarida Dragón]]
+* '''Especial:''' Canjear en el [[Casino de Ciudad Trigal]] por 2.100 fichas
+| plata = oro
+| cristal = * '''[[Pesca]]ndo con [[caña buena]]:''' [[Ruta 45]] y [[Guarida Dragón]]
+* '''[[Pesca]]ndo con [[supercaña]]:''' [[Ruta 45]] y [[Guarida Dragón]]
+* '''[[Surf]]eando:''' [[Guarida Dragón]]
+* '''[[Lista de Pokémon recibidos en los videojuegos|Regalo]]:''' lo entrega el anciano en la [[Guarida Dragón]] tras derrotar a [[Débora]] y responder sus preguntas correctamente
+| rubí = * '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Rojo Fuego y Pokémon Verde Hoja|Pokémon Rojo Fuego o Pokémon Verde Hoja]]
+| zafiro = rubí
+| esmeralda = rubí
+| rojofuego = rojo
+| verdehoja = azul
+| diamante = * '''[[Pesca]]ndo con [[supercaña]]:''' [[Monte Corona]]
+* '''[[Parque Compi]]:''' [[Zona pantanosa]]
+| perla = diamante
+| platino = diamante
+| oro heartgold = * '''[[Pesca]]ndo con [[caña buena]]:''' [[Zona Safari (Johto)|Zona Safari]] y [[Guarida Dragón]]
+* '''[[Pesca]]ndo con [[supercaña]]:''' [[Zona Safari (Johto)|Zona Safari]] y [[Guarida Dragón]]
+* '''[[Surf]]eando:''' [[Guarida Dragón]]
+* '''Especial:''' Canjear en el [[Casino de Ciudad Trigal]] por 2.100 fichas
+* '''[[Lista de Pokémon recibidos en los videojuegos|Regalo]]:''' lo entrega el anciano en la [[Guarida Dragón]] tras derrotar a [[Débora]] y responder sus preguntas correctamente
+* '''[[Pokéwalker]]:''' [[Mar Azul]]
+* '''[[Parque Compi]]:''' [[Zona pantanosa]]
+| plata soulsilver = oro heartgold
+| negro = * '''[[Pesca Pokémon|Pescando]]:''' [[Torre Duodraco]]
+* '''[[Pokémon Dream World|Dream World]]:''' [[Mar Brillante]]
+| blanco = negro
+| negro 2 = * '''[[Pesca Pokémon|Pescando]]:''' [[Torre Duodraco]]
+* '''[[Pokémon Dream World|Dream World]]:''' [[Mar Brillante]]
+| blanco 2 = * '''[[Pesca Pokémon|Pescando]]:''' [[Torre Duodraco]]
+* '''[[Pokémon Dream World|Dream World]]:''' [[Mar Brillante]]
+* '''[[Lista de Pokémon recibidos en los videojuegos|Regalo]]:''' [[Guayo]] entrega un Dratini [[variocolor]] al nivel 1 tras derrotarle en la zona 10 del [[Cavernogal Blanco]]
+| x = * '''[[Pesca]]ndo con [[caña buena]]:''' [[Ruta 21 (Kalos)|Ruta 21]]
+| y = x
+| rubí omega = * '''[[Intercambio de Pokémon|Intercambiar]]''': de [[Pokémon X y Pokémon Y|Pokémon X o Pokémon Y]]
+| zafiro alfa = rubí omega
+| sol = * '''[[Pesca Pokémon|Pescando]]:''' [[Pendiente de Poni]], [[Jardines de Poni]] y [[Cañón de Poni]]
+| luna = sol
+| ultrasol = * '''[[Pesca Pokémon|Pescando]]:''' [[Pendiente de Poni]] y [[Jardines de Poni]]
+| ultraluna = ultrasol
+| lgp = * '''[[Pokémon salvaje|Salvaje]]:''' [[Ruta 10 (Kanto)|Ruta 10]]
+| lge = lgp
+| espada = * '''[[Pokémon salvaje|Salvaje]]:''' [[Lago Bolaguna]] {{NC}}
+* '''[[Pesca Pokémon|Pescando]]:''' [[Lago Bolaguna]] {{NC}}
+* '''[[Incursión Dinamax|Incursiones Dinamax]]:''' Nidos en [[Lecho del Gigante]] {{NC}}, [[Senda Blancacima]] {{NC}}, [[Mar Gélido]] {{NC}}, [[Encrucijada Tresvías]] {{NC}} y [[Lago Bolaguna]] {{NC}}
+| escudo = espada
+| diamante brillante = * '''[[Pesca]]ndo con [[supercaña]]:''' [[Monte Corona]].
+* '''[[Grutas del Subsuelo]]:''' [[Cueva Fluvial]].
+| perla reluciente = diamante brillante
+| escarlata = * '''[[Pokémon salvaje|Salvaje]]:''' En lagos de [[Lago Cazola]]; en el lecho subacuático. En lagos de [[Área 1 del norte]] y [[Área 2 del norte]]; por la superficie del agua y en el lecho subacuático. En ríos de [[Área 6 del sur]]; en el lecho subacuático.
+* '''[[Teraincursión]]:''' de [[Teraincursiones de 3 estrellas|3 estrellas]].
+| púrpura = escarlata
+| leyendas ZA = 
+* '''[[Pokémon salvaje|Salvaje]]:''' [[Distrito Azul]], [[Distrito Amarillo]], [[Distrito Rosa]], [[Distrito Rojo]] y [[Distrito Verde]]. [[Zona salvaje dimensional (3 estrellas)]], [[Zona salvaje dimensional (4 estrellas)]] y [[Zona salvaje dimensional (5 estrellas)]]. {{MD}}
+}}
+
+=== Otros videojuegos ===
+{{Localización en otros videojuegos
+| generación = 1
+| mm1 = * '''[[Pokémon salvaje|Salvaje]]:''' [[Zanja Argéntea]] (P50-P59), [[Colina Draco]] (P1-P5) y [[Mar Lejano]] (P50-P59)
+* '''[[Campamentos|Zona de recreo/campamento]]:''' [[Campamentos#Lago Místico|Lago Místico]]
+| mm2 = * '''[[Pokémon salvaje|Salvaje]]:''' [[Costa Escarpada]] (P1-P9)
+| mmm = * Se une al completar una misión
+| ranger2 = [[Castillo de Almia]]
+| link = 
+| linkbattle = 
+| shuffle = * [[Lista de fases de Pokémon Shuffle#Galería Bermeja|Galería Bermeja]]: Fase 64
+* [[Lista de fases de Pokémon Shuffle#Carnaval Nocturno|Carnaval Nocturno]]: Fase 532
+| colosseum = * '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Rojo Fuego y Pokémon Verde Hoja|Pokémon Rojo Fuego o Pokémon Verde Hoja]]
+| xd = * '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Rojo Fuego y Pokémon Verde Hoja|Pokémon Rojo Fuego o Pokémon Verde Hoja]]
+| pinball = * [[Ciudad Azulona]] (tablero azul)
+* [[Zona Safari (Kanto)|Zona Safari]] (tablero azul)
+| pinball2 = 
+| snap = * [[Valle (Snap)|Valle]]
+| conquest = * [[Pokémon salvaje|Salvaje]]: [[Instalaciones#Jardín del cielo|Jardín del cielo]] de [[Dragnor]] (nivel 2) y de [[Nixtorm]] nivel 1; [[Instalaciones#Cañada|Cañada]] de [[Dragnor]] (nivel 2)
+* Introduciendo [[Pokémon Conquest#Contraseñas|contraseña]]: Sr5Z5GqAgR
+| rumble = 
+| rumble3ds = [[Piso 2 del Pilar del Mundo]]: Zona Lago
+| rumbleu = * [[Galería de Vehículos]]: El traqueteo del tren
+| rumbleworld = * [[Ruinas Azabache]]: Ribera Tranquila (entrada, centro y fondo)
+* [[Origen Recóndito]]: Cuenca de la Superación (entrada, centro y fondo)
+| rumblerush = * [[Mar de Dragonite]], [[Mar de Jirachi]], [[Mar de Zygarde]] y [[Mar de Bulbasaur]]
+| picross = * [[Lista de niveles de Pokémon Picross#Zona 10|Zona 10]]: Nivel 10-02
+| quest = * '''[[Cocina en Pokémon Quest|Atraído mediante las recetas]]:''' Sopa rodacubo y Rodazumo azul
+| smile = * Playa
+| sleep = 
+}}
+
+=== Eventos ===
+En los siguientes eventos se ha repartido un Dratini:
+
+{| class="tabpokemon" style="text-align: center; margin: auto;"
+|- class="enlacesblancos"
+! Generación
+! Juego
+! Evento
+! Región
+! Fechas
+|-
+| {{gen|2}}
+| {{OPC}}
+| [[Lista de eventos de la segunda generación#Evento de huevos Pokémon (Semana de Safari)|Dratini de Pokémon Center New York]]
+| América
+| Del 09 de agosto de 2002 al 29 de agosto de 2002
+|}
+
+== Movimientos ==
+Dratini puede aprender los siguientes [[movimiento]]s:
+
+=== Subiendo de nivel ===
+
+<tabbertransclude>
+Anexo:Dratini/Movimientos por nivel/LPZA|Leyendas: Z-A
+Anexo:Dratini/Movimientos por nivel/EP|Escarlata y Púrpura
+Anexo:Dratini/Movimientos por nivel/DBPR|Diamante Brillante y Perla Reluciente
+Anexo:Dratini/Movimientos por nivel/G8|Espada y Escudo
+Anexo:Dratini/Movimientos por nivel/LGPE|Let's Go, Pikachu! y Let's Go, Eevee!
+Anexo:Dratini/Movimientos por nivel/G7|Sol, Luna, Ultrasol y Ultraluna
+Anexo:Dratini/Movimientos por nivel/G6|X, Y, Rubí Omega y Zafiro Alfa
+Anexo:Dratini/Movimientos por nivel/G5|Negro, Blanco, Negro 2 y Blanco 2
+Anexo:Dratini/Movimientos por nivel/G4|Diamante, Perla, Platino, Oro HeartGold y Plata SoulSilver
+Anexo:Dratini/Movimientos por nivel/G3|Rubí, Zafiro, Esmeralda, Rojo Fuego y Verde Hoja
+Anexo:Dratini/Movimientos por nivel/G2|Oro, Plata y Cristal
+Anexo:Dratini/Movimientos por nivel/G1|Rojo, Verde, Azul y Amarillo
+</tabbertransclude>
+
+=== MT, DT y MO ===
+{{Pokémon aprendizaje MT
+| gen1 = MT06, MT08, MT09, MT10, MT11, MT12, MT13, MT14, MT20, MT23, MT24, MT25, MT31, MT32, MT33, MT34, MT38, MT39, MT40, MT44, MT45, MT50, MO03
+| gen2 = MT02, MT03, MT06, MT07, MT10, MT13, MT14, MT16, MT17, MT18, MT20, MT21, MT23, MT24, MT25, MT27, MT32, MT34, MT35, MT38, MT39, MT43, MT44, MT45, MO03, MO07
+| gen3 = MT03, MT06, MT07, MT10, MT11, MT13, MT14, MT15, MT17, MT18, MT20, MT21, MT23, MT24, MT25, MT27, MT32, MT34, MT35, MT38, MT42, MT43, MT44, MT45, MO03, MO07
+| gen4 = MT03, MT06, MT07, MT10, MT11, MT13, MT14, MT15, MT17, MT18, MT20, MT21, MT23, MT24, MT25, MT27, MT32, MT34, MT35, MT38, MT42, MT43, MT44, MT45, MT58, MT59, MT73, MT78, MT82, MT83, MT87, MT90, MO03, MO05HGSS, MO07
+| gen5 = MT06, MT07, MT10, MT11, MT13, MT14, MT15, MT16, MT17, MT18, MT20, MT21, MT24, MT25, MT27, MT32, MT35, MT38, MT42, MT44, MT45, MT48, MT59, MT73, MT82, MT87, MT90, MO03, MO05
+| gen6 = MT06, MT07, MT10, MT11, MT13, MT14, MT15, MT16, MT17, MT18, MT20, MT21, MT24, MT25, MT27, MT32, MT35, MT38, MT42, MT44, MT45, MT48, MT59, MT73, MT82, MT87, MT88, MT90, MT94ROZA, MT100, MO03, MO05
+| gen7 = MT06, MT07, MT10, MT11, MT13, MT14, MT15, MT16, MT17, MT18, MT20, MT21, MT24, MT25, MT27, MT32, MT35, MT38, MT42, MT44, MT45, MT48, MT59, MT73, MT82, MT87, MT88, MT90, MT94, MT98, MT100
+| lgpe = MT01, MT05, MT06, MT07, MT08, MT09, MT12, MT16, MT17, MT19, MT25, MT27, MT34, MT36, MT37, MT38, MT39, MT46, MT47, MT48, MT51, MT55
+| gen8 = MT08, MT09, MT13, MT14, MT17, MT19, MT21, MT24, MT25, MT27, MT31, MT33, MT34, MT35, MT36, MT39, MT40, MT76, MT97, MT99, DT01, DT02, DT03, DT04, DT05, DT06, DT08, DT09, DT12, DT15, DT16, DT20, DT24, DT26, DT27, DT31, DT51, DT62
+| dbpr = MT03, MT07, MT11, MT13, MT14, MT15, MT16, MT17, MT18, MT20, MT23, MT24, MT25, MT32, MT34, MT35, MT38, MT42, MT44, MT45, MT58, MT59, MT68, MT73, MT82, MT87, MT90, MT95, MT99
+| gen9 = MT001, MT004, MT007, MT011, MT022, MT024, MT025, MT032, MT034, MT044, MT047, MT049, MT050, MT066, MT070, MT075, MT077, MT082, MT085, MT099, MT100, MT103, MT115, MT123, MT125, MT126, MT130, MT135, MT141, MT142, MT143, MT152, MT156, MT163, MT166, MT169, MT171, MT174, MT200, MT222, MT226
+| lpza = MT008, MT013, MT016, MT017, MT027, MT035, MT038, MT041, MT044, MT047, MT051, MT054, MT055, MT058, MT062, MT067, MT070, MT072, MT073, MT075, MT085, MT093, MT096, MT098, MT105, MT106, MT109, MT110, MT143
+}}
+
+=== Tutor ===
+Con la ayuda de un [[tutor de movimientos]] Dratini es capaz de aprender:
+
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | {{gen|2}}
+! class="edicion unsortable" | {{gen|3}}
+! class="edicion unsortable" | {{gen|4}}
+! class="edicion unsortable" | {{gen|5}}
+! class="edicion unsortable" | {{gen|6}}
+! class="edicion unsortable" | {{gen|7}}
+! class="edicion unsortable" | {{gen|8}}
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| {{C}} || || || || || || 
+| [[Lanzallamas]]
+| {{t|fuego}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{C}} || || || || || || 
+| [[Rayo]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{C}} || || || || || || 
+| [[Rayo hielo]]
+| {{t|hielo}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| || {{E}} || || || || || 
+| [[Aguante]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| || {{E}} || || || || || 
+| [[Bofetón lodo]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| || {{E}}/{{XD}} || || || || || 
+| [[Contoneo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || {{E}} || || || || || 
+| [[Corte furia]]
+| {{t|bicho}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || {{RFVH}}/{{E}}/{{XD}} || || || || || 
+| [[Doble filo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || {{RFVH}}/{{E}}/{{XD}} || || || || || 
+| [[Golpe cuerpo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || {{RFVH}}/{{E}}/{{XD}} || || || || || 
+| [[Mimético]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || {{RFVH}}/{{E}}/{{XD}} || || || || || 
+| [[Onda trueno]]
+| {{t|eléctrico}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| || {{E}} || {{Pt}}/{{HGSS}} || || || || 
+| [[Rapidez]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| || {{E}} || {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| || {{E}} || || {{N2B2}} || || || 
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || {{RFVH}}/{{E}}/{{XD}} || || || || || 
+| [[Sustituto]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| || {{E}}/{{XD}} || {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Viento hielo]]
+| {{t|hielo}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| || || {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Acua cola]]
+| {{t|agua}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+|-
+| || || {{Pt}}/{{HGSS}} || || || || 
+| [[Ciclón]]
+| {{t|dragón}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| || || {{DPPt}}/{{HGSS}} || {{NB}}/{{N2B2}} || {{XY}}/{{ROZA}} || {{SL}}/{{USUL}} || {{EpEc}}
+| [[Cometa draco]]
+| {{t|dragón}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| || || {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Enfado]]
+| {{t|dragón}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || || {{HGSS}} || || || || 
+| [[Golpe cabeza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || || || {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Atadura]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || || || {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Cola férrea]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || || || {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Pulso dragón]]
+| {{t|dragón}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| || || || || {{ROZA}} || {{USUL}} || 
+| [[Hidropulso]]
+| {{t|agua}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| || || || || {{ROZA}} || {{USUL}} || 
+| [[Onda voltio]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| || || || || || || {{EpEc}}
+| [[Ráfaga escamas]]
+| {{t|dragón}}
+| {{clase|físico}}
+| -
+|}
+
+=== Movimientos de huevo ===
+Mediante cría, Dratini puede nacer con los siguientes [[Movimiento de huevo|movimientos de huevo]]. En la tabla solo se indica el primer Pokémon de la línea evolutiva que aprende el movimiento, pero Dratini también puede heredar el movimiento de sus evoluciones, en caso de tenerlas:
+
+{| class="movhuevo sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | {{gen|2}}
+! class="edicion unsortable" | {{gen|3}}
+! class="edicion unsortable" | {{gen|4}}
+! class="edicion unsortable" | {{gen|5}}
+! class="edicion unsortable" | {{gen|6}}
+! class="edicion unsortable" | {{gen|7}}
+! class="edicion unsortable" | {{gen|8}}
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+! class="ejemplo unsortable" | Padres
+|-
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+| [[Neblina]]
+| {{t|hielo}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+| [[Lapras]], [[Wooper]], [[Lotad]], [[Wingull]], [[Surskit]], [[Swablu]], [[Piplup]], [[Eiscue]]
+|-
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || 
+| [[Niebla]]
+| {{t|hielo}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+| [[Ekans]], [[Wooper]], [[Surskit]], [[Seviper]], [[Greninja]]
+|-
+| ✔ || ✔ || ✔ || || || || 
+| [[Pantalla de luz]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+| Cadenas de cría: [[Psyduck]], [[Marill]]
+|-
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+| [[Supersónico]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+| [[Mantine]], [[Mudkip]], [[Wingull]], [[Vibrava]], [[Tympole]], [[Noibat]]
+|-
+| || ✔ || ✔ || ✔ || ✔ || ✔ || 
+| [[Danza dragón]]
+| {{t|dragón}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+| [[Horsea]], [[Gyarados]], Dratini, [[Kingdra]], [[Altaria]], [[Axew]], [[Jangmo-o]]
+|-
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+| [[Dragoaliento]]
+| {{t|dragón}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+| [[Charmander]], [[Horsea]], [[Vibrava]], [[Swablu]], [[Bagon]], [[Gible]], [[Deino]], [[Goomy]], [[Drampa]], [[Flapple]], [[Dragapult]]
+|-
+| || || ✔ || ✔ || ✔ || ✔ || 
+| [[Carga dragón]]
+| {{t|dragón}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| Dratini, [[Gible]], [[Deino]]
+|-
+| || || ✔{{sup/4|HGSS}} || ✔ || ✔ || ✔ || ✔
+| [[Velocidad extrema]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| [[Dragonite]]
+|-
+| || || || ✔ || ✔ || ✔ || 
+| [[Cola férrea]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| Cadenas de cría: [[Ekans]], [[Seel]], [[Seviper]], [[Feebas]], [[Gible]], [[Axew]], [[Druddigon]], [[Goomy]]
+|-
+| || || || ✔ || ✔ || ✔ || ✔
+| [[Hidropulso]]
+| {{t|agua}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+| [[Squirtle]], [[Psyduck]], [[Slowpoke]], [[Slowpoke de Galar]], [[Lapras]], [[Remoraid]], [[Mantine]], [[Mudkip]], [[Wingull]], [[Milotic]], [[Huntail]], [[Gorebyss]], [[Shellos]], [[Ducklett]], [[Alomomola]], [[Froakie]], [[Skrelp]], [[Clauncher]], [[Goomy]], [[Sobble]]
+|-
+| || || || ✔ || ✔ || ✔ || 
+| [[Pulso dragón]]
+| {{t|dragón}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+| [[Horsea]], [[Swablu]], [[Axew]], [[Deino]], [[Skrelp]], [[Clawitzer]], [[Goomy]], [[Salandit]], [[Turtonator]], [[Drampa]]
+|-
+| || || || ✔ || ✔ || ✔ || ✔
+| [[Acua jet]]
+| {{t|agua}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+| [[Golduck]], [[Seel]], [[Kabuto]], [[Surskit]], [[Empoleon]], [[Bibarel]], [[Buizel]], [[Tirtouga]], [[Alomomola]], [[Clauncher]], [[Popplio]]
+|}
+
+=== Movimientos especiales ===
+Mediante métodos especiales Dratini puede conocer los siguientes movimientos:
+
+{| class="movespecial sortable"
+|- class="enlacesblancos"
+! class="ejemplo" | Forma de obtención
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| Dratini recibido en el [[Santuario Dragón]] ({{C}}/{{HGSS}})
+| [[Velocidad extrema]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| Capturándolo en el [[Pokémon Dream World]] ({{NB}}/{{N2B2}})
+| [[Dragoaliento]]
+| {{t|dragón}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| Capturándolo en el [[Pokémon Dream World]] ({{NB}}/{{N2B2}})
+| [[Hidropulso]]
+| {{t|agua}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|}
+
+== Características de combate ==
+Las [[características]] de Dratini son:
+
+{{Características
+| PS = 41
+| Ataque = 64
+| Defensa = 45
+| At. especial = 50
+| Def. especial = 50
+| Velocidad = 50
+| PEP = 0
+| PEA = 1
+| PED = 0
+| PEAe = 0
+| PEDe = 0
+| PEV = 0
+}}
+
+== Debilidades y resistencias ==
+Estas son las debilidades y resistencias de Dratini:
+
+{{Debilidades y resistencias
+| tipo1 = Dragón
+}}
+
+== Iconos ==
+Estos son los iconos de Dratini:
+
+{{Galería iconos
+| nombre = Dratini
+| generación = 1
+| G1 = 08
+| G2 = 19
+| LGPE = Sí
+| EpEc = Sí
+| DBPR = Sí
+| EP = Sí
+| LPZA = Sí
+}}
+
+== Sprites ==
+Estos son los sprites de Dratini:
+
+{{Galería sprites
+| nombre = Dratini
+| generación = 1
+}}
+
+== Capturas del modelo 3D ==
+Estas son las capturas del modelo 3D de Dratini:
+
+{{Galería modelos
+| nombre = Dratini
+| generación = 6
+| LGPE = Sí
+| EpEc = Sí
+| DBPR = Sí
+| EP = Sí
+| LPZA = Sí
+}}
+
+== Otras apariciones ==
+=== En el anime ===
+{{Pokémon OA|Dratini (2).png|035|CEN|Tras frustrar los planes del [[Equipo Rocket/Team Rocket (anime)]], 30 años después de su primer encuentro, el guardia [[Kaiser]] se reencuentra con Dratini. Ahora ha evolucionado a [[Dragonair]] y tiene una cría. Este episodio fue censurado.|Debut=Sí}}
+{{Pokémon OA|Pokémon debilitados (1).png|035|CEN|Mientras el [[Equipo Rocket/Team Rocket (anime)]] planea su golpe a la [[Zona Safari (Kanto)|Zona Safari]], donde pretenden volar el lago con dinamita para encontrar a Dratini, se imaginan el resultado. En lo que se puede ver como uno de los Pokémon que saldría a la superficie por la explosión sería un Dratini.}}
+{{Pokémon OA|Dratini (3).png|035|CEN|Tras reencontrarse con [[Dragonair]] después de 30 años, [[Kaiser]] lo recuerda desde cuando todavía era un Dratini.}}
+{{Pokémon OA|Fantasía de James y Dratini.png|037|035|El [[Equipo Rocket/Team Rocket (anime)]] se imagina usar al [[Ditto de Duplica]] para entregarle a [[Giovanni (anime)|Giovanni]] cualquier Pokémon raro, incluso un super raro Dratini.}}
+{{Pokémon OA|Siluetas de dragones.png|093|088|[[Misty (anime)|Misty]] y [[Marina (Archipiélago Naranja)|Marina]] sueñan con algún día [[Pesca Pokémon|pescar]] un Pokémon [[Tipo Dragón|Dragón]], entre ellos, Dratini.}}
+{{Pokémon OA| Demonstración Lección Pokémon.png|135|extra|Es el protagonista de la sección [[Lección Pokémon del Profesor Oak]], exclusiva de Japón. En la escena extra el [[Profesor Oak (anime)|profesor Oak]] explica que ha conseguido capturar un Dratini y que quiere encontrar a otro, y le pide a Dratini que no se mueva hasta que le encuentre un amigo, y en cuanto se va el profesor Oak, Dratini rompe el cristal del acuario y se escapa.}}
+{{Pokémon OA|Dratini (2).png|253|249|Dratini es uno de los Pokémon de [[Clair/Débora (anime)]], la [[Líder de Gimnasio (anime)|Líder de Gimnasio]] de {{EnlaceHaEs|Gimnasio Pokémon de Ciudad Endrino|Ciudad Espinanegra|Ciudad Endrino}}. Evoluciona a [[Dragonair]] durante el episodio.|AP=Dragonair de Clair/Débora{{!}}{{NombreHaEs|Dragonair de Clair|Dragonair de Débora}}}}
+{{Pokémon OA|Wingull Dratini.jpg|944|935|Un Dratini hace una breve aparición junto a su entrenador.}}
+{{Pokémon OA|Pokémon en el mar.png|1069|1060|Dratini es uno de los Pokémon que se pueden observar cuando el [[Pikachu de Ash|Pikachu]] y el [[Lycanroc de Ash]] se sumergen en el mar.}}
+{{Pokémon OA|Psyduck, Cyndaquil y Dratini.png|1076|1067|Dratini es uno de los Pokémon que aparecen junto a los espectadores viendo el combate de la [[Liga de Alola]] entre [[Sophocles/Chris (anime)]] y [[Kiawe (anime)|Kiawe]].}}
+{{Pokémon OA|Politoed, Dratini y Chansey.png|1082|1073|Un Dratini aparece entre el público viendo la final de la [[Liga de Alola]] entre [[Ash Ketchum|Ash]] y [[Gladion/Gladio (anime)]].}}
+{{Pokémon OA|Dratini cambiando de piel.png|1099|1090|Dratini es uno de los Pokémon que habitan en la [[Isla Dragonite]]. Se le ve mudar su piel.}}
+{{Pokémon OA|Gastly y Dratini de Ash.png|1179|1167|Este Dratini le pertenece a [[Ash Ketchum|Ash]], este involuciona de Dragonair tras verse afectado por los poderes de [[Dialga (anime)|Dialga]] y [[Palkia (anime)|Palkia]].|AP=Dragonite de Ash}}
+{{Pokémon OA|Cuidando de los huevos de Dratini.png|1332|1317|Uno de los [[Huevo Pokémon|huevos Pokémon]] que [[Snake]] intenta robar eclosiona en Dratini, pero lo mete en una jaula igualmente. Es rescatado por [[Liko]], [[Rod]] y [[Ult/Unai]], y puesto a salvo en el nido en el que eclosionó junto con el resto de huevos.}}
+
+=== En cortos ===
+{{Pokémon OA|Dratini.jpg|VI06|CP04|Un Dratini aparece brevemente nadando entre una gran cantidad de Pokémon acuáticos durante este corto.|EE=VI}}
+
+=== En otras animaciones ===
+{{Pokémon OAOA|SC|01|Pokémon de apoyo de Joshua.png|Es uno de los Pokémon de apoyo de [[Joshua (Pokémon: Senda a la cima)|Joshua]] usa para evolucionar a su [[Eevee]] principal a [[Jolteon]].}}
+{{Pokémon OAOA|SC|04|Fantasías del público.png|Cuando [[Ava]] gana el campeonato mundial, aparecen visiones de los Pokémon de la gente. Dratini es uno de los Pokémon que aparecen entre el público.}}
+{{Pokémon OAOA|TOON|14|Dratini.png|Dratini es uno de los Pokémon de la Zona Safari afectado por el bloqueo de viento que fuerza la acumulación de [[Hoppip]], [[Skiploom]] y [[Jumpluff]], y acaba [[paralizado]] por ellos. [[Chansey]] lo cura de sus paralisis.}}
+
+=== En el manga ===
+{{Pokémon OAM|PMS036 Dratini vs Yellow.png|036|Un Dratini [[Pokémon salvaje|salvaje]] ataca a {{EnlaceHaEs|Yellow/Amarillo|Yellow|Amarillo}}.}}
+{{Pokémon OAM|PMS090 Recuerdo de Lance.png|090|Aparece en un recuerdo de {{PMS|Lance}}.}}
+{{Pokémon OAM|PMS168 Dratini contra Horsea.png|168|Aparece en un recuerdo de {{PMS|Débora}}.}}
+{{Pokémon OAM|PMS331 Dratini.png|331|Aparece en un recuerdo de {{EnlaceHaEs|Emerald/Esmeralda|Emerald|Esmeralda}}, en donde menciona quiénes eran sus amigos.}}
+{{Pokémon OAM|PMS179 Dratini, Piloswine, Lickitung y otros.png|179|Aparece con otros Pokémon tratando de calmar a {{PMS|Lugia}} y {{PMS|Ho-Oh}}.}}
+{{Pokémon OAM|PMS449 Pokémon.png|449|Aparece como Pokémon ejemplos de cada tipo.}}
+{{Pokémon OAM2|PPM037 Dratini de Lance.png|PPM037|Aparece en un recuerdo del cómo [[Lance]] y su [[Dragonite]] se conocieron cuando eran más jóvenes, aunque resultó ser falso.}}
+{{Pokémon OAM2|PMZ06 Dratini.png|PMZ06|[[Satoshi (Zensho)|Satoshi]] logra capturar un Dratini en la [[Zona Safari (Kanto)|Zona Safari]], pero es intercambiado por otros Pokémon de un pescador.}}
+
+=== En los juegos de mesa ===
+{{OAJM|PME|1997|Dratini ficha (PME).png|Aparece en una de las [[Pokémon Maestro Entrenador#Fichas de Pokémon|fichas de Pokémon]].}}
+
+=== En los videojuegos ===
+<gallery widths="200px">
+Archivo:Dratini en Rojo y Verde.png|Dratini en [[Pokémon Rojo, Pokémon Verde y Pokémon Azul|Pokémon Rojo y Verde]].
+</gallery>
+
+=== En el JCC ===
+{{AP|Dratini (TCG)}}
+{{AP|Dratini (TCG Pocket)}}
+
+== Curiosidades ==
+* Dratini fue diseñado por [[Atsuko Nishida]].
+* En las [[Versión beta|versiones beta]], el nombre de este Pokémon era Dragoon. Esto puede apreciarse en el póster de regalo del CD [[Pokémon: ¡Para ser un Maestro!/¿Eres capaz de aprenderte el PokéRAP?]], donde este y otros Pokémon aparecen por error con su nombre beta.
+
+== En otros idiomas ==
+*'''Alemán:''' Dratini
+*'''Chino simplificado:''' {{idioma|zh|迷你龙|Mínǐlóng}}
+*'''Chino tradicional:''' {{idioma|zh|迷你龍|Màihnéihlùhng}}
+*'''Coreano:''' {{idioma|ko|미뇽|Minyong}}
+*'''Francés:''' Minidraco
+*'''Italiano:''' Dratini
+
+[[de:Dratini]]
+[[en:Dratini (Pokémon)]]
+[[fr:Minidraco]]
+[[it:Dratini]]
+[[ja:ミニリュウ]]
+[[zh:迷你龙]]

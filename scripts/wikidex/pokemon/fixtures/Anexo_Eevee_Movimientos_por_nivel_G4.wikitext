@@ -1,0 +1,74 @@
+{| class="movnivel"
+|- class="enlacesblancos"
+! class="nivel" | Nivel
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| 1
+| [[Refuerzo]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| {{cualidad|ingenio|DP}}
+|-
+| 1
+| [[Látigo]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| {{cualidad|dulzura|DP}}
+|-
+| 1
+| [[Placaje]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| {{cualidad|dureza|DP}}
+|-
+| 8
+| [[Ataque arena]]
+| {{t|tierra|DP}}
+| {{clase|estado|HGSS}}
+| {{cualidad|dulzura|DP}}
+|-
+| 15
+| [[Gruñido]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| {{cualidad|dulzura|DP}}
+|-
+| 22
+| [[Ataque rápido]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| {{cualidad|carisma|DP}}
+|-
+| 29
+| [[Mordisco]]
+| {{t|siniestro|DP}}
+| {{clase|físico|HGSS}}
+| {{cualidad|dureza|DP}}
+|-
+| 36
+| [[Relevo]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| {{cualidad|dulzura|DP}}
+|-
+| 43
+| [[Derribo]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| {{cualidad|dureza|DP}}
+|-
+| 50
+| [[Última baza]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| {{cualidad|dulzura|DP}}
+|-
+| 57
+| [[As oculto]]
+| {{t|normal|DP}}
+| {{clase|especial|HGSS}}
+| {{cualidad|carisma|DP}}
+|}
