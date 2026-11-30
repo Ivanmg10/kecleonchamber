@@ -1,0 +1,6 @@
+.pend{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 10px;border:0;border-radius:var(--r-sm);background:transparent;font:600 13px var(--text);color:var(--ink)}
+.pend[hidden]{display:none}
+.pend i{width:8px;height:8px;border-radius:50%;background:var(--diff);box-shadow:0 0 0 3px color-mix(in srgb,var(--diff) 25%,transparent)}
+.pend b{font:400 13px var(--mono);color:var(--mut)}
+.pend:hover{background:var(--panel2)}
+@media (max-width:620px),(max-height:480px){.pl{display:none}}

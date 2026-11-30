@@ -1,0 +1,14 @@
+.keyp{position:fixed;top:68px;right:24px;z-index:40;width:min(380px,calc(100vw - 24px));padding:16px 16px 14px;border-radius:var(--r-lg);background:color-mix(in srgb,var(--panel2) 94%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 16px 40px rgb(0 0 0 / .4)}
+.keyp h2{margin:0;font:800 18px/1.2 var(--head)}
+.keyp p{margin:4px 0 12px;font-size:13px;color:var(--mut)}
+.keyp form{display:flex;gap:8px}
+.keyp input{flex:1;min-width:0;min-height:44px;padding:0 12px;border:1px solid var(--mut);border-radius:var(--r-sm);background:var(--ground);font:400 16px var(--mono);letter-spacing:.08em}
+.keyp input:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+.keyp input[aria-invalid="true"]{border-color:var(--diff)}
+.keyp button[type=submit]{min-height:44px;padding:0 16px;border:0;border-radius:var(--r-sm);background:var(--ed);color:var(--ed-ink);font:700 14px var(--head)}
+.keyp button[type=submit]:hover{filter:brightness(1.08)}
+.keyp .err{margin:8px 0 0;color:var(--ink);font-size:13px;display:flex;align-items:center;gap:6px}
+.keyp .err::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--diff);flex:none}
+.x{position:absolute;top:6px;right:6px;display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:var(--r-sm);background:transparent;flex:none}
+.x:hover{background:var(--panel2)}
+@media (max-width:760px),(max-height:480px){.keyp{left:12px;right:12px;top:58px;width:auto}}

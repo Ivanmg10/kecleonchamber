@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation"
 import Barra from "@/components/Barra"
 import { DisponibleProvider } from "@/components/Disponible"
+import { MarcasProvider } from "@/components/marcas/MarcasProvider"
 import { esClaveJuego, JUEGOS } from "@/lib/juegos"
 import s from "./layout.module.css"
 
@@ -22,8 +23,10 @@ export default async function LayoutJuego({
   return (
     <div className={s.app} data-ed={juego}>
       <DisponibleProvider>
-        <Barra juego={juego} />
-        {children}
+        <MarcasProvider key={juego} juego={juego}>
+          <Barra juego={juego} />
+          {children}
+        </MarcasProvider>
       </DisponibleProvider>
     </div>
   )

@@ -1,0 +1,7 @@
+.box{display:grid;place-items:center;width:44px;height:44px;cursor:pointer;flex:none}
+.box i{display:grid;place-items:center;width:22px;height:22px;border:1.5px solid var(--mut);border-radius:5px}
+.box i svg{width:14px;height:14px;opacity:0;color:var(--ed-ink)}
+.box:hover i{border-color:var(--ink)}
+.chk:checked + .box i{background:var(--ed);border-color:var(--ed)}
+.chk:checked + .box i svg{opacity:1}
+.chk:focus-visible + .box i{outline:2px solid var(--ink);outline-offset:2px}
