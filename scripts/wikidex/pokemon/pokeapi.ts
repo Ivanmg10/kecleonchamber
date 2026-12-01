@@ -112,10 +112,14 @@ export interface PokeApi {
   formaPorIdentificador: Map<string, Fila>
   /** pokemon_form_names: id de forma → idioma → form_name. */
   nombresForma: Map<number, Map<number, string>>
-  /** item_names idioma 7, normalizado → items.identifier. */
+  /** Nombres de item_names en idioma 7 y alias de WikiDex, normalizados → items.identifier. */
   objetoPorNombre: Map<string, string>
   /** pokemon_dex_numbers: "especie:pokedex" → número. */
   numerosRegionales: Map<string, number>
+}
+
+const ALIAS_OBJETOS_WIKIDEX = {
+  "revestimiento metalico": "metal-coat",
 }
 
 export async function cargarPokeApi(dir: string = DIR_POKEAPI): Promise<PokeApi> {
@@ -130,7 +134,7 @@ export async function cargarPokeApi(dir: string = DIR_POKEAPI): Promise<PokeApi>
     nombresForma.get(id)!.set(Number(f.local_language_id), f.form_name)
   }
   const identificadorObjeto = new Map(tablas.items.map((f) => [f.id, f.identifier]))
-  const objetoPorNombre = new Map<string, string>()
+  const objetoPorNombre = new Map(Object.entries(ALIAS_OBJETOS_WIKIDEX))
   for (const f of tablas.item_names) {
     const identificador = identificadorObjeto.get(f.item_id)
     if (f.local_language_id === "7" && identificador) objetoPorNombre.set(normalizar(f.name), identificador)

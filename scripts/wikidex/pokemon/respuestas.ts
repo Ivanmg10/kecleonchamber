@@ -1,4 +1,5 @@
 import { createHash } from "node:crypto"
+import { JUEGOS } from "../../../data/juegos"
 import type { Metodo } from "../../../data/tipos"
 import type { TareaLlm, Validacion } from "../llm"
 import { limpiar, normalizar, normalizarTipo, ORDINALES } from "./comun"
@@ -139,6 +140,7 @@ export function tareaDe(p: Pendiente): TareaLlm<unknown> {
 }
 
 const ORD = "(primera|segunda|tercera|cuarta|quinta|sexta|septima|octava|novena)"
+const NOMBRES_JUEGOS_I_V = JUEGOS.filter((juego) => juego.gen <= 5).map((juego) => normalizar(juego.nombre))
 
 type CampoNota = "potencia" | "precision" | "pp" | "tipo" | "tipos" | "habilidad" | "grupohuevo"
 
@@ -153,9 +155,7 @@ export function tramosPorRegex(nota: string, campo: CampoNota, actual: unknown):
     if ((m = new RegExp(`^antes de la ${ORD} generacion\\D*(\\d+)`).exec(t))) return [{ desde: 1, hasta: o(m[1]) - 1, valor: Number(m[2]) }]
     if ((m = new RegExp(`^en la ${ORD} generacion\\D*(\\d+)`).exec(t))) return [{ desde: o(m[1]), hasta: o(m[1]), valor: Number(m[2]) }]
     if ((m = new RegExp(`^\\D*(\\d+)\\D* en la ${ORD} generacion\\.?$`).exec(t))) return [{ desde: o(m[2]), hasta: o(m[2]), valor: Number(m[1]) }]
-    return null
-  }
-  if (campo === "tipo") {
+  } else if (campo === "tipo") {
     if ((m = new RegExp(`en la ${ORD} generacion .*tipo (\\w+)`).exec(t))) {
       const v = normalizarTipo(m[2])
       return v ? [{ desde: o(m[1]), hasta: o(m[1]), valor: v }] : null
@@ -164,9 +164,7 @@ export function tramosPorRegex(nota: string, campo: CampoNota, actual: unknown):
       const v = normalizarTipo(m[2])
       return v ? [{ desde: 1, hasta: o(m[1]) - 1, valor: v }] : null
     }
-    return null
-  }
-  if (campo === "tipos") {
+  } else if (campo === "tipos") {
     if (!Array.isArray(actual)) return null
     const hoy = actual.map(String)
     if ((m = new RegExp(`se le cambi[oa] el tipo (\\w+) al tipo (\\w+) (?:a partir de|en) la ${ORD}`).exec(t))) {
@@ -181,14 +179,24 @@ export function tramosPorRegex(nota: string, campo: CampoNota, actual: unknown):
       return [{ desde: 1, hasta: o(m[2]) - 1, valor: hoy.filter((v) => v !== x) }]
     }
     return null
+  } else {
+    // habilidad, grupohuevo. Un "antes de" en una habilidad dice cuál tenía, no que no la tuviera: va al modelo.
+    // En grupohuevo solo vale si la nota dice "solo" (antes pertenecía únicamente a otro grupo).
+    if (campo === "grupohuevo" && /\bsolo\b/.test(t) && (m = new RegExp(`^(antes de|hasta) la ${ORD} generacion`).exec(t))) {
+      return [{ desde: 1, hasta: m[1] === "hasta" ? o(m[2]) : o(m[2]) - 1, valor: null }]
+    }
+    if (!/\d/.test(t) && (m = new RegExp(`\\b(?:a partir de|en) la ${ORD}\\b`).exec(t))) {
+      return [{ desde: 1, hasta: o(m[1]) - 1, valor: null }]
+    }
+    return null
   }
-  // habilidad, grupohuevo. Un "antes de" en una habilidad dice cuál tenía, no que no la tuviera: va al modelo.
-  // En grupohuevo solo vale si la nota dice "solo" (antes pertenecía únicamente a otro grupo).
-  if (campo === "grupohuevo" && /\bsolo\b/.test(t) && (m = new RegExp(`^(antes de|hasta) la ${ORD} generacion`).exec(t))) {
-    return [{ desde: 1, hasta: m[1] === "hasta" ? o(m[2]) : o(m[2]) - 1, valor: null }]
+
+  if (ordinales.size > 0 || !t.startsWith("antes de ") || NOMBRES_JUEGOS_I_V.some((nombre) => t.includes(nombre))) return null
+  if (campo === "tipo") {
+    const tipo = /\btipo (\w+)/.exec(t)
+    const valor = tipo ? normalizarTipo(tipo[1]) : null
+    return valor === null ? null : [{ desde: 1, hasta: 5, valor }]
   }
-  if (!/\d/.test(t) && (m = new RegExp(`\\b(?:a partir de|en) la ${ORD}\\b`).exec(t))) {
-    return [{ desde: 1, hasta: o(m[1]) - 1, valor: null }]
-  }
-  return null
+  const numero = /\d+/.exec(t.replace(/\bactualizacion\s+\d+(?:\.\d+)*/g, ""))
+  return numero ? [{ desde: 1, hasta: 5, valor: Number(numero[0]) }] : null
 }

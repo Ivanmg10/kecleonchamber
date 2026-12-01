@@ -21,6 +21,48 @@ test("tramosPorRegex: movimientos", () => {
   )
 })
 
+test("tramosPorRegex: potencia anterior a Pokémon Champions", () => {
+  assert.deepEqual(tramosPorRegex("Antes de [[Pokémon Champions]] la potencia de Cuchillada es de 70.", "potencia", 80), [
+    { desde: 1, hasta: 5, valor: 70 },
+  ])
+})
+
+test("tramosPorRegex: PP anteriores a una actualización, sin contar la versión ni el máximo", () => {
+  assert.deepEqual(
+    tramosPorRegex("Antes de la actualización 1.2.0 de [[Pokémon Champions]], Deseo tiene 10 [[PP]] y un máximo de 16.", "pp", 5),
+    [{ desde: 1, hasta: 5, valor: 10 }],
+  )
+})
+
+test("tramosPorRegex: PP anteriores a una actualización con versión entera", () => {
+  assert.deepEqual(
+    tramosPorRegex("Antes de la actualización 2 de [[Pokémon Champions]], Deseo tiene 10 [[PP]] y un máximo de 16.", "pp", 5),
+    [{ desde: 1, hasta: 5, valor: 10 }],
+  )
+})
+
+test("tramosPorRegex: tipo anterior a Leyendas Pokémon: Z-A", () => {
+  assert.deepEqual(
+    tramosPorRegex("Antes de [[Leyendas Pokémon: Z-A]] este movimiento era de [[tipo Normal]].", "tipo", "planta"),
+    [{ desde: 1, hasta: 5, valor: "normal" }],
+  )
+})
+
+test("tramosPorRegex: las notas de juego sin «antes de» van al modelo", () => {
+  assert.equal(tramosPorRegex("Su potencia era de 200 en [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]].", "potencia", 120), null)
+  assert.equal(tramosPorRegex("En [[Leyendas Pokémon: Arceus]] su potencia es de 100.", "potencia", 120), null)
+})
+
+test("tramosPorRegex: las notas que nombran un juego de Gen I–V van al modelo", () => {
+  assert.equal(tramosPorRegex("Antes de [[Pokémon Esmeralda]] su potencia era de 50.", "potencia", 120), null)
+})
+
+test("tramosPorRegex: la sexta generación conserva su tramo histórico", () => {
+  assert.deepEqual(tramosPorRegex("Antes de la [[sexta generación]] su potencia era de 95.", "potencia", 90), [
+    { desde: 1, hasta: 5, valor: 95 },
+  ])
+})
+
 test("tramosPorRegex: tipos de Pokémon", () => {
   assert.deepEqual(tramosPorRegex(notaDe("Clefairy", "normal"), "tipos", ["hada"]), [{ desde: 1, hasta: 5, valor: ["normal"] }])
   assert.deepEqual(tramosPorRegex(notaDe("Magnemite", "tipo-Acero"), "tipos", ["electrico", "acero"]), [

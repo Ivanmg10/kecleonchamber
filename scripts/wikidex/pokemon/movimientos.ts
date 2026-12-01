@@ -131,13 +131,26 @@ function tramosDeNotas(titulo: string, campo: Campo, actual: number | string | n
   })
 }
 
-/** Valor de la gen `g`: el último tramo que la cubre (si su valor sirve) o el actual. */
+/** Aplica los tramos que cubren la generación y prolonga el valor anterior en huecos con un cambio posterior. */
 function enGen<T>(actual: T, tramos: Tramo[], g: number, convertir: (v: Tramo["valor"]) => T | undefined): T {
   let v = actual
+  let cubierto = false
   for (const t of tramos) {
     if (t.desde > g || (t.hasta !== null && g > t.hasta)) continue
+    cubierto = true
     const c = convertir(t.valor)
     if (c !== undefined) v = c
+  }
+  if (cubierto || !tramos.some((t) => t.desde > g)) return v
+
+  let hastaAnterior = 0
+  for (const t of tramos) {
+    if (t.hasta === null || t.hasta >= g || t.hasta < hastaAnterior) continue
+    const c = convertir(t.valor)
+    if (c !== undefined) {
+      hastaAnterior = t.hasta
+      v = c
+    }
   }
   return v
 }

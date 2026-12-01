@@ -4,7 +4,8 @@ import path from "node:path"
 import { test } from "node:test"
 import { nombres, slug } from "./comun"
 import { alias, enlaceMovimiento, parsearMovimiento, resolutor } from "./movimientos"
-import { nuevoContexto } from "./respuestas"
+import { nuevoContexto, pedir } from "./respuestas"
+import type { Tramo } from "./respuestas"
 
 const fixture = (n: string) => readFileSync(path.join(__dirname, "fixtures", n + ".wikitext"), "utf8")
 const parsear = (titulo: string, archivo: string) => {
@@ -27,6 +28,46 @@ test("Lanzallamas: la potencia de Gen 5 sale de la nota por regex", () => {
   assert.ok(m.efecto[0].texto.startsWith("Lanzallamas causa daño"))
   assert.equal(m.efecto.length, 1) // «A partir de la sexta» y Leyendas Arceus quedan fuera
   assert.deepEqual(m.fuente, { titulo: "Lanzallamas", revid: 1 })
+})
+
+function potenciaPorGen(actual: number | null, tramos: Tramo[]) {
+  const nota = "La potencia antes de la cuarta generación era de 80. En la quinta generación pasó a ser de 100 y en la sexta subió a 120"
+  const wikitext = fixture("Lanzallamas")
+    .replace("| potencia = 90", `| potencia = ${actual ?? ""}`)
+    .replace(/^\| potencia_ = .*$/m, `| potencia_ = <ref>${nota}</ref>`)
+  const ctx = nuevoContexto()
+  pedir(ctx, "nota", { campo: "potencia", actual, nota })
+  ctx.respuestas.set(ctx.pendientes[0].id, tramos)
+  const m = parsearMovimiento({ titulo: "Lanzallamas", revid: 1, wikitext }, ctx)
+  assert.ok(m)
+  return Object.values(m.porGen).map((g) => {
+    assert.ok("potencia" in g)
+    return g.potencia
+  })
+}
+
+test("potencia por generación: un hueco con cambio posterior hereda el tramo anterior", () => {
+  assert.deepEqual(potenciaPorGen(120, [{ desde: 1, hasta: 3, valor: 80 }, { desde: 5, hasta: 5, valor: 100 }]), [80, 80, 80, 80, 100])
+})
+
+test("potencia por generación: el final de un tramo vuelve a la potencia actual", () => {
+  assert.equal(potenciaPorGen(10, [{ desde: 1, hasta: 4, valor: 20 }])[4], 10)
+})
+
+test("potencia por generación: conserva la potencia actual nula tras el último tramo", () => {
+  assert.deepEqual(potenciaPorGen(null, [{ desde: 2, hasta: 3, valor: 100 }]).slice(3), [null, null])
+})
+
+test("potencia por generación: los tramos consecutivos conservan sus propios valores", () => {
+  assert.deepEqual(potenciaPorGen(80, [{ desde: 1, hasta: 1, valor: 90 }, { desde: 2, hasta: 3, valor: 60 }]), [90, 60, 60, 80, 80])
+})
+
+test("potencia por generación: un hueco salta un tramo anterior con valor incompatible", () => {
+  assert.equal(potenciaPorGen(120, [
+    { desde: 2, hasta: 3, valor: "inválido" },
+    { desde: 5, hasta: 5, valor: 100 },
+    { desde: 1, hasta: 1, valor: 80 },
+  ])[3], 80)
 })
 
 test("Mordisco: nombres, tipo y clase por generación", () => {

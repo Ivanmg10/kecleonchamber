@@ -37,6 +37,12 @@ test("spriteObjeto", async () => {
   assert.equal(spriteObjeto(api, "Objeto inventado"), null)
 })
 
+test("spriteObjeto: alias de Revestimiento Metálico", async () => {
+  const api = await cargarPokeApi(DIR)
+  assert.equal(spriteObjeto(api, "Revestimiento Metálico"), "metal-coat")
+  assert.equal(spriteObjeto(api, "revestimiento metálico"), "metal-coat")
+})
+
 test("id, generación y orden de las formas", async () => {
   const api = await cargarPokeApi(DIR)
   assert.equal(idPokemon(api, "deoxys-attack"), 10001)
