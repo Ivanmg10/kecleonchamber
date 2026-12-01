@@ -1,0 +1,393 @@
+# Cruce con PokeAPI
+
+El dataset no cambia con este cruce: cuando WikiDex y PokeAPI no coinciden, manda WikiDex (salvo lo de la última sección).
+
+## Tipos
+
+0 diferencias.
+
+
+## Stats actuales
+
+Gen 5 de WikiDex contra el valor de hoy de PokeAPI: una diferencia puede ser un cambio de Gen VI en adelante.
+
+55 diferencias.
+
+- butterfree · Gen 5: WikiDex ataqueEsp 80 · PokeAPI ataqueEsp 90
+- beedrill · Gen 5: WikiDex ataque 80 · PokeAPI ataque 90
+- pidgeot · Gen 5: WikiDex velocidad 91 · PokeAPI velocidad 101
+- arbok · Gen 5: WikiDex ataque 85 · PokeAPI ataque 95
+- pikachu · Gen 5: WikiDex defensa 30, defensaEsp 40 · PokeAPI defensa 40, defensaEsp 50
+- raichu · Gen 5: WikiDex velocidad 100 · PokeAPI velocidad 110
+- nidoqueen · Gen 5: WikiDex ataque 82 · PokeAPI ataque 92
+- nidoking · Gen 5: WikiDex ataque 92 · PokeAPI ataque 102
+- clefable · Gen 5: WikiDex ataqueEsp 85 · PokeAPI ataqueEsp 95
+- wigglytuff · Gen 5: WikiDex ataqueEsp 75 · PokeAPI ataqueEsp 85
+- vileplume · Gen 5: WikiDex ataqueEsp 100 · PokeAPI ataqueEsp 110
+- dugtrio · Gen 5: WikiDex ataque 80 · PokeAPI ataque 100
+- poliwrath · Gen 5: WikiDex ataque 85 · PokeAPI ataque 95
+- alakazam · Gen 5: WikiDex defensaEsp 85 · PokeAPI defensaEsp 95
+- victreebel · Gen 5: WikiDex defensaEsp 60 · PokeAPI defensaEsp 70
+- golem · Gen 5: WikiDex ataque 110 · PokeAPI ataque 120
+- farfetchd · Gen 5: WikiDex ataque 65 · PokeAPI ataque 90
+- dodrio · Gen 5: WikiDex velocidad 100 · PokeAPI velocidad 110
+- electrode · Gen 5: WikiDex velocidad 140 · PokeAPI velocidad 150
+- exeggutor · Gen 5: WikiDex defensaEsp 65 · PokeAPI defensaEsp 75
+- noctowl · Gen 5: WikiDex ataqueEsp 76 · PokeAPI ataqueEsp 86
+- ariados · Gen 5: WikiDex defensaEsp 60 · PokeAPI defensaEsp 70
+- ampharos · Gen 5: WikiDex defensa 75 · PokeAPI defensa 85
+- bellossom · Gen 5: WikiDex defensa 85 · PokeAPI defensa 95
+- azumarill · Gen 5: WikiDex ataqueEsp 50 · PokeAPI ataqueEsp 60
+- jumpluff · Gen 5: WikiDex defensaEsp 85 · PokeAPI defensaEsp 95
+- qwilfish · Gen 5: WikiDex defensa 75 · PokeAPI defensa 85
+- magcargo · Gen 5: WikiDex ps 50, ataqueEsp 80 · PokeAPI ps 60, ataqueEsp 90
+- corsola · Gen 5: WikiDex ps 55, defensa 85, defensaEsp 85 · PokeAPI ps 65, defensa 95, defensaEsp 95
+- mantine · Gen 5: WikiDex ps 65 · PokeAPI ps 85
+- beautifly · Gen 5: WikiDex ataqueEsp 90 · PokeAPI ataqueEsp 100
+- swellow · Gen 5: WikiDex ataqueEsp 50 · PokeAPI ataqueEsp 75
+- pelipper · Gen 5: WikiDex ataqueEsp 85 · PokeAPI ataqueEsp 95
+- masquerain · Gen 5: WikiDex ataqueEsp 80, velocidad 60 · PokeAPI ataqueEsp 100, velocidad 80
+- exploud · Gen 5: WikiDex defensaEsp 63 · PokeAPI defensaEsp 73
+- delcatty · Gen 5: WikiDex velocidad 70 · PokeAPI velocidad 90
+- volbeat · Gen 5: WikiDex defensa 55, defensaEsp 75 · PokeAPI defensa 75, defensaEsp 85
+- illumise · Gen 5: WikiDex defensa 55, defensaEsp 75 · PokeAPI defensa 75, defensaEsp 85
+- lunatone · Gen 5: WikiDex ps 70 · PokeAPI ps 90
+- solrock · Gen 5: WikiDex ps 70 · PokeAPI ps 90
+- chimecho · Gen 5: WikiDex ps 65, defensa 70, defensaEsp 80 · PokeAPI ps 75, defensa 80, defensaEsp 90
+- staraptor · Gen 5: WikiDex defensaEsp 50 · PokeAPI defensaEsp 60
+- roserade · Gen 5: WikiDex defensa 55 · PokeAPI defensa 65
+- cresselia · Gen 5: WikiDex defensa 120, defensaEsp 130 · PokeAPI defensa 110, defensaEsp 120
+- stoutland · Gen 5: WikiDex ataque 100 · PokeAPI ataque 110
+- unfezant · Gen 5: WikiDex ataque 105 · PokeAPI ataque 115
+- gigalith · Gen 5: WikiDex defensaEsp 70 · PokeAPI defensaEsp 80
+- woobat · Gen 5: WikiDex ps 55 · PokeAPI ps 65
+- seismitoad · Gen 5: WikiDex ataque 85 · PokeAPI ataque 95
+- leavanny · Gen 5: WikiDex defensaEsp 70 · PokeAPI defensaEsp 80
+- scolipede · Gen 5: WikiDex ataque 90 · PokeAPI ataque 100
+- krookodile · Gen 5: WikiDex defensa 70 · PokeAPI defensa 80
+- crustle · Gen 5: WikiDex ataque 95 · PokeAPI ataque 105
+- beartic · Gen 5: WikiDex ataque 110 · PokeAPI ataque 130
+- cryogonal · Gen 5: WikiDex ps 70, defensa 30 · PokeAPI ps 80, defensa 50
+
+## Movimientos por nivel
+
+231 diferencias.
+
+- nidorina · oro: WikiDex 1 aranazo · PokeAPI —
+- nidorina · plata: WikiDex 1 aranazo · PokeAPI —
+- nidorina · cristal: WikiDex 1 aranazo · PokeAPI —
+- nidoqueen · rojo: WikiDex — · PokeAPI 8 aranazo
+- nidoqueen · azul: WikiDex — · PokeAPI 8 aranazo
+- nidoqueen · amarillo: WikiDex — · PokeAPI 8 aranazo
+- nidorino · oro: WikiDex 1 cornada · PokeAPI —
+- nidorino · plata: WikiDex 1 cornada · PokeAPI —
+- nidorino · cristal: WikiDex 1 cornada · PokeAPI —
+- clefairy · negro: WikiDex 9 reduccion · PokeAPI 19 reduccion
+- clefairy · blanco: WikiDex 9 reduccion · PokeAPI 19 reduccion
+- ninetales · oro: WikiDex 1 latigo, 1 rugido · PokeAPI 1 rayo-confuso, 1 velo-sagrado
+- ninetales · plata: WikiDex 1 latigo, 1 rugido · PokeAPI 1 rayo-confuso, 1 velo-sagrado
+- ninetales · cristal: WikiDex 1 latigo, 1 rugido · PokeAPI 1 rayo-confuso, 1 velo-sagrado
+- golbat · rojo: WikiDex 1 supersonico · PokeAPI 1 mordisco
+- golbat · azul: WikiDex 1 supersonico · PokeAPI 1 mordisco
+- golbat · amarillo: WikiDex 1 supersonico · PokeAPI 1 mordisco
+- venomoth · amarillo: WikiDex 11 supersonico, 19 confusion · PokeAPI —
+- venomoth · oro: WikiDex 1 confusion · PokeAPI 1 profecia
+- venomoth · plata: WikiDex 1 confusion · PokeAPI 1 profecia
+- venomoth · cristal: WikiDex 1 confusion · PokeAPI 1 profecia
+- meowth · rojofuego: WikiDex — · PokeAPI 45 contoneo
+- meowth · verdehoja: WikiDex — · PokeAPI 45 contoneo
+- meowth · diamante: WikiDex 45 contoneo · PokeAPI —
+- meowth · perla: WikiDex 45 contoneo · PokeAPI —
+- persian · rojo: WikiDex — · PokeAPI 1 chirrido
+- persian · azul: WikiDex — · PokeAPI 1 chirrido
+- persian · amarillo: WikiDex — · PokeAPI 1 chirrido
+- primeape · oro: WikiDex — · PokeAPI 1 furia
+- primeape · plata: WikiDex — · PokeAPI 1 furia
+- primeape · cristal: WikiDex — · PokeAPI 1 furia
+- poliwag · oro: WikiDex 38 amnesia · PokeAPI —
+- poliwag · plata: WikiDex 38 amnesia · PokeAPI —
+- poliwag · cristal: WikiDex 38 amnesia · PokeAPI —
+- machoke · oro: WikiDex 7 foco-energia, 13 golpe-karate · PokeAPI 8 foco-energia, 15 golpe-karate
+- machoke · plata: WikiDex 7 foco-energia, 13 golpe-karate · PokeAPI 8 foco-energia, 15 golpe-karate
+- machoke · cristal: WikiDex 7 foco-energia, 13 golpe-karate · PokeAPI 8 foco-energia, 15 golpe-karate
+- machamp · oro: WikiDex 7 foco-energia, 13 golpe-karate · PokeAPI 8 foco-energia, 15 golpe-karate
+- machamp · plata: WikiDex 7 foco-energia, 13 golpe-karate · PokeAPI 8 foco-energia, 15 golpe-karate
+- machamp · cristal: WikiDex 7 foco-energia, 13 golpe-karate · PokeAPI 8 foco-energia, 15 golpe-karate
+- tentacool · diamante: WikiDex — · PokeAPI 40 hidrobomba
+- tentacool · perla: WikiDex — · PokeAPI 40 hidrobomba
+- tentacool · platino: WikiDex — · PokeAPI 40 hidrobomba
+- tentacool · heartgold: WikiDex — · PokeAPI 40 hidrobomba
+- tentacool · soulsilver: WikiDex — · PokeAPI 40 hidrobomba
+- tentacool · negro: WikiDex — · PokeAPI 47 hidrobomba
+- tentacool · blanco: WikiDex — · PokeAPI 47 hidrobomba
+- tentacool · negro2: WikiDex — · PokeAPI 47 hidrobomba
+- tentacool · blanco2: WikiDex — · PokeAPI 47 hidrobomba
+- graveler · rojo: WikiDex 1 lanzarrocas · PokeAPI —
+- graveler · azul: WikiDex 1 lanzarrocas · PokeAPI —
+- graveler · amarillo: WikiDex 1 lanzarrocas · PokeAPI —
+- graveler · oro: WikiDex 1 magnitud · PokeAPI —
+- graveler · plata: WikiDex 1 magnitud · PokeAPI —
+- graveler · cristal: WikiDex 1 magnitud · PokeAPI —
+- krabby · rojofuego: WikiDex 39 proteccion · PokeAPI 38 proteccion
+- krabby · verdehoja: WikiDex 39 proteccion · PokeAPI 38 proteccion
+- electrode · diamante: WikiDex 22 rayo-carga · PokeAPI —
+- electrode · perla: WikiDex 22 rayo-carga · PokeAPI —
+- electrode · platino: WikiDex 22 rayo-carga · PokeAPI —
+- electrode · heartgold: WikiDex 22 rayo-carga · PokeAPI —
+- electrode · soulsilver: WikiDex 22 rayo-carga · PokeAPI —
+- marowak · amarillo: WikiDex 1 grunido · PokeAPI —
+- goldeen · negro: WikiDex 51 megacuerno · PokeAPI 57 megacuerno
+- goldeen · blanco: WikiDex 51 megacuerno · PokeAPI 57 megacuerno
+- goldeen · negro2: WikiDex 51 megacuerno · PokeAPI 57 megacuerno
+- goldeen · blanco2: WikiDex 51 megacuerno · PokeAPI 57 megacuerno
+- seaking · oro: WikiDex 1 supersonico · PokeAPI —
+- seaking · plata: WikiDex 1 supersonico · PokeAPI —
+- seaking · cristal: WikiDex 1 supersonico · PokeAPI —
+- mr-mime · rojo: WikiDex — · PokeAPI 1 confusion
+- mr-mime · azul: WikiDex — · PokeAPI 1 confusion
+- mr-mime · amarillo: WikiDex — · PokeAPI 1 confusion
+- scyther · rojo: WikiDex 1 malicioso, 1 foco-energia · PokeAPI 17 malicioso, 20 foco-energia
+- scyther · azul: WikiDex 1 malicioso, 1 foco-energia · PokeAPI 17 malicioso, 20 foco-energia
+- pinsir · diamante: WikiDex 43 sumision · PokeAPI 42 sumision
+- pinsir · perla: WikiDex 43 sumision · PokeAPI 42 sumision
+- pinsir · platino: WikiDex 43 sumision · PokeAPI 42 sumision
+- pinsir · heartgold: WikiDex 43 sumision · PokeAPI 42 sumision
+- pinsir · soulsilver: WikiDex 43 sumision · PokeAPI 42 sumision
+- vaporeon · amarillo: WikiDex — · PokeAPI 42 neblina
+- omastar · rojo: WikiDex — · PokeAPI 1 cornada
+- omastar · azul: WikiDex — · PokeAPI 1 cornada
+- omastar · amarillo: WikiDex — · PokeAPI 1 cornada
+- omastar · oro: WikiDex — · PokeAPI 1 mordisco
+- omastar · plata: WikiDex — · PokeAPI 1 mordisco
+- omastar · cristal: WikiDex — · PokeAPI 1 mordisco
+- kabutops · rojo: WikiDex 1 cuchillada · PokeAPI 34 absorber, 39 cuchillada
+- kabutops · azul: WikiDex 1 cuchillada · PokeAPI 34 absorber, 39 cuchillada
+- kabutops · amarillo: WikiDex 1 cuchillada · PokeAPI 34 absorber, 39 cuchillada
+- kabutops · oro: WikiDex — · PokeAPI 10 absorber
+- kabutops · plata: WikiDex — · PokeAPI 10 absorber
+- kabutops · cristal: WikiDex — · PokeAPI 10 absorber
+- dragonite · oro: WikiDex — · PokeAPI 1 onda-trueno, 1 ciclon
+- dragonite · plata: WikiDex — · PokeAPI 1 onda-trueno, 1 ciclon
+- dragonite · cristal: WikiDex — · PokeAPI 1 onda-trueno, 1 ciclon
+- dragonite · diamante: WikiDex 15 ciclon · PokeAPI 11 ciclon
+- dragonite · perla: WikiDex 15 ciclon · PokeAPI 11 ciclon
+- dragonite · platino: WikiDex 15 ciclon · PokeAPI 11 ciclon
+- dragonite · heartgold: WikiDex 15 ciclon · PokeAPI 11 ciclon
+- dragonite · soulsilver: WikiDex 15 ciclon · PokeAPI 11 ciclon
+- hoothoot · diamante: WikiDex 13 alboroto · PokeAPI —
+- hoothoot · perla: WikiDex 13 alboroto · PokeAPI —
+- chinchou · negro: WikiDex 12 pistola-agua, 17 rayo-confuso · PokeAPI 12 rayo-confuso, 17 pistola-agua
+- chinchou · blanco: WikiDex 12 pistola-agua, 17 rayo-confuso · PokeAPI 12 rayo-confuso, 17 pistola-agua
+- chinchou · negro2: WikiDex 12 pistola-agua, 17 rayo-confuso · PokeAPI 12 rayo-confuso, 17 pistola-agua
+- chinchou · blanco2: WikiDex 12 pistola-agua, 17 rayo-confuso · PokeAPI 12 rayo-confuso, 17 pistola-agua
+- bellossom · diamante: WikiDex 55 rayo-solar · PokeAPI —
+- bellossom · perla: WikiDex 55 rayo-solar · PokeAPI —
+- azumarill · heartgold: WikiDex 19 rayo-burbuja · PokeAPI 20 rayo-burbuja
+- azumarill · soulsilver: WikiDex 19 rayo-burbuja · PokeAPI 20 rayo-burbuja
+- jumpluff · diamante: WikiDex 5 sintesis · PokeAPI 4 sintesis
+- jumpluff · perla: WikiDex 5 sintesis · PokeAPI 4 sintesis
+- jumpluff · platino: WikiDex 5 sintesis · PokeAPI 4 sintesis
+- jumpluff · heartgold: WikiDex 5 sintesis · PokeAPI 4 sintesis
+- jumpluff · soulsilver: WikiDex 5 sintesis · PokeAPI 4 sintesis
+- stantler · negro: WikiDex 43 cerca, 53 yo-primero · PokeAPI 49 cerca, 55 yo-primero
+- stantler · blanco: WikiDex 43 cerca, 53 yo-primero · PokeAPI 49 cerca, 55 yo-primero
+- stantler · negro2: WikiDex 43 cerca, 53 yo-primero · PokeAPI 49 cerca, 55 yo-primero
+- stantler · blanco2: WikiDex 43 cerca, 53 yo-primero · PokeAPI 49 cerca, 55 yo-primero
+- shiftry · diamante: WikiDex 1 adaptacion · PokeAPI —
+- shiftry · perla: WikiDex 1 adaptacion · PokeAPI —
+- shiftry · platino: WikiDex 1 adaptacion · PokeAPI —
+- shiftry · heartgold: WikiDex 1 adaptacion · PokeAPI —
+- shiftry · soulsilver: WikiDex 1 adaptacion · PokeAPI —
+- gardevoir · rubi: WikiDex — · PokeAPI 1 teletransporte
+- gardevoir · zafiro: WikiDex — · PokeAPI 1 teletransporte
+- gardevoir · esmeralda: WikiDex — · PokeAPI 1 teletransporte
+- gardevoir · rojofuego: WikiDex — · PokeAPI 1 teletransporte
+- gardevoir · verdehoja: WikiDex — · PokeAPI 1 teletransporte
+- gardevoir · diamante: WikiDex — · PokeAPI 1 teletransporte
+- gardevoir · perla: WikiDex — · PokeAPI 1 teletransporte
+- gardevoir · platino: WikiDex — · PokeAPI 1 teletransporte
+- gardevoir · heartgold: WikiDex — · PokeAPI 1 teletransporte
+- gardevoir · soulsilver: WikiDex — · PokeAPI 1 teletransporte
+- gardevoir · negro: WikiDex — · PokeAPI 1 teletransporte
+- gardevoir · blanco: WikiDex — · PokeAPI 1 teletransporte
+- gardevoir · negro2: WikiDex — · PokeAPI 1 teletransporte
+- gardevoir · blanco2: WikiDex — · PokeAPI 1 teletransporte
+- slaking · rubi: WikiDex — · PokeAPI 1 aranazo
+- slaking · zafiro: WikiDex — · PokeAPI 1 aranazo
+- slaking · esmeralda: WikiDex — · PokeAPI 1 aranazo
+- slaking · rojofuego: WikiDex — · PokeAPI 1 aranazo
+- slaking · verdehoja: WikiDex — · PokeAPI 1 aranazo
+- slaking · diamante: WikiDex — · PokeAPI 1 aranazo
+- slaking · perla: WikiDex — · PokeAPI 1 aranazo
+- slaking · platino: WikiDex — · PokeAPI 1 aranazo
+- slaking · heartgold: WikiDex — · PokeAPI 1 aranazo
+- slaking · soulsilver: WikiDex — · PokeAPI 1 aranazo
+- slaking · negro: WikiDex 37 contador, 43 azote · PokeAPI 1 aranazo, 43 contador, 49 azote
+- slaking · blanco: WikiDex 37 contador, 43 azote · PokeAPI 1 aranazo, 43 contador, 49 azote
+- slaking · negro2: WikiDex 37 contador, 43 azote · PokeAPI 1 aranazo, 43 contador, 49 azote
+- slaking · blanco2: WikiDex 37 contador, 43 azote · PokeAPI 1 aranazo, 43 contador, 49 azote
+- plusle · diamante: WikiDex 25 copion · PokeAPI 24 copion
+- plusle · perla: WikiDex 25 copion · PokeAPI 24 copion
+- plusle · platino: WikiDex 25 copion · PokeAPI 24 copion
+- plusle · heartgold: WikiDex 25 copion · PokeAPI 24 copion
+- plusle · soulsilver: WikiDex 25 copion · PokeAPI 24 copion
+- plusle · negro: WikiDex 25 copion · PokeAPI 24 copion
+- plusle · blanco: WikiDex 25 copion · PokeAPI 24 copion
+- plusle · negro2: WikiDex 25 copion · PokeAPI 24 copion
+- plusle · blanco2: WikiDex 25 copion · PokeAPI 24 copion
+- whiscash · diamante: WikiDex — · PokeAPI 1 cabezazo-zen
+- whiscash · perla: WikiDex — · PokeAPI 1 cabezazo-zen
+- whiscash · platino: WikiDex — · PokeAPI 1 cabezazo-zen
+- whiscash · heartgold: WikiDex — · PokeAPI 1 cabezazo-zen
+- whiscash · soulsilver: WikiDex — · PokeAPI 1 cabezazo-zen
+- castform · negro: WikiDex 20 danza-lluvia, 20 dia-soleado, 20 granizo, 30 meteorobola · PokeAPI 20 golpe-cabeza, 30 danza-lluvia, 30 dia-soleado, 30 granizo, 40 meteorobola, 50 hidrobomba, 50 ventisca, 50 llamarada
+- castform · blanco: WikiDex 20 danza-lluvia, 20 dia-soleado, 20 granizo, 30 meteorobola · PokeAPI 20 golpe-cabeza, 30 danza-lluvia, 30 dia-soleado, 30 granizo, 40 meteorobola, 50 hidrobomba, 50 ventisca, 50 llamarada
+- castform · negro2: WikiDex 20 golpe-cabeza, 30 danza-lluvia, 30 dia-soleado, 30 granizo, 40 meteorobola, 50 hidrobomba, 50 llamarada, 50 ventisca · PokeAPI 15 golpe-cabeza, 20 danza-lluvia, 20 dia-soleado, 20 granizo, 30 meteorobola, 40 hidrobomba, 40 ventisca, 40 llamarada
+- castform · blanco2: WikiDex 20 golpe-cabeza, 30 danza-lluvia, 30 dia-soleado, 30 granizo, 40 meteorobola, 50 hidrobomba, 50 llamarada, 50 ventisca · PokeAPI 15 golpe-cabeza, 20 danza-lluvia, 20 dia-soleado, 20 granizo, 30 meteorobola, 40 hidrobomba, 40 ventisca, 40 llamarada
+- absol · diamante: WikiDex 1 amago · PokeAPI —
+- absol · perla: WikiDex 1 amago · PokeAPI —
+- deoxys-defensa · diamante: WikiDex 35 defensa-ferrea, 35 amnesia · PokeAPI 73 amnesia, 73 defensa-ferrea
+- deoxys-defensa · perla: WikiDex 35 defensa-ferrea, 35 amnesia · PokeAPI 73 amnesia, 73 defensa-ferrea
+- deoxys-defensa · platino: WikiDex 35 defensa-ferrea, 35 amnesia · PokeAPI 73 amnesia, 73 defensa-ferrea
+- deoxys-defensa · heartgold: WikiDex 35 defensa-ferrea, 35 amnesia · PokeAPI 73 amnesia, 73 defensa-ferrea
+- deoxys-defensa · soulsilver: WikiDex 35 defensa-ferrea, 35 amnesia · PokeAPI 73 amnesia, 73 defensa-ferrea
+- infernape · negro: WikiDex 17 golpes-furia · PokeAPI 16 golpes-furia
+- infernape · blanco: WikiDex 17 golpes-furia · PokeAPI 16 golpes-furia
+- infernape · negro2: WikiDex 17 golpes-furia · PokeAPI 16 golpes-furia
+- infernape · blanco2: WikiDex 17 golpes-furia · PokeAPI 16 golpes-furia
+- prinplup · diamante: WikiDex 46 neblina, 52 pico-taladro, 59 hidrobomba · PokeAPI 42 neblina, 46 pico-taladro, 51 hidrobomba
+- prinplup · perla: WikiDex 46 neblina, 52 pico-taladro, 59 hidrobomba · PokeAPI 42 neblina, 46 pico-taladro, 51 hidrobomba
+- hippowdon · diamante: WikiDex 32 rugido · PokeAPI —
+- hippowdon · perla: WikiDex 32 rugido · PokeAPI —
+- hippowdon · platino: WikiDex 32 rugido · PokeAPI —
+- hippowdon · heartgold: WikiDex 32 rugido · PokeAPI —
+- hippowdon · soulsilver: WikiDex 32 rugido · PokeAPI —
+- hippowdon · negro: WikiDex 32 rugido · PokeAPI —
+- hippowdon · blanco: WikiDex 32 rugido · PokeAPI —
+- hippowdon · negro2: WikiDex 32 rugido · PokeAPI —
+- hippowdon · blanco2: WikiDex 32 rugido · PokeAPI —
+- probopass · negro: WikiDex — · PokeAPI 19 bloqueo
+- probopass · blanco: WikiDex — · PokeAPI 19 bloqueo
+- pansear · negro: WikiDex 25 tormento · PokeAPI —
+- pansear · blanco: WikiDex 25 tormento · PokeAPI —
+- pansear · negro2: WikiDex 25 tormento · PokeAPI —
+- pansear · blanco2: WikiDex 25 tormento · PokeAPI —
+- unfezant · negro: WikiDex 32 tajo-aereo, 36 viento-cortante, 41 danza-pluma, 45 contoneo, 50 imagen, 54 viento-afin, 59 ataque-aereo · PokeAPI 33 tajo-aereo, 38 viento-cortante, 44 danza-pluma, 49 contoneo, 55 imagen, 60 viento-afin, 66 ataque-aereo
+- unfezant · blanco: WikiDex 32 tajo-aereo, 36 viento-cortante, 41 danza-pluma, 45 contoneo, 50 imagen, 54 viento-afin, 59 ataque-aereo · PokeAPI 33 tajo-aereo, 38 viento-cortante, 44 danza-pluma, 49 contoneo, 55 imagen, 60 viento-afin, 66 ataque-aereo
+- unfezant · negro2: WikiDex 32 tajo-aereo, 36 viento-cortante, 41 danza-pluma, 45 contoneo, 50 imagen, 54 viento-afin, 59 ataque-aereo · PokeAPI 33 tajo-aereo, 38 viento-cortante, 44 danza-pluma, 49 contoneo, 55 imagen, 60 viento-afin, 66 ataque-aereo
+- unfezant · blanco2: WikiDex 32 tajo-aereo, 36 viento-cortante, 41 danza-pluma, 45 contoneo, 50 imagen, 54 viento-afin, 59 ataque-aereo · PokeAPI 33 tajo-aereo, 38 viento-cortante, 44 danza-pluma, 49 contoneo, 55 imagen, 60 viento-afin, 66 ataque-aereo
+- excadrill · negro: WikiDex — · PokeAPI 1 bofeton-lodo, 1 giro-rapido
+- excadrill · blanco: WikiDex — · PokeAPI 1 bofeton-lodo, 1 giro-rapido
+- excadrill · negro2: WikiDex — · PokeAPI 1 bofeton-lodo, 1 giro-rapido
+- excadrill · blanco2: WikiDex — · PokeAPI 1 bofeton-lodo, 1 giro-rapido
+- scolipede · negro: WikiDex — · PokeAPI 1 picotazo-veneno
+- scolipede · blanco: WikiDex — · PokeAPI 1 picotazo-veneno
+- scolipede · negro2: WikiDex — · PokeAPI 1 picotazo-veneno
+- scolipede · blanco2: WikiDex — · PokeAPI 1 picotazo-veneno
+- krookodile · negro: WikiDex 31 excavar · PokeAPI 32 excavar
+- krookodile · blanco: WikiDex 31 excavar · PokeAPI 32 excavar
+- krookodile · negro2: WikiDex 31 excavar · PokeAPI 32 excavar
+- krookodile · blanco2: WikiDex 31 excavar · PokeAPI 32 excavar
+- carracosta · negro: WikiDex — · PokeAPI 1 desenrollar
+- carracosta · blanco: WikiDex — · PokeAPI 1 desenrollar
+- carracosta · negro2: WikiDex — · PokeAPI 1 desenrollar
+- carracosta · blanco2: WikiDex — · PokeAPI 1 desenrollar
+- galvantula · negro: WikiDex — · PokeAPI 1 onda-trueno
+- galvantula · blanco: WikiDex — · PokeAPI 1 onda-trueno
+- galvantula · negro2: WikiDex — · PokeAPI 1 onda-trueno
+- galvantula · blanco2: WikiDex — · PokeAPI 1 onda-trueno
+- fraxure · negro: WikiDex — · PokeAPI 1 malicioso, 1 furia-dragon, 1 buena-baza
+- fraxure · blanco: WikiDex — · PokeAPI 1 malicioso, 1 furia-dragon, 1 buena-baza
+- fraxure · negro2: WikiDex — · PokeAPI 1 malicioso, 1 furia-dragon, 1 buena-baza
+- fraxure · blanco2: WikiDex — · PokeAPI 1 malicioso, 1 furia-dragon, 1 buena-baza
+- zweilous · negro: WikiDex — · PokeAPI 20 rugido
+- zweilous · blanco: WikiDex — · PokeAPI 20 rugido
+- zweilous · negro2: WikiDex — · PokeAPI 20 rugido
+- zweilous · blanco2: WikiDex — · PokeAPI 20 rugido
+
+## Valores de movimientos
+
+46 diferencias.
+
+- castigo · Gen 4: WikiDex potencia — · PokeAPI potencia 60
+- fijar-blanco · Gen 2: WikiDex precision 100 · PokeAPI precision —
+- fijar-blanco · Gen 3: WikiDex precision 100 · PokeAPI precision —
+- combate · Gen 1: WikiDex precision 100, pp 10 · PokeAPI precision —, pp 1
+- combate · Gen 2: WikiDex precision 100 · PokeAPI precision —
+- combate · Gen 3: WikiDex precision 100 · PokeAPI precision —
+- hipnosis · Gen 4: WikiDex precision 70 · PokeAPI precision 60
+- hipnosis · Gen 5: WikiDex precision 70 · PokeAPI precision 60
+- batido · Gen 2: WikiDex pp 10 · PokeAPI pp 5
+- batido · Gen 3: WikiDex pp 10 · PokeAPI pp 5
+- batido · Gen 4: WikiDex pp 10 · PokeAPI pp 5
+- batido · Gen 5: WikiDex pp 10 · PokeAPI pp 5
+- maldicion · Gen 2: WikiDex tipo fantasma · PokeAPI tipo desconocido
+- maldicion · Gen 3: WikiDex tipo fantasma · PokeAPI tipo desconocido
+- maldicion · Gen 4: WikiDex tipo fantasma · PokeAPI tipo desconocido
+- martillazo · Gen 5: WikiDex precision 85 · PokeAPI precision 90
+- amortiguador · Gen 1: WikiDex pp 10 · PokeAPI pp 5
+- amortiguador · Gen 2: WikiDex pp 10 · PokeAPI pp 5
+- amortiguador · Gen 3: WikiDex pp 10 · PokeAPI pp 5
+- amortiguador · Gen 4: WikiDex pp 10 · PokeAPI pp 5
+- amortiguador · Gen 5: WikiDex pp 10 · PokeAPI pp 5
+- poder-oculto · Gen 2: WikiDex potencia — · PokeAPI potencia 1
+- poder-oculto · Gen 3: WikiDex potencia — · PokeAPI potencia 1
+- poder-oculto · Gen 4: WikiDex potencia — · PokeAPI potencia 1
+- poder-oculto · Gen 5: WikiDex potencia — · PokeAPI potencia 1
+- premonicion · Gen 4: WikiDex precision 100, pp 10 · PokeAPI precision 90, pp 15
+- rastreo · Gen 3: WikiDex precision 100 · PokeAPI precision —
+- recuperacion · Gen 4: WikiDex pp 10 · PokeAPI pp 5
+- recuperacion · Gen 5: WikiDex pp 10 · PokeAPI pp 5
+- relajo · Gen 3: WikiDex pp 10 · PokeAPI pp 5
+- relajo · Gen 4: WikiDex pp 10 · PokeAPI pp 5
+- relajo · Gen 5: WikiDex pp 10 · PokeAPI pp 5
+- respiro · Gen 4: WikiDex pp 10 · PokeAPI pp 5
+- respiro · Gen 5: WikiDex pp 10 · PokeAPI pp 5
+- resplandor · Gen 3: WikiDex potencia 70 · PokeAPI potencia 95
+- resplandor · Gen 4: WikiDex potencia 70 · PokeAPI potencia 95
+- resplandor · Gen 5: WikiDex potencia 70 · PokeAPI potencia 95
+- telepata · Gen 2: WikiDex precision 100, pp 5 · PokeAPI precision —, pp 40
+- telepata · Gen 3: WikiDex precision 100, pp 5 · PokeAPI precision —, pp 40
+- telepata · Gen 4: WikiDex pp 5 · PokeAPI pp 40
+- telequinesis · Gen 5: WikiDex precision 100 · PokeAPI precision —
+- venganza · Gen 2: WikiDex precision 100 · PokeAPI precision —
+- venganza · Gen 3: WikiDex precision 100 · PokeAPI precision —
+- profecia · Gen 2: WikiDex precision 100 · PokeAPI precision —
+- profecia · Gen 3: WikiDex precision 100 · PokeAPI precision —
+- yo-primero · Gen 4: WikiDex potencia — · PokeAPI potencia 0
+
+## Sin pareja
+
+0 diferencias.
+
+
+## Pokédex regional: corregido con PokeAPI (errata de WikiDex)
+
+26 correcciones.
+
+- arbok · heartgold: WikiDex sin número · PokeAPI 51
+- nidorina · heartgold: WikiDex sin número · PokeAPI 96
+- poliwrath · heartgold: WikiDex sin número · PokeAPI 74
+- victreebel · heartgold: WikiDex sin número · PokeAPI 66
+- slowbro · heartgold: WikiDex sin número · PokeAPI 81
+- flaaffy · heartgold: WikiDex sin número · PokeAPI 54
+- skiploom · heartgold: WikiDex sin número · PokeAPI 68
+- slowking · heartgold: WikiDex sin número · PokeAPI 82
+- pineco · heartgold: WikiDex sin número · PokeAPI 93
+- dunsparce · heartgold: WikiDex sin número · PokeAPI 52
+- steelix · heartgold: WikiDex sin número · PokeAPI 63
+- arbok · soulsilver: WikiDex sin número · PokeAPI 51
+- nidorina · soulsilver: WikiDex sin número · PokeAPI 96
+- poliwrath · soulsilver: WikiDex sin número · PokeAPI 74
+- victreebel · soulsilver: WikiDex sin número · PokeAPI 66
+- slowbro · soulsilver: WikiDex sin número · PokeAPI 81
+- flaaffy · soulsilver: WikiDex sin número · PokeAPI 54
+- skiploom · soulsilver: WikiDex sin número · PokeAPI 68
+- slowking · soulsilver: WikiDex sin número · PokeAPI 82
+- pineco · soulsilver: WikiDex sin número · PokeAPI 93
+- dunsparce · soulsilver: WikiDex sin número · PokeAPI 52
+- steelix · soulsilver: WikiDex sin número · PokeAPI 63
+- drifblim · negro2: WikiDex 208 · PokeAPI 209
+- victini · negro2: WikiDex sin número · PokeAPI 0
+- drifblim · blanco2: WikiDex 208 · PokeAPI 209
+- victini · blanco2: WikiDex sin número · PokeAPI 0
