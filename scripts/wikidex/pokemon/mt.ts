@@ -1,7 +1,7 @@
 import type { GrupoMt, MtJson } from "../../../data/tipos"
 import { enlaces, secciones } from "../wikitext"
-import { limpiar, normalizar, tablas } from "./comun"
-import type { Celda, Resolver } from "./comun"
+import { limpiar, normalizar, tablas } from "../comun"
+import type { Celda, Resolver } from "../comun"
 import { enlaceMovimiento } from "./movimientos"
 
 type Tabla = ReturnType<typeof tablas>[number]

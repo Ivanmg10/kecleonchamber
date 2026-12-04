@@ -1,4 +1,4 @@
-import { mkdir, readdir, rename, rm, writeFile } from "node:fs/promises"
+import { mkdir, readdir, rm } from "node:fs/promises"
 import path from "node:path"
 import { JUEGOS } from "../../../data/juegos"
 import type { ClaveJuego } from "../../../data/juegos"
@@ -8,6 +8,7 @@ import type {
 } from "../../../data/tipos"
 import { crearCliente, normalizarTitulo } from "../client"
 import type { Cliente, PaginaCache } from "../client"
+import { escribirAtomico, json, normalizar } from "../comun"
 import { ejecutarLlm } from "../llm"
 import type { OpcionesLlm } from "../llm"
 import { leerListas } from "../listas"
@@ -16,7 +17,7 @@ import { renderMuestra } from "../muestra"
 import { subpaginas, parsearAprendizaje } from "./aprendizaje"
 import { corregirRegional, cruzar } from "./conflictos"
 import type { CorreccionRegional } from "./conflictos"
-import { juegosDeSufijo, normalizar } from "./comun"
+import { juegosDeSufijo } from "./comun"
 import { parsearEspecie, stats1 } from "./especie"
 import type { EntradaEspecie } from "./especie"
 import { parsearEvolucion } from "./evolucion"
@@ -61,15 +62,6 @@ type Resultado = {
   paginasFaltan: string[]
   ctx: Contexto
 }
-
-async function escribirAtomico(archivo: string, texto: string): Promise<void> {
-  await mkdir(path.dirname(archivo), { recursive: true })
-  const temporal = `${archivo}.tmp`
-  await writeFile(temporal, texto)
-  await rename(temporal, archivo)
-}
-
-const json = (v: unknown) => JSON.stringify(v) + "\n"
 
 /** Juegos en los que existe una forma (paso 6 del brief). */
 function existenciaDe(api: PokeApi, especie: string, def: FormaDef | null, subs: { sufijo: string }[]): (j: ClaveJuego) => boolean {

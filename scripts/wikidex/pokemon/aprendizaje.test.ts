@@ -5,7 +5,7 @@ import { test } from "node:test"
 import type { ClaveJuego } from "../../../data/juegos"
 import { enJuego, genDe } from "../../../data/enJuego"
 import type { Aprendizaje, MtJson } from "../../../data/tipos"
-import { nombres, slug } from "./comun"
+import { nombres, slug } from "../comun"
 import { juegosDeCelda, parsearAprendizaje, parsearNivel, subpaginas } from "./aprendizaje"
 import { FORMAS } from "./formas"
 

@@ -2,7 +2,7 @@ import assert from "node:assert/strict"
 import { readFileSync } from "node:fs"
 import path from "node:path"
 import { test } from "node:test"
-import { nombres, slug } from "./comun"
+import { nombres, slug } from "../comun"
 import { parsearMt } from "./mt"
 
 const fixture = (n: string) => readFileSync(path.join(__dirname, "fixtures", n + ".wikitext"), "utf8")

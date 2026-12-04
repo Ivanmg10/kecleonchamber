@@ -1,7 +1,7 @@
 import type { ClaveJuego } from "../../../data/juegos"
 import { JUEGOS_PRINCIPALES, enJuego, esMarca } from "../../../data/enJuego"
 import type { Movimiento, Pokemon } from "../../../data/tipos"
-import { normalizar } from "./comun"
+import { normalizar } from "../comun"
 import { FORMAS } from "./formas"
 import { idPokemon, numeroRegional, POKEDEX_JUEGO, TIPO_POR_ID, VG_JUEGO } from "./pokeapi"
 import type { Fila, PokeApi } from "./pokeapi"

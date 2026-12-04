@@ -2,7 +2,8 @@ import { createHash } from "node:crypto"
 import { JUEGOS } from "../../../data/juegos"
 import type { Metodo } from "../../../data/tipos"
 import type { TareaLlm, Validacion } from "../llm"
-import { limpiar, normalizar, normalizarTipo, ORDINALES } from "./comun"
+import { limpiar, normalizar, ORDINALES } from "../comun"
+import { normalizarTipo } from "./comun"
 
 export type TipoPendiente = "nota" | "evolucion" | "obtencion"
 export interface Pendiente { id: string; tipo: TipoPendiente; entrada: Record<string, unknown> }

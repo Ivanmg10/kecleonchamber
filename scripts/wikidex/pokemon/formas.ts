@@ -1,4 +1,4 @@
-import { normalizar } from "./comun"
+import { normalizar } from "../comun"
 
 export interface FormaDef { slug: string; forma: string; pokeapi: string; claves: string[]; base: boolean }
 

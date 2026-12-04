@@ -3,7 +3,7 @@ import path from "node:path"
 import type { ClaveJuego } from "../../../data/juegos"
 import type { Tipo } from "../../../data/tipos"
 import { DIR_CACHE, USER_AGENT } from "../client"
-import { normalizar } from "./comun"
+import { normalizar } from "../comun"
 
 export const ARCHIVOS = [
   "version_groups", "pokemon", "pokemon_forms", "pokemon_form_names", "pokemon_species", "pokemon_stats",
