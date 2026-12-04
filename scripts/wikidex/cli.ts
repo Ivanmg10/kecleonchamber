@@ -5,12 +5,13 @@ import { censar, censoMarkdown, leerPaginasCacheadas } from "./censo"
 import { crearCliente } from "./client"
 import { registrarComprobaciones } from "./comprobaciones"
 import { ejecutarGate } from "./gate"
+import { extraerLugares } from "./lugares/extraer"
 import { construirListas, ENTIDADES, leerListas } from "./listas"
 import type { Entidad } from "./listas"
 import { extraerPokemon } from "./pokemon/extraer"
 
 const USO =
-  'Uso: npm run data:wikidex -- <listas|descargar|censo|gate|pokemon> [--entidad <pokemon|movimientos|objetos|lugares|eventos>] [--refrescar "Título"]... [--sin-modelos]'
+  'Uso: npm run data:wikidex -- <listas|descargar|censo|gate|pokemon|lugares> [--entidad <pokemon|movimientos|objetos|lugares|eventos>] [--refrescar "Título"]... [--sin-modelos] [--sin-imagenes]'
 
 async function ordenListas(): Promise<void> {
   const cliente = crearCliente()
@@ -69,6 +70,10 @@ async function ordenPokemon(sinModelos: boolean, refrescar: string[]): Promise<v
   console.log(`peticiones a WikiDex: ${r.peticiones}`)
 }
 
+async function ordenLugares(sinImagenes: boolean, refrescar: string[]): Promise<void> {
+  await extraerLugares({ sinImagenes, refrescar })
+}
+
 async function main(): Promise<void> {
   const { positionals, values } = parseArgs({
     allowPositionals: true,
@@ -76,10 +81,11 @@ async function main(): Promise<void> {
       entidad: { type: "string" },
       refrescar: { type: "string", multiple: true },
       "sin-modelos": { type: "boolean" },
+      "sin-imagenes": { type: "boolean" },
     },
   })
   const orden = positionals[0]
-  if (orden !== "listas" && orden !== "descargar" && orden !== "censo" && orden !== "gate" && orden !== "pokemon") {
+  if (orden !== "listas" && orden !== "descargar" && orden !== "censo" && orden !== "gate" && orden !== "pokemon" && orden !== "lugares") {
     console.log(USO)
     process.exitCode = 1
     return
@@ -103,6 +109,8 @@ async function main(): Promise<void> {
     await ordenCenso()
   } else if (orden === "pokemon") {
     await ordenPokemon(values["sin-modelos"] ?? false, values.refrescar ?? [])
+  } else if (orden === "lugares") {
+    await ordenLugares(values["sin-imagenes"] ?? false, values.refrescar ?? [])
   } else {
     await ordenGate()
   }

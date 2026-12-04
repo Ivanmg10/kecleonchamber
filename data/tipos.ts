@@ -5,6 +5,101 @@ export type { ClaveJuego, Juego } from "./juegos"
 export type Estado = "ok" | "no_disponible" | "sin_datos_en_origen" | "sin_estructurar"
 export interface Fuente { titulo: string; revid: number }
 
+// Las Islas Sete se incluyen en Kanto.
+export type Region = "kanto" | "johto" | "hoenn" | "sinnoh" | "teselia"
+export type TipoLugar = "ruta" | "ciudad" | "pueblo" | "bosque" | "cueva" | "edificio" | "isla" | "gimnasio" | "otro"
+export type Momento = "manana" | "dia" | "noche"
+export type Cana = "vieja" | "buena" | "super"
+export type MetodoEncuentro =
+  | "hierba" | "hierba-oscura" | "hierba-movimiento" | "caminando" | "surfeando" | "surfeando-sombra"
+  | "pescando" | "pescando-sombra" | "buceando" | "nube-polvo" | "charcos" | "aire" | "claro-oculto"
+  | "golpe-cabeza" | "golpe-roca" | "pokeradar" | "manada" | "especial" | "regalo" | "intercambio"
+  | "fosil" | "pokemon-de-n" | "interior-gimnasio"
+
+export interface Encuentro {
+  slug: string | null
+  nombre: string
+  metodo: MetodoEncuentro
+  momento: Momento | null
+  cana: Cana | null
+  nivel: { min: number; max: number } | null
+  nivelTexto: string
+  porcentaje: number | null
+  porcentajeTexto: string
+  condicion: string | null
+}
+
+export interface ObjetoEnLugar {
+  slug: string | null
+  nombre: string
+  descripcion: string
+  oculto: boolean
+  cantidad: number | null
+  recurrente: boolean
+  movimientoMt: string | null
+}
+
+export interface ArticuloTienda {
+  slug: string | null
+  nombre: string
+  precio: number | null
+  moneda: "pm" | "pb" | null
+  precioTexto: string
+  categoria: string
+  movimientoMt: string | null
+}
+
+export interface Tienda { nombre: string; articulos: ArticuloTienda[] }
+
+export interface PokemonDeEntrenador {
+  slug: string | null
+  nombre: string
+  nivel: number | null
+  sexo: "macho" | "hembra" | null
+  objeto: string | null
+  habilidad: string | null
+  movimientos: { slug: string | null; nombre: string }[]
+}
+
+export interface Entrenador {
+  clase: string
+  nombre: string | null
+  especialidad: string | null
+  lider: boolean
+  revancha: boolean
+  dinero: number | null
+  equipo: PokemonDeEntrenador[]
+}
+
+export interface Conexion { slug: string | null; nombre: string; direccion: string | null }
+
+export interface Lugar {
+  slug: string
+  titulo: string
+  nombre: string
+  nombreHispano: string | null
+  tipo: TipoLugar
+  regiones: Region[]
+  descripcion: string
+  conexiones: Conexion[]
+  mapa: string | null
+  imagen: PorJuego<string>
+  encuentros: PorJuego<Encuentro[]>
+  objetos: PorJuego<ObjetoEnLugar[]>
+  tiendas: PorJuego<Tienda[]>
+  entrenadores: PorJuego<Entrenador[]>
+  fuente: Fuente
+}
+
+export interface LugarIndice {
+  slug: string
+  nombre: string
+  tipo: TipoLugar
+  regiones: Region[]
+  juegos: ClaveJuego[]
+  imagen: PorJuego<string>
+}
+
 export type Gen = 1 | 2 | 3 | 4 | 5
 export type ClaveGen = "1" | "2" | "3" | "4" | "5"
 export type Tipo = "normal" | "lucha" | "volador" | "veneno" | "tierra" | "roca" | "bicho" | "fantasma" | "acero"

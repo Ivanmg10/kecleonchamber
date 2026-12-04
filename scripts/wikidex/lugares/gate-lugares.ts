@@ -1,0 +1,224 @@
+import { readFileSync, realpathSync, statSync } from "node:fs"
+import path from "node:path"
+import { JUEGOS_PRINCIPALES, enJuego, esMarca } from "../../../data/enJuego"
+import type { ClaveJuego } from "../../../data/juegos"
+import type { IgualQue, Lugar, LugarIndice, MovimientoIndice, PokemonIndice, PorJuego } from "../../../data/tipos"
+import { registrar } from "../gate"
+import { juegosDeRegiones } from "./comun"
+
+const CAMPOS = ["encuentros", "objetos", "tiendas", "entrenadores", "imagen"] as const
+
+interface Datos {
+  indice: LugarIndice[]
+  lugares: Lugar[]
+  pokemon: Set<string>
+  movimientos: Set<string>
+}
+
+function cargar(dir: string): Datos {
+  function leer<T>(...partes: string[]): T {
+    return JSON.parse(readFileSync(path.join(dir, ...partes), "utf8")) as T
+  }
+  const indice = leer<LugarIndice[]>("lugares.json")
+  return {
+    indice,
+    lugares: indice.map(({ slug }) => leer<Lugar>("lugares", `${slug}.json`)),
+    pokemon: new Set(leer<PokemonIndice[]>("pokemon.json").map(({ slug }) => slug)),
+    movimientos: new Set(leer<MovimientoIndice[]>("movimientos.json").map(({ slug }) => slug)),
+  }
+}
+
+function recuentos({ indice, lugares }: Datos): string[] {
+  const errores: string[] = []
+  if (indice.length !== 567) errores.push(`${indice.length} lugares, esperados 567`)
+  for (const filas of [indice, lugares]) {
+    const slugs = new Set<string>()
+    for (const lugar of filas) {
+      if (slugs.has(lugar.slug)) errores.push(`slug repetido: ${lugar.slug}`)
+      slugs.add(lugar.slug)
+      if (!lugar.regiones.length) errores.push(`${lugar.slug}: regiones vacío`)
+    }
+  }
+  return [...new Set(errores)]
+}
+
+function comprobarJuegos({ indice, lugares }: Datos): string[] {
+  const errores: string[] = []
+  for (const lugar of indice) {
+    const regionales = juegosDeRegiones(lugar.regiones)
+    for (const juego of lugar.juegos) {
+      if (!regionales.includes(juego)) errores.push(`${lugar.slug}: juego no admitido en el índice: ${juego}`)
+    }
+    for (const juego of Object.keys(lugar.imagen)) {
+      if (!JUEGOS_PRINCIPALES.includes(juego as ClaveJuego)) {
+        errores.push(`${lugar.slug}: imagen.${juego} en el índice: fuera de los juegos principales`)
+      }
+    }
+  }
+  for (const lugar of lugares) {
+    const regionales = juegosDeRegiones(lugar.regiones)
+    for (const campo of CAMPOS) {
+      for (const [juego, valor] of Object.entries(lugar[campo])) {
+        const ubicacion = `${lugar.slug}: ${campo}.${juego}`
+        if (!JUEGOS_PRINCIPALES.includes(juego as ClaveJuego)) errores.push(`${ubicacion}: fuera de los juegos principales`)
+        else if (!regionales.includes(juego as ClaveJuego) && (!esMarca(valor) || valor.estado === "sin_estructurar")) {
+          errores.push(`${ubicacion}: bloque fuera de las regiones del lugar`)
+        }
+      }
+    }
+  }
+  return errores
+}
+
+function referencias({ lugares, pokemon, movimientos }: Datos): string[] {
+  const errores = new Set<string>()
+  for (const lugar of lugares) {
+    for (const bloque of Object.values(lugar.encuentros)) {
+      if (!Array.isArray(bloque)) continue
+      for (const encuentro of bloque) {
+        if (encuentro.slug !== null && !pokemon.has(encuentro.slug)) {
+          errores.add(`${lugar.slug}: Pokémon de encuentro inexistente: ${encuentro.slug}`)
+        }
+      }
+    }
+    for (const bloque of Object.values(lugar.entrenadores)) {
+      if (!Array.isArray(bloque)) continue
+      for (const entrenador of bloque) {
+        for (const miembro of entrenador.equipo) {
+          if (miembro.slug !== null && !pokemon.has(miembro.slug)) {
+            errores.add(`${lugar.slug}: Pokémon de equipo inexistente: ${miembro.slug}`)
+          }
+          for (const movimiento of miembro.movimientos) {
+            if (movimiento.slug !== null && !movimientos.has(movimiento.slug)) {
+              errores.add(`${lugar.slug}: movimiento de equipo inexistente: ${movimiento.slug}`)
+            }
+          }
+        }
+      }
+    }
+  }
+  return [...errores]
+}
+
+function imagenes({ indice, lugares }: Datos, dirPublic: string): string[] {
+  const errores: string[] = []
+  const comprobadas = new Map<string, boolean>()
+  function existe(ruta: string): boolean {
+    const anterior = comprobadas.get(ruta)
+    if (anterior !== undefined) return anterior
+    let archivo = false
+    try {
+      const raiz = realpathSync(dirPublic)
+      const destino = realpathSync(path.join(raiz, ruta))
+      const relativa = path.relative(raiz, destino)
+      archivo = relativa !== ".." && !relativa.startsWith(`..${path.sep}`) && !path.isAbsolute(relativa) && statSync(destino).isFile()
+    } catch {
+      // Una ruta inexistente o ilegible falla el gate.
+    }
+    comprobadas.set(ruta, archivo)
+    return archivo
+  }
+  for (const lugar of [...indice, ...lugares]) {
+    const regionales = juegosDeRegiones(lugar.regiones)
+    for (const [juego, ruta] of Object.entries(lugar.imagen)) {
+      if (typeof ruta !== "string") continue
+      if (!regionales.includes(juego as ClaveJuego)) errores.push(`${lugar.slug}: imagen.${juego} en un juego no_disponible`)
+      if (!existe(ruta)) errores.push(`${lugar.slug}: imagen.${juego} no existe bajo ${dirPublic}: ${ruta}`)
+    }
+  }
+  for (const lugar of lugares) {
+    if (lugar.mapa !== null && !existe(lugar.mapa)) errores.push(`${lugar.slug}: mapa no existe bajo ${dirPublic}: ${lugar.mapa}`)
+  }
+  return [...new Set(errores)]
+}
+
+function esIgualQue(valor: unknown): valor is IgualQue {
+  return typeof valor === "object" && valor !== null && "igualQue" in valor
+}
+
+function igualQue({ indice, lugares }: Datos): string[] {
+  const errores: string[] = []
+  function comprobar(slug: string, campo: string, valores: PorJuego<unknown>): void {
+    for (const [juego, valor] of Object.entries(valores)) {
+      if (!esIgualQue(valor)) continue
+      const ubicacion = `${slug}: ${campo}.${juego}`
+      const destino = valores[valor.igualQue]
+      if (valor.igualQue === juego) errores.push(`${ubicacion}: igualQue apunta a sí mismo`)
+      else if (esIgualQue(destino)) errores.push(`${ubicacion}: igualQue encadenado hacia ${valor.igualQue}`)
+      else if (!JUEGOS_PRINCIPALES.includes(valor.igualQue) || destino === undefined || esMarca(destino)) {
+        errores.push(`${ubicacion}: igualQue sin bloque de destino en ${valor.igualQue}`)
+      }
+      if (campo === "imagen") errores.push(`${ubicacion}: imagen con igualQue`)
+    }
+  }
+  for (const lugar of lugares) {
+    for (const campo of CAMPOS) comprobar(lugar.slug, campo, lugar[campo])
+  }
+  for (const lugar of indice) comprobar(lugar.slug, "imagen", lugar.imagen)
+  return [...new Set(errores)]
+}
+
+function bloqueEn<T>(campo: PorJuego<T> | undefined, juego: ClaveJuego): T | undefined {
+  if (!campo) return undefined
+  try {
+    const valor = enJuego(campo, juego)
+    return esMarca(valor) ? undefined : valor
+  } catch {
+    // Los destinos inválidos se señalan en la comprobación de igualQue.
+    return undefined
+  }
+}
+
+function casosFijos({ lugares }: Datos): string[] {
+  const errores: string[] = []
+  const ruta104 = lugares.find((lugar) => lugar.slug === "ruta-104")
+  const encuentros = bloqueEn(ruta104?.encuentros, "esmeralda") ?? []
+  if (encuentros.length !== 10 || encuentros.filter((e) => e.metodo === "hierba").length !== 5
+    || encuentros.filter((e) => e.metodo === "surfeando").length !== 2
+    || encuentros.filter((e) => e.metodo === "pescando" && e.cana !== null).length !== 3) {
+    errores.push("Ruta 104 en Esmeralda: se esperaban 5 encuentros de hierba, 2 de surf y 3 de caña")
+  }
+  if (bloqueEn(ruta104?.objetos, "esmeralda")?.length !== 26) errores.push("Ruta 104 en Esmeralda: se esperaban 26 objetos")
+  if (ruta104?.imagen.esmeralda !== "/wikidex/lugares/ruta-104.png") errores.push("Ruta 104 en Esmeralda: imagen incorrecta")
+
+  const gimnasio = lugares.find((lugar) => lugar.slug === "gimnasio-de-ciudad-plateada")
+  const brock = bloqueEn(gimnasio?.entrenadores, "rojo")?.find((entrenador) =>
+    entrenador.clase === "Brock" || entrenador.nombre === "Brock",
+  )
+  if (!brock?.lider || brock.dinero !== 1386 || brock.equipo.length !== 2
+    || !brock.equipo.some((p) => p.slug === "geodude" && p.nivel === 12)
+    || !brock.equipo.some((p) => p.slug === "onix" && p.nivel === 14)) {
+    errores.push("Brock en Rojo: se esperaba un líder con 1386, Geodude al nivel 12 y Onix al nivel 14")
+  }
+
+  const teselia = lugares.find((lugar) => lugar.slug === "ruta-1-teselia")
+  for (const juego of ["negro", "blanco", "negro2", "blanco2"] as const) {
+    const imagen = teselia?.imagen[juego]
+    if (juego === "negro" || juego === "blanco" ? typeof imagen !== "string"
+      : !esMarca(imagen) || imagen.estado !== "sin_datos_en_origen") {
+      errores.push(`Ruta 1 (Teselia): imagen incorrecta en ${juego}`)
+    }
+  }
+  return errores
+}
+
+export function registrarLugares(dirData = "data", dirPublic = "public"): void {
+  let datos: Datos | undefined
+  let fallo: string | undefined
+  const con = (comprobar: (datos: Datos) => string[]) => () => {
+    if (!datos && fallo === undefined) {
+      try {
+        datos = cargar(dirData)
+      } catch (e) {
+        fallo = `no se pueden leer los datos: ${(e as Error).message}`
+      }
+    }
+    return datos ? comprobar(datos) : [fallo!]
+  }
+  registrar("lugares · recuentos", con(recuentos))
+  registrar("lugares · juegos", con(comprobarJuegos))
+  registrar("lugares · referencias", con(referencias))
+  registrar("lugares · imágenes", con((datos) => imagenes(datos, dirPublic)))
+  registrar("lugares · igualQue", con(igualQue))
+  registrar("lugares · casos fijos", con(casosFijos))
+}

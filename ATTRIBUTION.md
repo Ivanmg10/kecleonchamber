@@ -13,6 +13,9 @@ Game Freak, Creatures Inc. ni The Pokémon Company.
   de su página de origen y el id de revisión. Los archivos de `scripts/wikidex/fixtures/` y
   `scripts/wikidex/pokemon/fixtures/` (salvo `pokeapi/`) son copias literales de páginas de
   WikiDex, con la misma licencia.
+- Las imágenes de localización de `public/wikidex/` se descargan de WikiDex.
+  Su contenido se publica bajo **CC BY-SA 3.0**. Las capturas de pantalla son
+  © Nintendo/Creatures Inc./GAME FREAK.
 
 ## Datos estructurados
 
