@@ -1,4 +1,5 @@
 import { ABREVIATURAS, JUEGOS } from "../../data/juegos"
+import { registrarEventos } from "./eventos/gate-eventos"
 import { registrar } from "./gate"
 import { registrarLugares } from "./lugares/gate-lugares"
 import { registrarPokemon } from "./pokemon/gate-pokemon"
@@ -31,4 +32,5 @@ export function registrarComprobaciones(dirData?: string): void {
   registrar("catálogo de juegos", comprobarCatalogoJuegos)
   registrarPokemon(dirData)
   registrarLugares(dirData)
+  registrarEventos(dirData)
 }

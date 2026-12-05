@@ -70,7 +70,7 @@ function compactarNombre(normalizado: string): string {
   return normalizado.replace(/[ .-]/g, "")
 }
 
-async function cargarResolutores(dirData: string, avisos: string[]) {
+export async function cargarResolutores(dirData: string, avisos: string[]) {
   const pokemon = await leerJson<PokemonIndice[]>(path.join(dirData, "pokemon.json"))
   const nombresPokemon = new Map(pokemon.map((p) => [normalizar(p.nombre), p.slug]))
   const slugsPokemon = new Set(pokemon.map((p) => p.slug))

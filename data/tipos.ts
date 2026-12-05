@@ -193,3 +193,39 @@ export interface PokemonIndice {
 }
 export interface MovimientoIndice { slug: string; nombre: string; nombrePorGen: PorGen<string>; porGen: PorGen<DatosMov> }
 export type MtJson = Record<GrupoMt, [string, string][]> // [código, slug del movimiento]
+
+export type RegionEvento = "japon" | "europa" | "america"
+export type FechaEvento = { texto: string } | { estado: "no_realizado" } | { estado: "sin_datos_en_origen" }
+
+export interface PokemonDeEvento {
+  slug: string | null
+  nombre: string
+  regiones: RegionEvento[]
+  variocolor: boolean
+  nivel: number | null
+  nivelTexto: string
+  sexo: "macho" | "hembra" | "ambos" | null
+  ball: string | null
+  objeto: string | null
+  eo: string[]
+  id: string[]
+  naturaleza: string | null
+  habilidad: string[]
+  movimientos: { slug: string | null; nombre: string }[]
+  cinta: string | null
+  origen: "ficha" | "pagina" | "modelo"
+}
+
+export interface Evento {
+  id: string
+  gen: 3 | 4 | 5
+  nombre: string
+  año: number | null
+  juegos: ClaveJuego[] | { estado: "sin_datos_en_origen" }
+  fechas: Record<RegionEvento, FechaEvento>
+  descripcion: string
+  pokemon: PokemonDeEvento[] | { estado: "sin_estructurar"; texto: string }
+  paginaDedicada: string | null
+  fuente: Fuente
+  fuentePagina: Fuente | null
+}
