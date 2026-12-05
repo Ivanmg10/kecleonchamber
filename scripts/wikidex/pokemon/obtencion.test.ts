@@ -2,12 +2,52 @@ import assert from "node:assert/strict"
 import { readFileSync } from "node:fs"
 import path from "node:path"
 import { test } from "node:test"
-import { parsearObtencion } from "./obtencion"
+import { mapaLugares } from "../lugares/comun"
+import { destinosObtencion, parsearObtencion } from "./obtencion"
 import { nuevoContexto } from "./respuestas"
 import type { RespuestaVia } from "./respuestas"
 
 const entrada = (titulo: string) => ({ titulo, revid: 1, wikitext: readFileSync(path.join(__dirname, "fixtures", titulo + ".wikitext"), "utf8") })
-const lugares = new Set(["zona safari (johto)", "guarida dragon", "ruta 45"])
+const lugares = new Map([
+  ["zona safari (johto)", "Zona Safari (Johto)"], ["guarida dragon", "Guarida Dragón"], ["ruta 45", "Ruta 45"],
+])
+
+test("los destinos solo se buscan en campos de juegos soportados de la primera plantilla", () => {
+  const e = {
+    titulo: "Ejemplo", revid: 1,
+    wikitext: [
+      "{{Localización|Rojo=* '''Salvaje:''' [[Monte Moon]], [[Ruta 45]].|azulJP=[[Isla sin soporte]]}}",
+      "{{Localización|rojo=[[Ruta de otra plantilla]]}}",
+      "{{Localización en otros videojuegos|xd=Como Pokémon oscuro en [[Isla Tempesta]].|ranger=[[Bosque sin soporte]]}}",
+      "{{Localización en otros videojuegos|colosseum=[[Ciudad de otra plantilla]]}}",
+    ].join("\n"),
+  }
+  assert.deepEqual(destinosObtencion([e], lugares), ["Monte Moon", "Isla Tempesta"])
+})
+
+test("Zubat: los candidatos de Salvaje en Rojo conservan los títulos canónicos", () => {
+  const titulos = [
+    "Monte Luna/Monte Moon", "Túnel de Roca/Túnel Roca", "Islas Espuma", "Ruta de la Victoria/Calle Victoria (Kanto)",
+  ]
+  const { mapa } = mapaLugares(titulos.map((titulo) => ({ titulo, slug: titulo })), new Map())
+  const { rojo } = parsearObtencion(entrada("Zubat"), nuevoContexto(), mapa, 1)
+  assert.ok("vias" in rojo)
+  assert.deepEqual(rojo.vias.find(({ metodo }) => metodo === "salvaje")?.lugares, titulos)
+})
+
+test("la obtención resuelve mitades y redirecciones sin repetir el título canónico", () => {
+  const e = {
+    titulo: "Ejemplo", revid: 1,
+    wikitext: "{{Localización|rojo=* '''Salvaje:''' [[Bahía vieja]], [[Monte Moon]], [[Monte Luna/Monte Moon]], [[Bahía]].}}",
+  }
+  const mapa = new Map([
+    ["bahia vieja", "Bahía"], ["bahia", "Bahía"],
+    ["monte moon", "Monte Luna/Monte Moon"], ["monte luna/monte moon", "Monte Luna/Monte Moon"],
+  ])
+  const { rojo } = parsearObtencion(e, nuevoContexto(), mapa, 1)
+  assert.ok("vias" in rojo)
+  assert.deepEqual(rojo.vias[0].lugares, ["Bahía", "Monte Luna/Monte Moon"])
+})
 
 test("Charmander: alias, Especial al modelo y respuesta inyectada", () => {
   const e = entrada("Charmander")

@@ -87,7 +87,7 @@ test("un igualQue encadenado da error", async (t) => {
 
 test("Jirachi: XD remite a Colosseum y el gate acepta igualQue", async (t) => {
   const ctx = nuevoContexto()
-  const obtencion = parsearObtencion({ titulo: "Jirachi", revid: 1, wikitext: fixture("Jirachi") }, ctx, new Set(), 3)
+  const obtencion = parsearObtencion({ titulo: "Jirachi", revid: 1, wikitext: fixture("Jirachi") }, ctx, new Map(), 3)
   assert.deepEqual(obtencion.xd, { igualQue: "colosseum" })
   const colosseum = enJuego(obtencion, "colosseum")
   assert.ok("vias" in colosseum)

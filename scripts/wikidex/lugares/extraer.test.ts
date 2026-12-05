@@ -7,8 +7,38 @@ import { enJuego, JUEGOS_PRINCIPALES } from "../../../data/enJuego"
 import type { Lugar, LugarIndice, Movimiento } from "../../../data/tipos"
 import type { Cliente, PaginaCache } from "../client"
 import { ejecutarGate, limpiarRegistro } from "../gate"
-import { extraerLugares } from "./extraer"
+import { cargarResolutores, extraerLugares } from "./extraer"
 import { registrarLugares } from "./gate-lugares"
+
+test("los resolutores prefieren la forma base y los nombres principales de movimientos", async (t) => {
+  const dir = await mkdtemp(path.join(tmpdir(), "wikidex-resolutores-"))
+  t.after(() => rm(dir, { recursive: true, force: true }))
+  await mkdir(path.join(dir, "pokemon"))
+  await mkdir(path.join(dir, "movimientos"))
+  await writeFile(path.join(dir, "pokemon.json"), JSON.stringify([
+    { nombre: "Shaymin", slug: "shaymin", especie: "shaymin" },
+    { nombre: "Shaymin", slug: "shaymin-cielo", especie: "shaymin" },
+    { nombre: "Otra forma", slug: "primera", especie: "otra" },
+    { nombre: "Otra forma", slug: "segunda", especie: "otra" },
+  ]))
+  for (const [slug, nombre, hispano] of [
+    ["ciclon", "Ciclón", "Tornado"], ["tornado", "Tornado", "Ráfaga de Aire"], ["otro", "Otro", "Otro alias"],
+  ]) {
+    await writeFile(path.join(dir, "movimientos", slug + ".json"), JSON.stringify({
+      slug, nombre, nombreActual: nombre, nombreHispano: hispano, nombrePorGen: { 1: "Nombre común" },
+      fuente: { titulo: `${hispano}/${nombre}` },
+    }))
+  }
+  const avisos: string[] = []
+  const { resolverPokemon, resolverMovimiento } = await cargarResolutores(dir, avisos)
+  assert.equal(resolverPokemon("Shaymin"), "shaymin")
+  assert.equal(resolverPokemon("Otra forma"), "primera")
+  assert.equal(resolverMovimiento("Tornado"), "tornado")
+  assert.equal(resolverMovimiento("Ciclón"), "ciclon")
+  assert.equal(resolverMovimiento("Tor-nado"), "tornado")
+  assert(avisos.some((aviso) => /Movimiento «nombre comun» ambiguo/.test(aviso)))
+  assert(!avisos.some((aviso) => /«(?:tornado|ciclon)»/.test(aviso)))
+})
 
 const fixtures = [
   ["Ruta 104", "Ruta_104", "Rutas de Hoenn"],
@@ -107,7 +137,9 @@ test("extrae las fixtures sin peticiones, compacta bloques y borra los JSON sobr
     await writeFile(path.join(dirPublic, "wikidex/lugares", archivo), "")
   }
 
-  await extraerLugares({ dirData, dirInforme, dirPublic, sinImagenes: true, cliente, paginas, listas, categorias })
+  const aliasObjetos = new Map([["pokeball", "poke-ball"]])
+  await writeFile(path.join(dirData, "objetos.json"), '[{"slug":"poke-ball"}]')
+  await extraerLugares({ dirData, dirInforme, dirPublic, sinImagenes: true, cliente, paginas, listas, categorias, aliasObjetos })
 
   async function leer<T>(archivo: string): Promise<T> {
     return JSON.parse(await readFile(path.join(dirData, archivo), "utf8")) as T
@@ -138,6 +170,14 @@ test("extrae las fixtures sin peticiones, compacta bloques y borra los JSON sobr
     assert.equal(ruta.imagen[juego], "/wikidex/lugares/ruta-104.png")
   }
   assert.equal(ruta.mapa, "/wikidex/lugares/ruta-104-mapa.gif")
+  const objetosRuta = enJuego(ruta.objetos, "rubi")
+  assert(Array.isArray(objetosRuta))
+  assert.equal(objetosRuta.find(({ nombre }) => nombre === "Poké Ball")?.slug, "poke-ball")
+  assert.equal(objetosRuta.find(({ nombre }) => nombre === "Poción")?.slug, null)
+  const ciudad = await leer<Lugar>("lugares/ciudad-plateada.json")
+  const tiendas = enJuego(ciudad.tiendas, "rojo")
+  assert(Array.isArray(tiendas))
+  assert.equal(tiendas.flatMap(({ articulos }) => articulos).find(({ nombre }) => nombre === "Poké Ball")?.slug, "poke-ball")
   assert.deepEqual(indice.find((lugar) => lugar.slug === ruta.slug)?.juegos, ["rubi", "zafiro", "esmeralda"])
 
   const multirregional = await leer<Lugar>("lugares/centro-pokemon.json")

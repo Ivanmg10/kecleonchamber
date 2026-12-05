@@ -73,6 +73,7 @@ test("extrae Aura, separa las tiendas y reconoce XD en el enlace introductorio d
   const cliente = crearCliente({ dirCache: path.join(dir, "cache"), fetch: async () => { throw new Error("Petición inesperada") } })
   await extraerLugares({
     dirData: dir, dirInforme: dir, dirPublic: dir, sinImagenes: true, cliente, paginas,
+    aliasObjetos: new Map(),
     listas: { lugares: [], pokemon: [], movimientos: [], objetos: [], eventos: [] },
     categorias: { "Lugares de Aura": titulos },
   })

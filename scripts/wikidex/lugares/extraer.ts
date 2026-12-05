@@ -10,6 +10,8 @@ import type { Resolver } from "../comun"
 import { leerListas } from "../listas"
 import type { Entidad } from "../listas"
 import { renderMuestra } from "../muestra"
+import { resolverObjeto } from "../objetos/alias"
+import { cargarAliasObjetos } from "../objetos/catalogo"
 import { enlaces, plantillas, plantillasLlamadas, secciones } from "../wikitext"
 import { CATEGORIAS_LUGAR, JUEGOS_AURA, REGION_JUEGOS, juegosDeRegiones, juegosDeTitulo, juegosMasAntiguos, regionDeCategoria, tipoDeCategoria } from "./comun"
 import type { ContextoLugar } from "./comun"
@@ -29,6 +31,7 @@ export interface OpcionesExtraccionLugares {
   listas?: Record<Entidad, string[]>
   categorias?: Record<string, string[]>
   paginas?: Map<string, PaginaCache>
+  aliasObjetos?: Map<string, string>
 }
 
 const REGIONES = Object.keys(REGION_JUEGOS) as Region[]
@@ -84,7 +87,12 @@ function compactarNombre(normalizado: string): string {
 
 export async function cargarResolutores(dirData: string, avisos: string[]) {
   const pokemon = await leerJson<PokemonIndice[]>(path.join(dirData, "pokemon.json"))
-  const nombresPokemon = new Map(pokemon.map((p) => [normalizar(p.nombre), p.slug]))
+  const nombresPokemon = new Map<string, PokemonIndice>()
+  for (const p of pokemon) {
+    const clave = normalizar(p.nombre)
+    const anterior = nombresPokemon.get(clave)
+    if (!anterior || (p.slug === p.especie && anterior.slug !== anterior.especie)) nombresPokemon.set(clave, p)
+  }
   const slugsPokemon = new Set(pokemon.map((p) => p.slug))
   const archivosPokemon = await readdir(path.join(dirData, "pokemon"), { withFileTypes: true })
     .catch((error: NodeJS.ErrnoException) => {
@@ -98,7 +106,7 @@ export async function cargarResolutores(dirData: string, avisos: string[]) {
     let clave = normalizar(texto)
     while (clave) {
       const porNombre = nombresPokemon.get(clave)
-      if (porNombre !== undefined) return porNombre
+      if (porNombre !== undefined) return porNombre.slug
       const candidato = slug(clave)
       if (slugsPokemon.has(candidato)) return candidato
       // Si falla el título completo, cada mitad conserva su turno de búsqueda.
@@ -115,33 +123,44 @@ export async function cargarResolutores(dirData: string, avisos: string[]) {
   const movimientos: Movimiento[] = []
   for (const archivo of archivos) movimientos.push(await leerJson<Movimiento>(path.join(dirMovimientos, archivo.name)))
   movimientos.sort((a, b) => a.slug.localeCompare(b.slug))
-  const indice = new Map<string, string>()
-  const compactos = new Map<string, string | null>()
-  for (const mov of movimientos) {
-    const { nombre, hispano } = nombres(mov.fuente.titulo)
-    const alias = new Set([mov.nombre, mov.nombreActual, mov.nombreHispano, nombre, hispano, ...Object.values(mov.nombrePorGen)]
-      .filter((valor): valor is string => typeof valor === "string")
-      .map(normalizar)
-      .filter(Boolean))
-    for (const clave of alias) {
-      const anterior = indice.get(clave)
-      if (anterior === undefined) indice.set(clave, mov.slug)
-      else if (anterior !== mov.slug) avisos.push(`Movimiento «${clave}» ambiguo entre ${anterior} y ${mov.slug}. Se usa ${anterior}`)
-      const compacta = compactarNombre(clave)
-      if (!compacta) continue
-      const previo = compactos.get(compacta)
-      if (previo === undefined) compactos.set(compacta, mov.slug)
-      else if (previo !== null && previo !== mov.slug) {
-        compactos.set(compacta, null)
-        avisos.push(`Clave compacta de movimiento «${compacta}» ambigua entre ${previo} y ${mov.slug}. Se omite`)
+  const niveles = [false, true].map((hispanos) => {
+    const indice = new Map<string, string>()
+    const compactos = new Map<string, string | null>()
+    for (const mov of movimientos) {
+      const { nombre, hispano } = nombres(mov.fuente.titulo)
+      const valores = hispanos ? [mov.nombreHispano, hispano]
+        : [mov.nombre, mov.nombreActual, nombre, ...Object.values(mov.nombrePorGen)]
+      const alias = new Set(valores.filter((valor): valor is string => typeof valor === "string").map(normalizar).filter(Boolean))
+      for (const clave of alias) {
+        const anterior = indice.get(clave)
+        if (anterior === undefined) indice.set(clave, mov.slug)
+        else if (anterior !== mov.slug) avisos.push(`Movimiento «${clave}» ambiguo entre ${anterior} y ${mov.slug}. Se usa ${anterior}`)
+        const compacta = compactarNombre(clave)
+        if (!compacta) continue
+        const previo = compactos.get(compacta)
+        if (previo === undefined) compactos.set(compacta, mov.slug)
+        else if (previo !== null && previo !== mov.slug) {
+          compactos.set(compacta, null)
+          avisos.push(`Clave compacta de movimiento «${compacta}» ambigua entre ${previo} y ${mov.slug}. Se omite`)
+        }
       }
     }
-  }
-  const resolverExacto = resolverConTituloDoble((texto) => indice.get(normalizar(texto)) ?? null)
-  const resolverCompacto = resolverConTituloDoble((texto) => compactos.get(compactarNombre(normalizar(texto))) ?? null)
+    return { indice, compactos }
+  })
+  const [principal, hispano] = niveles
+  const exacto = (indice: Map<string, string>) => resolverConTituloDoble((texto) => indice.get(normalizar(texto)) ?? null)
+  const compacto = (compactos: Map<string, string | null>, previos?: Map<string, string | null>) => resolverConTituloDoble((texto) => {
+    const clave = compactarNombre(normalizar(texto))
+    return previos?.has(clave) ? null : compactos.get(clave) ?? null
+  })
+  const resolverPrincipal = exacto(principal.indice)
+  const resolverPrincipalCompacto = compacto(principal.compactos)
+  const resolverHispano = exacto(hispano.indice)
+  const resolverHispanoCompacto = compacto(hispano.compactos, principal.compactos)
   return {
     resolverPokemon,
-    resolverMovimiento: (texto: string) => resolverExacto(texto) ?? resolverCompacto(texto),
+    resolverMovimiento: (texto: string) => resolverPrincipal(texto) ?? resolverPrincipalCompacto(texto)
+      ?? resolverHispano(texto) ?? resolverHispanoCompacto(texto),
   }
 }
 
@@ -210,7 +229,7 @@ async function imagenesLocales(archivos: readonly string[], dirPublic: string) {
 
 function informe(lugares: Lugar[], avisos: string[], movimientosSinResolver: Set<string>, imagenesFallidas: string[],
   paginasQueFaltan: string[], multirregionales: string[], juegosFuera: string[], sinPresencia: string[],
-  aura: PaginaAura[]): string {
+  aura: PaginaAura[], objetosResueltos: number, objetosSinResolver: ReadonlyMap<string, number>): string {
   const porTipo = new Map<TipoLugar, number>()
   for (const lugar of lugares) porTipo.set(lugar.tipo, (porTipo.get(lugar.tipo) ?? 0) + 1)
   const lineas = ["# Localizaciones de WikiDex", "", `Lugares: ${lugares.length}`, "", "## Por tipo", ""]
@@ -248,6 +267,12 @@ function informe(lugares: Lugar[], avisos: string[], movimientosSinResolver: Set
   const fallosMovimiento = avisos.filter((aviso) => aviso.includes(": movimiento sin resolver "))
   fallosMovimiento.forEach((aviso) => pendientes.delete(aviso))
   listar(`Movimientos sin resolver (${fallosMovimiento.length} apariciones), nombres distintos`, [...movimientosSinResolver].sort())
+  const totalSinResolver = [...objetosSinResolver.values()].reduce((total, n) => total + n, 0)
+  lineas.push("", "## Slugs de objetos y artículos de tienda", "",
+    `- Resueltos: ${objetosResueltos}`, `- Sin resolver: ${totalSinResolver}`)
+  listar("Nombres de objetos sin resolver más frecuentes", [...objetosSinResolver]
+    .sort(([a, na], [b, nb]) => nb - na || a.localeCompare(b, "es"))
+    .slice(0, 20).map(([nombre, n]) => `${nombre}: ${n}`))
   listarAvisos("Bloques asignados a los juegos del lugar por no tener sección que lo diga", /asignad[oa]s? a los juegos del lugar/)
   listarAvisos("Secciones cuyo título no se pudo repartir", /encuentros sin juegos|sin sección que diga el juego/)
   listarAvisos("Cabeceras y abreviaturas desconocidas", /(?:cabecera|abreviatura).*desconocida|campo de imagen descartado/)
@@ -386,13 +411,27 @@ export async function extraerLugares(op: OpcionesExtraccionLugares = {}): Promis
     archivosPorLugar.set(lugar, { imagenes, mapa: datos.mapa, juegosDelLugar })
   }
 
+  let objetosResueltos = 0
+  const objetosSinResolver = new Map<string, number>()
   const escribirInforme = (fallos: string[]) => escribirAtomico(
     path.join(dirInforme, "lugares.md"),
-    informe(lugares, avisos, movimientosSinResolver, fallos, faltan, multirregionales, juegosFuera, sinPresencia, paginasAura),
+    informe(lugares, avisos, movimientosSinResolver, fallos, faltan, multirregionales, juegosFuera, sinPresencia, paginasAura,
+      objetosResueltos, objetosSinResolver),
   )
   if (faltan.length) {
     await escribirInforme([])
     throw new Error(`Faltan ${faltan.length} páginas de lugares: ${faltan.slice(0, 10).join(", ")}`)
+  }
+
+  const filasObjeto = lugares.flatMap(({ objetos, tiendas }) => [
+    ...Object.values(objetos).flatMap((bloque) => Array.isArray(bloque) ? bloque : []),
+    ...Object.values(tiendas).flatMap((bloque) => Array.isArray(bloque) ? bloque.flatMap(({ articulos }) => articulos) : []),
+  ])
+  const alias = op.aliasObjetos ?? (await cargarAliasObjetos(cliente, filasObjeto.map(({ nombre }) => nombre))).alias
+  for (const fila of new Set(filasObjeto)) fila.slug = resolverObjeto(alias, fila)
+  for (const fila of filasObjeto) {
+    if (fila.slug !== null) objetosResueltos++
+    else objetosSinResolver.set(fila.nombre, (objetosSinResolver.get(fila.nombre) ?? 0) + 1)
   }
 
   const { rutas, fallos } = op.sinImagenes

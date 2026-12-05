@@ -26,7 +26,9 @@ test("el gate detecta una imagen fuera de región, una cadena y un Pokémon inex
       zafiro: { igualQue: "rubi" },
       esmeralda: { igualQue: "zafiro" },
     },
-    objetos: {}, tiendas: {}, entrenadores: {},
+    objetos: { rubi: [{ slug: "objeto-inexistente" }, { slug: "pocion" }, { slug: null }] },
+    tiendas: { rubi: [{ articulos: [{ slug: "articulo-inexistente" }] }] },
+    entrenadores: {},
   }
   await mkdir(path.join(data, "lugares"), { recursive: true })
   await mkdir(path.join(publico, "wikidex/lugares"), { recursive: true })
@@ -37,8 +39,17 @@ test("el gate detecta una imagen fuera de región, una cadena y un Pokémon inex
   await writeFile(path.join(data, "movimientos.json"), "[]")
 
   assert(await ejecutarGate() > 0)
+  assert.match(log.mock.calls.map(({ arguments: args }) => args.join(" ")).join("\n"),
+    /Falta .*objetos\.json/)
+  await writeFile(path.join(data, "objetos.json"), '[{"slug":"pocion"}]')
+  limpiarRegistro()
+  registrarLugares(data, publico)
+  assert(await ejecutarGate() > 0)
   const salida = log.mock.calls.map(({ arguments: args }) => args.join(" ")).join("\n")
   assert.match(salida, /lugares · imágenes[\s\S]*imagen\.rojo.*no_disponible/)
   assert.match(salida, /lugares · igualQue[\s\S]*encuentros\.esmeralda.*encadenado/)
   assert.match(salida, /lugares · referencias[\s\S]*pokemon-inexistente/)
+  assert.match(salida, /objeto de lugar inexistente: objeto-inexistente/)
+  assert.match(salida, /artículo de tienda inexistente: articulo-inexistente/)
+  assert.doesNotMatch(salida, /inexistente: (?:pocion|null)/)
 })

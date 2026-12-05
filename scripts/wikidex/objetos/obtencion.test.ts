@@ -20,10 +20,18 @@ test("agrupa las viñetas de MT001 por juego y descarta los bloques fuera de alc
     ["heartgold", "soulsilver"],
     ["negro", "blanco"],
     ["negro2", "blanco2"],
+    ["colosseum"],
+    ["xd"],
   ])
   assert.equal(bloques[0].vinetas.length, 2)
   assert.equal(sinJuego.length, 0)
-  assert.equal(bloques.at(-1)?.linea, "; [[Pokémon Negro 2 y Pokémon Blanco 2]]")
+  assert.deepEqual(bloques[8].vinetas, [
+    "Como recompensa por superar el primer torneo del [[Coliseo Pirita]].",
+  ])
+  assert.deepEqual(bloques[9].vinetas, [
+    "Como recompensa por superar el reto del [[disco de combate 21]].",
+    "Recogida por un Pokémon con la habilidad [[recogida]] (al nivel 71-90 con 1% de probabilidad de que la recoja).",
+  ])
   assert(!desconocidas.includes("; [[Pokémon X y Pokémon Y]]"))
 })
 
@@ -52,7 +60,7 @@ test("las cabeceras abren y cierran bloques y las líneas desconocidas descartan
     "=== [[Pokémon Rojo]] ===",
     "* Rojo",
     "=== [[Pokémon Colosseum]] ===",
-    "* Descartada",
+    "* Colosseum",
     "=== [[Pokémon X y Pokémon Y]] ===",
     "* Descartada de sexta generación",
     "=== En otros videojuegos ===",
@@ -62,10 +70,42 @@ test("las cabeceras abren y cierran bloques y las líneas desconocidas descartan
   ].join("\n"))
   assert.deepEqual(bloques.map(({ juegos, vinetas }) => ({ juegos, vinetas })), [
     { juegos: ["rojo"], vinetas: ["Rojo"] },
+    { juegos: ["colosseum"], vinetas: ["Colosseum"] },
   ])
   assert.deepEqual(sinJuego, ["Sin juego"])
   assert.equal(desconocidas.length, 1)
   assert.match(desconocidas[0], /Juego desconocido/)
+})
+
+test("Saco bayas conserva la definición bajo la cabecera de Rojo Fuego y Verde Hoja", () => {
+  const { bloques } = bloquesObtencion(fixture("Saco_bayas"))
+  assert.deepEqual(bloques.map(({ juegos, vinetas }) => ({ juegos, vinetas })), [{
+    juegos: ["rojofuego", "verdehoja"],
+    vinetas: ["Se consigue automáticamente la primera vez que el jugador obtenga una baya."],
+  }])
+})
+
+test("Cupón 1 conserva la viñeta de obtención sin añadir el diálogo al texto", () => {
+  const { bloques } = bloquesObtencion(fixture("Cupón_1"))
+  assert.deepEqual(bloques.map(({ juegos, vinetas }) => ({ juegos, vinetas })), [{
+    juegos: ["diamante", "perla", "platino"],
+    vinetas: ["Lo entrega el [[payaso]] que se encuentra detrás del [[Centro Pokémon]] de [[Ciudad Jubileo]] al responder ''Sí'' a su pregunta. El payaso dice lo siguiente:"],
+  }])
+})
+
+test("solo una sangría simple antes de la primera viñeta cuenta como definición", () => {
+  const { bloques } = bloquesObtencion([
+    "== Obtención ==",
+    "; Pokémon Oro",
+    ":: Doble antes",
+    ": Definición",
+    "* Viñeta",
+    ": Simple después",
+    ":: Doble después",
+    "; Pokémon Cristal",
+    ": Nueva definición",
+  ].join("\n"))
+  assert.deepEqual(bloques.map(({ vinetas }) => vinetas), [["Definición", "Viñeta"], ["Nueva definición"]])
 })
 
 test("reconoce tiendas, recogida y canjes y deja las demás viñetas sin resolver", () => {

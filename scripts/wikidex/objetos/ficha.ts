@@ -27,7 +27,7 @@ export function infoboxDe(wikitexto: string): { tipo: Infobox; campos: Record<st
   return infobox && { tipo: infobox.tipo, campos: infobox.campos }
 }
 
-function codigoDe(titulo: string): string | null {
+export function codigoDe(titulo: string): string | null {
   const codigo = /^(MT|MO)0*(\d+)$/.exec(titulo)
   return codigo ? codigo[1] + codigo[2].padStart(2, "0") : null
 }

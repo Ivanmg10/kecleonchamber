@@ -346,3 +346,12 @@ export function crearCliente(op: OpcionesCliente = {}): Cliente {
     deCache: () => servidasDeCache,
   }
 }
+
+export function titulosFinales(paginas: ReadonlyMap<string, PaginaCache>, pedidos: string[]): Map<string, string> {
+  const redirecciones = new Map<string, string>()
+  for (const pedido of pedidos) {
+    const pagina = paginas.get(normalizarTitulo(pedido))
+    if (pagina && !("falta" in pagina)) redirecciones.set(pedido, pagina.titulo)
+  }
+  return redirecciones
+}

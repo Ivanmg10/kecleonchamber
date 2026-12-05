@@ -2,7 +2,7 @@ import { readFileSync, realpathSync, statSync } from "node:fs"
 import path from "node:path"
 import { JUEGOS_PRINCIPALES, enJuego, esMarca } from "../../../data/enJuego"
 import type { ClaveJuego } from "../../../data/juegos"
-import type { IgualQue, Lugar, LugarIndice, MovimientoIndice, PokemonIndice, PorJuego } from "../../../data/tipos"
+import type { IgualQue, Lugar, LugarIndice, MovimientoIndice, ObjetoIndice, PokemonIndice, PorJuego } from "../../../data/tipos"
 import { registrar } from "../gate"
 import { JUEGOS_AURA, juegosDeRegiones } from "./comun"
 import { entrenadoresDeAura, oscurosDistintos } from "./entrenadores"
@@ -97,6 +97,36 @@ function referencias({ lugares, pokemon, movimientos }: Datos): string[] {
               errores.add(`${lugar.slug}: movimiento de equipo inexistente: ${movimiento.slug}`)
             }
           }
+        }
+      }
+    }
+  }
+  return [...errores]
+}
+
+function referenciasObjetos({ lugares }: Datos, dir: string): string[] {
+  const archivo = path.join(dir, "objetos.json")
+  let indice: ObjetoIndice[]
+  try {
+    indice = JSON.parse(readFileSync(archivo, "utf8")) as ObjetoIndice[]
+  } catch (e) {
+    if ((e as NodeJS.ErrnoException).code === "ENOENT") return [`Falta ${archivo}, requerido para comprobar las referencias de objetos`]
+    throw e
+  }
+  const slugs = new Set(indice.map(({ slug }) => slug))
+  const errores = new Set<string>()
+  for (const lugar of lugares) {
+    for (const bloque of Object.values(lugar.objetos)) {
+      if (!Array.isArray(bloque)) continue
+      for (const { slug } of bloque) {
+        if (slug !== null && !slugs.has(slug)) errores.add(`${lugar.slug}: objeto de lugar inexistente: ${slug}`)
+      }
+    }
+    for (const bloque of Object.values(lugar.tiendas)) {
+      if (!Array.isArray(bloque)) continue
+      for (const { articulos } of bloque) {
+        for (const { slug } of articulos) {
+          if (slug !== null && !slugs.has(slug)) errores.add(`${lugar.slug}: artículo de tienda inexistente: ${slug}`)
         }
       }
     }
@@ -254,6 +284,7 @@ export function registrarLugares(dirData = "data", dirPublic = "public"): void {
   registrar("lugares · recuentos", con(recuentos))
   registrar("lugares · juegos", con(comprobarJuegos))
   registrar("lugares · referencias", con(referencias))
+  registrar("lugares · referencias de objetos", con((datos) => referenciasObjetos(datos, dirData)))
   registrar("lugares · imágenes", con((datos) => imagenes(datos, dirPublic)))
   registrar("lugares · igualQue", con(igualQue))
   registrar("lugares · casos fijos", con(casosFijos))

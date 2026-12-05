@@ -212,3 +212,29 @@ export interface ContextoLugar {
   resolverMovimiento: Resolver
   avisos: string[]
 }
+
+export function mapaLugares(
+  lugares: readonly { titulo: string; slug: string }[], redirecciones: ReadonlyMap<string, string>,
+): { mapa: Map<string, string>; ambiguas: string[] } {
+  const mapa = new Map<string, string>()
+  const ambiguas = new Set<string>()
+  for (const { titulo, slug } of lugares) {
+    for (const clave of new Set([titulo, ...titulo.split("/")].map(normalizar))) {
+      if (ambiguas.has(clave)) continue
+      const anterior = mapa.get(clave)
+      if (anterior !== undefined && anterior !== slug) {
+        mapa.delete(clave)
+        ambiguas.add(clave)
+      } else {
+        mapa.set(clave, slug)
+      }
+    }
+  }
+  const directas = new Map(mapa)
+  for (const [pedido, titulo] of redirecciones) {
+    const clave = normalizar(pedido)
+    const destino = directas.get(normalizar(titulo))
+    if (destino !== undefined && !mapa.has(clave) && !ambiguas.has(clave)) mapa.set(clave, destino)
+  }
+  return { mapa, ambiguas: [...ambiguas].sort() }
+}

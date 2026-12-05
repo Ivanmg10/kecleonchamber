@@ -12,6 +12,45 @@ import type { Contexto, RespuestaVia } from "./respuestas"
 interface Vineta { n: number; texto: string; negrita: string; candidatos: string[]; nivel: string | null }
 
 const PRINCIPALES = JUEGOS.filter((j) => !j.spinoff)
+const CLAVES_PRINCIPALES = new Map(PRINCIPALES.map((juego) => [normalizar(juego.claveLocalizacion!), juego]))
+const ORRE = JUEGOS.filter(({ clave }) => clave === "colosseum" || clave === "xd")
+
+function seleccionarLocalizacion(wikitext: string) {
+  const plantilla = plantillasLlamadas(wikitext, "Localización")[0]
+  const crudos = new Map(Object.entries(plantilla?.nombrados ?? {}).map(([clave, valor]) => [normalizar(clave), valor]))
+  const principales = [...CLAVES_PRINCIPALES].map(([clave, juego]) => {
+    const valor = crudos.get(clave) ?? ""
+    const texto = limpiar(valor)
+    const destino = normalizar(texto)
+    const alias = texto !== "" && !valor.includes("*") && destino !== clave
+      && (crudos.has(destino) || CLAVES_PRINCIPALES.has(destino)) ? destino : null
+    return { juego, valor, texto, alias }
+  })
+
+  const otros = plantillasLlamadas(wikitext, "Localización en otros videojuegos")[0]
+  const orre = ORRE.map((juego) => {
+    const valor = otros?.nombrados[juego.clave] ?? ""
+    const texto = limpiar(valor)
+    const otroJuego: ClaveJuego = juego.clave === "colosseum" ? "xd" : "colosseum"
+    const alias = normalizar(texto) === otroJuego ? otroJuego : null
+    return { juego, valor, texto, alias }
+  })
+  return { principales, orre }
+}
+
+export function destinosObtencion(especies: readonly EntradaEspecie[], lugares: ReadonlyMap<string, string>): string[] {
+  const destinos = new Set<string>()
+  for (const { wikitext } of especies) {
+    const { principales, orre } = seleccionarLocalizacion(wikitext)
+    for (const { valor, texto, alias } of [...principales, ...orre]) {
+      if (texto === "" || alias !== null) continue
+      for (const { destino } of enlaces(valor)) {
+        if (destino && !lugares.has(normalizar(destino))) destinos.add(destino)
+      }
+    }
+  }
+  return [...destinos]
+}
 
 // Prefijo de la negrita (normalizada) → método y si la condición es la negrita.
 const METODOS_POR_NEGRITA: [string, Metodo, boolean][] = [
@@ -33,14 +72,15 @@ function nivelDe(texto: string): string | null {
   return m ? (m[2] ? `${m[1]}–${m[2]}` : m[1]) : null
 }
 
-function aVineta(crudo: string, n: number, lugares: Set<string>): Vineta {
+function aVineta(crudo: string, n: number, lugares: Map<string, string>): Vineta {
   const negrita = limpiar(/'''([\s\S]*?)'''/.exec(crudo)?.[1] ?? "").replace(/:$/, "").trim()
-  const candidatos: string[] = []
+  const candidatos = new Set<string>()
   for (const { destino } of enlaces(crudo)) {
-    if (lugares.has(normalizar(destino)) && !candidatos.includes(destino)) candidatos.push(destino)
+    const canonico = lugares.get(normalizar(destino))
+    if (canonico !== undefined) candidatos.add(canonico)
   }
   const texto = limpiar(crudo)
-  return { n, texto, negrita, candidatos, nivel: nivelDe(texto) }
+  return { n, texto, negrita, candidatos: [...candidatos], nivel: nivelDe(texto) }
 }
 
 function viaPorCodigo(v: Vineta): Via | null {
@@ -52,7 +92,7 @@ function viaPorCodigo(v: Vineta): Via | null {
   return { metodo, lugares: v.candidatos, nivel: v.nivel, condicion, texto: v.texto }
 }
 
-function resolverVinetas(valor: string, juego: string, ctx: Contexto, lugares: Set<string>, orre = false): Obtencion | Marca {
+function resolverVinetas(valor: string, juego: string, ctx: Contexto, lugares: Map<string, string>, orre = false): Obtencion | Marca {
   const crudas = orre && !valor.trimStart().startsWith("*") ? [valor] : dividirVinetas(valor)
   const vinetas = crudas.map((c, i) => aVineta(c, i + 1, lugares))
   const vias = new Map<number, Via>()
@@ -84,55 +124,36 @@ function ausente(j: ClaveJuego, genEspecie: Gen): Marca {
   return { estado: genDe(j) < genEspecie ? "no_disponible" : "sin_datos_en_origen" }
 }
 
-export function parsearObtencion(e: EntradaEspecie, ctx: Contexto, lugares: Set<string>, genEspecie: Gen): PorJuego<Obtencion> {
+export function parsearObtencion(e: EntradaEspecie, ctx: Contexto, lugares: Map<string, string>, genEspecie: Gen): PorJuego<Obtencion> {
   const out = {} as PorJuego<Obtencion>
   for (const j of JUEGOS) out[j.clave] = { estado: "sin_datos_en_origen" }
 
-  const plantilla = plantillasLlamadas(e.wikitext, "Localización")[0]
-  const crudos = new Map<string, string>() // claveLocalizacion normalizada → valor
-  if (plantilla) for (const [k, v] of Object.entries(plantilla.nombrados)) crudos.set(normalizar(k), v)
-
+  const { principales, orre } = seleccionarLocalizacion(e.wikitext)
   const resuelto = new Map<ClaveJuego, Obtencion | Marca | IgualQue>()
-  const esClave = (d: string) => PRINCIPALES.some((x) => normalizar(x.claveLocalizacion!) === d)
-  const alias = new Map<ClaveJuego, string>() // juego → destino del alias (normalizado)
-  for (const j of PRINCIPALES) {
-    const valor = crudos.get(normalizar(j.claveLocalizacion!))
-    if (valor === undefined || limpiar(valor) === "") {
-      resuelto.set(j.clave, ausente(j.clave, genEspecie))
-      continue
-    }
-    const destino = normalizar(limpiar(valor))
-    if (!valor.includes("*") && (crudos.has(destino) || esClave(destino)) && destino !== normalizar(j.claveLocalizacion!)) {
-      alias.set(j.clave, destino)
-      continue
-    }
-
-    resuelto.set(j.clave, resolverVinetas(valor, j.nombre, ctx, lugares))
+  const alias = new Map<ClaveJuego, { destino: string; texto: string }>()
+  for (const { juego, valor, texto, alias: destino } of principales) {
+    if (texto === "") resuelto.set(juego.clave, ausente(juego.clave, genEspecie))
+    else if (destino !== null) alias.set(juego.clave, { destino, texto })
+    else resuelto.set(juego.clave, resolverVinetas(valor, juego.nombre, ctx, lugares))
   }
 
-  const otros = plantillasLlamadas(e.wikitext, "Localización en otros videojuegos")[0]
-  for (const j of JUEGOS) {
-    if (j.clave !== "colosseum" && j.clave !== "xd") continue
-    const valor = otros?.nombrados[j.clave] ?? ""
-    const texto = limpiar(valor)
-    const otroJuego = j.clave === "colosseum" ? "xd" : "colosseum"
-    if (texto === "") out[j.clave] = { estado: "no_disponible" }
-    else if (normalizar(texto) === otroJuego) out[j.clave] = { igualQue: otroJuego }
-    else out[j.clave] = resolverVinetas(valor, j.nombre, ctx, lugares, true)
+  for (const { juego, valor, texto, alias: destino } of orre) {
+    if (texto === "") out[juego.clave] = { estado: "no_disponible" }
+    else if (destino !== null) out[juego.clave] = { igualQue: destino }
+    else out[juego.clave] = resolverVinetas(valor, juego.nombre, ctx, lugares, true)
   }
 
-  for (const [j, primero] of alias) {
-    const texto = limpiar(crudos.get(normalizar(PRINCIPALES.find((x) => x.clave === j)!.claveLocalizacion!))!)
+  for (const [j, { destino: primero, texto }] of alias) {
     const vistos = new Set<ClaveJuego>([j])
     let destino = primero
     let final: ClaveJuego | null = null
     for (;;) {
-      const g = PRINCIPALES.find((x) => normalizar(x.claveLocalizacion!) === destino)
+      const g = CLAVES_PRINCIPALES.get(destino)
       if (!g || vistos.has(g.clave)) break // fuera del catálogo (azulJP) o ciclo
       vistos.add(g.clave)
       const siguiente = alias.get(g.clave)
       if (siguiente === undefined) { final = g.clave; break }
-      destino = siguiente
+      destino = siguiente.destino
     }
     if (final === null) {
       resuelto.set(j, { estado: "sin_estructurar", texto })

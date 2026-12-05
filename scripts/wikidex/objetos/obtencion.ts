@@ -30,9 +30,11 @@ export function bloquesObtencion(wikitexto: string): { bloques: Bloque[]; sinJue
 
   // undefined representa un bloque descartado y null indica que no hay bloque abierto.
   let abierto: Bloque | null | undefined = null
+  let tieneAsterisco = false
   for (const linea of seccion.cuerpo.split("\n").map((linea) => linea.trim())) {
     const cabecera = /^(=+)\s*(.*?)\s*\1$/.exec(linea)
     if (linea.startsWith(";") || cabecera) {
+      tieneAsterisco = false
       const titulo = textoLimpio(cabecera ? cabecera[2] : linea.slice(1))
       const tituloNormalizado = normalizar(titulo)
       if (SPINOFFS_FUERA.some((spinoff) => tituloNormalizado.includes(spinoff))) {
@@ -51,8 +53,9 @@ export function bloquesObtencion(wikitexto: string): { bloques: Bloque[]; sinJue
         if (juegos === null) desconocidas.push(linea)
         abierto = undefined
       }
-    } else if (linea.startsWith("*")) {
-      const vineta = linea.replace(/^\*+\s*/, "")
+    } else if (linea.startsWith("*") || (!tieneAsterisco && /^:(?!:)/.test(linea) && abierto?.linea.startsWith(";"))) {
+      if (linea.startsWith("*")) tieneAsterisco = true
+      const vineta = linea.replace(/^[*:]+\s*/, "")
       if (abierto === null) sinJuego.push(vineta)
       else abierto?.vinetas.push(vineta)
     }

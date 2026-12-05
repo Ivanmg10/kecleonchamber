@@ -11,7 +11,7 @@ import { nuevoContexto } from "./respuestas"
 const entrada = (titulo: string) => ({
   titulo, revid: 1, wikitext: readFileSync(path.join(__dirname, "fixtures", titulo + ".wikitext"), "utf8"),
 })
-const lugares = new Set(["Ciudad Oasis", "Pueblo Pirita", "Laboratorio Pokémon (Aura)", "Isla Tempesta"].map(normalizar))
+const lugares = new Map(["Ciudad Oasis", "Pueblo Pirita", "Laboratorio Pokémon (Aura)", "Isla Tempesta"].map((titulo) => [normalizar(titulo), titulo]))
 const juegosOrre = new Set(JUEGOS.filter((j) => j.clave === "colosseum" || j.clave === "xd").map((j) => j.nombre))
 
 for (const [titulo, gen, colosseum, xd] of [

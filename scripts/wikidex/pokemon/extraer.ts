@@ -6,13 +6,14 @@ import { JUEGOS_PRINCIPALES, enJuego, esMarca, genDe } from "../../../data/enJue
 import type {
   Aprenden, Aprendizaje, ClaveGen, Gen, Marca, Movimiento, MovimientoIndice, MtJson, Pokemon, PokemonIndice, PorJuego,
 } from "../../../data/tipos"
-import { crearCliente, normalizarTitulo } from "../client"
+import { crearCliente, normalizarTitulo, titulosFinales } from "../client"
 import type { Cliente, PaginaCache } from "../client"
 import { escribirAtomico, json, normalizar } from "../comun"
 import { ejecutarLlm } from "../llm"
 import type { OpcionesLlm } from "../llm"
 import { leerListas } from "../listas"
 import type { Entidad } from "../listas"
+import { mapaLugares } from "../lugares/comun"
 import { renderMuestra } from "../muestra"
 import { subpaginas, parsearAprendizaje } from "./aprendizaje"
 import { corregirRegional, cruzar } from "./conflictos"
@@ -26,7 +27,7 @@ import { FORMAS, formaPorTexto } from "./formas"
 import type { FormaDef } from "./formas"
 import { parsearMovimiento, resolutor } from "./movimientos"
 import { parsearMt } from "./mt"
-import { parsearObtencion } from "./obtencion"
+import { destinosObtencion, parsearObtencion } from "./obtencion"
 import { cargarPokeApi, descargarCsv, ORDEN_JUEGO, ordenVersionForma } from "./pokeapi"
 import type { PokeApi } from "./pokeapi"
 import { INSTRUCCIONES, nuevoContexto, tareaDe } from "./respuestas"
@@ -130,11 +131,16 @@ export async function extraerPokemon(op: OpcionesExtraccion = {}): Promise<{ pet
   const api = await cargarPokeApi(op.dirCsv)
 
   const objetos = new Set(listas.objetos.map(normalizar))
-  const lugares = new Set(listas.lugares.map(normalizar))
+  const titulosLugar = listas.lugares.map((titulo) => ({ titulo, slug: titulo }))
+  const directos = mapaLugares(titulosLugar, new Map()).mapa
+  const pedidosLugar = [...new Set(destinosObtencion(entradasPokemon, directos).map(normalizarTitulo))]
+  console.log(`títulos pedidos para resolver lugares de obtención: ${pedidosLugar.length}`)
+  const paginasLugar = await cliente.obtenerPaginas(pedidosLugar, { refrescar })
+  const { mapa: lugares, ambiguas } = mapaLugares(titulosLugar, titulosFinales(paginasLugar, pedidosLugar))
 
   // 4 y 5. Una pasada de todos los parsers
   function pasada(ctx: Contexto): Resultado {
-    const avisos: string[] = []
+    const avisos = ambiguas.map((clave) => `Clave de lugar ambigua: «${clave}»`)
     const sinCuadro: string[] = []
     const movBase = entradasMov.flatMap((e) => {
       const m = parsearMovimiento(e, ctx)
