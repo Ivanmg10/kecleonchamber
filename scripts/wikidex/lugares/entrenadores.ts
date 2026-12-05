@@ -1,5 +1,6 @@
+import { enJuego } from "../../../data/enJuego"
 import type { ClaveJuego } from "../../../data/juegos"
-import type { Entrenador, PokemonDeEntrenador } from "../../../data/tipos"
+import type { Entrenador, Lugar, PokemonDeEntrenador } from "../../../data/tipos"
 import { juegosDeMarca, limpiar, normalizar, numero } from "../comun"
 import { plantillasLlamadas } from "../wikitext"
 import { nombreYEnlace, sexoDe } from "./comun"
@@ -10,6 +11,37 @@ import { juegosDelBloque, seccionesConJuegos } from "./objetos"
 const MOVIMIENTOS_FUERA: readonly string[] = [
   "beso drenaje", "brillo magico", "fuerza lunar", "voz cautivadora", "puno incremento", "gota vital",
 ]
+
+export const MOVIMIENTOS_OSCUROS: readonly string[] = [
+  "Ataque oscuro", "Muda oscura", "Vigor oscuro", "Carga oscura", "Traba oscura", "Bruma oscura",
+  "Onda oscura", "Cielo oscuro", "Rabia oscura", "Tifón oscuro", "Miedo oscuro", "Ocaso oscuro",
+  "Brío oscuro", "Fin oscuro", "Mitad oscura", "Soplo oscuro", "Hielo oscuro", "Rayo oscuro", "Fuego oscuro",
+]
+
+export function juegoDeGenEntr(valor: string): "colosseum" | "xd" | null {
+  const juego = normalizar(valor)
+  return juego === "colosseum" || juego === "xd" ? juego : null
+}
+
+export function entrenadoresDeAura(lugares: readonly Lugar[], juego: "colosseum" | "xd"): Entrenador[] {
+  return lugares.filter(({ regiones }) => regiones.includes("aura")).flatMap(({ entrenadores }) => {
+    try {
+      const bloque = enJuego(entrenadores, juego)
+      return Array.isArray(bloque) ? bloque : []
+    } catch {
+      // El gate de igualQue señala los destinos inválidos.
+      return []
+    }
+  })
+}
+
+export function oscurosDistintos(entrenadores: readonly Entrenador[]): number {
+  const oscuros = new Set<string>()
+  for (const { equipo } of entrenadores) {
+    for (const { slug, oscuro } of equipo) if (oscuro && slug !== null) oscuros.add(slug)
+  }
+  return oscuros.size
+}
 
 function leerEquipo(campos: Record<string, string>, ctx: ContextoLugar, entrenador: string): PokemonDeEntrenador[] | null {
   const miembros: { n: number; slug: string; nombre: string }[] = []
@@ -48,6 +80,7 @@ function leerEquipo(campos: Record<string, string>, ctx: ContextoLugar, entrenad
       sexo: sexoDe(campos[`GP${n}`] ?? ""),
       objeto: limpiar(campos[`ObjP${n}`] ?? "") || null,
       habilidad: limpiar(campos[`HabP${n}`] ?? "") || null,
+      oscuro: normalizar(campos[`OscuroP${n}`] ?? "") === "si",
       movimientos,
     })
   }
@@ -57,18 +90,19 @@ function leerEquipo(campos: Record<string, string>, ctx: ContextoLugar, entrenad
 export function leerEntrenadores(wikitexto: string, ctx: ContextoLugar): Map<ClaveJuego, Entrenador[]> {
   const resultado = new Map<ClaveJuego, Entrenador[]>()
   for (const { cuerpo, titulo, titulos, juegos } of seccionesConJuegos(wikitexto, ctx)) {
-    if (juegos?.length === 0) continue
     const plantillas = plantillasLlamadas(cuerpo, "TE/Entrenador")
     if (!plantillas.length) continue
-    const juegosBloque = juegosDelBloque(juegos, ctx, titulo, "entrenadores")
-    if (!juegosBloque.length) continue
+    let juegosBloque: readonly ClaveJuego[] | undefined
 
     const titulosNormalizados = titulos.map((texto) => normalizar(limpiar(texto)))
     const lider = titulosNormalizados.includes("lider")
     const revancha = titulosNormalizados.some((texto) => texto.includes("revancha"))
     for (const { nombrados } of plantillas) {
+      const juego = juegoDeGenEntr(nombrados.GenEntr ?? "")
       const marca = juegosDeMarca(nombrados.EdPok ?? "")
-      const ediciones = juegosBloque.filter((juego) => ctx.juegosDelLugar.includes(juego) && (marca === null || marca.includes(juego)))
+      const candidatos = juego === null ? juegosBloque ??= juegosDelBloque(juegos, ctx, titulo, "entrenadores") : [juego]
+      const ediciones = candidatos.filter((edicion) => ctx.juegosDelLugar.includes(edicion)
+        && (juego !== null || marca === null || marca.includes(edicion)))
       if (!ediciones.length) continue
       const clase = limpiar(nombrados.Entrenador ?? "")
       const nombre = limpiar(nombrados.Nombre ?? "") || null

@@ -1,0 +1,2442 @@
+{{Incompleto}}
+[[Archivo:Isla Tempesta.jpg|thumb|'''Isla Tempesta''']]
+'''Isla Tempesta''' ('''''Citadark Isle''''' en inglés, '''ニケルダーク島''' '''''Nickeldark Island''''' en japonés) es una isla situada al oeste de la región de [[Aura (región)|Aura]] es el lugar donde se encuentra la base secreta del [[Equipo Cífer]] y donde se refugia el [[Maestro Avavil]].
+
+La isla se encuentra rodeada de fuertes corrientes y tormentas por lo que la única forma de llegar a ella es gracias a un vehículo especial inventado por el doctor Mecán el [[Robo Kyogre]], el cuál lo encontramos en el [[Puerto Ancla]] (el viaje se realiza de una manera automática).
+
+Para poder avanzar por la isla y llegar a la fortaleza tendremos que resolver varios sencillos puzzles empujando unas rocas o subiendo por unos ganchos. En la parte inferior de la isla encontramos el laboratorio donde se crean las tempestades que impiden el paso de barcos por la zona.
+
+== Pokémon oscuros ==
+*[[Golduck]] (en el embarcadero Nivel 33 arrebatado al grumete Abson)
+*[[Sableye]] (en el embarcadero Nivel 33 arrebatado al grumete Abson)
+*[[Dodrio]] (en la primera planta Nivel 34 arrebatado al asaltante Furgy)
+*[[Raticate]] (en la primera planta Nivel 34 arrebatado a asaltante Furgy)
+*[[Farfetch’d]] (batalla contra secuaz del Maestro Nivel 36 arrebatado a la admin. Cífer Priscila)
+*[[Altaria]] (batalla contra secuaz del Maestro Nivel 36 arrebatado a la admin. Cífer Priscila)
+*[[Kangaskhan]] (en el sótano 1 Nivel 36 arrebatado al adte. Cífer Litnar)
+*[[Banette]] (en el sótano 1 Nivel 37 arrebatado al adte. Cífer Litnar)
+*[[Magmar]] (en la primera zona del volcán Nivel 37 Isla Tempesta arrebatado al adte. Cífer Grupel)
+*[[Pinsir]] (en la primera zona del volcán Nivel 36 Isla Tempesta arrebatado al adte. Cífer Grupel)
+*[[Rapidash]] (en la segunda zona del volcán Nivel 40 arrebatado al adte. Cífer Kolest)
+*[[Magcargo]] (en la segunda zona del volcán Nivel 38 arrebatado al adte. Cífer Kolest)
+*[[Hitmonchan]] (en la tercera zona del volcán Nivel 38 arrebatado al adte. Cífer Karbon)
+*[[Hitmonlee]] (en la tercera zona del volcán Nivel 38 arrebatado al adte. Cífer Petro)
+*[[Lickitung]] (en la parte alta de los transportadores Nivel 38 arrebatado al adte. Cífer Geftal)
+*[[Scyther]] (en la parte alta de los transportadores Nivel 40 arrebatado a la adte. Cífer Leden)
+*[[Chansey]] (en la parte alta de los transportadores Nivel 39 arrebatado a la adte. Cífer Leden)
+*[[Solrock]] (batalla contra secuaz del Maestro Nivel 41 arrebatado al admin. Cifer Arroganto)
+*[[Starmie]] (batalla contra secuaz del Maestro Nivel 41 arrebatado al admin. Cifer Arroganto)
+*[[Swellow]] (batalla contra secuaz del Maestro Nivel 43 arrebatado al admin. Cifer Gelio)
+*[[Electabuzz]] (batalla contra secuaz del Maestro Nivel 43 arrebatado al admin. Cifer Gelio)
+*[[Snorlax]] (batalla contra secuaz del Maestro Nivel 43 arrebatado al admin. Cifer Gelio)
+*[[Mr. Mime]] (batalla contra secuaz del Maestro Nivel 42 arrebatado al admin. Cifer Gorigan)
+*[[Poliwrath]] (batalla contra secuaz del Maestro Nivel 42 arrebatado al admin. Cifer Gorigan)
+*[[Dugtrio]] (en la entrada a la sala de control Nivel 40 arrebatado a la adte. Cífer Kolax)
+*[[Manectric]] (batalla contra secuaz del Maestro Nivel 44 arrebatado al admin. Cifer Igno)
+*[[Salamence]] (batalla contra secuaz del Maestro Nivel 50 arrebatado al admin. Cifer Igno)
+*[[Marowak]] (batalla contra secuaz del Maestro Nivel 44 arrebatado al admin. Cifer Igno)
+*[[Lapras]] (batalla contra secuaz del Maestro Nivel 44 arrebatado al admin. Cifer Igno)
+*[[Lugia]] (batalla final del Maestro Nivel 50 arrebatado al gran maestro Avavil)
+*[[Rhydon]] (enfrentamiento con el Gran Maestro Nivel 46 arrebatado al gran maestro Avavil)
+*[[Moltres]] (enfrentamiento con el Gran Maestro Nivel 50 Isla arrebatado al gran maestro Avavil)
+*[[Exeggutor]] (enfrentamiento con el Gran Maestro Nivel 46 arrebatado al gran maestro Avavil)
+*[[Tauros]] (enfrentamiento con el Gran Maestro Nivel 46 arrebatado al gran maestro Avavil)
+*[[Articuno]] (enfrentamiento con el Gran Maestro Nivel 50 arrebatado al gran maestro Avavil)
+*[[Zapdos]] (enfrentamiento con el Gran Maestro Nivel 50 arrebatado al gran maestro Avavil)
+
+== Objetos ==
+{{TP/Encabezado/Objeto|Tipo = Ciudad}}
+{{TP/Objeto|Disco de combate 31|Nos lo da un grumete que hay en el otro muelle donde desembarcamos.|Imagen = No|Tipo = Ciudad}}
+{{TP/Objeto|Elixir máximo|A la izquierda del asaltante Furgy.|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Ultra Ball|Al oeste donde estaba la adte. Cífer Bastil.|x5|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Hiperpoción|Antes de subir por el ascensor después de derrotar a la adte. Cífer Bastil, por el lado izquierdo.|x3|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Restaurar todo|Antes de subir por el ascensor después de derrotar a la adte. Cífer Bastil, por el lado derecho y después de derrotar a otro adte. Cífer.|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Revivir|En la sala de la lava, por la parte baja derecha de la entrada.|x2|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Hierba blanca|En la sala de la lava, moviendo cubos a la lava para pasar.|x2|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Hiperpoción|Al subir por un ascensor pasando por un PC y una máquina restauradora, por el camino de la derecha.|x2|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Más PP|Al subir por un ascensor pasando por un PC y una máquina restauradora, por el camino de la derecha.|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Elixir|Al subir por un ascensor pasando por un PC y una máquina restauradora, por el camino de la derecha, al final del camino.|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Restaurar todo|Al subir por un ascensor pasando por un PC y una máquina restauradora, por el camino de la izquierda.|x2|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Poción máxima|En la sala con baldosas transportadoras, por el este.|x2|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Caramelo raro|En una sala de acantilados, accediendo por la parte derecha.|x3|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|PP máximos|Tras pasar la sala de acantilados en la siguiente sala, por la izquierda.|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Turno Ball|En la sala de grúas, usando la grúa rosa.|x3|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Éter máximo|En la sala de las plataformas luminosas por las que caemos, el la sala sin tirarnos por ninguna trampilla.|x3|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Revivir máximo|En la sala de las plataformas luminosas por las que caer, saltando por la del 
+{{Imagen pop-up
+| imagen = Trampilla 1 XD.png
+| tamaño = frame
+| ver = noreste}}.|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Cura total|En la sala de las plataformas luminosas por las que caer, al otro lado del muro de cristal accediendo por arriba sin caer por las trampillas.|x4|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Revivir|En la sala de las plataformas luminosas por las que caer, saltando por la del 
+{{Imagen pop-up
+| imagen = Trampilla 2 XD.png
+| tamaño = frame
+| ver = sureste}}.|x2|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Revivir máximo|En la sala de control donde hay dos doctores Cífer.|x2|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|MT30|Al oeste del primer piso, cerca de la segunda salida, se necesita la llave Golka para abrir la caja.|[[Bola sombra]]|MT = fantasma|Tipo = Ciudad}}
+{{TP/Objeto|Disco de combate 46|En la sala de control donde hay un monitor gigante, en el puesto central de la sala.|<ref>Solo después de derrotar al Maestro Avavil.</ref>|Imagen = No|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+== Entrenadores ==
+{{TE/Encabezado}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Grumete
+| GenEntr = XD
+| Nombre = Abson
+| Desafío = {{Cita 2|¡Eh, tú! Ese barco tuyo… ¡mola! Tengo la sensación de que nos hemos visto en algún otro puerto, pero no recuerdo en cuál. ¡Lo que sí recuerdo es que no puedo dejar pasar a nadie sin pase!}}
+| Perder = {{Cita 2|¡Vaya tela con el comino este!}}
+| Después = {{Cita 2|¡Por las barbas de…! ¡Voy a tener que informar de esto!}}
+| Ganancias = 720
+|-
+| P1 = Crawdaunt
+| GP1 = ♂
+| NvP1 = 33
+| T1P1 = Agua
+| T2P1 = Siniestro
+| ObjP1 = 
+| HabP1 = Corte fuerte
+| M1P1 = Rayo burbuja
+| M2P1 = Malicioso
+| M3P1 = Agarre
+| M4P1 = Mofa
+|-
+| P2 = Pelipper
+| GP2 = ♀
+| NvP2 = 33
+| T1P2 = Agua
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Ataque ala
+| M2P2 = Golpe aéreo
+| M3P2 = Pistola agua
+| M4P2 = Danza lluvia
+|-
+| P3 = Mantine
+| GP3 = ♀
+| NvP3 = 33
+| T1P3 = Agua
+| T2P3 = Volador
+| ObjP3 = 
+| HabP3 = Nado rápido
+| M1P3 = Derribo
+| M2P3 = Rayo burbuja
+| M3P3 = Golpe aéreo
+| M4P3 = Agilidad
+|-
+| P4 = Golduck
+| GP4 = ?
+| NvP4 = 33+
+| T1P4 = Agua
+| T2P4 = 
+| OscuroP4 = Sí
+| ObjP4 = 
+| HabP4 = 
+| M1P4 = Rabia oscura
+| M2P4 = Bruma oscura
+| M3P4 = 
+| M4P4 = 
+|-
+| P5 = Sableye
+| GP5 = ?
+| NvP5 = 33+
+| T1P5 = Siniestro
+| T2P5 = Fantasma
+| OscuroP5 = Sí
+| ObjP5 = 
+| HabP5 = 
+| M1P5 = Vigor oscuro
+| M2P5 = Traba oscura
+| M3P5 = 
+| M4P5 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Adte. Cífer (mujer)
+| GenEntr = XD
+| Nombre = Haben
+| Desafío = {{Cita 2|Tienes una pinta sospechosa. ¡No puedo dejarte continuar!}}
+| Perder = {{Cita 2|¡Aaaaaaaaaggg! ¡Eres tan fuerte, es que es increíble!}}
+| Después = {{Cita 2|}}
+| Ganancias = 1320
+|-
+| P1 = Masquerain
+| GP1 = ♂
+| NvP1 = 33
+| T1P1 = Bicho
+| T2P1 = Volador
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Cara susto
+| M2P1 = Tornado (tipo volador){{!}}{{NombreHaEs|Ráfaga de aire|Tornado}}
+| M3P1 = Hidrochorro
+| M4P1 = Dulce aroma
+|-
+| P2 = Dunsparce
+| GP2 = ♂
+| NvP2 = 33
+| T1P2 = Normal
+| T2P2 = 
+| ObjP2 = 
+| HabP2 = Dicha
+| M1P2 = Daño secreto
+| M2P2 = Chirrido
+| M3P2 = Bostezo
+| M4P2 = Come sueños
+|-
+| P3 = Spinda
+| GP3 = ♀
+| NvP3 = 33
+| T1P3 = Normal
+| T2P3 = 
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Alboroto
+| M2P3 = Hipnosis
+| M3P3 = Come sueños
+| M4P3 = Finta
+|-
+| P4 = Roselia
+| GP4 = ♂
+| NvP4 = 33
+| T1P4 = Planta
+| T2P4 = Veneno
+| ObjP4 = 
+| HabP4 = Punto tóxico
+| M1P4 = Megaagotar
+| M2P4 = Silbato
+| M3P4 = Hoja mágica
+| M4P4 = Dulce aroma
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Asaltante (hombre)
+| GenEntr = XD
+| Nombre = Furgy
+| Desafío = {{Cita 2|Nunca deja el YATE LUXO… ¿A dónde habrá ido con tanta prisa? ¡Ah, ya sé! ¡Lo echaste tú! ¡Ja, ja, ja! ¡Es broma! ¿Una carrera?}}
+| Perder = {{Cita 2|Oh… Me han machacado…}}
+| Después = {{Cita 2|¡No eres nada malo! Dime, ¿quién eres, eh? ¡Bah, qué más da!}}
+| Ganancias = 680
+|-
+| P1 = Xatu
+| GP1 = ♀
+| NvP1 = 34
+| T1P1 = Psíquico
+| T2P1 = Volador
+| ObjP1 = 
+| HabP1 = Sincronía
+| M1P1 = Golpe aéreo
+| M2P1 = Pantalla luz
+| M3P1 = Deseo
+| M4P1 = Tinieblas
+|-
+| P2 = Dodrio
+| GP2 = ?
+| NvP2 = 34+
+| T1P2 = Normal
+| T2P2 = Volador
+| OscuroP2 = Sí
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Vigor oscuro
+| M2P2 = Muda oscura
+| M3P2 = 
+| M4P2 = 
+|-
+| P3 = Raticate
+| GP3 = ?
+| NvP3 = 34+
+| T1P3 = Normal
+| T2P3 = 
+| OscuroP3 = Sí
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Carga oscura
+| M2P3 = Ocaso oscuro
+| M3P3 = 
+| M4P3 = 
+|-
+| P4 = Whiscash
+| GP4 = ♂
+| NvP4 = 33
+| T1P4 = Agua
+| T2P4 = Tierra
+| ObjP4 = 
+| HabP4 = 
+| M1P4 = Surf
+| M2P4 = Sonámbulo
+| M3P4 = Ronquido
+| M4P4 = Descanso
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Marinero
+| GenEntr = XD
+| Nombre = Golos
+| Desafío = {{Cita 2|Tendría que estar limpiando la cubierta del YATE LUXO del MAESTRO AVAVIL, pero estoy perdido. ¿Qué me está pasando? Tengo que centrarme. ¿Qué me dices, chico, un combate? '''Al responder "Sí"''': ¡Eres un buen chico! ¡A partir de ahora, voy a esforzarme al máximo!}}
+| Perder = {{Cita 2|Oye, no has estado mal. ¡Me has machacado!}}
+| Después = {{Cita 2|Yo no discuto con gente tan fuerte como tú!}}
+| Ganancias = 592
+|-
+| P1 = Aron
+| GP1 = ♂
+| NvP1 = 34
+| T1P1 = Acero
+| T2P1 = Roca
+| ObjP1 = 
+| HabP1 = Robustez
+| M1P1 = Cola férrea
+| M2P1 = Derribo
+| M3P1 = Rugido
+| M4P1 = Def. férrea
+|-
+| P2 = Corsola
+| GP2 = ♀
+| NvP2 = 34
+| T1P2 = Agua
+| T2P2 = Roca
+| ObjP2 = 
+| HabP2 = Entusiasmo
+| M1P2 = Rayo burbuja
+| M2P2 = Clavo cañón
+| M3P2 = Reflejo
+| M4P2 = Alivio
+|-
+| P3 = Pupitar
+| GP3 = ♀
+| NvP3 = 37
+| T1P3 = Roca
+| T2P3 = Tierra
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Golpe
+| M2P3 = Avalancha
+| M3P3 = Chirrido
+| M4P3 = Torm. arena
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Cazador
+| GenEntr = XD
+| Nombre = Jetsal
+| Desafío = {{Cita 2|¿Eh? ¿No serás…? ¿No serás alguien sospechoso?}}
+| Perder = {{Cita 2|¡Guaaa! ¡No me esperaba perder!}}
+| Después = {{Cita 2|¡Ya lo creo que eras sospechoso!}}
+| Ganancias = 544
+|-
+| P1 = Sneasel
+| GP1 = ♂
+| NvP1 = 34
+| T1P1 = Siniestro
+| T2P1 = Hielo
+| ObjP1 = 
+| HabP1 = Foco interno
+| M1P1 = Finta
+| M2P1 = Mofa
+| M3P1 = Arañazo
+| M4P1 = Chirrido
+|-
+| P2 = Girafarig
+| GP2 = ♀
+| NvP2 = 33
+| T1P2 = Normal
+| T2P2 = Psíquico
+| ObjP2 = 
+| HabP2 = Madrugar
+| M1P2 = Pantalla luz
+| M2P2 = Confusión
+| M3P2 = Pisotón
+| M4P2 = Rastreo
+|-
+| P3 = Golbat
+| GP3 = ♀
+| NvP3 = 33
+| T1P3 = Veneno
+| T2P3 = Volador
+| ObjP3 = 
+| HabP3 = Foco interno
+| M1P3 = Ataque ala
+| M2P3 = Mordisco
+| M3P3 = Chirrido
+| M4P3 = Impresionar
+|-
+| P4 = Seaking
+| GP4 = ♀
+| NvP4 = 34
+| T1P4 = Agua
+| T2P4 = 
+| ObjP4 = 
+| HabP4 = Nado rápido
+| M1P4 = Azote
+| M2P4 = Hidropulso
+| M3P4 = Látigo
+| M4P4 = Picotazo
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Admin. Cífer Priscila
+| GenEntr = XD
+| Nombre = 
+| Desafío = {{Cita 2|¡Oh, oh! ¡Pero si es el chiquito que liberó al PROF. CÍO! ¡No veas como se puso el MAESTRO AVAVIL por tu culpa! ¡Menudo supermosqueo se pilló! Pero ya se le ha pasado. ¡De todos modos no nos hizo falta el PROF. CÍO! Yo solita me puse en serio con el XD001 y lo terminamos en un plis. ¡Ahora es superperfecto! ¡Lo de la purificación no va a funcionar con él, pero que nunca, nunca! ¡Estoy alucinada de lo alucinante que soy! ¿Ah? ¿A lo mejor querías ver al XD001? Oh, cuánto lo siento, no va a ser posible… ¿Por qué?… Porque… ¡Voy a superhumillarte, chavalín! ¡Ya verás que superalucine!}}
+| Perder = {{Cita 2|¡Oh, ufff! ¡Mira lo que has hecho!}}
+| Después = {{Cita 2|¡Ah, eres un desastre! ¡De verdad de la buena! ¡El MAESTRO AVAVIL se va a pillar otro supermosqueo! ¡No te soporto! ¡Cómo me voy a alegrar cuando el MAESTRO AVAVIL y el XD001 te hagan pagar por esto!}}
+| Ganancias = 3900
+|-
+| P1 = Gardevoir
+| GP1 = ♂
+| NvP1 = 36
+| T1P1 = Psíquico
+| T2P1 = 
+| ObjP1 = 
+| HabP1 = Sincronía
+| M1P1 = Puño trueno
+| M2P1 = Psíquico
+| M3P1 = Puño hielo
+| M4P1 = Atracción
+|-
+| P2 = Gorebyss
+| GP2 = ♀
+| NvP2 = 36
+| T1P2 = Agua
+| T2P2 = 
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Hidropulso
+| M2P2 = Rayo hielo
+| M3P2 = Atracción
+| M4P2 = Confusión
+|-
+| P3 = Roselia
+| GP3 = ♂
+| NvP3 = 37
+| T1P3 = Planta
+| T2P3 = Veneno
+| ObjP3 = 
+| HabP3 = Cura natural
+| M1P3 = Drenadoras
+| M2P3 = Hoja mágica
+| M3P3 = Atracción
+| M4P3 = Pin misil
+|-
+| P4 = Farfetch’d
+| GP4 = ?
+| NvP4 = 36+
+| T1P4 = Normal
+| T2P4 = Volador
+| OscuroP4 = Sí
+| ObjP4 = Palo
+| HabP4 = 
+| M1P4 = Brío oscuro
+| M2P4 = Cielo oscuro
+| M3P4 = Miedo oscuro
+| M4P4 = 
+|-
+| P5 = Altaria
+| GP5 = ?
+| NvP5 = 36+
+| T1P5 = Dragón
+| T2P5 = Volador
+| OscuroP5 = Sí
+| ObjP5 = Colmillodrag
+| HabP5 = 
+| M1P5 = Brío oscuro
+| M2P5 = Bruma oscura
+| M3P5 = Rabia oscura
+| M4P5 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Adte. Cífer (mujer)
+| GenEntr = XD
+| Nombre = Bastil
+| Desafío = {{Cita 2|Esto es un auténtico centro de investigación, cariño. Un niño como tú no debería estar aquí.}}
+| Perder = {{Cita 2|¡Ayyyyyy! ¡Me da mucha rabia perder así!}}
+| Después = {{Cita 2|}}
+| Ganancias = 1400
+|-
+| P1 = Crobat
+| GP1 = ♂
+| NvP1 = 35
+| T1P1 = Veneno
+| T2P1 = Volador
+| ObjP1 = 
+| HabP1 = Foco interno
+| M1P1 = Aire afilado
+| M2P1 = Rayo confuso
+| M3P1 = Ataque ala
+| M4P1 = Mordisco
+|-
+| P2 = Seviper
+| GP2 = ♂
+| NvP2 = 35
+| T1P2 = Veneno
+| T2P2 = 
+| ObjP2 = 
+| HabP2 = Mudar
+| M1P2 = Colmillo ven
+| M2P2 = Triturar
+| M3P2 = Repetición
+| M4P2 = Mordisco
+|-
+| P3 = Masquerain
+| GP3 = ♂
+| NvP3 = 34
+| T1P3 = Bicho
+| T2P3 = Volador
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Cara susto
+| M2P3 = Psicorrayo
+| M3P3 = Dulce aroma
+| M4P3 = Golpe aéreo
+|-
+| P4 = Chimecho
+| GP4 = ♀
+| NvP4 = 34
+| T1P4 = Psíquico
+| T2P4 = 
+| ObjP4 = 
+| HabP4 = Levitación
+| M1P4 = Psíquico
+| M2P4 = Gruñido
+| M3P4 = Pantalla luz
+| M4P4 = Alboroto
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Adte. Cífer (hombre)
+| GenEntr = XD
+| Nombre = Grason
+| Desafío = {{Cita 2|El trabajo de un investigador es investigar. ¡Pero ése no es nuestro trabajo! Llevar a la gente al abismo de la desesperación al luchar… ¡Ésa es nuestra misión! ¡Si tenemos eso claro, no perderemos nunca!}}
+| Perder = {{Cita 2|Con todo lo que presumo, ¡y he perdido! ¡Qué humillación!}}
+| Después = {{Cita 2|}}
+| Ganancias = 1480
+|-
+| P1 = Absol
+| GP1 = ♂
+| NvP1 = 35
+| T1P1 = Siniestro
+| T2P1 = 
+| ObjP1 = 
+| HabP1 = Presión
+| M1P1 = Cuchillada
+| M2P1 = Danza espada
+| M3P1 = Cola férrea
+| M4P1 = Bola sombra
+|-
+| P2 = Ninjask
+| GP2 = ♀
+| NvP2 = 34
+| T1P2 = Bicho
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = Impulso
+| M1P2 = Cuchillada
+| M2P2 = Danza espada
+| M3P2 = Viento plata
+| M4P2 = Golpe aéreo
+|-
+| P3 = Sandslash
+| GP3 = ♀
+| NvP3 = 37
+| T1P3 = Tierra
+| T2P3 = 
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Cuchillada
+| M2P3 = Golpe aéreo
+| M3P3 = Velo sagrado
+| M4P3 = Danza espada
+|-
+| P4 = Mawile
+| GP4 = ♀
+| NvP4 = 35
+| T1P4 = Acero
+| T2P4 = 
+| ObjP4 = 
+| HabP4 = Corte fuerte
+| M1P4 = Demolición
+| M2P4 = Bomba lodo
+| M3P4 = Danza espada
+| M4P4 = Imagen
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Adte. Cífer (hombre)
+| GenEntr = XD
+| Nombre = Litnar
+| Desafío = {{Cita 2|Por fin estamos a punto de llevar a cabo el plan de los POKéMON OSCUROS. ¡No molestes!}}
+| Perder = {{Cita 2|¡Buaaa! ¡Eres de lo que no hay!}}
+| Después = {{Cita 2|}}
+| Ganancias = 1440
+|-
+| P1 = Electrode
+| GP1 = -
+| NvP1 = 34
+| T1P1 = Eléctrico
+| T2P1 = 
+| ObjP1 = 
+| HabP1 = Insonorizar
+| M1P1 = Rayo
+| M2P1 = Pantalla luz
+| M3P1 = Carga
+| M4P1 = Imagen
+|-
+| P2 = Misdreavus
+| GP2 = ♀
+| NvP2 = 34
+| T1P2 = Fantasma
+| T2P2 = 
+| ObjP2 = 
+| HabP2 = Levitación
+| M1P2 = Psicorrayo
+| M2P2 = Mal de ojo
+| M3P2 = Más psique
+| M4P2 = Bola sombra
+|-
+| P3 = Claydol
+| GP3 = -
+| NvP3 = 36
+| T1P3 = Tierra
+| T2P3 = Psíquico
+| ObjP3 = 
+| HabP3 = Levitación
+| M1P3 = Torm. arena
+| M2P3 = Psíquico
+| M3P3 = Poder pasado
+| M4P3 = Excavar
+|-
+| P4 = Kangaskhan
+| GP4 = ♀
+| NvP4 = 35+
+| T1P4 = Normal
+| T2P4 = 
+| OscuroP4 = Sí
+| ObjP4 = 
+| HabP4 = 
+| M1P4 = Carga oscura
+| M2P4 = Bruma oscura
+| M3P4 = 
+| M4P4 = 
+|-
+| P5 = Banette
+| GP5 = ?
+| NvP5 = 37+
+| T1P5 = Fantasma
+| T2P5 = 
+| OscuroP5 = Sí
+| ObjP5 = Hechizo
+| HabP5 = 
+| M1P5 = Carga oscura
+| M2P5 = Traba oscura
+| M3P5 = 
+| M4P5 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Adte. Cífer (2)
+| GenEntr = XD
+| Nombre = Grupel
+| Desafío = {{Cita 2|¡Estamos aguantando bien el calor que despide este magma! ¡Creí que iba a fundirme esperando!}}
+| Perder = {{Cita 2|¡Buaaaa! ¡Esperaba salirme en el combate!}}
+| Después = {{Cita 2|}}
+| Ganancias = 1480
+|-
+| P1 = Houndoom
+| GP1 = ♂
+| NvP1 = 37
+| T1P1 = Siniestro
+| T2P1 = Fuego
+| ObjP1 = 
+| HabP1 = Absor. fuego
+| M1P1 = Día soleado
+| M2P1 = Lanzallamas
+| M3P1 = Mordisco
+| M4P1 = Aullido
+|-
+| P2 = Ninetales
+| GP2 = ♂
+| NvP2 = 37
+| T1P2 = Fuego
+| T2P2 = 
+| ObjP2 = 
+| HabP2 = Absor. fuego
+| M1P2 = Día soleado
+| M2P2 = Lanzallamas
+| M3P2 = Excavar
+| M4P2 = Rayo confuso
+|-
+| P3 = Vileplume
+| GP3 = ♀
+| NvP3 = 34
+| T1P3 = Planta
+| T2P3 = Veneno
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Ácido
+| M2P3 = Arraigo
+| M3P3 = Aromaterapia
+| M4P3 = Gigadrenado
+|-
+| P4 = Magmar
+| GP4 = ?
+| NvP4 = 36+
+| T1P4 = Fuego
+| T2P4 = 
+| OscuroP4 = Sí
+| ObjP4 = 
+| HabP4 = 
+| M1P4 = Rabia oscura
+| M2P4 = Carga oscura
+| M3P4 = Muda oscura
+| M4P4 = 
+|-
+| P5 = Pinsir
+| GP5 = ?
+| NvP5 = 35+
+| T1P5 = Bicho
+| T2P5 = 
+| OscuroP5 = Sí
+| ObjP5 = 
+| HabP5 = 
+| M1P5 = Brío oscuro
+| M2P5 = Muda oscura
+| M3P5 = 
+| M4P5 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Adte. Cífer (mujer)
+| GenEntr = XD
+| Nombre = Kimly
+| Desafío = {{Cita 2|Eres guapo y debes de ser muy valiente para venir a un sitio así. Es una pena tener que darle una paliza a alguien con esa carita tan mona, ¡pero es una buena oportunidad para ganar puntos ante el MAESTRO AVAVIL!}}
+| Perder = {{Cita 2|¡Espero que el MAESTRO AVAVIL no haya visto esto!}}
+| Después = {{Cita 2|}}
+| Ganancias = 1480
+|-
+| P1 = Mightyena
+| GP1 = ♂
+| NvP1 = 35
+| T1P1 = Siniestro
+| T2P1 = 
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Ataque arena
+| M2P1 = Bola sombra
+| M3P1 = Aullido
+| M4P1 = Mordisco
+|-
+| P2 = Stantler
+| GP2 = ♂
+| NvP2 = 34
+| T1P2 = Normal
+| T2P2 = 
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Ataque arena
+| M2P2 = Pisotón
+| M3P2 = Reflejo
+| M4P2 = Bola sombra
+|-
+| P3 = Zangoose
+| GP3 = ♀
+| NvP3 = 37
+| T1P3 = Normal
+| T2P3 = 
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Cuchillada
+| M2P3 = Garra brutal
+| M3P3 = Malicioso
+| M4P3 = Mofa
+|-
+| P4 = Sharpedo
+| GP4 = ♂
+| NvP4 = 35
+| T1P4 = Agua
+| T2P4 = Siniestro
+| ObjP4 = 
+| HabP4 = Piel tosca
+| M1P4 = Chirrido
+| M2P4 = Triturar
+| M3P4 = Cuchillada
+| M4P4 = Mofa
+|-
+| P5 = Sunflora
+| GP5 = ♂
+| NvP5 = 34
+| T1P5 = Planta
+| T2P5 = 
+| ObjP5 = 
+| HabP5 = 
+| M1P5 = Día soleado
+| M2P5 = Recurrente
+| M3P5 = Arraigo
+| M4P5 = Hoja afilada
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Cazador
+| GenEntr = XD
+| Nombre = Ibran
+| Desafío = {{Cita 2|¿Quieres pasar por aquí? No creo que sea una decisión acertada. ¡Más que nada, porque para eso, tendrías que vencerme!}}
+| Perder = {{Cita 2|¡Me niego!}}
+| Después = {{Cita 2|Adelante, pasa.}}
+| Ganancias = 592
+|-
+| P1 = Weezing
+| GP1 = ♂
+| NvP1 = 35
+| T1P1 = Veneno
+| T2P1 = 
+| ObjP1 = 
+| HabP1 = Levitación
+| M1P1 = Niebla
+| M2P1 = Pantallahumo
+| M3P1 = Residuos
+| M4P1 = Polución
+|-
+| P2 = Forretress
+| GP2 = ♀
+| NvP2 = 35
+| T1P2 = Bicho
+| T2P2 = Acero
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Venganza
+| M2P2 = Giro rápido
+| M3P2 = Derribo
+| M4P2 = Púas
+|-
+| P3 = Dodrio
+| GP3 = ♀
+| NvP3 = 37
+| T1P3 = Normal
+| T2P3 = Volador
+| ObjP3 = 
+| HabP3 = Madrugar
+| M1P3 = Triataque
+| M2P3 = Alboroto
+| M3P3 = Furia
+| M4P3 = Golpe aéreo
+|-
+| P4 = Wobbuffet
+| GP4 = ♂
+| NvP4 = 36
+| T1P4 = Psíquico
+| T2P4 = 
+| ObjP4 = 
+| HabP4 = Sombratrampa
+| M1P4 = Mismodestino
+| M2P4 = Velo sagrado
+| M3P4 = Manto espejo
+| M4P4 = Contador
+|-
+| P5 = Skarmory
+| GP5 = ♂
+| NvP5 = 34
+| T1P5 = Acero
+| T2P5 = Volador
+| ObjP5 = 
+| HabP5 = Vista lince
+| M1P5 = Ala de acero
+| M2P5 = Aire afilado
+| M3P5 = Ataque furia
+| M4P5 = Agilidad
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Asaltante (mujer) (1)
+| GenEntr = XD
+| Nombre = Nalix
+| Desafío = {{Cita 2|Oh, lo siento. ¡Por aquí no hay salida!}}
+| Perder = {{Cita 2|¡Ay, por favor! ¡Encima no te enfadarás porque acabemos así!}}
+| Después = {{Cita 2|Lo siento, no puedo decirte lo que hago en este sitio sin salida.}}
+| Ganancias = 720
+|-
+| P1 = Dustox
+| GP1 = ♂
+| NvP1 = 35
+| T1P1 = Bicho
+| T2P1 = Veneno
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Viento plata
+| M2P1 = Pantalla luz
+| M3P1 = Remolino (tipo normal){{!}}{{NombreHaEs|Torbellino|Remolino}}
+| M4P1 = Psicorrayo
+|-
+| P2 = Beautifly
+| GP2 = ♂
+| NvP2 = 36
+| T1P2 = Bicho
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Viento plata
+| M2P2 = Atracción
+| M3P2 = Remolino (tipo normal){{!}}{{NombreHaEs|Torbellino|Remolino}}
+| M4P2 = Megaagotar
+|-
+| P3 = Sunflora
+| GP3 = ♂
+| NvP3 = 34
+| T1P3 = Planta
+| T2P3 = 
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Día soleado
+| M2P3 = Recurrente
+| M3P3 = Arraigo
+| M4P3 = Hoja afilada
+|-
+| P4 = Illumise
+| GP4 = ♀
+| NvP4 = 36
+| T1P4 = Bicho
+| T2P4 = 
+| ObjP4 = 
+| HabP4 = 
+| M1P4 = Refuerzo
+| M2P4 = Camelo
+| M3P4 = Viento plata
+| M4P4 = Deseo
+|-
+| P5 = Volbeat
+| GP5 = ♂
+| NvP5 = 36
+| T1P5 = Bicho
+| T2P5 = 
+| ObjP5 = 
+| HabP5 = Enjambre
+| M1P5 = Refuerzo
+| M2P5 = Protección
+| M3P5 = Doble rayo
+| M4P5 = Ráfaga
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Cazador
+| GenEntr = XD
+| Nombre = Kulig
+| Desafío = {{Cita 2|¡Eh! ¡Has cometido un grave error creyendo que podrías pasar por aquí sin que dijese nada!}}
+| Perder = {{Cita 2|¡Hemos perdido!}}
+| Después = {{Cita 2|Creo que he sido yo el que ha cometido el error.}}
+| Ganancias = 360
+|-
+| P1 = Azumarill
+| GP1 = ♀
+| NvP1 = 34
+| T1P1 = Agua
+| T2P1 = 
+| ObjP1 = 
+| HabP1 = Potencia
+| M1P1 = Rayo burbuja
+| M2P1 = Desenrollar
+| M3P1 = Pantalla luz
+| M4P1 = Doble filo
+|-
+| P2 = Pelipper
+| GP2 = ♀
+| NvP2 = 36
+| T1P2 = Agua
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Tragar
+| M2P2 = Reserva
+| M3P2 = Surf
+| M4P2 = Onda voltio
+|-
+| P3 = Ariados
+| GP3 = ♀
+| NvP3 = 35
+| T1P3 = Bicho
+| T2P3 = Veneno
+| ObjP3 = 
+| HabP3 = Enjambre
+| M1P3 = Tinieblas
+| M2P3 = Bomba lodo
+| M3P3 = Cara susto
+| M4P3 = Excavar
+|-
+| P4 = Octillery
+| GP4 = ♂
+| NvP4 = 36
+| T1P4 = Agua
+| T2P4 = 
+| ObjP4 = 
+| HabP4 = 
+| M1P4 = Psicorrayo
+| M2P4 = Rayo aurora
+| M3P4 = Pulpocañón
+| M4P4 = Rayo burbuja
+|-
+| P5 = Qwilfish
+| GP5 = ♀
+| NvP5 = 36
+| T1P5 = Agua
+| T2P5 = Veneno
+| ObjP5 = 
+| HabP5 = Punto tóxico
+| M1P5 = Pin misil
+| M2P5 = Hidropulso
+| M3P5 = Reducción
+| M4P5 = Derribo
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Adte. Cífer (hombre)
+| GenEntr = XD
+| Nombre = Jargo
+| Desafío = {{Cita 2|¡Ya sé lo que quieres! ¡Por eso no voy a dejarte pasar!}}
+| Perder = {{Cita 2|¡Esto es lo peor! ¡Me falta fuerza!}}
+| Después = {{Cita 2|}}
+| Ganancias = 1480
+|-
+| P1 = Delibird
+| GP1 = ♂
+| NvP1 = 36
+| T1P1 = Hielo
+| T2P1 = Volador
+| ObjP1 = 
+| HabP1 = Entusiasmo
+| M1P1 = Presente
+| M2P1 = Premonición
+| M3P1 = Rayo hielo
+| M4P1 = Golpe aéreo
+|-
+| P2 = Grumpig
+| GP2 = ♀
+| NvP2 = 36
+| T1P2 = Psíquico
+| T2P2 = 
+| ObjP2 = 
+| HabP2 = Sebo
+| M1P2 = Puño fuego
+| M2P2 = Capa mágica
+| M3P2 = Psíquico
+| M4P2 = Rastreo
+|-
+| P3 = Relicanth
+| GP3 = ♂
+| NvP3 = 35
+| T1P3 = Agua
+| T2P3 = Roca
+| ObjP3 = 
+| HabP3 = Nado rápido
+| M1P3 = Derribo
+| M2P3 = Tumba rocas
+| M3P3 = Bostezo
+| M4P3 = Chapoteolodo
+|-
+| P4 = Swalot
+| GP4 = ♀
+| NvP4 = 35
+| T1P4 = Veneno
+| T2P4 = 
+| ObjP4 = 
+| HabP4 = Lodo líquido
+| M1P4 = Residuos
+| M2P4 = Golpe cuerpo
+| M3P4 = Tragar
+| M4P4 = Escupir
+|-
+| P5 = Golduck
+| GP5 = ♀
+| NvP5 = 37
+| T1P5 = Agua
+| T2P5 = 
+| ObjP5 = 
+| HabP5 = Humedad
+| M1P5 = Golpe aéreo
+| M2P5 = Confusión
+| M3P5 = Hidropulso
+| M4P5 = Más psique
+|-
+| P6 = Quagsire
+| GP6 = ♀
+| NvP6 = 35
+| T1P6 = Agua
+| T2P6 = Tierra
+| ObjP6 = 
+| HabP6 = Absor. agua
+| M1P6 = Portazo
+| M2P6 = Amnesia
+| M3P6 = Bostezo
+| M4P6 = Disp. lodo
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Adte. Cífer (hombre)
+| GenEntr = XD
+| Nombre = Kolest
+| Desafío = {{Cita 2|¡Ja, ja, ja! Pensaste que no había nadie aquí, ¿verdad? ¡No va a serte tan fácil salir de ésta!}}
+| Perder = {{Cita 2|¡No he podido concentrarme por culpa del calor que hace!}}
+| Después = {{Cita 2|}}
+| Ganancias = 1520
+|-
+| P1 = Camerupt
+| GP1 = ♂
+| NvP1 = 37
+| T1P1 = Fuego
+| T2P1 = Tierra
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Día soleado
+| M2P1 = Lanzallamas
+| M3P1 = Derribo
+| M4P1 = Amnesia
+|-
+| P2 = Weezing
+| GP2 = ♂
+| NvP2 = 37
+| T1P2 = Veneno
+| T2P2 = 
+| ObjP2 = 
+| HabP2 = Levitación
+| M1P2 = Lanzallamas
+| M2P2 = Pantallahumo
+| M3P2 = Residuos
+| M4P2 = Niebla
+|-
+| P3 = Muk
+| GP3 = ♀
+| NvP3 = 38
+| T1P3 = Veneno
+| T2P3 = 
+| ObjP3 = 
+| HabP3 = Viscosidad
+| M1P3 = Residuos
+| M2P3 = Lanzallamas
+| M3P3 = Chirrido
+| M4P3 = Armad. ácida
+|-
+| P4 = Rapidash
+| GP4 = ?
+| NvP4 = 40+
+| T1P4 = Fuego
+| T2P4 = 
+| OscuroP4 = Sí
+| ObjP4 = 
+| HabP4 = 
+| M1P4 = Rabia oscura
+| M2P4 = Ocaso oscuro
+| M3P4 = Cielo oscuro
+| M4P4 = 
+|-
+| P5 = Magcargo
+| GP5 = ?
+| NvP5 = 38+
+| T1P5 = Fuego
+| T2P5 = Roca
+| OscuroP5 = Sí
+| ObjP5 = 
+| HabP5 = 
+| M1P5 = Rabia oscura
+| M2P5 = Muda oscura
+| M3P5 = 
+| M4P5 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Adte. Cífer (mujer)
+| GenEntr = XD
+| Nombre = Kolin
+| Desafío = {{Cita 2|¡Voy a echar toda la carne en el asador! ¡Ya no aguanto este calor ni un segundo más!}}
+| Perder = {{Cita 2|¡Qué calor! ¡Así no hay forma de concentrarse!}}
+| Después = {{Cita 2|}}
+| Ganancias = 1480
+|-
+| P1 = Cacturne
+| GP1 = ♀
+| NvP1 = 37
+| T1P1 = Planta
+| T2P1 = Siniestro
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Púas
+| M2P1 = Finta
+| M3P1 = Arraigo
+| M4P1 = Pin misil
+|-
+| P2 = Ninetales
+| GP2 = ♂
+| NvP2 = 37
+| T1P2 = Fuego
+| T2P2 = 
+| ObjP2 = 
+| HabP2 = Absor. fuego
+| M1P2 = Día soleado
+| M2P2 = At. rápido
+| M3P2 = Excavar
+| M4P2 = Lanzallamas
+|-
+| P3 = Torkoal
+| GP3 = ♀
+| NvP3 = 37
+| T1P3 = Fuego
+| T2P3 = 
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Día soleado
+| M2P3 = Lanzallamas
+| M3P3 = Pantallahumo
+| M4P3 = Golpe cuerpo
+|-
+| P4 = Mantine
+| GP4 = ♀
+| NvP4 = 37
+| T1P4 = Agua
+| T2P4 = Volador
+| ObjP4 = 
+| HabP4 = Nado rápido
+| M1P4 = Ataque ala
+| M2P4 = Agilidad
+| M3P4 = Derribo
+| M4P4 = Hidropulso
+|-
+| P5 = Tropius
+| GP5 = ♂
+| NvP5 = 35
+| T1P5 = Planta
+| T2P5 = Volador
+| ObjP5 = 
+| HabP5 = 
+| M1P5 = Desarrollo
+| M2P5 = Rayo solar
+| M3P5 = Hoja mágica
+| M4P5 = Golpe cuerpo
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Adte. Cífer (2)
+| GenEntr = XD
+| Nombre = Karbon
+| Desafío = {{Cita 2|¡Me llamo KARBON! (…) Juntos te mostraremos… ¡el poder doble de nuestro ataque!}}
+| Perder = {{Cita 2|Per… ¡¿Pero qué ha pasado?!}}
+| Después = {{Cita 2|}}
+| Ganancias = 1520
+|-
+| P1 = Medicham
+| GP1 = ♂
+| NvP1 = 38
+| T1P1 = Lucha
+| T2P1 = Psíquico
+| ObjP1 = 
+| HabP1 = Energía pura
+| M1P1 = Pat. s. alta
+| M2P1 = Paz mental
+| M3P1 = Psíquico
+| M4P1 = Demolición
+|-
+| P2 = Golem
+| GP2 = ♀
+| NvP2 = 38
+| T1P2 = Roca
+| T2P2 = Tierra
+| ObjP2 = 
+| HabP2 = Cabeza roca
+| M1P2 = Pedrada
+| M2P2 = Desenrollar
+| M3P2 = Lanzarrocas
+| M4P2 = Chapoteolodo
+|-
+| P3 = Xatu
+| GP3 = ♀
+| NvP3 = 38
+| T1P3 = Psíquico
+| T2P3 = Volador
+| ObjP3 = 
+| HabP3 = Sincronía
+| M1P3 = Premonición
+| M2P3 = Golpe aéreo
+| M3P3 = Psíquico
+| M4P3 = Tinieblas
+|-
+| P4 = Hitmonchan
+| GP4 = ♂
+| NvP4 = 38+
+| T1P4 = Lucha
+| T2P4 = 
+| OscuroP4 = Sí
+| ObjP4 = 
+| HabP4 = 
+| M1P4 = Carga oscura
+| M2P4 = Ocaso oscuro
+| M3P4 = 
+| M4P4 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Adte. Cífer (2)
+| GenEntr = XD
+| Nombre = Petro
+| Desafío = {{Cita 2|¡Mira esto! ¡Vas a aprender que tengo un poder increíble yo solo!}}
+| Perder = {{Cita 2|¡Guaaaaaaaaa!}}
+| Después = {{Cita 2|}}
+| Ganancias = 1640
+|-
+| P1 = Grumpig
+| GP1 = ♂
+| NvP1 = 39
+| T1P1 = Psíquico
+| T2P1 = 
+| ObjP1 = 
+| HabP1 = Ritmo propio
+| M1P1 = Psíquico
+| M2P1 = Capa mágica
+| M3P1 = Rayo confuso
+| M4P1 = Más psique
+|-
+| P2 = Skarmory
+| GP2 = ♀
+| NvP2 = 39
+| T1P2 = Acero
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = Vista lince
+| M1P2 = Ala de acero
+| M2P2 = Aire afilado
+| M3P2 = Ataque furia
+| M4P2 = Agilidad
+|-
+| P3 = Metang
+| GP3 = -
+| NvP3 = Acero
+| T1P3 = Psíquico
+| T2P3 = 
+| ObjP3 = 
+| HabP3 = Cuerpo puro
+| M1P3 = Psíquico
+| M2P3 = Def. férrea
+| M3P3 = Cara susto
+| M4P3 = Garra metal
+|-
+| P4 = Hariyama
+| GP4 = ♀
+| NvP4 = 39
+| T1P4 = Lucha
+| T2P4 = 
+| ObjP4 = 
+| HabP4 = Sebo
+| M1P4 = Estímulo
+| M2P4 = Demolición
+| M3P4 = Tiro vital
+| M4P4 = Sorpresa
+|-
+| P5 = Hitmonlee
+| GP5 = ♂
+| NvP5 = 38+
+| T1P5 = Lucha
+| T2P5 = 
+| OscuroP5 = Sí
+| ObjP5 = Cint. negro
+| HabP5 = 
+| M1P5 = Carga oscura
+| M2P5 = Ocaso oscuro
+| M3P5 = Mitad oscura
+| M4P5 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Adte. Cífer (mujer)
+| GenEntr = XD
+| Nombre = Jaymi
+| Desafío = {{Cita 2|¡Me presento con elegancia! ¡Luego la uso para luchar!}}
+| Perder = {{Cita 2|¡Nos batiremos en retirada! ¡Adiós!}}
+| Después = {{Cita 2|}}
+| Ganancias = 1600
+|-
+| P1 = Yanma
+| GP1 = ♀
+| NvP1 = 39
+| T1P1 = Bicho
+| T2P1 = Volador
+| ObjP1 = 
+| HabP1 = Ojo compuesto
+| M1P1 = Golpe aéreo
+| M2P1 = Inversión
+| M3P1 = Detección
+| M4P1 = Sustituto
+|-
+| P2 = Roselia
+| GP2 = ♀
+| NvP2 = 37
+| T1P2 = Planta
+| T2P2 = Veneno
+| ObjP2 = 
+| HabP2 = Cura natural
+| M1P2 = Desarrollo
+| M2P2 = Gigadrenado
+| M3P2 = Arraigo
+| M4P2 = Hoja mágica
+|-
+| P3 = Vileplume
+| GP3 = ♂
+| NvP3 = 37
+| T1P3 = Planta
+| T2P3 = Veneno
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Gigadrenado
+| M2P3 = Danza pétalo
+| M3P3 = Aromaterapia
+| M4P3 = Rayo solar
+|-
+| P4 = Smeargle
+| GP4 = ♂
+| NvP4 = 39
+| T1P4 = Normal
+| T2P4 = 
+| ObjP4 = 
+| HabP4 = 
+| M1P4 = Día soleado
+| M2P4 = Rayo solar
+| M3P4 = Arraigo
+| M4P4 = Gigadrenado
+|-
+| P5 = Altaria
+| GP5 = ♀
+| NvP5 = 40
+| T1P5 = Dragón
+| T2P5 = Volador
+| ObjP5 = 
+| HabP5 = 
+| M1P5 = Danza dragón
+| M2P5 = Dragoaliento
+| M3P5 = Golpe cuerpo
+| M4P5 = Golpe aéreo
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Adte. Cífer (2)
+| GenEntr = XD
+| Nombre = Gromlet
+| Desafío = {{Cita 2|¿Te he asustado? Te has quedado de piedra, ¿verdad? ¡Pues ya sabes lo que te espera en combate!}}
+| Perder = {{Cita 2|Eres mucho más fuerte de lo que me pensaba. ¡Me has dado hasta miedo!}}
+| Después = {{Cita 2|}}
+| Ganancias = 1760
+|-
+| P1 = Banette
+| GP1 = ♂
+| NvP1 = 40
+| T1P1 = Fantasma
+| T2P1 = 
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Bola sombra
+| M2P1 = Paz mental
+| M3P1 = Onda voltio
+| M4P1 = Psíquico
+|-
+| P2 = Sableye
+| GP2 = ♂
+| NvP2 = 40
+| T1P2 = Siniestro
+| T2P2 = Fantasma
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Impresionar
+| M2P2 = Bola sombra
+| M3P2 = Finta
+| M4P2 = Luz lunar
+|-
+| P3 = Dusclops
+| GP3 = ♀
+| NvP3 = 40
+| T1P3 = Fantasma
+| T2P3 = 
+| ObjP3 = 
+| HabP3 = Presión
+| M1P3 = Puño sombra
+| M2P3 = Tinieblas
+| M3P3 = Persecución
+| M4P3 = Impresionar
+|-
+| P4 = Crobat
+| GP4 = ♂
+| NvP4 = 44
+| T1P4 = Veneno
+| T2P4 = Volador
+| ObjP4 = 
+| HabP4 = Foco interno
+| M1P4 = Mal de ojo
+| M2P4 = Aire afilado
+| M3P4 = Impresionar
+| M4P4 = Ataque ala
+|-
+| P5 = Wailord
+| GP5 = ♂
+| NvP5 = 44
+| T1P5 = Agua
+| T2P5 = 
+| ObjP5 = 
+| HabP5 = Despiste
+| M1P5 = Salpicar
+| M2P5 = Descanso
+| M3P5 = Neblina
+| M4P5 = Hidropulso
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Adte. Cífer (hombre)
+| GenEntr = XD
+| Nombre = Geftal
+| Desafío = {{Cita 2|¡Ja, ja, ja! ¡Cuidado con la cabeza! ¡Y no pierdas el suelo de vista!}}
+| Perder = {{Cita 2|¡Vaya! ¡Me has hecho perder el equilibrio!}}
+| Después = {{Cita 2|}}
+| Ganancias = 1640
+|-
+| P1 = Lanturn
+| GP1 = ♂
+| NvP1 = 41
+| T1P1 = Agua
+| T2P1 = Eléctrico
+| ObjP1 = 
+| HabP1 = Absor. elec.
+| M1P1 = Hidropulso
+| M2P1 = Chispa
+| M3P1 = Onda voltio
+| M4P1 = Azote
+|-
+| P2 = Magneton
+| GP2 = -
+| NvP2 = 41
+| T1P2 = Eléctrico
+| T2P2 = Acero
+| ObjP2 = 
+| HabP2 = Robustez
+| M1P2 = Trueno
+| M2P2 = Eco metálico
+| M3P2 = Reflejo
+| M4P2 = Fijar blanco
+|-
+| P3 = Lickitung
+| GP3 = ?
+| NvP3 = 38+
+| T1P3 = Normal
+| T2P3 = 
+| OscuroP3 = Sí
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Carga oscura
+| M2P3 = Miedo oscuro
+| M3P3 = 
+| M4P3 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Adte. Cífer (mujer)
+| GenEntr = XD
+| Nombre = Leden
+| Desafío = {{Cita 2|¡Je, je, je! ¡Ni sueñes que puedes pasar por aquí! ¡Me echarían una buena bronca si te dejo!}}
+| Perder = {{Cita 2|¡Ayyyyyyy! ¿Qué ha ocurrido?}}
+| Después = {{Cita 2|}}
+| Ganancias = 1680
+|-
+| P1 = Stantler
+| GP1 = ♀
+| NvP1 = 41
+| T1P1 = Normal
+| T2P1 = 
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Derribo
+| M2P1 = Ataque arena
+| M3P1 = Pisotón
+| M4P1 = Hipnosis
+|-
+| P2 = Exploud
+| GP2 = ♂
+| NvP2 = 41
+| T1P2 = Normal
+| T2P2 = 
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Hiperrayo
+| M2P2 = Chirrido
+| M3P2 = Pisotón
+| M4P2 = Supersónico
+|-
+| P3 = Scyther
+| GP3 = ?
+| NvP3 = 40+
+| T1P3 = Bicho
+| T2P3 = Volador
+| OscuroP3 = Sí
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Carga oscura
+| M2P3 = Bruma oscura
+| M3P3 = 
+| M4P3 = 
+|-
+| P4 = Chansey
+| GP4 = ♀
+| NvP4 = 39+
+| T1P4 = Normal
+| T2P4 = 
+| OscuroP4 = Sí
+| ObjP4 = Puño suerte
+| HabP4 = 
+| M1P4 = Rabia oscura
+| M2P4 = Traba oscura
+| M3P4 = 
+| M4P4 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Admin. Cífer Arroganto
+| GenEntr = XD
+| Nombre = 
+| Desafío = {{Cita 2|¡Vaya, vaya, vaya! Así que nos volvemos a ver. Mi plan era perfecto. El único problema eran esos inútiles de PRISCILA y GORIGAN, y… Tú, claro. Has echado a perder el brillante futuro que había ideado para CIUDAD OASIS. Y gracias además a esa amiga tuya metomentodo, he sufrido la humillación de que todo el mundo vea por televisión el mayor de mis fracasos… Para obtener el perdón del MAESTRO AVAVIL y recuperar mi legítimo puesto como GOBERNADOR del AURA, debo derrotarte. Esta vez no seré tan tonto como para revelarte hasta dónde llega de verdad todo mi poder.}}
+| Perder = {{Cita 2|¡Mi plan! ¡Pensaba que tenía el plan perfecto!}}
+| Después = {{Cita 2|¡Aaaaah! ¡Mi plan! ¡Mi plan perfecto! ¡MAESTRO AVAVIL, perdóname!}}
+| Ganancias = 4200
+|-
+| P1 = Metang
+| GP1 = -
+| NvP1 = 42
+| T1P1 = Acero
+| T2P1 = Psíquico
+| ObjP1 = 
+| HabP1 = Cuerpo puro
+| M1P1 = Puño hielo
+| M2P1 = Garra metal
+| M3P1 = Psíquico
+| M4P1 = Puño trueno
+|-
+| P2 = Quagsire
+| GP2 = ♂
+| NvP2 = 42
+| T1P2 = Agua
+| T2P2 = Tierra
+| ObjP2 = 
+| HabP2 = Absor. agua
+| M1P2 = Demolición
+| M2P2 = Cascada
+| M3P2 = Golpe cuerpo
+| M4P2 = Disp. lodo
+|-
+| P3 = Scizor
+| GP3 = ♀
+| NvP3 = 42
+| T1P3 = Bicho
+| T2P3 = Acero
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Golpe aéreo
+| M2P3 = Viento plata
+| M3P3 = Ala de acero
+| M4P3 = Cuchillada
+|-
+| P4 = Solrock
+| GP4 = -
+| NvP4 = 41+
+| T1P4 = Roca
+| T2P4 = Psíquico
+| OscuroP4 = Sí
+| ObjP4 = 
+| HabP4 = Levitación
+| M1P4 = Rabia oscura
+| M2P4 = Miedo oscuro
+| M3P4 = Cielo oscuro
+| M4P4 = 
+|-
+| P5 = Starmie
+| GP5 = -
+| NvP5 = 41+
+| T1P5 = Agua
+| T2P5 = Psíquico
+| OscuroP5 = Sí
+| ObjP5 = 
+| HabP5 = 
+| M1P5 = Tifón oscuro
+| M2P5 = Brío oscuro
+| M3P5 = Bruma oscura
+| M4P5 = 
+|-
+| P6 = Castform
+| GP6 = ♂
+| NvP6 = 42
+| T1P6 = Normal
+| T2P6 = 
+| ObjP6 = 
+| HabP6 = 
+| M1P6 = Meteorobola
+| M2P6 = Rayo
+| M3P6 = Lanzallamas
+| M4P6 = Hidropulso
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Adte. Cífer (hombre)
+| GenEntr = XD
+| Nombre = Kleef
+| Desafío = {{Cita 2|¿Ya te ibas? ¡No sin que antes te muestre mi hospitalidad!}}
+| Perder = {{Cita 2|¡Siento haberte hecho perder el tiempo!}}
+| Después = {{Cita 2|}}
+| Ganancias = 1760
+|-
+| P1 = Shuckle
+| GP1 = ♂
+| NvP1 = 44
+| T1P1 = Bicho
+| T2P1 = Roca
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Torm. arena
+| M2P1 = Venganza
+| M3P1 = Tóxico
+| M4P1 = Repetición
+|-
+| P2 = Blissey
+| GP2 = ♀
+| NvP2 = 42
+| T1P2 = Normal
+| T2P2 = 
+| ObjP2 = 
+| HabP2 = Cura natural
+| M1P2 = Pantalla luz
+| M2P2 = Rizo defensa
+| M3P2 = Bomba huevo
+| M4P2 = Canto
+|-
+| P3 = Weezing
+| GP3 = ♀
+| NvP3 = 41
+| T1P3 = Veneno
+| T2P3 = 
+| ObjP3 = 
+| HabP3 = Levitación
+| M1P3 = Lanzallamas
+| M2P3 = Bomba lodo
+| M3P3 = Legado
+| M4P3 = Rayo
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Admin. Cífer Gelio
+| GenEntr = XD
+| Nombre = 
+| Desafío = {{Cita 2|¡Cuánto tiempo, chico! ¿Te acuerdas de mí? ¿Te acuerdas de cómo te ayudé en PUERTO ANCLA?… No me des las gracias. Sólo estaba castigando a un idiota por usar un POKéMON OSCURO en público. En aquel momento, no quería que el mundo supiese lo que nosotros. CÍFER, estábamos tramando. Aquel día pensé que eras un chico normal… No me podía ni imaginar que fueras a convertirte en el mayor enemigo de CÍFER. Pero basta de charlas. Has tenido el valor y la habilidad para llegar a ISLA TEMPESTA. ¡Veamos como usas ese valor y esa habilidad en combate!}}
+| Perder = {{Cita 2|Vaya panorama… Como no hagamos algo…}}
+| Después = {{Cita 2|¡Ahora sé que debí acabar contigo mucho antes! Esto se me ha ido de las manos. Tendré que dejar que el propio MAESTRO AVAVIL se ocupe de ti. Pero, chico, no pienses que aquí termina todo. ¡No pienso renunciar a mis sueños!}}
+| Ganancias = 4600
+|-
+| P1 = Swellow
+| GP1 = ?
+| NvP1 = 43+
+| T1P1 = Normal
+| T2P1 = Volador
+| OscuroP1 = Sí
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Brío oscuro
+| M2P1 = Cielo oscuro
+| M3P1 = Mitad oscura
+| M4P1 = Bruma oscura
+|-
+| P2 = Alakazam
+| GP2 = ♂
+| NvP2 = 44
+| T1P2 = Psíquico
+| T2P2 = 
+| ObjP2 = 
+| HabP2 = Foco interno
+| M1P2 = Psíquico
+| M2P2 = Puño fuego
+| M3P2 = Puño trueno
+| M4P2 = Puño hielo
+|-
+| P3 = Kingdra
+| GP3 = ♀
+| NvP3 = 44
+| T1P3 = Agua
+| T2P3 = Dragón
+| ObjP3 = 
+| HabP3 = Nado rápido
+| M1P3 = Hidrobomba
+| M2P3 = Doble filo
+| M3P3 = Rayo hielo
+| M4P3 = Dragoaliento
+|-
+| P4 = Heracross
+| GP4 = ♀
+| NvP4 = 44
+| T1P4 = Bicho
+| T2P4 = Lucha
+| ObjP4 = 
+| HabP4 = Enjambre
+| M1P4 = Megacuerno
+| M2P4 = Demolición
+| M3P4 = Doble filo
+| M4P4 = Tumba rocas
+|-
+| P5 = Electabuzz
+| GP5 = ?
+| NvP5 = 43+
+| T1P5 = Eléctrico
+| T2P5 = 
+| OscuroP5 = Sí
+| ObjP5 = 
+| HabP5 = 
+| M1P5 = Brío oscuro
+| M2P5 = Bruma oscura
+| M3P5 = Mitad oscura
+| M4P5 = Tifón oscuro
+|-
+| P6 = Snorlax
+| GP6 = ?
+| NvP6 = 43+
+| T1P6 = Normal
+| T2P6 = 
+| OscuroP6 = Sí
+| ObjP6 = Restos
+| HabP6 = 
+| M1P6 = Fin oscuro
+| M2P6 = Muda oscura
+| M3P6 = 
+| M4P6 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Admin. Cífer Gorigan
+| GenEntr = XD
+| Nombre = 
+| Desafío = {{Cita 2|¡Je, je, je! ¡Soy yo otra vez, chico! No sé, pero como hemos coincidido tanto, me alegro de verte. Con todas esas palizas que me has dado, mi credibilidad está en etredicho. ¡Vamos otra vez! El MAESTRO AVAVIL me ha dado esta oportunidad para que recupere mi dignidad. ¡Pero es la última! ¡Si la pierdo, estaré acabado! ¡Allá voy!}}
+| Perder = {{Cita 2|¡Aaaaaaaaaaaaaaah! ¡Eres un peligro!}}
+| Después = {{Cita 2|¡Oh, no! ¡Era la última oportunidad que me había dado el MAESTRO AVAVIL! ¿Cómo puedo perder una y otra vez contra el mismo crío? ¡Si pudiese, desaparecería ahora mismo!}}
+| Ganancias = 4500
+|-
+| P1 = Slowking
+| GP1 = ♂
+| NvP1 = 42
+| T1P1 = Agua
+| T2P1 = Psíquico
+| ObjP1 = 
+| HabP1 = Ritmo propio
+| M1P1 = Psíquico
+| M2P1 = Hidropulso
+| M3P1 = Rayo hielo
+| M4P1 = Terremoto
+|-
+| P2 = Ursaring
+| GP2 = ♂
+| NvP2 = 43
+| T1P2 = Normal
+| T2P2 = 
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Cuchillada
+| M2P2 = Terremoto
+| M3P2 = Demolición
+| M4P2 = Protección
+|-
+| P3 = Aggron
+| GP3 = ♂
+| NvP3 = 43
+| T1P3 = Acero
+| T2P3 = Roca
+| ObjP3 = 
+| HabP3 = Cabeza roca
+| M1P3 = Terremoto
+| M2P3 = Cola férrea
+| M3P3 = Doble filo
+| M4P3 = Protección
+|-
+| P4 = Walrein
+| GP4 = ♀
+| NvP4 = 44
+| T1P4 = Hielo
+| T2P4 = Agua
+| ObjP4 = 
+| HabP4 = 
+| M1P4 = Terremoto
+| M2P4 = Rayo hielo
+| M3P4 = Doble filo
+| M4P4 = Cascada
+|-
+| P5 = Mr. Mime
+| GP5 = ?
+| NvP5 = 42+
+| T1P5 = Psíquico
+| T2P5 = 
+| OscuroP5 = Sí
+| ObjP5 = 
+| HabP5 = 
+| M1P5 = Tifón oscuro
+| M2P5 = Muda oscura
+| M3P5 = 
+| M4P5 = 
+|-
+| P6 = Poliwrath
+| GP6 = ?
+| NvP6 = 42+
+| T1P6 = Agua
+| T2P6 = Lucha
+| OscuroP6 = Sí
+| ObjP6 = 
+| HabP6 = 
+| M1P6 = Tifón oscuro
+| M2P6 = Carga oscura
+| M3P6 = Cielo oscuro
+| M4P6 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Adte. Cífer (mujer)
+| GenEntr = XD
+| Nombre = Kolax
+| Desafío = {{Cita 2|¡¡Mira que das la vara!!}}
+| Perder = {{Cita 2|¡Aaaaaaaaaaaah! ¡No me lo puedo creer! ¡Es increíble!}}
+| Después = {{Cita 2|}}
+| Ganancias = 1760
+|-
+| P1 = Glalie
+| GP1 = ♂
+| NvP1 = 41
+| T1P1 = Hielo
+| T2P1 = 
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Rayo hielo
+| M2P1 = Granizo
+| M3P1 = Triturar
+| M4P1 = Viento hielo
+|-
+| P2 = Ampharos
+| GP2 = ♂
+| NvP2 = 44
+| T1P2 = Eléctrico
+| T2P2 = 
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Esporagodón
+| M2P2 = Rayo
+| M3P2 = Pantalla luz
+| M4P2 = Gruñido
+|-
+| P3 = Breloom
+| GP3 = ♀
+| NvP3 = 42
+| T1P3 = Planta
+| T2P3 = Lucha
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Espora
+| M2P3 = Puño certero
+| M3P3 = Gancho alto
+| M4P3 = Ultrapuño
+|-
+| P4 = Donphan
+| GP4 = ♂
+| NvP4 = 44
+| T1P4 = Tierra
+| T2P4 = 
+| ObjP4 = 
+| HabP4 = 
+| M1P4 = Desenrollar
+| M2P4 = Giro rápido
+| M3P4 = Azote
+| M4P4 = Rizo defensa
+|-
+| P5 = Dugtrio
+| GP5 = ?
+| NvP5 = 40+
+| T1P5 = Tierra
+| T2P5 = 
+| OscuroP5 = Sí
+| ObjP5 = Arena fina
+| HabP5 = 
+| M1P5 = Brío oscuro
+| M2P5 = Muda oscura
+| M3P5 = Cielo oscuro
+| M4P5 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Admin. Cífer Igno
+| GenEntr = XD
+| Nombre = 
+| Desafío = {{Cita 2|Por fin has conseguido enfadar de verdad al MAESTRO AVAVIL. Yo ya sabía que tú y yo terminaríamos luchando algún día… Pero nunca pensé que sería en estas circunstancias. Si luchamos, será un combate frustrante y sin sentido. ¿Quieres luchar pese a todo? '''Al decir "Sí"''': Bien, te comprendo. Pero una vez comience, no esperes compasión. Ésa es mi filosofía.}}
+| Perder = {{Cita 2|Hemos perdido… Totalmente…}}
+| Después = {{Cita 2|Eres muy fuerte. Mucho más de lo que me imaginaba. Si tu plan es detenernos, debes seguir adelante. Pero te advierto que el poder del GRAN MAESTRO es mucho mayor de lo que imaginas. Dudo que puedas vencerlo…}}
+| Ganancias = 4700
+|-
+| P1 = Ninjask
+| GP1 = ♀
+| NvP1 = 45
+| T1P1 = Bicho
+| T2P1 = Volador
+| ObjP1 = 
+| HabP1 = Impulso
+| M1P1 = Protección
+| M2P1 = Golpe aéreo
+| M3P1 = Viento plata
+| M4P1 = Excavar
+|-
+| P2 = Manectric
+| GP2 = ?
+| NvP2 = 44+
+| T1P2 = Eléctrico
+| T2P2 = 
+| OscuroP2 = Sí
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Fin oscuro
+| M2P2 = Muda oscura
+| M3P2 = Cielo oscuro
+| M4P2 = 
+|-
+| P3 = Flygon
+| GP3 = ♂
+| NvP3 = 45
+| T1P3 = Tierra
+| T2P3 = Dragón
+| ObjP3 = 
+| HabP3 = Levitación
+| M1P3 = Lanzallamas
+| M2P3 = Dragoaliento
+| M3P3 = Triturar
+| M4P3 = Doble filo
+|-
+| P4 = Salamence
+| GP4 = ?
+| NvP4 = 50+
+| T1P4 = Dragón
+| T2P4 = Volador
+| ObjP4 = 
+| HabP4 = Intimidación
+| M1P4 = Carga oscura
+| M2P4 = Traba oscura
+| M3P4 = 
+| M4P4 = 
+|-
+| P5 = Lapras
+| GP5 = ?
+| NvP5 = 44+
+| T1P5 = Agua
+| T2P5 = Hielo
+| OscuroP5 = Sí
+| ObjP5 = 
+| HabP5 = 
+| M1P5 = Tifón oscuro
+| M2P5 = Muda oscura
+| M3P5 = Cielo oscuro
+| M4P5 = 
+|-
+| P6 = Marowak
+| GP6 = ?
+| NvP6 = 44+
+| T1P6 = Tierra
+| T2P6 = 
+| OscuroP6 = Sí
+| ObjP6 = Hueso grueso
+| HabP6 = 
+| M1P6 = Fin oscuro
+| M2P6 = Miedo oscuro
+| M3P6 = 
+| M4P6 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Doctor Cífer
+| IMG = Investigador XD.png
+| GenEntr = XD
+| Nombre = Loket
+| Desafío = {{Cita 2|¡Trabajar en la BASE te convierte en parte de la élite! ¿Qué otra prueba necesitas? ¡Por muy mal que pinte la cosa, yo nunca me rindo!}}
+| Perder = {{Cita 2|¡Lo siento! ¡Me rindo! ¡Pero sólo por hoy!}}
+| Después = {{Cita 2|}}
+| Ganancias = 2200
+|-
+| P1 = Shiftry
+| GP1 = ♂
+| NvP1 = 44
+| T1P1 = Planta
+| T2P1 = Siniestro
+| ObjP1 = 
+| HabP1 = Clorofila
+| M1P1 = Sorpresa
+| M2P1 = Gigadrenado
+| M3P1 = Bola sombra
+| M4P1 = Desarrollo
+|-
+| P2 = Granbull
+| GP2 = ♀
+| NvP2 = 44
+| T1P2 = Normal
+| T2P2 = 
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Mordisco
+| M2P2 = Encanto
+| M3P2 = Golpe cuerpo
+| M4P2 = Cara susto
+|-
+| P3 = Miltank
+| GP3 = ♀
+| NvP3 = 44
+| T1P3 = Normal
+| T2P3 = 
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Golpe cuerpo
+| M2P3 = Bola sombra
+| M3P3 = Demolición
+| M4P3 = Batido
+|-
+| P4 = Armaldo
+| GP4 = ♂
+| NvP4 = 41
+| T1P4 = Roca
+| T2P4 = Bicho
+| ObjP4 = 
+| HabP4 = 
+| M1P4 = Chapoteolodo
+| M2P4 = Garra metal
+| M3P4 = Hidropulso
+| M4P4 = Cuchillada
+|-
+| P5 = Slaking
+| GP5 = ♀
+| NvP5 = 43
+| T1P5 = Normal
+| T2P5 = 
+| ObjP5 = 
+| HabP5 = Ausente
+| M1P5 = Hiperrayo
+| M2P5 = Lanzallamas
+| M3P5 = Bola sombra
+| M4P5 = Amnesia
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Doctor Cífer
+| IMG = Investigador XD.png
+| GenEntr = XD
+| Nombre = Kaller
+| Desafío = {{Cita 2|Tormentas en el cielo y remolinos en el mar. ¿Qué puede ser? Estarás de broma, supongo. ¡No tengo la menor oportunidad contra alguien que ha derrotado a IGNO!}}
+| Perder = {{Cita 2|La respuesta correcta es… Sí, sí ¡ISLA TEMPESTA!}}
+| Después = {{Cita 2|}}
+| Ganancias = 2200
+|-
+| P1 = Corsola
+| GP1 = ♀
+| NvP1 = 44
+| T1P1 = Agua
+| T2P1 = Roca
+| ObjP1 = 
+| HabP1 = Entusiasmo
+| M1P1 = Manto espejo
+| M2P1 = Pedrada
+| M3P1 = Reflejo
+| M4P1 = Rayo burbuja
+|-
+| P2 = Tentacruel
+| GP2 = ♂
+| NvP2 = 44
+| T1P2 = Agua
+| T2P2 = Veneno
+| ObjP2 = 
+| HabP2 = Cuerpo puro
+| M1P2 = Barrera
+| M2P2 = Repetición
+| M3P2 = Manto espejo
+| M4P2 = Rayo burbuja
+|-
+| P3 = Cradily
+| GP3 = ♀
+| NvP3 = 44
+| T1P3 = Roca
+| T2P3 = Planta
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Manto espejo
+| M2P3 = Poder pasado
+| M3P3 = Arraigo
+| M4P3 = Amnesia
+|-
+| P4 = Milotic
+| GP4 = ♂
+| NvP4 = 44
+| T1P4 = Agua
+| T2P4 = 
+| ObjP4 = 
+| HabP4 = 
+| M1P4 = Recuperación
+| M2P4 = Ciclón
+| M3P4 = Manto espejo
+| M4P4 = Hidropulso
+|-
+| P5 = Gyarados
+| GP5 = ♂
+| NvP5 = 42
+| T1P5 = Agua
+| T2P5 = Volador
+| ObjP5 = 
+| HabP5 = Intimidación
+| M1P5 = Furia dragón
+| M2P5 = Hidropulso
+| M3P5 = Hiperrayo
+| M4P5 = Golpe
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Gran Maestro Avavil
+| GenEntr = XD
+| Nombre = 
+| Desafío = {{Cita 2|¡Jo, jo, jo, jo! Así que has llegado hasta aquí. Jamás pensé que un crío como tú pudiese llegar tan lejos. El PROF. CÍO, los DISQUETES, la FÁBRICA… Tú solito has hecho fracasar uno a uno todos nuestros planes. Aunque no has sido el único, porque los de las noticias de la ONBS tampoco han ayudado mucho a CÍFER. No obstante, mi plan de los POKéMON OSCUROS aún no está terminado. Estás a punto de presenciar la guinda. Habiendo llegado tan lejos, creo que te has ganado el derecho a verlo. Crear POKéMON OSCUROS que resisten permanentemente cualquier proceso de purificación. Ése fue el primer paso. El segundo será crear un ejército de POKéMON OSCUROS que sólo responda a mis órdenes. Cuando lo consiga, dominaré el mundo sin tener que esperar que ningún inútil haga bien su trabajo. Y ahora… Permíteme presentarte a mi criatura. Aquella destinada a ser el eje central de mi ejército de POKéMON OSCUROS. ¡Ven, XD001! Su código es XD001… Pero ahora, acabado por fin, te lo presento con su verdadero nombre: ¡LUGIA OSCURO! Este LUGIA es el primero de los POKéMON OSCUROS que no pueden ser purificados. ¡Y ahora, celebremos por adelantado la culminación del plan de los POKéMON OSCUROS! ¡Sin piedad, LUGIA OSCURO!}}
+| Perder = {{Cita 2|¡LUGIA!}}
+| Después = {{Cita 2|}}
+| Ganancias = 5300
+|-
+| P1 = Lugia
+| GP1 = -
+| NvP1 = 50+
+| T1P1 = Psíquico
+| T2P1 = Volador
+| OscuroP1 = Sí
+| ObjP1 = 
+| HabP1 = Presión
+| M1P1 = Soplo oscuro
+| M2P1 = Muda oscura
+| M3P1 = Ocaso oscuro
+| M4P1 = Tifón oscuro
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Gran Maestro Avavil
+| GenEntr = XD
+| Nombre = 
+| Desafío = {{Cita 2|¿Cómo has osado, pardillo? ¿Cómo te atreves a arrebatarme mi LUGIA OSCURO? ¡Mi único siervo leal! ¡Ya no queda nada! ¡Pero yo mismo me encargaré de la destrucción total de tus POKéMON! ¡Ha llegado tu hora!}}
+| Perder = {{Cita 2|¡Aaaaaaaaah!}}
+| Después = {{Cita 2|¿Cómo?… Un chiquillo… Un simple chiquillo ha hecho trizas mi hermoso plan…}}
+| Ganancias = 5000
+|-
+| P1 = Rhydon
+| GP1 = ?
+| NvP1 = 46+
+| T1P1 = Tierra
+| T2P1 = Roca
+| OscuroP1 = Sí
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Fin oscuro
+| M2P1 = Ocaso oscuro
+| M3P1 = Miedo oscuro
+| M4P1 = Traba oscura
+|-
+| P2 = Exeggutor
+| GP2 = ?
+| NvP2 = 46+
+| T1P2 = Planta
+| T2P2 = Psíquico
+| OscuroP2 = Sí
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Tifón oscuro
+| M2P2 = Muda oscura
+| M3P2 = Traba oscura
+| M4P2 = Fin oscuro
+|-
+| P3 = Tauros
+| GP3 = ♂
+| NvP3 = 46+
+| T1P3 = Normal
+| T2P3 = 
+| OscuroP3 = Sí
+| ObjP3 = 
+| HabP3 = 
+| M1P3 = Carga oscura
+| M2P3 = Traba oscura
+| M3P3 = Muda oscura
+| M4P3 = Cielo oscuro
+|-
+| P4 = Articuno
+| GP4 = -
+| NvP4 = 50+
+| T1P4 = Hielo
+| T2P4 = Volador
+| OscuroP4 = Sí
+| ObjP4 = 
+| HabP4 = Presión
+| M1P4 = Hielo oscuro
+| M2P4 = Muda oscura
+| M3P4 = Cielo oscuro
+| M4P4 = Carga oscura
+|-
+| P5 = Zapdos
+| GP5 = -
+| NvP5 = 50+
+| T1P5 = Eléctrico
+| T2P5 = Volador
+| OscuroP5 = Sí
+| ObjP5 = 
+| HabP5 = Presión
+| M1P5 = Rayo oscuro
+| M2P5 = Muda oscura
+| M3P5 = Cielo oscuro
+| M4P5 = Carga oscura
+|-
+| P6 = Moltres
+| GP6 = -
+| NvP6 = 50+
+| T1P6 = Fuego
+| T2P6 = Volador
+| OscuroP6 = Sí
+| ObjP6 = 
+| HabP6 = Presión
+| M1P6 = Fuego oscuro
+| M2P6 = Muda oscura
+| M3P6 = Traba oscura
+| M4P6 = Carga oscura
+}}
+
+=== Revanchas ===
+{{TE/Encabezado}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Adte. Cífer (hombre)
+| GenEntr = XD
+| Nombre = Kleef
+| Desafío = {{Cita 2|¿Subes? Mientras esperamos el ascensor, ¿qué tal un combate entre tú y yo?}}
+| Perder = {{Cita 2|¡Siento haberte hecho perder el tiempo!}}
+| Después = {{Cita 2|}}
+| Ganancias = 1760
+|-
+| P1 = Shuckle
+| GP1 = ♂
+| NvP1 = 44
+| T1P1 = Bicho
+| T2P1 = Roca
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Torm. arena
+| M2P1 = Venganza
+| M3P1 = Tóxico
+| M4P1 = Repetición
+|-
+| P2 = Blissey
+| GP2 = ♀
+| NvP2 = 42
+| T1P2 = Normal
+| T2P2 = 
+| ObjP2 = 
+| HabP2 = Cura natural
+| M1P2 = Pantalla luz
+| M2P2 = Rizo defensa
+| M3P2 = Bomba huevo
+| M4P2 = Canto
+|-
+| P3 = Weezing
+| GP3 = ♀
+| NvP3 = 41
+| T1P3 = Veneno
+| T2P3 = 
+| ObjP3 = 
+| HabP3 = Levitación
+| M1P3 = Lanzallamas
+| M2P3 = Bomba lodo
+| M3P3 = Legado
+| M4P3 = Rayo
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Gran Maestro Avavil
+| GenEntr = XD
+| Nombre = 
+| Desafío = {{Cita 2|¡Y ahora, celebremos por adelantado la culminación del plan de los POKéMON OSCUROS! ¡Yo mismo me encargaré de la destrucción total de tus POKéMON!}}
+| Perder = {{Cita 2|¡Aaaaaaaaah!}}
+| Después = {{Cita 2|¿Cómo?… Un chiquillo… Un simple chiquillo ha hecho trizas mi hermoso plan…}}
+| Ganancias = 5000
+|-
+| P1 = Manectric
+| GP1 = ♂
+| NvP1 = 50
+| T1P1 = Eléctrico
+| T2P1 = 
+| ObjP1 = 
+| HabP1 = Pararrayos
+| M1P1 = Rayo
+| M2P1 = Triturar
+| M3P1 = At. rápido
+| M4P1 = Cola férrea
+|-
+| P2 = Swellow
+| GP2 = ♂
+| NvP2 = 50
+| T1P2 = Normal
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Golpe aéreo
+| M2P2 = Ala de acero
+| M3P2 = Imagen
+| M4P2 = Bofetón lodo
+|-
+| P3 = Starmie
+| GP3 = -
+| NvP3 = 50
+| T1P3 = Agua
+| T2P3 = Psíquico
+| ObjP3 = 
+| HabP3 = Iluminación
+| M1P3 = Psíquico
+| M2P3 = Rayo
+| M3P3 = Rayo hielo
+| M4P3 = Rapidez
+|-
+| P4 = Granbull
+| GP4 = ♂
+| NvP4 = 50
+| T1P4 = Normal
+| T2P4 = 
+| ObjP4 = 
+| HabP4 = 
+| M1P4 = Terremoto
+| M2P4 = Bola sombra
+| M3P4 = Demolición
+| M4P4 = Doble filo
+|-
+| P5 = Altaria
+| GP5 = ♀
+| NvP5 = 50
+| T1P5 = Dragón
+| T2P5 = Volador
+| ObjP5 = 
+| HabP5 = 
+| M1P5 = Dragoaliento
+| M2P5 = Terremoto
+| M3P5 = Golpe aéreo
+| M4P5 = Ala de acero
+|-
+| P6 = Aerodactyl
+| GP6 = ♂
+| NvP6 = 50
+| T1P6 = Roca
+| T2P6 = Volador
+| ObjP6 = 
+| HabP6 = Presión
+| M1P6 = Terremoto
+| M2P6 = Poder pasado
+| M3P6 = Golpe aéreo
+| M4P6 = Doble filo
+}}
+
+== Anotaciones ==
+<references />
+
+{{Aura}}
+
+[[Categoría:Lugares de Aura]]
+
+[[de:Insel Obscura]]
+[[en:Citadark Isle]]
+[[fr:Île Ténébra]]
+[[it:Isola Oscura]]
+[[ja:ニケルダーク島]]
+[[zh:鎳暗島]]

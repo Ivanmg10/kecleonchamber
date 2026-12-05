@@ -1,0 +1,30 @@
+{{Edificio
+| nombre = Club Krabby
+| nombreinglés = The Krabby Club
+| imagen = Club Krabby.png
+| región = Aura
+| ubicación = Puerto Ancla
+| pisos = 3
+| generaciones = {{gen|3}}
+| mapa = 
+}}
+
+El '''Club Krabby''' ('''''The Krabby Club''''' en inglés) es un lugar que está ubicado al noreste del [[Puerto Ancla]], accesible en [[Pokémon XD: Tempestad oscura]].
+
+== En los videojuegos ==
+
+Se trata de un local con forma de [[Krabby]] que actúa a modo de cantina para marineros y entrenadores Pokémon de la zona. Cuenta con una terraza y en su interior se haya la zona de bar y restaurante, además de un escenario donde se organizan espectáculos musicales y teatrales. Las escaleras que hay a la izquierda (en la sala junto al bar) bajan al sótano de la bodega; las de en medio suben a la sección VIP, que cuenta también con su propia barra de bar; y las de la derecha (detrás del escenario) suben a los camerinos de los artistas.
+
+Uno de los clientes más queridos en el Club Krabby es [[don Enrico]], ya que durante sus visitas invita a todo el mundo aunque él y sus guardaespaldas estén todo el rato aislados en la sección VIP. Cuando no está, los trabajadores notan la bajada de ingresos. Otros visitantes destacables que llegan a verse son [[Adesel]], [[Nelo]], [[Leno]], y el protagonista [[Mauro]]. Al intentar entrar por primera vez un marinero desafía a Mauro a un combate antes de dejarle pasar.
+
+En cuanto a los espectáculos y artistas, a lo largo del juego aparece el dúo de "las magas" de Graciela y Mariela, siendo las más populares y queridas por todos los clientes del club con su espectáculo de malabares con música. Otros dos son la pareja de ancianos con sus dos Krabby: Krabilly y Krabetty, siendo los artistas más veteranos del club con su número de [[burbuja]]s, pero son vistos como aburridos y antiguos y solo llegan a actuar cuando las magas están ausentes por grabar su espectáculo en [[Pueblo Pirita]]. En el camerino aparece un aspirante a artista, aunque nunca se le llega a ver actuar. Otro aparente artista (aunque tampoco llega a actuar en el juego) es Boro, un marinero que canta en los muelles del puerto y que menciona que "quedó segundo en el festival del club". 
+
+Una vez que Mauro logra atrapar a todos los [[Pokémon oscuro]]s, [[Discal]] aparece en el Club Krabby bailando en el escenario junto con las magas, quienes no paran de pensar que les está robando el espectáculo.
+
+== Objetos ==
+{{TP/Encabezado/Objeto|Tipo = Ciudad}}
+{{TP/Objeto|Superpoción|En el sótano de la bodega.|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Disco de combate 6|En la mesa de la sección VIP (tras irse Enrico).|Imagen = No|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+[[Categoría:Lugares de Aura]]

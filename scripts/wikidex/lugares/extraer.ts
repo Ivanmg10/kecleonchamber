@@ -10,13 +10,13 @@ import type { Resolver } from "../comun"
 import { leerListas } from "../listas"
 import type { Entidad } from "../listas"
 import { renderMuestra } from "../muestra"
-import { plantillas, secciones } from "../wikitext"
-import { CATEGORIAS_LUGAR, REGION_JUEGOS, juegosDeRegiones, juegosDeTitulo, juegosMasAntiguos, regionDeCategoria, tipoDeCategoria } from "./comun"
+import { enlaces, plantillas, plantillasLlamadas, secciones } from "../wikitext"
+import { CATEGORIAS_LUGAR, JUEGOS_AURA, REGION_JUEGOS, juegosDeRegiones, juegosDeTitulo, juegosMasAntiguos, regionDeCategoria, tipoDeCategoria } from "./comun"
 import type { ContextoLugar } from "./comun"
 import { leerEncuentros } from "./encuentros"
-import { leerEntrenadores } from "./entrenadores"
+import { MOVIMIENTOS_OSCUROS, entrenadoresDeAura, juegoDeGenEntr, leerEntrenadores, oscurosDistintos } from "./entrenadores"
 import { descargarImagenes, rutaPublica } from "./imagenes"
-import { INFOBOXES, leerInfobox } from "./infobox"
+import { INFOBOXES, leerInfobox, tipoDeInfobox } from "./infobox"
 import { leerObjetos, leerTiendas } from "./objetos"
 
 export interface OpcionesExtraccionLugares {
@@ -33,6 +33,16 @@ export interface OpcionesExtraccionLugares {
 
 const REGIONES = Object.keys(REGION_JUEGOS) as Region[]
 const CAMPOS = ["encuentros", "objetos", "tiendas", "entrenadores", "imagen"] as const
+const CATEGORIA_AURA = "Lugares de Aura"
+
+interface PaginaAura {
+  titulo: string
+  juegos: ClaveJuego[]
+  sinJuego: boolean
+  seccionOscuros: boolean
+  equipos: number
+  pokemonEp: number
+}
 
 async function leerJson<T>(archivo: string): Promise<T> {
   return JSON.parse(await readFile(archivo, "utf8")) as T
@@ -52,6 +62,8 @@ async function leerCategorias(cliente: Cliente, categorias?: Record<string, stri
       else lugares.set(clave, { tipo, regiones: new Set([region]) })
     }
   }
+  const aura = categorias ? categorias[CATEGORIA_AURA] ?? [] : await cliente.miembrosCategoria(CATEGORIA_AURA)
+  for (const titulo of aura) lugares.set(normalizarTitulo(titulo), { tipo: "otro", regiones: new Set(["aura"]) })
   return lugares
 }
 
@@ -70,7 +82,7 @@ function compactarNombre(normalizado: string): string {
   return normalizado.replace(/[ .-]/g, "")
 }
 
-async function cargarResolutores(dirData: string, avisos: string[]) {
+export async function cargarResolutores(dirData: string, avisos: string[]) {
   const pokemon = await leerJson<PokemonIndice[]>(path.join(dirData, "pokemon.json"))
   const nombresPokemon = new Map(pokemon.map((p) => [normalizar(p.nombre), p.slug]))
   const slugsPokemon = new Set(pokemon.map((p) => p.slug))
@@ -137,7 +149,7 @@ function descripcionDe(wikitexto: string): string {
   // Conserva la misma lectura de la apertura de tablas que leerInfobox.
   const texto = wikitexto.replace(/^([ \t]*)\{\{\{!\}\}/gm, "$1{ {{!}}")
   const inicio = texto.slice(0, secciones(texto)[0]?.inicio)
-  const infobox = plantillas(inicio).find((p) => INFOBOXES.includes(normalizar(p.nombre)))
+  const infobox = plantillas(inicio).find((p) => INFOBOXES.some((tipo) => tipo === normalizar(p.nombre)))
   if (!infobox) return ""
   for (const parrafo of inicio.slice(infobox.fin).split(/\r?\n(?:[ \t]*\r?\n)+/)) {
     const limpio = limpiar(parrafo)
@@ -146,9 +158,10 @@ function descripcionDe(wikitexto: string): string {
   return ""
 }
 
-function porJuego<T>(bloques: ReadonlyMap<ClaveJuego, T>, juegosDelLugar: readonly ClaveJuego[], compactar: boolean): PorJuego<T> {
+function porJuego<T>(bloques: ReadonlyMap<ClaveJuego, T>, juegosDelLugar: readonly ClaveJuego[], aura: boolean, compactar: boolean): PorJuego<T> {
   const vistos = new Map<string, ClaveJuego>()
-  return Object.fromEntries(JUEGOS_PRINCIPALES.map((juego) => {
+  const claves = aura ? [...JUEGOS_PRINCIPALES, ...JUEGOS_AURA] : JUEGOS_PRINCIPALES
+  return Object.fromEntries(claves.map((juego) => {
     if (!juegosDelLugar.includes(juego)) return [juego, { estado: "no_disponible" }]
     const bloque = bloques.get(juego)
     if (bloque === undefined) return [juego, { estado: "sin_datos_en_origen" }]
@@ -159,6 +172,26 @@ function porJuego<T>(bloques: ReadonlyMap<ClaveJuego, T>, juegosDelLugar: readon
     vistos.set(clave, juego)
     return [juego, bloque]
   })) as PorJuego<T>
+}
+
+function leerPaginaAura(titulo: string, wikitext: string): PaginaAura {
+  const apartados = secciones(wikitext)
+  const encontrados = new Set(apartados.flatMap((seccion) => juegosDeTitulo(seccion.titulo, JUEGOS_AURA) ?? []))
+  const introduccion = wikitext.slice(0, apartados.find(({ nivel }) => nivel === 2)?.inicio)
+  for (const { destino } of enlaces(introduccion)) {
+    for (const juego of juegosDeTitulo(destino, JUEGOS_AURA) ?? []) encontrados.add(juego)
+  }
+  for (const { nombrados } of plantillasLlamadas(wikitext, "TE/Entrenador")) {
+    const juego = juegoDeGenEntr(nombrados.GenEntr ?? "")
+    if (juego) encontrados.add(juego)
+  }
+  const juegos = JUEGOS_AURA.filter((juego) => encontrados.has(juego))
+  return {
+    titulo, juegos: juegos.length ? juegos : [...JUEGOS_AURA], sinJuego: juegos.length === 0,
+    seccionOscuros: apartados.some((seccion) => normalizar(limpiar(seccion.titulo)) === "pokemon oscuros"),
+    equipos: plantillasLlamadas(wikitext, "Equipo").length,
+    pokemonEp: plantillasLlamadas(wikitext, "Pokémon EP").length,
+  }
 }
 
 async function imagenesLocales(archivos: readonly string[], dirPublic: string) {
@@ -176,7 +209,8 @@ async function imagenesLocales(archivos: readonly string[], dirPublic: string) {
 }
 
 function informe(lugares: Lugar[], avisos: string[], movimientosSinResolver: Set<string>, imagenesFallidas: string[],
-  paginasQueFaltan: string[], multirregionales: string[], juegosFuera: string[], sinPresencia: string[]): string {
+  paginasQueFaltan: string[], multirregionales: string[], juegosFuera: string[], sinPresencia: string[],
+  aura: PaginaAura[]): string {
   const porTipo = new Map<TipoLugar, number>()
   for (const lugar of lugares) porTipo.set(lugar.tipo, (porTipo.get(lugar.tipo) ?? 0) + 1)
   const lineas = ["# Localizaciones de WikiDex", "", `Lugares: ${lugares.length}`, "", "## Por tipo", ""]
@@ -224,6 +258,31 @@ function informe(lugares: Lugar[], avisos: string[], movimientosSinResolver: Set
   listar("Páginas que faltan", paginasQueFaltan)
   listar("Lugares de varias regiones con imagen sin juego", multirregionales)
   listar("Otros avisos", [...pendientes])
+  if (aura.length) {
+    listar("Lugares de Aura y sus juegos", aura.map(({ titulo, juegos }) => `${titulo}: ${juegos.join(", ")}`))
+    listar("Lugares de Aura sin juego explícito asignados a los dos", aura.filter(({ sinJuego }) => sinJuego).map(({ titulo }) => titulo))
+    lineas.push("", "## Entrenadores y Pokémon oscuros de Aura", "",
+      "| Juego | Entrenadores | Pokémon oscuros distintos |", "| --- | ---: | ---: |")
+    for (const juego of JUEGOS_AURA) {
+      const entrenadores = entrenadoresDeAura(lugares, juego)
+      lineas.push(`| ${juego} | ${entrenadores.length} | ${oscurosDistintos(entrenadores)} |`)
+    }
+    lineas.push("", "Los juegos tienen 48 Pokémon oscuros en Colosseum y 83 en XD.")
+    listar("Páginas de Aura con sección «Pokémon oscuros» sin leer", aura.filter(({ seccionOscuros }) => seccionOscuros).map(({ titulo }) => titulo))
+    for (const [plantilla, campo] of [["Equipo", "equipos"], ["Pokémon EP", "pokemonEp"]] as const) {
+      const paginas = aura.filter((pagina) => pagina[campo])
+      const total = paginas.reduce((suma, pagina) => suma + pagina[campo], 0)
+      listar(`Plantillas ${plantilla} sin leer (${total} apariciones), páginas`, paginas.map((pagina) => `${pagina.titulo}: ${pagina[campo]}`))
+    }
+    const titulosAura = new Set(aura.map(({ titulo }) => titulo))
+    const movimientosOscuros = new Set(MOVIMIENTOS_OSCUROS.map(normalizar))
+    const fallosAura = fallosMovimiento.flatMap((aviso) => {
+      const [titulo, movimiento] = aviso.split(": movimiento sin resolver «")
+      const nombre = movimiento?.slice(0, -1)
+      return titulosAura.has(titulo) && nombre && !movimientosOscuros.has(normalizar(nombre)) ? [nombre] : []
+    })
+    listar(`Movimientos sin resolver en Aura (${fallosAura.length} apariciones), nombres distintos`, [...new Set(fallosAura)].sort())
+  }
   return lineas.join("\n") + "\n"
 }
 
@@ -234,11 +293,13 @@ export async function extraerLugares(op: OpcionesExtraccionLugares = {}): Promis
   const dirPublic = op.dirPublic ?? "public"
   const listas = op.listas ?? await leerListas()
   const categorias = await leerCategorias(cliente, op.categorias)
-  const titulos = [...new Set(listas.lugares.map(normalizarTitulo))].filter((titulo) => categorias.has(titulo))
+  const titulosAura = [...categorias].filter(([, { regiones }]) => regiones.has("aura")).map(([titulo]) => titulo)
+  const titulos = [...new Set([...listas.lugares.map(normalizarTitulo), ...titulosAura])].filter((titulo) => categorias.has(titulo))
   const paginas = op.paginas ?? await cliente.obtenerPaginas(titulos, { refrescar: new Set(op.refrescar) })
   const avisos: string[] = []
   const resolutores = await cargarResolutores(dirData, avisos)
   const faltan: string[] = []
+  const paginasAura: PaginaAura[] = []
   const multirregionales: string[] = []
   const juegosFuera: string[] = []
   const sinPresencia: string[] = []
@@ -258,10 +319,14 @@ export async function extraerLugares(op: OpcionesExtraccionLugares = {}): Promis
     const regiones = REGIONES.filter((region) => miembros.has(region))
     const juegosRegion = juegosDeRegiones(regiones)
     const { wikitext } = pagina
-    const datos = leerInfobox(titulo, wikitext, juegosRegion)
+    const aura = miembros.has("aura") ? leerPaginaAura(titulo, wikitext) : null
+    const datos = leerInfobox(titulo, wikitext, aura?.juegos ?? juegosRegion)
     const generaciones = datos.generaciones
-    let juegosDelLugar = juegosRegion
-    if (generaciones !== null) {
+    let juegosDelLugar = aura?.juegos ?? juegosRegion
+    if (aura) {
+      paginasAura.push(aura)
+      if (aura.sinJuego) avisos.push(`${titulo}: Aura sin juego explícito. Se usan Colosseum y XD`)
+    } else if (generaciones !== null) {
       const recorte = juegosRegion.filter((juego) => generaciones.includes(genDe(juego)))
       if (!generaciones.some((gen) => gen <= 5)) {
         juegosDelLugar = []
@@ -308,11 +373,13 @@ export async function extraerLugares(op: OpcionesExtraccionLugares = {}): Promis
     if (datos.mapa) archivos.add(datos.mapa)
 
     const lugar: Lugar = {
-      slug: slug(titulo), titulo, nombre: datos.nombre, nombreHispano: datos.nombreHispano, tipo, regiones,
+      slug: slug(titulo), titulo, nombre: datos.nombre, nombreHispano: datos.nombreHispano,
+      tipo: aura ? tipoDeInfobox(plantillas(wikitext).find((p) => INFOBOXES.some((t) => t === normalizar(p.nombre)))?.nombre ?? "") : tipo,
+      regiones,
       descripcion: descripcionDe(wikitext), conexiones: datos.conexiones, mapa: null,
-      imagen: porJuego(new Map(), juegosDelLugar, false),
-      encuentros: porJuego(encuentros, juegosDelLugar, true), objetos: porJuego(objetos, juegosDelLugar, true),
-      tiendas: porJuego(tiendas, juegosDelLugar, true), entrenadores: porJuego(entrenadores, juegosDelLugar, true),
+      imagen: porJuego(new Map(), juegosDelLugar, aura !== null, false),
+      encuentros: porJuego(encuentros, juegosDelLugar, aura !== null, true), objetos: porJuego(objetos, juegosDelLugar, aura !== null, true),
+      tiendas: porJuego(tiendas, juegosDelLugar, aura !== null, true), entrenadores: porJuego(entrenadores, juegosDelLugar, aura !== null, true),
       fuente: { titulo: pagina.titulo, revid: pagina.revid },
     }
     lugares.push(lugar)
@@ -321,7 +388,7 @@ export async function extraerLugares(op: OpcionesExtraccionLugares = {}): Promis
 
   const escribirInforme = (fallos: string[]) => escribirAtomico(
     path.join(dirInforme, "lugares.md"),
-    informe(lugares, avisos, movimientosSinResolver, fallos, faltan, multirregionales, juegosFuera, sinPresencia),
+    informe(lugares, avisos, movimientosSinResolver, fallos, faltan, multirregionales, juegosFuera, sinPresencia, paginasAura),
   )
   if (faltan.length) {
     await escribirInforme([])
@@ -338,7 +405,7 @@ export async function extraerLugares(op: OpcionesExtraccionLugares = {}): Promis
       const ruta = rutas.get(archivo)
       if (ruta) imagenesEnDisco.set(juego, ruta)
     }
-    lugar.imagen = porJuego(imagenesEnDisco, juegosDelLugar, false)
+    lugar.imagen = porJuego(imagenesEnDisco, juegosDelLugar, lugar.regiones.includes("aura"), false)
     lugar.mapa = mapa ? rutas.get(mapa) ?? null : null
     const juegos = juegosDelLugar.filter((juego) => CAMPOS.some((campo) => !esMarca(lugar[campo][juego])))
     indice.push({

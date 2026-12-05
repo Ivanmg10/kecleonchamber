@@ -4,7 +4,8 @@ import { JUEGOS_PRINCIPALES, enJuego, esMarca } from "../../../data/enJuego"
 import type { ClaveJuego } from "../../../data/juegos"
 import type { IgualQue, Lugar, LugarIndice, MovimientoIndice, PokemonIndice, PorJuego } from "../../../data/tipos"
 import { registrar } from "../gate"
-import { juegosDeRegiones } from "./comun"
+import { JUEGOS_AURA, juegosDeRegiones } from "./comun"
+import { entrenadoresDeAura, oscurosDistintos } from "./entrenadores"
 
 const CAMPOS = ["encuentros", "objetos", "tiendas", "entrenadores", "imagen"] as const
 
@@ -30,7 +31,7 @@ function cargar(dir: string): Datos {
 
 function recuentos({ indice, lugares }: Datos): string[] {
   const errores: string[] = []
-  if (indice.length !== 567) errores.push(`${indice.length} lugares, esperados 567`)
+  if (indice.length !== 592) errores.push(`${indice.length} lugares, esperados 592`)
   for (const filas of [indice, lugares]) {
     const slugs = new Set<string>()
     for (const lugar of filas) {
@@ -44,27 +45,30 @@ function recuentos({ indice, lugares }: Datos): string[] {
 
 function comprobarJuegos({ indice, lugares }: Datos): string[] {
   const errores: string[] = []
-  for (const lugar of indice) {
-    const regionales = juegosDeRegiones(lugar.regiones)
-    for (const juego of lugar.juegos) {
-      if (!regionales.includes(juego)) errores.push(`${lugar.slug}: juego no admitido en el índice: ${juego}`)
-    }
-    for (const juego of Object.keys(lugar.imagen)) {
-      if (!JUEGOS_PRINCIPALES.includes(juego as ClaveJuego)) {
-        errores.push(`${lugar.slug}: imagen.${juego} en el índice: fuera de los juegos principales`)
+  function comprobarCampo(slug: string, campo: string, valores: PorJuego<unknown>, regionales: readonly ClaveJuego[]) {
+    for (const [juego, valor] of Object.entries(valores)) {
+      const ubicacion = `${slug}: ${campo}.${juego}`
+      const clave = juego as ClaveJuego
+      if (clave === "battle-revolution") {
+        if (!esMarca(valor)) errores.push(`${ubicacion}: Battle Revolution no tiene datos de lugares`)
+      } else if (!JUEGOS_PRINCIPALES.includes(clave) && clave !== "colosseum" && clave !== "xd") {
+        errores.push(`${ubicacion}: juego fuera del catálogo de lugares`)
+      } else if (!regionales.includes(clave) && (!esMarca(valor) || valor.estado === "sin_estructurar")) {
+        errores.push(`${ubicacion}: bloque fuera de las regiones del lugar`)
       }
     }
   }
+  for (const lugar of indice) {
+    const regionales: readonly ClaveJuego[] = lugar.regiones.includes("aura") ? JUEGOS_AURA : juegosDeRegiones(lugar.regiones)
+    for (const juego of lugar.juegos) {
+      if (!regionales.includes(juego)) errores.push(`${lugar.slug}: juego no admitido en el índice: ${juego}`)
+    }
+    comprobarCampo(lugar.slug, "imagen en el índice", lugar.imagen, regionales)
+  }
   for (const lugar of lugares) {
-    const regionales = juegosDeRegiones(lugar.regiones)
+    const regionales = lugar.regiones.includes("aura") ? JUEGOS_AURA : juegosDeRegiones(lugar.regiones)
     for (const campo of CAMPOS) {
-      for (const [juego, valor] of Object.entries(lugar[campo])) {
-        const ubicacion = `${lugar.slug}: ${campo}.${juego}`
-        if (!JUEGOS_PRINCIPALES.includes(juego as ClaveJuego)) errores.push(`${ubicacion}: fuera de los juegos principales`)
-        else if (!regionales.includes(juego as ClaveJuego) && (!esMarca(valor) || valor.estado === "sin_estructurar")) {
-          errores.push(`${ubicacion}: bloque fuera de las regiones del lugar`)
-        }
-      }
+      comprobarCampo(lugar.slug, campo, lugar[campo], regionales)
     }
   }
   return errores
@@ -145,7 +149,8 @@ function igualQue({ indice, lugares }: Datos): string[] {
       const destino = valores[valor.igualQue]
       if (valor.igualQue === juego) errores.push(`${ubicacion}: igualQue apunta a sí mismo`)
       else if (esIgualQue(destino)) errores.push(`${ubicacion}: igualQue encadenado hacia ${valor.igualQue}`)
-      else if (!JUEGOS_PRINCIPALES.includes(valor.igualQue) || destino === undefined || esMarca(destino)) {
+      else if ((!JUEGOS_PRINCIPALES.includes(valor.igualQue) && valor.igualQue !== "colosseum" && valor.igualQue !== "xd")
+        || destino === undefined || esMarca(destino)) {
         errores.push(`${ubicacion}: igualQue sin bloque de destino en ${valor.igualQue}`)
       }
       if (campo === "imagen") errores.push(`${ubicacion}: imagen con igualQue`)
@@ -202,6 +207,37 @@ function casosFijos({ lugares }: Datos): string[] {
   return errores
 }
 
+function comprobarOscuros({ lugares }: Datos): string[] {
+  const errores: string[] = []
+  for (const [juego, esperados] of [["colosseum", 47], ["xd", 81]] as const) {
+    const total = oscurosDistintos(entrenadoresDeAura(lugares, juego))
+    if (total !== esperados) errores.push(`${juego}: ${total} Pokémon oscuros distintos, esperados ${esperados}`)
+  }
+  return errores
+}
+
+function casosFijosOrre({ lugares }: Datos): string[] {
+  const errores: string[] = []
+  const pirita = lugares.find(({ slug }) => slug === "pueblo-pirita")
+  const cail = bloqueEn(pirita?.entrenadores, "colosseum")?.some(({ clase, dinero, equipo }) =>
+    clase === "Granuja Cail" && dinero === 528 && equipo.some((p) => p.slug === "furret" && p.nivel === 33 && p.oscuro
+      && p.movimientos[0]?.slug === null && p.movimientos[0].nombre === "Ataque oscuro"))
+  if (!cail) errores.push("Pueblo Pirita en Colosseum: falta Granuja Cail con 528 y Furret oscuro al nivel 33 con Ataque oscuro")
+
+  const monte = lugares.find(({ slug }) => slug === "monte-batalla")
+  for (const [juego, nombre, precio] of [["colosseum", "MT32", 1500], ["xd", "MT30", 4500]] as const) {
+    const articulo = bloqueEn(monte?.tiendas, juego)?.some(({ articulos }) =>
+      articulos.some((articulo) => articulo.nombre === nombre && articulo.precio === precio && articulo.moneda === "pv"))
+    if (!articulo) errores.push(`Monte Batalla en ${juego}: falta ${nombre} a ${precio} Pokévales`)
+  }
+
+  const espacio = lugares.find(({ slug }) => slug === "poke-espacio")
+  const xd = bloqueEn(espacio?.encuentros, "xd")?.filter(({ metodo }) => metodo === "poke-espacio") ?? []
+  const colosseum = bloqueEn(espacio?.encuentros, "colosseum") ?? []
+  if (xd.length !== 9 || colosseum.length !== 0) errores.push("Poké espacio: se esperaban 9 encuentros en XD y ninguno en Colosseum")
+  return errores
+}
+
 export function registrarLugares(dirData = "data", dirPublic = "public"): void {
   let datos: Datos | undefined
   let fallo: string | undefined
@@ -221,4 +257,6 @@ export function registrarLugares(dirData = "data", dirPublic = "public"): void {
   registrar("lugares · imágenes", con((datos) => imagenes(datos, dirPublic)))
   registrar("lugares · igualQue", con(igualQue))
   registrar("lugares · casos fijos", con(casosFijos))
+  registrar("orre · oscuros", con(comprobarOscuros))
+  registrar("orre · casos fijos", con(casosFijosOrre))
 }

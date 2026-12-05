@@ -21,11 +21,11 @@ test("Brock es líder en Rojo y Azul y conserva equipo y ganancias", () => {
     clase: "Brock", nombre: null, especialidad: "Roca", lider: true, revancha: false, dinero: 1386,
     equipo: [
       {
-        slug: "geodude", nombre: "Geodude", nivel: 12, sexo: null, objeto: null, habilidad: null,
+        slug: "geodude", nombre: "Geodude", nivel: 12, sexo: null, objeto: null, habilidad: null, oscuro: false,
         movimientos: [{ slug: "placaje", nombre: "Placaje" }, { slug: "rizo-defensa", nombre: "Rizo defensa" }],
       },
       {
-        slug: "onix", nombre: "Onix", nivel: 14, sexo: null, objeto: null, habilidad: null,
+        slug: "onix", nombre: "Onix", nivel: 14, sexo: null, objeto: null, habilidad: null, oscuro: false,
         movimientos: [
           { slug: "placaje", nombre: "Placaje" }, { slug: "chirrido", nombre: "Chirrido" },
           { slug: "venganza", nombre: "Venganza" },

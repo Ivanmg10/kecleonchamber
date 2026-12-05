@@ -1,0 +1,877 @@
+{{Cuadro Pokémon
+| nombre = Jirachi
+| nombrejaponés = {{ja|ジラーチ|Jirāchi}} (Jirachi)
+| númeronacional = 385
+| nacionalanterior = Rayquaza
+| nacionalsiguiente = Deoxys
+| númerohoenn = 201
+| hoennanterior = Rayquaza
+| hoennsiguiente = Deoxys
+| númerohoenn2 = 210
+| hoennanterior2 = Rayquaza
+| hoennsiguiente2 = Deoxys
+| pronunciación = /yi.'ra.chi/
+| categoría = Deseo
+| tipo1 = Acero
+| tipo2 = Psíquico
+| habilidad1 = [[Dicha]]
+| peso = 1,1
+| altura = 0,3
+| generación = Tercera
+| forma corporal = 12
+| color = Amarillo
+}}
+
+'''Jirachi''' ('''{{ja|ジラーチ|Jirāchi}} ''Jirachi''''' en japonés) es un [[Pokémon singular]] de [[tipo Acero]] y [[tipo Psíquico]] introducido en la [[tercera generación]].
+
+== Etimología ==
+*Su nombre proviene de la palabra rusa желать ''zhelat'' (deseo) transcrita al japonés. También puede tener influencia de 幸 ''sachi'' (deseo, felicidad o fortuna), también de ''jireh'', una adaptación de la palabra hebrea ''yireh'', que significa ''proveedor''.
+
+== Biología ==
+[[Archivo:Jirachi en su crisalida Pokécology.jpg|left|miniaturadeimagen|En su letargo, Jirachi forma una resistente capa cristalina para protegerse mientras duerme.]]
+Jirachi está basado en una [[wikipedia:es:Meteoroide|estrella fugaz]] y en la creencia de pedirles [[deseo]]s. Sus papeles en la cabeza, son una referencia a las 短冊 ''Tanzaku'', papeles para los deseos de la celebración '''''[[wikipedia:es:Tanabata|Tanabata]]''''', también conocido como el '''Festival de las Estrellas'''.
+
+Jirachi es un pequeño Pokémon humanoide. Tiene piernas pequeñitas que se parecen a las de un bebé, y sus brazos parecen tener una manga larga que va aumentando el ancho. Hay un detalle en la panza de Jirachi que parece ser su tercer ojo, llamado su "verdadero ojo", que está siempre cerrado, excepto cuando realiza [[deseo oculto]], para que el cometa milenario le dé energía. Se dice que el cometa milenario y Jirachi están conectados, los dos están en la tierra durante siete días cada mil años.
+
+La parte de arriba de la cabeza de Jirachi se asemeja a una estrella amarilla, y tiene tres pequeñas cintas azul verdoso, que podrían estar basadas en una tradición japonesa de poner deseos en un buda o estatuilla con tu deseo escrito en la cinta. Tiene alas largas que se asemejan a seda, y cuando duerme envuelve su cuerpo con ellas, quedando solo visible su cabeza y su cuerpo amarillo en forma de bola. Sus ojos son negros con un pequeño destello blanco, y unas pequeñas marcas azules debajo que se asemejan a unas lágrimas.
+
+Este Pokémon está despierto una semana cada milenio, a menos que le cante una persona inocente con una bellísima voz. Es de carácter amigable y un poco tímido ante las personas. Es capaz de combatir dormido y cumplir deseos. Para que cumpla el deseo de alguien, éste debe escribirlo en una nota y pegársela en la cabeza para que lo lea cuando despierte. Mientras duerme, puede crear una resistente capa cristalina para poder protegerse de ataques enemigos.
+{{-|left}}
+
+=== Diferencia de sexo ===
+{{Diferencia de sexo especial|Jirachi|Legendario}}
+
+== Evolución ==
+Jirachi no tiene [[evolución]] ni evoluciona de ningún Pokémon.
+
+{| class="evolucion"
+|-
+| [[Archivo:Jirachi.png|150px|Jirachi]]<br />Jirachi
+|}
+
+== Otros datos ==
+
+{{Otros datos
+| generación = 3
+<!-- Videojuegos principales -->
+| exp = 1.250.000
+| valoración = lento
+| ratioC = 3
+| amistad = 100
+| eclosión = 30.720
+| hábitat = Montaña
+| objeto = {{O|Trozo estrella}} [[Trozo estrella]] (100% {{RZE}}/{{RFVH}}/{{DPPt}}/{{HGSS}}/{{NB}}/{{N2B2}}/{{SL}}/{{USUL}})
+<!-- Pokéthlon -->
+| velocidad = 5
+| poder = 3
+| técnica = 5
+| resistencia = 4
+| salto = 5
+<!-- Pokémon Ranger -->
+| ranger = no
+<!-- Pokémon Mundo Misterioso -->
+| masa = 1
+| ratioR1 = 99.9%
+| ratioR2 = -12%
+| gci = B
+<!-- Pokémon GO -->
+| pokémonGO = Sí
+| ataqueGO = 210
+| defensaGO = 210
+| PSGO = 225
+| pcmáx = 3.265
+| discompañero = 20
+| dishuevo = 
+| caramelos1 = 
+| ataquerápido = [[Confusión]], [[rayo carga]]
+| ataquecargado = [[Brillo mágico]], [[deseo oculto]], [[esfera aural]], [[psíquico]]
+}}
+
+== Descripción Pokédex ==
+{{Pokédex
+| generación = 3
+| rubí = Cuenta la leyenda que Jirachi hará realidad el deseo que se le escriba en las notas que lleva en la cabeza cuando las lea al despertarse. Si este Pokémon siente peligro, luchará sin haber llegado a despertarse.
+| zafiro = Jirachi despertará de su letargo de miles de años si se le canta con una voz pura. Dicen que este Pokémon hace realidad cualquier deseo que se tenga.
+| esmeralda = Dicen que Jirachi hace que se cumplan los deseos. Mientras duerme, una resistente capa cristalina lo envuelve para protegerlo de los enemigos.
+| rojofuego = Dicen que hace realidad cualquier sueño. Permanece despierto una semana por cada mil años de sueño.
+| verdehoja = rojofuego
+| diamante = Se dice que puede otorgar cualquier deseo durante una semana cada mil años.
+| perla = diamante
+| platino = diamante
+| oro heartgold = Desde antaño se dice que concederá los deseos escritos en las notas de su cabeza cuando se despierte.
+| plata soulsilver = oro heartgold
+| negro = diamante
+| blanco = diamante
+| negro 2 = diamante
+| blanco 2 = diamante
+| x = oro heartgold
+| y = diamante
+| rubí omega = Cuenta la leyenda que Jirachi hará realidad cualquier deseo que se le escriba en las notas que lleva en la cabeza cuando las lea tras salir de su letargo. Si este Pokémon siente peligro, luchará sin haber llegado a despertarse.
+| zafiro alfa = zafiro
+| espada = El son de un canto puro y cristalino puede despertarlo de su sueño durante siete días una vez cada mil años.
+| escudo = Se dice que concederá los deseos escritos en las notas de su cabeza cuando se despierte de su sueño milenario.
+| diamante brillante = Se dice que, cada mil años, puede conceder cualquier deseo durante una semana.
+| perla reluciente = diamante brillante
+| escarlata = no hay
+| púrpura = no hay
+| go = {{N|Cuenta la leyenda que, cuando salga de su letargo, Jirachi hará realidad cualquier deseo que se le escriba en las notas que lleva en la cabeza. Si este Pokémon siente peligro, luchará sin despertarse.|Cuenta la leyenda que Jirachi hará realidad cualquier deseo que se le escriba en las notas que lleva en la cabeza cuando las lea tras salir de su letargo. Si este Pokémon siente peligro, luchará sin haber llegado a despertarse.}}
+| pinballrz = rubí
+| new snap = Su poder místico le permite conceder los deseos que se le escriban en las notas que lleva en la cabeza. Al ver su coraza de cristal, parecía demasiado bonito para ser cierto. ¡Qué encuentro más afortunado!
+| masters = rubí omega
+}}
+
+=== En el anime ===
+{{DA/Encabezado}}
+{{DA/Descripción|Ash|794|ES = Jirachi, el Pokémon deseo. Conocido por tener el poder de conceder deseos, Jirachi sólo está despierto durante siete días cada mil años.|HA = Jirachi, el Pokémon deseo. Se dice que tiene la capacidad de conceder deseos. Jirachi sólo despierta durante siete días cada mil años.}}
+{{DA/Fin}}
+
+== Localización ==
+{{Localización
+| generación = 3
+| rubí = * '''Especial''':
+**Transferir de [[Pokémon Channel]].
+**A través del [[disco bonus]] en [[Pokémon Colosseum]] (versión de Estados Unidos). El disco bonus se pudo obtener reservando el juego antes de su salida. Luego solo se podrá transferir a [[Pokémon Rubí y Pokémon Zafiro|Pokémon Rubí y Zafiro]].
+| zafiro = rubí
+| esmeralda = * '''Especial''': Transferir de [[Pokémon Channel]].
+| rojofuego = esmeralda
+| verdehoja = esmeralda
+| diamante = * '''[[Evento Pokémon|Evento]]''': ([[#Eventos|ver más abajo]])
+* '''[[Parque Compi]]''': [[Zona rocosa]].
+| perla = diamante
+| platino = diamante
+| oro heartgold = diamante
+| plata soulsilver = diamante
+| negro = *'''[[Pokétransfer]]''': Transferir de [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Perla]], [[Pokémon Platino|Platino]], [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Oro HeartGold o Plata SoulSilver]].
+| blanco = negro
+| negro 2 = negro
+| blanco 2 = negro
+| x = *'''[[Poké Trasladador]]''': Transferir de [[Pokémon Negro y Pokémon Blanco|Pokémon Negro, Blanco]], [[Pokémon Negro 2 y Pokémon Blanco 2|Negro 2 o Blanco 2]].
+* '''[[Evento Pokémon|Evento]]''': ([[#Eventos|ver más abajo]])
+| y = x
+| rubí omega = x
+| zafiro alfa = x
+| sol = * '''[[Banco de Pokémon]]''': Transferir desde videojuegos anteriores.
+* '''[[Evento Pokémon|Evento]]''': ([[#Eventos|ver más abajo]]).
+| luna = sol
+| ultrasol = sol
+| ultraluna = sol
+| espada = *'''[[Pokémon HOME]]:''' Transferir desde videojuegos anteriores.
+| escudo = espada
+| diamante brillante = *'''[[Lista de Pokémon recibidos en los videojuegos|Regalo]]:''' En [[Pueblo Aromaflor]] si se tienen datos de guardado de [[Pokémon Espada y Escudo| Pokémon Espada o Pokémon Escudo]].
+| perla reluciente = diamante brillante
+| escarlata = *'''[[Pokémon HOME]]:''' Transferir desde videojuegos anteriores.
+| púrpura = escarlata
+}}
+
+=== Otros videojuegos ===
+{{Localización en otros videojuegos
+| generación = 3
+| mm1 = * '''[[Salvaje]]''': [[Cueva Deseo]] (P99) (sólo después de rescatar a [[Medicham]]). La [[Piedra deseo]] no es necesaria, pero si la llevas podrás pedirle un deseo.
+* '''[[Zona de Recreo]]''': [[Monte Selene]].
+| mm2 = * '''[[Salvaje]]''': Dojo Final ([[Dojo Marowak]]) (P-23) (No requiere Pieza Enigma o Losa Secreta).
+| mmc = * '''Especial''': Mediante [[Carta desafío]] (Se recluta al derrotarlo).
+* '''[[Salvaje]]''': [[Cueva Estrella|Sima Estrella]].
+| mmm = * Se une automáticamente al terminar el epílogo y conectarse al GIP en la sede.
+| link = 
+| linkbattle = 
+| shuffle = * [[Lista de fases de Pokémon Shuffle#Una oportunidad al día|Fases especiales - ¡Una oportunidad al día!]]
+| colosseum = * '''[[Intercambio de Pokémon|Intercambiar]]''': de [[Pokémon Rubí y Pokémon Zafiro|Pokémon Rubí, Pokémon Zafiro]], [[Pokémon Rojo Fuego y Verde Hoja|Pokémon Rojo Fuego, Verde Hoja]], o [[Pokémon Esmeralda]]
+| xd = colosseum
+| pinball2 = * Ruinas, tras viajar 7 veces
+| channel = *Tras ver {{EE|EE|03|Los Pichu, misión: ¡Fiesta!|No emitido}} en el cielo estrellado junto a Jirachi ([[Campamento Supernova]]) se podrá descargar a Jirachi en [[Pokémon Rubí y Pokémon Zafiro|Pokémon Rubí y Zafiro]].
+| pokepark = * [[Zona Ruinas]] (con contraseña 82401777). Se hace amigo tras superar todos los records en el Saltaliana de Venusaur.
+| rumble3ds = * [[Montaña Ígnea]] - Zona Torre (se desbloquea con 40 personas en StreetPass).
+| rumbleu = 
+| rumbleworld = * [[Islas Estelares]] - Torre de los Deseos (santuario)
+| rumblerush = * [[Mar de Jirachi]], [[Mar de Mimikyu]], [[Mar de Butterfree]] y [[Mar de Rayquaza]].
+| picross = * [[Lista de niveles de Pokémon Picross#Zona 07|Zona 07]]: Nivel 07-07, en un evento diario de forma aleatoria
+}}
+
+=== Eventos ===
+En los siguientes eventos se ha repartido un Jirachi:
+
+{| class="tabpokemon" style="text-align: center; margin: auto;"
+|- class="enlacesblancos"
+! Generación
+! Juego
+! Evento
+! Región
+! Fechas
+|-
+| {{gen|3}}
+| {{RZ}}/{{RFVH}}
+| [[Lista de eventos de la tercera generación#Jirachi Festival Tanabata 2004|Jirachi Tanabata 2004]]
+| Japón
+| Del 1 de julio del 2004<br/>al 15 de agosto del 2004
+|-
+| {{gen|3}}
+| {{RZE}}/{{RFVH}}
+| [[Lista de eventos de la tercera generación#Jirachi Festival Tanabata 2005|Jirachi Tanabata 2005]]
+| Japón
+| Del 17 de julio del 2005<br/>al 21 de agosto del 2005
+|-
+| {{gen|3}}
+| {{RZE}}/{{RFVH}}
+| [[Lista de eventos de la tercera generación#Jirachi Festival Tanabata 2006|Jirachi Tanabata 2006]]
+| Japón
+| Del 30 de junio del 2006<br/>al 10 de julio del 2006
+|-
+| {{gen|4}}
+| {{DP}}
+| [[Lista de eventos de la cuarta generación|Jirachi Tanabata 2007]]
+| Japón
+| Del 1 de julio del 2007<br/>al 22 de julio del 2007
+|-
+| {{gen|4}}
+| {{DP}}
+| [[Lista de eventos de la cuarta generación|Jirachi Tanabata 2008]]
+| Japón
+| Del 18 de agosto del 2008<br/>al 31 de agosto del 2008
+|-
+| {{gen|4}}
+| {{DP}}/{{Pt}}
+| [[Lista de eventos de la cuarta generación|Jirachi Nintendo Zone]]
+| Japón
+| Del 19 de junio del 2009<br/>al 17 de julio del 2009
+|-
+| rowspan="13" | {{gen|4}}
+| rowspan="13" | {{DP}}/{{Pt}}/{{HGSS}}
+| rowspan="13" | [[Lista de eventos de la cuarta generación|Jirachi 2010]]
+| Japón
+| Del 19 de junio del 2009<br/>al 17 de julio del 2009
+|-
+|
+|
+|-
+| Corea
+| 30 y 31 de junio del 2010
+|-
+|
+|
+|-
+| Europa
+| Del 26 de junio del 2010<br/>al 16 de julio de 2010
+|-
+|
+|
+|-
+| Estados Unidos<br/>Chile<br/>Colombia
+| Del 27 de febrero del 2010<br/>al 13 de marzo del 2010
+|-
+|
+|
+|-
+| México
+| 27 y 28 de febrero del 2010<br/>5,6,7,12 y 13 de marzo del 2010
+|-
+|
+|
+|-
+| Brasil
+| 13 y 14 de marzo del 2010
+|-
+|
+|
+|-
+| Australia
+| Del 3 de junio del 2010<br/>al 13 de octubre del 2010
+|-
+| {{gen|5}}
+| {{NB}}/{{N2B2}}
+| [[Lista de eventos de la quinta generación#Jirachi del EP794|Jirachi del EP794]]
+| Japón
+| Del 1 de julio del 2013<br/>al 31 de julio del 2013
+|-
+| {{gen|5}}
+| {{NB}}/{{N2B2}}
+| [[Lista de eventos de la quinta generación#Jirachi del festival Chilseok|Jirachi del festival Chilseok]]
+| Corea
+| Del 1 de agosto del 2013<br/>al 31 de agosto del 2013
+|-
+| {{gen|5}}
+| {{NB}}/{{N2B2}}
+| [[Lista de eventos de la quinta generación#Jirachi de Tanabata 2013|Jirachi Tanabata 2013]]
+| Japón
+| Del 1 de agosto del 2013<br/>al 31 de agosto del 2013
+|-
+| {{gen|6}}
+| {{XY}}
+| [[Lista de eventos de la sexta generación#Jirachi variocolor de Tanabata 2014|Jirachi variocolor Tanabata 2014]]
+| Japón
+| Del 1 de agosto del 2014<br/>al 31 de agosto del 2014
+|-
+| {{gen|6}}
+| {{XY}}
+| [[Lista de eventos de la sexta generación#Jirachi de la P06|Jirachi de la P06]]
+| Corea
+| Del 5 de agosto del 2014<br/>al 14 de septiembre del 2014
+|-
+| {{gen|6}}
+| {{XY}}/{{ROZA}}
+| [[Lista de eventos de la sexta generación#Jirachi variocolor del Pokémon Center|Jirachi variocolor de Pokémon Center]]
+| Japón
+| Del 1 de diciembre del 2014<br/>al 28 de mayo del 2015
+|-
+| {{gen|6}}
+| {{XY}}/{{ROZA}}
+| [[Lista de eventos de la sexta generación#Jirachi Festival Tanabata 2015|Jirachi Tanabata 2015]]
+| Japón
+| Del 18 de julio del 2015<br/>al 16 de agosto del 2015
+|-
+| {{gen|6}}
+| {{XY}}/{{ROZA}}
+| [[Lista de eventos de la sexta generación#Jirachi variocolor de Hong Kong|Jirachi variocolor de Hong Kong]]
+| Hong Kong
+| Del 12 de diciembre del 2015<br/>al 31 de agosto del 2016
+|-
+| {{gen|6}}
+| {{XY}}/{{ROZA}}
+| [[Lista de eventos de la sexta generación#Pokémon singulares del 20 aniversario de Pokémon|Jirachi del 20 aniversario de Pokémon]]
+| Europa y<br/>América
+| Del 1 de abril del 2016<br/>al 24 de abril del 2016
+|-
+| {{gen|6}}
+| {{XY}}/{{ROZA}}
+| [[Lista de eventos de la sexta generación#Jirachi Festival Tanabata 2016|Jirachi Tanabata 2016]]
+| Japón
+| Del 1 de agosto del 2016<br/>al 31 de agosto del 2016
+|-
+| {{gen|7}}
+| {{SL}}
+| [[Lista de eventos de la séptima generación#Jirachi festival Tanabata 2017|Jirachi Tanabata 2017]]
+| Japón
+| Del 6 de agosto del 2017<br/>al 13 de agosto del 2017
+|-
+| {{gen|7}}
+| {{SL}}/{{USUL}}
+| [[Lista de eventos de la séptima generación#Jirachi festival Tanabata 2018|Jirachi Tanabata 2018]]
+| Japón
+| Del 1 de agosto del 2018<br/>al 31 de agosto del 2018
+|-
+| {{gen|8}}
+| {{EpEc}}
+| [[Lista de eventos de la octava generación#Pokémon Film fest: Jirachi|Pokémon Film fest: Jirachi]]
+| Japón
+| Del 11 de agosto de 2022<br>al 30 de septiembre de 2022
+|}
+
+== Movimientos ==
+Jirachi puede aprender los siguientes [[movimiento]]s:
+
+=== Subiendo de nivel ===
+
+<tabbertransclude>
+Anexo:Jirachi/Movimientos por nivel/EP|Escarlata y Púrpura
+Anexo:Jirachi/Movimientos por nivel/DBPR|Diamante Brillante y Perla Reluciente
+Anexo:Jirachi/Movimientos por nivel/G8|Espada y Escudo
+Anexo:Jirachi/Movimientos por nivel/USUL|Ultrasol y Ultraluna
+Anexo:Jirachi/Movimientos por nivel/SL|Sol y Luna
+Anexo:Jirachi/Movimientos por nivel/G6|X, Y, Rubí Omega y Zafiro Alfa
+Anexo:Jirachi/Movimientos por nivel/G5|Negro, Blanco, Negro 2 y Blanco 2
+Anexo:Jirachi/Movimientos por nivel/G4|Diamante, Perla, Platino, Oro HeartGold y Plata SoulSilver
+Anexo:Jirachi/Movimientos por nivel/G3|Rubí, Zafiro, Esmeralda, Rojo Fuego y Verde Hoja
+</tabbertransclude>
+
+=== MT, DT y MO ===
+
+{{Pokémon aprendizaje MT
+| gen3 = MT03, MT04, MT06, MT10, MT11, MT15, MT16, MT17, MT18, MT20, MT21, MT24, MT25, MT27, MT29, MT30, MT32, MT33, MT34, MT37, MT40, MT42, MT43, MT44, MT48, MO05
+| gen4 = MT03, MT04, MT06, MT10, MT11, MT15, MT16, MT17, MT18, MT20, MT21, MT24, MT25, MT27, MT29, MT30, MT32, MT33, MT34, MT37, MT40, MT42, MT43, MT44, MT48, MT53, MT56, MT57, MT58, MT60, MT67, MT68, MT70, MT73, MT76, MT77, MT82, MT83, MT85, MT86, MT87, MT89, MT90, MT91, MT92
+| gen5 = MT03, MT04, MT06, MT10, MT11, MT15, MT16, MT17, MT18, MT19, MT20, MT21, MT24, MT25, MT27, MT29, MT30, MT32, MT33, MT37, MT40, MT42, MT44, MT48, MT53, MT56, MT57, MT68, MT70, MT73, MT77, MT85, MT86, MT87, MT89, MT90, MT91, MT92
+| gen6 = MT03, MT04, MT06, MT10, MT11, MT15, MT16, MT17, MT18, MT20, MT21, MT24, MT25, MT27, MT29, MT30, MT32, MT33, MT37, MT40, MT42, MT44, MT48, MT53, MT56, MT57, MT68, MT70, MT73, MT77, MT85, MT86, MT87, MT88, MT89, MT90, MT91, MT92, MT94ROZA, MT98, MT99, MT100
+| gen7 = MT03, MT04, MT06, MT10, MT11, MT15, MT16, MT17, MT18, MT20, MT21, MT24, MT25, MT27, MT29, MT30, MT32, MT33, MT37, MT40, MT42, MT44, MT48, MT53, MT56, MT57, MT68, MT73, MT77, MT85, MT86, MT87, MT88, MT89, MT90, MT91, MT92, MT99, MT100
+| gen8 = MT00, MT01, MT03, MT04, MT05, MT08, MT09, MT14, MT17, MT18, MT19, MT21, MT24, MT25, MT27, MT29, MT32, MT33, MT34, MT39, MT40, MT41, MT44, MT56, MT59, MT63, MT70, MT72, MT76, DT01, DT08, DT09, DT11, DT14, DT17, DT20, DT25, DT26, DT27, DT29, DT30, DT33, DT34, DT35, DT38, DT40, DT44, DT46, DT49, DT56, DT65, DT69, DT70, DT74, DT76, DT77, DT82, DT83, DT90, DT92
+| dbpr = MT03, MT04, MT11, MT15, MT16, MT17, MT18, MT20, MT21, MT24, MT25, MT29, MT30, MT32, MT33, MT34, MT37, MT40, MT42, MT44, MT48, MT53, MT56, MT57, MT58, MT60, MT67, MT68, MT70, MT73, MT76, MT77, MT82, MT85, MT86, MT87, MT89, MT90, MT91, MT92
+| gen9 = MT002, MT003, MT005, MT007, MT011, MT016, MT017, MT023, MT025, MT032, MT034, MT041, MT043, MT047, MT049, MT050, MT051, MT054, MT059, MT060, MT066, MT067, MT068, MT069, MT070, MT073, MT074, MT075, MT079, MT080, MT081, MT082, MT085, MT092, MT093, MT098, MT099, MT103, MT104, MT109, MT112, MT114, MT116, MT119, MT120, MT122, MT126, MT127, MT128, MT129, MT130, MT132, MT152, MT161, MT163, MT166, MT170, MT171, MT178, MT203, MT204, MT217, MT218, MT220, MT223, MT228
+}}
+
+=== Tutor ===
+Con la ayuda de un [[tutor de movimientos]] Jirachi es capaz de aprender:
+
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | Edición
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Comesueños]]
+| {{t|psíquico}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Doble filo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Golpe cuerpo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Metrónomo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Mimético]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Onda trueno]]
+| {{t|eléctrico}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Sustituto]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}
+| [[Aguante]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| {{E}}
+| [[Más psique]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{E}}
+| [[Puño dinámico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{E}}
+| [[Rizo defensa]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{XD}}
+| [[Contoneo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{XD}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Viento hielo]]
+| {{t|hielo}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}
+| [[Bofetón lodo]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}
+| [[Rapidez]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño fuego]]
+| {{t|fuego}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño hielo]]
+| {{t|hielo}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño trueno]]
+| {{t|eléctrico}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{N2B2}}
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{XD}}
+| [[Pesadilla]]
+| {{t|fantasma}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}
+| [[Poder pasado]]
+| {{t|roca}}
+| {{clase|especial}}
+| {{cualidad|dureza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Alboroto]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Cabeza de hierro]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Cabezazo zen]]
+| {{t|psíquico}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Defensa férrea]]
+| {{t|acero}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Doble rayo]]
+| {{t|bicho}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Refuerzo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Truco]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Última baza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+|-
+| {{HGSS}}
+| [[Golpe cabeza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Capa mágica]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Gravedad]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Intercambio]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño drenaje]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Reciclaje]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Trampa rocas]]
+| {{t|roca}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Zona mágica]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Hidropulso]]
+| {{t|agua}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Onda voltio]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{USUL}}
+| [[Telequinesis]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{EpEc}}
+| [[Metaláser]]
+| {{t|acero}}
+| {{clase|especial}}
+| -
+|-
+| {{EpEc}}
+| [[Rayo meteórico]]
+| {{t|roca}}
+| {{clase|especial}}
+| -
+|-
+| {{EpEc}}
+| [[Vasta fuerza]]
+| {{t|psíquico}}
+| {{clase|especial}}
+| -
+|}
+
+=== Movimientos de huevo ===
+Jirachi no aprende ningún [[movimiento de huevo]] porque no puede criar.
+
+=== Movimientos especiales ===
+{| class="movespecial sortable"
+|- class="enlacesblancos"
+! class="ejemplo" | Forma de aprendizaje
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| [[Evento de Jirachi en Pokémon Oro HeartGold y Pokémon Plata SoulSilver]]<br/>[[Lista de eventos de la quinta generación|Evento de Jirachi Tanabata 2013]]
+| [[Cometa draco]]
+| {{t|dragón}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| [[Lista de eventos de la quinta generación|Evento de Jirachi Tanabata 2013]]<br/>
+[[Lista de eventos de la sexta generación#Jirachi Festival Tanabata 2016|Evento de Jirachi Tanabata 2016]]
+| [[Puño meteoro]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| [[Lista de eventos de la quinta generación|Evento de Jirachi Tanabata 2013]]
+| [[Señuelo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| [[Lista de eventos de la sexta generación#Jirachi variocolor de Tanabata|Evento de Jirachi Tanabata 2014]]
+| [[Fuerza lunar]]
+| {{t|hada}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| [[Lista de eventos de la sexta generación#Jirachi Festival Tanabata 2015|Evento de Jirachi Tanabata 2015]]
+| [[Carantoña]]
+| {{t|hada}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+|-
+| [[Lista de eventos de la sexta generación#Jirachi Festival Tanabata 2015|Evento de Jirachi Tanabata 2015]]
+| [[Arrumaco]]
+| {{t|psíquico}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+|-
+| [[Lista de eventos de la sexta generación#Jirachi variocolor de Hong Kong|Evento de Jirachi variocolor de Hong Kong]]
+| [[Paga extra]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|}
+
+== Características de combate ==
+Las [[características]] de Jirachi son:
+
+{{Características
+| PS = 100
+| Ataque = 100
+| Defensa = 100
+| At. especial = 100
+| Def. especial = 100
+| Velocidad = 100
+| PEP = 3
+| PEA = 0
+| PED = 0
+| PEAe = 0
+| PEDe = 0
+| PEV = 0
+}}
+
+== Debilidades y resistencias ==
+Estas son las debilidades y resistencias de Jirachi:
+
+{{Debilidades y resistencias
+| tipo1 = Acero
+| tipo2 = Psíquico
+}}
+
+== Iconos ==
+Estos son los iconos de Jirachi:
+
+{{Galería iconos
+| nombre = Jirachi
+| generación = 3
+| EpEc = Sí
+| DBPR = Sí
+| EP = Sí
+| HOME = 3.1.0
+}}
+
+== Sprites ==
+Estos son los sprites de Jirachi:
+
+{{Galería sprites
+| nombre = Jirachi
+| generación = 3
+| sexo = no
+}}
+
+== Capturas del modelo 3D ==
+Estas son las capturas del modelo 3D de Jirachi:
+
+{{Galería modelos
+| nombre = Jirachi
+| EpEc = Sí
+| DBPR = Sí
+| EP = Sí
+}}
+
+== Otras apariciones ==
+=== En el anime ===
+{{Pokémon OA|Jirachi.png|794|784|Jirachi es el protagonista de este episodio. [[Gemma]], una niña que vive en la [[Isla Magnala/Isla Gigantia]], una de las [[Islas Decolora/Decoloras]], lo busca porque necesita su poder para conceder deseos para que le ayude a recuperar el agua de la zona y que los habitantes vuelvan a vivir en el valle.|Debut = Sí}}
+{{Pokémon OA|Jirachi.png|1121|1109|Jirachi es uno de los Pokémon que [[Goh]] y [[Horace/Hernando]] imaginan cuando visualizan las estrellas.}}
+
+=== En las películas ===
+{{Pokémon OAP|Jirachi (2).png|06|Jirachi es el protagonista de la película, donde se hace amigo de [[Max]].|AP = Jirachi (sexta película)}}
+{{Pokémon OAP|Pokémon del mundo.jpg|09|Es uno de los Pokémon que aparecen en la introducción de la película.}}
+{{Pokémon OAP|Jirachi (2).png|10|Jirachi es uno de los Pokémon que aparece brevemente en la introducción de la película, en un homenaje a todos los Pokémon que han protagonizado las anteriores películas. Aparece elevándose hasta el firmamento.}}
+
+=== En los cortos ===
+{{Pokémon OA|Jirachi.png|PK20|PK06/NE|Jirachi despierta una vez que todos los Pokémon de su mundo se han hecho amigos con los de [[Ash Ketchum|Ash]] y los demás, tras haberse salvado de la caída.|EE=PK}}
+
+=== En otras animaciones ===
+{{Pokémon OAOA|VOLT|18|Miku lucha, acero y roca.png|[[Hatsune Miku|Miku Acero]] aparece junto a su Jirachi varias veces en la canción.}}
+{{Pokémon OAOA|VOLT|19|Miku acero.png|[[Hatsune Miku|Miku Acero]] y su Jirachi tienen un breve cameo en la canción.}}
+{{Pokémon OAOA|VHIGH|05|Miku Acero y Jirachi.png|[[Hatsune Miku|Miku Acero]] y su Jirachi aparecen varias veces en la canción.}}
+
+=== En el manga ===
+{{Pokémon OAM|PMS314 Jirachi.png|314|Jirachi es el Pokémon que [[Emerald/Esmeralda]] tenía que capturar para despetrificar a los [[Poseedor de la Pokédex|poseedores de la Pokédex]].|AP = Jirachi (Pocket Monsters Special)}}
+
+=== En los videojuegos ===
+* En [[Pokémon Mundo misterioso: Exploradores del cielo]] aparece en uno de los [[Capítulos especiales de Pokémon Mundo misterioso: Exploradores del cielo|capítulos especiales]], El deseo de Bidoof, donde aparece combatiendo contra [[Bidoof]], y al final Bidoof le pide un deseo.
+* En [[Pokémon Mundo megamisterioso]] forma parte del equipo de investigación, y se especializa en astronomía.
+*En [[Pokémon Art Academy]], Jirachi es uno de las tres clases obligatorias del curso intermedio, junto a [[Lugia]] y [[Chandelure]]. Durante la clase de Jirachi se introduce al uso del pincel.
+
+<gallery widths="200px">
+Archivo:El deseo de Bidoof.png|[[Bidoof]] y Jirachi en el [[Capítulos especiales de Pokémon Mundo misterioso: Exploradores del cielo|capítulo especial]]: El deseo de Bidoof, en [[Pokémon Mundo misterioso: Exploradores del cielo|Exploradores del cielo]].
+Archivo:Equipo de investigación Pokémon Mundo Megamisterioso.png|Jirachi como parte del equipo de investigación en [[Pokémon Mundo megamisterioso]].
+Archivo:Curso intermedio Jirachi PAA.png|Los tres integrantes del curso intermedio en [[Pokémon Art Academy]].
+</gallery>
+
+* '''[[Pokkén Tournament]]:''' Jirachi aparece como un Pokémon de apoyo en todas las versiones del videojuego. Pertenece al Set 5 junto a [[Whimsicott]]. Está clasificado como un Pokémon de tipo Mejora y tiene un tiempo de carga normal. Utiliza el movimiento [[Deseo]], un apoyo que llena el indicador de sinergia del usuario y mejora su ultrasinergia.
+* En '''[[Pokémon Café ReMix]]''', Jirachi es uno de los Pokémon disponibles que pueden ser [[Lista de Pokémon disponibles en Pokémon Café ReMix|encargados]].
+* En '''[[Pokémon Masters EX]]''', Jirachi forma una [[Pareja de compis]] con [[Vito (Masters EX)|Vito (Temporada 23)]].
+
+<gallery widths="200px">
+Archivo:Jirachi DBPR (Ilustración).png|Jirachi en [[Pokémon Diamante Brillante y Pokémon Perla Reluciente|Pokémon Diamante Brillante y Perla Reluciente]].
+Archivo:Jirachi Pokémon Mundo Megamisterioso.png|Jirachi en [[Pokémon Mundo megamisterioso]].
+Archivo:Jirachi (Pokkén Tournament).png|Jirachi en [[Pokkén Tournament]].
+Archivo:Jirachi Café Mix.png|Jirachi en [[Pokémon Café ReMix]].
+Archivo:Jirachi Masters.png|Jirachi en [[Pokémon Masters EX]].
+Archivo:Jirachi (20 aniversario).png|Jirachi en el [[20 aniversario de Pokémon]].
+</gallery>
+
+==== En la [[Super Smash Bros. (serie)|serie Super Smash Bros.]] ====
+{{SmashPedia}}
+* En [[Super Smash Bros. Brawl]] aparece de las Poké Balls, con una posibilidad de uno entre cuatrocientas noventa y tres (1/493). En el momento de salir de la Poké Ball, dejará una lluvia de pegatinas. También aparece como trofeo y pegatina.
+
+'''Información del trofeo:'''
+:''Un Pokémon Deseo. Según la leyenda, permanece despierto una semana por cada milenio. Todos se pirran por tener este Pokémon, ya que tiene la capacidad de conceder deseos, un poder que utiliza en combate. Con su ataque Deseo Oculto concentra un haz de luz que desciende del cielo y hace ver las estrellas a su rival.''
+::*''GBA: Pokémon Rubí/Zafiro''.
+::*''NDS: Pokémon Diamante/Perla''.
+
+<gallery widths="170px">
+Archivo:Jirachi SSBB.jpg|Jirachi en Brawl.
+Archivo:Trofeo Jirachi SSBB.jpg|Trofeo de Jirachi en Brawl.
+Archivo:Pegatina Jirachi SSBB.png|Pegatina de Jirachi en Brawl.
+</gallery>
+
+* En [[Super Smash Bros. para Wii U]] solamente aparece como trofeo.
+
+'''Información del trofeo''':
+:''Jirachi solo está despierto siete días cada mil años... ¡Aún más dormilón que Snorlax! Pero que duerma no significa que descanse, y seguramente trabaje mucho en el mundo de los sueños, perfeccionando su habilidad de conceder deseos a la gente. Además, si detecta un peligro mientras duerme, ¡puede luchar sin despertarse!''
+::*''GBA: Pokémon Rubí y Pokémon Zafiro (7/2003)''
+::*''N3DS: Pokémon Rubí Omega y Zafiro Alfa''
+
+<gallery widths="170px">
+Archivo:Trofeo de Jirachi SSB4 (Wii U).png|Trofeo de Jirachi en SSB4 para Wii U.
+</gallery>
+
+=== En el JCC ===
+{{AP|Jirachi (TCG)}}
+{{AP|Jirachi (TCG Pocket)}}
+
+== Imágenes ==
+<gallery widths="220px">
+Archivo:Encuentro con Jirachi.png|[[Aura (personaje)|Aura]] y [[Blasco]] avistando a Jirachi.
+Archivo:Evento Pokémon singulares del 20 aniversario.png|Ilustración de [[Pokémon singular]]es por el [[20 aniversario de Pokémon]].
+</gallery>
+
+== Curiosidades ==
+* Es el único Pokémon singular o legendario introducido en la tercera generación que no posee un evento propiamente dicho dentro de sus propios juegos, tanto en [[Pokémon Rubí, Zafiro y Esmeralda|Rubí, Zafiro y Esmeralda]] como en sus remakes, [[Pokémon Rubí Omega y Pokémon Zafiro Alfa|Pokémon Rubí Omega y Zafiro Alfa]] (Deoxys obtuvo un evento en el que se le podía capturar de forma legítima durante el [[Episodio Delta]] de estos últimos), teniendo que ser transferido o desde otros títulos u obtenido mediante códigos de evento.
+* En su versión variocolor, Jirachi posee en la cabeza tanabata de color rojo, otro de los muchos posibles colores que pueden tener estos papeles en Japón, junto con el azul (presente en su versión normal), el blanco, el amarillo y el morado.
+
+== En otros idiomas ==
+*'''Alemán:''' Jirachi
+*'''Chino simplificado:''' {{idioma|zh|基拉祈|Jīlāqí}}
+*'''Chino tradicional:''' {{idioma|zh|基拉祈|Gēilāaikèih}} 
+*'''Coreano:''' {{idioma|ko|지라치|Jirachi}}
+*'''Francés:''' Jirachi
+*'''Italiano:''' Jirachi
+
+{{Legendario|Singular}}
+
+[[de:Jirachi]]
+[[en:Jirachi (Pokémon)]]
+[[fr:Jirachi]]
+[[it:Jirachi]]
+[[ja:ジラーチ]]
+[[zh:基拉祈]]

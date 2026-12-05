@@ -30,7 +30,7 @@ test("Charmander: alias, Especial al modelo y respuesta inyectada", () => {
   assert.equal(r2.rojo.vias[0].nivel, "5")
   assert.match(r2.rojo.vias[1].texto, /^Especial: Regalo entregado/)
   assert.deepEqual(r2.azul, { igualQue: "rojo" })
-  assert.deepEqual(r2.colosseum, { estado: "sin_datos_en_origen" })
+  assert.deepEqual(r2.colosseum, { estado: "no_disponible" })
 })
 
 test("Charmander: métodos por código (intercambiar, Parque Compi)", () => {
@@ -71,7 +71,7 @@ test("Rotom (Gen 4): juegos anteriores no_disponible", () => {
   const r = parsearObtencion(entrada("Rotom"), nuevoContexto(), lugares, 4)
   assert.deepEqual(r.rojo, { estado: "no_disponible" })
   assert.deepEqual(r.perla, { igualQue: "diamante" })
-  assert.deepEqual(r.colosseum, { estado: "sin_datos_en_origen" })
+  assert.deepEqual(r.colosseum, { estado: "no_disponible" })
 })
 
 test("sin plantilla Localización", () => {

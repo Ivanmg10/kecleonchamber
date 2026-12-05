@@ -3,7 +3,8 @@ import path from "node:path"
 import { JUEGOS } from "../../../data/juegos"
 import type { ClaveJuego } from "../../../data/juegos"
 import { enJuego, esMarca, grupoMt } from "../../../data/enJuego"
-import type { Aprendizaje, Marca, Movimiento, MovimientoIndice, MtJson, Pokemon, PokemonIndice, PorJuego } from "../../../data/tipos"
+import type { Aprendizaje, Marca, Movimiento, MovimientoIndice, MtJson, Obtencion, Pokemon, PokemonIndice, PorJuego } from "../../../data/tipos"
+import { slug as slugDe } from "../comun"
 import { registrar } from "../gate"
 import { claseEnGen } from "./comun"
 
@@ -307,6 +308,50 @@ function casosFijos({ pokemon, movimientos }: Datos): string[] {
   return errores
 }
 
+function obtencionOrre({ pokemon }: Datos): string[] {
+  const errores: string[] = []
+  for (const p of pokemon) {
+    const obtencion = p.obtencion?.["battle-revolution"]
+    if ((esBase(p) || p.obtencion !== null) && (!esMarca(obtencion) || obtencion.estado !== "sin_datos_en_origen")) {
+      errores.push(`${p.slug} · battle-revolution: obtención debería ser sin_datos_en_origen`)
+    }
+    for (const j of ["colosseum", "xd", "battle-revolution"] as const) {
+      const movimientos = p.movimientos[j]
+      if (!esMarca(movimientos) || movimientos.estado !== "sin_datos_en_origen") {
+        errores.push(`${p.slug} · ${j}: movimientos deberían ser sin_datos_en_origen`)
+      }
+    }
+  }
+  return errores
+}
+
+function casosFijosOrre({ pokemon }: Datos): string[] {
+  const errores: string[] = []
+  const porSlug = new Map(pokemon.map((p) => [p.slug, p]))
+  const comprobarOscuro = (especie: string, juego: "colosseum" | "xd", lugar?: string) => {
+    const obtencion = porSlug.get(especie)?.obtencion
+    const v = obtencion ? enJ<Obtencion>(obtencion, juego) : null
+    if (!v || esMarca(v) || !v.vias.some((via) => via.metodo === "oscuro" && (!lugar || via.lugares.some((nombre) => slugDe(nombre) === lugar)))) {
+      errores.push(`${especie} · ${juego}: falta una vía oscuro${lugar ? ` en ${lugar}` : ""}`)
+    }
+  }
+  comprobarOscuro("makuhita", "colosseum", "ciudad-oasis")
+  comprobarOscuro("makuhita", "xd", "pueblo-pirita")
+  comprobarOscuro("teddiursa", "xd")
+  comprobarOscuro("lugia", "xd", "isla-tempesta")
+  for (const especie of ["teddiursa", "lugia"]) {
+    const v = porSlug.get(especie)?.obtencion?.colosseum
+    if (!esMarca(v) || v.estado !== "no_disponible") errores.push(`${especie} · colosseum: obtención debería ser no_disponible`)
+  }
+  const especialesLugia = porSlug.get("lugia")?.especiales
+  for (const nombre of ["Psicoataque", "Danza pluma"]) {
+    if (!especialesLugia?.some((e) => e.juego === "xd" && e.nombre === nombre)) errores.push(`lugia · xd: falta el movimiento especial ${nombre}`)
+  }
+  const especies = new Set(pokemon.filter((p) => p.especiales?.length).map((p) => p.especie))
+  if (especies.size !== 66) errores.push(`${especies.size} especies con movimientos especiales de Orre, esperadas 66`)
+  return errores
+}
+
 export function registrarPokemon(dirData = "data"): void {
   if (!existsSync(path.join(dirData, "pokemon.json"))) {
     registrar("pokémon · datos", () => ["falta data/pokemon.json: ejecuta npm run data:wikidex -- pokemon"])
@@ -330,4 +375,6 @@ export function registrarPokemon(dirData = "data"): void {
   registrar("pokémon · pokédex regional", con(regional))
   registrar("pokémon · referencias", con(referencias))
   registrar("pokémon · casos fijos", con(casosFijos))
+  registrar("orre · obtención", con(obtencionOrre))
+  registrar("orre · casos fijos", con(casosFijosOrre))
 }
