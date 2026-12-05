@@ -1,0 +1,98 @@
+{{MT
+| número = 001
+| primera generación = Megapuño |en1=Mega Punch|compra1=3000|venta1=1500
+| segunda generación = Puño Dinámico |en2=DynamicPunch|venta2=1500
+| tercera generación = Puño Certero |tipo3=lucha|en3=Focus Punch|venta3=1500
+| cuarta generación = Puño Certero |tipo4=lucha|en4=Focus Punch|venta4=1500
+| quinta generación = Afilagarras |tipo5=siniestro|en5=Hone Claws
+| sexta generación = Afilagarras |tipo6=siniestro|en6=Hone Claws
+| séptima generación = Avivar |tipo7=normal|en7=Work Up
+| séptima generación LGPE = Golpe Cabeza |tipo7 LGPE=normal|en7 LGPE=Headbutt
+| octava generación = Megapatada|tipo8=normal|en8=Mega Kick|compra8=40.000
+| octava generación DBPR = Puño Certero|tipo8 DBPR = lucha | en8 DBPR = Focus Punch |venta8 DBPR=1500
+| novena generación = Derribo|tipo9 = normal|en9=Take Down|venta9=400
+| novena generación LPZA = Golpe Cabeza|tipo9 LPZA = normal|en9 LPZA= Headbutt| venta9 LPZA = 
+}}
+
+La '''MT001''' ('''''TM001''''' en inglés; '''{{ja|わざマシン００１|Waza Mashin 001}} ''Máquina de movimiento 001''''' en japonés), llamada '''MT01''' ('''''TM01''''' en inglés; '''{{ja|わざマシン０１|Waza Mashin 01}} ''Máquina de movimiento 01''''' en japonés) antes de la novena generación, es una [[MT|máquina técnica]] introducida en la [[primera generación]]. Como la mayoría de máquinas, el [[movimiento]] que puede enseñar ha variado a lo largo de las generaciones (''ver ficha derecha''), así como su método de obtención.
+
+== Obtención ==
+; [[Pokémon Rojo y Pokémon Azul|Pokémon Rojo, Pokémon Azul]] y [[Pokémon Amarillo]]
+* En el [[Monte Moon]] al norte del segundo [[soldado del Team Rocket]].
+* A la venta en el [[Centro Comercial de Azulona]] por 3000{{PM}}.
+
+; [[Pokémon Oro y Plata|Pokémon Oro, Pokémon Plata]] y [[Pokémon Cristal]]
+* La entrega [[Aníbal]] en su [[Gimnasio Pokémon de Ciudad Orquídea|gimnasio]] junto a la [[medalla Tormenta]] tras vencerle.
+
+; [[Pokémon Rubí y Zafiro|Pokémon Rubí, Pokémon Zafiro]] y [[Pokémon Esmeralda]]
+* En la [[Ruta 115]], al subir las escaleras de la parte norte.
+* Recogida por un Pokémon con la habilidad [[recogida]] (al nivel 71-90 con 1% de probabilidad de que la recoja solo en Esmeralda).
+
+; [[Pokémon Rojo Fuego y Pokémon Verde Hoja]]
+* En la cuarta planta de [[Silph S.A.]], en la zona suroeste.
+
+; [[Pokémon Diamante y Perla|Pokémon Diamante, Pokémon Perla]] y [[Pokémon Platino]]
+* En en el sótano de la [[Puerta Pirita]]. Requiere [[surf]], [[fuerza]] y [[golpe roca]].
+* Recogida por un Pokémon con la habilidad [[recogida]] (al nivel 71-90 con 1% de probabilidad de que la recoja).
+
+; [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver]]
+* La entrega [[Aníbal]] en su [[Gimnasio Pokémon de Ciudad Orquídea|gimnasio]] junto a la [[Medalla Tormenta]] tras vencerle.
+
+; [[Pokémon Negro y Pokémon Blanco]]
+* Tras superar la liga por primera vez la entrega [[Menek]] en los [[Almacenes Frigoríficos]].
+
+; [[Pokémon Negro 2 y Pokémon Blanco 2]]
+* Al este del [[Centro Pokémon]] de la [[Calle Victoria (Negro 2 y Blanco 2)|Calle Victoria]], al final de un camino estrecho entre dos montañas.
+
+; [[Pokémon X y Pokémon Y]]
+* En el norte de la [[Ruta 5 (Kalos)|Ruta 5]] al atravesar dos barandillas de patines.
+
+; [[Pokémon Rubí Omega y Pokémon Zafiro Alfa]]
+* A la venta en el mercado de [[Ciudad Portual]] por 5000{{PM}}.
+
+; [[Pokémon Sol y Pokémon Luna|Pokémon Sol, Pokémon Luna]], [[Pokémon Ultrasol y Pokémon Ultraluna]]
+* La entrega el entrenador promesa Kurt en la [[Escuela de entrenadores (Alola)|escuela de entrenadores]] tras haberlo vencido.
+
+; [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]]
+* La entrega [[Brock]] tras derrotarle en su gimnasio de [[Ciudad Plateada]].
+
+; [[Pokémon Espada y Pokémon Escudo]]
+* A la venta en el [[Centro Pokémon]] este de [[Ciudad Artejo]] por 40.000{{PM}}.
+
+; [[Pokémon Diamante Brillante y Pokémon Perla Reluciente]]
+* En la planta inferior de la [[Puerta Pirita]].
+* A la venta en las [[Grutas del Subsuelo]] por 15 - 18 [[Gema roja|gemas rojas]].
+* A la venta en las [[Grutas del Subsuelo]] por 15 - 18 [[Gema azul|gemas azules]].
+* A la venta en las [[Grutas del Subsuelo]] por 15 - 18 [[Gema verde|gemas verdes]].
+* A la venta en las [[Grutas del Subsuelo]] por 8 - 10 [[Gema prisma|gemas prismas]]{{Sup/8|DB}}.
+* A la venta en las [[Grutas del Subsuelo]] por 5 - 8 [[Gema prisma|gemas prismas]]{{Sup/8|PR}}.
+* A la venta en las [[Grutas del Subsuelo]] por 5 - 8 [[Gema blanca|gemas blancas]]{{Sup/8|DB}}.
+* A la venta en las [[Grutas del Subsuelo]] por 8 - 5 [[Gema blanca|gemas blancas]]{{Sup/8|PR}}.
+
+; [[Pokémon Escarlata y Pokémon Púrpura]]
+* En un agujero junto a unas rocas, al noreste de [[Pueblo Veta]].
+* En el [[Área 3 del este]], [[Área 5 del sur]] y [[Área 1 del oeste]].
+* Se puede fabricar en la [[máquina de MT]] a cambio de 400 [[PL]], 3 de [[pelo de Lechonk]] y 3 de [[pelo de Yungoos]].
+* En el [[Monte Ogro]]. {{LMT}}
+
+; [[Leyendas Pokémon: Z-A]]
+* En el [[Distrito Verde: sector 5]].
+
+=== En otros videojuegos ===
+; [[Pokémon Colosseum]]
+* Como recompensa por superar el primer torneo del [[Coliseo Pirita]].
+
+; [[Pokémon XD: Tempestad oscura]]
+* Como recompensa por superar el reto del [[disco de combate 21]].
+* Recogida por un Pokémon con la habilidad [[recogida]] (al nivel 71-90 con 1% de probabilidad de que la recoja).
+
+== Curiosidades ==
+* Antes de la [[quinta generación]] la MT01 siempre era un [[movimiento]] basado en puños.
+* En los videojuegos [[Pokémon Sol y Pokémon Luna]] la descripción de la MT es errónea. En ella se indican los datos del movimiento [[afilagarras]], cuando en realidad lo que enseña es el movimiento [[avivar]]. En [[Pokémon Ultrasol y Pokémon Ultraluna]], la descripción fue corregida.
+
+[[de:TM001]]
+[[en:TM001]]
+[[fr:CT001]]
+[[it:MT001]]
+[[ja:わざマシン001]]
+[[zh:招式学习器００１]]

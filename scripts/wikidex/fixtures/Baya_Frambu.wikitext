@@ -1,0 +1,230 @@
+{{Baya
+| nombre = Frambu
+| inglés = Razz Berry
+| japonés = {{ja|ズリのみ|Zuri no mi}}
+| generación = Tercera
+| ilustración = Baya Frambu EP.png
+| bayaant = Pabaya
+| bayasig = Oram
+| tamaño = 12
+| dureza = Muy dura
+}}
+
+La '''Baya Frambu''', llamada así tanto en Hispanoamérica como en España ('''''Razz Berry''''' en inglés; '''{{ja|ズリのみ|Zuri no mi}} ''Fruta Zuri''''' en japonés), es una [[baya]] introducida en la [[tercera generación]].
+
+== Efecto ==
+La Baya Frambu no tiene ningún efecto y solo puede ser usada en mezclas.
+
+En [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!|Pokémon: Let's Go, Pikachu!, Let's Go, Eevee!]] y [[Leyendas Pokémon: Arceus]] sirve para dársela a un [[Pokémon salvaje]] y hacerlo más fácil de atrapar. El efecto de la baya desaparece cuando el Pokémon salvaje sale de una [[Pokébola/Poké Ball]]. En Leyendas Pokémon: Arceus también restaura 1/3 de los [[PS]] máximos y aumenta la [[amistad]].
+
+=== En combate ===
+==== Don Natural ====
+;Cuarta y quinta generación
+:Al ser usada mediante el movimiento [[Don Natural]], la Baya Frambu genera un movimiento de [[tipo Acero]] de potencia 60.
+
+;A partir de la sexta generación
+:Ahora la potencia generada es de 80.
+
+== Mezcla ==
+=== Pokécubos ===
+En los [[Pokécubos]], la Baya Frambu aporta las siguientes características:
+
+; Tercera generación
+{{Mezclas baya
+| picante = 10
+| tersura = 20
+}}
+
+:*[[Pueblo Verdegal]]: Pokécubo morado - Nivel 12
+:*[[Pueblo Pardal]]: Pokécubo morado - Nivel 12
+:*[[Ciudad Portual]]: Pokécubo morado - Nivel 12
+:*[[Ciudad Calagua]]: Pokécubo morado - Nivel 11
+
+; Sexta generación
+: La Baya Zreza es roja.
+
+=== Polvos ===
+En el [[polvo de baya]], la Baya Frambu aporta 70 polvos y tiene una dificultad de 80.
+
+=== Pokochos ===
+En los [[Pokochos]], la Baya Frambu aporta las siguientes características:
+
+{{Mezclas baya
+| picante = 10
+| tersura = 20
+}}
+
+=== Abono ===
+En el [[Huerto de bayas]], la Baya Frambu es roja.
+
+=== {{n|La Jugoteca|La Zumoteca}} ===
+En [[La Jugoteca/La Zumoteca]], la Baya Frambu es roja y pertenece al grupo 1.
+
+== Crecimiento ==
+;Tercera generación
+:Desde que se planta, tarda 4 horas en dar frutos. Su cosecha es de 3 a 6 bayas.
+
+;Cuarta generación
+:Desde que se planta, tarda 8 horas en dar frutos. Su cosecha es de 2 a 10 bayas.
+
+;Pokémon X y Pokémon Y
+:Desde que se planta, tarda 24 horas en dar frutos. Su cosecha es de 4 a 15 bayas.
+
+;Pokémon Rubí Omega y Pokémon Zafiro Alfa
+:Desde que se planta, tarda 16 horas en dar frutos. Su cosecha es de 4 a 20 bayas.
+
+;Séptima generación
+:Desde que se planta, tarda 24 horas en dar frutos. Su cosecha es de 4 a 12 bayas.
+
+== Sprites ==
+<div class="cajaflexible">
+{{Sprite persona|{{gen|3}} - {{gen|8}}|Frambu.png}}
+{{Sprite persona|DBPR|Baya Frambu (Dream World) 2.png|ancho=70px}}
+{{Sprite persona|LPA|Baya Frambu LPA.png|ancho=100px}}
+{{Sprite persona|{{gen|9}}|Baya Frambu EP.png|ancho=80px}}
+{{Sprite persona|RZE|Baya Frambu RZE.png|[[Pokécubo]]}}
+{{Sprite persona|DPPt|Baya Frambu.png|[[Pokocho]]}}
+{{Sprite persona|Dream World|Baya Frambu (Dream World).png|ancho=55px}}
+{{Sprite persona|MJ|Baya Frambu MJ.png|ancho=100px}}
+{{Sprite persona|LGPE|Baya Frambu (LGPE).png}}
+{{Sprite persona|LGPE|Baya Frambu Plateada.png|Baya Frambu<br>plateada}}
+{{Sprite persona|RZE|Árbol Frambu (tercera generación).gif|Árbol}}
+{{Sprite persona|DPPt|Árbol baya Frambu creciendo.png|Árbol}}
+{{Sprite persona|DPPt|Árbol baya Frambu floreciendo.png|Árbol}}
+{{Sprite persona|DPPt|Árbol baya Frambu.png|Árbol}}
+{{Sprite persona|GO|Baya Frambu GO.png|ancho=80px}}
+</div>
+
+== Localización ==
+; [[Pokémon Rubí y Pokémon Zafiro|Pokémob Rubí, Pokémon Zafiro]] y [[Pokémon Esmeralda]]
+* En la [[Ruta 111]] y [[Ruta 120]].
+* En la [[Ruta 111]], lo entrega una chica.
+* En la [[Ruta 114]], lo entrega un chico.
+
+; [[Pokémon Rojo Fuego y Pokémon Verde Hoja]]
+* En el minijuego [[Dodrio a por bayas]] (+3.000 y 3 jugadores).
+
+; [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]] y [[Pokémon Platino]]
+* En la [[Ruta 206]], [[Ruta 208]], [[Ruta 209]] y la [[Ruta 210]].
+* En la [[Ruta 208]], la puede entregar a diario el [[bayólogo]] de la [[Ruta 208]]. 
+* En la [[Floristería Arco Iris]], la puede entregar a diario una chica.
+* Como recompensa al conseguir entre 3300 y 3499 puntos en el [[Parque Compi]].
+
+; [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver]]
+* Usando el [[plantabayas]].
+* En [[Ciudad Fucsia]], la entrega un [[malabarista]] a cambio de {{n|un|una}} [[Fragmento Rojo/Parte Roja]].
+* Como recompensa al conseguir entre 3300 y 3499 puntos en el [[Parque Compi]].
+* En el [[Llano de Hoenn]] del [[Pokéwalker]].
+
+; [[Pokémon Negro y Pokémon Blanco]]
+* Cultivar en un campo de bayas en el [[Dream World]].
+
+; [[Pokémon Negro 2 y Pokémon Blanco 2]]
+* Cultivar en un campo de bayas en el [[Dream World]].
+* A la venta en algunas [[Floristería (Galería Unión)|floristerías]] de la [[Galería Unión]] en sets de 4 (un set al día).
+
+; [[Pokémon X y Pokémon Y]]
+* Cultivar en el [[huerto de bayas]].
+
+; [[Pokémon Rubí Omega y Pokémon Zafiro Alfa]]
+* En la [[Ruta 111]] y [[Ruta 120]].
+* Es uno de los regalos que pueden entregar los fans tras haber participado en un [[Gran Concurso Pokémon]] de nivel alto.
+
+; [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]]
+* La encargada de la [[Guardería Pokémon]] de la [[Ruta 5 (Kanto)|ruta 5]] puede entregarla al recoger un Pokémon.
+* El [[acompañante Pokémon]] puede encontrarla a veces en un arbusto.
+* Como recompensa al [[Captura de Pokémon|capturar Pokémon]], cuantos más Pokémon capturados más bayas se obtienen.
+* Como recompensa por llevar a un Pokémon de paseo en la [[Poké Ball Plus]].
+* Reaparecen ocasionalmente ocultas en las rutas [[Ruta 5 (Kanto)|5]], [[Ruta 17 (Kanto)|17]], [[Ciudad Celeste]] y la [[Sala de Juegos Rocket]].
+* En las rutas [[Ruta 1 (Kanto)|1]], [[Ruta 3 (Kanto)|3]], [[Ruta 4 (Kanto)|4]], [[Ruta 5 (Kanto)|5]] y [[Ruta 24 (Kanto)|24]].
+* En [[Ciudad Verde]], junto a una chica acompañada por un [[Butterfree]].
+* En el suroeste del [[Bosque Verde]].
+* Hay multitud a lo largo del [[Ruta 17 (Kanto)|Camino de Pokémon]] como [[objeto oculto|objetos ocultos]].
+* El [[profesor Oak]] entrega 20 después de darle el [[paquete]].
+
+; [[Pokémon Diamante Brillante y Pokémon Perla Reluciente]]
+* En la [[Ruta 206]], [[Ruta 208]], [[Ruta 209]] y la [[Ruta 210]].
+* En la [[Ruta 208]], la puede entregar a diario el [[bayólogo]] de la [[Ruta 208]]. 
+
+; [[Leyendas Pokémon: Arceus]]
+* Se encuentra al golpear árboles de bayas rojas de la [[Pradera Obsidiana]], [[Pantanal Carmesí]], [[Costa Cobalto]], [[Ladera Corona]] y [[Tundra Alba]].
+* Puede aparecer en la [[huerta]] de [[Villa Jubileo]] al elegir cultivar bayas normales por 3000{{PM}}.
+* La dejan caer los [[Eevee]], [[Vaporeon]], [[Jolteon]], [[Flareon]], [[Espeon]], [[Umbreon]], [[Leafeon]], [[Glaceon]], [[Sylveon]], [[Happiny]], [[Chansey]] y [[Blissey]] salvajes al capturarlos o derrotarlos.
+* Las vende [[Isca]] en [[Villa Jubileo]] por 500{{PM}}, desde que se llega a la [[Lista de encomiendas de Leyendas Pokémon: Arceus|encomienda 11]].
+* [[Bilo]] puede ofrecer 10 en [[Villa Jubileo]] por 2500{{PM}}.
+
+== En otros videojuegos ==
+=== Pokémon GO ===
+
+{{Cuadro Objeto GO
+| nombre = Baya Frambu
+| ilustración = Baya Frambu GO.png
+| compra = No está a la venta
+}}
+
+En [[Pokémon GO]] su función es diferente. Puede obtenerse desde el nivel 8.
+
+==== Efecto ====
+La baya multiplica por 1,5 la probabilidad de captura de cualquier Pokémon. El efecto desaparece si el Pokémon que se intenta capturar escapa de su [[Pokébola/Poké Ball]], siendo necesario utilizar otra para siguientes intentos.
+
+Al ser usada en un Pokémon que defiende un [[Gimnasio (Pokémon GO)|Gimnasio]], aumenta su motivación y se reciben 30 [[Polvo Estrella/Polvo Estelar|{{N|Polvos Estrella|Polvos Estelares}}]]
+
+Dársela de comer al [[Compañero Pokémon]], hará que se llene un tercio de su medidor, necesitando estar completo para salir de aventuras por el mapa.
+
+==== Obtención ====
+* Subiendo el [[nivel de entrenador]].
+* Girando fotodiscos en [[Poképarada]]s.
+* Posible recompensa de [[Regalo (Pokémon GO)|regalos]].
+* En algunas [[Tareas de investigación de Pokémon GO]].
+* En algunas [[Investigación temporal|Investigaciones temporales]].
+* En algunas [[Investigación especial|Investigaciones especiales]].
+* Como posible premio en la [[Liga Combates GO]].
+* En algunos [[Pase de GO|Pases de GO]].
+
+=== Pokémon: Magikarp Jump ===
+En [[Pokémon: Magikarp Jump]], los alimentos aparecen aleatoriamente flotando por el vivero para que Magikarp se los coma y obtenga KP para subir de nivel. Estos pueden subirse de nivel si se pagan monedas desde la tienda en la sección de alimentos.
+
+{| class="tabpokemon" style="text-align: center; margin: auto;"
+|- class="enlacesblancos"
+! colspan="2" | Alimento
+! Desbloqueo
+! Karpipuntos
+|-
+| [[Archivo:Baya Frambu MJ.png|40px]]
+| [[Baya Frambu]]
+| Rango 30<br>1.880 monedas
+| 2,05K
+|}
+
+== En el anime ==
+=== En la serie principal ===
+[[Archivo:EP1386 Baya Frambu.png|thumb|220px|Baya Frambu en el anime.]]
+Varias '''Bayas Frambu''' aparecen en {{EP|1386}}, saliendo de [[Poképarada]]s que {{n|la|los}} [[Tacleada de Voltionautas/Aeronautas del Placaje Eléctrico]] y el [[Profesor Willow (anime)]] usan para capturar Pokémon con mayor facilidad. [[Liko]], [[Doti]] y [[Navi]] logran usarlas para capturar a [[Bounsweet]], [[Paras]] y [[Shellder]] respectivamente, pero [[Rod]] no logra convencer a un [[Oranguru]] para comérsela, así que opta por usar una [[Baya Frambu Dorada]], mientras que [[Ult/Unai]] falla en capturar un Shellder a pesar de usar la baya.
+{{-}}
+=== En {{n|Pokédex Animado|Pokédex animada}} ===
+[[Archivo:VEP45 Thievul roba bayas.png|thumb|220px|left|Baya Frambu en [[Pokédex Animado/Pokédex animada]].]]
+Varias '''Baya Frambu''' aparecen en [[VEP45]], donde un [[Thievul]] roba varias bayas a un [[Liepard]] dormido para darselo a otro Thievul.
+{{-}}
+
+== En productos ==
+La baya frambu aparece en una de las figuras de la colección [[Colecciones de Re-Ment (2024)#Pokémon Frame - Deep woods|Pokémon Frame - Deep woods]]. 
+<gallery >
+Pikachu Pokémon Frame DW.jpg
+</gallery >
+
+== En otros idiomas ==
+*'''Alemán:''' Himmihbeere
+* '''Chino simplificado:''' {{idioma|zh|蔓莓果|}}
+* '''Chino tradicional:''' {{idioma|zh|蔓莓果|}}
+* '''Coreano:''' {{idioma|ko|라즈열매|}}
+*'''Francés:''' Baie Framby
+*'''Italiano:''' Baccalampon
+
+{{Catálogo de bayas|Tipo=Concurso y Captura}}
+
+[[de:Himmihbeere]]
+[[en:Razz Berry]]
+[[fr:Baie Framby]]
+[[it:Baccalampon]]
+[[ja:ズリのみ]]
+[[zh:蔓莓果（道具）]]

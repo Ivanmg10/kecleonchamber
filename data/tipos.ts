@@ -193,3 +193,58 @@ export interface PokemonIndice {
 }
 export interface MovimientoIndice { slug: string; nombre: string; nombrePorGen: PorGen<string>; porGen: PorGen<DatosMov> }
 export type MtJson = Record<GrupoMt, [string, string][]> // [código, slug del movimiento]
+
+export type Moneda = "pm" | "pb" | "pv" | "fichas"
+export type MetodoObjeto =
+  | "suelo" | "oculto" | "tienda" | "regalo" | "canje" | "premio"
+  | "salvaje" | "recogida" | "evento" | "otro"
+
+export interface ViaObjeto {
+  metodo: MetodoObjeto
+  lugares: string[]
+  precio: number | null
+  moneda: Moneda | null
+  condicion: string | null
+  texto: string
+}
+
+export interface ObtencionObjeto { vias: ViaObjeto[]; texto: string }
+
+export interface ObjetoEnLugarRef { lugar: string; oculto: boolean; cantidad: number | null; recurrente: boolean; descripcion: string }
+export interface ObjetoEnTiendaRef { lugar: string; tienda: string; precio: number | null; moneda: Moneda | null; precioTexto: string }
+
+export interface MtObjeto {
+  codigo: string
+  movimiento: Partial<Record<GrupoMt, string>>
+  precio: Partial<Record<ClaveGen, { compra: number | null; venta: number | null }>>
+  medalla: Partial<Record<ClaveJuego, string>>
+}
+
+export interface Objeto {
+  slug: string
+  titulo: string
+  nombre: string
+  nombreHispano: string | null
+  nombreIngles: string | null
+  generacion: Gen
+  categoria: string | null
+  descripcion: string
+  sprite: string | null
+  alias: string[]
+  mt: MtObjeto | null
+  obtencion: PorJuego<ObtencionObjeto>
+  enLugares: PorJuego<ObjetoEnLugarRef[]>
+  tiendas: PorJuego<ObjetoEnTiendaRef[]>
+  notas: string[]
+  fuente: Fuente
+}
+
+export interface ObjetoIndice {
+  slug: string
+  nombre: string
+  categoria: string | null
+  sprite: string | null
+  generacion: Gen
+  mt: string | null
+  juegos: ClaveJuego[]
+}
