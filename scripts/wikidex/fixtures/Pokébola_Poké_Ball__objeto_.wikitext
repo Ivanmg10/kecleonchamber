@@ -1,0 +1,399 @@
+{{DISPLAYTITLE:{{n|Pokébola|Poké Ball}} (objeto)}}{{DISPLAYLINK:{{n|Pokébola|Poké Ball}}}}
+{{Objeto
+| nombre es = Poké Ball
+| nombre ha = Pokébola
+| ilustración = Poké Ball (Ilustración).png
+| tamaño ilustración = 150px
+| nombreinglés = Poké Ball
+| nombrejaponés = {{ja|モンスターボール|Monsutā Bōru}}
+| generación = Primera
+| compra = 200
+| venta = 100
+}}
+La '''Pokébola''', en Hispanoamérica, o '''Poké Ball''', en España ('''''Poké Ball''''' en inglés; '''{{ja|モンスターボール|Monsutā Bōru}} ''Monster Ball''''' en japonés), es un tipo de [[Pokébola/Poké Ball]] introducida en la [[primera generación]].
+
+Fue desarrollada por [[Silph S.A.]], al igual que las demás {{n|Pokébolas|Poké Balls}} de su generación.
+
+== Efecto ==
+La {{n|Pokébola|Poké Ball}} sirve para [[Captura de Pokémon|capturar Pokémon]]. Tiene los siguientes multiplicadores del [[ratio de captura]]:
+
+* Si se usa con cualquier Pokémon, el multiplicador del ratio de captura es '''×1'''.
+* Si se usa con [[Ultraente]]s, el multiplicador del ratio de captura es '''×0,1'''.
+
+== Sprites ==
+<div class="cajaflexible">
+{{Sprite persona|{{gen|3}} - {{gen|8}}|Poké Ball.png}}
+{{Sprite persona|DBPRDW|Poké Ball (Dream World).png|ancho=60px}}
+{{Sprite persona|ESPU|Poké Ball EP.png|ancho=80px}}
+{{Sprite persona|LPZA|Poké Ball LPZA.png|ancho=80px}}
+{{Sprite persona|HOME|Poké Ball HOME.png|ancho=65px}}
+{{Sprite persona|Picross|Poké Ball Picross.png|ancho=60px}}
+{{Sprite persona|GO|Poké Ball GO.png|ancho=60px}}
+{{Sprite persona|Smile|Poké Ball Smile.png|ancho=60px}}
+</div>
+
+== Obtención ==
+; [[Pokémon Rojo y Pokémon Azul|Pokémon Rojo, Pokémon Azul]] y [[Pokémon Amarillo]]
+* A la venta en la [[tienda Pokémon]] de [[Ciudad Verde]], [[Ciudad Plateada]], [[Ciudad Celeste]] y [[Ciudad Carmín]] por 200{{PM}}.
+* El [[profesor Oak]] entrega cinco tras el primer combate contra [[Azul (personaje)|Azul]] en la [[Ruta 22 (Kanto)|Ruta 22]], solamente si no se posee ninguna {{n|Pokébola|Poké Ball}} y no se ha capturado ningún Pokémon aparte del [[Pokémon inicial]].
+
+; [[Pokémon Oro y Pokémon Plata|Pokémon Oro, Pokémon Plata]] y [[Pokémon Cristal]]
+* A la venta en la [[tienda Pokémon]] de [[Ciudad Cerezo]], [[Ciudad Malva]], [[Pueblo Azalea]] y [[Ciudad Iris]] por 200{{PM}}.
+* A la venta en la [[tienda de recuerdos]] de [[Pueblo Caoba]] por 200{{PM}} (solo antes de derrotar al [[Team Rocket]]).
+* A la venta en el [[Centro Comercial de Ciudad Trigal]] y el [[Centro Comercial Azulona]] por 200{{PM}}.
+* Se reciben cinco del ayudante del [[profesor Elm]] después de llevarle el [[Huevo extraño]].
+
+; [[Pokémon Rubí y Pokémon Zafiro|Pokémon Rubí, Pokémon Zafiro]] y [[Pokémon Esmeralda]]
+* A la venta en la [[tienda Pokémon]] de [[Pueblo Escaso]], [[Ciudad Petalia]], [[Ciudad Férrica]], [[Ciudad Portual]] y [[Ciudad Malvalona]] por 200{{PM}}.
+* A la venta en el [[Centro Comercial de Ciudad Calagua]] por 200{{PM}}.
+* [[Aura (personaje)|Aura]] o [[Bruno (personaje)|Bruno]] entrega cinco después de haber recibido la [[Pokédex]] en el laboratorio del [[Profesor Abedul]].
+
+; [[Pokémon Rojo Fuego y Pokémon Verde Hoja]]
+* A la venta en la [[tienda Pokémon]] de [[Ciudad Verde]], [[Ciudad Plateada]], [[Ciudad Celeste]] y [[Ciudad Carmín]] por 200{{PM}}.
+* El [[profesor Oak]] entrega cinco en su [[laboratorio del profesor Oak|laboratorio]] de [[Pueblo Paleta]] tras entregarle el [[correo Oak]].
+* El profesor Oak entrega otras cinco tras el combate contra [[Azul (personaje)|Azul]] en la [[Ruta 22 (Kanto)|Ruta 22]], solamente si no se posee ninguna {{n|Pokébola|Poké Ball}} y no se ha capturado ningún Pokémon aparte del [[Pokémon inicial]].
+
+; [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]] y [[Pokémon Platino]]
+* A la venta en cualquier [[tienda Pokémon]] por 200{{PM}}.
+* A la venta en el [[Centro Comercial de Ciudad Rocavelo]] por 200{{PM}}.
+* En la [[Ruta 202]], [[Maya (personaje)|Maya]] o [[León]] entrega cinco después de enseñar a [[capturar]] Pokémon.
+* Es una de las posibles recompensas que se reciben al completar encargos del [[Periódico Local Pokémon]].
+
+; [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver]]
+* A la venta en cualquier [[tienda Pokémon]] por 200{{PM}}.
+* A la venta en el [[Centro Comercial de Ciudad Trigal]] y el [[Centro Comercial Azulona]] por 200{{PM}}.
+* A la venta en la [[tienda de recuerdos]] de [[Pueblo Caoba]] por 200{{PM}} (solo antes de derrotar al [[Equipo Rocket/Team Rocket (anime)]]).
+* En la [[Ruta 29]], [[Eco]] o [[Lira]] entrega cinco después de enseñar a [[capturar]] Pokémon.
+* Se puede canjear en la [[Torre Radio de Ciudad Trigal]] por 1 punto de la [[tarjeta azul]].
+* Es uno de los objetos que se pueden encontrar en el [[Arrabal]] del [[Pokéwalker]].
+
+; [[Pokémon Negro y Pokémon Blanco]]
+* A la venta en cualquier [[tienda Pokémon]] por 200{{PM}}.
+* A la venta en el [[Centro Comercial R9]] por 200{{PM}}.
+* La [[profesora Encina]] entrega cinco después de enseñar a [[capturar]] Pokémon.
+* A la venta en el mercado de [[Ciudad Negra]] por 10.000{{PM}}, solo si aparece el [[niño bien]] Alonso en la ciudad (solo en Pokémon Negro).
+* Aparece en el suelo del [[Bosque Blanco]], solo si aparecen la [[escolar]] Azucena o el [[niño bien]] Alonso en el bosque (solo en Pokémon Blanco).
+
+; [[Pokémon Negro 2 y Pokémon Blanco 2]]
+* A la venta en cualquier [[tienda Pokémon]] por 200{{PM}}.
+* A la venta en el [[Centro Comercial R9]] por 200{{PM}}.
+* El [[Centro Pokémon]] de [[Ciudad Engobe]], [[Bel]] entrega diez después de derrotar a [[Matís]].
+* Es uno de los objetos que pueden entregar algunos de los clientes de la [[Galería Unión]].
+* En cualquier [[claro oculto]] (con un 12,5% de probabilidad de aparecer).
+
+; [[Pokémon X y Pokémon Y]]
+* A la venta en cualquier [[tienda Pokémon]] del [[Centro Pokémon]] por 200{{PM}}.
+* En la [[Ruta 2 (Kalos)|Ruta 2]], [[Serena (personaje)|Serena]] o [[Kalm]] entrega diez después de enseñar a [[capturar]] Pokémon .
+* Se encuentra en el [[Bosque de Novarte]], al final, cerca de un entrenador.
+* Se encuentra en el recinto exterior de la [[Fábrica de Poké Balls]] (objeto oculto).
+* Se encuentra en un arbusto al lado del cartel de [[Ruta 18 (Kalos)|Ruta 18]] (objeto oculto).
+
+; [[Pokémon Rubí Omega y Pokémon Zafiro Alfa]]
+* A la venta en cualquier [[tienda Pokémon]] por 200{{PM}}.
+* A la venta en el [[Centro Comercial de Ciudad Calagua]] por 200{{PM}}.
+* [[Aura (personaje)|Aura]] o [[Bruno (personaje)|Bruno]] entregan diez después de haber recibido la [[Pokédex]] en el laboratorio del Profesor Abedul.
+
+; [[Pokémon Sol y Pokémon Luna|Pokémon Sol, Pokémon Luna]], [[Pokémon Ultrasol y Pokémon Ultraluna]]
+* A la venta en cualquier [[tienda Pokémon]] por 200{{PM}} o en el [[Supermercado Ultraganga]] por 100{{PM}}.
+* Vienen 12 {{n|Pokébolas|Poké Balls}} dentro de un lote que a veces aparece para canjear en las [[Festi Plaza#Tiendas|tiendas]] "Bolárium" y "Cajón De Sastre" de la [[Festi Plaza]] por 12 [[FM]].
+
+; [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]]
+* A la venta en cualquier [[tienda Pokémon]] por 100{{PM}} sin necesidad de obtener ninguna medalla previamente.
+* El [[profesor Oak]] entrega cinco en su [[laboratorio del profesor Oak|laboratorio]] de [[Pueblo Paleta]] tras entregarle el [[paquete]].
+* En la [[Ruta 1 (Kanto)|Ruta 1]], el entrenador Cecilio entrega tres al derrotarle.
+* En el [[Bosque Verde]], cada entrenador de la ruta entrega tres al derrotarles. A los pies de un árbol al suroeste hay 5.
+* En la [[Ruta 3 (Kanto)|Ruta 3]], cada entrenador que se derrote entrega tres. Junto al campista de la colina hay 3.
+* En el [[Monte Moon]] cada entrenador de la primera planta entrega tres al derrotarle. En el sótano tras derrotar al cerebrito entregará 3.
+* En la [[Ruta 4 (Kanto)|Ruta 4]], al salir del [[Monte Moon]] en una colina a la derecha hay 5.
+* En la [[Ruta 5 (Kanto)|Ruta 5]], el [[marinero]] y el [[Aristócrata (hombre)|aristócrata]] entregan tres cada uno al derrotarles.
+* En la [[Ruta 8 (Kanto)|Ruta 8]], todos los entrenadores exceptuando la [[entrenadora guay]] entregan tres al derrotarles.
+* En la [[Ruta 9 (Kanto)|Ruta 9]], al sureste del [[joven]] Chris hay 5. Los dos [[montañero]]s y el [[karateka]] entregan tres cada uno al derrotarles.
+* En el [[S. S. Anne]], tras derrotar a varios entrenadores. Cada uno entrega tres.
+* En la [[Ruta 10 (Kanto)|Ruta 10]], tras derrotar al [[montañero]] y al [[Poké maníaco]] entregan tres cada uno al derrotarles.
+* En la [[Ruta 11 (Kanto)|Ruta 11]], al derrotar a los entrenadores de la ruta salvo el [[instructor]]. Cada uno entrega tres.
+* En [[Silph S. A.]], en el cuarto de abajo del quinto piso y derrotando al [[malabarista]]. En los estantes de la novena planta.
+* En la [[Ruta 12 (Kanto)|Ruta 12]], tras derrotar a los [[pescadores]] y al [[técnico]]. Cada uno entrega tres.
+* En la [[Ruta 13 (Kanto)|Ruta 13]], tras derrotar a la [[modelo]], el [[chico malo]], el [[cazabichos]] y el [[ornitólogo]]. Cada uno entrega tres.
+* En la [[Ruta 14 (Kanto)|Ruta 14]], tras derrotar al [[calvo]], a los chicos malos, al entrenador guay y al ornitólogo. Cada uno entrega tres.
+* En la [[Ruta 15 (Kanto)|Ruta 15]], tras derrotar a los chicos malos y al ornitólogo. Cada uno entrega tres.
+* En la [[Ruta 16 (Kanto)|Ruta 16]], tras derrotar a los chicos malos y al calvo. Cada uno entrega tres.
+* En la [[Ruta 17 (Kanto)|Ruta 17]], tras derrotar a la modelo, a la chica, al chico malo, al aristrócrata y a otra modelo. Cada uno entrega tres.
+* En la [[Ruta 18 (Kanto)|Ruta 18]], tras derrotar a los ornitólogos. Cada uno entrega tres.
+* En la [[Ruta 19 (Kanto)|Ruta 19]], al derrotar a los [[nadador]]es entrega cada uno tres.
+* En la [[Ruta 20 (Kanto)|Ruta 20]], al derrotar a las modelos, al ornitólogo y al nadador. Cada uno entrega tres.
+* En la [[Ruta 21 (Kanto)|Ruta 21]], al derrotar a los pescadores, al calvo, a los nadadores y al marinero. Cada uno entrega tres.
+* En la [[Ruta 22 (Kanto)|Ruta 22]], en la esquina sureste de la ruta hay 5.
+* En la [[Ruta 25 (Kanto)|Ruta 25]], tras derrotar a los dos montañeros, a los dos jóvenes, al ornitólogo, al pescador, a la chica y la instructora, cada uno entrega tres.
+* En la [[Mansión Pokémon (Kanto)|Mansión Pokémon]], en el sótano al derrotar al [[ladrón]] y al [[científico]] entregan tres cada uno. En el primer piso al derrotar al ladrón entrega tres.
+* En la primera planta de la [[Calle Victoria (Kanto)|Calle Victoria]], tras derrotar a los entrenadores del piso. Cada uno entrega tres.
+* En la [[Cueva Celeste]], en las zonas brillantes. Además, tras derrotar a [[Verde]] se pueden recoger 5 más que ella ha tirado al intentar capturar al jugador.
+
+; [[Pokémon Espada y Pokémon Escudo]]
+* A la venta en cualquier [[tienda Pokémon]] por 200{{PM}}.
+* La entrega [[Bolifacio]] en el [[Gimnasio Pokémon de Ciudad Pistón]].
+* Se puede fabricar reciclando [[bonguri]]s en [[Cramobot]], ubicado en el [[Dojo Maestro]]. {{IA}}
+
+; [[Pokémon Diamante Brillante y Pokémon Perla Reluciente]]
+* A la venta en cualquier [[tienda Pokémon]] por 200{{PM}}.
+* A la venta en el [[Centro Comercial de Ciudad Rocavelo]] por 200{{PM}}.
+* En la [[Ruta 202]], [[Maya (personaje)|Maya]] o [[León]] entrega 20 después de enseñar a [[capturar]] Pokémon .
+* Es uno de los objetos que se pueden conseguir en la [[Plaza Amistad]] al hablar con el Pokémon acompañante, cuando este ha dado 400 pasos.
+
+; [[Pokémon Escarlata y Pokémon Púrpura]]
+* A la venta en cualquier [[tienda Pokémon]] por 200{{PM}} o 200 [[PL]].
+* A la venta en la tienda de la [[Academia Naranja]]{{Sup/9|E}} o [[Academia Uva]]{{Sup/9|P}} por 200{{PM}} o 200 [[PL]].
+* A la venta en cualquier [[Delibazar]] por 200{{PM}} o 200 [[PL]].
+* Es uno de los objetos que pueden estar a la venta en las subastas del [[mercado de Pueblo Marinada]].
+* Se puede comprar en el [[Bazar Meloc]] de [[Villa Versui]] por 200{{PM}} o 200 [[PL]]. {{LMT}}
+* A la venta en las máquinas expendedoras del [[Biodomo]] por 200{{PM}}. {{EDI}}
+* Se puede fabricar en la [[impresora de objetos]] de la [[Sala del Club de la Liga]] cuando se activa la lotería de Poké Balls raras. {{EDI}}
+
+== En otros videojuegos ==
+=== Pokémon GO ===
+Al igual que en los juegos principales, en Pokémon GO las {{n|Pokébolas|Poké Balls}} permiten capturar Pokémon salvajes. Se pueden obtener de las siguientes maneras:
+
+* Se obtiene de forma aleatoria en las [[Poképarada]]s.
+* Se obtienen al subir al nivel 2 (x10), 3 (x15), 4 (x15), 5 (x20), 6 (x15), 7 (x15), 8 (x16), 9 (x15), 10 (x20) y 11 (x15).
+* A la venta en la tienda: 20 por 100 pokémonedas, 100 por 460 pokémonedas y 200 por 800 pokémonedas.
+
+=== Serie Super Smash Bros. ===
+La {{n|Pokébola|Poké Ball}} aparece en todos los videojuegos de la serie [[Super Smash Bros. (serie)|Smash Bros.]], siendo uno de los objetos más importantes de la serie. Cuando el jugador toma y lanza una {{n|Pokébola|Poké Ball}}, al caer al suelo, invoca a un Pokémon al azar entre los programados, dependiendo del juego.
+
+==== Super Smash Bros. Melee ====
+En [[Super Smash Bros. Melee]], también hace su aparición como trofeo desbloqueable al azar:
+
+'''Información del trofeo''':
+
+''Estas bolas se usan para capturar y guardar Pokémon salvajes. Hay que debilitar a la mayoría de los Pokémon de alguna manera antes de poder capturarlos, pero, una vez dentro de la Poké Ball, disfrutan de su nuevo hogar, ya que estas contienen un entorno especialmente diseñado para la comodidad de los Pokémon. Las Master Balls tienen un 100% de probabilidades de éxito''.
+*''Pokémon ediciones Roja y Azul''.
+
+=== Super Smash Bros. Brawl ===
+En [[Super Smash Bros. Brawl]], como en [[Super Smash Bros. Melee|Melee]], hace su aparición como trofeo desbloqueable al azar.
+
+;Descripción del trofeo:
+
+''Un objeto usado para capturar Pokémon y emplearlos posteriormente en combate. Los Pokémon viven en estos objetos que, pese a las aparicencias, contienen un mundo vasto y acogedor. En Super Smash Bros., los Pokémon apoyan durante unos segundos a quienquiera que los invoque. Nunca se sabe cuál te tocará, pero algunos de ellos son muy poderosos.''
+*''GB: Pokémon Rojo/Azul.''
+*''NDS: Pokémon Diamante/Perla.''
+
+=== [[Super Smash Bros. para Nintendo 3DS y Wii U]] ===
+En Super Smash Bros. para Nintendo 3DS y Wii U también aparece como trofeo coleccionable.
+
+;:Descripción del trofeo: ''Una bola que contiene un Pokémon cualquiera que espera a salir a ayudarte en el combate. ¿De qué tipo será? Eso es una sorpresa, pero sea cual sea, ¡seguro que aumentará la intensidad del combate! Si ves alguna, ¡procura ser tú quien se haga con ella!''
+
+<gallery widths="200px">
+Archivo:Pokéball Brawl.jpg|Una {{n|Pokébola|Poké Ball}} en [[Super Smash Bros. Brawl]].
+Archivo:Trofeo Poké Ball SSBM.png|Trofeo de una {{n|Pokébola|Poké Ball}} en [[SSBM]].
+Archivo:Trofeo Poké Ball SSBB.png|Trofeo de una {{n|Pokébola|Poké Ball}} en [[SSBB]].
+Archivo:Trofeo de Poké Ball SSB4 (Wii U).png|Trofeo de una {{n|Pokébola|Poké Ball}} en [[SSB4]]
+</gallery>
+
+== En el anime ==
+=== Serie principal ===
+[[Archivo:EE14 Poké Ball.png|thumb|220px|{{n|Pokébola|Poké Ball}} en el anime.]]
+{{AP|Poké Ball (anime){{!}}{{n|Pokébola (anime)|Poké Ball (anime)}}}}
+En el anime, las {{n|Pokébolas|Poké Balls}} han aparecido desde el primer episodio, ya que, a diferencia de los [[videojuegos]], es poco frecuente encontrar otros tipos de {{n|Pokébolas|Poké Balls}}, por lo que esta se convierte en la más habitual y utilizada. No se sabe con exactitud cómo las obtienen los personajes, aunque sí se ha visto en varias ocasiones que se las entregan (junto con la [[Pokédex]]) a los entrenadores que comienzan su viaje.
+
+Por otro lado, puede mencionarse que [[Ash Ketchum|Ash]] y [[Gary Oak|Gary]] compartieron una {{n|Pokébola|Poké Ball}} bastante deteriorada, como se vio en {{EP|271}}. Poco antes de empezar su [[aventura Pokémon]], pescando en el mismo lugar, las cañas de ambos atraparon una; como los dos querían quedársela, comenzaron a tirar en direcciones opuestas, dando como resultado la fracción de la misma en dos mitades. Desde ese entonces, cada uno conservaría su parte, hasta {{EP|275}}, donde Ash le regala a Gary la suya.
+
+<gallery widths="200px">
+Archivo:EP277 Pokédex y Poké Balls.png|[[Pokédex]] de [[Hoenn]] y seis {{n|Pokébolas|Poké Balls}}.
+Archivo:EP271 Poké Ball deteriorada (2).png|{{n|Pokébola|Poké Ball}} deteriorada antes de partirse en dos.
+Archivo:EP271 Mitad de Ash.png|Mitad de la {{n|Pokébola|Poké Ball}} de Ash.
+Archivo:EP099 Tracey después de capturar a Scyther.jpg|[[Tracey Sketchit|Tracey]] después de capturar un Pokémon.
+</gallery>
+
+=== Pokémon: los orígenes ===
+[[Archivo:PO01 Poké Ball.png|thumb|220px|{{n|Pokébola|Poké Ball}} en [[Pokémon: los orígenes]].]]
+La '''{{n|Pokébola|Poké Ball}}''' aparece por primera vez en el episodio {{EE|PO|01}}. El [[Profesor Oak]] saca a su [[Eevee]] de una para dar una introducción al mundo Pokémon. Más adelante, el Profesor Oak da a elegir a [[Rojo (Pokémon: los orígenes)|Rojo]] y [[Azul (Pokémon: los orígenes)|Azul]] entre tres {{n|Pokébolas|Poké Balls}} para conseguir su [[Pokémon inicial]].
+{{-}}
+
+=== Generaciones Pokémon ===
+[[Archivo:GEN02 Poké Ball.png|thumb|220px|{{n|Pokébola|Poké Ball}} en [[Generaciones Pokémon]].]]
+La '''{{n|Pokébola|Poké Ball}}''' aparece por primera vez en {{EE|GEN|01}} de [[Generaciones Pokémon]], siendo usada por [[Rojo (personaje)|Rojo]] para capturar un [[Pikachu]].
+{{-}}
+
+=== Pokémon: Alas del crepúsculo ===
+[[Archivo:PAC05 Poké Ball.png|thumb|220px|{{n|Pokébola|Poké Ball}} en [[Pokémon: Alas del crepúsculo]].]]
+La '''{{n|Pokébola|Poké Ball}}''' aparece en {{EE|PAC|05}} de [[Pokémon: Alas del crepúsculo]]. Unas {{n|Pokébolas|Poké Balls}} se encuentran en una vitrina y otras tiradas por el laboratorio donde [[Olivia]] realizaba investigaciones, antes de ser reclutada por [[Rose]]. También se puede ver una {{n|Pokébola|Poké Ball}} Dinamax sobre un estante.
+{{-}}
+
+=== POKÉTOON ===
+[[Archivo:TOON02 Poké Ball.png|thumb|220px|{{n|Pokébola|Poké Ball}} en [[POKÉTOON]].]]
+La '''{{n|Pokébola|Poké Ball}}''' aparece por primera vez en {{EE|TOON|02}} de [[POKÉTOON]], un [[joven]] captura a un [[Pancham]] con una {{n|Pokébola|Poké Ball}}.
+{{-}}
+
+=== Evoluciones Pokémon ===
+[[Archivo:EVO01 Poké Ball.png|thumb|220px|{{n|Pokébola|Poké Ball}} en [[Evoluciones Pokémon]].]]
+En el episodio {{EE|EVO|01}} de la miniserie [[Evoluciones Pokémon]], el [[Campeón de la Liga Pokémon|campeón]] de la [[región]] de [[Galar]], [[Lionel]], intenta capturar a [[Eternatus]] con una {{n|Pokébola|Poké Ball}}, fallando estrepitosamente.
+{{-}}
+
+=== Tráiler animado del Campeonato Mundial Pokémon 2023 ===
+[[Archivo:TAM01 Poké, Ocaso y Buceo Balls.png|thumb|220px|{{n|Pokébola|Poké Ball}} de una entrenadora.]]
+En [[¡Desafía al mundo!/Campeonato Mundial Pokémon 2023 Tráiler animado]], el [[Meowscarada]] de la [[Entrenador Pokémon|entrenadora]] que participa en un combate en [[Pokémon Escarlata y Pokémon Púrpura]] sale de una {{n|Pokébola|Poké Ball}}.
+{{-}}
+
+== En Project VOLTAGE ==
+[[Archivo:VOLT18 Eligiendo Pokémon inicial.png|thumb|220px|{{n|Pokébolas|Poké Balls}} en [[Project VOLTAGE]].]]
+Varias {{n|Pokébolas|Poké Balls}} aparecen a lo largo del [[Project VOLTAGE]].
+{{-}}
+
+== En el manga ==
+=== Pocket Monsters Special ===
+[[Archivo:PMS258 Grovyle en su Poké Ball.jpg|thumb|{{n|Pokébola|Poké Ball}} en [[Pocket Monsters Special]].]]
+{{AP|Pokébola/Poké Ball (Pocket Monsters Special)}}
+Las '''{{n|Pokébolas|Poké Balls}}''' aparecen en el manga [[Pocket Monsters Special]] como un sistema de captura. A diferencia de los videojuegos o el anime, en este manga la parte superior es translúcida para que el Pokémon pueda observar lo que pasa fuera de ella.
+{{-}}
+
+=== Pokémon Pocket Monsters ===
+[[Archivo:PPM002 Isamu lanzando una Pokéball.png|thumb|{{n|Pokébola|Poké Ball}} en [[Pokémon Pocket Monsters]].]]
+La '''{{n|Pokébola|Poké Ball}}''' aparece por primera vez en el [[PPM001]] de [[Pokémon Pocket Monsters]]. Generalmente funciona con solo lanzarla hacia un Pokémon, sin necesidad de pelear contra él. Sin embargo, es inútil con Pokémon demasiado fuertes.
+
+En el [[PPM002]], se ve cómo una {{n|Pokébola|Poké Ball}} se rompe a la mitad con solo caer al suelo.
+
+En un principio, la {{n|Pokébola|Poké Ball}} consistía en una esfera dividida en dos lados que podían separarse para sacar a los Pokémon, además de ser completamente transparente, permitiendo ver al Pokémon que hay en su interior. Pero con el tiempo, su diseño y características se fueron adaptando para asemejarse al estándar de la franquicia.
+{{-}}
+
+=== Daisuki! Pokémon Battle ===
+[[Archivo:DPB Chica y joven.png|thumb|{{n|Pokébolas|Poké Balls}} en [[Daisuki! Pokémon Battle]].]]
+La '''{{n|Pokébola|Poké Ball}}''' aparece en [[Daisuki! Pokémon Battle]].
+{{-}}
+
+=== Enabenai yo, Eievui ===
+[[Archivo:EYE01 Hoshi bebiendo limonada.png|thumb|{{n|Pokébola|Poké Ball}} del [[Salamence]] de [[Hoshi]] en [[Erabenai yo, Eievui]].]]
+La '''{{n|Pokébola|Poké Ball}}''' aparece por primera vez en el [[EYE01]] de [[Erabenai yo, Eievui]].
+{{-}}
+
+== En los productos ==
+La '''{{n|Pokébola|Poké Ball}}''' ha estado presente en el diseño de varios tipos de productos:
+
+;Peluches
+Uno de los peluches de la colección [[Pokémon Buddy Plush]] sujeta una '''{{n|Pokébola|Poké Ball}}'''. 
+<gallery widths="120px">
+Archivo:Yamper Pokémon Buddy Plush.jpg
+</gallery >
+
+;Joyería 
+La piezas de joyería de la colección de [[Pokémon X RockLove]] vienen en unas cajas inspiradas en el diseño de una {{n|Pokébola|Poké Ball}}. También en la colección del [[Pokémon X RockLove#2019|2019 de Pokémon X RockLove]] uno de los collares estaba inspirado en una {{n|Pokébola|Poké Ball}}.
+ 
+<gallery widths="150px">
+Archivo:Caja Poké Ball Collar RL.jpg|Collar de {{n|Pokébola|Poké Ball}} sobre su caja
+</gallery >
+
+La piezas de joyería de la colección [[Pokémon X RockLove#2021|Pokémon X RockLove Cristal {{n|Pokébola|Poké Ball}}]] de RockLove estaban inspiradas en una {{n|Pokébola|Poké Ball}}. 
+<gallery widths="100px">
+Archivo:Poké Balls Aretes de espárrago RL.jpg|Pendientes
+Archivo:Poké Balls Aretes RL.jpg|Pendientes
+Archivo:Poké Balls Collar RL.jpg|Collar
+Archivo:Poké Balls Anillo RL.jpg|Anillo
+</gallery >
+
+;Productos electrónicos
+La consola [[Nintendo 3DS#New Nintendo 2DS XL Poké Ball Edition|New Nintendo 2DS XL Poké Ball Edition]] tiene un diseño basado en una {{n|Pokébola|Poké Ball}}. 
+<gallery >
+Archivo:New Nintendo 2DS XL Edición Poké Ball.jpg|Consola Poké Ball Edition 
+</gallery>
+
+La línea de [[Poké Balls Electronic Replica|réplicas de {{n|Pokébolas|Poké Balls}}]] de The Wand Company ha lanzado al mercado dos modelos inspirados en una {{n|Pokébola|Poké Ball}}. 
+<gallery widths="150px">
+Archivo:Poké Ball réplica.jpg|Réplica de {{n|Pokébola|Poké Ball}}
+Archivo:Poké Ball Mini réplica.jpg|Miniréplica de {{n|Pokébola|Poké Ball}} 
+</gallery >
+
+;Accesorios 
+Las {{n|Pokébolas|Poké Balls}} también han estado presentes en varios accesorios y adornos:
+
+Aparece en dos de los [[Pokémon Sitting Cuties#Accesorios|bolsos para exhibir peluches de Pokémon Fit]].
+
+<gallery widths=150px >
+Lylia Bolsa de Pokémon Fit.jpg
+Poké Ball Bolsa de Pokémon Fit.jpg
+</gallery >
+
+=== En los juegos de mesa ===
+==== Pokémon Maestro Entrenador ====
+En [[Pokémon Maestro Entrenador]] las {{n|Pokébolas|Poké Balls}} se ven en el fondo de todas las [[Pokémon Maestro Entrenador#Fichas|fichas]].
+ 
+<div class="cajaflexible">
+[[Archivo:Fichas (PME).png|300px|thumb|Fondo las [[Pokémon Maestro Entrenador#Fichas|fichas de Pokémon]]]] 
+[[Archivo:Fondos de las fichas de iniciales (PME).png|100px|thumb|Fondo de las [[Pokémon Maestro Entrenador#Fichas de Pokémon inicial|fichas de Pokémon inicial]]]] 
+</div >
+
+==== Monopoly ====
+La {{n|Pokébola|Poké Ball}} aparece en la casilla central del borde inferior del tablero de la [[Monopoly Pokémon: Collector's Edition|edición del 1999]] y  [[Monopoly Pokémon: Kanto Edition|Kanto Edition]]. Y en la tarjeta de "Propiedad" de dicha casilla aparece una {{n|Pokébola|Poké Ball}}. También aparece en dos cartas del "Profesor Oak", una envía al jugador a esa casilla y la otra lo envía a la casilla de cualquier tipo de {{n|Pokébolas|Poké Balls}}. También hay una {{n|Pokébola|Poké Ball}} en el centro del manual.
+
+<gallery widths="150px">
+Archivo:Manual (Collector's Edition Kanto).jpg|Manual
+Archivo:Poké Ball (Monopoly Kanto Edition).jpg|Tarjeta ([[Monopoly Pokémon: Kanto Edition|Kanto Edition]])
+Archivo:Pokébola (Monopolio coleccionista).jpg|Tarjeta ([[Monopoly Pokémon:Collector's Edition|1999]])
+Archivo:PokéBall Profesor (Monopoly Kanto Edition).jpg|Carta de {{n|Pokébola|Poké Ball}} ([[Monopoly Pokémon: Kanto Edition|Kanto Edition]])
+Archivo:Pokebola Oak (Monopolio coleccionista).jpg|Carta de {{n|Pokébola|Poké Ball}} ([[Monopoly Pokémon:Collector's Edition|1999]])
+Archivo:Poké Balls Profesor (Monopoly Kanto Edition).jpg|Carta de {{n|Pokébola|Poké Ball}} ([[Monopoly Pokémon: Kanto Edition|Kanto Edition]])
+Archivo:Pokebolas Oak (Monopolio coleccionista).jpg|Carta de {{n|Pokébola|Poké Ball}} ([[Monopoly Pokémon:Collector's Edition|1999]])
+</gallery>
+
+En [[Monopoly: Pokémon (2024)]] se usan unas {{n|Pokébolas|Poké Balls}} como si fueran una unidad monetaria.
+
+<gallery widths="200px">
+Archivo:Intercambio de Poké Balls (Monopoly Pokémon Paldea).jpg|Monedas {{n|Pokébola|Poké Ball}}
+</gallery>
+
+=== Labyrinth ===
+En [[Pokémon Labyrinth]] en el fondo de todas las [[Pokémon Labyrinth#Fichas de Poké Ball|fichas]] de los Pokémon que hay que buscar se ve una {{n|Pokébola|Poké Ball}}.
+
+<gallery widths="200px">
+Archivo:Ficha de Poké Ball (laberinto).png|[[Pokémon Labyrinth#Fichas de Poké Ball|Fichas de {{n|Pokébola|Poké Ball}}]]
+</gallery>
+
+== En el JCC ==
+=== En el JCC Pokémon ===
+La {{n|Pokébola|Poké Ball}} aparece en el [[Juego de Cartas Coleccionables Pokémon]] por primera vez como carta de entrenador en la expansión [[Jungla]]. Las cartas en las que aparece la {{n|Pokébola|Poké Ball}} son las siguientes:
+
+{{TCG/Encabezado|nombre={{n|Pokébola|Poké Ball}}|tipo=fuego}}
+{{TCG/Carta|nombre=[[Poké Ball (TCG)|Poké Ball]]|tipo=objeto|expansión=Jungla (TCG)|rareza=Común|num=64/64
+|expansión2=Base Set 2 (TCG)|rareza2=Común|num2=121/130
+|expansión3=ex (TCG): Rubí & Zafiro|rareza3=Común|num3=86/109
+|expansión4=ex (TCG): FireRed & LeafGreen|rareza4=Común|num4=95/112
+|expansión5=ex (TCG): Fuerzas Ocultas|rareza5=Infrecuente|num5=87/115
+|expansión6=ex (TCG): Crystal Guardians|rareza6=Infrecuente|num6=82/100
+|expansión7=Diamante & Perla (TCG): Diamante & Perla|rareza7=Infrecuente|num7=110/130
+|expansión8=Diamante & Perla (TCG): Majestic Dawn|rareza8=Infrecuente|num8=85/100
+|expansión9=Platino (TCG): Platino|rareza9=Infrecuente|num9=113/133
+|expansión10=HeartGold & SoulSilver (TCG): HeartGold & SoulSilver|rareza10=Infrecuente|num10=95/124
+|expansión11=Negro y Blanco (TCG): Negro y Blanco|rareza11=Infrecuente|num11=97/114
+|expansión12=Negro y Blanco (TCG): Fronteras Cruzadas|rareza12=Común|num12=131/149
+|expansión13=XY (TCG): Bienvenidos a Kalos|rareza13=|num13=35/39
+|expansión14=Sol y Luna (TCG): Sol y Luna|rareza14=Infrecuente|num14=125/149
+|expansión15=Espada y Escudo (TCG): Choque Rebelde|rareza15=Infrecuente|num15=164/192
+|expansión16=Camino de Campeones (TCG)|rareza16=Común|num16=059/073
+|expansión17=SWSH Black Star Promos (TCG)|rareza17=Promo|num17=SWSH146
+|expansión18=Cenit Supremo (TCG)|rareza18=Común|num18=137/159
+|expansión19=Escarlata y Púrpura (TCG): Escarlata y Púrpura|rareza19=Común|num19=185/198}}
+{{TCG/Fin}}
+
+=== En el JCC Pokémon Pocket ===
+La {{n|Pokébola|Poké Ball}} aparece en el [[JCC Pokémon Pocket]] por primera vez como carta de objeto en las cartas promocionales [[Promo-A]]. Las cartas en las que aparece la {{n|Pokébola|Poké Ball}} son las siguientes:
+
+{{TCGP/Encabezado|nombre={{n|Pokébola|Poké Ball}}|tipo=fuego}}
+{{TCGP/Carta|nombre=[[Poké Ball (TCG Pocket)|Poké Ball]]|tipo=objeto|expansión=Promo-A (TCG Pocket)|rareza=|num=005/P-A
+|expansión2=Festival Brillante (TCG Pocket)|rareza2=Corona|num2=111/072}}
+{{TCGP/Fin}}
+
+== En otros idiomas ==
+*'''Alemán:''' Pokéball
+*'''Chino simplificado:''' {{idioma|zh|精灵球|Jīnglíng Qiú}}
+*'''Chino tradicional:''' {{idioma|zh|精靈球|Jīnglíng Qiú}}
+*'''Coreano:''' {{idioma|ko|몬스터볼|Monseuteo Bol}}
+*'''Francés:''' Poké Ball
+*'''Italiano:''' Poké Ball
+
+{{Poké Balls|Primera generación}}
+
+[[Categoría:Poké Balls de la primera generación]]
+
+[[de:Pokéball]]
+[[en:Poké Ball (item)]]
+[[fr:Poké Ball]]
+[[it:Poké Ball (strumento)]]
+[[ja:モンスターボール]]
+[[zh:精灵球（道具）]]

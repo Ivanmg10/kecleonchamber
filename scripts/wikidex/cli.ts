@@ -9,10 +9,11 @@ import { ejecutarGate } from "./gate"
 import { extraerLugares } from "./lugares/extraer"
 import { construirListas, ENTIDADES, leerListas } from "./listas"
 import type { Entidad } from "./listas"
+import { extraerObjetos } from "./objetos/extraer"
 import { extraerPokemon } from "./pokemon/extraer"
 
 const USO =
-  'Uso: npm run data:wikidex -- <listas|descargar|censo|gate|pokemon|lugares|eventos> [--entidad <pokemon|movimientos|objetos|lugares|eventos>] [--refrescar "Título"]... [--sin-modelos] [--sin-imagenes]'
+  'Uso: npm run data:wikidex -- <listas|descargar|censo|gate|pokemon|lugares|objetos|eventos> [--entidad <pokemon|movimientos|objetos|lugares|eventos>] [--refrescar "Título"]... [--sin-modelos] [--sin-imagenes]'
 
 async function ordenListas(): Promise<void> {
   const cliente = crearCliente()
@@ -79,6 +80,10 @@ async function ordenEventos(sinModelos: boolean, refrescar: string[]): Promise<v
   await extraerEventos({ sinModelos, refrescar })
 }
 
+async function ordenObjetos(sinModelos: boolean, refrescar: string[]): Promise<void> {
+  await extraerObjetos({ sinModelos, refrescar })
+}
+
 async function main(): Promise<void> {
   const { positionals, values } = parseArgs({
     allowPositionals: true,
@@ -90,7 +95,7 @@ async function main(): Promise<void> {
     },
   })
   const orden = positionals[0]
-  if (orden !== "listas" && orden !== "descargar" && orden !== "censo" && orden !== "gate" && orden !== "pokemon" && orden !== "lugares" && orden !== "eventos") {
+  if (orden !== "listas" && orden !== "descargar" && orden !== "censo" && orden !== "gate" && orden !== "pokemon" && orden !== "lugares" && orden !== "objetos" && orden !== "eventos") {
     console.log(USO)
     process.exitCode = 1
     return
@@ -118,6 +123,8 @@ async function main(): Promise<void> {
     await ordenLugares(values["sin-imagenes"] ?? false, values.refrescar ?? [])
   } else if (orden === "eventos") {
     await ordenEventos(values["sin-modelos"] ?? false, values.refrescar ?? [])
+  } else if (orden === "objetos") {
+    await ordenObjetos(values["sin-modelos"] ?? false, values.refrescar ?? [])
   } else {
     await ordenGate()
   }

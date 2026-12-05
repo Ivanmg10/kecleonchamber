@@ -1,0 +1,126 @@
+{{otros usos|Antídoto (desambiguación)}}
+{{Objeto
+| nombre = Antídoto
+| ilustración = Antídoto EP.png
+| nombreimagen = Antídoto
+| nombreinglés = Antidote
+| nombrejaponés = {{ja|どくけし|Doku Keshi}}
+| generación = Primera
+| compra = 200
+| venta = 100
+| grupoA = Objetos curativos
+| grupo = Restauradores de estado
+}}
+
+El '''Antídoto''', llamado así tanto en Hispanoamérica como en España ('''''Antidote''''' en inglés; '''{{ja|どくけし|Doku Keshi}} ''Antídoto''''' en japonés), es un [[objeto curativo]] y [[restaurador de estado]]s introducido en la [[primera generación]].
+
+== Efecto ==
+Al ser usado desde la [[bolsa]] con un Pokémon, el Antídoto cura los [[Estado|problemas de estado]] de [[Envenenado|envenenamiento]] o [[Gravemente envenenado|envenenamiento grave]] del Pokémon, tras lo cual se consume.
+
+== Sprites ==
+<div class="cajaflexible">
+{{Sprite persona|{{gen|3}} - {{gen|8}}|Antídoto.png}}
+{{Sprite persona|DBPRDW|Antídoto (Dream World).png|ancho=45px}}
+{{Sprite persona|ESPU|Antídoto EP.png|ancho=80px}}
+{{Sprite persona|LPZA|Antídoto LPZA.png|ancho=80px}}
+{{Sprite persona|Picross|Antídoto Picross.png|ancho=60px}}
+</div>
+
+== Obtención ==
+; [[Pokémon Rojo y Pokémon Azul|Pokémon Rojo, Pokémon Azul]] y [[Pokémon Amarillo]]
+* A la venta en las [[Tienda Pokémon|tiendas Pokémon]] por 200{{PM}}.
+* En el suelo y oculto en el [[Bosque Verde]].
+
+; [[Pokémon Oro y Pokémon Plata|Pokémon Oro, Pokémon Plata]] y [[Pokémon Cristal]]
+* A la venta en las [[Tienda Pokémon|tiendas Pokémon]] por 100{{PM}}.
+* En el suelo u oculto en multitud de lugares, incluyendo la [[ruta 30]], [[ruta 31]] y [[Túnel Trigal]].
+
+; [[Pokémon Rubí y Pokémon Zafiro|Pokémon Rubí, Pokémon Zafiro]] y [[Pokémon Esmeralda]]
+* A la venta en las [[Tienda Pokémon|tiendas Pokémon]] por 100{{PM}}.
+* En el suelo y oculto en la [[ruta 104]].
+* Recogido por un Pokémon con la habilidad [[Recolección/Recogida]] (la probabilidad de que lo recoja al nivel 1-10 es del 10% y al nivel 11-20 es del 30% solo en Esmeralda).
+
+; [[Pokémon Rojo Fuego y Pokémon Verde Hoja]]
+* A la venta en las [[Tienda Pokémon|tiendas Pokémon]] por 100{{PM}}.
+* En el suelo u oculto en multitud de lugares, incluyendo el [[Bosque Verde]], [[Monte Moon]] y [[Vía Subterránea]].
+
+; [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]] y [[Pokémon Platino]]
+* A la venta en las [[Tienda Pokémon|tiendas Pokémon]] por 100{{PM}}.
+* En el suelo u oculto en multitud de lugares, incluyendo la [[ruta 205]], [[Senda Desolada]], [[Bosque Vetusto]], [[ruta 212]], [[ruta 219]], [[Prado Aromaflor]] y [[Gran Pantano]].
+* Recogido por un Pokémon con la habilidad [[Recolección/Recogida]] (la probabilidad de que lo recoja al nivel 1-10 es del 10% y al nivel 11-20 es del 30%).
+
+; [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver]]
+* A la venta en las [[Tienda Pokémon|tiendas Pokémon]] por 100{{PM}}.
+* En el suelo u oculto en multitud de lugares, incluyendo la [[ruta 30]], [[Encinar]] y [[Torre Quemada]].
+* Recogido por un Pokémon con la habilidad [[Recolección/Recogida]] (la probabilidad de que lo recoja al nivel 1-10 es del 10% y al nivel 11-20 es del 30%).
+* Es uno de los objetos que se pueden encontrar en el [[Camino Pedregoso]] y [[Acontecimiento]] del [[Pokéwalker]].
+
+; [[Pokémon Negro y Pokémon Blanco]]
+* A la venta en las tiendas Pokémon de los centros Pokémon por 100{{PM}}.
+* Premio diario por ganar el concurso Acierta y gana con nosotros de [[Ciudad Teja]].
+* En el suelo u oculto en multitud de lugares, incluyendo la [[Ruta 3 (Teselia)|ruta 3]] y [[Bosque Azulejo]].
+* Recogido por un Pokémon con la habilidad [[Recolección/Recogida]] (la probabilidad de que lo recoja al nivel 1-10 es del 10% y al nivel 11-20 es del 30%).
+
+; [[Pokémon Negro 2 y Pokémon Blanco 2]]
+* A la venta en las tiendas Pokémon de los centros Pokémon por 100{{PM}}.
+* Premio diario por ganar el concurso Acierta y gana con nosotros de [[Ciudad Teja]].
+* Lo entrega el investigador de las [[Cloacas Porcelana]] que está más al oeste. Uno cada día cuando dice que los resultados no han aportado nada especial (Solo accesible en verano y primavera)
+* En el suelo u oculto en multitud de lugares, incluyendo la [[Ruta 20 (Teselia)|ruta 20]] y [[Ciudad Hormigón]]
+* Recogido por un Pokémon con la habilidad [[Recolección/Recogida]] (la probabilidad de que lo recoja al nivel 1-10 es del 10% y al nivel 11-20 es del 30%).
+
+; [[Pokémon X y Pokémon Y]]
+* A la venta en las tiendas Pokémon de los centros Pokémon por 100{{PM}}.
+* En el suelo u oculto en multitud de lugares, incluyendo el [[Bosque de Novarte]], [[Ruta 4 (Kalos)|ruta 4]], [[Ruta 6 (Kalos)|ruta 6]], [[Pueblo Vánitas]], [[Palacio Cénit]], [[Ruta 15 (Kalos)|ruta 15]] y [[Ruta 19 (Kalos)|ruta 19]].
+* Recogido por un Pokémon con la habilidad [[Recolección/Recogida]] (la probabilidad de que lo recoja al nivel 1-10 es del 10% y al nivel 11-20 es del 30%).
+
+; [[Pokémon Rubí Omega y Pokémon Zafiro Alfa]]
+* A la venta en las [[Tienda Pokémon|tiendas Pokémon]] por 100{{PM}}.
+* Recogido por un Pokémon con la habilidad [[Recolección/Recogida]] (la probabilidad de que lo recoja al nivel 1-10 es del 10% y al nivel 11-20 es del 30%).
+
+; [[Pokémon Sol y Pokémon Luna|Pokémon Sol, Pokémon Luna]], [[Pokémon Ultrasol y Pokémon Ultraluna]]
+* A la venta en las [[Tienda Pokémon|tiendas Pokémon]] de los Centros Pokémon por 200{{PM}}.
+* A la venta en el [[Avenida Royale#Supermercado Ultraganga|Supermercado Ultraganga]] de la [[Avenida Royale]] por 100{{PM}}.
+* En el suelo u oculto en multitud de lugares, incluyendo la [[Ruta 1 (Alola)|ruta 1]], [[Ruta 7 (Alola)|ruta 7]], [[Playa de Hanohano]] y [[Ciudad Malíe]].
+* Recogido por un Pokémon con la habilidad [[Recolección/Recogida]] (la probabilidad de que lo recoja al nivel 1-10 es del 10% y al nivel 11-20 es del 25%).
+
+; [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]]
+* A la venta en las [[Tienda Pokémon|tiendas Pokémon]] por 200{{PM}}.
+* En el [[Bosque Verde]], al lado del cartel de pistas para entrenador.
+* En la [[Ruta 22 (Kanto)|ruta 22]], en el arbusto de la parte superior derecha.
+
+; [[Pokémon Diamante Brillante y Pokémon Perla Reluciente]]
+* A la venta en las [[Tienda Pokémon|tiendas Pokémon]] por 100{{PM}}.
+* En el suelo u oculto en multitud de lugares, incluyendo la [[ruta 205]], [[Senda Desolada]], [[Bosque Vetusto]], [[ruta 212]], [[ruta 219]], [[Prado Aromaflor]] y [[Gran Pantano]].
+
+; [[Pokémon Escarlata y Pokémon Púrpura]]
+* A la venta en las [[Tienda Pokémon|tiendas Pokémon]] por 200{{PM}} o 200 [[PL]].
+* A la venta en la tienda de la [[Academia Naranja/Uva|Academia Naranja]]{{Sup/9|E}} o [[Academia Naranja/Uva|Academia Uva]]{{Sup/9|P}} por 200{{PM}} o 200 [[PL]].
+* A la venta en el [[Bazar Meloc]] de [[Villa Versui]] por 200{{PM}} o 200 [[PL]]. {{LMT}}
+* A la venta en las máquinas expendedoras del [[Biodomo]] por 200{{PM}}. {{EDI}}
+
+=== En otros videojuegos ===
+; [[Pokémon XD: Tempestad oscura]]
+* Recogido por un Pokémon con la habilidad [[Recolección/Recogida]] (la probabilidad de que lo recoja al nivel 1-10 es del 10% y al nivel 11-20 es del 30%).
+
+== En el manga ==
+[[Archivo:PPM008 Antídoto.png|thumb|Antídoto en [[Pokémon Pocket Monsters]].]]
+El '''Antídoto''' aparece en el [[PPM008]] de [[Pokémon Pocket Monsters]], siendo usado por [[Isamu Akai|Isamu]] para curar el envenenamiento de [[Clefairy de Isamu|Clefairy]] causado por el [[Ekans]] de un grupo de Pokémon ladrones.
+{{-}}
+
+== En otros idiomas ==
+*'''Alemán:''' Gegengift
+*'''Chino simplificado:''' {{idioma|zh|解毒药|Jiědúyào}}
+*'''Chino tradicional:''' {{idioma|zh|解毒藥|Gáaiduhkyeuhk}}
+*'''Coreano:''' {{idioma|ko|해독제|Haedokje}}
+*'''Francés:''' Antidote
+*'''Italiano:''' Antidoto
+
+== Véase también ==
+{{Restauradores de estado}}
+
+[[de:Gegengift]]
+[[en:Antidote]]
+[[fr:Antidote]]
+[[it:Antidoto]]
+[[ja:どくけし]]
+[[zh:解毒药（道具）]]

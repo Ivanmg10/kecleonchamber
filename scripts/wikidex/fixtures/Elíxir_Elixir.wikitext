@@ -1,0 +1,126 @@
+{{TítuloHaEs|Elíxir|Elixir}}
+{{Objeto
+| nombre es = Elixir
+| nombre ha = Elíxir
+| nombreinglés = Elixir<ref name="Elixir">Llamado '''''Elixer''''' antes de la [[tercera generación]]</ref>
+| nombrejaponés = {{ja|ピーピーエイダー|Pīpī Eidā}}
+| ilustración = Elixir EP.png
+| generación = Primera
+| compra = No está a la venta
+| venta = 1500
+| grupo = Éteres y elixires
+}}
+El '''Elíxir''', en Hispanoamérica, o '''Elixir''', en España ('''''Elixir'''''<ref name="Elixir"/> en inglés; '''{{ja|ピーピーエイダー|Pīpī Eidā}} ''Ayudante de PP''''' en japonés), es un tipo de [[Éter (clase de objeto)|{{n|elíxir|elixir}}]] introducido en la [[primera generación]].
+
+== Efecto ==
+Al ser usado desde la [[bolsa]] con un Pokémon, el {{n|elíxir|elixir}} restaura 10 [[PP]] de todos los movimientos, tras lo cual se consume.
+
+== Sprites ==
+<div class="cajaflexible">
+{{Sprite persona|{{gen|3}} - {{gen|8}}|Elixir.png}}
+{{Sprite persona|DBPRDW|Elixir (Dream World).png|ancho=50px}}
+{{Sprite persona|{{gen|9}}|Elixir EP.png|ancho=80px}}
+</div>
+
+== Obtención ==
+; [[Pokémon Rojo y Pokémon Azul|Pokémon Rojo, Pokémon Azul]] y [[Pokémon Amarillo]]
+* En la [[Torre Pokémon]], la [[Ruta 25 (Kanto)|Ruta 25]], [[Silph S. A.]] y la [[Vía Subterránea]] entre la [[Ruta 7 (Kanto)|Ruta 7]] y la [[Ruta 8 (Kanto)|Ruta 8]].
+
+; [[Pokémon Oro y Pokémon Plata]]
+* En la [[Cueva Oscura]], la [[Cueva Unión]], el [[Monte Mortero]], el [[Túnel Roca]], la [[Ruta 2 (Kanto)|Ruta 2]], la [[Ruta 12 (Kanto)|Ruta 12]], la [[Ruta 44]] y la [[Ruta 45]].
+* Canjeable en [[Pokémon Pikachu 2 GS]] a través de [[Regalo Misterioso]] por 800 [[vatio]]s.
+
+; [[Pokémon Cristal]]
+* En la [[Cueva Oscura]], la [[Cueva Unión]], el [[Monte Mortero]], el [[Túnel Roca]], la [[Ruta 2 (Kanto)|Ruta 2]], la [[Ruta 12 (Kanto)|Ruta 12]], la [[Ruta 44]] y la [[Ruta 45]].
+* En el [[Lago de la Furia]], lo entrega el [[Gurú Pescador]] al enseñarle un [[Magikarp]] con un tamaño superior al del récord anterior.
+* Canjeable en [[Pokémon Pikachu 2 GS]] a través de [[Regalo Misterioso]] por 800 [[vatio]]s.
+
+; [[Pokémon Rubí y Pokémon Zafiro]]
+* En la [[Calle Victoria (Hoenn)|Calle Victoria]], la [[Ruta 119]] y la [[Ruta 123]].
+* En [[Arrecípolis]], lo entregan dos hermanos, uno cada uno, al enseñarle un [[Barboach]] o un [[Shroomish]] con un tamaño superior al del récord anterior.
+
+; [[Pokémon Esmeralda]]
+* En la [[Calle Victoria (Hoenn)|Calle Victoria]], la [[Ruta 110]], la [[Ruta 111]], la [[Ruta 119]] y la [[Ruta 123]].
+* En [[Arrecípolis]], lo entregan dos hermanos, uno cada uno, al enseñarle un [[Seedot]] o un [[Lotad]] con un tamaño superior al del récord anterior.
+* Como recompensa al superar el ascenso variado de la [[Colina Desafío]] en menos de 12 minutos.
+* Recogido por un Pokémon con la habilidad [[Recolección/Recogida]] (al nivel 61-80 con 1% de probabilidad de que lo recoja).
+
+; [[Pokémon Rojo Fuego y Pokémon Verde Hoja]]
+* En la [[Torre Pokémon]], [[Silph S. A.]], la [[Mansión Pokémon (Kanto)|Mansión Pokémon]], la [[Central Energía]], la [[Vía Acuática]] y al [[Ruta 25 (Kanto)|Ruta 25]].
+
+; [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]] y [[Pokémon Platino]]
+* En el [[Edificio del Equipo Galaxia en Ciudad Rocavelo]], la [[Calle Victoria (Sinnoh)|Calle Victoria]], la [[Ruta 206]], la [[Ruta 212]].
+* Recogido por un Pokémon con la habilidad [[Recolección/Recogida]] (al nivel 61-80 con 1% de probabilidad de que lo recoja).
+
+; [[Pokémon Platino]]
+* En el [[Edificio del Equipo Galaxia en Ciudad Rocavelo]], la [[Isla Hierro]] y la [[Ruta 212]].
+* Recogido por un Pokémon con la habilidad [[Recolección/Recogida]] (al nivel 61-80 con 1% de probabilidad de que lo recoja).
+
+; [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver]]
+* En la [[Cueva Oscura]], la [[Cueva Unión]], el [[Monte Mortero]], el [[Túnel Roca]], la [[Ruta 2 (Kanto)|Ruta 2]], la [[Ruta 12 (Kanto)|Ruta 12]], la [[Ruta 44]] y la [[Ruta 45]].
+* Recogido por un Pokémon con la habilidad [[Recolección/Recogida]] (al nivel 61-80 con 1% de probabilidad de que lo recoja).
+* Es uno de los objetos que se pueden encontrar en la [[Cueva Sombría]], la [[Cueva Calma]] y [[Acontecimiento]] del [[Pokéwalker]].
+
+; [[Pokémon Negro y Pokémon Blanco]]
+* En el [[Monte Tuerca]], la [[Cueva Electrorroca]], [[Pueblo Ladrillo]], la [[Cueva Loza]], el [[Castillo Ancestral]], la [[Cueva Manantial]] y la [[Ruta 6 (Teselia)|Ruta 6]].
+* En [[Pueblo Biscuit]], es uno de los posibles objetos que entrega un [[ferroviario]] cada vez que se ganan 7 combates en el [[Metro Batalla]].
+* Recogido por un Pokémon con la habilidad [[Recolección/Recogida]] (al nivel 61-80 con 1% de probabilidad de que lo recoja).
+
+; [[Pokémon Negro 2 y Pokémon Blanco 2]]
+* En la [[Torre Duodraco]], la [[Montaña Reversia]], la [[Ruta 6 (Teselia)|Ruta 6]], la [[Ruta 7 (Teselia)|Ruta 7]] y la [[Ruta 9 (Teselia)|Ruta 9]].
+* En [[Pueblo Biscuit]], es uno de los posibles objetos que entrega un [[ferroviario]] cada vez que se ganan 7 combates en el [[Metro Batalla]].
+* Recogido por un Pokémon con la habilidad [[Recolección/Recogida]] (al nivel 61-80 con 1% de probabilidad de que lo recoja).
+
+; [[Pokémon X y Pokémon Y]]
+* En la [[Cueva Desenlace]], la [[Gruta Helada]], [[Ciudad Témpera]], la [[Ruta 21 (Kalos)|Ruta 21]] y la [[Ruta 22 (Kalos)|Ruta 22]].
+* En [[Ciudad Luminalia]], lo entrega la [[modelo]] Elle cada vez que es derrotada.
+* Recogido por un Pokémon con la habilidad [[Recolección/Recogida]] (al nivel 61-80 con 1% de probabilidad de que lo recoja).
+
+; [[Pokémon Rubí Omega y Pokémon Zafiro Alfa]]
+* En la [[Calle Victoria (Hoenn)|Calle Victoria]], la [[Ruta 110]], la [[Ruta 119]] y la [[Ruta 123]].
+* En [[Malvalona Hills]], en el apartamento 1, lo entrega una vez al día la nieta de la rotadora al derrotarla.
+* Es uno de los objetos que pueden entregar los [[amigos secretos]] de la [[Base secreta|superbase secreta]] con la técnica especial "recolección".
+* Recogido por un Pokémon con la habilidad [[Recolección/Recogida]] (al nivel 61-80 con 1% de probabilidad de que lo recoja).
+
+; [[Pokémon Sol y Pokémon Luna]]
+* En la [[Colina Saltagua]], el [[Cañón de Poni]], la [[Gruta Desenlace]] y la [[Ruta 12 (Alola)|Ruta 12]].
+* Recogido por un Pokémon con la habilidad [[Recolección/Recogida]] (la probabilidad de que lo recoja al nivel 61-70 es del 3% y al nivel 71-80 es del 5%).
+
+; [[Pokémon Ultrasol y Pokémon Ultraluna]]
+* En la [[Colina Saltagua]] y la [[Ruta 12 (Alola)|Ruta 12]].
+* Recogido por un Pokémon con la habilidad [[Recolección/Recogida]] (la probabilidad de que lo recoja al nivel 61-70 es del 3% y al nivel 71-80 es del 5%).
+
+; [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]]
+* En el [[S. S. Anne]], la [[Torre Pokémon]], la [[Guarida Rocket]], la [[Ruta 7 (Kanto)|Ruta 7]], [[Ruta 17 (Kanto)|Ruta 17]] y la [[Ruta 18 (Kanto)|Ruta 18]].
+* En [[Silph S. A.]], reaparece oculto diariamente.
+
+; [[Pokémon Espada y Pokémon Escudo]]
+* En el [[Bosque Oniria]] y la [[Ruta 8 (Galar)|Ruta 8]].
+* Recogido por un Pokémon con la habilidad [[Recolección/Recogida]] (la probabilidad de que lo recoja al nivel 41-60 es del 1% y al nivel 61-100 es del 3%).
+
+; [[Pokémon Diamante Brillante y Pokémon Perla Reluciente]]
+* En el [[Edificio del Equipo Galaxia en Ciudad Rocavelo]], la [[Calle Victoria (Sinnoh)|Calle Victoria]], la [[Ruta 206]], la [[Ruta 212]].
+* Recogido por un Pokémon con la habilidad [[Recolección/Recogida]] (la probabilidad de que lo recoja al nivel 41-60 es del 1%, al nivel 61-70/81-90 es del 4% y al nivel 71-80/91-100 es del 5%).
+
+; [[Pokémon Escarlata y Pokémon Púrpura]]
+* Como objeto en el suelo u [[Objeto oculto|oculto]] en algunos lugares.
+* A la venta en la [[tienda de la Academia Arándano]] por 20 [[PA]]. {{EDI}}
+* Se puede fabricar en la [[impresora de objetos]] de la [[Sala del Club de la Liga]]. {{EDI}}
+* Recogido por un Pokémon con la habilidad [[Recolección/Recogida]] (la probabilidad de que lo recoja al nivel 41-50 es del 1%, al nivel 51-60 es del 2%, al nivel 61-70 es del 3%, al nivel 71-80 es del 4% y al nivel 81-100 es del 5%).
+
+=== En otros videojuegos ===
+; [[Pokémon Colosseum]]
+* En el [[Laboratorio de Pokémon oscuros]], en la parte derecha desde el lado superior de la sala derruida por el Laboratorio de Pokémon Oscuros.
+* En la [[Guarida del Equipo Cepo]], en la segunda planta, cerca de la escalera norte.
+
+== Anotaciones ==
+<references />
+
+{{Éteres y elixires}}
+
+[[de:Elixier]]
+[[en:Elixir]]
+[[fr:Élixir]]
+[[it:Elisir]]
+[[ja:ピーピーエイダー]]
+[[zh:ＰＰ多项小补剂（道具）]]

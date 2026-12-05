@@ -1,0 +1,52 @@
+{{MO
+| número = 03
+| primera generación = Surf |en1=Surf|med1=[[Archivo:Medalla Alma.png|17px|link=Medalla Alma]] [[Medalla Alma]]
+| segunda generación = Surf |en2=Surf|med2=[[Archivo:Medalla Niebla.png|20px|link=Medalla Niebla]] [[Medalla Niebla]]
+| tercera generación = Surf |tipo3=agua|en3=Surf|med3=[[Archivo:Medalla Equilibrio.png|23px|link=Medalla Equilibrio]] [[Medalla Equilibrio]]{{sup/3|RZE}}|med3 RfVh=[[Archivo:Medalla Alma.png|17px|link=Medalla Alma]] [[Medalla Alma]]{{sup/3|RFVH}}
+| cuarta generación = Surf |tipo4=agua|en4=Surf|med4=[[Archivo:Medalla Reliquia.png|23px|link=Medalla Reliquia]] [[Medalla Reliquia]]{{sup/4|DP}}|med4 Pt=[[Archivo:Medalla Ciénaga.png|23px|link=Medalla Ciénaga]] [[Medalla Ciénaga]]{{sup/4|Pt}}|med4 HGSS=[[Archivo:Medalla Niebla.png|20px|link=Medalla Niebla]] [[Medalla Niebla]]{{sup/4|HGSS}}
+| quinta generación = Surf |tipo5=agua|en5=Surf
+| sexta generación = Surf |tipo6=agua|en6=Surf|med6=[[Archivo:Medalla Lid (Dream World).png|35px|Medalla Lid]] [[Medalla Lid]]{{sup/6|XY}}|med6 ROZA=[[Archivo:Medalla Equilibrio.png|23px|link=Medalla Equilibrio]] [[Medalla Equilibrio]]{{sup/6|ROZA}}
+}}
+
+La '''MO03''' ('''''HM03''''' en inglés; '''{{ja|ひでんマシン０３|Hiden Mashin 03}} ''Máquina oculta 03''''' en japonés) es una [[máquina oculta]] introducida en la [[primera generación]]. Esta contiene el movimiento '''[[surf]]'''. Con este se puede navegar sobre superficies de agua, lo que permite acceder a lugares secretos o zonas donde solo se puede llegar por agua.
+
+== Obtención ==
+; [[Pokémon Rojo y Pokémon Azul|Pokémon Rojo, Pokémon Azul]] y [[Pokémon Amarillo]]
+* Debes recorrer la [[Zona Safari (Kanto)|Zona Safari]] para llegar hasta la casa que hay en el área 3. Si entras, un anciano te dará la máquina oculta.
+
+; [[Pokémon Oro y Pokémon Plata|Pokémon Oro, Pokémon Plata]] y [[Pokémon Cristal]]
+* En el [[Teatro de Danza]], si logras vencer a todas las [[Chicas Kimono]], el personaje del sombrero te entregará la MO.
+
+; [[Pokémon Rubí y Pokémon Zafiro|Pokémon Rubí, Pokémon Zafiro]] y [[Pokémon Esmeralda]]
+* Después de vencer al [[líder de gimnasio]] [[Norman]], ve a la casa de la izquierda del gimnasio y habla con el padre de [[Blasco]]. Te dará la MO por ayudar a su hijo.
+
+; [[Pokémon Rojo Fuego y Pokémon Verde Hoja]]
+* Debes recorrer la [[Zona Safari (Kanto)|Zona Safari]] para llegar hasta la casa que hay en el área 3. Si entras, un hombre de esmoquin te dará la máquina oculta por ser el primero en llegar a la casa.
+
+; [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]] y [[Pokémon Platino]]
+* Te la entregará la [[abuela de Cintia]] en el santuario de [[Pueblo Caelestis]].
+
+; [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver]]
+* En el [[Teatro de Danza]], un personaje te entregará esta MO después de derrotar al maleducado [[soldado del Team Rocket]].
+
+; [[Pokémon Negro y Pokémon Blanco]] 
+* Al final de la [[Ruta 7 (Teselia)|ruta 7]] en la entrada del [[Monte Tuerca]]. Cuando llegues, [[Cheren]] te retará a un combate. Cuando lo derrotes, [[Mirto]] te dará esta MO.
+
+; [[Pokémon Negro 2 y Pokémon Blanco 2]]
+* Te lo entregará [[Cheren]], en el [[Centro de Estudios Estacionales]], ubicado en la [[Ruta 6 (Teselia)|ruta 6]] después de derrotar a [[Yakón]] y haber terminado la presentación del [[Pokémon World Tournament]] junto al evento del [[Equipo Plasma]].
+
+; [[Pokémon X y Pokémon Y]]
+* Te lo entrega [[Kalm]]/[[Serena (personaje)|Serena]] una vez hayas vencido a la [[líder de gimnasio]] [[Korrina/Corelia]] y tengas el [[Megaaro]] en la salida de [[Ciudad Yantra]].
+
+; [[Pokémon Rubí Omega y Pokémon Zafiro Alfa]]
+* Después de vencer al [[líder de gimnasio]] [[Norman]], te la da el padre de [[Blasco]] al salir del gimnasio.
+
+== Curiosidades ==
+* En [[Pokémon Diamante Brillante y Pokémon Perla Reluciente]] pasa a ser la [[MT95]].
+
+[[de:VM03]]
+[[en:HM03]]
+[[fr:CS03]]
+[[it:MN03]]
+[[ja:ひでんマシン03]]
+[[zh:秘传学习器０３]]
