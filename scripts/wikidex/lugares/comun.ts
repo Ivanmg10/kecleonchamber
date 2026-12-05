@@ -1,7 +1,7 @@
 import { JUEGOS_PRINCIPALES, genDe } from "../../../data/enJuego"
 import { JUEGOS } from "../../../data/juegos"
 import type { ClaveJuego } from "../../../data/juegos"
-import type { Cana, MetodoEncuentro, Momento, Region, TipoLugar } from "../../../data/tipos"
+import type { Cana, MetodoEncuentro, Momento, Moneda, Region, TipoLugar } from "../../../data/tipos"
 import { ORDINALES, limpiar, normalizar, numero } from "../comun"
 import type { Resolver } from "../comun"
 import { enlaces, textoLimpio } from "../wikitext"
@@ -40,17 +40,20 @@ export function regionDeCategoria(cat: string): Region | null {
   return CATEGORIAS.get(cat)?.region ?? null
 }
 
+export const JUEGOS_AURA = ["colosseum", "xd"] as const
+
 export const REGION_JUEGOS: Readonly<Record<Region, readonly ClaveJuego[]>> = {
   kanto: ["rojo", "azul", "amarillo", "oro", "plata", "cristal", "rojofuego", "verdehoja", "heartgold", "soulsilver"],
   johto: ["oro", "plata", "cristal", "heartgold", "soulsilver"],
   hoenn: ["rubi", "zafiro", "esmeralda"],
   sinnoh: ["diamante", "perla", "platino"],
   teselia: ["negro", "blanco", "negro2", "blanco2"],
+  aura: JUEGOS_AURA,
 }
 
 export function juegosDeRegiones(regiones: readonly Region[]): ClaveJuego[] {
   const juegos = new Set(regiones.flatMap((region) => REGION_JUEGOS[region]))
-  return JUEGOS_PRINCIPALES.filter((juego) => juegos.has(juego))
+  return [...JUEGOS_PRINCIPALES, ...JUEGOS_AURA].filter((juego) => juegos.has(juego))
 }
 
 export const GRUPOS: readonly (readonly ClaveJuego[])[] = [
@@ -65,7 +68,7 @@ export function juegosMasAntiguos(juegos: readonly ClaveJuego[]): ClaveJuego[] {
 }
 
 export const JUEGOS_FUERA: readonly string[] = [
-  "rubi omega", "zafiro alfa", "diamante brillante", "perla reluciente", "lets go", "colosseum", "xd", "stadium",
+  "rubi omega", "zafiro alfa", "diamante brillante", "perla reluciente", "lets go", "stadium",
 ]
 const NOMBRES_FUERA = new RegExp("\\b(?:" + JUEGOS_FUERA.join("|") + ")\\b", "g")
 
@@ -73,6 +76,7 @@ const NOMBRES_JUEGO = JUEGOS.filter((juego) => !juego.spinoff)
   .map(({ clave, nombre }) => ({ clave, nombre: normalizar(nombre) }))
   .sort((a, b) => b.nombre.length - a.nombre.length)
   .map(({ clave, nombre }) => ({ clave, patron: new RegExp("\\b" + nombre + "\\b", "g") }))
+const NOMBRES_AURA = /\b(?:pokemon )?(colosseum|xd)(?:\s*:\s*tempestad oscura)?\b/g
 
 const ORDINAL = "(?:" + [...new Set(Object.keys(ORDINALES).map(normalizar))].join("|") + ")"
 const GENERACIONES = new RegExp("\\b(" + ORDINAL + "(?:(?:, ?| y )(?:la )?" + ORDINAL + ")*) generacion\\b", "g")
@@ -82,6 +86,11 @@ export function juegosDeTitulo(titulo: string, juegosDelLugar: readonly ClaveJue
   const tituloLimpio = normalizar(limpiar(titulo)).replace(/['’]/g, "")
   let texto = tituloLimpio.replace(NOMBRES_FUERA, " ")
   const hayJuegosFuera = texto !== tituloLimpio
+  const aura = new Set<ClaveJuego>()
+  texto = texto.replace(NOMBRES_AURA, (_, juego: typeof JUEGOS_AURA[number]) => {
+    aura.add(juego)
+    return " "
+  })
   const juegos = new Set<ClaveJuego>()
   for (const { clave, patron } of NOMBRES_JUEGO) {
     texto = texto.replace(patron, () => {
@@ -89,7 +98,10 @@ export function juegosDeTitulo(titulo: string, juegosDelLugar: readonly ClaveJue
       return " "
     })
   }
-  if (juegos.size) return JUEGOS_PRINCIPALES.filter((juego) => juegos.has(juego))
+  if (juegos.size || aura.size) return [
+    ...JUEGOS_PRINCIPALES.filter((juego) => juegos.has(juego)),
+    ...JUEGOS_AURA.filter((juego) => aura.has(juego) && juegosDelLugar.includes(juego)),
+  ]
   if (hayJuegosFuera) return []
 
   const generaciones = new Set<number>()
@@ -165,8 +177,10 @@ export function porcentajeDe(s: string): { porcentaje: number | null; texto: str
   return { porcentaje: valor ? Number(valor[1].replace(",", ".")) : null, texto }
 }
 
-export function precioDe(s: string): { precio: number | null; moneda: "pm" | "pb" | null; texto: string } {
+export function precioDe(s: string): { precio: number | null; moneda: Moneda | null; texto: string } {
   const texto = limpiar(s)
+  const pokévales = /^(\d+(?:\.\d{3})*)\s*pokévales$/i.exec(texto)
+  if (pokévales) return { precio: numero(pokévales[1]), moneda: "pv", texto }
   // textoLimpio conserva la plantilla PM y el texto del enlace PB.
   const valor = /^(\d+(?:\.\d{3})*)\s*(\{\{\s*pm\s*\}\}|pb)$/i.exec(textoLimpio(s))
   if (!valor) return { precio: null, moneda: null, texto }

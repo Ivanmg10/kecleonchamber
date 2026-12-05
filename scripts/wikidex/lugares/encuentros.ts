@@ -1,13 +1,13 @@
-import { JUEGOS_PRINCIPALES } from "../../../data/enJuego"
 import type { ClaveJuego } from "../../../data/juegos"
 import type { Encuentro, MetodoEncuentro, Momento } from "../../../data/tipos"
-import { juegosDeMarca, limpiar, normalizar } from "../comun"
+import { juegosDeMarca, limpiar, normalizar, tablas } from "../comun"
 import { plantillas, secciones } from "../wikitext"
 import {
   CABECERAS_CONDICION, CABECERAS_FUERA, CABECERAS_OBJETO, CABECERAS_TIENDA, METODOS,
   canaDe, juegosDeTitulo, momentoDe, nivelDe, nombreYEnlace, porcentajeDe,
 } from "./comun"
 import type { ContextoLugar } from "./comun"
+import type { Seccion } from "../wikitext"
 
 const ENCABEZADO = "TP/Encabezado"
 const PREFIJO_ENCABEZADO = ENCABEZADO + "/"
@@ -24,9 +24,36 @@ function resolverSlug(nombre: string, ctx: ContextoLugar): string | null {
   return null
 }
 
+function leerPokeEspacios(cabeceras: Seccion[], ctx: ContextoLugar, resultado: Map<ClaveJuego, Encuentro[]>): void {
+  for (const { nivel: profundidad, titulo, cuerpo } of cabeceras) {
+    if (profundidad !== 2) continue
+    const juegos = juegosDeTitulo(titulo, ctx.juegosDelLugar)
+      ?.filter((juego) => ctx.juegosDelLugar.includes(juego)) ?? ctx.juegosDelLugar
+    if (!juegos.length) continue
+    for (const { filas } of tablas(cuerpo, "tabpokemon")) {
+      for (const [, pokemon, , nivelCrudo, porcentajeCrudo] of filas) {
+        if (!pokemon || !nivelCrudo || !porcentajeCrudo) continue
+        const { nombre, enlace } = nombreYEnlace(pokemon.contenido)
+        const { nivel, texto: nivelTexto } = nivelDe(nivelCrudo.contenido)
+        const { porcentaje, texto: porcentajeTexto } = porcentajeDe(porcentajeCrudo.contenido)
+        const encuentro: Encuentro = {
+          slug: ctx.resolverPokemon(enlace), nombre, metodo: "poke-espacio",
+          momento: null, cana: null, nivel, nivelTexto, porcentaje, porcentajeTexto, condicion: limpiar(titulo),
+        }
+        if (encuentro.slug === null) ctx.avisos.push(`${ctx.titulo}: Pokémon sin resolver en encuentros: «${nombre}»`)
+        for (const juego of juegos) {
+          const anteriores = resultado.get(juego)
+          if (anteriores) anteriores.push(encuentro)
+          else resultado.set(juego, [encuentro])
+        }
+      }
+    }
+  }
+}
+
 export function leerEncuentros(wikitexto: string, ctx: ContextoLugar): Map<ClaveJuego, Encuentro[]> {
   const resultado = new Map<ClaveJuego, Encuentro[]>()
-  const juegosDelLugar = ctx.juegosDelLugar.filter((juego) => JUEGOS_PRINCIPALES.includes(juego))
+  const { juegosDelLugar } = ctx
   const cabeceras = secciones(wikitexto)
   const ruta: { nivel: number; juegos: ClaveJuego[] | null }[] = []
   let siguienteSeccion = 0
@@ -109,5 +136,6 @@ export function leerEncuentros(wikitexto: string, ctx: ContextoLugar): Map<Clave
       else resultado.set(juego, [encuentro])
     }
   }
+  if (ctx.titulo === "Poké espacio") leerPokeEspacios(cabeceras, ctx, resultado)
   return resultado
 }

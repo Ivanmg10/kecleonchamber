@@ -6,7 +6,7 @@ export type Estado = "ok" | "no_disponible" | "sin_datos_en_origen" | "sin_estru
 export interface Fuente { titulo: string; revid: number }
 
 // Las Islas Sete se incluyen en Kanto.
-export type Region = "kanto" | "johto" | "hoenn" | "sinnoh" | "teselia"
+export type Region = "kanto" | "johto" | "hoenn" | "sinnoh" | "teselia" | "aura"
 export type TipoLugar = "ruta" | "ciudad" | "pueblo" | "bosque" | "cueva" | "edificio" | "isla" | "gimnasio" | "otro"
 export type Momento = "manana" | "dia" | "noche"
 export type Cana = "vieja" | "buena" | "super"
@@ -14,7 +14,7 @@ export type MetodoEncuentro =
   | "hierba" | "hierba-oscura" | "hierba-movimiento" | "caminando" | "surfeando" | "surfeando-sombra"
   | "pescando" | "pescando-sombra" | "buceando" | "nube-polvo" | "charcos" | "aire" | "claro-oculto"
   | "golpe-cabeza" | "golpe-roca" | "pokeradar" | "manada" | "especial" | "regalo" | "intercambio"
-  | "fosil" | "pokemon-de-n" | "interior-gimnasio"
+  | "fosil" | "pokemon-de-n" | "interior-gimnasio" | "poke-espacio"
 
 export interface Encuentro {
   slug: string | null
@@ -39,11 +39,13 @@ export interface ObjetoEnLugar {
   movimientoMt: string | null
 }
 
+export type Moneda = "pm" | "pb" | "pv" | "fichas"
+
 export interface ArticuloTienda {
   slug: string | null
   nombre: string
   precio: number | null
-  moneda: "pm" | "pb" | null
+  moneda: Moneda | null
   precioTexto: string
   categoria: string
   movimientoMt: string | null
@@ -58,6 +60,7 @@ export interface PokemonDeEntrenador {
   sexo: "macho" | "hembra" | null
   objeto: string | null
   habilidad: string | null
+  oscuro: boolean
   movimientos: { slug: string | null; nombre: string }[]
 }
 
@@ -136,7 +139,7 @@ export interface Condicion {
   momento?: "dia" | "noche"
 }
 export interface Rama { slug: string; nacional: number; condicion: PorGen<Condicion> | null }
-export type Metodo = "salvaje" | "inicial" | "regalo" | "intercambio" | "evento" | "evolucion" | "cria" | "estatico" | "otro"
+export type Metodo = "salvaje" | "inicial" | "regalo" | "intercambio" | "evento" | "evolucion" | "cria" | "estatico" | "otro" | "oscuro"
 export interface Via { metodo: Metodo; lugares: string[]; nivel: string | null; condicion: string | null; texto: string }
 export interface Obtencion { vias: Via[]; texto: string }
 export interface Aprendizaje {
@@ -164,6 +167,7 @@ export interface Pokemon {
   evolucion: Rama[][]
   obtencion: PorJuego<Obtencion> | null
   movimientos: PorJuego<Aprendizaje>
+  especiales: { juego: ClaveJuego; movimiento: string | null; nombre: string; texto: string }[]
   fuente: Fuente
 }
 export interface DatosMov { tipo: Tipo; clase: Clase; potencia: number | null; precision: number | null; pp: number }

@@ -1,13 +1,19 @@
 import { JUEGOS_PRINCIPALES } from "../../../data/enJuego"
 import type { ClaveJuego } from "../../../data/juegos"
-import type { Conexion } from "../../../data/tipos"
+import type { Conexion, TipoLugar } from "../../../data/tipos"
 import { ORDINALES, juegosDeMarca, limpiar, nombres, normalizar, slug } from "../comun"
 import { enlaces, plantillas, plantillasLlamadas } from "../wikitext"
 import { juegosDeTitulo } from "./comun"
 
-export const INFOBOXES: readonly string[] = [
+export const INFOBOXES: readonly (Exclude<TipoLugar, "otro"> | "lugar")[] = [
   "ruta", "ciudad", "pueblo", "bosque", "cueva", "edificio", "isla", "gimnasio", "lugar",
 ]
+
+export function tipoDeInfobox(nombre: string): TipoLugar {
+  const clave = normalizar(nombre)
+  const tipo = INFOBOXES.find((nombre) => nombre === clave)
+  return tipo === "lugar" ? "otro" : tipo ?? "otro"
+}
 
 const ABREVIATURAS_IMAGEN: Record<string, ClaveJuego[]> = {
   n: ["negro"], b: ["blanco"], n2: ["negro2"], b2: ["blanco2"],
@@ -84,7 +90,7 @@ export function leerInfobox(
   }
   // La apertura de tabla con { y {{!}} juntos parece un parámetro de plantilla.
   const texto = wikitexto.replace(/^([ \t]*)\{\{\{!\}\}/gm, "$1{ {{!}}")
-  const infobox = plantillas(texto).find((p) => INFOBOXES.includes(normalizar(p.nombre)))
+  const infobox = plantillas(texto).find((p) => INFOBOXES.some((tipo) => tipo === normalizar(p.nombre)))
   if (!infobox) {
     datos.descartadas.push("sin infobox")
     return datos

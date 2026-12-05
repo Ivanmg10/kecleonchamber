@@ -11,7 +11,7 @@ import { pedir, tramosPorRegex } from "./respuestas"
 import type { Contexto, Tramo } from "./respuestas"
 
 export interface EntradaEspecie { titulo: string; revid: number; wikitext: string }
-export interface DatosEspecie { pokemon: Omit<Pokemon, "evolucion" | "obtencion" | "movimientos">[] }
+export interface DatosEspecie { pokemon: Omit<Pokemon, "evolucion" | "obtencion" | "movimientos" | "especiales">[] }
 
 const GENS: readonly Gen[] = [1, 2, 3, 4, 5]
 type TipoOHada = Tipo | "hada" // "hada" solo vive aquí: el gate avisa si llega al dataset
@@ -233,7 +233,7 @@ export function parsearEspecie(e: EntradaEspecie, ctx: Contexto, api: PokeApi, g
   }
 
   const formas = (defs ?? []).map((d) => ({ slug: d.slug, forma: d.forma }))
-  const pokemon = (defs ?? [null]).map((def): Omit<Pokemon, "evolucion" | "obtencion" | "movimientos"> => {
+  const pokemon = (defs ?? [null]).map((def): DatosEspecie["pokemon"][number] => {
     // 4. Sprite y generación de la forma
     let sprite = String(nacional)
     let gen: Gen = generacion

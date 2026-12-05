@@ -4,11 +4,13 @@ import { mkdir, mkdtemp, rm, writeFile } from "node:fs/promises"
 import os from "node:os"
 import path from "node:path"
 import { before, test } from "node:test"
+import { enJuego } from "../../../data/enJuego"
 import { JUEGOS } from "../../../data/juegos"
 import type { Marca, Pokemon } from "../../../data/tipos"
 import { ejecutarGate, limpiarRegistro } from "../gate"
 import { parsearEspecie, stats1 } from "./especie"
 import { registrarPokemon } from "./gate-pokemon"
+import { parsearObtencion } from "./obtencion"
 import { cargarPokeApi } from "./pokeapi"
 import { nuevoContexto } from "./respuestas"
 
@@ -20,7 +22,7 @@ before(async () => {
   const gen1 = stats1(fixture("Lista_de_Pokémon_con_sus_características_base_en_la_primera_generación"))
   const e = parsearEspecie({ titulo: "Charmander", revid: 1, wikitext: fixture("Charmander") }, nuevoContexto(), api, gen1).pokemon[0]
   const sinDatos = Object.fromEntries(JUEGOS.map((j) => [j.clave, { estado: "sin_datos_en_origen" } as Marca]))
-  charmander = { ...e, evolucion: [], obtencion: null, movimientos: sinDatos as Pokemon["movimientos"] }
+  charmander = { ...e, evolucion: [], obtencion: null, movimientos: sinDatos as Pokemon["movimientos"], especiales: [] }
 })
 
 /** Registra el gate sobre `dir` y devuelve lo que imprime. */
@@ -81,4 +83,20 @@ test("un igualQue encadenado da error", async (t) => {
   } finally {
     await rm(dir, { recursive: true, force: true })
   }
+})
+
+test("Jirachi: XD remite a Colosseum y el gate acepta igualQue", async (t) => {
+  const ctx = nuevoContexto()
+  const obtencion = parsearObtencion({ titulo: "Jirachi", revid: 1, wikitext: fixture("Jirachi") }, ctx, new Set(), 3)
+  assert.deepEqual(obtencion.xd, { igualQue: "colosseum" })
+  const colosseum = enJuego(obtencion, "colosseum")
+  assert.ok("vias" in colosseum)
+  assert.equal(colosseum.vias[0]?.metodo, "intercambio")
+  assert.deepEqual(enJuego(obtencion, "xd"), colosseum)
+  assert.ok(!ctx.pendientes.some(({ entrada }) => entrada.juego === JUEGOS.find(({ clave }) => clave === "xd")?.nombre))
+
+  const dir = await datosMinimos({ ...charmander, obtencion })
+  t.after(() => rm(dir, { recursive: true, force: true }))
+  const salida = await correr(t, dir)
+  assert.ok(!salida.includes("✗ pokémon · por juego"), salida.join("\n"))
 })

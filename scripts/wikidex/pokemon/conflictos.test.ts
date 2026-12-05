@@ -21,7 +21,7 @@ before(async () => {
   const gen1 = stats1(fixture("Lista_de_Pokémon_con_sus_características_base_en_la_primera_generación"))
   const e = parsearEspecie({ titulo: "Charmander", revid: 1, wikitext: fixture("Charmander") }, nuevoContexto(), api, gen1).pokemon[0]
   const sinDatos = Object.fromEntries(JUEGOS.map((j) => [j.clave, { estado: "sin_datos_en_origen" } as Marca]))
-  charmander = { ...e, evolucion: [], obtencion: null, movimientos: sinDatos as Pokemon["movimientos"] }
+  charmander = { ...e, evolucion: [], obtencion: null, movimientos: sinDatos as Pokemon["movimientos"], especiales: [] }
   const m = parsearMovimiento({ titulo: "Lanzallamas", revid: 1, wikitext: fixture("Lanzallamas") }, nuevoContexto())!
   lanzallamas = { ...m, aprenden: {} as Movimiento["aprenden"] }
 })

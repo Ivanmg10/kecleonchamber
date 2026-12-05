@@ -1,0 +1,833 @@
+{{Cuadro Pokémon
+| nombre = Lugia
+| nombrejaponés = {{ja|ルギア|Rugia}} (Lugia)
+| nacionalanterior = Tyranitar
+| númeronacional = 249
+| nacionalsiguiente = Ho-Oh
+| johtoanterior = Tyranitar
+| númerojohto = 247
+| johtosiguiente = Ho-Oh
+| johtoanterior2 = Tyranitar
+| númerojohto2 = 252
+| johtosiguiente2 = Ho-Oh
+| pronunciación = /'lu.guia/<ref>Se le pronuncia así en el [[EP612]] y en la [[P02]].</ref><br />/'lu.yia/<ref>Según la [[Pokédex 3D Pro]] y en el doblaje latinoamericano de [[P18|Hoopa y un duelo histórico]].</ref>
+| categoría = Buceo
+| tipo1 = Psíquico
+| tipo2 = Volador
+| habilidad1 = [[Presión]]
+| habilidad3 = [[Multiescamas]]
+| peso = 216,0
+| altura = 5,2
+| color = Blanco
+| generación = Segunda
+| forma corporal = 9
+}}
+
+'''Lugia''' ('''{{ja|ルギア|Rugia}} ''Lugia''''' en japonés) es un [[Pokémon legendario]] de [[tipo Psíquico]] y [[tipo Volador]] introducido en la [[segunda generación]]. Es la mascota de [[Pokémon Oro y Pokémon Plata|Pokémon Plata]], [[Pokémon XD: Tempestad oscura]] y [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Pokémon Plata SoulSilver]]. Es un [[Pokémon adelantado]] por su aparición en la película {{P|02|El poder de uno|Igual}}.
+
+== Etimología ==
+Su nombre puede provenir de ''deluge'' (diluvio en inglés). Aunque también se piensa que su nombre puede venir de las palabras ''lutetium'' ([[wikipedia:es:lutecio|lutecio]]), un elemento plateado cuyo símbolo químico es ''Lu'', y ''giant'' que significa gigante.
+
+== Biología ==
+[[Archivo:EVO07.png|miniaturadeimagen|izquierda|Cuando su hogar se incendió, huyó a las profundidades del mar en las [[Islas Remolino]].]]
+Lugia tiene la forma de un dragón color blanco con el vientre azul claro, y las placas en su lomo y cola de color azul oscuro, con una envergadura superior a los 5 metros. Posee unas enormes alas blancas con cinco dedos. En su cabeza tiene un par de placas oscuras sobre sus ojos y su boca termina en una especie de pico.
+
+Es conocido como el guardián de los mares. Es capaz de apaciguar las tormentas con sus habilidades, se dice que este Pokémon aparece cuando va a comenzar una. La fuerza de sus alas es devastadora, es capaz de derrumbar edificios con un solo batir de alas e incluso causar tormentas que duren cuarenta días, es por ello que prefiere vivir en lugares donde no haya nadie. Al aletear suele tirar [[Pluma plateada|plumas plateadas]] las cuales son muy codiciadas por su enorme belleza de un color plateado intenso como la luna. Los Lugia, suelen alimentarse de algas marinas, las cuales suelen contener nutrientes para su crías.
+
+Lugia por lo general vive en lo más profundo del océano donde permanece en silencio debido a su inmenso poder, aunque suele visitar la superficie cuando tiene a sus crías. Habita en las [[Islas Remolino]] debido a que la [[Torre Quemada|Torre Latón]] donde antes vivía se incendió, según relata la leyenda de [[Ciudad Iris]]. En las leyendas de la [[Isla Shamouti]] aparece como el guardián que detendrá la lucha de [[Articuno]], [[Zapdos]] y [[Moltres]].
+{{-|left}}
+
+=== Diferencia de sexo ===
+{{Diferencia de sexo especial|Lugia|Legendario}}
+
+== Evolución ==
+Lugia no tiene [[evolución]] ni evoluciona de ningún Pokémon.
+
+{| class="evolucion"
+|-
+| [[Archivo:Lugia.png|120px|Lugia]]<br />Lugia
+|}
+
+== Otros datos ==
+
+{{Otros datos
+| generación = 2
+<!-- Videojuegos principales -->
+| exp = 1.250.000
+| valoración = lento
+| ratioC = 3
+| amistad = 0
+| eclosión = 30.720
+| hábitat = Raro
+<!-- Pokéthlon -->
+| velocidad = 4
+| poder = 5
+| técnica = 4
+| resistencia = 4
+| salto = 5
+<!-- Pokémon Ranger -->
+| noblivia = R-301
+| mcoblivia = [[Archivo:Sin movimiento de campo.png]]
+| pokéayuda3 = Psíquico
+| grupo3 = Psíquico
+<!-- Pokémon Mundo Misterioso -->
+| masa = 4
+| ratioR1 = 99.9%
+| ratioR2 = 10%
+| gci = F
+<!-- Pokémon GO -->
+| pokémonGO = Sí
+| tablagoespecial = {{Otros datos/Pokémon GO/Lugia}}
+}}
+
+== Descripción Pokédex ==
+{{Pokédex
+| generación = 2
+| oro = Dicen que permanece en silencio en el fondo del mar debido a su inmenso poder.
+| plata = Dicen que es el guardián de los mares. Hay rumores de que fue visto en una noche de tormenta.
+| cristal = Tiene la increíble habilidad de calmar tormentas. Se dice que Lugia aparece cuando éstas empiezan.
+| rubí = La fuerza que tiene Lugia en las alas es devastadora; con nada que las bata es capaz de derribar edificios enteros. Por eso mismo, prefiere vivir donde no haya nadie, en lo más profundo del mar.
+| zafiro = rubí
+| esmeralda = La fuerza que tiene en las alas es devastadora. Al batirlas, puede derribar edificios enteros, por eso prefiere vivir donde no hay nadie, en el fondo del mar.
+| rojofuego = plata
+| verdehoja = oro
+| diamante = Duerme en una dorsal marina. Si bate sus alas puede causar tormentas de cuarenta días.
+| perla = diamante
+| platino = diamante
+| oro heartgold = oro
+| plata soulsilver = plata
+| negro = diamante
+| blanco = diamante
+| negro 2 = diamante
+| blanco 2 = diamante
+| x = diamante
+| y = plata
+| rubí omega = rubí
+| zafiro alfa = rubí
+| espada = no hay
+| escudo = no hay
+| diamante brillante = Duerme en lo más profundo de una fosa marina. Se dice que causa tormentas de 40 días cuando bate las alas.
+| perla reluciente = diamante brillante
+| escarlata = no hay
+| púrpura = no hay
+| go = {{N|La fuerza de las alas de Lugia es devastadora; un ligero aleteo puede derribar edificios enteros. Por eso prefiere vivir remotamente, en lo más profundo del mar.|La fuerza que tiene Lugia en las alas es devastadora; con nada que las bata es capaz de derribar edificios enteros. Por eso mismo, prefiere vivir donde no haya nadie, en lo más profundo del mar.}}
+| ranger3 = Ataca lanzando potentes rayos o torbellinos.
+| new snap = Dicen que este Pokémon es el guardián de los mares. Debido a la abrumadora fuerza que posee, suele permanecer en un plácido letargo en su morada abisal.
+| masters = rubí
+| pokopia = diamante brillante
+}}
+
+== Localización ==
+{{Localización
+| generación = 2
+| oro = * '''[[Pokémon salvaje|Salvaje]]:''' [[Islas Remolino]] (solo uno; se necesita el [[ala plateada]])
+* '''[[Evento Pokémon|Evento]]:''' Repartido por evento ([[#Eventos|ver más abajo]])
+| plata = oro
+| cristal = oro
+| rubí = * '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Rojo Fuego y Pokémon Verde Hoja|Pokémon Rojo Fuego, Pokémon Verde Hoja]], [[Pokémon Esmeralda]] o [[Pokémon XD: Tempestad oscura]]
+* '''[[Evento Pokémon|Evento]]:''' Repartido por evento ([[#Eventos|ver más abajo]])
+| zafiro = rubí
+| esmeralda = * '''[[Pokémon salvaje|Salvaje]]:''' [[Roca Ombligo]] (solo uno; se necesita el [[misti-ticket]])
+* '''[[Evento Pokémon|Evento]]:''' Repartido por evento ([[#Eventos|ver más abajo]])
+* '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon XD: Tempestad oscura|Pokémon XD]]
+| rojofuego = esmeralda
+| verdehoja = esmeralda
+| diamante = * '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Pokémon Oro HeartGold o Pokémon Plata SoulSilver]]
+* '''[[Parque Compi]]:''' [[Zona rocosa]]
+| perla = diamante
+| platino = diamante
+| oro heartgold = * '''[[Pokémon salvaje|Salvaje]]:''' [[Islas Remolino]] (solo uno; se necesita el [[ala plateada]])
+* '''[[Parque Compi]]:''' [[Zona rocosa]].
+| plata soulsilver = * '''[[Pokémon salvaje|Salvaje]]:''' [[Islas Remolino]] (solo uno; se necesita el [[ala plateada]] y la [[campana oleaje]])
+* '''[[Parque Compi]]:''' [[Zona rocosa]]
+| negro = * '''[[Pokétransfer]]:''' Transferir desde videojuegos anteriores
+| blanco = negro
+| negro 2 = * '''[[Pokétransfer]]:''' Transferir desde videojuegos anteriores
+* '''Especial:''' Transferir desde [[RAdar Pokémon]]. Se captura accediendo al modo IV Generación con un juego de [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Plata SoulSilver]] en la consola. Es necesario haber capturado a [[Landorus]] (solo uno)
+| blanco 2 = negro 2
+| x = * '''[[Evento Pokémon|Evento]]:''' Repartido por evento ([[#Eventos|ver más abajo]])
+* '''[[Poké Trasladador]]:''' Transferir desde videojuegos anteriores
+* '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Zafiro Alfa]]
+| y = x
+| rubí omega = * '''[[Evento Pokémon|Evento]]:''' Repartido por evento ([[#Eventos|ver más abajo]])
+* '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Zafiro Alfa]]
+| zafiro alfa = * '''[[Pokémon salvaje|Salvaje]]:''' [[Malvamar]] (solo uno; se necesita la [[campana oleaje]])
+* '''[[Evento Pokémon|Evento]]:''' Repartido por evento ([[#Eventos|ver más abajo]])
+| sol = * '''[[Banco de Pokémon]]:''' Transferir desde videojuegos anteriores
+*'''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Ultraluna]]
+| luna = sol
+| ultrasol = *'''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Ultraluna]]
+| ultraluna = *'''[[Ultraumbral]]:''' Acceder desde un ultraumbral de color azul (solo uno)
+| espada = * '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Escudo]]
+| escudo = * '''[[Aventura Dinamax]]''' {{NC}}
+| diamante brillante = * '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Perla Reluciente]]
+| perla reluciente = * '''[[Pokémon salvaje|Salvaje]]:''' [[Sala de la Tormenta]] del [[Parque Hansa]] (solo uno; se necesita la [[losa tormenta]])
+| escarlata = * '''[[Pokémon salvaje|Salvaje]]:''' [[Mar Septentrional de Paldea]] (solo uno; se necesita la [[galleta Lugia]]) {{EDI}}
+| púrpura = escarlata  
+}}
+
+=== Otros videojuegos ===
+{{Localización en otros videojuegos
+| generación = 2
+| mm1 = * '''[[Pokémon salvaje|Salvaje]]:''' [[Zanja Argéntea]] (P99)
+* '''[[Zona de recreo]]:''' [[Corriente Marina]]
+| mm2 = * '''[[Pokémon salvaje|Salvaje]]:''' [[Mar Circundante]] (P18, con [[losa secreta]] o pieza enigma)
+| mm3 = * '''Historia:''' Misión (Ruinas Pleamar, se encontrará en el tablón oscuro de la izquierda, solo a veces)
+| mmm = * Se une en el territorio [[Santuario Marino]] tras conectar con [[Zapdos]]
+| ranger3 = * [[Mar del Este]]: Gruta submarina, tras capturar los 300 Pokémon del [[Lista de Pokémon del Directorio Ranger de Oblivia|Directorio Ranger]]
+| link = 
+| linkbattle = * [[Isla de la Premura]]: Fase 06
+| shuffle = 
+| xd = * Arrebatar a [[Avavil]] en [[Isla Tempesta]]
+| rumble3ds = * Playa (como jefe secreto) (en un 5% de los casos)
+| rumbleu = * [[Almacén Secreto]]: El enemigo en casa (recompensa por cumplir todas las misiones)
+| rumbleworld = * [[Islas Plateadas]]: Océano Embravecido (santuario)
+| rumblerush = * [[Mar de Lugia]] y [[Mar de Charizard (La isla de Charizard y Lugia)]]
+| picross = * [[Lista de niveles de Pokémon Picross#Zona 21|Zona 21]]: Nivel 21-12
+| aventuraentreteclas = * Aguas de la M (tras eliminar todas las olas)
+| new snap = * [[Fosa de Lensis]]: Fondo Marino
+| smile = * Montaña
+}}
+
+=== Eventos ===
+En los siguientes eventos se ha repartido un Lugia:
+
+{| class="tabpokemon"
+|- class="enlacesblancos"
+! Generación
+! Juego
+! Pokémon
+! Evento
+! Región
+! Fechas
+|-
+| {{gen|2}}
+| {{OPC}}
+| {{I|Lugia}}
+| [[Lista de eventos de la primera y segunda generación|Lugia variocolor del Pokémon Center de NY]]
+| Estados Unidos
+| Del 15 al 21 de noviembre del 2002<br/>y del 6 al 12 de diciembre del 2002
+|-
+| rowspan="9" | {{gen|3}}
+| rowspan="9" | {{RZE}}/{{RFVH}}
+| rowspan="9" | {{I|Lugia}}
+| rowspan="9" | [[Lista de eventos de la tercera generación|Evento de Lugia del 10 aniversario]]
+| Italia
+| Del 23 al 25 de junio del 2006
+|-
+|
+|
+|-
+| España
+| Del 27 de junio al 27 de agosto del 2006
+|-
+|
+|
+|-
+| Alemania
+| Del 24 de septiembre al 5 de noviembre del 2006
+|-
+|
+|
+|-
+| Francia
+| 26 de septiembre del 2006
+|-
+|
+|
+|-
+| Reino Unido
+| Del 14 de octubre al 19 de noviembre del 2006
+|-
+| {{gen|6}}
+| {{XY}}/{{ROZA}}
+| {{I|Lugia}}
+| [[Lista de eventos de la sexta generación#Pikachu, Pancham, Lugia y Latios 7-Eleven|Lugia 7-Eleven]]
+| Japón
+| Del 1 al 16 de agosto del 2015
+|-
+| {{gen|6}}
+| {{XY}}/{{ROZA}}
+| {{I|Lugia}}
+| [[Lista de eventos de la sexta generación|Lugia Centro Pokémon]]
+| Japón
+| Del 7 al 13 de septiembre del 2015
+|-
+| {{gen|7}}
+| {{SL}}/{{USUL}}
+| {{I|Lugia}}
+| [[Festival de Pokémon legendarios#Lugia o Ho-Oh|Lugia o Ho-Oh]]
+| Europa
+| Del 2 de noviembre del 2018 al 25 de noviembre del 2018
+|-
+| {{gen|7}}
+| {{SL}}/{{USUL}}
+| {{I|Lugia}}
+| [[Festival de Pokémon legendarios#Lugia o Ho-Oh|Lugia o Ho-Oh]]
+| America
+| Del 2 de noviembre del 2018 al 25 de noviembre del 2018
+|-
+| {{gen|7}}
+| {{SL}}/{{USUL}}
+| {{I|Lugia}}
+| [[Lista de eventos de la séptima generación#Lugia del Viento de la P21|Lugia del Viento de la P21]]
+| Japón
+| Del 13 de abril del 2018<br/>al 12 de julio del 2018
+|}
+
+== Movimientos ==
+Lugia puede aprender los siguientes [[movimiento|movimientos]]:
+
+=== Subiendo de nivel ===
+
+<tabbertransclude>
+Anexo:Lugia/Movimientos por nivel/EP|Escarlata y Púrpura
+Anexo:Lugia/Movimientos por nivel/DBPR|Diamante Brillante y Perla Reluciente
+Anexo:Lugia/Movimientos por nivel/G8|Espada y Escudo
+Anexo:Lugia/Movimientos por nivel/G7|Sol, Luna, Ultrasol y Ultraluna
+Anexo:Lugia/Movimientos por nivel/G6|X, Y, Rubí Omega y Zafiro Alfa
+Anexo:Lugia/Movimientos por nivel/G5|Negro, Blanco, Negro 2 y Blanco 2
+Anexo:Lugia/Movimientos por nivel/HGSS|Oro HeartGold y Plata SoulSilver
+Anexo:Lugia/Movimientos por nivel/DPPt|Diamante, Perla y Platino
+Anexo:Lugia/Movimientos por nivel/G3|Rubí, Zafiro, Esmeralda, Rojo Fuego y Verde Hoja
+Anexo:Lugia/Movimientos por nivel/G2|Oro, Plata y Cristal
+</tabbertransclude>
+
+=== MT, DT y MO ===
+
+{{Pokémon aprendizaje MT
+| gen2 = MT02, MT03, MT05, MT06, MT07, MT08, MT09, MT10, MT11, MT13, MT14, MT15, MT16, MT17, MT18, MT19, MT20, MT21, MT23, MT24, MT25, MT26, MT27, MT29, MT30, MT31, MT32, MT34, MT35, MT37, MT39, MT42, MT43, MT44, MT47, MT50, MO02, MO03, MO04, MO06, MO07
+| gen3 = MT03, MT04, MT05, MT06, MT07, MT10, MT11, MT13, MT14, MT15, MT16, MT17, MT18, MT19, MT20, MT21, MT23, MT24, MT25, MT26, MT27, MT29, MT30, MT32, MT33, MT34, MT37, MT40, MT42, MT43, MT44, MT47, MT48, MO02, MO03, MO04, MO06, MO07, MO08
+| gen4 = MT03, MT04, MT05, MT06, MT07, MT10, MT11, MT13, MT14, MT15, MT16, MT17, MT18, MT19, MT20, MT21, MT23, MT24, MT25, MT26, MT27, MT29, MT30, MT32, MT33, MT34, MT37, MT40, MT42, MT43, MT44, MT47, MT48, MT51, MT55, MT57, MT58, MT59, MT68, MT70, MT72, MT73, MT77, MT82, MT83, MT85, MT87, MT90, MO02, MO03, MO04, MO05DPPT, MO05HGSS, MO06, MO07
+| gen5 = MT03, MT04, MT05, MT06, MT07, MT10, MT11, MT13, MT14, MT15, MT16, MT17, MT18, MT19, MT20, MT21, MT24, MT25, MT26, MT27, MT29, MT30, MT32, MT33, MT37, MT40, MT42, MT44, MT48, MT49, MT57, MT58, MT68, MT70, MT73, MT77, MT78, MT82, MT85, MT87, MT90, MT94, MO02, MO03, MO04, MO05, MO06
+| gen6 = MT03, MT04, MT05, MT06, MT07, MT10, MT11, MT13, MT14, MT15, MT16, MT17, MT18, MT19, MT20, MT21, MT24, MT25, MT26, MT27, MT29, MT30, MT32, MT33, MT37, MT40, MT42, MT44, MT48, MT49, MT51, MT57, MT58, MT68, MT70, MT73, MT77, MT78, MT82, MT85, MT87, MT88, MT90, MT94XY, MT94ROZA, MT100, MO02, MO03, MO04, MO05, MO06, MO07
+| gen7 = MT03, MT04, MT05, MT06, MT07, MT10, MT11, MT13, MT14, MT15, MT16, MT17, MT18, MT19, MT20, MT21, MT24, MT25, MT26, MT27, MT29, MT30, MT32, MT33, MT37, MT40, MT42, MT44, MT48, MT49, MT51, MT57, MT58, MT68, MT73, MT76, MT77, MT78, MT82, MT85, MT87, MT88, MT90, MT94, MT98, MT100
+| gen8 = MT06, MT08, MT09, MT14, MT17, MT18, MT19, MT21, MT24, MT25, MT27, MT28, MT30, MT32, MT33, MT34, MT35, MT36, MT39, MT40, MT41, MT44, MT45, MT46, MT55, MT64, MT71, MT76, MT81, MT95, DT01, DT03, DT04, DT05, DT06, DT08, DT09, DT10, DT11, DT16, DT20, DT25, DT26, DT27, DT31, DT33, DT34, DT38, DT40, DT42, DT49, DT62, DT67, DT69, DT74, DT89
+| dbpr = MT03, MT04, MT05, MT07, MT11, MT13, MT14, MT15, MT16, MT17, MT18, MT19, MT20, MT23, MT24, MT25, MT26, MT29, MT30, MT32, MT33, MT34, MT37, MT40, MT42, MT44, MT47, MT48, MT51, MT55, MT57, MT58, MT59, MT68, MT70, MT72, MT73, MT77, MT82, MT83, MT85, MT87, MT90, MT94, MT95, MT96, MT97, MT98, MT99
+| gen9 = MT001, MT006, MT007, MT011, MT014, MT022, MT023, MT025, MT027, MT032, MT034, MT040, MT044, MT046, MT047, MT049, MT050, MT051, MT054, MT059, MT065, MT066, MT070, MT074, MT075, MT077, MT085, MT092, MT097, MT098, MT099, MT103, MT109, MT110, MT111, MT113, MT114, MT115, MT117, MT120, MT123, MT126, MT129, MT130, MT133, MT135, MT142, MT143, MT149, MT152, MT160, MT163, MT164, MT166, MT171, MT193, MT197, MT200, MT203, MT204, MT208, MT217, MT224, MT228
+}}
+
+=== Tutor ===
+Con la ayuda de un [[tutor de movimientos]] Lugia es capaz de aprender:
+
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | Edición
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| {{Cr}}
+| [[Rayo]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{Cr}}
+| [[Rayo hielo]]
+| {{t|hielo}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Comesueños]]
+| {{t|psíquico}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Doble filo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Golpe cuerpo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Mimético]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Onda trueno]]
+| {{t|eléctrico}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Sustituto]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}
+| [[Aguante]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| {{E}}
+| [[Más psique]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{E}}/{{XD}}
+| [[Contoneo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{N2B2}}
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}
+| [[Bofetón lodo]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}
+| [[Rapidez]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{XD}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Viento hielo]]
+| {{t|hielo}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{XD}}
+| [[Pesadilla]]
+| {{t|fantasma}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}
+| [[Aire afilado]]
+| {{t|volador}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{Pt}}/{{HGSS}}
+| [[Buceo]]
+| {{t|agua}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}}
+| [[Ciclón]]
+| {{t|dragón}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{Pt}}/{{HGSS}}
+| [[Poder pasado]]
+| {{t|roca}}
+| {{clase|especial}}
+| {{cualidad|dureza}}
+|-
+| {{Pt}}/{{HGSS}}
+| [[Viento aciago]]
+| {{t|fantasma}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Acua cola]]
+| {{t|agua}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Cabeza de hierro]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Cabezazo zen]]
+| {{t|psíquico}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Doble rayo]]
+| {{t|bicho}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Tierra viva]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Truco]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{HGSS}}
+| [[Golpe cabeza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Ataque aéreo]]
+| {{t|volador}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Viento afín]]
+| {{t|volador}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| {{N2B2}}
+| [[Respiro]]
+| {{t|volador}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Cola férrea]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Gigadrenado]]
+| {{t|planta}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Intercambio]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Pulso dragón]]
+| {{t|dragón}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Vozarrón]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Zona extraña]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Hidropulso]]
+| {{t|agua}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Onda voltio]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{USUL}}
+| [[Aguzar]]
+| {{t|normal}}
+| {{clase|estado}}
+| -
+|-
+| {{USUL}}
+| [[Despejar]]
+| {{t|volador}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| {{USUL}}
+| [[Telequinesis]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{EpEc}}
+| [[Ala bis]]
+| {{t|volador}}
+| {{clase|físico}}
+| -
+|-
+| {{EpEc}}
+| [[Ráfaga escamas]]
+| {{t|dragón}}
+| {{clase|físico}}
+| -
+|}
+
+=== Movimientos de huevo ===
+Lugia no aprende ningún [[movimiento de huevo]] porque no puede criar.
+
+=== Movimientos especiales ===
+{| class="movespecial sortable"
+|- class="enlacesblancos"
+! class="ejemplo" | Forma de aprendizaje
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| En [[Pokémon XD: Tempestad oscura|Pokémon XD]], al capturar al Lugia Oscuro del [[Maestro Avavil]] y completar su purificación.
+| [[Psicoataque]]
+| {{t|psíquico}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+|-
+| En [[Pokémon XD: Tempestad oscura|Pokémon XD]], al capturar al Lugia Oscuro del [[Maestro Avavil]] y completar su purificación
+| [[Danza pluma]]
+| {{t|volador}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+|}
+
+== Características de combate ==
+Las [[características]] de Lugia son:
+
+{{Características
+| PS = 106
+| Ataque = 90
+| Defensa = 130
+| At. especial = 90
+| Def. especial = 154
+| Velocidad = 110
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 0
+| PEDe = 3
+| PEV = 0
+}}
+
+== Debilidades y resistencias ==
+Estas son las debilidades y resistencias de Lugia:
+{{Debilidades y resistencias
+| tipo1 = Psíquico
+| tipo2 = Volador
+}}
+
+== Iconos ==
+Estos son los iconos de Lugia:
+
+{{Galería iconos
+| nombre = Lugia
+| generación = 2
+| G2 = 34
+| EpEc = Sí
+| DBPR = Sí
+| EP = Sí
+| HOME = 3.2.1
+}}
+
+== Sprites ==
+Estos son los sprites de Lugia:
+
+{{Galería sprites
+| nombre = Lugia
+| generación = 2
+| sexo = no
+}}
+
+== Capturas del modelo 3D ==
+Estas son las capturas del modelo 3D de Lugia:
+{{Galería modelos
+| nombre = Lugia
+| EpEc = Sí
+| DBPR = Sí
+| EP = Sí
+}}
+
+== Otras apariciones ==
+=== En el anime ===
+{{Pokémon OA|Silueta de Lugia.png|212|209|[[Ash Ketchum|Ash]], [[Misty (anime)|Misty]] y [[Brock (anime)|Brock]] caen del barco en el que viajaban por culpa del [[Equipo Rocket/Team Rocket (anime)]]. En el agua, la silueta de Lugia se puede apreciar durante unos segundos. No tiene mayor intervención.|Debut=Sí}}
+{{Pokémon OA|Lugia bebé.png|222|219|Los protagonistas se encuentran con [[Óliver]], un chico que un día fue rescatado por una cría de Lugia (Silver), y a partir de entonces fueron amigos. El padre de Silver le visita a menudo, y se encarga de alimentarle.|AP=Silver (Lugia)}}
+{{Pokémon OA|Lugia (3).png|222|219|Otro Lugia aparece en este episodio. Es el padre de la cría anterior. Ambos corren peligro, ya que el [[Equipo Rocket/Team Rocket (anime)]] anda tras ellos.|AP=Lugia (Islas Remolino)}}
+{{Pokémon OA|Recuerdo de Lugia.jpg|612|605|Apareció en una ilusión de [[Jessie]].}}
+{{Pokémon OA|Lugia.png|1091|1082|Aparece en el puerto de [[Ciudad Carmín]], donde es enfrentado por varios entrenadores que no consiguen causarle daño alguno. Luego les da un recorrido a [[Ash Ketchum|Ash]] y [[Goh]] sobre su espalda, preocupándose por su seguridad.|AP = Lugia (serie Viajes Pokémon)}}
+{{Pokémon OA|Mew transformado en Lugia.png|1109|1097|[[Mew (anime)|Mew]] se transforma en Lugia para liberar a los Pokémon de [[Ash Ketchum|Ash]], [[Goh]] y [[Chloe Cerise/Cerezo|Chloe]] que el [[Equipo Rocket/Team Rocket (anime)]] había secuestrado.}}
+{{Pokémon OA|Lugia.png|1135|1123|Aparece durante la presentación del episodio junto a otros Pokémon voladores.}}
+{{Pokémon OA|Silueta de Lugia.png|1142|1130|Aparece la silueta de un Lugia al final del episodio junto a las de otros [[Pokémon legendario]]s.}}
+
+=== En las películas ===
+{{Pokémon OAP|Lugia.png|02|Es el protagonista de la película, en la cual aparece para salvar el mundo porque las [[Aves legendarias (segunda película)|aves legendarias]] se estaban enfrentando entre ellas.|AP = Lugia (segunda película)}}
+{{Pokémon OAP|Lugia.png|06|Aparece al comienzo de la película como uno de los Pokémon que viven en el mar.}}
+{{Pokémon OAP|Marina.png|09|Aparece en la introducción de la película volando cerca de [[Marina (Johto)|Marina]].}}
+{{Pokémon OAP|Lugia.png|10|Lugia es uno de los Pokémon que aparece brevemente en la introducción de la película, en un homenaje a todos los Pokémon que han protagonizado las anteriores películas.}}
+{{Pokémon OAP|Lugia.png|11|Lugia es uno de los Pokémon que aparece brevemente en la introducción de la película junto muchos otros Pokémon de [[tipo Volador]].}}
+{{Pokémon OAP|Lugia.png|12|Lugia aparece al principio de la película como uno de los Pokémon que habitan en las profundidades marinas.}}
+{{Pokémon OAP|Pokémon voladores.png|13|Es uno de los Pokémon que aparece en el inicio de la película junto a varios Pokémon de [[tipo Volador]].}}
+{{Pokémon OAP|Lugia.png|18|Es uno de los Pokémon invocados por [[Hoopa (anime)|Hoopa]] para detener a Hoopa desatado, aunque es devuelto a su mundo por el segundo.}}
+{{Pokémon OAP|El poder de uno.png|20|Aparece al final de la película junto a otros Pokémon de la película {{P|02|El poder de uno|Igual}}.}}
+{{Pokémon OAP|Lugia.png|21|Este Pokémon tiene un festival dedicado a su nombre en [[Ciudad Fula/Mistral]], aparece al final y ayuda a apagar un incendio.}}
+
+=== En otras animaciones ===
+{{Pokémon OAOA|GEN|01|Lugia.png|Aparece en [[Ciudad Iris]] durante el combate del [[Pikachu]] de [[Rojo (personaje)|Rojo]] con unos [[Wooper]] [[Pokémon salvaje|salvajes]].}}
+{{Pokémon OAOA|EVO|07|Lugia.png|Aparecen en el mar alrededor de las [[Islas Remolino]].}}
+{{Pokémon OAOA|TAM|01|Lugia.jpg|Una entrenadora usa a Lugia y [[Archeops]] para combatir en el [[Juego de Cartas Coleccionables Pokémon]] contra un [[Flaaffy]] y [[Miraidon]].}}
+{{Pokémon OAOA|VOLT|12||Miku y [[Luxray]] encuentran un Lugia cerca de la costa.|VOLT12.png}}
+{{Pokémon OAOA|VHIGH|05|Lugia, Ho-Oh y Suicune.png|Un Lugia aparece junto a [[Hatsune Miku]], representando a [[Pokémon Plata]] como su mascota.}}
+{{Pokémon OAOA|TAJCC|02|Lira se encuentra con Lugia.png|Aparece un Lugia [[Pokémon salvaje|salvaje]] atravesando una cascada en una cueva, hasta encontrarse frente a [[Lira]].}}
+
+=== En el manga ===
+{{Pokémon OAM|PMS146.jpg|144|Aparece por primera vez, como el protector de los mares.|AP = Lugia (Pocket Monsters Special)}}
+{{Pokémon OAM2|PV001 Lugia en Ciudad Carmín.png|PV001|Aparece en [[Ciudad Carmín]].|AP = Lugia (serie Viajes Pokémon)}}
+{{Pokémon OAM2|MP18 Lugia.png|MP18|Es llamado por [[Hoopa (anime)|Hoopa]].}}
+{{Pokémon OAM2|MP20-00 Lugia.png|MP21|Es mencionado por [[Margo/Marga]], ya que protege la ciudad.}}
+{{Pokémon OAM2|ETP20 Lugia.png|ETP20|{{ETP|Ash Ketchum|Ash}} y [[Gary Oak|Gary]] tienen un combate contra un Lugia.}}
+{{Pokémon OAM2|GB19 Lugia.png|GB19|Primero aparece como un recuerdo y al final cuando es llamado por el [[ala plateada]].}}
+
+=== En los videojuegos ===
+* En '''[[Pokémon Oro y Pokémon Plata|Pokémon Plata]]''' y su remake '''[[Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Pokémon Plata SoulSilver]]''' Lugia es la mascota de ambos juegos.
+* En '''[[Pokémon XD: Tempestad oscura]]''' es transformado en un [[Pokémon oscuro]] bajo el nombre de [[Lugia oscuro]], también llamado "XD001". Se captura en [[Isla Tempesta]] al [[nivel]] 50, junto con las otras 3 [[aves legendarias]]. Después de ser purificado sabe dos ataques que normalmente no sabe de ningún otro modo: [[psicoataque]], [[danza pluma]], los otros dos son [[terremoto]] e [[hidrobomba]].
+
+<gallery widths="200px">
+Archivo:Lugia Plata.png|Lugia en la carátula de [[Pokémon Oro y Pokémon Plata|Pokémon Plata]].
+Archivo:Lugia Plata SoulSilver.png|Lugia en la carátula de [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Pokémon Plata SoulSilver]].
+Archivo:Lugia oscuro.png|[[Lugia oscuro]] en [[Pokémon XD: Tempestad oscura]].
+Archivo:Lugia en Pokémon Mundo Misterioso.png|Lugia en [[Pokémon Mundo misterioso: Equipo de rescate rojo y Equipo de rescate azul]].
+Archivo:Art Lugia MM3D.png|Lugia en [[Pokémon Mundo misterioso: Portales al infinito]].
+</gallery>
+
+* En '''[[Pokémon Masters EX]]''', Lugia forma una [[Pareja de compis]] con [[Eco (Masters EX)|Eco (Traje S)]].
+* En '''[[Pokémon Café ReMix]]''', Lugia es uno de los Pokémon disponibles que pueden ser [[Lista de Pokémon disponibles en Pokémon Café ReMix|encargados]].
+
+<gallery widths="200px">
+Archivo:Lugia Pokémon Ranger 3.png|Lugia en [[Pokémon Ranger: Trazos de luz]].
+Archivo:Glifo Ranger Lugia.png|[[Glifo Ranger]] de Lugia.
+Archivo:Lugia Masters.png|Lugia en [[Pokémon Masters EX]].
+Archivo:Artwork Lugia evento legendario 2018.png|Primera imagen de Lugia en el [[Festival de Pokémon legendarios]].
+Archivo:Artwork de la distribución de Lugia del Festival de Pokémon legendarios.png|Segunda imagen de Lugia en el Festival de Pokémon legendarios.
+Archivo:Lugia Café Mix.png|Lugia en [[Pokémon Café ReMix]].
+</gallery>
+
+==== En la [[Super Smash Bros. (serie)|serie Super Smash Bros.]] ====
+{{SmashPedia}}
+* Lugia aparece en [[Super Smash Bros. Melee]] en las Poké Balls usando [[aerochorro]]. También aparece como trofeo.
+
+'''Información del trofeo en Melee:'''
+:''Las aguas de las [[Islas Remolino]] son el hogar de este legendario pájaro Pokémon. Lugia vive tranquilamente en las más profundas simas abisales por una buena razón: sus poderes de tipo psíquico y volador combinados son tan fuertes que resultan extremadamente peligrosos. Los movimientos especiales de esta colosal criatura incluyen el destructivo ataque aéreo llamado [[Aerochorro]].''
+::*''Pokémon Ediciones Oro y Plata.''
+
+<gallery widths="170px">
+Archivo:Lugia SSBM.png|Lugia en SSBM.
+Archivo:Trofeo Lugia SSBM.png|Trofeo de Lugia en Melee.
+</gallery>
+
+*Lugia aparece en [[Super Smash Bros. Brawl]] en las Poké Balls usando [[aerochorro]]. También aparece como trofeo y pegatina.
+
+'''Información del trofeo en Brawl:'''
+:''Un Pokémon Buceo legendario, también conocido como ''El guardián de los mares''. Tiene la impresionante habilidad de controlar el viento. Suele pasar el tiempo reposando en el fondo del océano. Es muy poderoso en todos los sentidos, pero su [[Aerochorro]] destaca especialmente. Bate las alas con fuerza para centrar su ataque en el punto débil del rival.''
+::*''GB: Pokémon Oro/Plata''.
+::*''GB: Pokémon Cristal''.
+
+<gallery widths="170px">
+Archivo:Aerochorro SSBB.jpg|Lugia en SSBB.
+Archivo:Trofeo de Lugia SSBB.png|Trofeo de Lugia en Brawl.
+Archivo:Pegatina Lugia SSBB.jpg|Pegatina de Lugia.
+</gallery>
+
+* En [[Super Smash Bros. para Nintendo 3DS y Wii U]] aparece de las Poké Balls y Master Balls usando [[aerochorro]]. También aparece como trofeo.
+
+'''Información del trofeo en SSB4 para Nintendo 3DS y Wii U:'''
+:''Pese a ser de tipo Psíquico y Volador, Lugia duerme en el fondo del mar. Dicen que si moviese las alas al despertarse, causaría una tormenta de 40 días. Nadie sabe si eso es cierto, pero a la vista de sus ataques no es una idea descabellada. Vuela tras el escenario y crea un poderoso golpe de viento con su ataque Aerochorro.''
+::*''GB: Pokémon Oro y Pokémon Plata (4/2001)''
+::*''NDS: Pokémon Oro HeartGold y Plata SoulSilver (3/2010)''
+
+<gallery widths="170px">
+Archivo:Lugia usando aerochorro en SSB4 Wii U.png|Lugia usando aerochorro en SSB4.
+Archivo:Trofeo de Lugia SSB4 (Wii U).png|Trofeo de Lugia en SBB4 para Wii U.
+Archivo:Trofeo de Lugia SSB4 (3DS).png|Trofeo de Lugia en SBB4 para Nintendo 3DS.
+</gallery>
+
+=== En el JCC ===
+{{AP|Lugia (TCG)}}
+{{AP|Lugia (TCG Pocket)}}
+
+=== En forma de productos ===
+<gallery widths="200px">
+Archivo:Figura de Lugia SoulSilver.jpg|Figura exclusiva de Lugia de [[Pokémon SoulSilver]].
+Archivo:Lugia TFG.jpg|Figura de Lugia de [[Pokémon Trading Figure Game]].
+Archivo:Camiseta de Lugia en Pokémon 151.png|Camiseta de Lugia de [[Pokémon 151|POKéMON 151]].
+</gallery>
+
+==== Automóvil ====
+[[Archivo:Lugia PT Cruiser.JPG|thumb|'''Lugia PT Cruiser''']]
+El '''Lugia PT Cruiser''' es un automóvil [[wikipedia:es:Chrysler PT Cruiser|Chrysler]] creado en 1999 para Nintendo (cuando salió [[Pokémon Oro y Plata]] al mercado), en honor al mismo Lugia<ref>[http://gameboy.ign.com/articles/085/085323p1.html Más imágenes de Lugia PT Cruiser] (en inglés).</ref>. 
+
+El vehículo tiene la mayoría de las características de Lugia:
+* La cola.
+* Las alas, pintadas en las puertas.
+* Las placas de su espalda en el techo.
+* Los ojos, pintados en los faros.
+
+Los autos con motivo de la salida de [[Pokémon Oro y Plata]] incluían en el maletero un televisor con "[[Hey You, Pikachu!]]" y "[[Pokémon Stadium 2]]" para [[Nintendo 64]], como también las versiones en inglés de los juegos Pokémon Oro y Plata.
+
+En 2003, en motivo de la salida de [[Pokémon Rubí y Zafiro]], [[Nintendo]] creó un concurso<ref>[http://www.pokemon-games.com/pokemonrocks_over.jsp Página oficial del concurso Pokémon Rocks] (en inglés).</ref> en el que los que querían participar debían crear letras para canciones Pokémon, grabarlas y enviarlas a Nintendo. Los ganadores podían obtener un Lugia PT Cruiser, entre otros objetos Pokémon.
+
+== Imágenes ==
+<gallery widths="220px">
+Archivo:Artwork evento Pokémon legendarios 2018.png|Ilustración del [[Festival de Pokémon legendarios]].
+Archivo:Artwork Pokémon legendarios P18.png|Ilustración de varios [[Pokémon legendario]]s aparecidos en la [[P18]].
+</gallery>
+
+== Curiosidades ==
+* Lugia fue diseñado por [[Takeshi Shudō]] para la [[P02|segunda película]]<ref>[http://lavacutcontent.com/takeshi-shudo-ending-pokemon/ Traducción del Blog de Takeshi Shudō donde lo explica].</ref>, y posteriormente fue incluido en los juegos, siendo un [[Pokémon adelantado]].
+* Lugia es de [[tipo Psíquico|Psíquico]]/[[tipo Volador|Volador]], sin embargo, pasa todo el tiempo sumergido bajo el agua, motivo por el cual es llamado ''El Guardián de los Mares'', sin ser de [[tipo Agua]].
+* Se supone que Lugia al ir bajo el agua cierra las placas de su espalda; sin embargo, en el inicio de [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Pokémon Plata SoulSilver]], tiene las placas abiertas.
+* Lugia no puede criar porque es un Pokémon legendario, sin embargo, en el [[anime]], hubo un {{Imagen pop-up|imagen = EP222 Lugia bebé.png|ver = Lugia bebé.}}
+* En el [[EP1091]], en el cual [[Ash Ketchum|Ash]] comienza su viaje en la [[serie Viajes Pokémon]], aparece [[Lugia (serie Viajes Pokémon)|Lugia]], emulando la aparición de [[Ho-Oh (anime)|Ho-Oh]] en el [[EP001]], cuando Ash comenzó su viaje por [[Kanto]].
+
+== En otros idiomas ==
+*'''Alemán:''' Lugia
+*'''Chino simplificado:''' {{idioma|zh|洛奇亚|Luòqíyà}}
+*'''Chino tradicional:''' {{idioma|zh|洛奇亞|Lokkèih'a}}
+*'''Coreano:''' {{idioma|ko|루기아|Rugia}}
+*'''Francés:''' Lugia
+*'''Italiano:''' Lugia
+
+== Anotaciones ==
+<references />
+
+{{Legendario}}
+
+[[Categoría:Pokémon adelantados]]
+
+[[de:Lugia]]
+[[en:Lugia (Pokémon)]]
+[[fr:Lugia]]
+[[it:Lugia]]
+[[ja:ルギア]]
+[[zh:洛奇亚]]

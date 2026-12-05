@@ -189,7 +189,7 @@ test("extrae las fixtures sin peticiones, compacta bloques y borra los JSON sobr
   registrarLugares(dirData, dirPublic)
   await ejecutarGate()
   const fallos = log.mock.calls.map(({ arguments: args }) => String(args[0])).filter((linea) => linea.startsWith("✗"))
-  assert.deepEqual(fallos, ["✗ lugares · recuentos"])
+  assert.deepEqual(fallos, ["✗ lugares · recuentos", "✗ orre · oscuros", "✗ orre · casos fijos"])
 })
 
 test("una página ausente conserva los JSON y el índice de la extracción anterior", async (t) => {

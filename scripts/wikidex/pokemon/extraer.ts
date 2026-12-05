@@ -20,6 +20,7 @@ import type { CorreccionRegional } from "./conflictos"
 import { juegosDeSufijo } from "./comun"
 import { parsearEspecie, stats1 } from "./especie"
 import type { EntradaEspecie } from "./especie"
+import { leerEspeciales } from "./especiales"
 import { parsearEvolucion } from "./evolucion"
 import { FORMAS, formaPorTexto } from "./formas"
 import type { FormaDef } from "./formas"
@@ -155,12 +156,13 @@ export async function extraerPokemon(op: OpcionesExtraccion = {}): Promise<{ pet
       const base = especie.pokemon.find((p) => p.slug === p.especie)!
       const evolucion = parsearEvolucion(e, ctx, especies, objetos, api)
       const obtencion = parsearObtencion(e, ctx, lugares, base.generacion)
+      const especiales = leerEspeciales(e.wikitext, resolver)
       const subsPagina = subsDe.get(e.titulo) ?? []
       for (const p of especie.pokemon) {
         const def = FORMAS[p.especie]?.find((d) => d.slug === p.slug) ?? null
         const r = parsearAprendizaje(e, def, subs, mt, resolver, existenciaDe(api, p.especie, def, subsPagina), p.generacion)
         avisos.push(...r.avisos)
-        pokemon.push({ ...p, evolucion, obtencion: p.slug === p.especie ? obtencion : null, movimientos: r.movimientos })
+        pokemon.push({ ...p, evolucion, obtencion: p.slug === p.especie ? obtencion : null, movimientos: r.movimientos, especiales })
       }
     }
     pokemon.sort((a, b) => a.nacional - b.nacional || a.formas.findIndex((f) => f.slug === a.slug) - b.formas.findIndex((f) => f.slug === b.slug))
