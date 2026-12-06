@@ -1,0 +1,68 @@
+{| class="movnivel"
+|- class="enlacesblancos"
+! class="nivel" | Nivel
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| 1
+| [[Arañazo]]
+| {{t|normal|E}}
+| {{clase|físico|HGSS}}
+| {{cualidad|dureza|E}}
+|-
+| 1
+| [[Gruñido]]
+| {{t|normal|E}}
+| {{clase|estado|HGSS}}
+| {{cualidad|dulzura|E}}
+|-
+| 7
+| [[Ascuas]]
+| {{t|fuego|E}}
+| {{clase|especial|HGSS}}
+| {{cualidad|dulzura|E}}
+|-
+| 13
+| [[Pantalla de humo]]
+| {{t|normal|E}}
+| {{clase|estado|HGSS}}
+| {{cualidad|ingenio|E}}
+|-
+| 19
+| [[Furia]]
+| {{t|normal|E}}
+| {{clase|físico|HGSS}}
+| {{cualidad|carisma|E}}
+|-
+| 25
+| [[Cara susto]]
+| {{t|normal|E}}
+| {{clase|estado|HGSS}}
+| {{cualidad|dureza|E}}
+|-
+| 31
+| [[Lanzallamas]]
+| {{t|fuego|E}}
+| {{clase|especial|HGSS}}
+| {{cualidad|carisma|E}}
+|-
+| 37
+| [[Cuchillada]]
+| {{t|normal|E}}
+| {{clase|físico|HGSS}}
+| {{cualidad|carisma|E}}
+|-
+| 43
+| [[Furia dragón]]
+| {{t|dragón|E}}
+| {{clase|especial|HGSS}}
+| {{cualidad|carisma|E}}
+|-
+| 49
+| [[Giro fuego]]
+| {{t|fuego|E}}
+| {{clase|especial|HGSS}}
+| {{cualidad|belleza|E}}
+|}

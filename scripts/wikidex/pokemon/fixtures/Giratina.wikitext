@@ -1,0 +1,760 @@
+{{Cuadro Pokémon
+| nombre = Giratina
+| nombrejaponés = {{ja|ギラティナ|Giratina}} (Giratina)
+| númerosinnoh = 210<ref>Solo en [[Pokémon Platino]], gracias a la [[Lista de Pokémon según la Pokédex de Sinnoh#Expansión de Pokémon Platino|expansión de la Pokédex]].</ref>
+| númeronacional = 487
+| nacionalanterior = Regigigas
+| nacionalsiguiente = Cresselia
+| sinnohanterior = Absol
+| númerohisui = 237
+| hisuianterior = Palkia
+| hisuisiguiente = Arceus
+| pronunciación = /gui.ra.'ti.na/
+| categoría = Renegado
+| tipo1 = Fantasma
+| tipo2 = Dragón
+| habilidad1 = [[Presión]]<sup class="explain" title="Forma modificada">FM</sup>
+| habilidad2 = [[Levitación]]<sup class="explain" title="Forma origen">FO</sup>
+| habilidad3 = [[Telepatía]]<sup class="explain" title="Forma modificada">FM</sup>
+| pesos = 750,0 kg<sup class="explain" title="Forma modificada">FM</sup><br>650,0 kg<sup class="explain" title="Forma origen">FO</sup>
+| alturas = 4,5 m<sup class="explain" title="Forma modificada">FM</sup><br>6,9 m<sup class="explain" title="Forma origen">FO</sup>
+| color = Negro
+| generación = Cuarta
+| forma corporal = 10
+| forma corporal raw= <sup class="explain" title="Forma modificada">FM</sup><br>[[Archivo:Figura 2.png|32px|link=Categoría:Pokémon de forma corporal 2]]<sup class="explain" title="Forma origen">FO</sup>
+}}
+'''Giratina''' ('''{{ja|ギラティナ|Giratina}} ''Giratina''''' en japonés) es un [[Pokémon legendario]] de [[tipo Fantasma]]/[[Tipo Dragón|Dragón]] introducido en la [[cuarta generación]]. Es el encargado de proteger el [[Mundo Distorsión]] y la mascota del videojuego [[Pokémon Platino]]. Forma parte del [[trío creador]].
+
+== Etimología ==
+Su nombre en todos los idiomas proviene de la palabra francesa ''guillotine'' (guillotina) y de la palabra española ''platina'', nombre en desuso para el elemento químico [[wikipedia:es:Platino|platino]].
+
+== Biología ==
+[[Archivo:Giratina en el mundo distorsión.png|thumb|left|185px|Giratina en el [[Mundo Distorsión]].]]
+[[Junichi Masuda]] ha mencionado en entrevistas que está basado en la [[wikipedia:es:Antimateria|antimateria]].
+
+Las viejas leyendas dicen que Giratina vive en un universo paralelo, del que es guardián. Este sitio se trata del [[Mundo Distorsión]], un lugar opuesto al mundo real, en donde las leyes desafían al sentido común y no hay distinción entre cielo y tierra. Este [[Pokémon legendario]] fue desterrado a este otro mundo por su comportamiento violento, aunque desde allí se dedica a observar el mundo real en silencio. En [[Hisui]] existe un dicho: "Cuanto mayor sea la luz, mayor será la oscuridad que esta engendre". Muchos creen que este dicho se refiere a este Pokémon.
+
+En ocasiones, emerge de forma temporal en ruinas o viejos cementerios del mundo real. 
+{{-|left}}
+
+=== Formas ===
+A partir de [[Pokémon Platino]], Giratina puede poseer 2 formas las cuales afectan a sus características y habilidades. La forma de Giratina cambia según gracias a la [[Griseoesfera/Griseosfera]]{{Sup/4|Pt}}{{Sup/8|DBPR}}, si está en el [[Mundo Distorsión]]{{Sup/4|Pt}} o gracias a la [[Gran Griseoesfera/Gran Griseosfera]]{{Sup/8|LPA}}{{Sup/9|EP}}:
+
+* '''Forma modificada''' ('''''Altered Forme''''' en inglés; '''{{ja|アナザーフォルム|Anazā Forumu}} ''Otra forma''''' en japonés): Es la forma habitual de Giratina en los videojuegos, pero realmente es una forma alterada en un intento de adaptarse a nuestro mundo. El Pokémon adquiere esta forma fuera del [[Mundo Distorsión]] o si estando en forma origen se usa sobre él fuera de combate una [[Gran Griseoesfera/Gran Griseosfera]]{{sup/8|LPA}}. En esta forma posee mayor [[defensa]] y [[defensa especial]] que [[Ataque (característica)|ataque]] y [[ataque especial]], y sus habilidades son [[Presión]] y [[Telepatía]]. Físicamente, las alas de Giratina son similares a las de un murciélago y su cuerpo de seis patas está basado en una mezcla entre dinosaurio y escolopendra. Posee un cuerpo segmentado de color gris, rojo y dorado; con púas doradas al final de sus patas y anillos alrededor de sus extremidades. Además posee dos alas negras con púas rojas que nacen en su espalda capaces de tomar varias formas. Presenta tres anillos dorados incompletos alrededor de su torso que coinciden con el color de su casco en forma de corona de su cabeza.
+
+* '''Forma origen''' ('''''Origin Forme''''' en inglés; '''{{ja|オリジンフォルム|Orijin Forumu}} ''Forma origen''''' en japonés): Es la forma verdadera de Giratina, que adquiere al llevar equipada una [[Griseoesfera/Griseosfera]]{{Sup/4|Pt}}<sup>-</sup>{{Sup/8|DBPR}}, al estar en el interior del [[Mundo Distorsión]]{{sup/4|Pt}}, al usar sobre él fuera de combate una [[Gran Griseoesfera/Gran Griseosfera]]{{sup/8|LPA}} o al llevar equipada la gran griseosfera{{Sup/9|EP}}. En esta forma posee mayor [[Ataque (característica)|ataque]] y [[ataque especial]] que [[defensa]] y [[defensa especial]], y su única habilidad es [[Levitación]]. En esta forma, Giratina pierde sus patas, siendo reemplazadas por púas doradas, y adquiere un cuerpo serpentino, pareciendo estar basado en la representación de la cultura hebrea de un [[wikipedia:es:Serafín|serafín]], serpientes doradas con seis alas. Las dos alas negras de Giratina se dividen en seis alas largas terminadas en una púa roja cada una. Además, la zona dorada de su cabeza se curva y eleva más, adquiriendo una apariencia más similar a una corona.
+
+{| class="radius10 evolucion" style="background:#CCC; margin:1em auto; border:1px solid #CCCCCC; font-size:90%; text-align:center;"
+| [[Archivo:Giratina modificada HOME.png|160px|Giratina forma modificada]]
+| class="flecha" rowspan="5" | {{O|Griseosfera|Ed=EP}} [[Griseoesfera/Griseosfera]]{{Sup/4|Pt}}<sup>-</sup>{{Sup/8|DBPR}}<br>En el [[Mundo Distorsión]]{{sup/4|Pt}}<br>{{O|Gran griseosfera}} [[Gran Griseoesfera/Gran Griseosfera]]{{sup/8|LPA}}{{Sup/9|EP}}
+| [[Archivo:Giratina origen HOME.png|160px|Giratina forma origen]]
+|-
+| '''Forma modificada'''
+| '''Forma origen'''
+|-
+| Habilidades: [[Presión]] o [[Telepatía]]
+| Habilidades: [[Levitación]]
+|-
+| Peso: 750,0 kg<br>Altura: 4,5 m
+| Peso: 650,0 kg<br>Altura: 6,9 m
+|-
+| Figura: [[Archivo:Figura 10.png|32px|Figura 10]]
+| Figura: [[Archivo:Figura 2.png|32px|Figura 2]]
+|- style="text-align:right;"
+| colspan="3" | &bull; ''[[Lista de Pokémon con diferentes formas|Ver todos los Pokémon con diferentes formas]]''
+|}
+
+=== Diferencia de sexo ===
+{{Diferencia de sexo especial|Giratina|Legendario}}
+
+== Evolución ==
+Giratina no tiene [[evolución]] ni evoluciona de ningún Pokémon.
+
+{| class="evolucion"
+|-
+| [[Archivo:Giratina origen.png|150px|Giratina]]<br>Giratina
+|}
+
+== Otros datos ==
+
+{{Otros datos
+| generación = 4
+<!-- Videojuegos principales -->
+| iconos = {{I|Giratina}} {{I|Giratina origen}}
+| exp = 1.250.000 
+| valoración = lento
+| ratioC = 3
+| amistad = 0
+| eclosión = 120
+<!-- Pokéathlon -->
+| pokéthlon = Especial
+| contenidopokéthlon = {{Otros datos/Pokéathlon/Giratina}}
+<!-- Pokémon Ranger -->
+| noblivia = S-003
+| mcoblivia = [[Archivo:Sin movimiento de campo.png]]
+| pokéayuda3 = Fantasma
+| grupo3 = Fantasma
+<!-- Pokémon Mundo Misterioso -->
+| masa = 4
+| ratioR2 = 50%
+| gci = C
+<!-- Pokédex 3D -->
+| marcadorRA1 = modificada
+| marcadorRA2 = origen
+<!-- Pokémon GO -->
+| pokémonGO = Sí
+| tablagoespecial = {{Otros datos/Pokémon GO/Giratina}}
+}}
+
+== Descripción Pokédex ==
+
+{{Pokédex
+| generación = 4
+| diamante = Se dice que vive en un mundo en el lado inverso del nuestro. Aparece en viejos cementerios.
+| perla = diamante
+| platino = Fue desterrado por su violencia. Observa el mundo en silencio desde el Mundo Distorsión.
+| oro heartgold = Vive en el Mundo Distorsión, un mundo opuesto al nuestro y cuyas leyes desafían el sentido común.
+| plata soulsilver = oro heartgold
+| negro = platino
+| blanco = platino
+| negro 2 = platino
+| blanco 2 = platino
+| x = oro heartgold
+| y = platino
+| rubí omega = oro heartgold
+| zafiro alfa = platino
+| espada = no hay
+| escudo = no hay
+| diamante brillante = Se dice que vive en un mundo opuesto al nuestro. Aparece en viejos cementerios.
+| perla reluciente = diamante brillante
+| leyendas Arceus = * '''Forma modificada:''' En Hisui existe un dicho que reza lo siguiente: "Cuanto mayor sea la luz, mayor será la oscuridad que esta engendre". ¿Podría esa oscuridad ser una alusión a este Pokémon?
+* '''Forma origen:''' Pierde las patas al adoptar esta forma. Sospecho que vive en un mundo en el que no hay distinción entre cielo y tierra, aunque no tengo manera de probarlo.
+| escarlata = no hay
+| púrpura = no hay
+| go = platino
+| ranger3 = Ataca con nubes de energía negativa o con ráfagas de viento siniestro.
+| masters = oro heartgold
+}}
+
+== Localización ==
+{{Localización
+| generación = 4
+| diamante = * '''[[Pokémon salvaje|Salvaje]]:''' [[Cueva Retorno]]. Se necesita la Pokédex Nacional (solo uno)
+| perla = diamante
+| platino = * '''[[Pokémon salvaje|Salvaje]]:''' [[Mundo Distorsión]]. Si es derrotado o se huye del combate, reaparece en la [[Cueva Retorno]] tras ganar la [[Liga Pokémon (Sinnoh)|Liga Pokémon]] (solo uno)
+| oro heartgold = * '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]] o [[Pokémon Platino]]
+* '''[[Evento]]:''' Nace de uno de los huevos del '''[[evento de Arceus en Pokémon Oro HeartGold y Pokémon Plata SoulSilver]]''' (solo uno)
+| plata soulsilver = oro heartgold
+| negro = * '''[[Pokétransfer]]:''' Transferir de [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]] o [[Pokémon Platino]]
+* '''[[Evento]]:''' ([[#Eventos|ver más abajo]])
+| blanco = negro
+| negro 2 = * '''[[Pokétransfer]]:''' Transferir de [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]] o [[Pokémon Platino]]
+* '''Especial''': Transferir desde [[RAdar Pokémon]] accediendo al modo IV Generación con un juego de [[Pokémon Platino]] en la consola
+* '''[[Evento]]:''' ([[#Eventos|ver más abajo]])
+| blanco 2 = negro 2
+| x = *'''[[Poké Trasladador]]:''' Transferir de [[Pokémon Negro y Pokémon Blanco|Pokémon Negro, Pokémon Blanco]], [[Pokémon Negro 2 y Pokémon Blanco 2|Pokémon Negro 2 o Pokémon Blanco 2]]
+* '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Rubí Omega y Pokémon Zafiro Alfa|Pokémon Rubí Omega o Pokémon Zafiro Alfa]]
+| y = x
+| rubí omega = * '''[[Pokémon salvaje|Salvaje]]:''' [[Paraje espejismo#Enorme grieta|Enorme grieta]] (se necesita llevar a [[Dialga]] y [[Palkia]] en el equipo (solo uno)
+| zafiro alfa = rubí omega
+| sol = * '''[[Banco de Pokémon]]:''' Transferir de videojuegos anteriores
+| luna = sol
+| ultrasol = *'''[[Ultraespacio Cero]]:''' Acceder desde un [[ultraumbral]] amarillo con [[Dialga]] y [[Palkia]] en el equipo (solo uno)
+| ultraluna = ultrasol
+| espada = * '''[[Aventura Dinamax]]''' {{NC}}
+| escudo = espada
+| diamante brillante = diamante
+| perla reluciente = diamante
+| leyendas Arceus = * '''[[Pokémon salvaje|Salvaje]]:''' [[Cueva Retorno]] (realizando la [[petición 91]])
+| escarlata = *'''[[Pokémon HOME]]:''' Transferir desde videojuegos anteriores.
+| púrpura = escarlata
+}}
+
+=== Otros videojuegos ===
+{{Localización en otros videojuegos
+| generación = 4
+| mm2 = * '''[[Pokémon salvaje|Salvaje]]:''' [[Gran Abismo]] (P30). Para tener acceso a este territorio se debe introducir la contraseña de la carta secreta: <code>WNWY JXTK &5C1 4N3- P4NM 8K&C</code>
+| mmc = * '''[[Pokémon salvaje|Salvaje]]:''' [[Gran Abismo]] (P30). Para tener acceso a este territorio se debe introducir la contraseña de la carta secreta:<code>899H- T6H@25F 0RRS0 6JRJ1 MH=00&6 XPJ6#</code>
+| mmm = * Se une en el territorio [[Isla Cero (Pokémon mundo megamisterioso)|Isla Cero]]. Se necesitas el rango Diamante
+| ranger3 = * [[Ruinas de Oblivia]]. Durante la misión extra 1 [[Guía de Pokémon Ranger: Trazos de luz#Misión extra 1: .C2.Encuentra la Griseosfera.21.21|Encuentra la Griseosfera]]. Tambien aparece en el [[Fuerte Flotante]] durante la misión extra 2 [[Guía de Pokémon Ranger: Trazos de luz#Misión extra 2: .C2.A1La promesa a Arceus.21|La promesa a Arceus]]
+| linkbattle = * [[Isla Distorsión]]: Fase 04
+| shuffle = * [[Lista de fases especiales de Pokémon Shuffle#Fase gradual|Fase gradual de Giratina forma modificada]]
+* [[Lista de fases especiales de Pokémon Shuffle#Fase gradual|Fase gradual de Giratina forma origen]]
+| rumble = * Canjear por [[Dragonite]], [[Garchomp]], [[Gengar]], [[Spiritomb]] y [[Dusknoir]] en el Pokémark (forma modificada)
+* Introducir la contraseña: 3280-5739 (forma origen)
+| rumble3ds = * [[Ribera Brumosa]]: Zona cementerio
+| rumbleu = * [[Mundo Prodigioso]]: Atracciones encantadas (forma modificada)
+* [[Auditorio Forestal]]: ¡Todo o nada! Pokémon gigantes (forma origen)
+| rumbleworld = * [[Tierra Distorsión]]: Cementerio Ancestral (santuario)
+| rumblerush = * [[Mar de Garchomp]]
+| picross = * [[Lista de niveles de Pokémon Picross#Zona 14|Zona 14]]: Nivel 14-10
+}}
+
+=== Eventos ===
+En los siguientes eventos se ha repartido un Giratina:
+
+{| class="tabpokemon" style="text-align: center; margin: auto;"
+|- class="enlacesblancos"
+! Generación
+! Juego
+! Evento
+! Región
+! Fechas
+|-
+| {{gen|5}}
+| {{NB}}/{{N2B2}}
+| [[Lista de eventos de la quinta generación|Evento de Giratina variocolor]]
+| Europa, América,<br>Corea y Oceanía
+| Del 27 de septiembre del 2013<br>al 12 de octubre del 2013
+|-
+| {{gen|6}}
+| {{XY}}/{{ROZA}}
+| [[Lista de eventos de la sexta generación#Pokémon legendarios de la P18|Evento de Giratina de la P18]]
+| Japón y Corea
+| Del 20 de junio del 2015<br>al 31 de agosto del 2015
+|}
+
+== Movimientos ==
+Giratina puede aprender los siguientes [[movimiento]]s:
+
+=== Subiendo de nivel ===
+
+<tabbertransclude>
+Anexo:Giratina/Movimientos por nivel/EP|Escarlata y Púrpura
+Anexo:Giratina/Movimientos por nivel/LPA|Leyendas: Arceus
+Anexo:Giratina/Movimientos por nivel/DBPR|Diamante Brillante y Perla Reluciente
+Anexo:Giratina/Movimientos por nivel/G8|Espada y Escudo
+Anexo:Giratina/Movimientos por nivel/G7|Sol, Luna, Ultrasol y Ultraluna
+Anexo:Giratina/Movimientos por nivel/G6|X, Y, Rubí Omega y Zafiro Alfa
+Anexo:Giratina/Movimientos por nivel/G5|Negro, Blanco, Negro 2 y Blanco 2
+Anexo:Giratina/Movimientos por nivel/HGSS|Oro HeartGold y Plata SoulSilver
+Anexo:Giratina/Movimientos por nivel/DPPt|Diamante, Perla y Platino
+</tabbertransclude>
+
+=== MT, DT y MO ===
+
+{{Pokémon aprendizaje MT
+| gen4 = MT02, MT04, MT05, MT06, MT10, MT11, MT15, MT17, MT18, MT20, MT21, MT23, MT24, MT25, MT26, MT27, MT29, MT30, MT32, MT34, MT40, MT42, MT43, MT44, MT47, MT53, MT57, MT58, MT59, MT61, MT62, MT65, MT66, MT68, MT71, MT73, MT77, MT79, MT82, MT83, MT85, MT87, MT90, MO01, MO02, MO04, MO05DPPT, MO06, MO08
+| gen5 = MT01, MT02, MT04, MT05, MT06, MT10, MT11, MT15, MT17, MT18, MT19, MT20, MT21, MT24, MT25, MT26, MT27, MT29, MT30, MT32, MT40, MT42, MT44, MT48, MT49, MT53, MT57, MT61, MT65, MT66, MT68, MT71, MT73, MT77, MT78, MT82, MT85, MT87, MT90, MT94, MO01, MO02, MO04
+| gen6 = MT01, MT02, MT04, MT05, MT06, MT10, MT11, MT15, MT17, MT18, MT20, MT21, MT24, MT25, MT26, MT27, MT29, MT30, MT32, MT40, MT42, MT44, MT48, MT49, MT51, MT53, MT57, MT61, MT65, MT66, MT68, MT71, MT73, MT77, MT78, MT82, MT85, MT87, MT88, MT90, MT94XY, MT94ROZA, MT97, MT100, MO01, MO02, MO04, MO06
+| gen7 = MT02, MT04, MT05, MT06, MT10, MT11, MT15, MT17, MT18, MT20, MT21, MT24, MT25, MT26, MT27, MT29, MT30, MT32, MT40, MT42, MT44, MT48, MT49, MT51, MT53, MT57, MT59, MT61, MT65, MT66, MT68, MT71, MT73, MT76, MT77, MT78, MT82, MT85, MT87, MT88, MT90, MT97, MT100
+| gen8 = MT06, MT08, MT09, MT14, MT19, MT21, MT24, MT25, MT26, MT27, MT30, MT33, MT34, MT38, MT39, MT40, MT57, MT65, MT76, MT77, MT81, MT86, MT97, MT99, DT01, DT08, DT09, DT10, DT11, DT20, DT24, DT26, DT27, DT31, DT33, DT42, DT47, DT49, DT56, DT58, DT62, DT65, DT67, DT74, DT75
+| dbpr = MT02, MT04, MT05, MT11, MT15, MT17, MT18, MT20, MT23, MT24, MT25, MT26, MT29, MT30, MT32, MT34, MT40, MT42, MT44, MT47, MT53, MT57, MT58, MT59, MT61, MT65, MT66, MT68, MT71, MT73, MT77, MT79, MT82, MT83, MT85, MT87, MT90, MT93, MT94, MT96, MT97, MT98, MT100
+| gen9 = MT001, MT006, MT007, MT017, MT025, MT028, MT029, MT032, MT034, MT044, MT047, MT049, MT050, MT061, MT066, MT070, MT078, MT082, MT085, MT094, MT097, MT099, MT103, MT107, MT112, MT114, MT115, MT117, MT119, MT120, MT126, MT129, MT133, MT149, MT150, MT151, MT152, MT156, MT163, MT166, MT169, MT171, MT172, MT177, MT178, MT197, MT198, MT202, MT219, MT222, MT224
+}}
+
+=== Tutor ===
+Con la ayuda de un [[tutor de movimientos]] Giratina es capaz de aprender:
+
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | {{gen|4}}
+! class="edicion unsortable" | {{gen|5}}
+! class="edicion unsortable" | {{gen|6}}
+! class="edicion unsortable" | {{gen|7}}
+! class="edicion unsortable" | {{gen|8}}
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} || {{LPA}}
+| [[Acua cola]]
+| {{t|agua}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}} || || || || 
+| [[Aire afilado]]
+| {{t|volador}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{Pt}}/{{HGSS}} || || || || 
+| [[Bofetón lodo]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} || {{LPA}}
+| [[Cabeza de hierro]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Capa mágica]]<sup class="explain" title="Forma origen">FO</sup>
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}} || || || || 
+| [[Ciclón]]
+| {{t|dragón}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{DPPt}}/{{HGSS}} || {{NB}}/{{N2B2}} || {{XY}}/{{ROZA}} || {{SL}}/{{USUL}} || {{EpEc}}/{{DBPR}}/{{LPA}}
+| [[Cometa draco]]
+| {{t|dragón}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}} || || || || 
+| [[Corte furia]]
+| {{t|bicho}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Divide dolor]]<sup class="explain" title="Forma modificada">FM</sup>
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} || {{LPA}}
+| [[Enfado]]
+| {{t|dragón}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{HGSS}} || || || || 
+| [[Golpe cabeza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Gravedad]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}} || || || || 
+| [[Poder pasado]]
+| {{t|roca}}
+| {{clase|especial}}
+| {{cualidad|dureza}}
+|-
+| {{Pt}}/{{HGSS}} || || || || {{LPA}}
+| [[Rapidez]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Rencor]]
+| {{t|fantasma}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} || {{LPA}}
+| [[Tierra viva]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}} || || || || {{LPA}}
+| [[Viento aciago]]
+| {{t|fantasma}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Viento afín]]<sup class="explain" title="Forma origen">FO</sup>
+| {{t|volador}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} || {{LPA}}
+| [[Viento hielo]]
+| {{t|hielo}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| || {{N2B2}} || {{ROZA}} || {{USUL}} || {{LPA}}
+| [[Cola férrea]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Pulso dragón]]
+| {{t|dragón}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| || {{N2B2}} || || || {{LPA}}
+| [[Pulso umbrío]]
+| {{t|siniestro}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| || {{N2B2}} || || || 
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Vozarrón]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| || || {{ROZA}} || {{USUL}} || 
+| [[Onda voltio]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| || || || {{USUL}} || 
+| [[Despejar]]
+| {{t|volador}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| || || || {{USUL}} || 
+| [[Telequinesis]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| || || || || {{EpEc}}
+| [[Ala bis]]
+| {{t|volador}}
+| {{clase|físico}}
+| -
+|-
+| || || || || {{LPA}}
+| [[Bola sombra]]
+| {{t|fantasma}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+|-
+| || || || || {{LPA}}
+| [[Descanso]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || || || || {{LPA}}
+| [[Energibola]]
+| {{t|planta}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+|-
+| || || || || {{LPA}}
+| [[Garra umbría]]
+| {{t|fantasma}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || || || || {{LPA}}
+| [[Gigaimpacto]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || || || || {{LPA}}
+| [[Golpe aéreo]]
+| {{t|volador}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || || || || {{LPA}}
+| [[Golpe roca]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || || || || {{LPA}}
+| [[Hiperrayo]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| || || || || {{LPA}}
+| [[Paz mental]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| || || || || {{EpEc}}
+| [[Poltergeist]]
+| {{t|fantasma}}
+| {{clase|físico}}
+| -
+|-
+| || || || || {{LPA}}
+| [[Psíquico]]
+| {{t|psíquico}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+|-
+| || || || || {{LPA}}
+| [[Rayo]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| || || || || {{LPA}}
+| [[Rayo carga]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| || || || || {{LPA}}
+| [[Roca afilada]]
+| {{t|roca}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || || || || {{LPA}}
+| [[Terratemblor]]
+| {{t|tierra}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|}
+
+=== Movimientos de huevo ===
+Giratina no aprende ningún [[movimiento de huevo]] porque no puede criar.
+
+== Características de combate ==
+=== Forma modificada ===
+Las [[características]] de Giratina en su forma modificada son:
+
+{{Características
+| PS = 150
+| Ataque = 100
+| Defensa = 120
+| At. especial = 100
+| Def. especial = 120
+| Velocidad = 90
+| PEP = 3
+| PEA = 0
+| PED = 0
+| PEAe = 0
+| PEDe = 0
+| PEV = 0
+}}
+
+=== Forma origen ===
+Las características de Giratina en su forma origen son:
+
+{{Características
+| PS = 150
+| Ataque = 120
+| Defensa = 100
+| At. especial = 120
+| Def. especial = 100
+| Velocidad = 90
+| PEP = 3
+| PEA = 0
+| PED = 0
+| PEAe = 0
+| PEDe = 0
+| PEV = 0
+}}
+
+== Debilidades y resistencias ==
+Estas son las debilidades y resistencias de Giratina:
+;Forma modificada
+{{Debilidades y resistencias
+| tipo1 = Fantasma
+| tipo2 = Dragón
+}}
+
+;Forma origen
+{{Debilidades y resistencias
+| tipo1 = Fantasma
+| tipo2 = Dragón
+| habilidad = Levitación
+}}
+
+== Iconos ==
+Estos son los iconos de Giratina:
+
+{{Galería iconos/formas
+| nombre = Giratina
+| generación = 4
+| EpEc = Sí
+| LPA = Sí
+| DBPR = Sí
+| EP = Sí
+| nombre1 = Forma modificada
+| forma1 = Giratina modificada
+| color1 = #DCDCDC
+| texto1 = black
+| nombre2 = Forma origen
+| forma2 = Giratina origen
+| color2 = #DCDCDC
+| texto2 = black
+}}
+
+== Sprites ==
+Estos son los sprites de Giratina:
+
+{{Galería sprites/Giratina}}
+
+== Capturas del modelo 3D ==
+Estos son las capturas del modelo 3D de Giratina:
+
+{{Galería modelos/formas
+| generación = 6
+| forma1 = Giratina modificada
+| nombre1 = Forma modificada
+| fondo1 = #DCDCDC
+| forma2 = Giratina origen
+| nombre2 = Forma origen
+| fondo2 = #DCDCDC
+| fin = No
+| EP = Sí
+}}
+{{Galería modelos/formas/EspecialG8
+| generación = 8
+| forma1 = Giratina modificada
+| nombre1 = Forma modificada
+| fondo1 = #DCDCDC
+| EpEc1 = Sí
+| DBPR1 = Sí
+| LPA1 = Sí
+| forma2 = Giratina origen
+| nombre2 = Forma origen
+| fondo2 = #DCDCDC
+| EpEc2 = Sí
+| DBPR2 = Sí
+| LPA2 = Sí
+| fin = No
+}}
+{{Galería modelos/formas
+| inicio = No
+| generación = 9
+| forma1 = Giratina
+| nombre1 = Forma modificada
+| fondo1 = #DCDCDC
+| EP1 = Sí
+| forma2 = Giratina origen
+| nombre2 = Forma origen
+| fondo2 = #DCDCDC
+| EP2 = Sí
+| fin = No
+}}
+{{Galería modelos/formas/EspecialHOME
+| generación = HOME
+| forma1 = Giratina modificada
+| nombre1 = Forma modificada
+| fondo1 = #DCDCDC
+| HOME1 = Sí
+| forma2 = Giratina origen
+| nombre2 = Forma origen
+| fondo2 = #DCDCDC
+| HOME2 = Sí
+}}
+
+== Otras apariciones ==
+=== En el anime ===
+{{Pokémon OA|Giratina.jpg|617|610|Es una ilusión provocada por un [[Murkrow]] con el objetivo de ahuyentar a [[Ash Ketchum|Ash]], [[Brock (anime)|Brock]] y [[Dawn/Maya (anime)]].|Debut=Sí|DE=de la forma {{I|Giratina modificada}}}}
+{{Pokémon OA|Giratina y Regigigas.jpg|642|635|[[Meowth (Equipo Rocket/Team Rocket)|Meowth]] imagina que el [[Equipo Rocket/Team Rocket (anime)]] lo intentaba capturar junto a [[Regigigas]].}}
+
+=== En las películas ===
+{{Pokémon OAP|Giratina.png|11|Giratina aparece en la [[P11|undécima película]] teniendo un conflicto con [[Dialga (anime)|Dialga]] y [[Palkia (anime)|Palkia]] debido a los hechos de la [[P10|décima película]]. Se hace amigo de [[Ash Ketchum|Ash]] y juntos combaten contra [[Zero]], que quería apoderarse del [[Mundo Distorsión|Mundo Inverso]].|AP=Giratina (anime)}}
+{{Pokémon OAP|Giratina.png|12|En la [[P12|duodécima película]] aparece combatiendo contra [[Arceus (anime)|Arceus]] junto a [[Dialga (anime)|Dialga]] y [[Palkia (anime)|Palkia]].|AP=Giratina (anime)}}
+{{Pokémon OAP|Giratina.png|18|Aparece en la película. Combate en el bando de [[Hoopa (anime)|Hoopa desatado]] (siendo poseído por él) contra otro bando de los [[Pokémon legendario]]s invocados por [[Hoopa (anime)|Hoopa]].|AP=Giratina (anime)}}
+
+=== En otras animaciones ===
+{{Pokémon OAOA|GEN|11|Giratina forma origen.png|Libera a [[Dialga]] y [[Palkia]] de la [[cadena roja]] en la [[Columna Lanza]] y arrastra a [[Helio]] al [[Mundo Distorsión]], cambiando a su forma origen y se descubre que había traído a Helio a su mundo porque era justo lo que él estaba tratando de crear.}}
+{{Pokémon OAOA|VOLT|01.R|Giratina en el Mundo Distorsión.png|Giratina del [[Mundo Distorsión]] aparece frente a [[Maya (personaje)|Maya]] en una screenshot de [[Pokémon Platino]].}}
+{{Pokémon OAOA|VOLT|01.R|Platino.png|El Giratina de la pantalla de inicio de [[Pokémon Platino]] aparece sobre un cubo de platino.}}
+{{Pokémon OAOA|VHIGH|05|Palkia, Dialga y Giratina.png|Un Giratina Origen aparece junto a [[Hatsune Miku]], representando a [[Pokémon Platino]] como su mascota.}}
+
+=== En el manga ===
+;Forma modificada
+{{Pokémon OAM|PMS430 Giratina.png|430|Giratina logra llegar a la [[Ciudad Vetusta]].|AP= Giratina (Pocket Monsters Special)}}
+{{Pokémon OAM|PMSSM14 Giratina y Palkia.jpg|SM14|{{PMS|Luna}} lo imagina junto a {{PMS|Palkia}}, mientras menciona a seres que provienen de otra dimensión.}}
+{{Pokémon OAM2|MP11 Giratina.png|MP11|Aparece transportando a Dialga para atacarlo.|AP = Giratina (anime)}}
+{{Pokémon OAM2|MP12 Giratina.png|MP12|Aparece transformado al salir del [[Mundo Distorsión]].|AP = Giratina (anime)}}
+{{Pokémon OAM2|MP18 legendario 3.png|MP18|Aparece siendo llamado por Hoopa.}}
+{{Pokémon OAM2|DPA27 Giratina.png|DPA27|Aparece en una fantasía de {{DPA|Plutón}}.}}
+
+;Forma origen
+{{Pokémon OAM2|MP11 Giratina origen.png|MP11|Aparece transformado en el [[Mundo Distorsión]].|AP = Giratina (anime)}}{{Pokémon OAM2|DPA29 Giratina.png|DPA29|Aparece siendo mencionado por [[Mitsumi]], al platicar a [[Hareta]] sobre el trabajo del [[Equipo Galaxia (Sinnoh)|Equipo Galaxia]].}}
+
+=== En los videojuegos ===
+* En '''[[Pokémon Masters EX]]''', Giratina forma una [[Pareja de compis]] con [[Cintia (Masters EX)|Cintia (Traje S, arqueóloga)]].
+
+<gallery widths="200px">
+Archivo:Giratina en Pokémon Platino.png|Giratina forma origen en la carátula de [[Pokémon Platino]].
+Archivo:Giratina Modificada DBPR (Ilustración).png|Giratina forma modificada en [[Pokémon Diamante Brillante y Pokémon Perla Reluciente|Pokémon Diamante Brillante y Perla Reluciente]].
+Archivo:Giratina origen en Pokémon Ranger 3.png|Giratina forma origen en [[Pokémon Ranger: Trazos de luz]].
+Archivo:Giratina Masters.png|Giratina forma modificada en [[Pokémon Masters EX]].
+</gallery>
+
+==== En la [[Super Smash Bros. (serie)|serie Super Smash Bros.]] ====
+*Giratina aparece en [[Super Smash Bros. para Nintendo 3DS y Wii U]] en su forma modificada como uno de los Pokémon que sale de las [[Poké Ball]]s y [[Master Ball]]s usando [[dragoaliento]] contra los oponentes para arrastrarlos fuera de la pantalla. También es un trofeo coleccionable.
+
+;:Descripción del trofeo: ''Giratina, también llamado Pokémon Renegado, vive en la dimensión conocida como Mundo Distorsión. Tiene dos formas, y en nuestro mundo solo puede verse su Forma Origen con la ayuda de la Griseosfera. Su Dragoaliento crea un poderoso tornado que no solo hace daño, ¡sino que puede sacarte del escenario''
+::*''NDS: Pokémon Diamante y Pokémon Perla (7/2007)''
+::*''NDS: Pokémon Oro HeartGold y Plata SoulSilver (3/2010)''
+
+<gallery widths="170px">
+Archivo:Giratina SSB4 Wii U.png|Giratina usando [[dragoaliento]] en [[SSB4]].
+Archivo:Trofeo de Giratina SSB4 (Wii U).png|Trofeo de Giratina en SBB4 para Wii U.
+Archivo:Trofeo de Giratina SSB4 (3DS).png|Trofeo de Giratina en SBB4 para Nintendo 3DS.
+</gallery>
+
+=== En el JCC ===
+{{AP|Giratina (TCG)}}
+{{AP|Giratina (TCG Pocket)}}
+
+=== En forma de productos ===
+Giratina cuenta con varios productos oficiales como:
+
+<gallery widths="200px">
+Archivo:Giratina TFG.png|Figura de Giratina de [[Pokémon Trading Figure Game]].
+Archivo:Giratina vista posteriorTFG.png|Figura de Giratina de Pokémon Trading Figure Game desde la parte posterior.
+Archivo:Giratina vista derechaTFG.png|Figura de Giratina de Pokémon Trading Figure Game desde la parte derecha.
+Archivo:Giratina vista izquierdaTFG.png|Figura de Giratina de Pokémon Trading Figure Game desde la parte izquierda.
+Archivo:Giratina Takara Tomy.jpg|Figura de Giratina de Takara Tomy.
+</gallery>
+
+== Imágenes ==
+<gallery widths="220px">
+Archivo:Ilustración de Giratina, Dialga y Palkia en la Columna Lanza.png|Ilustración del [[trío creador]].
+Archivo:Giratina, Dialga y Palkia variocolor.png|Ilustración del trío creador en su versión [[Pokémon variocolor|variocolor]].
+Archivo:OPJ13 Dialga, Palkia y Giratina alrededor de Arceus.png|Imagen del trío creador liderado por [[Arceus]] en el [[OPJ13]].
+Archivo:Artwork Pokémon legendarios P18.png|Ilustración de varios [[Pokémon legendario]]s aparecidos en la [[P18]].
+</gallery>
+
+== Curiosidades ==
+* En [[Pokémon Mundo misterioso: Exploradores del cielo]], Giratina adquiere la forma origen al entrar en un territorio exclusivo de este juego (como por ejemplo la [[Torre Destino]]) y tendrá su forma modificada en el resto de territorios que también se podían jugar en Exploradores del tiempo y Exploradores de la oscuridad.
+* Al pasar de su forma modificada a su forma origen y viceversa, sus [[características]] de [[Ataque (característica)|ataque]] y [[defensa]] se invierten, similar a las características de [[ataque especial]] y [[defensa especial]], puesto que es su forma inversa (del [[Mundo Distorsión]]).
+
+== En otros idiomas ==
+* '''Alemán:''' Giratina
+* '''Chino simplificado:''' {{idioma|zh|骑拉帝纳|Qílādìnà}}
+* '''Chino tradicional:''' {{idioma|zh|騎拉帝納|Geihlādainaahp}}
+* '''Coreano:''' {{idioma|ko|기라티나|Giratina}}
+* '''Francés:''' Giratina
+* '''Italiano:''' Giratina
+
+== Anotaciones ==
+<references />
+
+{{Legendario}}
+
+[[Categoría:Pokémon de forma corporal 2]]
+[[Categoría:Pokémon con diferentes formas]]
+
+[[de:Giratina]]
+[[en:Giratina (Pokémon)]]
+[[fr:Giratina]]
+[[it:Giratina]]
+[[ja:ギラティナ]]
+[[zh:骑拉帝纳]]

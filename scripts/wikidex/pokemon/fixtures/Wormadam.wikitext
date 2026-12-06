@@ -1,0 +1,652 @@
+{{Cuadro Pokémon
+| nombre = Wormadam
+| nombrejaponés = {{ja|ミノマダム|Minomadamu}} (Minomadam)
+| númeronacional = 413
+| nacionalanterior = Burmy
+| nacionalsiguiente = Mothim
+| númerosinnoh = 046
+| sinnohanterior = Burmy
+| sinnohsiguiente = Mothim
+| númerokalos = 045
+| zonakalos = Centro
+| kalosanterior = Burmy
+| kalossiguiente = Mothim
+| númerohisui = 044
+| hisuianterior = Burmy
+| hisuisiguiente = Mothim
+| pronunciación = /'uor.ma.dam/
+| categoría = {{N|Orusaquito|Larva}}
+| tipo1 = Bicho
+| tipo2 = Planta
+| tipo2raw = <sup class="explain" title="Tronco planta">TP</sup><br/>{{t|bicho}} {{t|tierra}}<sup class="explain" title="Tronco arena">TA</sup><br/>{{t|bicho}} {{t|acero}}<sup class="explain" title="Tronco basura">TB</sup>
+| habilidad1 = [[Anticipación]]
+| habilidad3 = [[Funda]]
+| peso = 6,5
+| altura = 0,5
+| grupohuevo1 = Bicho
+| macho = 0
+| hembra = 100
+| generación = Cuarta
+| forma corporal = 5
+| forma corporal raw = <ref>Wormadam pertenecía a la [[:Categoría:Pokémon de forma corporal 2|figura 2]] antes de la [[sexta generación]].</ref>
+| colores = Verde <span style="background-color:#228B22">&nbsp;&nbsp;&nbsp;&nbsp;</span><sup class="explain" title="Tronco planta">TP</sup><ref name="color">Todas sus formas eran [[:Categoría:Pokémon de color gris|grises]] antes de la [[séptima generación]].</ref><br/>Marrón <span style="background-color:#B8860B">&nbsp;&nbsp;&nbsp;&nbsp;</span><sup class="explain" title="Tronco arena">TA</sup><ref name="color"/><br/>Rojo <span style="background-color:#FF6347">&nbsp;&nbsp;&nbsp;&nbsp;</span><sup class="explain" title="Tronco basura">TB</sup><ref name="color"/>
+}}
+
+'''Wormadam''' ('''{{ja|ミノマダム|Minomadamu}} ''Minomadam''''' en japonés) es un Pokémon de [[Tipo Insecto/Tipo Bicho|{{n|tipo Insecto|tipo Bicho}}]] introducido en la [[cuarta generación]]. Es una de las evoluciones de [[Burmy]], junto con [[Mothim]].
+
+== Etimología ==
+*Su nombre proviene de las palabras inglesas ''worm'' (gusano) y ''madam'' (señora, en referencia a su condición de Pokémon únicamente hembra).
+*Su nombre japonés, Minomadam, proviene de 蓑虫 ''minomushi'' (tipo de insecto parecido al bicho canasto) y del francés ''madame'' (señora).
+
+== Biología ==
+Wormadam, al igual que [[Burmy]], es de tipo bicho. Asoma su cabeza por la parte superior de su caparazón. Al igual que Burmy, se cuelga sujetándose de su extremidad superior. Posee dos extremidades a la altura de su cabeza que puede mover a voluntad.
+
+Ahora, su caparazón antes desechable y reemplazable hecho de materiales encontrados en su hábitat, ha pasado a formar parte de su cuerpo, por lo que ya le es imposible desprenderse de él. Se dice que si Burmy evoluciona en Wormadam cuando hace frío, su caparazón se vuelve más fuerte. Su apariencia varía según el entorno donde evolucione. Es por eso que existen tres variantes conocidas: La forma tronco planta que posee un manto vegetal, como si de su piel o pelo se tratase; la forma tronco arena, con su piel arenosa que es lo bastante resistente para repeler sin problemas los picotazos de algún [[Starly]]; y la forma tronco basura, que está elaborada de deshechos del color de su entorno. Esto le ayuda a camuflarse y evitar a sus depredadores.
+
+=== Formas ===
+La forma de Wormadam tras evolucionar será permanente y dependerá del lugar donde luchó [[Burmy]] por última vez:
+
+*'''Tronco planta:''' Si combatió en [[hierba alta]], bosques o lugares al aire libre.
+*'''Tronco arena:''' Si combatió en cuevas, playas o árboles con [[miel]].
+*'''Tronco basura:''' Si combatió dentro de edificios o construcciones.
+
+{| class="radius10" style="background:#CCC; margin:1em auto; border:1px solid #CCCCCC; font-size:90%; text-align:center;"
+|-
+| [[Archivo:Wormadam planta HOME.png|160px|Wormadam planta]]
+| [[Archivo:Wormadam arena HOME.png|160px|Wormadam arena]]
+| [[Archivo:Wormadam basura HOME.png|160px|Wormadam basura]]
+|-
+| '''Tronco planta'''
+| '''Tronco arena'''
+| '''Tronco basura'''
+|-
+! {{t|bicho}} {{t|planta}}
+! {{t|bicho}} {{t|tierra}}
+! {{t|bicho}} {{t|acero}}
+|-
+| '''Color:''' Verde <span style="background-color:#228B22">&nbsp;&nbsp;&nbsp;&nbsp;</span><ref name="color"/>
+| '''Color:''' Marrón <span style="background-color:#B8860B">&nbsp;&nbsp;&nbsp;&nbsp;</span><ref name="color"/>
+| '''Color:''' Rojo <span style="background-color:#FF6347">&nbsp;&nbsp;&nbsp;&nbsp;</span><ref name="color"/>
+|- style="text-align:right;"
+| colspan="3" |&bull; ''[[Lista de Pokémon con diferentes formas|Ver todos los Pokémon con diferentes formas]]''
+|}
+
+=== Diferencia de sexo ===
+<tabber>
+Tronco planta =
+{{Diferencia de sexo especial|Wormadam planta|Hembra|Wormadam no tiene diferencia de sexo porque [[Lista de Pokémon con sexo especial|siempre es hembra]].}}
+|-|
+Tronco arena =
+{{Diferencia de sexo especial|Wormadam arena|Hembra|Wormadam no tiene diferencia de sexo porque [[Lista de Pokémon con sexo especial|siempre es hembra]].}}
+|-|
+Tronco basura =
+{{Diferencia de sexo especial|Wormadam basura|Hembra|Wormadam no tiene diferencia de sexo porque [[Lista de Pokémon con sexo especial|siempre es hembra]].}}
+</tabber>
+
+== Evolución ==
+[[Burmy]] evoluciona a Wormadam al nivel 20 si Burmy es hembra y a [[Mothim]] si Burmy es macho. La forma de Wormadam tras evolucionar será permanente y dependerá del lugar donde luchó Burmy por última vez:
+* Wormadam con tronco planta: Si combatió en [[hierba alta]], bosques o lugares al aire libre.
+* Wormadam con tronco arena: Si combatió en cuevas, playas o árboles con [[miel]].
+* Wormadam con tronco basura: Si combatió dentro de edificios o construcciones.
+
+{| class="evolucion"
+|-
+| rowspan="2" style="vertical-align:middle;" | [[Archivo:Burmy.png|120px|Burmy]]<br/>[[Burmy]]
+| class="flecha" | Nivel 20 + ♀
+| [[Archivo:Wormadam.png|150px|Wormadam]]<br/>Wormadam
+|-
+| class="flecha" | Nivel 20 + ♂
+| [[Archivo:Mothim.png|120px|Mothim]]<br/>[[Mothim]]
+|}
+
+== Otros datos ==
+{{Otros datos
+| generación = 4
+<!-- Videojuegos principales -->
+| iconos = {{S|Wormadam|Ed = Icono|link=No}} {{S|Wormadam arena|Ed = Icono|link=No}} {{S|Wormadam basura|Ed = Icono|link=No}}
+| exp = 1.000.000
+| valoración = medio
+| ratioC = 45
+| amistad = 50 (70 antes de la [[octava generación]])
+| eclosión = 4.080
+<!-- Pokéthlon -->
+| pokéthlon = Especial
+| contenidopokéthlon = {{Otros datos/Pokéathlon/Wormadam}}
+<!-- Pokémon Ranger -->
+| ranger = no
+<!-- Pokémon Mundo Misterioso -->
+| masa = 
+| ratioR2 = 8.2%
+| gci = 
+<!-- Pokédex 3D -->
+| marcadorRA1 = planta
+| marcadorRA2 = arena
+| marcadorRA3 = basura
+<!-- Pokémon GO --->
+| pokémonGO = Sí
+| tablagoespecial = {{Otros datos/Pokémon GO/Wormadam}}
+}}
+
+== Descripción Pokédex ==
+{{Pokédex
+| generación = 4
+| diamante = Cuando Burmy evolucionó, su caparazón pasó a formar parte de este Pokémon.
+| perla = Su apariencia varía según dónde evolucione. Los materiales que halla pasan a formar parte de su cuerpo.
+| platino = Cuando evoluciona incorpora a su cuerpo los materiales del entorno. Por eso hay muchas variantes.
+| oro heartgold = Dicen que si Burmy evoluciona a Wormadam cuando hace frío, su caparazón es más fuerte.
+| plata soulsilver = oro heartgold
+| negro = Cuando evoluciona, incorpora a su cuerpo los materiales del entorno. Por eso hay muchas variantes.
+| blanco = negro
+| negro 2 = negro
+| blanco 2 = negro
+| x = Su apariencia varía según dónde evolucione. Los materiales que haya pasan a formar parte de su cuerpo.
+| y = diamante
+| rubí omega = x
+| zafiro alfa = diamante
+| diamante brillante = Cuando Burmy evolucionó, su saco pasó a formar parte del Pokémon. Nunca se desprende de él.
+| perla reluciente = x
+| leyendas Arceus = * '''Tronco planta:''' Su manto vegetal ha pasado a formar parte de su cuerpo, como si de pelo o piel se tratara. Presumo que es a consecuencia de su evolución.
+* '''Tronco arena:''' Su piel arenosa es lo bastante dura como para resistir y repeler sin problema alguno los picotazos de un Starly.
+* '''Tronco basura:''' Su cuerpo compuesto de residuos adopta el color del entorno y le sirve de camuflaje, por lo que resulta idóneo para evitar a los depredadores.
+| go = Cuando [[Burmy]] evolucionó, su caparazón pasó a formar parte de este Pokémon.
+| masters = x
+}}
+
+=== En el anime ===
+{{DA/Encabezado}}
+{{DA/Descripción|Ash|499|ES = Wormadam, el Pokémon polilla y la forma evolucionada del [[Burmy]] hembra. Su aspecto cambia dependiendo de donde haya evolucionado.|HA = Wormadam, el Pokémon capullo y la forma evolucionada del [[Burmy]] femenino. Su apariencia cambia dependiendo del lugar en el que evolucione.|Última = Sí}}
+{{DA/Fin}}
+
+== Localización ==
+{{Localización
+| generación = 4
+| diamante = * '''[[Lista de Pokémon según evolución|Evolucionar]]:''' de [[Burmy]] (nivel 20 + hembra)
+| perla = diamante
+| platino = diamante
+| oro heartgold = diamante
+| plata soulsilver = diamante
+| negro = * '''[[Pokétransfer]]''': de [[Pokémon Diamante y Perla]] y [[Pokémon Platino|Platino]].
+| blanco = negro
+| negro 2 = negro
+| blanco 2 = negro
+| x = diamante
+| y = diamante
+| rubí omega = diamante
+| zafiro alfa = diamante
+| sol = * '''[[Banco de Pokémon]]''': Transferir desde videojuegos anteriores.
+| luna = sol
+| ultrasol = sol
+| ultraluna = sol
+| diamante brillante = * '''[[Lista de Pokémon según evolución|Evolucionar]]:''' de [[Burmy]] (nivel 20 + hembra).
+| perla reluciente = diamante brillante
+| leyendas Arceus = 
+* '''[[Lista de Pokémon según evolución|Evolucionar]]:''' de [[Burmy]] (nivel 20 + hembra)
+; Planta
+* '''[[Pokémon salvaje|Salvaje]]:''' [[Foresta Funesta]] y [[Planicie Arena]]
+; Arena
+* '''[[Pokémon salvaje|Salvaje]]:''' [[Pradera Áurea]], [[Ciénaga Bocazas]], [[Loma Sagrada]], [[Senda Celestial]], [[Ruinas Celestiales]], [[Cañón Lítico]] 
+; Basura
+* '''[[Pokémon salvaje|Salvaje]]:''' [[Playa Ginkgo]], [[Paso Costanero]], [[Cabo Rocavelo]], [[Albuferas Chapuzón]], [[Páramo Algente]], [[Terraza Glaciar]], [[Lago Agudeza]] y [[Desfiladero Alud]]
+}}
+
+=== Otros videojuegos ===
+{{Localización en otros videojuegos
+| generación = 4
+| mm2 = * '''[[Lista de Pokémon según evolución|Evolucionar]]''': de [[Burmy]] hembra (nivel 20) en el [[Manantial Luminoso]].
+* '''[[Salvaje]]''': [[Cueva Cristal]] (P1-P11), [[Vía Cristalina]] (P1-P8) y [[Cueva Alud]] (P1-12).
+| mmc = * '''[[Lista de Pokémon según evolución|Evolucionar]]''': de [[Burmy]] hembra (nivel 20) en el [[Manantial Luminoso]].
+* '''[[Salvaje]]''': [[Cueva Fuente|Alta Cueva Fuente]] (P1-P4), [[Cueva Cristal]] (P1-P11), [[Vía Cristalina]] (P1-P8) y [[Cueva Alud]] (P1-P12).
+| mmm = * Planta: Se une automáticamente al conectar con [[Scatterbug]].
+* Arena: Se une automáticamente al conectar con [[Scatterbug]].
+* Basura: Se une automáticamente al conectar con [[Sandile]].
+| ranger2 = No aparece
+| linkbattle = 
+| shuffle = * Tronco planta: [[Lista de fases de Pokémon Shuffle#Estancia Azogue|Estancia Azogue]] - Fase normal 494
+* Tronco basura: [[Lista de fases de Pokémon Shuffle#Safari Pokémon|Safari Pokémon]]
+| pokepark = Aparece en la casa del árbol de Chikorita.
+| rumble =
+| rumble3ds = 
+| rumbleu = 
+| rumbleworld = * [[Tundra de Plasma]]: Bosque de la Abundancia (Entrada, centro, fondo y santuario)<ref name="Formas">Las formas de Wormadam aparecen de forma aleatoria.</ref>
+| rumblerush = * [[Mar de Garchomp]].
+}}
+
+== Movimientos ==
+Wormadam puede aprender los siguientes [[movimiento]]s:
+
+=== Subiendo de nivel ===
+<tabbertransclude>
+Anexo:Wormadam/Movimientos por nivel/LPA|Leyendas: Arceus
+Anexo:Wormadam/Movimientos por nivel/DBPR|Diamante Brillante y Perla Reluciente
+Anexo:Wormadam/Movimientos por nivel/G7|Sol, Luna, Ultrasol y Ultraluna
+Anexo:Wormadam/Movimientos por nivel/G6|X, Y, Rubí Omega y Zafiro Alfa
+Anexo:Wormadam/Movimientos por nivel/G5|Negro, Blanco, Negro 2 y Blanco 2
+Anexo:Wormadam/Movimientos por nivel/PtHGSS|Platino, Oro HeartGold y Plata SoulSilver
+Anexo:Wormadam/Movimientos por nivel/DP|Diamante y Perla
+</tabbertransclude>
+
+=== MT y MO ===
+{{Pokémon aprendizaje MT
+| gen4 = MT06, MT09 planta, MT10, MT11, MT15, MT17, MT18, MT19 planta, MT20, MT21, MT22 planta, MT26 arena, MT27, MT28 arena, MT29, MT30, MT32, MT37 arena, MT39 arena, MT42, MT43, MT44, MT45, MT46, MT48, MT53 planta, MT58, MT68, MT70, MT74 basura, MT76 basura, MT77, MT78, MT82, MT83, MT85, MT86 planta, MT87, MT90, MT91 basura
+| gen5 = MT06, MT09, MT10, MT11, MT15, MT17, MT18, MT20, MT21, MT22 planta, MT26 arena, MT27, MT28 arena, MT29, MT30, MT32, MT37 arena, MT39 arena, MT42, MT44, MT45, MT46, MT48, MT53 planta, MT68, MT70, MT74 basura, MT76, MT77, MT78 arena, MT85, MT86 planta, MT87, MT90, MT91 basura
+| gen6 = MT06, MT09, MT10, MT11, MT15, MT17, MT18, MT20, MT21, MT22 planta, MT26 arena, MT27, MT28 arena, MT29, MT30, MT32, MT37 arena, MT39 arena, MT42, MT44, MT45, MT46, MT48, MT53 planta, MT68, MT70, MT74 basura, MT76, MT77, MT78 arena, MT83, MT85, MT86 planta, MT87, MT88, MT90, MT91 basura, MT94ROZA, MT100
+| gen7 = MT06, MT09, MT10, MT11, MT15, MT17, MT18, MT20, MT21, MT22 planta, MT26 arena, MT27, MT29, MT30, MT32, MT37 arena, MT39 arena, MT42, MT44, MT45, MT46, MT48, MT53 planta, MT68, MT74 basura, MT77, MT78 arena, MT83, MT85, MT86 planta, MT87, MT88, MT90, MT91 basura, MT100
+| dbpr = MT09 planta, MT11, MT15, MT17, MT18, MT19, MT20, MT22, MT26 arena, MT28, MT29, MT30, MT32, MT37 arena, MT39 arena, MT42, MT44, MT45, MT46, MT48, MT53 planta, MT58, MT62, MT68, MT70, MT74 basura, MT76 arena, MT76 basura, MT77, MT82, MT83 arena, MT85, MT86 planta, MT87, MT90, MT91 basura
+}}
+
+=== Tutor ===
+Con la ayuda de un [[tutor de movimientos]] Wormadam es capaz de aprender:
+
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | Edición
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}} [[Archivo:Wormadam planta icon.png|22px|Solo Wormadam tronco planta]]
+| [[Abatidoras]]
+| {{t|planta}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}
+| [[Alboroto]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{Pt}}/{{HGSS}} [[Archivo:Wormadam arena icon.png|22px|Solo Wormadam tronco arena]]
+| [[Bofetón lodo]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{LPA}}
+| [[Bola sombra]]
+| {{t|fantasma}}
+| {{clase|especial}}
+| -
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}} [[Archivo:Wormadam planta icon.png|22px|Solo Wormadam tronco planta]]
+| [[Bomba germen]]
+| {{t|planta}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{LPA}} [[Archivo:Wormadam basura icon.png|22px|Solo Wormadam tronco basura]]
+| [[Cabeza de hierro]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}} [[Archivo:Wormadam basura icon.png|22px|Solo Wormadam tronco basura]]
+| [[Defensa férrea]]
+| {{t|acero}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| {{LPA}}
+| [[Descanso]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| -
+|-
+| {{HGSS}}
+| [[Disparo demora]]
+| {{t|bicho}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}
+| [[Doble rayo]]
+| {{t|bicho}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{N2B2}}/{{ROZA}}
+| [[Electrotela]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{LPA}} [[Archivo:Wormadam planta icon.png|22px|Solo Wormadam tronco planta]]
+| [[Energibola]]
+| {{t|planta}}
+| {{clase|especial}}
+| -
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}
+| [[Esfuerzo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{LPA}} [[Archivo:Wormadam basura icon.png|22px|Solo Wormadam tronco basura]]
+| [[Foco resplandor]]
+| {{t|acero}}
+| {{clase|especial}}
+| -
+|-
+| {{N2B2}}/{{ROZA}} [[Archivo:Wormadam planta icon.png|22px|Solo Wormadam tronco planta]]
+| [[Gigadrenado]]
+| {{t|planta}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+|-
+| {{LPA}}
+| [[Gigaimpacto]]
+| {{t|normal}}
+| {{clase|físico}}
+| -
+|-
+| {{Pt}}/{{HGSS}}
+| [[Golpe bajo]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+|-
+| {{LPA}}
+| [[Hiperrayo]]
+| {{t|normal}}
+| {{clase|especial}}
+| -
+|-
+| {{LPA}} [[Archivo:Wormadam planta icon.png|22px|Solo Wormadam tronco planta]]
+| [[Hoja mágica]]
+| {{t|planta}}
+| {{clase|especial}}
+| -
+|-
+| {{N2B2}}/{{ROZA}}
+| [[Intercambio]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}} [[Archivo:Wormadam basura icon.png|22px|Solo Wormadam tronco basura]]
+| [[Lanzamugre]]
+| {{t|veneno}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}} [[Archivo:Wormadam basura icon.png|22px|Solo Wormadam tronco basura]]
+| [[Levitón]]
+| {{t|eléctrico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{LPA}} [[Archivo:Wormadam basura icon.png|22px|Solo Wormadam tronco basura]]
+| [[Metaláser]]
+| {{t|acero}}
+| {{clase|especial}}
+| -
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}
+| [[Picadura]]
+| {{t|bicho}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+|-
+| {{LPA}}
+| [[Psíquico]]
+| {{t|psíquico}}
+| {{clase|especial}}
+| -
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}} [[Archivo:Wormadam planta icon.png|22px|Solo Wormadam tronco planta]]
+| [[Síntesis]]
+| {{t|planta}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{N2B2}}
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{LPA}} [[Archivo:Wormadam arena icon.png|22px|Solo Wormadam tronco arena]]
+| [[Terratemblor]]
+| {{t|tierra}}
+| {{clase|físico}}
+| -
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{LPA}} [[Archivo:Wormadam arena icon.png|22px|Solo Wormadam tronco arena]]
+| [[Tierra viva]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{N2B2}}/{{ROZA}}/{{LPA}} [[Archivo:Wormadam arena icon.png|22px|Solo Wormadam tronco arena]] [[Archivo:Wormadam basura icon.png|22px|Solo Wormadam tronco basura]]
+| [[Trampa rocas]]
+| {{t|roca}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|}
+
+=== Movimientos de huevo ===
+Wormadam es la evolución de [[Burmy]]. Sin embargo, Burmy no aprende ningún [[movimiento de huevo]].
+
+== Características de combate ==
+Las [[características]] de Wormadam son:
+
+=== Tronco planta ===
+{{Características
+| PS = 60
+| Ataque = 59
+| Defensa = 85
+| At. especial = 79
+| Def. especial = 105
+| Velocidad = 36
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 0
+| PEDe = 2
+| PEV = 0
+}}
+
+=== Tronco arena ===
+{{Características
+| PS = 60
+| Ataque = 79
+| Defensa = 105
+| At. especial = 59
+| Def. especial = 85
+| Velocidad = 36
+| PEP = 0
+| PEA = 0
+| PED = 2
+| PEAe = 0
+| PEDe = 0
+| PEV = 0
+}}
+
+=== Tronco basura ===
+{{Características
+| PS = 60
+| Ataque = 69
+| Defensa = 95
+| At. especial = 69
+| Def. especial = 95
+| Velocidad = 36
+| PEP = 0
+| PEA = 0
+| PED = 1
+| PEAe = 0
+| PEDe = 1
+| PEV = 0
+}}
+
+== Debilidades y resistencias ==
+Estas son las debilidades y resistencias de Wormadam:
+
+;Tronco planta
+{{Debilidades y resistencias
+| tipo1 = Bicho
+| tipo2 = Planta
+}}
+
+;Tronco arena
+{{Debilidades y resistencias
+| tipo1 = Bicho
+| tipo2 = Tierra
+}}
+
+;Tronco basura
+{{Debilidades y resistencias
+| tipo1 = Bicho
+| tipo2 = Acero
+}}
+
+== Iconos ==
+Estos son los iconos de Wormadam:
+
+{{Galería iconos/formas
+| nombre = Wormadam
+| generación = 4
+| LPA = Sí
+| DBPR = Sí
+| nombre1 = Tronco planta
+| forma1 = Wormadam planta
+| color1 = #7b9c4a
+| texto1 = white
+| nombre2 = Tronco arena
+| forma2 = Wormadam arena
+| color2 = #d6c673
+| texto2 = white
+| nombre3 = Tronco basura
+| forma3 = Wormadam basura
+| color3 = #ee949c
+| texto3 = white
+}}
+
+== Sprites ==
+Estos son los sprites de Wormadam:
+
+{{Galería sprites/Wormadam}}
+
+== Capturas del modelo 3D ==
+Estas son las capturas del modelo 3D de Wormadam:
+
+{{Galería modelos/formas
+| generación = 6
+| forma1 = Wormadam planta
+| nombre1 = Tronco planta
+| fondo1 = #7b9c4a
+| colortexto1 = white
+| forma2 = Wormadam arena
+| nombre2 = Tronco arena
+| fondo2 = #d6c673
+| colortexto2 = white
+| forma3 = Wormadam basura
+| nombre3= Tronco basura
+| fondo3 = #ee949c
+| colortexto3 = white
+| fin = No
+}}
+{{Galería modelos/formas/EspecialG8
+| generación = 8
+| forma1 = Wormadam planta
+| nombre1 = Tronco planta
+| fondo1 = #7b9c4a
+| colortexto1 = white
+| DBPR1 = Sí
+| LPA1 = Sí
+| forma2 = Wormadam arena
+| nombre2 = Tronco arena
+| fondo2 = #d6c673
+| colortexto2 = white
+| DBPR2 = Sí
+| LPA2 = Sí
+| forma3 = Wormadam basura
+| nombre3= Tronco basura
+| fondo3 = #ee949c
+| colortexto3 = white
+| DBPR3 = Sí
+| LPA3 = Sí
+| fin = No
+}}
+{{Galería modelos/formas/EspecialHOME
+| generación = HOME
+| forma1 = Wormadam planta
+| nombre1 = Tronco planta
+| fondo1 = #7b9c4a
+| colortexto1 = white
+| HOME1 = Sí
+| forma2 = Wormadam arena
+| nombre2 = Tronco arena
+| fondo2 = #d6c673
+| colortexto2 = white
+| HOME2 = Sí
+| forma3 = Wormadam basura
+| nombre3= Tronco basura
+| fondo3 = #ee949c
+| colortexto3 = white
+| HOME3 = Sí
+}}
+
+== Otras apariciones ==
+=== En el anime ===
+{{Pokémon OA|Wormadam de Malta.png|499|493|En uno de sus intentos fallidos por conseguir un [[Burmy]] macho que evolucionara en [[Mothim]], [[Cheryl/Malta (anime)]] en su lugar consiguió tres hembras, evolucionando cada una en una forma distinta de Wormadam: tronco planta, arena y basura.|AP=Wormadam de Cheryl/Malta|Debut=Sí|DE=de sus formas {{I|Wormadam}}, {{I|Wormadam arena}} y {{I|Wormadam basura}}}}
+{{Pokémon OA|Ursula y Wormadam.png|583|576|[[Úrsula]] tiene uno de tronco arena que utiliza en el [[Concurso Pokémon de Pueblo Amanecer]].|AP=Wormadam de Úrsula}}
+{{Pokémon OA|Bosque.png|805|795|Aparece uno de tronco planta colgado de un árbol en un bosque junto a otros Pokémon.}}
+{{Pokémon OA|Wormadam planta.png|853|843|Un Wormadam de tronco planta cuelga de un árbol mientras [[Bonnie/Clem (anime)]] va caminando por el bosque.}}
+
+=== En las películas ===
+{{Pokémon OAP|Wormadam.png|10|Mientras [[Alice]] les enseña a [[Ash Ketchum|Ash]], [[Brock (anime)]] y [[Dawn/Maya (anime)]] los bellos [[Jardines de Godey]] en su estancia en [[Pueblo Álamos]], pasan por una zona cubierta por una enredadera. Para sorpresa y susto de los protagonistas, de repente se descuelgan varios Wormadam y [[Burmy]] a unos centímetros de sus caras. Es su forma de darles la bienvenida. En pocos segundos, todos los Pokémon han vuelto a desaparecer resguardándose en la enredadera.}}
+{{Pokémon OAP|Pokémon del bosque (5).png|19|Son unos de los Pokémon que habitan en un bosque donde se instalan [[Ash Ketchum|Ash]], [[Volcanion (decimonovena película)|Volcanion]], [[Magearna (decimonovena película)|Magearna]] y sus amigos, al inicio es algo tímido con los humanos pero después toma más confianza.}}
+
+=== En otras animaciones ===
+{{Pokémon OAOA|TOON|12|Furfrou y Wormadam.png|Wormadam es uno de los Pokémon que aparecen en la ciudad en el corto.}}
+{{Pokémon OAOA|VHIGH|02|Busca diferencias (2).png|En una de las pruebas del concurso en el que compiten [[Hatsune Miku|Miku]] y [[Kasane Teto|Teto]], deben encontrar las diferencias que aparecen en una imagen tras pasar el tiempo, con la presencia de un Wormadam siendo una de las cosas que no cambian.}}
+
+=== En el manga ===
+{{Pokémon OAM|PMS426 Pokémon del Frente Batalla.png|426|Se trata de uno de los Pokémon de la [[Fábrica Batalla (Sinnoh)|Fábrica Batalla]].}}
+{{Pokémon OAM|PMS384 varios Pokémon.png|384|Pertenecen a varios guardianes para proteger al [[Pueblo Caelestis]].}}
+{{Pokémon OAM|PMS435 Pokémon dormidos.png|435|Aparece como uno de los Pokémon dormidos.}}
+
+=== En los videojuegos ===
+* En '''[[Pokémon Masters EX]]''', Wormadam (tronco planta) forma una [[pareja de compis]] con [[Maya (Masters EX)|Maya]].
+
+<gallery widths="200px">
+Archivo:Wormadam planta Masters.png|Wormadam en [[Pokémon Masters EX]].
+</gallery>
+
+=== En el JCC ===
+{{AP|Wormadam (TCG)}}
+{{AP|Wormadam (TCG Pocket)}}
+
+== En otros idiomas ==
+*'''Alemán:''' Burmadame
+*'''Chino simplificado:''' {{idioma|zh|結草貴婦|Jiécǎoguìfù}}
+*'''Chino tradicional:''' {{idioma|zh|結草貴婦|Gitchóugwaifúh}} 
+*'''Coreano:''' {{idioma|ko|도롱마담|Dorongmadam}}
+*'''Francés:''' Cheniselle
+*'''Italiano:''' Wormadam
+
+== Anotaciones ==
+<references />
+
+[[Categoría:Pokémon de tipo planta]]
+[[Categoría:Pokémon de tipo tierra]]
+[[Categoría:Pokémon de tipo acero]]
+[[Categoría:Pokémon de color verde]]
+[[Categoría:Pokémon de color marrón]]
+[[Categoría:Pokémon de color rojo]]
+[[Categoría:Pokémon con diferentes formas]]
+
+[[de:Burmadame]]
+[[en:Wormadam (Pokémon)]]
+[[fr:Cheniselle]]
+[[it:Wormadam]]
+[[ja:ミノマダム]]
+[[zh:结草贵妇]]

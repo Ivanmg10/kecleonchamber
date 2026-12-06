@@ -1,0 +1,94 @@
+{{Objeto
+| nombre = Banda Recia
+| nombreimagen = Banda recia
+| ilustración = Banda recia EP.png
+| nombreinglés = Power Band
+| nombrejaponés = {{ja|パワーバンド|Pawā Bando}}
+| generación = Cuarta
+| compra = 10.000
+| venta = 2.500
+| grupo = Objetos recios
+}}
+La '''Banda Recia''', llamada así tanto en Hispanoamérica como en España ('''''Power Band''''' en inglés; '''{{ja|パワーバンド|Pawā Bando}} ''Banda de poder''''' en japonés), es un [[objeto]] introducido en la [[cuarta generación]].
+
+== Efecto ==
+=== En combate ===
+;De cuarta a sexta generación
+:La Banda Recia hace que el Pokémon que la lleve equipada reciba 4 [[puntos de esfuerzo]] (EVs) extra en [[defensa especial]] al participar en la derrota de un Pokémon en un combate, los cuales se suman a los [[Lista de Pokémon según los puntos de esfuerzo recibidos en combate|puntos originales del Pokémon derrotado]]. Si el Pokémon equipado con este objeto tiene [[Pokérus]], se duplica el efecto del mismo, obteniendo 8 EVs extra.
+
+:Sin embargo, el Pokémon que lleve equipado este objeto, verá reducido a la mitad su valor de [[velocidad]] en combate.
+
+;Séptima generación
+:Ahora el Pokémon que lleve la Banda Recia recibe 8 [[puntos de esfuerzo]] extra en [[defensa especial]] en lugar de 4. Estos se duplican a 16 si el Pokémon equipado con este objeto tiene [[Pokérus]].
+
+;A partir de la octava generación
+:El funcionamiento es el mismo, pero ahora no es necesario que el Pokémon participe en el combate, puesto que todos los Pokémon del equipo se llevan la experiencia y los EVs de cualquier Pokémon derrotado.  
+
+=== Fuera de combate ===
+A partir de [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver]], equipar la Banda Recia a uno de los padres que se dejan en la [[Guardería Pokémon]] o [[Cuidados Pokémon]] garantiza que la cría obtenga el valor de [[Genética Pokémon|IV]] en [[defensa especial]] del Pokémon que lo lleve equipado. Si ambos padres llevan equipado este objeto, la cría tendrá al azar uno de los dos valores de los padres en defensa especial.
+
+== Sprites ==
+<div class="cajaflexible">
+{{Sprite persona|{{gen|4}} - {{gen|8}}|Banda recia.png}}
+{{Sprite persona|DBPRDW|Banda recia (Dream World).png|ancho=80px}}
+{{Sprite persona|ESPU|Banda recia EP.png|ancho=80px}}
+{{Sprite persona|LPZA|Banda recia LPZA.png|ancho=80px}}
+</div>
+
+== Obtención ==
+; [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]] y [[Pokémon Platino]]
+* Se puede canjear en el Servicio de Intercambio del [[Parque Batalla]] por 16 [[PB]] (solo en Diamante y Perla).
+* Se puede canjear en el Servicio de Intercambio del [[Frente Batalla (cuarta generación)|Frente Batalla]] por 16 [[PB]] (solo en Platino).
+
+; [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver]]
+* Se puede canjear en el Servicio de Intercambio del [[Frente Batalla (cuarta generación)|Frente Batalla]] por 16 [[PB]].
+
+; [[Pokémon Negro y Pokémon Blanco]]
+* Se puede canjear en el Servicio de Intercambio del [[Metro Batalla]] por 16 [[PB]].
+
+; [[Pokémon Negro 2 y Pokémon Blanco 2]]
+* Se puede canjear en el Servicio de Intercambio del [[Metro Batalla]] y el [[Pokémon World Tournament]] por 16 [[PB]].
+* Se encuentra en la sala de tuberías de la [[Fragata Plasma]] (solo en Negro 2).
+* La entrega un niño en una casa al noroeste de la [[Ruta 13 (Teselia)|Ruta 13]] (solo en Blanco 2).
+
+; [[Pokémon X y Pokémon Y]]
+* Se puede canjear en el Servicio de Intercambio de la [[Mansión Batalla]] por 16 [[PB]].
+* Se puede obtener en el minijuego Limpiagrafitis (nivel 2) del Club Poké Millas del [[Pokémon Global Link]].
+
+; [[Pokémon Rubí Omega y Pokémon Zafiro Alfa]]
+* Se puede canjear en el [[Resort Batalla]] por 16 [[PB]].
+* Se puede obtener en el minijuego Limpiagrafitis (nivel 2) del Club Poké Millas del [[Pokémon Global Link]].
+
+; [[Pokémon Sol y Pokémon Luna]]
+* Se puede canjear en el Servicio de Intercambio del [[Estadio Royale]] por 16 [[PB]].
+
+; [[Pokémon Ultrasol y Pokémon Ultraluna]]
+* Se puede canjear en el Servicio de Intercambio del [[Estadio Royale]] por 16 [[PB]].
+* Se encuentra en la [[Pendiente de Poni]], cruzando el puente al este.
+
+; [[Pokémon Espada y Pokémon Escudo]]
+* Se puede canjear en el [[Centro Pokémon]] sur de [[Ciudad Artejo]] por 10 [[PB]].
+
+; [[Pokémon Diamante Brillante y Pokémon Perla Reluciente]]
+* Se puede canjear en el Servicio de Intercambio del [[Parque Batalla]] por 10 [[PB]].
+
+; [[Pokémon Escarlata y Pokémon Púrpura]]
+* A la venta en cualquier [[Delibazar]] por 10.000{{PM}} o 10.000 [[PL]].
+
+== En otros idiomas ==
+* '''Alemán:''' Machtband
+* '''Chino simplificado:''' {{idioma|zh|力量束带|Lìliàng Shùdài}}
+* '''Chino tradicional:''' {{idioma|zh|力量束帶|Lihkleuhng Chūkdaai}}
+* '''Coreano:''' {{idioma|ko|파워밴드|Pawo Bandeu}}
+* '''Francés:''' Bandeau Pouvoir
+* '''Italiano:''' Vigorbanda
+
+== Véase también ==
+{{Objetos recios}}
+
+[[de:Machtband]]
+[[en:Power Band]]
+[[fr:Bandeau Pouvoir]]
+[[it:Vigorbanda]]
+[[ja:パワーバンド]]
+[[zh:力量束带（道具）]]

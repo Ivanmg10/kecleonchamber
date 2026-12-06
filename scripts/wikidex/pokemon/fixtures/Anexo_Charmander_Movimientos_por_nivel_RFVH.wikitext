@@ -1,0 +1,57 @@
+{| class="movnivel"
+|- class="enlacesblancos"
+! class="nivel" | Nivel
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+|-
+| 1
+| [[Arañazo]]
+| {{t|normal|RFVH}}
+| {{clase|físico|HGSS}}
+|-
+| 1
+| [[Gruñido]]
+| {{t|normal|RFVH}}
+| {{clase|estado|HGSS}}
+|-
+| 7
+| [[Ascuas]]
+| {{t|fuego|RFVH}}
+| {{clase|especial|HGSS}}
+|-
+| 13
+| [[Garra metal]]
+| {{t|acero|RFVH}}
+| {{clase|físico|HGSS}}
+|-
+| 19
+| [[Pantalla de humo]]
+| {{t|normal|RFVH}}
+| {{clase|estado|HGSS}}
+|-
+| 25
+| [[Cara susto]]
+| {{t|normal|RFVH}}
+| {{clase|estado|HGSS}}
+|-
+| 31
+| [[Lanzallamas]]
+| {{t|fuego|RFVH}}
+| {{clase|especial|HGSS}}
+|-
+| 37
+| [[Cuchillada]]
+| {{t|normal|RFVH}}
+| {{clase|físico|HGSS}}
+|-
+| 43
+| [[Furia dragón]]
+| {{t|dragón|RFVH}}
+| {{clase|especial|HGSS}}
+|-
+| 49
+| [[Giro fuego]]
+| {{t|fuego|RFVH}}
+| {{clase|especial|HGSS}}
+|}

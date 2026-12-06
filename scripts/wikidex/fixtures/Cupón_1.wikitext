@@ -1,0 +1,59 @@
+{{Objeto clave
+| nombre = Cupón 1
+| nombreimagen = Cupón 1 DBPR
+| nombreinglés = Coupon 1
+| nombrejaponés = {{ja|ひきかえけん1|Hikikae ken 1}}
+| generación = cuarta
+| compra = No está a la venta
+| venta = No se puede vender
+| DP = Sí
+| Pt = Sí
+| DBPR = Sí
+}}
+El '''Cupón 1''', llamado así tanto en Hispanoamérica como en España ('''''Coupon 1''''' en inglés; '''{{ja|ひきかえけん1|Hikikae ken 1}} ''Vale 1''''' en japonés), es un [[objeto clave]] introducido en la [[cuarta generación]].
+
+== Efecto ==
+Es uno de los tres cupones requeridos para obtener el [[Poké Reloj]] en [[Ciudad Jubileo]].
+
+== Sprites ==
+<div class="cajaflexible">
+{{Sprite persona|{{gen|4}}|Cupón 1.png}}
+{{Sprite persona|DBPR|Cupón 1 DBPR.png}}
+</div>
+
+== Obtención ==
+; [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]] y [[Pokémon Platino]]
+* Lo entrega el [[payaso]] que se encuentra detrás del [[Centro Pokémon]] de [[Ciudad Jubileo]] al responder ''Sí'' a su pregunta. El payaso dice lo siguiente:
+
+:{{Cita|¡Hola! ¡Soy un payaso de la campaña del Poké-reloj! ¡Ahí va mi pregunta!}}
+
+:{{Cita|¿Un Pokémon crece derrotando a otros y ganando Puntos de Experiencia?}}
+
+:;Respuesta correcta
+:{{Cita|¡Bingo! ¡Correcto! ¡Correctísimo, diría yo!}}
+
+:{{Cita|Los Pokémon se hacen más fuertes venciendo a otros Pokémon en combate.<br />Algunos Pokémon incluso se transforman y adoptan una forma diferente. Ese cambio se conoce como evolución.}}
+
+:{{Cita|¡Aquí tienes! ¡Te has ganado un cupón para el Poké-reloj!}}
+
+:;Respuesta incorrecta
+:{{Cita|¡Meeeeec! Respuesta equivocada... ¡Pero gracias por participar!}}
+
+== En otros idiomas ==
+* '''Alemán:''' Coupon 1
+* '''Chino simplificado:''' {{idioma|zh|兑换券１|}}
+* '''Chino tradicional:''' {{idioma|zh|兌換券１|}}
+* '''Coreano:''' {{idioma|ko|교환권1|}}
+* '''Francés:''' Bon 1
+* '''Italiano:''' Coupon 1
+
+== Véase también ==
+* [[Cupón 2]]
+* [[Cupón 3]]
+
+[[de:Coupon 1]]
+[[en:Coupon]]
+[[fr:Bon 1]]
+[[it:Coupon]]
+[[ja:ひきかえけん1]]
+[[zh:兑换券１（道具）]]

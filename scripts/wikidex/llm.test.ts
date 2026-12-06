@@ -102,6 +102,43 @@ test("JSON inválido dos veces: rechaza el lote con JSON inválido", async () =>
   assert.deepEqual(r.get("a"), { ok: false, errores: [`JSON inválido (${FLASH})`] })
 })
 
+test("error de ejecución y luego JSON válido: recupera el lote en flash", async () => {
+  const f = falso((_m, p, n) => {
+    if (n === 1) throw new Error("opencode no respondió en 300 s")
+    return respuestaOk(p)
+  })
+  const r = await ejecutarLlm("instr", [tarea("a"), tarea("b")], {
+    ejecutar: f.ejecutar,
+    dirCache: await dirTemporal(),
+  })
+  assert.deepEqual(f.llamadas.map((l) => l.modelo), [FLASH, FLASH])
+  for (const id of ["a", "b"]) {
+    assert.deepEqual(r.get(id), { ok: true, valor: `v-${id}`, modelo: FLASH })
+  }
+})
+
+test("errores de ejecución persistentes: agota la cascada y conserva los motivos por tarea", async () => {
+  const f = falso((_m, _p, n) => {
+    throw new Error(`fallo en el intento ${n}`)
+  })
+  const r = await ejecutarLlm("instr", [tarea("a"), tarea("b")], {
+    ejecutar: f.ejecutar,
+    dirCache: await dirTemporal(),
+  })
+  assert.deepEqual(f.llamadas.map((l) => l.modelo), [FLASH, FLASH, MAX, MAX])
+  for (const id of ["a", "b"]) {
+    assert.deepEqual(r.get(id), {
+      ok: false,
+      errores: [
+        `fallo en el intento 1 (${FLASH})`,
+        `fallo en el intento 2 (${FLASH})`,
+        `fallo en el intento 3 (${MAX})`,
+        `fallo en el intento 4 (${MAX})`,
+      ],
+    })
+  }
+})
+
 test("segunda ejecución idéntica: 0 llamadas (caché)", async () => {
   const dirCache = await dirTemporal()
   const f = falso((_m, p) => respuestaOk(p))

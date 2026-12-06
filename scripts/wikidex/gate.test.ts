@@ -1,4 +1,6 @@
 import assert from "node:assert/strict"
+import os from "node:os"
+import path from "node:path"
 import { test } from "node:test"
 import { registrarComprobaciones } from "./comprobaciones"
 import { ejecutarGate, limpiarRegistro, registrar } from "./gate"
@@ -14,7 +16,10 @@ test("una comprobación con errores hace fallar el gate", async (t) => {
 test("el catálogo de juegos pasa el gate", async (t) => {
   const log = t.mock.method(console, "log", () => {})
   limpiarRegistro()
-  registrarComprobaciones()
-  assert.equal(await ejecutarGate(), 0)
-  assert.equal(log.mock.calls[0].arguments[0], "Gate OK (1 comprobaciones)")
+  // Sin datos de Pokémon en esa carpeta: aquí solo importa que el catálogo no falle.
+  registrarComprobaciones(path.join(os.tmpdir(), "wikidex-sin-datos"))
+  await ejecutarGate()
+  const salida = log.mock.calls.map((c) => c.arguments[0])
+  assert.ok(!salida.includes("✗ catálogo de juegos"))
+  assert.ok(salida.includes("✗ pokémon · datos"))
 })

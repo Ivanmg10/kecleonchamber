@@ -1,0 +1,836 @@
+{{Cuadro Pokémon
+| nombre = Teddiursa
+| nombrejaponés = {{ja|ヒメグマ|Himeguma}} (Himeguma)
+| númeronacional = 216
+| nacionalanterior = Sneasel
+| nacionalsiguiente = Ursaring
+| númerojohto = 193
+| johtoanterior = Piloswine
+| johtosiguiente = Ursaring
+| númerojohto2 = 198
+| johtoanterior2 = Mamoswine
+| johtosiguiente2 = Ursaring
+| númerokalos = 132
+| zonakalos = Montaña
+| kalosanterior = Spinda
+| kalossiguiente = Ursaring
+| númerohisui = 112
+| hisuianterior = Skuntank
+| hisuisiguiente = Ursaring
+| númeropaldea = 215
+| paldeaanterior = Arcanine
+| paldeasiguiente = Ursaring
+| pronunciación = /te.di.'ur.sa/
+| categoría = Osito
+| tipo1 = Normal
+| habilidad1 = [[Recolección/Recogida]]
+| habilidad2 = [[Pies Rápidos]]<ref>Tiene [[Pies Rápidos]] como habilidad doble a partir de la [[cuarta generación]].</ref>
+| habilidad3 = [[Cosechamiel/Recogemiel]]
+| peso = 8,8
+| altura = 0,6
+| grupohuevo1 = Campo
+| macho = 50
+| hembra = 50
+| generación = Segunda
+| forma corporal = 6
+| color = Marrón
+}}
+
+'''Teddiursa''' ('''{{ja|ヒメグマ|Himeguma}} ''Himeguma''''' en japonés) es un Pokémon de [[tipo Normal]] introducido en la [[segunda generación]].
+
+== Etimología ==
+*Su nombre proviene de las palabras inglesas ''teddy bear'' (osito de peluche) y del latín ''ursa'' (oso).
+*Su nombre japonés proviene de 朏 ''hi'' (luna creciente) y 熊 ''kuma'' (oso).
+
+== Biología ==
+[[Archivo:Teddiursa comiendo miel.jpg|miniaturadeimagen|izquierda|Se pasa todo el día comiendo miel.]]
+Teddiursa está basado tanto en una cría de oso como en un osito de peluche. En la cabeza de Teddiursa aparece una media luna, en el vientre de [[Ursaring]] una luna nueva, y en la cabeza de [[Ursaluna]] una luna llena; simbolizando las fases de la luna por su crecimiento en la evolución.
+
+A este Pokémon le fascina la [[miel]]. Si la encuentra, brillará su marca en forma de luna de la frente. Usa sus patas para alimentarse, las cuales lame cuando están llenas de miel. Como se pasa todo el día consumiendo este alimento, sus patas se han impregnado con este aroma. No se quedará contento hasta zamparse toda la miel que los [[Combee]] almacenan en su panal, a los cuales sigue con sigilo para que lo guíen hasta la colmena. Además, tiene la costumbre de guardar comida en lugares secretos para que, cuando la comida escasee en invierno, tenga provisiones suficientes para pasar la temporada. Teddiursa también fabrica su propia miel mezclando frutos y el polen recogido por [[Beedrill]]. El sabor de esta miel varía entre cada ejemplar.
+
+Si se encuentra intranquilo, lame sus zarpas impregnadas de miel para recuperar su sonrisa. Habita en los bosques, montañas y campos, donde puede estar cerca de los Combee y Beedrill.
+{{-|left}}
+
+=== Diferencia de sexo ===
+{{Diferencia de sexo|Teddiursa|No}}
+
+== Evolución ==
+Teddiursa evoluciona a [[Ursaring]] al nivel 30. Ursaring evoluciona a [[Ursaluna]] solo en [[Leyendas Pokémon: Arceus]] usando con él un [[bloque de turba]] durante una [[Tiempo|noche]] con luna llena (no se puede [[Evolución#Cancelación de la evolución|cancelar]] la evolución). Ursaluna no evoluciona.
+
+En la [[novena generación]], Ursaring tiene programada su evolución al usar con él un [[bloque de turba]] en cualquier momento. Sin embargo, esta evolución está deliberadamente suprimida del juego para que no tenga lugar aunque se cumpla dicha condición. A pesar de esto, Ursaring puede hacer uso del [[mineral evolutivo]].
+
+{| class="evolucion"
+|-
+| [[Archivo:Teddiursa.png|90px]]<br/>Teddiursa
+| class="flecha" | Nivel 30
+| [[Archivo:Ursaring.png|130px]]<br/>[[Ursaring]]
+| class="flecha" | [[Bloque de turba]] {{O|Bloque de turba}} durante una <br/>[[Tiempo|noche de luna llena]]{{sup/8|LPA}} [[Archivo:Noche.png|25px|link=Tiempo]]
+| [[Archivo:Ursaluna.png|160px]]<br/>[[Ursaluna]]
+|}
+
+== Otros datos ==
+
+{{Otros datos
+| generación = 2
+<!-- Videojuegos principales -->
+| exp = 1.000.000
+| valoración = medio
+| ratioC = 120
+| amistad = 50 (70 antes de la [[octava generación]])
+| eclosión = 5.120
+| hábitat = Montaña
+| objeto = 
+<!-- Pokéthlon -->
+| velocidad = 3
+| poder = 3
+| técnica = 4
+| resistencia = 5
+| salto = 3
+<!-- Pokémon Ranger -->
+| noblivia = R-017
+| mcoblivia = Destruir 1 [[Archivo:Movimiento de campo destruir de potencia 1.png]]
+| pokéayuda3 = Normal
+| grupo3 = Normal
+<!-- Pokémon Mundo Misterioso -->
+| masa = 1
+| ratioR1 = 11.4%
+| ratioR2 = 8.2%
+| gci = B
+<!-- Pokémon GO -->
+| pokémonGO = Sí
+| ataqueGO = 142
+| defensaGO = 93
+| PSGO = 155
+| pcmáx = 1.502
+| discompañero = 3
+| caramelos1 = 50/45<ref>Si ha sido purificado</ref>
+| ataquerápido = [[Arañazo]], [[Lengüetazo]]
+| ataquecargado = [[Abrecaminos]], [[Juego Rudo/Carantoña]], [[Meteoros|{{N|Meteoros|Rapidez}}]], [[Golpe Cruzado/Tajo Cruzado]], [[Triturar]]
+}}
+
+== Descripción Pokédex ==
+{{Pokédex
+| generación = 2
+| oro = Si encuentra miel, brillará la marca de su frente. Se lame las garras cuando están llenas de miel.
+| plata = Antes de que la comida escasee en invierno, tiene por costumbre ocultar comida en lugares secretos.
+| cristal = Se pasa el día lamiendo miel. De hecho, las palmas de las zarpas le huelen a miel de todo lo que come.
+| rubí = A este Pokémon le encanta chuparse las palmas, que tiene llenas de dulce miel. Teddiursa fabrica su propia miel mezclando frutos y el polen recogido por Beedrill.
+| zafiro = rubí
+| esmeralda = Le encanta chuparse las palmas, que tiene llenas de dulce miel. Teddiursa fabrica la suya propia mezclando frutos y el polen recogido por Beedrill.
+| rojofuego = plata
+| verdehoja = Cuando encuentra miel, le brilla la marca que tiene en la frente. Si se llena las garras de miel, se las lame.
+| diamante = Deja que la miel se le pegue a las garras para lamerla más tarde. Cada una de ellas sabe diferente.
+| perla = diamante
+| platino = diamante
+| oro heartgold = oro
+| plata soulsilver = plata
+| negro = diamante
+| blanco = diamante
+| negro 2 = diamante
+| blanco 2 = diamante
+| x = oro
+| y = plata
+| rubí omega = A Teddiursa le encanta chuparse las palmas impregnadas de dulce miel. Este Pokémon fabrica su propia miel mezclando frutos y el polen que recoge Beedrill.
+| zafiro alfa = rubí omega
+| diamante brillante = Se impregna las zarpas con miel para poder lamerla más tarde. Su sabor cambia según el ejemplar.
+| perla reluciente = diamante brillante
+| leyendas Arceus = Se lame continuamente las palmas impregnadas de miel. No se queda contento hasta haberse hecho con toda la miel que Combee almacena en su panal.
+| escarlata = Sigue con sigilo a los Combee para localizar su colmena. Consume abundantes cantidades de miel, que recoge impregnando las zarpas.
+| púrpura = Cuando está intranquilo, le basta lamerse las zarpas impregnadas en miel para recuperar la sonrisa.
+| go = A Teddiursa le encanta chuparse las palmas impregnadas de dulce miel. Este Pokémon fabrica su propia miel mezclando frutos y el polen que recoge [[Beedrill]].
+| ranger3 = Lanza ondas de energía contra el oponente
+}}
+
+=== En el anime ===
+{{DA/Encabezado}}
+{{DA/Descripción|Ash|188|ES = Teddiursa, el Pokémon Osito. Este Pokémon de peluche tan mono se asusta fácilmente y se lame con frecuencia las garras que suelen estar cubiertas de dulce miel.
+|HA = Teddiursa, el pequeño Pokémon Oso. Este lindo y acariciable Pokémon se asusta fácilmente y a menudo se lame sus palmas que normalmente están cubiertas de miel.}}
+{{DA/Descripción|Liko|1283|ES = Teddiursa. Pokémon Osito. Es de [[tipo Normal]]. Sus garras están totalmente pringadas de miel. Cuando está nervioso, Teddiursa se lame las garras y eso le hace sonreír.
+|HA = Teddiursa. El Pokémon Osito. [[Tipo Normal]]. Sus pequeñas garras están impregnadas con miel natural. Cuando está nervioso, suele lamerse sus garras para así alegrarse.|Última=Sí}}
+{{DA/Fin}}
+
+== Localización ==
+{{Localización
+| generación = 2
+| oro = * '''[[Pokémon salvaje|Salvaje]], todo el día''': [[Ruta 45]]
+| plata = * '''[[Intercambio de Pokémon|Intercambiar]]''': de [[Pokémon Oro]] o [[Pokémon Cristal]]
+| cristal = * '''[[Pokémon salvaje|Salvaje]], por la mañana''': [[Cueva Oscura]]
+| rubí = * '''[[Intercambio de Pokémon|Intercambiar]]''': de [[Pokémon Esmeralda]] o [[Pokémon XD]]
+| zafiro = rubí
+| esmeralda = * '''[[Pokémon salvaje|Salvaje]]''': [[Zona Safari (Hoenn)|Zona Safari]], extensión norte
+| rojofuego = * '''[[Pokémon salvaje|Salvaje]]''': [[Cueva Cambiante]], requiere uso del [[Card e-Reader]]
+* '''[[Intercambio de Pokémon|Intercambiar]]''': de [[Pokémon Esmeralda]] o [[Pokémon XD]]
+| verdehoja = rojofuego
+| diamante = * '''[[Lista de Pokémon que se obtienen insertando un videojuego de GBA|Insertando un videojuego de GBA]]''': [[Ruta 211]] (Esmeralda)
+* '''[[Parque Compi]]''': [[Parque Compi#Zonas|Zona boscosa]]
+| perla = diamante
+| platino = * '''[[Lista de Pokémon que se obtienen insertando un videojuego de GBA|Insertando un videojuego de GBA]]''': [[Lago Agudeza]] (Esmeralda)
+* '''[[Parque Compi]]''': [[Parque Compi#Zonas|Zona boscosa]]
+| oro heartgold = * '''[[Intercambio de Pokémon|Intercambiar]]''': de [[Pokémon Plata SoulSilver|Pokémon Plata SoulSilver]], [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]] o [[Pokémon Platino]]
+* '''[[Parque Compi]]''': [[Parque Compi#Zonas|Zona boscosa]]
+| plata soulsilver = * '''[[Pokémon salvaje|Salvaje]]''': [[Ruta 45]] y [[Monte Plateado]]
+* '''[[Parque Compi]]''': [[Parque Compi#Zonas|Zona boscosa]]
+| negro = *'''[[Pokétransfer]]''': Transferir de [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]], [[Pokémon Platino]] o [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Pokémon Plata SoulSilver]].
+* '''[[Dream World]]''': Monte escarpado con la habilidad [[Cosechamiel/Recogemiel]].
+* '''[[Intercambio de Pokémon|Intercambiar]]''': de [[Pokémon Negro 2 y Pokémon Blanco 2|Pokémon Negro 2 o Pokémon Blanco 2]].
+| blanco = negro
+| negro 2 = * '''[[Intercambio de Pokémon|Intercambiar]]:''' por cualquier Pokémon con la dueña del [[Objeto perdido (quinta generación)|objeto perdido]] en [[Ciudad Mayólica]] (solo si se es chico)
+| blanco 2 = negro 2
+| x = *'''[[Crianza|Criar]]''': de [[Ursaring]].
+*'''Especial:''' [[Safari Amistad]], en algunos safaris de tipo normal
+| y = x
+| rubí omega = * '''[[Intercambio de Pokémon|Intercambiar]]''': de [[Pokémon X y Pokémon Y|Pokémon X o Pokémon Y]]
+| zafiro alfa = rubí omega
+| sol = * '''[[Banco de Pokémon]]''': Transferir desde videojuegos anteriores
+| luna = sol
+| ultrasol = sol
+| ultraluna = sol
+| diamante brillante = * '''[[Intercambio de Pokémon|Intercambiar]]''': de [[Pokémon Perla Reluciente]].
+| perla reluciente = * '''[[Grutas del Subsuelo]]''': [[Cueva Espaciosa]], [[Cueva Pradera]], [[Caverna Solana]], [[Cueva Rocosa]], [[Cueva Ventisca]], [[Cueva Carámbano]] y [[Caverna Glaciar (Sinnoh)|Caverna Glaciar]].
+| leyendas Arceus = * '''[[Pokémon salvaje|Salvaje]]''': [[Pantanal Carmesí]]: Palestra Ursa. [[Ladera Corona]]: Senda del Peregrino.
+| escarlata = * '''[[Pokémon salvaje|Salvaje]]:''' En zonas de bosque de [[Área 5 del sur]] y [[Área 1 del este]].
+* '''[[Aparición masiva de Pokémon#Pokémon Escarlata y Pokémon Púrpura|Aparición masiva de Pokémon]]:''' bosque.
+* '''[[Teraincursión]]:''' de 2 estrellas.
+| púrpura = escarlata
+}}
+
+=== Otros videojuegos ===
+{{Localización en otros videojuegos
+| generación = 2
+| mm1 = *'''[[Pokémon salvaje|Salvaje]]''': [[Sima Silenciosa]] (P1-P3); [[Torre Regocijo]] (P26-P30); [[Bosque Pureza]] (P27-P30) (no reclutable).
+*'''[[Zona de recreo]]''': [[Monte Verderol]].
+| mm2 = *'''[[Pokémon salvaje|Salvaje]]''': [[Bosque Misterio]] (P1-13) y [[Selva Misterio]] (P1-29).
+| mmm = * Se une automáticamente en [[Villa Serena]], después del epílogo.
+| ranger = 
+| ranger2 = 
+| ranger3 = * [[Isla Dolzor]] y [[Vieja Mansión]]
+| link = 
+| linkbattle = * [[Jungla Safari]] - Fase 02
+| shuffle = * [[Lista de fases de Pokémon Shuffle#Desierto Chai|Desierto Chai]]: Fase 329
+| colosseum = 
+| xd = * Pokémon oscuro en el [[Laboratorio Pokémon (Aura)|Laboratorio Pokémon]]
+| pinball2 = 
+| channel = * [[Campamento Supernova]]
+| pokepark = *Zona cueva, hielo, prado y Plaza de la Concordia
+| rumble3ds = *[[Ribera Brumosa]] (2-2), Zona Bosque
+| rumbleu = 
+| rumbleworld = Globo Perla - Campo Esponjoso (Entrada)
+| rumblerush = * [[Mar de Charizard (La isla de Charizard y Lugia)]].
+| picross = * [[Lista de niveles de Pokémon Picross#Zona 25|Zona 25]]: Nivel 25-07
+| aventuraentreteclas = Jardines en S, Camino dorado del 5, Museo Bloq Mayús.
+| smile = * Campo
+}}
+
+== Movimientos ==
+Teddiursa puede aprender los siguientes [[movimiento]]s:
+
+=== Subiendo de nivel ===
+<tabbertransclude>
+Anexo:Teddiursa/Movimientos por nivel/EP|Escarlata y Púrpura
+Anexo:Teddiursa/Movimientos por nivel/LPA|Leyendas: Arceus
+Anexo:Teddiursa/Movimientos por nivel/DBPR|Diamante Brillante y Perla Reluciente
+Anexo:Teddiursa/Movimientos por nivel/G7|Sol, Luna, Ultrasol y Ultraluna
+Anexo:Teddiursa/Movimientos por nivel/G6|X, Y, Rubí Omega y Zafiro Alfa
+Anexo:Teddiursa/Movimientos por nivel/G5|Negro, Blanco, Negro 2 y Blanco 2
+Anexo:Teddiursa/Movimientos por nivel/G4|Diamante, Perla, Platino, Oro HeartGold y Plata SoulSilver
+Anexo:Teddiursa/Movimientos por nivel/G3|Rubí, Zafiro, Esmeralda, Rojo Fuego y Verde Hoja
+Anexo:Teddiursa/Movimientos por nivel/G2|Oro, Plata y Cristal
+</tabbertransclude>
+
+=== MT y MO ===
+{{Pokémon aprendizaje MT
+| gen2 = MT01, MT02, MT03, MT04, MT05, MT06, MT07, MT08, MT10, MT11, MT13, MT17, MT20, MT21, MT26, MT27, MT28, MT31, MT32, MT33, MT34, MT35, MT39, MT40, MT41, MT44, MT45, MT46, MT48, MT49, MO01, MO04
+| gen3 = MT01, MT05, MT06, MT08, MT10, MT11, MT12, MT17, MT18, MT21, MT26, MT27, MT28, MT31, MT32, MT40, MT41, MT42, MT43, MT44, MT45, MT46, MO01, MO04, MO06
+| gen4 = MT01, MT05, MT06, MT08, MT10, MT11, MT12, MT17, MT18, MT21, MT26, MT27, MT28, MT31, MT32, MT39, MT40, MT41, MT42, MT43, MT44, MT45, MT46, MT56, MT58, MT65, MT66, MT75, MT78, MT80, MT82, MT83, MT87, MT90, MO01, MO04, MO06
+| gen5 = MT01, MT05, MT06, MT08, MT10, MT11, MT12, MT17, MT18, MT21, MT26, MT27, MT28, MT31, MT32, MT39, MT40, MT41, MT42, MT44, MT45, MT46, MT48, MT56, MT65, MT66, MT67, MT75, MT78, MT80, MT83, MT87, MT90, MT94, MO01, MO04
+| gen6 = MT01, MT05, MT06, MT08, MT10, MT11, MT12, MT17, MT18, MT21, MT26, MT27, MT28, MT31, MT32, MT39, MT40, MT41, MT42, MT44, MT45, MT46, MT48, MT56, MT65, MT66, MT67, MT75, MT78, MT80, MT87, MT88, MT90, MT94XY, MT94ROZA, MT98, MT100, MO01, MO04, MO06
+| gen7 = MT01, MT05, MT06, MT08, MT10, MT11, MT12, MT17, MT18, MT21, MT26, MT27, MT31, MT32, MT39, MT40, MT41, MT42, MT44, MT45, MT46, MT48, MT56, MT65, MT66, MT75, MT78, MT80, MT87, MT88, MT90, MT100
+| dbpr = MT01, MT05, MT08, MT10, MT11, MT12, MT17, MT18, MT26, MT28, MT31, MT32, MT39, MT40, MT41, MT42, MT44, MT45, MT46, MT56, MT58, MT65, MT66, MT75, MT80, MT82, MT83, MT87, MT90, MT93, MT96, MT98
+| gen9 = MT001, MT002, MT003, MT007, MT012, MT018, MT020, MT025, MT027, MT028, MT031, MT032, MT036, MT043, MT046, MT047, MT049, MT050, MT055, MT058, MT061, MT064, MT066, MT067, MT068, MT069, MT070, MT071, MT080, MT085, MT086, MT087, MT088, MT102, MT103, MT108, MT117, MT127, MT130, MT149, MT167, MT171, MT179, MT191, MT192, MT204
+}}
+
+=== Tutor ===
+Con la ayuda de un [[tutor de movimientos]] Teddiursa es capaz de aprender:
+
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | Edición
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| {{E}}
+| [[Aguante]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Antojo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+|-
+| {{LPA}}
+| [[Avalancha]]
+| {{t|roca}}
+| {{clase|físico}}
+| -
+|-
+| {{E}}/{{Pt}}/{{HGSS}}
+| [[Bofetón lodo]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Bomba germen]]
+| {{t|planta}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{LPA}}
+| [[Carantoña]]
+| {{t|hada}}
+| {{clase|físico}}
+| -
+|-
+| {{E}}/{{XD}}
+| [[Contoneo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{RFVH}}/{{E}}
+| [[Contraataque]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{LPA}}
+| [[Corpulencia]]
+| {{t|lucha}}
+| {{clase|estado}}
+| -
+|-
+| {{E}}/{{Pt}}/{{HGSS}}
+| [[Corte furia]]
+| {{t|bicho}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{RFVH}}/{{E}}
+| [[Danza espada]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+|-
+| {{LPA}}
+| [[Descanso]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| -
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Doble filo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{LPA}}
+| [[Foco energía]]
+| {{t|normal}}
+| {{clase|estado}}
+| -
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Fuerza bruta]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{LPA}}
+| [[Fuerza equina]]
+| {{t|tierra}}
+| {{clase|físico}}
+| -
+|-
+| {{LPA}}
+| [[Garra umbría]]
+| {{t|fantasma}}
+| {{clase|físico}}
+| -
+|-
+| {{LPA}}
+| [[Golpe aéreo]]
+| {{t|volador}}
+| {{clase|físico}}
+| -
+|-
+| {{HGSS}}
+| [[Golpe cabeza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Golpe cuerpo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{LPA}}
+| [[Golpe roca]]
+| {{t|lucha}}
+| {{clase|físico}}
+| -
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Lanzamugre]]
+| {{t|veneno}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}
+| [[Megapatada]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{RFVH}}/{{E}}
+| [[Megapuño]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}
+| [[Metrónomo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Mimético]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Movimiento sísmico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{LPA}}
+| [[Ojitos tiernos]]
+| {{t|hada}}
+| {{clase|estado}}
+| -
+|-
+| {{ROZA}}/{{USUL}}
+| [[Puño certero]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{E}}
+| [[Puño dinámico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}/{{LPA}}
+| [[Puño fuego]]
+| {{t|fuego}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}/{{LPA}}
+| [[Puño hielo]]
+| {{t|hielo}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}/{{LPA}}
+| [[Puño trueno]]
+| {{t|eléctrico}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{LPA}}
+| [[Rapidez]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{E}}
+| [[Rizo defensa]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}
+| [[Rodar]]
+| {{t|roca}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{N2B2}}
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Sustituto]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{LPA}}
+| [[Terratemblor]]
+| {{t|tierra}}
+| {{clase|físico}}
+| -
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Última baza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Vozarrón]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|}
+
+=== Movimientos de huevo ===
+Mediante cría, Teddiursa puede nacer con los siguientes [[Movimiento de huevo|movimientos de huevo]]. En la tabla solo se indica el primer Pokémon de la cadena evolutiva que aprende el movimiento, pero Teddiursa también puede heredar el movimiento de sus evoluciones, en caso de tenerlas:
+
+{| class="movhuevo sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | Edición
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+! class="ejemplo unsortable" | Padres
+|-
+| {{gen|2}} {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Contraataque]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+| [[Slakoth]], [[Lucario]], [[Lycanroc|Lycanroc nocturno]], [[Mudbray]]; [[Smeargle]]
+|-
+| {{gen|2}} {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Derribo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+| [[Growlithe]], [[Ponyta]], [[Seel]], [[Rhyhorn]], [[Tauros]], [[Eevee]], [[Mareep]], [[Dunsparce]], [[Snubbull]], [[Swinub]], [[Phanpy]], [[Stantler]], [[Poochyena]], [[Numel]], [[Bidoof]], [[Hippopotas]], [[Tepig]], [[Lillipup]], [[Deerling]], [[Chespin]], [[Bunnelby]], [[Litleo]], [[Skiddo]], [[Furfrou]], [[Yungoos]], [[Stufful]], [[Passimian]]; [[Smeargle]]
+|-
+| {{gen|2}}
+| [[Foco energía]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+| [[Rattata]], [[Nidoran♂]], [[Mankey]], [[Eevee]]; [[Smeargle]]
+|-
+| {{gen|2}} {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Garra metal]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| [[Sandshrew de Alola]], [[Diglett de Alola]], [[Sneasel]], [[Prinplup]], [[Lucario]], [[Drilbur]]; [[Smeargle]]
+|-
+| {{gen|2}} {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Movimiento sísmico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+| [[Mankey]]; [[Smeargle]]
+|-
+| {{gen|2}} {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Triturar]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+| [[Rattata]], [[Rattata de Alola]], [[Arbok]], [[Growlithe]], [[Girafarig]], [[Snubbull]], [[Houndour]], [[Poochyena]], [[Exploud]], [[Mawile]], [[Seviper]], [[Walrein]], [[Bidoof]], [[Shinx]], [[Floatzel]], [[Hippopotas]], [[Patrat]], [[Lillipup]], [[Pansage]], [[Pansear]], [[Panpour]], [[Sandile]], [[Scraggy]], [[Litleo]], [[Pancham]], [[Yungoos]], [[Rockruff]]; [[Smeargle]]
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Bostezo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+| [[Wooper]], [[Dunsparce]], [[Poochyena]], [[Slakoth]], [[Numel]], [[Relicanth]], [[Bidoof]], [[Hippopotas]], [[Pansear]], [[Munna]], [[Yungoos]], [[Komala]]; [[Smeargle]]
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Llanto falso]]
+| {{t|siniestro}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+| Teddiursa, [[Mawile]], [[Zorua]]; [[Smeargle]]
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}}
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+| [[Whismur]]; [[Smeargle]]
+|-
+| {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}} {{gen|9}}
+| [[A bocajarro]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+| [[Mankey]], [[Tauros de Paldea]], [[Sneasel de Hisui]], [[Zangoose]], [[Monferno]], [[Lucario]], [[Passimian]], [[Pawmot]]; [[Smeargle]]; ''[[hierba copia]]''
+|-
+| {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Doble filo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+| [[Rattata]], [[Rattata de Alola]], [[Eevee]], [[Cyndaquil]], [[Dunsparce]], [[Phanpy]], [[Linoone]], [[Skitty]], [[Numel]], [[Spinda]], [[Hippopotas]], [[Deerling]], [[Skiddo]], [[Stufful]], [[Passimian]]; [[Smeargle]]
+|-
+| {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Tajo cruzado]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| [[Mankey]]
+|-
+| {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Tajo umbrío]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| [[Dugtrio]], [[Dugtrio de Alola]], [[Meowth]], [[Meowth de Alola]], [[Farfetch’d]], [[Seviper]], [[Absol]], [[Stunky]], [[Weavile]], [[Purrloin]], [[Zoroark]]; [[Smeargle]]
+|-
+| {{gen|4}}{{sup/4|HGSS}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Tambor]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+| [[Zigzagoon]], [[Darumaka]], [[Chesnaught]]; [[Smeargle]]
+|-
+| {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Guardia baja]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+| [[Nidoking]], [[Rhyhorn]], [[Slakoth]], [[Scraggy]]; [[Smeargle]]
+|-
+| {{gen|6}} {{gen|7}}
+| [[Carantoña]]
+| {{t|hada}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+| [[Persian]], [[Persian de Alola]], [[Snubbull]], [[Poochyena]], [[Linoone]], [[Slakoth]], [[Skitty]], [[Mawile]], [[Glameow]], [[Lillipup]], [[Purrloin]], [[Dedenne]]; [[Smeargle]]
+|}
+
+=== Movimientos especiales ===
+Por métodos especiales Teddiursa puede conocer los siguientes movimientos:
+
+{| class="movespecial sortable"
+|- class="enlacesblancos"
+! class="ejemplo" | Forma de aprendizaje
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| Por [[Cámara de Purificación|purificación]] ({{XD}})
+| [[Alivio]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| Por [[Cámara de Purificación|purificación]] ({{XD}})
+| [[Garra metal]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| Por [[Cámara de Purificación|purificación]] ({{XD}})
+| [[Retribución]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+|-
+| Capturándolo en el [[Dream World]]
+| [[Puño certero]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| Capturándolo en el [[Dream World]]
+| [[Triturar]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|}
+
+== Características de combate ==
+Las [[características]] de Teddiursa son:
+
+{{Características
+| PS = 60
+| Ataque = 80
+| Defensa = 50
+| At. especial = 50
+| Def. especial = 50
+| Velocidad = 40
+| PEP = 0
+| PEA = 1
+| PED = 0
+| PEAe = 0
+| PEDe = 0
+| PEV = 0
+}}
+
+== Debilidades y resistencias ==
+Estas son las debilidades y resistencias de Teddiursa:
+
+{{Debilidades y resistencias
+| tipo1 = Normal
+}}
+
+== Iconos ==
+Estos son los iconos de Teddiursa:
+
+{{Galería iconos
+| nombre = Teddiursa
+| generación = 2
+| G2 = 08
+| LPA = Sí
+| DBPR = Sí
+| EP = Sí
+}}
+
+== Sprites ==
+Estos son los sprites de Teddiursa:
+
+{{Galería sprites
+| nombre = Teddiursa
+| generación = 2
+}}
+
+== Capturas del modelo 3D ==
+Estas son las capturas del modelo 3D de Teddiursa:
+
+{{Galería modelos
+| nombre = Teddiursa
+| generación = 6
+| DBPR = Sí
+| LPA = Sí
+| EP = Sí
+}}
+
+== Otras apariciones ==
+=== En el anime ===
+{{Pokémon OA|Teddiursa.png|188|185|Un pícaro Teddiursa se aprovechaba de su aspecto dulce y tierno para juntarse con los entrenadores y robarles su comida cuando se descuidaban. [[Ash Ketchum|Ash]], [[Misty (anime)|Misty]] y [[Brock (anime)|Brock]] también sufren su trampa.|Debut=Sí}}
+{{Pokémon OA|Natu y Teddiursa.png|230|227|Es uno de los Pokémon de [[Shellby]].}}
+{{Pokémon OA|Pokémon de la academia.png|291|287|Es uno de los Pokémon que se pueden ver en la academia Pokémon de la que está a cargo la líder de gimnasio [[Roxanne/Petra (anime)]].}}
+{{Pokémon OA|Coordinadores y Pokémon (1).png|326|322|En la recepción del [[Concurso Pokémon de Pardal]] se ven a varios coordinadores y a sus Pokémon.}}
+{{Pokémon OA|Disfraz de Spinda (2).png|333|329|Mientras el [[Equipo Rocket/Team Rocket (anime)]] busca a un [[Spinda]], disfrazan a un Teddiursa como a un Spinda para atraer al que buscaban.}}
+{{Pokémon OA|Teddiursa.png|362|358|Aparece en la película que Ash vio en su infancia.}}
+{{Pokémon OA|Teddiursa.jpg|399|393|Teddiursa es el Pokémon de un [[Coordinador]] que se prepara para el [[Gran Festival de Hoenn]] al igual que muchos otros coordinadores.}}
+{{Pokémon OA|Teddiursa, Bagon y Quilava.jpg|479|473|Es uno de los Pokémon que son hipnotizados por el ataque [[hipnosis]] de [[Psyduck]] a través de los [[Poké-reloj]]es falsos que fabrica y regala el [[Equipo Rocket/Team Rocket (anime)]].}}
+{{Pokémon OA|Teddiursa.png|489|483|Cuando la [[oficial Jenny/agente Mara]] explica qué es un [[cazador Pokémon]], se ven imágenes de [[J]] en el pasado, y uno de los Pokémon que captura es Teddiursa.}}
+{{Pokémon OA|Teddiursa.png|497|491|Varios Teddiursa se comen las galletas Pokémon que [[Paige]] va repartiendo a los Pokémon del bosque.}}
+{{Pokémon OA|Coordinadores.png|518|511|Es el Pokémon de uno de los coordinadores que se preparan para el [[Concurso Pokémon de Corazón]].}}
+{{Pokémon OA|Teddiursa.png|578|571|Varios Teddiursa viven en los canales subterráneos.}}
+{{Pokémon OA|Teddiursa.jpg|612|605|Un Teddiursa roba una golosina al [[Equipo Rocket/Team Rocket (anime)]] y se la come, cuando Jessie lo asusta, un Ursaring sale en su defensa haciendo huir al {{N|Equipo Rocket|Team Rocket}}.}}
+{{Pokémon OA|Pokémon de Normajean.png|659|652|Es uno de los Pokémon de [[Normajean]], cae enfermo por culpa de unos [[Tentacruel]] que atacaron el barco donde viajaba y es deber de [[Brock (anime)|Brock]] restaurarle su salud.}}
+{{Pokémon OA|Pokémon del bosque.png|EE12|EE07/NE|Es uno de los Pokémon que habita en el bosque.|EE=Sí}}
+{{Pokémon OA|Teddiursa.png|805|795|Aparece junto a su entrenador cuando Ash corre por [[Ciudad Luminalia|Ciudad {{n|Lumiose|Luminalia}}]].}}
+{{Pokémon OA|Teddiursa.png|850|839|Es de una [[criapokémon]], el cual fue llevado al [[Centro Pokémon]], debido a que fue atacado por un enfurecido [[Salamence]].}}
+{{Pokémon OA|Audino usando pulso cura.png|899|890|Le pertenece a una niña que lo lleva al [[centro Pokémon]]. Es atendido por [[Audino de las enfermeras Joy|Audino]], ya que no permitía entrar a la [[enfermera Joy]] porque estaba enfadada con ella.}}
+{{Pokémon OA|Teddiursa y Ducklett.png|904|895|Una [[Artista/Estrella Pokémon]] participa con Teddiursa y [[Ducklett]] en {{n|la|el}} [[Exhibición Pokémon de Couriway/Gran espectáculo Pokémon de Mosaico]], pero pierden en la votación final contra [[Jessie]].}}
+{{Pokémon OA|Entrenadores y Pokémon.png|908|899|Teddiursa le pertenece a un entrenador que acompaña a una [[Artista/Estrella Pokémon]] a la fiesta de baile organizada por [[Monsieur Pierre]].}}
+{{Pokémon OA|Teddiursa.png|914|905|Pertenece a un entrenador de [[Pueblo Jacore]]. Aparece en un recuerdo de [[Ed]].}}
+{{Pokémon OA|Teddiursa.png|941|932|Aparece con su entrenador observando la presentación de Ash y sus amigos.}}
+{{Pokémon OA|Pokémon capturados.png|1113|1101|Teddiursa es uno de los muchos Pokémon robados por los reclutas del [[Equipo Rocket/Team Rocket (anime)]] a los entrenadores de la [[Zona Descanso]].}}
+{{Pokémon OA|Dunsparce, Sentret y Teddiursa.png|1121|1109|Teddiursa es uno de los Pokémon que [[Goh]] ve cuando entra a [[Encinar]].}}
+{{Pokémon OA|Pokémon del bosque.png|1229|1217|Un Teddiursa es congelado por accidente por un [[Beartic]] que no sabe controlar sus poderes del frío. Aparece con otros Pokémon asustados por Beartic a lo largo del episodio, y al final, cuando Beartic domina su hielo, se hace su amigo.}}
+{{Pokémon OA|Teddiursa de Araceli.png|1283|1268|Pertenece a [[Araceli (anime)|Araceli]] y lo usa para un duelo de gimnasio contra [[Liko]] y [[Meowscarada de Liko|Floragato]] como parte de su prueba en la [[Academia Naranja]].|AP =Teddi/Teddy}}
+{{Pokémon OA|Chimecho, Teddiursa, Mankey, Psyduck y Weepinbell.png|1284|1269|Teddiursa es uno de los Pokémon que aparecen en el [[festival de arte|festival]] de [[Pueblo Altamía]].|tamaño=146px}}
+{{Pokémon OA|Recepción de la academia.png|1293|1278|Teddiursa es uno de los Pokémon de los estudiantes que aparecen en la [[Academia Naranja/Uva#En la serie principal|Academia Naranja]] cuando [[Liko]], [[Rod]], [[Doti]] y [[Friede]] se reúnen con [[Cloe (anime)|Cloe]].}}
+{{Pokémon OA|Phanpy y Teddiursa.png|1328|1313|Teddiursa es uno de los Pokémon que aparecen huyendo del área donde se encuentran los [[Steelix]] descontrolados por el [[Laqualio/Laquium]].}}
+{{Pokémon OA|Público del concurso (1).png|1383|1368|Teddiursa es uno de los Pokémon que van a ver el Concurso Pokémon en persona y aparece entre el público.}}
+
+=== En las películas ===
+{{Pokémon OAP|Teddiursa.png|03|Es uno de los Pokémon que usa [[Molly]] para derrotar a [[Brock (anime)|Brock]]. [[Molly]] posee un Teddiursa real.}}
+{{Pokémon OAP|Ursaring y Teddiursa.jpg|04|Aparece guiando a los protagonistas a un lago secreto para curar a [[Celebi (cuarta película)|Celebi]].}}
+{{Pokémon OAP|Pokémon despertando.png|10|Teddiursa es uno de los muchos Pokémon que se pueden apreciar durante la estancia de [[Ash Ketchum|Ash]], [[Dawn/Maya (anime)]] y [[Brock (anime)|Brock]] a lo largo de la película en [[Pueblo Álamos]]. Teddiursa es también uno de los Pokémon que sufre el ataque [[brecha negra]] de [[Darkrai (décima película)|Darkrai]] teniendo pesadillas.}}
+{{Pokémon OAP|Pokémon de la ciudad.png|11|Aparece brevemente en la introducción como uno de los Pokémon que habita en la ciudad.}}
+{{Pokémon OAP|Pokémon del bosque.png|11|Aparece brevemente en la introducción como uno de los Pokémon que habitan los bosques.}}
+{{Pokémon OAP|Pokémon del bosque (2).png|11|Más tarde en la película es uno de los Pokémon que ayudan a detener el iceberg con rayo hielo.}}
+{{Pokémon OAP|Pokémon cuidando de Mewtwo.png|16|Es uno de los Pokémon que se resguardan de una fuerte tormenta dentro de una cueva, al inicio se muestran asustados por la llegada de [[Mewtwo (decimosexta película)|Mewtwo]], pero más tarde lo ayuda a recuperarse.}}
+{{Pokémon OAP|Pokémon asustados.png|17|Es uno de los Pokémon que son salvados por [[Xerneas (decimoséptima película)|Xerneas]] de ser destruidos.}}
+{{Pokémon OAP|Teddiursa.png|21|Habita en las afueras de la [[Ciudad Fula/Mistral]], es amigo de [[Margo/Marga]].}}
+
+=== En los cortos ===
+{{Pokémon OA|Público.jpg|PK07|NE|Se ve a varios entre el público que observa el show de [[Azumarill]].|EE=PK}}
+{{Pokémon OA|Teddiursa y Ledyba.png|PK21|PK07/NE|Al principio del corto, aparece un Teddiursa bajando de un árbol.|EE=PK}}
+
+=== En otras animaciones ===
+{{Pokémon OAOA|EVO|07|Ciudad Iris.png|Uno de los entrenadores del festival de [[Ciudad Iris]] tiene uno.}}
+{{Pokémon OAOA|EVO|07|Teddiursa.png|Es uno de los Pokémon entre el público del espectáculo del [[Teatro de Danza]].}}
+{{Pokémon OAOA|VP|04|Araceli.png|Este Teddiursa le pertenece a [[Araceli]]. Aparece cuando [[e-Nigma]] presenta a Araceli.|AP =Ursaring de Araceli}}
+{{Pokémon OAOA|VEP|44|Teddiursa y Ursaring.png|Un Teddiursa salvaje aparece resguardándose del frío en una cueva junto a un [[Ursaring]].}}
+
+=== En el manga ===
+{{Pokémon OAM|PMS101 Teddiursa.png|101|Era un Pokémon salvaje, pero [[Gold/Oro]] lo captura en el reto de {{PMS|César}} para la {{PMS|Millie|nieta de César}}.}}
+{{Pokémon OAM|PMS179 Pokémon.png|179|Pertenece a uno entrenadores los cuales ayudan en el combate final.}}
+{{Pokémon OAM|PMS427 Pokémon prestados.png|427|Se trata de uno de los Pokémon prestados de la [[Fábrica Batalla (Sinnoh)|Fábrica Batalla]].}}
+{{Pokémon OAM|PMS453 Pokéathlon.png|453|Es mencionado por {{PMS|Lance}}, el cual menciona que participan del [[Pokéathlon]].}}
+{{Pokémon OAM|PMSSV06 Teddiursa.png|SV06|Pertenece a {{PMS|Araceli}}, la cual utiliza contra Scarlet.|AP =Ursaring de Araceli}}
+{{Pokémon OAM2|MP11 Pokémon salvaje.png|MP11|Varios Pokémon salvajes aparecen observando lo sucedido.}}
+{{Pokémon OAM2|GB14 Phanpy vs Teddiursa.png|GB14|Durante el festival, un Teddiursa tiene un combate contra un Phanpy.}}
+{{Pokémon OAM2|GB16 Teddiursa.png|GB16|Dos Teddiursa llegan a donde está su familia.}}
+
+=== En el JCC ===
+{{AP|Teddiursa (TCG)}}
+
+=== En los videojuegos ===
+* '''[[Pokémon Dash]]:''' Teddiursa aparece como uno de los corredores de la categoría "Novato".
+* '''[[Pokémon XD: Tempestad oscura]]:''' Teddiursa es el primer [[Pokémon oscuro]] capturable del juego, perteneciente a Nano.
+* En '''[[Pokémon Café ReMix]]''', Teddiursa es uno de los Pokémon disponibles que pueden ser [[Lista de Pokémon disponibles en Pokémon Café ReMix|encargados]].
+
+<gallery widths="200px">
+Archivo:Teddiursa Café Mix.png|Teddiursa en [[Pokémon Café ReMix]].
+</gallery>
+
+== Curiosidades ==
+* Teddiursa es exclusivo de [[Pokémon Plata]] en la versión japonesa y de [[Pokémon Oro]] en el resto del mundo. En los [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver|remakes]] de los juegos de segunda generación, se mantuvo la exclusividad japonesa, siendo exclusivo de [[Pokémon Plata SoulSilver]].
+*Al igual que [[Cubchoo]] y [[Pancham]], están basados en crías de osos y sus evoluciones en osos adultos ([[Ursaring]], [[Pangoro]] y [[Beartic]]).
+*Teddiursa es el único Pokémon que no pertenece a la [[primera generación]] que en [[Pokémon Rojo Fuego y Pokémon Verde Hoja]] tiene un sprite diferente a los de [[Pokémon Rubí y Pokémon Zafiro]], el cual no fue reutilizado en [[Pokémon Esmeralda]].
+
+== En otros idiomas ==
+*'''Alemán''': Teddiursa
+*'''Chino simplificado''': {{idioma|zh|熊宝宝|Xióngbǎobǎo}}
+*'''Chino tradicional''': {{idioma|zh|熊寶寶|Hùhngbóubóu}}
+*'''Coreano''': {{idioma|ko|깜지곰|Kkamjigom}}
+*'''Francés''': Teddiursa
+*'''Italiano''': Teddiursa
+
+== Anotaciones ==
+<references />
+
+[[de:Teddiursa]]
+[[en:Teddiursa (Pokémon)]]
+[[fr:Teddiursa]]
+[[it:Teddiursa]]
+[[ja:ヒメグマ]]
+[[zh:熊宝宝]]

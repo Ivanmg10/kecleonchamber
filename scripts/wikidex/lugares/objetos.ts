@@ -1,0 +1,171 @@
+import type { ClaveJuego } from "../../../data/juegos"
+import type { ArticuloTienda, ObjetoEnLugar, Tienda } from "../../../data/tipos"
+import { limpiar, normalizar, slug } from "../comun"
+import { enlaces, plantillasLlamadas, secciones } from "../wikitext"
+import type { Plantilla, Seccion } from "../wikitext"
+import { CABECERAS_OBJETO, CABECERAS_TIENDA, juegosDeTitulo, nombreYEnlace, precioDe } from "./comun"
+import type { ContextoLugar } from "./comun"
+
+export function* seccionesConJuegos(wikitexto: string, ctx: ContextoLugar) {
+  const seccionesPagina = secciones(wikitexto)
+  const ruta: { seccion: Seccion; juegos: ClaveJuego[] | null }[] = []
+  yield { titulo: "", cuerpo: wikitexto.slice(0, seccionesPagina[0]?.inicio), titulos: [], juegos: null }
+  for (const [i, seccion] of seccionesPagina.entries()) {
+    while ((ruta.at(-1)?.seccion.nivel ?? 0) >= seccion.nivel) ruta.pop()
+    const juegos = juegosDeTitulo(seccion.titulo, ctx.juegosDelLugar) ?? ruta.at(-1)?.juegos ?? null
+    ruta.push({ seccion, juegos })
+    const siguiente = seccionesPagina[i + 1]
+    const desde = wikitexto.indexOf("\n", seccion.inicio) + 1
+    const cuerpo = siguiente ? wikitexto.slice(desde, siguiente.inicio) : seccion.cuerpo
+    yield { titulo: seccion.titulo, cuerpo, titulos: ruta.map(({ seccion }) => seccion.titulo), juegos }
+  }
+}
+
+const PREFIJO = "TP/Encabezado/"
+
+export function juegosDelBloque(
+  juegos: readonly ClaveJuego[] | null,
+  ctx: ContextoLugar,
+  titulo: string,
+  tipo: "objetos" | "tienda" | "entrenadores",
+  categoria?: string,
+): readonly ClaveJuego[] {
+  if (juegos !== null) return juegos
+  const detalle = categoria ? ` (${categoria})` : ""
+  const asignacion = tipo === "tienda" ? "asignada" : "asignados"
+  const destino = ctx.juegosDelLugar.length
+    ? `${asignacion} a los juegos del lugar`
+    : "se descarta el bloque porque el lugar no tiene juegos"
+  ctx.avisos.push(`${ctx.titulo}: ${tipo} sin sección que diga el juego en «${titulo}»${detalle}, ${destino}`)
+  return ctx.juegosDelLugar
+}
+
+function* bloques(cuerpo: string, cabeceras: readonly string[]) {
+  let bloque: { categoria: string; filas: Plantilla[] } | null = null
+  for (const plantilla of plantillasLlamadas(cuerpo, (nombre) => (
+    nombre.startsWith(PREFIJO) || nombre === "TP/Objeto" || nombre === "TP/Fin"
+  ))) {
+    if (plantilla.nombre === "TP/Objeto") {
+      bloque?.filas.push(plantilla)
+      continue
+    }
+
+    if (bloque?.filas.length) yield bloque
+    bloque = null
+    if (!plantilla.nombre.startsWith(PREFIJO)) continue
+    const categoria = plantilla.nombre.slice(PREFIJO.length)
+    if (!cabeceras.includes(normalizar(categoria))) continue
+    bloque = { categoria, filas: [] }
+  }
+  if (bloque?.filas.length) yield bloque
+}
+
+function juegosDeFila(
+  { nombrados, posicionales }: Plantilla,
+  juegos: readonly ClaveJuego[],
+  ctx: ContextoLugar,
+  titulo: string,
+  descripcion = "",
+): readonly ClaveJuego[] {
+  const nota = limpiar((nombrados.nota ?? "").replace(/<ref\b[^>]*?\/>|<ref\b[^>]*>([\s\S]*?)<\/ref>/gi, "$1"))
+  const parentesis = Array.from(descripcion.matchAll(/\(([^()]*)\)/g), ([, contenido]) => contenido.trim())
+  let ediciones = juegos
+  for (const restriccion of [nota, ...parentesis]) {
+    if (!/^solo en\b/.test(normalizar(restriccion))) continue
+
+    const juegosRestriccion = juegosDeTitulo(restriccion, ctx.juegosDelLugar)
+    if (juegosRestriccion === null) continue
+    if (juegosRestriccion.length === 0) return juegosRestriccion
+    ediciones = ediciones.filter((juego) => juegosRestriccion.includes(juego))
+    if (ediciones.length === 0) {
+      ctx.avisos.push(`${ctx.titulo}: se descarta «${limpiar(posicionales[0] ?? "")}» en «${titulo}» porque la nota «${restriccion}» no coincide con los juegos del bloque`)
+      break
+    }
+  }
+  return ediciones
+}
+
+function identificarObjeto(crudo: string, extra: string) {
+  const { nombre, enlace } = nombreYEnlace(crudo)
+  let movimientoMt: string | null = null
+  if (/^M[TO]\d+$/.test(nombre) && !/^[x×]\s*\d+$/.test(normalizar(limpiar(extra)))) {
+    const movimiento = limpiar(enlaces(extra)[0]?.texto ?? "")
+    if (movimiento && normalizar(movimiento) !== "recurrente") movimientoMt = movimiento
+  }
+  return { nombre, slug: slug(enlace) || null, movimientoMt }
+}
+
+function agregar<T>(mapa: Map<ClaveJuego, T[]>, juego: ClaveJuego, fila: T): void {
+  const anteriores = mapa.get(juego)
+  if (anteriores) anteriores.push(fila)
+  else mapa.set(juego, [fila])
+}
+
+export function leerObjetos(wikitexto: string, ctx: ContextoLugar): Map<ClaveJuego, ObjetoEnLugar[]> {
+  const resultado = new Map<ClaveJuego, ObjetoEnLugar[]>()
+  for (const { cuerpo, titulo, juegos } of seccionesConJuegos(wikitexto, ctx)) {
+    if (juegos?.length === 0) continue
+    for (const { filas } of bloques(cuerpo, CABECERAS_OBJETO)) {
+      const juegosBloque = juegosDelBloque(juegos, ctx, titulo, "objetos")
+      if (!juegosBloque.length) continue
+
+      for (const fila of filas) {
+        const [crudo = "", descripcionCruda = "", extra = ""] = fila.posicionales
+        const descripcion = limpiar(descripcionCruda)
+        const ediciones = juegosDeFila(fila, juegosBloque, ctx, titulo, descripcion)
+        if (!ediciones.length) continue
+        const extraLimpio = normalizar(limpiar(extra))
+        const cantidad = /[x×]\s*(\d+)/.exec(extraLimpio)?.[1]
+        const objeto: ObjetoEnLugar = {
+          ...identificarObjeto(crudo, extra),
+          descripcion,
+          oculto: /ocult[oa]/.test(normalizar(descripcion)),
+          cantidad: cantidad ? Number(cantidad) : null,
+          recurrente: extraLimpio.includes("recurrente"),
+        }
+        for (const juego of ediciones) agregar(resultado, juego, objeto)
+      }
+    }
+  }
+  return resultado
+}
+
+export function leerTiendas(wikitexto: string, ctx: ContextoLugar): Map<ClaveJuego, Tienda[]> {
+  const resultado = new Map<ClaveJuego, Tienda[]>()
+  for (const { cuerpo, titulo, juegos } of seccionesConJuegos(wikitexto, ctx)) {
+    if (juegos?.length === 0) continue
+    const tiendasEtiqueta = new Map<ClaveJuego, Tienda>()
+    const etiquetas = cuerpo.matchAll(/^;([^\r\n]+)/gm)
+    let etiqueta = etiquetas.next().value
+    let nombreTienda = limpiar(titulo)
+    for (const { filas, categoria } of bloques(cuerpo, CABECERAS_TIENDA)) {
+      const juegosBloque = juegosDelBloque(juegos, ctx, titulo, "tienda", categoria)
+      if (!juegosBloque.length) continue
+
+      for (const fila of filas) {
+        while (etiqueta && etiqueta.index < fila.inicio) {
+          nombreTienda = limpiar(etiqueta[1])
+          tiendasEtiqueta.clear()
+          etiqueta = etiquetas.next().value
+        }
+        const ediciones = juegosDeFila(fila, juegosBloque, ctx, titulo)
+        if (!ediciones.length) continue
+        const [crudo = "", precioCrudo = "", extra = ""] = fila.posicionales
+        const { precio, moneda, texto: precioTexto } = precioDe(precioCrudo)
+        const articulo: ArticuloTienda = {
+          ...identificarObjeto(crudo, extra), precio, moneda, precioTexto, categoria,
+        }
+        for (const juego of ediciones) {
+          let tiendaJuego = tiendasEtiqueta.get(juego)
+          if (!tiendaJuego) {
+            tiendaJuego = { nombre: nombreTienda, articulos: [] }
+            tiendasEtiqueta.set(juego, tiendaJuego)
+            agregar(resultado, juego, tiendaJuego)
+          }
+          tiendaJuego.articulos.push(articulo)
+        }
+      }
+    }
+  }
+  return resultado
+}

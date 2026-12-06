@@ -1,0 +1,598 @@
+{{Ciudad
+| nombre = Pueblo Paleta
+| nombreinglés = Pallet Town
+| japonés = マサラタウン
+| nombrejapo = Pueblo Masara
+| imagen LGPE = Pueblo Paleta LGPE.png
+| imagen HGSS = Pueblo Paleta HGSS.png
+| imagen RfVh = Pueblo Paleta RfVh.png
+| imagen OPC = Pueblo Paleta OPC.png
+| imagen RAA = Pueblo Paleta RAA.png
+| lema = Un lienzo en blanco para tu viaje.<ref>En [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]]</ref> / Blanco, el color de partida.<ref>En [[Pokémon Oro HeartGold y Plata SoulSilver]].</ref> / ¡Un lienzo en blanco de tu viaje!<ref>En juegos anteriores.</ref>
+| región = Kanto
+| población = 8
+| lugares = [[Ruta 1 (Kanto)|Ruta 1]] (norte)<br>[[Ruta 21 (Kanto)|Ruta 21]] (sur)
+| acceso rápido = [[Vuelo]]
+| clima = {{Clima despejado}}
+| mapa = Pueblo Paleta mapa.png
+}}
+
+'''Pueblo Paleta''', llamado así tanto en Hispanoamérica como en España ('''''Pallet Town''''' en inglés, '''{{ja|マサラタウン|Masara Taun}} ''Pueblo Masara''''' en japonés), es un pueblo situado en el suroeste de [[Kanto]]. Los entrenadores de Kanto inician sus viajes Pokémon aquí. Se encuentra entre la [[Ruta 1 (Kanto)|ruta 1]] al norte, y la [[Ruta 21 (Kanto)|ruta 21]], una ruta navegable, al sur.
+
+El gentilicio de Pueblo Paleta es "paletense"<ref>Dicho por un hombre de [[Ciudad Verde]] en [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]].</ref>.
+
+== Lugares de interés ==
+En Pueblo Paleta no hay [[centro Pokémon]], [[tienda Pokémon]], ni [[gimnasio]]. Pero está el laboratorio del [[profesor Oak]], tu casa ''(en la izquierda)'' y la de tu rival ''(en la derecha)'' en [[Pokémon Rojo y Azul|Pokémon Rojo, Azul]], [[Pokémon Amarillo|Amarillo]], [[Pokémon Rojo Fuego y Verde Hoja|Rojo Fuego, Verde Hoja]], [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!|Let's Go Pikachu y Let's Go Eevee]], o la casa de [[Rojo (personaje)|Rojo]] y la de [[Azul (personaje)|Azul]] en las versiones [[Pokémon Oro, Plata y Cristal|Pokémon Oro, Plata, Cristal,]] [[Pokémon Oro HeartGold y Plata SoulSilver|Oro Heartgold y Plata Soulsilver]].
+
+=== Laboratorio del profesor Oak ===
+{{AP|Laboratorio del profesor Oak}}
+{{AP|Profesor Oak}}
+Al sureste del pueblo se encuentra el [[laboratorio Pokémon]] del [[profesor Oak]]. Aquí es donde los jugadores de [[Pokémon Rojo y Azul|Pokémon Rojo, Azul]], [[Pokémon Amarillo|Amarillo]], [[Pokémon Rojo Fuego y Verde Hoja|Rojo Fuego, Verde Hoja]], [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!|Let's Go Pikachu y Let's Go Eevee]] inician su aventura y eligen su [[Pokémon inicial|primer Pokémon]]: [[Bulbasaur]], [[Charmander]] o [[Squirtle]] (excepto en Pokémon Amarillo, donde solo se puede iniciar la aventura con [[Pikachu]] y en las ediciones de Pokémon Let´s Go donde depende de la versión escoges a [[Pikachu]] o [[Eevee]]).
+
+<gallery widths="160">
+Entregando correo Oak (Am).png|Después de entregar el [[correo Oak]] al [[profesor Oak]],...
+Recibiendo Pokédex (Am).png|...este les entrega la [[Pokédex]] al [[Protagonistas de los videojuegos|protagonista]] y al [[rival]].
+Archivo:Pokemon Rojo Fuego 06.png|Laboratorio del profesor Oak en [[Pokémon Rojo Fuego y Pokémon Verde Hoja|Pokémon Rojo Fuego y Verde Hoja]].
+Archivo:Interior Laboratorio del Profesor Oak LGPE.jpg|Laboratorio del profesor Oak en [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]].
+</gallery>
+
+En [[Pokémon Oro HeartGold y Plata SoulSilver]], el profesor Oak entregará la [[MO08]] [[Treparrocas]] a los entrenadores que hayan conseguido todas las medallas de [[Kanto]]. También dará la opción de escoger entre uno de los tres Pokémon iniciales de Kanto y te obsequiará con la [[esfera azul]] (Pokémon HeartGold) para capturar a [[Kyogre]] o la [[esfera roja]] (Pokémon SoulSilver) para capturar a [[Groudon]] sólo a aquellos que hayan conseguido derrotar a [[Rojo (personaje)|Rojo]] en el [[Monte Plateado]]. Si vuelves tras conseguir a Kyogre y Groudon originales de cada versión, te hará entrega de la [[esfera verde]] para capturar a [[Rayquaza]].
+
+=== Casa del protagonista ===
+{{AP|Casa del protagonista}}
+En Pokémon Rojo, Azul, Amarillo, Rojo Fuego, Verde Hoja, Let's Go Pikachu y Let's Go Eevee, esta es la casa del jugador, donde comienza tu aventura. En el ordenador de la habitación puedes conseguir una [[Poción]]. Además tu madre puede curar a tus Pokémon haciendo las labores de un [[centro Pokémon]].
+
+En Pokémon Oro, Plata, Cristal, Oro HeartGold y Plata SoulSilver es la casa de [[Rojo (personaje)|Rojo]], el mejor entrenador de Kanto.
+
+<gallery widths="150px">
+Archivo:Casa protagonista PB RAA.png|Primer piso de la casa del protagonista en [[Pokémon Rojo y Azul]].
+Archivo:Casa protagonista P1 RAA.png|Segundo piso de la casa del protagonista en Pokémon Rojo y Azul.
+</gallery>
+<gallery>
+Archivo:Pokemon Rojo Fuego 04.png|Primer piso de la casa del protagonista en [[Pokémon Rojo Fuego y Verde Hoja]].
+Archivo:Pokemon Rojo Fuego 02.png|Segundo piso de la casa del protagonista en Pokémon Rojo Fuego y Verde Hoja.
+</gallery>
+<gallery>
+Archivo:Piso inferior casa del protagonista LGPE.jpg|Primer piso de la casa del protagonista en [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]].
+Archivo:Piso superior casa del protagonista LGPE.jpg|Segundo piso de la casa del protagonista en Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!.
+</gallery>
+
+=== Casa del rival ===
+{{AP|Rival}}
+En la casa de tu rival ([[Trace]] en Pokémon: Let's Go, Pikachu! y Let's Go, Eevee!, [[Azul (personaje)|Azul]] en los demás), tras conseguir la [[Pokédex]] su hermana te dará el [[mapa]] de Kanto. Además, en [[Pokémon Oro, Plata y Cristal|Pokémon Oro, Plata, Cristal]], [[Pokémon Rojo Fuego y Verde Hoja|Rojo Fuego, Verde Hoja]], [[Pokémon Oro HeartGold y Plata SoulSilver|Oro HeartGold y Plata SoulSilver]], una vez al día [[Dalia Oak]] te invita a tomar el té y limpia o da un masaje a uno de tus Pokémon, lo que aumenta su [[amistad]].
+
+<gallery widths="150px">
+Archivo:Casaazulra.png|Casa del rival en [[Pokémon Rojo y Azul]].
+Archivo:Pokemon Rojo Fuego 05.png|Casa del rival en [[Pokémon Rojo Fuego y Verde Hoja]].
+Archivo:Casa del rival LGPE.jpg|Casa del rival en [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]].
+</gallery>
+
+== Pokémon ==
+Los [[Pokémon salvaje]]s pueden encontrarse al sur, en la costa.
+
+=== Primera generación ===
+En la [[primera generación]], los [[Pokémon salvaje]]s de Pueblo Paleta son: 
+
+{{TP/Encabezado|Tipo = Ciudad}}
+{{TP/Encabezado/Regalados}}
+{{TP/Entrada RAAm|Bulbasaur|Sí|Sí|No|5|[[Pokémon inicial]]|Tipo = Ciudad}}
+{{TP/Entrada RAAm|Charmander|Sí|Sí|No|5|[[Pokémon inicial]]|Tipo = Ciudad}}
+{{TP/Entrada RAAm|Squirtle|Sí|Sí|No|5|[[Pokémon inicial]]|Tipo = Ciudad}}
+{{TP/Entrada RAAm|Pikachu|No|No|Sí|5|[[Pokémon inicial]]|Tipo = Ciudad|Último = Sí}}
+{{TP/Encabezado/Pescando}}
+{{TP/Entrada RAAm|Magikarp|Sí|Sí|Sí|5|100%|Caña vieja|Tipo = Ciudad}}
+{{TP/Entrada RAAm|Poliwag|Sí|Sí|Sí|10|50%|Caña buena|Tipo = Ciudad}}
+{{TP/Entrada RAAm|Goldeen|Sí|Sí|Sí|10|50%|Caña buena|Tipo = Ciudad}}
+{{TP/Entrada RAAm|Poliwag|Sí|Sí|No|15|50%|Supercaña|Tipo = Ciudad}}
+{{TP/Entrada RAAm|Tentacool|Sí|Sí|No|15|50%|Supercaña|Tipo = Ciudad}}
+{{TP/Entrada RAAm|Staryu|No|No|Sí|5 - 10|60%|Supercaña|Tipo = Ciudad}}
+{{TP/Entrada RAAm|Tentacool|No|No|Sí|10 - 20|40%|Supercaña|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+=== Segunda generación ===
+En la [[segunda generación]], los [[Pokémon salvaje]]s de Pueblo Paleta son: 
+
+{{TP/Encabezado|Tipo = Ciudad}}
+{{TP/Encabezado/Surfeando}}
+{{TP/Entrada OPC|Tentacool|Sí|Sí|Sí|30 - 39|90%|Tipo = Ciudad}}
+{{TP/Entrada OPC|Tentacruel|Sí|Sí|Sí|35 - 39|10%|Tipo = Ciudad|Último = Sí}}
+{{TP/Encabezado/Pescando}}
+{{TP/Entrada OPC|Magikarp|Sí|Sí|Sí|10|85%|Caña vieja|Tipo = Ciudad}}
+{{TP/Entrada OPC|Tentacool|Sí|Sí|Sí|10|15%|Caña vieja|Tipo = Ciudad}}
+{{TP/Entrada OPC|Magikarp|Sí|Sí|Sí|20|35%|Caña buena|Tipo = Ciudad}}
+{{TP/Entrada OPC|Tentacool|Sí|Sí|Sí|20|35%|Caña buena|Tipo = Ciudad}}
+{{TP/Entrada OPC|Chinchou|Sí|Sí|Sí|20|20%|Caña buena|Tipo = Ciudad}}
+{{TP/Entrada OPC|Shellder|Sí|Sí|Sí|20|10%|Caña buena|Tipo = Ciudad}}
+{{TP/Entrada OPC|Chinchou|Sí|Sí|Sí|40|40%|Supercaña|Tipo = Ciudad}}
+{{TP/Entrada OPC|Shellder|Sí|Sí|Sí|40|30%|Supercaña|Tipo = Ciudad}}
+{{TP/Entrada OPC|Tentacruel|Sí|Sí|Sí|40|20%|Supercaña|Tipo = Ciudad}}
+{{TP/Entrada OPC|Lanturn|Sí|Sí|Sí|40|10%|Supercaña|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+=== Tercera generación ===
+En la [[tercera generación]], los [[Pokémon salvaje]]s de Pueblo Paleta son: 
+
+{{TP/Encabezado|Tipo = Ciudad|RFVH = Sí}}
+{{TP/Encabezado/Regalados}}
+{{TP/Entrada RFVH|Bulbasaur|Sí|Sí|5|[[Pokémon inicial]]|Tipo = Ciudad}}
+{{TP/Entrada RFVH|Charmander|Sí|Sí|5|[[Pokémon inicial]]|Tipo = Ciudad}}
+{{TP/Entrada RFVH|Squirtle|Sí|Sí|5|[[Pokémon inicial]]|Tipo = Ciudad|Último = Sí}}
+{{TP/Encabezado/Surfeando}}
+{{TP/Entrada RFVH|Tentacool|Sí|Sí|5 - 40|100%|Tipo = Ciudad|Último = Sí}}
+{{TP/Encabezado/Pescando}}
+{{TP/Entrada RFVH|Magikarp|Sí|Sí|5 - 10|100%|Caña vieja|Tipo = Ciudad}}
+{{TP/Entrada RFVH|Horsea|Sí|No|5 - 15|60%|Caña buena|Tipo = Ciudad}}
+{{TP/Entrada RFVH|Krabby|No|Sí|5 - 15|60%|Caña buena|Tipo = Ciudad}}
+{{TP/Entrada RFVH|Krabby|Sí|No|5 - 15|20%|Caña buena|Tipo = Ciudad}}
+{{TP/Entrada RFVH|Horsea|No|Sí|5 - 15|20%|Caña buena|Tipo = Ciudad}}
+{{TP/Entrada RFVH|Magikarp|Sí|Sí|5 - 15|20%|Caña buena|Tipo = Ciudad}}
+{{TP/Entrada RFVH|Shellder|Sí|No|15 - 25|40%|Supercaña|Tipo = Ciudad}}
+{{TP/Entrada RFVH|Staryu|No|Sí|15 - 25|40%|Supercaña|Tipo = Ciudad}}
+{{TP/Entrada RFVH|Horsea|Sí|No|15 - 25|40%|Supercaña|Tipo = Ciudad}}
+{{TP/Entrada RFVH|Krabby|No|Sí|15 - 25|40%|Supercaña|Tipo = Ciudad}}
+{{TP/Entrada RFVH|Gyarados|Sí|Sí|15 - 25|15%|Supercaña|Tipo = Ciudad}}
+{{TP/Entrada RFVH|Seadra|Sí|No|25 - 35|4%|Supercaña|Tipo = Ciudad}}
+{{TP/Entrada RFVH|Kingler|No|Sí|25 - 35|4%|Supercaña|Tipo = Ciudad}}
+{{TP/Entrada RFVH|Psyduck|Sí|No|25 - 35|1%|Supercaña|Tipo = Ciudad}}
+{{TP/Entrada RFVH|Slowpoke|No|Sí|25 - 35|1%|Supercaña|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+=== Cuarta generación ===
+El [[Pokémon inicial]] solo se podrá elegir en el [[laboratorio del profesor Oak]] tras derrotar a [[Rojo (personaje)|Rojo]] en el [[Monte Plateado]].
+{{TP/Encabezado|Tipo = Ciudad|HGSS = Sí}}
+{{TP/Encabezado/Regalados}}
+{{TP/Entrada HGSS|Bulbasaur|Sí|Sí|5|Solo uno, a elegir entre los tres|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Charmander|Sí|Sí|5|Solo uno, a elegir entre los tres|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Squirtle|Sí|Sí|5|Solo uno, a elegir entre los tres|Tipo = Ciudad|Último = Sí}}
+{{TP/Encabezado/Utilizando golpe cabeza}}
+{{TP/Entrada HGSS|Hoothoot|Sí|Sí|2 - 6|50%|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Wurmple|Sí|Sí|2 - 6|20%|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Pineco|Sí|Sí|2 - 3|30%|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Spinarak|Sí|No|5 - 6|30%|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Ledyba|No|Sí|5 - 6|30%|Tipo = Ciudad|Último = Sí}}
+{{TP/Encabezado/Surfeando}}
+{{TP/Entrada HGSS|Tentacool|Sí|Sí|30 - 35|90%|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Tentacruel|Sí|Sí|35|10%|Tipo = Ciudad|Último = Sí}}
+{{TP/Encabezado/Pescando}}
+{{TP/Entrada HGSS|Magikarp|Sí|Sí|10|95%|Caña vieja|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Tentacool|Sí|Sí|10|5%|Caña vieja|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Magikarp|Sí|Sí|20|60%|Caña buena|Tipo = Ciudad}} 
+{{TP/Entrada HGSS|Tentacool|Sí|Sí|20|30%|Caña buena|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Chinchou|Sí|Sí|20|7%|Caña buena|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Shellder|Sí|Sí|20|3%|Caña buena|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Chinchou|Sí|Sí|40|60%|Supercaña|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Shellder|Sí|Sí|40|30%|Supercaña|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Tentacruel|Sí|Sí|40|7%|Supercaña|Tipo = Ciudad}}
+{{TP/Entrada HGSS|Lanturn|Sí|Sí|40|3%|Supercaña|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+== Objetos ==
+En Pueblo Paleta se pueden conseguir los siguientes [[objeto]]s:
+
+=== Primera generación ===
+{{TP/Encabezado/Objeto|Tipo = Ciudad}}
+{{TP/Objeto|Pokédex|Recibida del [[profesor Oak]] después de entregarle su correo al hablar con él.|Tipo = Ciudad}}
+{{TP/Objeto|Poción|Puede ser obtenida al sacarla del PC al comienzo del juego.|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Poké Ball|Las entrega el [[profesor Oak]] tras luchar contra el rival en la [[Ruta 22 (Kanto)|Ruta 22]] si no llevas ninguna en la mochila ni has realizado algún registro extra en la Pokédex aparte de tu Pokémon inicial.|x5|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Mapa|Recibido de [[Dalia Oak]] después de obtener la [[Pokédex]].|Objeto clave = Sí|Imagen = Sí|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+=== Segunda generación ===
+En la [[segunda generación]], en Pueblo Paleta no se puede conseguir ningún objeto.
+
+=== Tercera generación ===
+{{TP/Encabezado/Objeto|Tipo = Ciudad}}
+{{TP/Objeto|Pokédex|La entrega el [[profesor Oak]] después de entregarle su [[paquete]].|Tipo = Ciudad}}
+{{TP/Objeto|Poción|Puede ser obtenida al sacarla del PC al comienzo del juego.|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Poké Ball|Las entrega el [[profesor Oak]] después de entregarle su correo al hablar con él.|x5|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Mapa|Recibido de [[Dalia Oak]] después de obtener la [[Pokédex]].|IMG=Mapa (tercera generación).png|Objeto clave = Sí|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+=== Cuarta generación ===
+{{TP/Encabezado/Objeto|Tipo = Ciudad}}
+{{TP/Objeto|MO08|La entrega el [[profesor Oak]] después de obtener las 16 [[medalla]]s.|[[Treparrocas]]|MO = normal|Tipo = Ciudad}}
+{{TP/Objeto|Esfera verde|La entrega el [[profesor Oak]] al llevar en el equipo un [[Kyogre]] y un [[Groudon]].|Imagen = Sí|Objeto clave = Sí|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+=== Séptima generación ===
+{{TP/Encabezado/Objeto|Tipo = Ciudad}}
+{{TP/Objeto|Pokédex|La entrega el [[profesor Oak]] después capturar al Pokémon inicial.|Tipo = Ciudad}}
+{{TP/Objeto|Mapa|Lo entrega la [[madre]] del jugador después de obtener la [[Pokédex]].|Imagen=Sí|Objeto clave = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Poké Ball|Las entrega el [[profesor Oak]] después de entregarle su [[paquete]].|×5|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Baya Frambu|Las entrega el [[profesor Oak]] después de entregarle su [[paquete]].|×20|Imagen = Baya|Tipo = Ciudad}}
+{{TP/Objeto|Piedra activadora|La entrega [[Azul (personaje)|Azul]] al intentar acceder al gimnasio de [[Ciudad Verde]] al tener 7 medallas.|Imagen=Sí|Objeto clave = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Venusaurita|La entrega [[Azul (personaje)|Azul]] al intentar acceder al gimnasio de [[Ciudad Verde]] al tener 7 medallas.|Imagen=Sí|Tipo = Ciudad}}
+{{TP/Objeto|Charizardita X|La entrega [[Azul (personaje)|Azul]] al intentar acceder al gimnasio de [[Ciudad Verde]] al tener 7 medallas.|Imagen=Sí|Tipo = Ciudad}}
+{{TP/Objeto|Charizardita Y|La entrega [[Azul (personaje)|Azul]] al intentar acceder al gimnasio de [[Ciudad Verde]] al tener 7 medallas.|Imagen=Sí|Tipo = Ciudad}}
+{{TP/Objeto|Blastoisita|La entrega [[Azul (personaje)|Azul]] al intentar acceder al gimnasio de [[Ciudad Verde]] al tener 7 medallas.|Imagen=Sí|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+== Entrenadores ==
+=== Primera generación ===
+==== Pokémon Rojo, Verde y Azul ====
+<tabber>
+Si escogiste a Bulbasaur=
+{{TE/Encabezado}}
+{{TE/Entrenador
+| NºP = 1
+| EdPok = RA
+| Entrenador = Azul
+| GenEntr = RA1
+| Nombre = 
+| Desafío = ¡Espera, <''Nombre del personaje jugador''>! ¡Probemos a nuestros POKéMON! ¡Adelante, luchemos!
+* '''Al ganar''': ¡Sí! ¿A que soy demasiado bueno?
+| Perder = ¿QUÉ? ¡Increíble! ¡Tu POKéMON es mejor que el mío!
+| Después = ¡Vale! ¡Haré luchar a mi POKéMON para fortalecerlo! ¡<''tu nombre''>! ¡Abuelo! ¡Hasta luego!
+| Ganancias = 175
+|-
+| P1 = Charmander
+| NvP1 = 5
+| T1P1 = fuego
+| M1P1 = Arañazo
+| M2P1 = Gruñido
+| EP1 = 69
+|-
+| Último = Sí
+}}
+{{TE/Fin}}
+|-|
+
+Si escogiste a Charmander=
+{{TE/Encabezado}}
+{{TE/Entrenador
+| NºP = 1
+| EdPok = RA
+| Entrenador = Azul
+| GenEntr = RA1
+| Nombre = 
+| Desafío = ¡Espera, <''Nombre del personaje jugador''>! ¡Probemos a nuestros POKéMON! ¡Adelante, luchemos!
+* '''Al ganar''': ¡Sí! ¿A que soy demasiado bueno?
+| Perder = ¿QUÉ? ¡Increíble! ¡Tu POKéMON es mejor que el mío!
+| Después = ¡Vale! ¡Haré luchar a mi POKéMON para fortalecerlo! ¡<''tu nombre''>! ¡Abuelo! ¡Hasta luego!
+| Ganancias = 175
+|-
+| P1 = Squirtle
+| NvP1 = 5
+| T1P1 = agua
+| M1P1 = Placaje
+| M2P1 = Látigo
+| EP1 = 70
+|-
+| Último = Sí
+}}
+{{TE/Fin}}
+|-|
+
+Si escogiste a Squirtle=
+{{TE/Encabezado}}
+{{TE/Entrenador
+| NºP = 1
+| EdPok = RA
+| Entrenador = Azul
+| GenEntr = RA1
+| Nombre = 
+| Desafío = ¡Espera, <''Nombre del personaje jugador''>! ¡Probemos a nuestros POKéMON! ¡Adelante, luchemos!
+* '''Al ganar''': ¡Sí! ¿A que soy demasiado bueno?
+| Perder = ¿QUÉ? ¡Increíble! ¡Tu POKéMON es mejor que el mío!
+| Después = ¡Vale! ¡Haré luchar a mi POKéMON para fortalecerlo! ¡<''tu nombre''>! ¡Abuelo! ¡Hasta luego!
+| Ganancias = 175
+|-
+| P1 = Bulbasaur
+| NvP1 = 5
+| T1P1 = planta
+| T2P1 = veneno
+| M1P1 = Placaje
+| M2P1 = Gruñido
+| EP1 = 67
+|-
+| Último = Sí
+}}
+{{TE/Fin}}
+</tabber>
+
+==== Pokémon Amarillo ====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| NºP = 1
+| EdPok = A
+| Entrenador = Azul
+| GenEntr = A1
+| Nombre = 
+| Desafío = ¡Espera, <''tu nombre''>! ¡Probemos a nuestros POKéMON! ¡Adelante, luchemos!
+| Perder = ¿Qué? ¡Increíble! ¡Tu POKéMON es mejor que el mío!
+| Después = ¡Vale! ¡Haré luchar a mi POKéMON para fortalecerlo! ¡<''tu nombre''>! ¡Abuelo! ¡Hasta luego!
+| Ganancias = 175
+|-
+| P1 = Eevee
+| GP1 = 
+| NvP1 = 5
+| T1P1 = normal
+| T2P1 = 
+| ObjP1 = 
+| HabP1 =
+| M1P1 = Placaje
+| M2P1 = Látigo
+| M3P1 = 
+| M4P1 = 
+| EP1 = 91
+|-
+| Último = Sí
+}}
+{{TE/Fin}}
+
+=== Tercera generación ===
+
+==== Pokémon Rojo Fuego y Pokémon Verde Hoja ====
+<tabber>
+Si escogiste a Bulbasaur=
+{{TE/Encabezado}}
+{{TE/Entrenador
+| NºP = 1
+| EdPok = RFVH
+| Entrenador = Azul
+| GenEntr = RFVH
+| Nombre = 
+| Desafío = ¡Espera, <''tu nombre''>! ¡Probemos a nuestros POKéMON! ¡Adelante, luchemos!
+| Perder = ¿Qué? ¡Increíble! ¡Tu POKéMON es mejor que el mío!
+| Después = ¡Vale! ¡Haré luchar a mi POKéMON para fortalecerlo! ¡<''tu nombre''>! ¡Abuelo! ¡Hasta luego!
+| Ganancias = 80
+|-
+| P1 = Charmander
+| GP1 = macho
+| NvP1 = 5
+| T1P1 = fuego
+| T2P1 = 
+| ObjP1 = 
+| HabP1 = Mar llamas
+| M1P1 = Arañazo
+| M2P1 = Gruñido
+| M3P1 = 
+| M4P1 = 
+| EP1 = 69
+|-
+| Último = Sí
+}}
+{{TE/Fin}}
+|-|
+
+Si escogiste a Charmander=
+{{TE/Encabezado}}
+{{TE/Entrenador
+| NºP = 1
+| EdPok = RFVH
+| Entrenador = Azul
+| GenEntr = RFVH
+| Nombre = 
+| Desafío = ¡Espera, <''tu nombre''>! ¡Probemos a nuestros POKéMON! ¡Adelante, luchemos!
+| Perder = ¿Qué? ¡Increíble! ¡Tu POKéMON es mejor que el mío!
+| Después = ¡Vale! ¡Haré luchar a mi POKéMON para fortalecerlo! ¡<''tu nombre''>! ¡Abuelo! ¡Hasta luego!
+| Ganancias = 80
+|-
+| P1 = Squirtle
+| GP1 = macho
+| NvP1 = 5
+| T1P1 = agua
+| T2P1 = 
+| ObjP1 = 
+| HabP1 = Torrente
+| M1P1 = Placaje
+| M2P1 = Látigo
+| M3P1 = 
+| M4P1 = 
+| EP1 = 70
+|-
+| Último = Sí
+}}
+{{TE/Fin}}
+|-|
+
+Si escogiste a Squirtle=
+{{TE/Encabezado}}
+{{TE/Entrenador
+| NºP = 1
+| EdPok = RFVH
+| Entrenador = Azul
+| GenEntr = RFVH
+| Nombre = 
+| Desafío = ¡Espera, <''tu nombre''>! ¡Probemos a nuestros POKéMON! ¡Adelante, luchemos!
+| Perder = ¿Qué? ¡Increíble! ¡Tu POKéMON es mejor que el mío!
+| Después = ¡Vale! ¡Haré luchar a mi POKéMON para fortalecerlo! ¡<''tu nombre''>! ¡Abuelo! ¡Hasta luego!
+| Ganancias = 80
+|-
+| P1 = Bulbasaur
+| GP1 = macho
+| NvP1 = 5
+| T1P1 = planta
+| T2P1 = veneno
+| ObjP1 = 
+| HabP1 = Espesura
+| M1P1 = Placaje
+| M2P1 = Gruñido
+| M3P1 = 
+| M4P1 = 
+| EP1 = 67
+|-
+| Último = Sí
+}}
+{{TE/Fin}}
+</tabber>
+
+=== Séptima generación ===
+
+==== Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee! ====
+
+<tabber>
+Pokémon: Let's Go, Pikachu!=
+{{TE/Encabezado}}
+{{TE/Entrenador
+| Entrenador = Trace
+| GenEntr = LGPE
+| Desafío = ¡Oye, <''tu nombre''>! Sabes que un/a buen/a Entrenador/a no se dedica exclusivamente a capturar Pokémon, ¿verdad? ¡Combatir contra otros Entrenadores también es esencial! Si quieres, podemos echar un combate para que veas de qué va la cosa. ¡A por todas!
+| Perder = ¡¿Qué?! ¿Cómo puedo haber perdido?
+| Después = Esto me pasa por ir de guay dándote lecciones... ¡Qué mal he quedado! Debería haber entrenado a mi Pokémon un poco más antes de medirme contigo. ¡Ojalá podamos enfrentarnos de vez en cuando a partir de ahora!
+| Ganancias = 120
+|-
+| P1 = Eevee
+| GP1 = macho
+| NvP1 = 6
+| T1P1 = normal
+| M1P1 = Placaje
+| M2P1 = Gruñido
+}}
+|-|
+Pokémon: Let's Go, Eevee!=
+{{TE/Encabezado}}
+{{TE/Entrenador
+| Entrenador = Trace
+| GenEntr = LGPE
+| Desafío = ¡Oye, <''tu nombre''>! Sabes que un/a buen/a Entrenador/a no se dedica exclusivamente a capturar Pokémon, ¿verdad? ¡Combatir contra otros Entrenadores también es esencial! Si quieres, podemos echar un combate para que veas de qué va la cosa. ¡A por todas!
+| Perder = ¡¿Qué?! ¿Cómo puedo haber perdido?
+| Después = Esto me pasa por ir de guay dándote lecciones... ¡Qué mal he quedado! Debería haber entrenado a mi Pokémon un poco más antes de medirme contigo. ¡Ojalá podamos enfrentarnos de vez en cuando a partir de ahora!
+| Ganancias = 120
+|-
+| P1 = Pikachu
+| GP1 = macho
+| NvP1 = 6
+| T1P1 = eléctrico
+| M1P1 = Impactrueno
+| M2P1 = Gruñido
+}}
+</tabber>
+
+== Información del mapa ==
+=== Cuarta generación ===
+{{Cita|Una aldea tranquila sin ninguna característica distintiva.}}
+=== Séptima generación ===
+{{Cita|Un pueblecito de la campiña que alberga un Laboratorio Pokémon.}}
+
+== Pistas para entrenadores ==
+Las [[pistas para entrenadores]] que hay en Pueblo Paleta son:
+
+=== Primera generación ===
+{{cita|Pulsa START para abrir el MENÚ}}
+
+=== Tercera generación ===
+{{cita|Pulsa START para abrir el MENÚ.}}
+== En el anime ==
+=== En la serie principal ===
+[[Archivo:P01 Pueblo Paleta.jpg|250px|miniaturadeimagen|'''Pueblo Paleta''' en la [[P01|primera película]].]]
+En el anime, '''Pueblo Paleta'''<ref>Llamada erróneamente como '''Ciudad Paleta''' en Hispanoamérica en la {{P|07}}.</ref>, llamado así tanto en Hispanoamérica como en España, es un tranquilo pueblo entre montañas, con extensos cultivos y una que otra tienda o casa. Famoso por albergar el laboratorio Pokémon de Kanto y el hogar de Ash.
+
+El pueblo, así como la serie, debuta en el episodio {{EP|001}}.
+
+El lugar posee cercanías con lugares como las ruinas [[Pokémopolis]] que aparecieron en {{EP|074}} y el [[Invernadero/Vivero Xanadu]] que apareció en {{EP|070}}.
+
+Aparece al final del episodio {{EP|275}}, cuando Ash se separa del grupo para iniciar su viaje por Hoenn.
+
+El pueblo tiene una estación de radio que aparece en {{EE|EH|14}}.
+
+Aparece nuevamente al final de {{EP|469}}, cuando Ash termina su viaje por Hoenn y Kanto.
+
+Aparece al final del episodio {{EP|660}}, cuando Ash termina su viaje por Sinnoh.
+
+Aparece en {{EP|985}}, cuando la clase de la escuela Pokémon hacen un viaje a la región Kanto para visitar el laboraorio del Profesor Oak y el [[Gimnasio Pokémon de Ciudad Celeste|Gimnasio Celeste]].
+
+En {{EP|1090}}, Pueblo paleta aparece 4 años en el pasado cuando Ash, Goh y Chloe todavia eran niños pequeños.
+
+Aparece al principio de {{EP|1091}}, cuando Ash se alistaba para ir a Ciudad Carmín con el Profesor Oak.
+
+En {{EP|1119}}, aparece al final del episodio. 
+
+El pueblo reaparece en varios capítulos y películas, por lo general como un punto para que Ash inicie su aventura en la próxima región.
+
+<gallery widths="170px">
+Archivo:EP1090 Dodrio.png|'''Pueblo Paleta'''.
+Archivo:EP1225 Laboratorio del profesor Oak.png|Laboratorio Pokémon
+Archivo:EP1091 Casa de Ash.png|Casa de Ash
+Archivo:EH14 Estación De radio.jpg|Estación de radio
+Archivo:EP804 Aeropuerto de Pueblo Paleta.png|Aeropuerto local
+</gallery>
+
+=== En las películas ===
+[[Archivo:P20 Pueblo Paleta.png|thumb|220px|Pueblo Paleta del universo de las películas.]]
+En la pelicula {{P|01}}, Pueblo Paleta hace una breve aparición en el flashback del inicio del viaje de Ash.
+
+En la pelicula {{P|03}}, Pueblo Paleta hace una breve aparición cuando Delia, el profesor Oak y Tracey se enteran de lo que pasó en Villa verde. Y en los creditos hace una breve aparición.
+
+En el [[Universos alternativos del anime#Universo de las películas de la gorra compañero|universo alternativo]] de {{P|20}}, Pueblo Paleta aparece brevemente en al inicio de la película, mostrando el inicio del viaje de [[Ash Ketchum (universo alternativo)|Ash]] tal y cómo ocurrió en {{EP|001}}, mostrando la casa de Ash y el laboratorio del [[Profesor Oak (anime)|profesor Oak]] como lugares de interés.
+
+<gallery widths="170px">
+Archivo:P20 Laboratorio del profesor Oak.png|Laboratorio Pokémon
+Archivo:P20 Casa de Ash.png|Casa de Ash
+</gallery>
+
+=== En Evoluciones Pokémon ===
+[[Archivo:EVO08 Pueblo Paleta.png|thumb|220px|Pueblo Paleta en [[Evoluciones Pokémon]].]]
+Pueblo Paleta hace una breve aparición en el [[EVO08]], donde {{EnlaceHaEs|Verde (personaje)|Green|Verde}} le reporta al [[Profesor Oak]] que no logro atrapar a [[Mewtwo]].
+{{-}}
+
+== En el manga ==
+=== Pocket Monsters Special ===
+En el manga [[Pocket Monsters Special]], '''Pueblo Paleta''' aparece en la [[Saga Rojo, Verde y Azul]] en los capítulos {{CPMS|001}}, y {{CPMS|002}}. Es el pueblo natal de [[Red/Rojo]] y donde se encuentra el [[laboratorio Pokémon]] del {{PMS|profesor Oak}}. Aquí es donde {{n|Red|Rojo}} captura un [[Nidorino]] tras un fracasado intento de varios niños del pueblo. Este pueblo también tiene un bosque en el que {{n|Red|Rojo}} y [[Blue/Azul]] combaten contra {{PMS|Mew}} mientras unos soldados del {{PMS|Equipo Rocket/Team Rocket|{{n|Equipo Rocket|Team Rocket}}}} intentaban capturarlo. 
+
+Más tarde, en {{CPMS|027}}, {{n|Red|Rojo}} regresa al pueblo encontrándose con que todos los habitantes del pueblo han sido secuestrados en la sede de [[Silph S. A.]], en [[Ciudad Azafrán]] por el {{n|Equipo Rocket|Team Rocket}}. Al final de la saga se revela que [[Green/Verde]] es de Pueblo Paleta. En la [[Saga Rojo Fuego y Verde Hoja]], {{n|Red|Rojo}} y {{n|Blue|Azul}} son atacados aquí por {{PMS|Deoxys}}.
+
+=== Pokémon Pocket Monsters ===
+[[Archivo:PPM001 Pueblo Paleta.png|thumb|200px|Pueblo Paleta en [[Pokémon Pocket Monsters]].]]
+'''Pueblo Paleta''' aparece por primera vez en el [[PPM001]] de [[Pokémon Pocket Monsters]]. [[Isamu Akai]] y [[Kai Midorikawa]] son llamados por el [[Profesor Oak (Pokémon Pocket Monsters)|profesor Oak]] para que vayan a su laboratorio, así que compiten por ver quién llega primero. Cerca del pueblo hay una pradera, donde habitan Pokémon salvajes, en donde Isamu conoce a [[Clefairy de Isamu|Clefiary]]. En el laboratorio, el profesor Oak les encarga la misión de completar la [[Pokédex]] y les da a cada uno un [[Pokémon inicial]], siedno Kai el que elige a [[Charmander]], mientras que Isamu se queda con Clefairy, quien entró sin previo aviso al laboratorio.
+
+Vuelve a aparecer en el [[PPM061]], cuando Isamu consigue completar la Pokédex y regresa al pueblo, sin esperar que todos los habitantes del pueblo lo esperaban para celebrar su logro, incluida la madre de Isamu. En ese momento, [[Giovanni (Pokémon Pocket Monsters)|Giovanni]] amenaza con destruir el pueblo cuando lanza un misil, así que el profesor Oak contraataca con otro misil, pero no tenía la suficiente potencia para destruir el misil enemigo, por lo que Clefairy decide sacrificarse al subirse al misil.
+
+En el manga [[Pocket Monsters Aniki-hen]], Isamu y sus Pokémon regresan a pueblo Paleta luego de su viaje por [[Alola]], en el [[PMA01]]. Son bienvenidos por algunos Pokémon y el profesor Oak, quien les hizo un banquete.
+
+=== Pocket Monsters Zensho ===
+'''Pueblo Paleta''' aparece en el manga [[Pocket Monsters Zensho]], en el [[PMZ01|capítulo 01]], cuando [[Satoshi (Zensho)|Satoshi]] y [[Shigeru (Zensho)|Shigeru]] deciden iniciar su viaje. Al igual que en las demás adaptaciones, cuenta con la casa del protagonista, la del rival y el laboratorio del profesor Oak.
+
+== Música ==
+*'''Pueblo Paleta en Pokémon Rojo, Azul y Amarillo.'''
+[[Archivo:Pueblo Paleta R-A-Am.ogg]]
+*'''Pueblo Paleta en Pokémon Oro, Plata y Cristal.'''
+[[Archivo:Pueblo Paleta O-P-C.ogg]]
+*'''Pueblo Paleta en Pokémon Rojo Fuego y Verde Hoja.'''
+[[Archivo:Pueblo Paleta RF-VH.ogg]]
+*'''Pueblo Paleta en Pokémon Oro HeartGold y Plata SoulSilver.'''
+[[Archivo:Pueblo Paleta HGSS.ogg]]
+*'''Pueblo Paleta en Pokémon: Let's Go, Pikachu! y Let's Go, Eevee!'''
+[[Archivo:Pueblo Paleta (LGPE).mp3]]
+
+== Curiosidades ==
+* En las ediciones [[Pokémon Rojo y Pokémon Azul|Rojo y Azul]] existen cuatro baldosas de hierba al inicio de la [[Ruta 1 (Kanto)|ruta 1]] pertenecientes al pueblo, pero no aparecen Pokémon salvajes.
+* En las ediciones [[Pokémon Oro y Pokémon Plata|Oro, Plata]] y [[Pokémon Cristal|Cristal]] y [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Oro HeartGold y Plata SoulSilver]], cuando el protagonista vuela a Pueblo Paleta, aterriza en casa de [[Rojo (personaje)|Rojo]], sin haber ninguna relación importante con esta.
+* En las ediciones [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver]], la habitación de Rojo tiene una alfombra roja mientras que la habitación de [[Azul (personaje)|Azul]] tiene una verde (debido a que su nombre japonés es ''Green'').
+
+== En otros idiomas ==
+{| border="1" style="border: 1px solid #88a; border-collapse: collapse;" cellspacing="1" cellpadding="2"
+|- style="background: #ccf;"
+! Idioma
+! Nombre
+! Origen
+|- 
+|Japonés||マサラタウン (Masara town)||Proviene de ''真っ新 (massara)'' (nuevo) o de ''真っ白 (masshiro)'' (blanco puro).
+|-
+|Inglés||Pallet Town||Proviene de ''pallet'', nombre en inglés para la [[wikipedia:es:Paleta (pintura)|paleta]], una herramienta utilizada para poner y mezclar pinturas. 
+|-
+|Español||Pueblo Paleta||Al igual que en inglés, su nombre proviene de la paleta de pintura.
+|-
+|Francés||Bourg Palette||Proviene de ''bourg'' (villa) y de ''palette'' (paleta).
+|-
+|Polaco y alemán||Alabastia||Proviene del [[wikipedia:es:Alabastro|alabastro]], una piedra de color blanco.
+|- 
+|Italiano||Biancavilla||Proviene de ''bianco'' (blanco) y de ''villa''.
+|-
+|Chino mandarín||真新鎮 / 真新镇 (Zhēnxīn Zhèn)||Proviene de ''真新 zhēnxīn'', que significa ''verdad nueva'' o ''verdaderamente nuevo''.
+|-
+|Coreano||태초마을 (Taecho Maeul)||Proviene de ''태초 (太初) taecho'' (comienzo).
+|}
+
+== Anotaciones ==
+<references />
+
+{{Kanto}}
+[[Categoría:Pueblos de Kanto|Paleta]]
+
+[[de:Alabastia]]
+[[en:Pallet Town]]
+[[fr:Bourg Palette]]
+[[it:Biancavilla]]
+[[ja:マサラタウン]]
+[[zh:真新镇]]

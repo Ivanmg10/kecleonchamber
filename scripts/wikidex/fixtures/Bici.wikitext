@@ -1,0 +1,179 @@
+{{Artículo destacado}}
+{{Objeto clave
+| nombre = Bici
+| ilustración = Bici (roja) DBPR.png{{!}}180px
+| nombrejaponés = {{ja|じてんしゃ|Jitensha}}
+| nombreinglés = Bicycle 
+| generación = Primera
+| RAAm = Sí
+| OPC = Sí
+| RfVh = Sí
+| DPPt = Sí
+| HGSS = Sí
+| NB = Sí
+| N2B2 = Sí
+| XY = Sí
+| DBPR = Sí
+}}
+
+La '''Bici''', llamada así tanto en Hispanoamérica como en España ('''''Bicycle''''' en inglés; '''{{ja|じてんしゃ|Jitensha}} ''Bicicleta''''' en japonés), llamada '''Bicicleta''' antes de la cuarta generación, es un [[objeto clave]] introducido en la [[primera generación]].
+
+== Efecto ==
+[[Archivo:Pasando por el camino de bicis en Platino.png|thumb|Utilizando la '''Bici''' para pasar por el [[camino de bicis]] en [[Pokémon Platino]].]]
+La Bici sirve para desplazarse más rápido, y es más veloz que las [[deportivas]]. También se utiliza para pasar por el [[camino de bicis]], puesto que no se permite acceder andando, y para superar algunos [[Obstáculos de la bici|obstáculos]] que a pie no se puede. Hay algunas zonas por las que la Bici no puede pasar, lo que la convierte en un medio de desplazamiento limitado. La Bici no puede utilizarse dentro de edificios, ni a través del agua, independientemente de su profundidad, aunque sí puede atravesar charcos. Además, hay otros [[Obstáculos de la bici#Insorteables|límites naturales]].
+
+== Sprites ==
+<div class="cajaflexible">
+{{Sprite persona|{{gen|3}} - {{gen|5}}|Bici.png}}
+{{Sprite persona|{{gen|5}}|Bici (grande).png|Obtención}}
+{{Sprite persona|XY|Bici (verde).png|Bici (verde)}}
+{{Sprite persona|XY|Bici (amarilla).png|Bici (amarilla)}}
+{{Sprite persona|DBPR|Bici (roja) DBPR.png|ancho=60px|Bici (roja)}}
+{{Sprite persona|DBPR|Bici (azul) DBPR.png|ancho=60px|Bici (azul)}}
+{{Sprite persona|DBPR|Bici (verde) DBPR.png|ancho=60px|Bici (verde)}}
+{{Sprite persona|DBPR|Bici (amarilla) DBPR.png|ancho=60px|Bici (amarilla)}}
+</div>
+
+== Obtención ==
+; [[Pokémon Rojo y Pokémon Azul|Pokémon Rojo, Pokémon Azul]] y [[Pokémon Amarillo]]
+* Canjear por el [[bono bici]] en la [[tienda de bicis]] de [[Ciudad Celeste]].
+
+; [[Pokémon Oro y Pokémon Plata|Pokémon Oro, Pokémon Plata]] y [[Pokémon Cristal]]
+* La presta el dueño de la [[tienda de bicis]] de [[Ciudad Trigal]] para que el jugador haga publicidad al usarla. Tras haber recorrido con la Bici bastante distancia, el dueño llamará al jugador para decirle que ha aumentado mucho la clientela y que se la regala.
+
+; [[Pokémon Rojo Fuego y Pokémon Verde Hoja]]
+* Canjear por el [[bono bici]] en la [[tienda de bicis]] de [[Ciudad Celeste]].
+
+; [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]] y [[Pokémon Platino]]
+* La regala [[Pepe Volata]], el dueño de la [[tienda de bicis]] de [[Ciudad Vetusta]], tras rescatarle del [[edificio del Equipo Galaxia en Ciudad Vetusta]].
+
+; [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver]]
+* La presta el dueño de la [[tienda de bicis]] de [[Ciudad Trigal]] para que el jugador haga publicidad al usarla. Tras haber recorrido con la Bici bastante distancia, el dueño llamará al jugador para decirle que ha aumentado mucho la clientela y que se la regala.
+
+; [[Pokémon Negro y Pokémon Blanco]]
+* La entrega un señor a la entrada de [[Ciudad Mayólica]] después de vencer a un miembro del [[Equipo Plasma]].
+
+; [[Pokémon Negro 2 y Pokémon Blanco 2]]
+* La entrega un [[arlequín]] al llegar a [[Ciudad Porcelana]].
+
+; [[Pokémon X y Pokémon Y]]
+* La entrega el dueño de la [[tienda de bicis]] de [[Ciudad Relieve]], en la tienda de Bicis por ser el cliente número 10.001. Se puede escoger entre color verde o amarillo.
+
+; [[Pokémon Espada y Pokémon Escudo]]
+* La [[bici Rotom]] en modo terrestre la entrega un [[doctor]] en el puente de la [[Ruta 5 (Galar)|Ruta 5]] tras derrotar a unos [[reclutas del Team Yell]] que se la intentan robar.
+
+; [[Pokémon Diamante Brillante y Pokémon Perla Reluciente]]
+* La regala [[Pepe Volata]], el dueño de la [[tienda de bicis]] de [[Ciudad Vetusta]], tras rescatarle del [[edificio del Equipo Galaxia en Ciudad Vetusta]].
+
+== Música ==
+Al usar la Bici para desplazarse por el mapa suena esta música de fondo:
+
+;En la [[primera generación]]:
+:[[Archivo:BiciRAAm.ogg]]
+
+;En la [[segunda generación]]:
+:[[Archivo:BiciOPC.ogg]]
+
+;En la [[tercera generación]], en [[Hoenn]]:
+:[[Archivo:BiciRZE.ogg]]
+
+;En la [[tercera generación]], en [[Kanto]]:
+:[[Archivo:BiciRfVh.ogg]]
+
+;En la [[cuarta generación]], en [[Sinnoh]]:
+:[[Archivo:BiciDPPt.ogg]]
+
+;En la [[cuarta generación]], en [[Johto]]:
+:[[Archivo:BiciHGSS.ogg]]
+
+;En la [[quinta generación]]:
+:[[Archivo:BiciNB.ogg]]
+
+;En la [[sexta generación]], en [[Kalos]]:
+:[[Archivo:Bicicleta XY.ogg]]
+
+;En la [[sexta generación]], en [[Hoenn]]:
+:[[Archivo:Padaleando.mp3]]
+
+;En la [[octava generación]], en [[Sinnoh]]
+:[[Archivo:BiciDBPR.mp3]]
+
+== En el anime ==
+La '''Bici''' ha aparecido en varias ocasiones en el anime.
+
+* En el {{EP|001}}, [[Ash Ketchum]] toma la Bici de [[Misty (anime)]] para huir de una bandada de [[Spearow]].
+* En {{EP|036}}, los protagonistas usan Bicis para atravesar el Camino de Bicis de Kanto.
+* En {{EP|507}}, los protagonistas la usan para atravesar el camino de bicis de Sinnoh.
+
+<gallery widths="200px">
+Archivo:EP036 Bicis flamantes y relucientes.png|Bici en la [[serie El Comienzo]].
+Archivo:EP277 Aura montando en bici.png|Bici en la [[serie Rubí y Zafiro]].
+Archivo:EP507 Continuando el camino en bici.png|Bici en la [[serie Diamante y Perla]].
+</gallery>
+
+== En Project VOLTAGE ==
+[[Archivo:VOLT19 Serena.png|thumb|220px|Bici en [[After Epochs]].]]
+Una '''bici''' verde aparece brevemente en la canción [[After Epochs]] del [[Project VOLTAGE]], siendo usada por [[Serena (personaje)|Serena]].
+{{-}}
+
+== En el manga ==
+=== Pocket Monsters Special ===
+La '''Bici''' aparece por primera vez en {{CPMS|012}} de [[Pocket Monsters Special]], donde el {{PMS|Presidente del Club de Fans de Pokémon}} le regala una bici a [[Red/Rojo]] para participar en una carrera por toda la [[Ruta 11 (Kanto)|Ruta 11]] y [[Ruta 12 (Kanto)|Ruta 12]] de la región de [[Kanto]].
+
+En {{CPMS|241}}, {{PMS|Blasco}} la usa para completar el entrenamiento de {{PMS|Norman}}.
+
+<gallery widths="200px">
+Archivo:PMS012 Bicicletas.png|Bici en [[Saga Rojo, Verde y Azul]].
+Archivo:PMS241 Bicicleta.png|Bici en [[Saga Rubí y Zafiro]].
+</gallery>
+
+=== Pokémon Pocket Monsters ===
+[[Archivo:PPM008 Bicicletas.png|thumb|Bici en [[Pokémon Pocket Monsters]].]]
+La '''Bici''' aparece por primera vez en [[PPM008]] de [[Pokémon Pocket Monsters]], siendo usada por [[Clefairy de Isamu|Clefairy]] para intentar escapar de un [[Machamp]].
+
+En [[PPM016]], [[Isamu Akai]] compra una Bici de 3 asientos para cruzar el [[Camino de bicis]].
+
+En el [[PPM020]], es parte del premio para el ganador de la competencia atletica.
+{{-}}
+
+== En el JCC ==
+Estas son las cartas del [[JCC Pokémon]] relacionadas con la Bici:
+
+{{TCG/Encabezado|nombre=Bici|tipo=planta}}
+{{TCG/Carta|nombre=[[Bici (TCG)|Bici]]|tipo=objeto|expansión=Negro y Blanco (TCG): Tormenta Plasma|rareza=Infrecuente|num=117/135}}
+{{TCG/Fin}}
+
+== Curiosidades ==
+[[Archivo:Bicicleta real.png|thumb|200px|Bici a tamaño real.]]
+* En la [[tienda de bicis]] de [[Kanto]] y [[Sinnoh]] se vende por 1.000.000{{PM}}. Sin embargo, este precio es impagable, pues el máximo posible a obtener en estos videojuegos es de 999.999{{PM}}.
+* Las bicis también han dado lugar a una [[Lista de entrenadores|clase de entrenador]] propia, los [[ciclista]]s, que aman estos artilugios y nunca se bajan de ellos.
+* En los videojuegos de la [[segunda generación]], la música al usar la bici es la misma de [[Ciudad Trigal]], solo que a mayor velocidad, lo mismo pasa en la [[tercera generación]], que en la música de fondo es la misma cuando se hacen [[Pokécubo]]s y en la [[sexta generación]], donde es la misma que en [[Ciudad Luminalia]], pero a un ritmo diferente.
+* En la [[quinta generación]], al presionar {{B}} cerca de un ciclista, este aumentará su velocidad de movimiento.
+
+== En otros idiomas ==
+* '''Alemán:''' Fahrrad
+* '''Chino simplificado:''' {{idioma|zh|自行车|Zìxíngchē}}
+* '''Chino tradicional:''' {{idioma|zh|自行車|Zìxíngchē}}
+* '''Coreano:''' {{idioma|ko|자전거|Jajeongeo}}
+* '''Francés:''' Bicyclette
+* '''Italiano:''' Bicicletta
+
+== Véase también ==
+* [[Tienda de bicis]]
+* [[Camino de bicis]]
+* [[Obstáculos de la bici]]
+
+{{Bicis}}
+<!-- Navegador -->
+{{Navegador|Nivel 1A = Lista de objetos|Nivel 2A = Objeto{{!}}Objetos comunes}}
+
+[[Categoría:Grupos de objetos]]
+[[Categoría:Medios de transporte]]
+[[Categoría:Objetos introducidos en la primera generación| ]]
+
+[[de:Fahrrad]]
+[[en:Bicycle]]
+[[fr:Bicyclette]]
+[[it:Bicicletta]]
+[[ja:じてんしゃ]]
+[[zh:自行車]]

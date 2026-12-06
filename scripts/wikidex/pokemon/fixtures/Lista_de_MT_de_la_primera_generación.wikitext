@@ -1,0 +1,528 @@
+{{Listas de MT por generación}}
+Esta es una lista de las '''[[MT|máquinas técnicas]]''' ('''MT''' abreviado, '''''Technical Machines''''', '''''TM''''' abreviado, en inglés) presentes en los videojuegos de Pokémon de la [[primera generación]]. Esta se divide en [[Pokémon Rojo y Pokémon Azul|Pokémon Rojo, Pokémon Azul]] y [[Pokémon Amarillo]].
+
+Hay un total de 50 máquinas técnicas en esta generación.
+
+== Lista ==
+Todos los campos de la lista son afines a todos los videojuegos. 
+
+{| class="sortable tablaobjeto tablaobjetomt" align="center" style="width: 100%;"
+! class="celdaobjetoesquina unsortable" width="5px" style="border-right: 0; border-bottom: 0;" | 
+! class="celdaobjeto" style="width: 4%" | №
+! class="celdaobjeto" style="width: 10%"| Movimiento
+! class="celdaobjeto" style="width: 5%" | Tipo
+! class="celdaobjeto" style="width: 5%" | PP
+! class="celdaobjeto" style="width: 5%" | Pot.
+! class="celdaobjeto" style="width: 5%" | Pre.
+! class="celdaobjeto unsortable" style="width: 40%;" | Descripción
+! class="celdaobjeto unsortable" | Obtención
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT01]]
+! class="celdaobjeto" | [[Megapuño]]
+| {{t|normal|RA}}
+| 20
+| 80
+| 85%
+| Un puñetazo de gran potencia
+| [[Monte Moon]] / [[Centro Comercial de Azulona]] (3000{{PM}})
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT02]]
+! class="celdaobjeto" | [[Viento cortante]]
+| {{t|normal|RA}}
+| 10
+| 80
+| 75%
+| 1er turno: prepara. 2do: ataca. Suele ser un golpe crítico
+| [[Centro Comercial de Azulona]] (2000{{PM}})/[[Guarida Rocket]] (S4)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT03]]
+! class="celdaobjeto" | [[Danza espada]]
+| {{t|normal|RA}}
+| 30
+| -
+| 100%
+| Baile que sube 2 niveles el [[ataque (característica)|ataque]]
+| [[Silph S.A.]] (sexto piso)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT04]]
+! class="celdaobjeto" | {{EnlaceHaEs|Remolino (tipo normal)|Torbellino|Remolino}}
+| {{t|normal|RA}}
+| 20
+| -
+| 85%
+| Si el rival es un Pokémon salvaje, se lo lleva y termina el combate. Si es un duelo oficial, el movimiento fallará.
+| [[Ruta 4 (Kanto)|Ruta 4]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT05]]
+! class="celdaobjeto" | [[Megapatada]]
+| {{t|normal|RA}}
+| 5
+| 120
+| 75%
+| Patada de extrema fuerza
+| [[Calle Victoria (Kanto)|Calle Victoria]] / [[Centro Comercial de Azulona]] (3000{{PM}})
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT06]]
+! class="celdaobjeto" | [[Tóxico]]
+| {{t|veneno|RA}}
+| 10
+| -
+| 100%
+| Movimiento que envenena gravemente al blanco. La cantidad de daño por el veneno aumenta cada turno
+| [[Ciudad Fucsia]] ([[Gimnasio]])
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT07]]
+! class="celdaobjeto" | [[Perforador]]
+| {{t|normal|RA}}
+| 5
+| Máx.
+| 30%
+| Ataque taladro que fulmina en 1 golpe
+| [[Centro Comercial de Azulona]] (2000{{PM}})/[[Guarida Rocket]] (S2)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT08]]
+! class="celdaobjeto" | [[Golpe cuerpo]]
+| {{t|normal|RA}}
+| 15
+| 85
+| 100%
+| Ataque corporal que cuenta con la probabilidad de 1 entre 3 de paralizar al objetivo
+| [[S.S. Anne]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT09]]
+! class="celdaobjeto" | [[Derribo]]
+| {{t|normal|RA}}
+| 20
+| 90
+| 85%
+| Ataque de carga. El atacante recibe 1/4 del daño infligido al oponente
+| [[Silph S.A.]] (cuarto piso) / [[Centro Comercial de Azulona]] (3000{{PM}})
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT10]]
+! class="celdaobjeto" | [[Doble filo]]
+| {{t|normal|RA}}
+| 15
+| 100
+| 100%
+| Ataque de placaje y carga. El atacante recibe 1/4 del daño infligido al oponente
+| [[Centro Comercial de Azulona]]/[[Guarida Rocket]] (S3)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT11]]
+! class="celdaobjeto" | [[Rayo burbuja]]
+| {{t|agua|RA}}
+| 20
+| 65
+| 100%
+| Diluvio de burbujas que tiene la probabilidad de 1 entre 3 de reducir 1 nivel la [[Velocidad]] del blanco
+| [[Ciudad Celeste]] ([[Gimnasio]])
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT12]]
+! class="celdaobjeto" | [[Pistola agua]]
+| {{t|agua|RA}}
+| 25
+| 40
+| 100%
+| Rocía agua para atacar
+| [[Monte Moon]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT13]]
+! class="celdaobjeto" | [[Rayo hielo]]
+| {{t|hielo|RA}}
+| 10
+| 95
+| 100%
+| Rayo de hielo que tiene la probabilidad de 1 entre 10 de congelar al oponente
+| [[Ciudad Azulona]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT14]]
+! class="celdaobjeto" | [[Ventisca]]
+| {{t|hielo|RA}}
+| 5
+| 120
+| 90%
+| Tormenta de hielo que tiene la probabilidad de 1 entre 10 de congelar al objetivo
+| [[Isla Canela]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT15]]
+! class="celdaobjeto" | [[Hiperrayo]]
+| {{t|normal|RA}}
+| 5
+| 140
+| 90%
+| Es eficaz, pero deja inmóvil al atacante 1 turno después de atacar, salvo que el oponente haya sido debilitado o el usuario haya roto un Sustituto
+| [[Casino Rocket]] (5500 fichas)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT16]]
+! class="celdaobjeto" | [[Día de pago]]
+| {{t|normal|RA}}
+| 20
+| 40
+| 100%
+| Arroja monedas que luego recupera. La cantidad depende de la frecuencia del ataque y el nivel
+| [[Ruta 12 (Kanto)|Ruta 12]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT17]]
+! class="celdaobjeto" | [[Sumisión]]
+| {{t|lucha|RA}}
+| 25
+| 80
+| 80%
+| Golpe desmedido que también hiere al agresor. El atacante recibe 1/4 del daño infligido
+| [[Calle Victoria (Kanto)|Calle Victoria]] / [[Centro Comercial de Azulona]] (3000{{PM}})
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT18]]
+! class="celdaobjeto" | [[Contraataque]]
+| {{t|lucha|RA}}
+| 20
+| -
+| 100%
+| Si el usuario es dañado por un ataque de [[tipo normal]] o [[tipo lucha|lucha]], devuelve el doble del daño recibido al oponente sin importar su tipo
+| [[Ciudad Azulona]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT19]]
+! class="celdaobjeto" | [[Movimiento sísmico]]
+| {{t|lucha|RA}}
+| 20
+| -
+| 100%
+| Se restarán tantos [[PS]] como nivel tenga el agresor. Afecta al [[tipo fantasma]]
+| [[Ruta 25 (Kanto)|Ruta 25]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT20]]
+! class="celdaobjeto" | [[Furia]]
+| {{t|normal|RA}}
+| 20
+| 20
+| 100%
+| El usuario atacará con este movimiento todos los turnos hasta que se debilite o duerma, sin poder hacer nada más, y su [[ataque (característica)|ataque]] subirá un nivel cada vez que sea golpeado
+| [[Ruta 15 (Kanto)|Ruta 15]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT21]]
+! class="celdaobjeto" | [[Megaagotar]]
+| {{t|planta|RA}}
+| 10
+| 40
+| 100%
+| Absorbe la mitad de los [[PS]] del daño producido al rival
+| Ciudad Azulona (Gimnasio)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT22]]
+! class="celdaobjeto" | [[Rayo solar]]
+| {{t|planta|RA}}
+| 10
+| 120
+| 100%
+| 1er turno: absorbe luz. 2.°: ataca
+| [[Mansión Pokémon (Kanto)|Mansión Pokémon]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT23]]
+! class="celdaobjeto" | [[Furia dragón]]
+| {{t|dragón|RA}}
+| 10
+| -
+| 100%
+| Cadena de ondas de choque que siempre quitan 40 [[PS]]
+| [[Casino Rocket]] (3300 fichas)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT24]]
+! class="celdaobjeto" | [[Rayo]]
+| {{t|eléctrico|RA}}
+| 15
+| 95
+| 100%
+| Duro ataque eléctrico que tiene la probabilidad de 1 entre 10 de paralizar al objetivo
+| [[Ciudad Carmín]] (Gimnasio)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT25]]
+! class="celdaobjeto" | [[Trueno]]
+| {{t|eléctrico|RA}}
+| 10
+| 120
+| 70%
+| Un estruendo que tiene la probabilidad de 1 entre 10 de paralizar al blanco
+| [[Central Energía]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT26]]
+! class="celdaobjeto" | [[Terremoto]]
+| {{t|tierra|RA}}
+| 10
+| 100
+| 100%
+| Fuerte, pero inútil contra voladores
+| [[Silph S.A.]] (noveno piso)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT27]]
+! class="celdaobjeto" | [[Fisura]]
+| {{t|tierra|RA}}
+| 5
+| Máx.
+| 30%
+| Ataque de tierra. Fulmina en 1 golpe
+| [[Ciudad Verde]] (Gimnasio)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT28]]
+! class="celdaobjeto" | [[Excavar]]
+| {{t|tierra|RA}}
+| 10
+| 100
+| 100%
+| 1er turno: cava. 2.°: ataca. Fuera del combate permite huir de cuevas
+| [[Ciudad Celeste]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT29]]
+! class="celdaobjeto" | [[Psíquico]]
+| {{t|psíquico|RA}}
+| 10
+| 90
+| 100%
+| Fuerte ataque psíquico. Tiene la probabilidad de 1 entre 3 de reducir 1 nivel el [[Características#Especial|Especial]] del rival
+| [[Ciudad Azafrán]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT30]]
+! class="celdaobjeto" | [[Teletransporte]]
+| {{t|psíquico|RA}}
+| 20
+| -
+| -
+| Movimiento especial para escapar de Pokémon salvajes. Sólo vale con estos Pokémon. Sirve para volver al último [[centro Pokémon]] visitado cuando no se está en combate
+| [[Ruta 9 (Kanto)|Ruta 9]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT31]]
+! class="celdaobjeto" | [[Mimético]]
+| {{t|normal|RA}}
+| 10
+| -
+| 100%
+| Copia un ataque usado por el enemigo. Dura hasta que el usuario sea reemplazado
+| [[Ciudad Azafrán]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT32]]
+! class="celdaobjeto" | [[Doble equipo]]
+| {{t|normal|RA}}
+| 15
+| -
+| -
+| Aumenta 1 nivel la [[Evasión]]
+| [[Zona Safari (Kanto)|Zona Safari]] / [[Centro Comercial de Azulona]] (1000{{PM}})
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT33]]
+! class="celdaobjeto" | [[Reflejo]]
+| {{t|psíquico|RA}}
+| 20
+| -
+| -
+| Pared de luz que reduce a la mitad el poder de los ataques físicos del rival
+| [[Central Energía]] / [[Centro Comercial de Azulona]] (1000{{PM}})
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT34]]
+! class="celdaobjeto" | [[Venganza]]
+| {{t|normal|RA}}
+| 10
+| -
+| 100%
+| Espera 2 turnos para atacar, devolviendo el doble del daño recibido
+| [[Ciudad Plateada]] (Gimnasio)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT35]]
+! class="celdaobjeto" | [[Metrónomo]]
+| {{t|normal|RA}}
+| 10
+| -
+| -
+| Usa al azar un ataque Pokémon de todos los existentes
+| [[Isla Canela]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT36]]
+! class="celdaobjeto" | [[Autodestrucción]]
+| {{t|normal|RA}}
+| 5
+| 260
+| 100%
+| Potente, pero hace que te debilites. Inútil contra el [[tipo fantasma]]
+| [[Silph S.A.]] (primer piso)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT37]]
+! class="celdaobjeto" | [[Bomba huevo]]
+| {{t|normal|RA}}
+| 10
+| 100
+| 75%
+| Arroja un huevo al enemigo
+| [[Zona Safari (Kanto)|Zona Safari]] / [[Centro Comercial de Azulona]] (2000{{PM}})
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT38]]
+! class="celdaobjeto" | [[Llamarada]]
+| {{t|fuego|RA}}
+| 5
+| 120
+| 85%
+| Llama que lo chamusca todo. La probabilidad de quemar al objetivo es de 1 entre 10.
+| [[Isla Canela]] (Gimnasio)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT39]]
+! class="celdaobjeto" | [[Rapidez]]
+| {{t|normal|RA}}
+| 20
+| 60
+| -
+| Lanza rayos en forma de estrella. Pega siempre por más que el rival use Excavar o Vuelo
+| [[Ruta 12 (Kanto)|Ruta 12]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT40]]
+! class="celdaobjeto" | [[Cabezazo]]
+| {{t|normal|RA}}
+| 15
+| 100
+| 100%
+| 1er turno: se prepara. 2do: da el cabezazo
+| [[Zona Safari (Kanto)|Zona Safari]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT41]]
+! class="celdaobjeto" | [[Amortiguador]]
+| {{t|normal|RA}}
+| 10
+| -
+| 100%
+| Restaura hasta la mitad de tus PS máximos. Fuera del combate puede restaurarle a cualquier Pokémon del equipo 1/5 de tus [[PS]] máximos
+| [[Ciudad Azulona]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT42]]
+! class="celdaobjeto" | [[Comesueños]]
+| {{t|psíquico|RA}}
+| 15
+| 100
+| 100%
+| Roba la mitad del daño causado a un rival dormido. Sólo funciona si el oponente duerme
+| [[Ciudad Verde]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT43]]
+! class="celdaobjeto" | [[Ataque aéreo]]
+| {{t|volador|RA}}
+| 5
+| 140
+| 90%
+| 1er turno, busca punto flaco. 2.°, va a por él
+| [[Calle Victoria (Kanto)|Calle Victoria]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT44]]
+! class="celdaobjeto" | [[Descanso]]
+| {{t|psíquico|RA}}
+| 10
+| -
+| -
+| Duerme durante 2 turnos para curar [[problemas de estado]].
+| [[S.S. Anne]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT45]]
+! class="celdaobjeto" | [[Onda trueno]]
+| {{t|eléctrico|RA}}
+| 20
+| -
+| 100%
+| Una descarga que paraliza al enemigo. La probabilidad de que la víctima no ataque es de 1 entre 4.
+| [[Ruta 24 (Kanto)|Ruta 24]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT46]]
+! class="celdaobjeto" | [[Psicoonda]]
+| {{t|psíquico|RA}}
+| 15
+| -
+| 80%
+| Ataque con onda psíquica que causa un daño equivalente al nivel del rival multiplicado por 1 o por 1.5.
+| [[Ciudad Azafrán]] (Gimnasio)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT47]]
+! class="celdaobjeto" | [[Explosión]]
+| {{t|normal|RA}}
+| 5
+| 340
+| 100%
+| Causa mucho daño, pero te debilita. No afecta al [[tipo fantasma]]
+| [[Calle Victoria (Kanto)|Calle Victoria]] 
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT48]]
+! class="celdaobjeto" | [[Avalancha]]
+| {{t|roca|RA}}
+| 10
+| 75
+| 90%
+| Lanza grandes pedruscos
+| [[Ciudad Azulona]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT49]]
+! class="celdaobjeto" | [[Triataque]]
+| {{t|normal|RA}}
+| 10
+| 80
+| 100%
+| Dispara 3 tipos de rayos a la vez
+| [[Ciudad Azulona]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[MT50]]
+! class="celdaobjeto" | [[Sustituto]]
+| {{t|normal|RA}}
+| 10
+| -
+| -
+| Crea un señuelo con 1/4 de tus [[PS]] máximos que es invulnerable a los cambios de estado y a la reducción de características
+| [[Casino Rocket]] (7700 fichas)
+|}
+
+{{Volver arriba}}
+<!-- Navegador -->
+{{Navegador|Nivel 1A = Lista de objetos|Nivel 2A = MT{{!}}Máquinas técnicas (MTs)}}
+[[Categoría:MT| ]]
+[[Categoría:Objetos|MT]]
+
+[[en:List of TM and HM locations in Generation I]]
+[[it:Elenco delle posizioni delle MT e delle MN (prima generazione)]]

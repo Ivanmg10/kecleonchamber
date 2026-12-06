@@ -1,0 +1,242 @@
+{{otros usos|modo = Confusión|Supercolmillo/Superdiente}}
+{{Cuadro Movimiento
+| nombreinglés = Hyper Fang
+| nombrejaponés = {{ja|ひっさつまえば|Colmillo de muerte asegurada}}
+| nombrejaponésrom = Hissatsu Maeba
+| generación = Primera
+| tipo = Normal
+| clase = Físico
+| potencia = 80
+| precisión = 90
+| pp = 15 (24)
+| blanco = Elegido
+| secundario = {{N|Atemorizar|Amedrentar}} al objetivo (10 %)
+| mordiscos = 1
+| contacto = 1
+| capamágica = 0
+| detección = 1
+| robo = 0
+| rocarey = 0
+| tipoconcurso = Carisma
+| exhibición = 1
+| inhibición = 4
+| puntosdeatracción4 = 2
+| tipoconcurso6 = Carisma
+| exhibición6 = 3
+| interferencia6 = 0
+}}
+
+'''Hipercolmillo''', llamado así tanto en Hispanoamérica como en España ('''''Hyper Fang''''' en inglés; '''{{ja|ひっさつまえば|Hissatsu Maeba}} ''Colmillo de muerte asegurada''''' en japonés), llamado '''Hip.Colmillo''' antes de la [[sexta generación]], es un [[movimiento]] de [[tipo Normal]] introducido en la [[primera generación]]. Antes de la [[cuarta generación]] era uno de los [[Movimiento característico|movimientos característicos]] de la familia evolutiva de [[Rattata]].
+
+== Efecto ==
+=== En combate ===
+;Desde primera a octava generación
+Hipercolmillo causa daño y tiene una probabilidad del 10 % de {{EnlaceHaEs|Atemorizado/Amedrentado|atemorizar|amedrentar}} al objetivo.
+
+;A partir de la novena generación
+:{{Movimiento inutilizado|novena}}
+
+=== Movimiento Z ===
+{{Efecto movimiento Z
+| movimiento Z = Carrera Arrolladora
+| cristal = Normastal Z
+| tipo = normal
+| potencia = 160
+}}
+
+=== En concursos ===
+;Concurso
+:Aterra al último Pokémon que se exhibió.
+
+;Súper concurso
+:Suma +2 si actúa el último en la ronda.
+
+;Gran concurso
+:Por más que se use, el público no se aburrirá nunca.
+
+== Imágenes ==
+<gallery widths="200px">
+Archivo:Hipercolmillo Am.gif|Hipercolmillo en la [[primera generación]].
+Archivo:Hipercolmillo OPC.png|Hipercolmillo en la [[segunda generación]].
+Archivo:Hipercolmillo RFVH.png|Hipercolmillo en la [[tercera generación]].
+Archivo:Hipercolmillo Pt.png|Hipercolmillo en la [[cuarta generación]].
+Archivo:Hipercolmillo NB.png|Hipercolmillo en la [[quinta generación]].
+Archivo:Hipercolmillo XY.png|Hipercolmillo en la [[sexta generación]].
+Archivo:Hipercolmillo USUL.png|Hipercolmillo en la [[séptima generación]].
+</gallery>
+
+== Aprendizaje ==
+Estos son los Pokémon que, en las diferentes generaciones y mediante distintos métodos, pueden aprender Hipercolmillo:
+
+=== Por nivel ===
+Estos son los Pokémon que pueden aprender Hipercolmillo de manera natural, es decir, subiendo de [[nivel]]:
+
+{| class="tabmov" style="text-align:center;"
+|- class="enlacesblancos"
+! rowspan="2" class="movnumero" | [[Lista de Pokémon|#]]
+! rowspan="2" class="movpokemon" colspan="2" | Pokémon
+! rowspan="2" class="movtipo" | [[Tipo|Tipo(s)]]
+! colspan="9" class="movnivel" | [[Nivel]]
+|- class="enlacesblancos"
+! {{gen|1}}
+! {{gen|2}}
+! {{gen|3}}
+! {{gen|4}}
+! {{gen|5}}
+! {{gen|6}}
+! {{gen|7}}
+! {{LGPE}}
+! {{gen|8}}
+|-
+| 0019
+| {{I|Rattata}}
+| [[Rattata]]
+| {{t|normal}}
+| 14 || 13 || 13 || 16 || 16 || 16 || 16 || 21 || -
+|-
+| 0019
+| {{I|Rattata de Alola}}
+| [[Rattata de Alola|Rattata<br/>de Alola]]
+| {{t|siniestro}} {{t|normal}}
+| || || || || || || 16 || 21 || —
+|-
+| 0020
+| {{I|Raticate}}
+| [[Raticate]]
+| {{t|normal}}
+| 14 || 13 || 13 || 16 || 16 || 16 || 16 || 26 || -
+|-
+| 0020
+| {{I|Raticate de Alola}}
+| [[Raticate de Alola|Raticate<br/>de Alola]]
+| {{t|siniestro}} {{t|normal}}
+| || || || || || || 16 || 26 || —
+|-
+| 0399
+| {{I|Bidoof}}
+| [[Bidoof]]
+| {{t|normal}}
+| || || || 21 || 21 || 21 || 17 || — || -
+|-
+| 0400
+| {{I|Bibarel}}
+| [[Bibarel]]
+| {{t|normal}} {{t|agua}}
+| || || || 23 || 23 || 23 || 18 || — || -
+|-
+| 0417
+| {{I|Pachirisu}}
+| [[Pachirisu]]
+| {{t|eléctrico}}
+| || || || || 49 || 49 || 49 || — || -
+|-
+| 0504
+| {{I|Patrat}}
+| [[Patrat]]
+| {{t|normal}}
+| || || || || 28 || 28 || 31 || — || —
+|-
+| 0505
+| {{I|Watchog}}
+| [[Watchog]]
+| {{t|normal}}
+| || || || || 32 || 32 || 36 || — || —
+|-
+| 0734
+| {{I|Yungoos}}
+| [[Yungoos]]
+| {{t|normal}}
+| || || || || || || 37 || — || —
+|-
+| 0735
+| {{I|Gumshoos}}
+| [[Gumshoos]]
+| {{t|normal}}
+| || || || || || || 43 || — || —
+|}
+
+== En otros videojuegos ==
+=== Pokémon Conquest ===
+{{Movimiento Conquest 
+|área = 1
+|potencia = 43
+|estrellas=4
+|descripción es = El usuario muerde con fuerza al objetivo con sus afilados colmillos frontales. También puede hacer que el objetivo [[retroceder|retroceda]].
+|descripción en = The user bites hard on the target with its sharp front fangs. It may also make the target flinch. 
+|efecto = no
+|Pokémon1 = bibarel
+}}
+
+=== Pokémon GO ===
+
+{{Movimiento GO
+| nombre = Hipercolmillo
+| tipo = Normal
+| clase = Ataque cargado
+| potencia = 80
+| duración = 2.5
+| coste energía = 50
+| barras energía = 2
+| potencia2 = 80
+| coste energía2 = 50
+| barras energía2 = 2
+| Pokémon = {{I|Rattata}} {{I|Rattata de Alola}} {{I|Raticate}} {{I|Raticate de Alola}} {{I|Smeargle}} {{I|Bidoof}} {{I|Bibarel}} {{I|Pachirisu}} {{I|Patrat}} {{I|Watchog}} {{I|Yungoos}} {{I|Gumshoos}}
+}}
+
+== En el anime ==
+El movimiento '''Hipercolmillo'''<sup>[[#Variaciones del nombre|[*]]]</sup>, llamado así tanto en Hispanoamérica como en España, ha aparecido en varias ocasiones en el [[anime]]:
+<gallery widths="200px">
+Archivo:EP015 Raticate usando hipercolmillo.png|[[Raticate del caballero]] usando Hipercolmillo.
+Archivo:EP276 Rattata usando hiper colmillo.png|Un [[Rattata]] usando Hipercolmillo.
+Archivo:EP526 Bibarel usando hiper colmillo.png|[[Bibarel]] de [[Isis]] usando Hipercolmillo.
+Archivo:EP968 Raticate de Alola dominante usando hipercolmillo.png|[[Raticate de Alola]] [[Pokémon dominante (Alola)|dominante]] usando Hipercolmillo.
+</gallery>
+
+=== Variaciones del nombre ===
+;En Hispanoamérica
+* '''Hipercolmillo''' (actual): llamado así desde {{EP|276}}.
+* '''Ataque de Colmillos''': llamado así en {{EP|015}}.
+
+== En el manga ==
+El movimiento '''Hipercolmillo'''<sup>[[#Variaciones del nombre 2|[*]]]</sup>, llamado así tanto en Hispanoamérica como en España, ha aparecido en varias ocasiones en el manga:
+
+<gallery widths="200px">
+Archivo:PMS045 Rattata usando hiper colmillo.jpg|{{EnlaceHaEs|Ratty|Rattata de Yellow|Rattata de Amarillo}} usando Hipercolmillo.
+Archivo:PMS456 Raticate usando hipercolmillo.png|[[Raticate de Petrel]] usando Hipercolmillo.
+Archivo:GB01 Rattata usando hipercolmillo.png|[[Rattata]] de [[Chano]] utilizando Hipercolmillo en el [[GB01]].
+</gallery>
+
+=== Variaciones del nombre ===
+* '''Hipercolmillo''': llamado así a partir de la [[saga Heart Gold y Soul Silver]].
+* '''Hiper Colmillo''': llamado así desde la [[saga Amarillo]] hasta la [[saga Platino]].
+
+== En los juegos de mesa ==
+En [[Pokémon Maestro Entrenador]] se hace referencia a este movimiento en la ficha de [[Raticate]]. 
+<gallery widths="100px">
+Archivo:Raticate ficha (PME).png|Ficha de [[Raticate]] 
+</gallery > 
+
+== Similitudes ==
+* [[Cabezazo Zen]]
+* [[Pulso Oscuro/Pulso Umbrío]]
+* [[Cascada]]
+* [[Cabeza de Hierro]]
+* [[Extrasensorial/Paranormal]]
+
+== Curiosidades == 
+* Todos los Pokémon que aprenden a usar Hipercolmillo son especies basadas en roedores ([[Rattata]], [[Raticate]], [[Bidoof]], [[Bibarel]], [[Pachirisu]]) o herpéstidos ([[Patrat]], [[Watchog]], [[Yungoos]], [[Gumshoos]]).
+
+== En otros idiomas ==
+* '''Alemán:''' Hyperzahn
+* '''Coreano:''' {{idioma|ko|필살앞니|Pilsal Apni}}
+* '''Francés:''' Croc de Mort
+* '''Italiano:''' Iperzanna
+
+[[Categoría:Movimientos inutilizados en la novena generación]]
+
+[[de:Hyperzahn]]
+[[en:Hyper Fang (move)]]
+[[fr:Croc de Mort]]
+[[it:Iperzanna]]
+[[ja:ひっさつまえば]]
+[[zh:终结门牙（招式）]]

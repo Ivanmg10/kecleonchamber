@@ -1,0 +1,1069 @@
+{{Cuadro Pokémon
+| nombre = Charizard
+| nombrejaponés = {{ja|リザードン|Rizādon}} (Lizardon)
+| númeronacional = 006
+| nacionalanterior = Charmeleon
+| nacionalsiguiente = Squirtle
+| númerojohto = 231
+| johtoanterior = Charmeleon
+| johtosiguiente = Squirtle
+| númerojohto2 = 236
+| johtoanterior2 = Charmeleon
+| johtosiguiente2 = Squirtle
+| númerokalos = 085
+| zonakalos = Centro
+| kalosanterior = Charmeleon
+| kalossiguiente = Squirtle
+| númerogalar = 380
+| galaranterior = Charmeleon
+| galarsiguiente = Código Cero
+| númeropaldea3 = 169
+| paldeaanterior3 = Charmeleon
+| paldeasiguiente3 = Squirtle
+| númeroza = 153
+| zaanterior = Charmeleon
+| zasiguiente = Squirtle
+| pronunciación = /'cha.ri.zard/<ref>Según la [[Pokédex 3D Pro]].</ref>
+| categoría = Llama
+| tipo1 = Fuego
+| tipo2 = Volador
+| habilidad1 = [[Mar de Llamas/Mar Llamas]]
+| habilidad3 = [[Poder Solar]]
+| peso = 90,5
+| altura = 1,7
+| grupohuevo1 = Monstruo
+| grupohuevo2 = Dragón
+| macho = 87,5
+| hembra = 12,5
+| generación = Primera
+| forma corporal = 6
+| colores = Rojo <span style="background-color:#FF6347">&nbsp;&nbsp;&nbsp;&nbsp;</span><br/>Negro <span style="background-color:#000000">&nbsp;&nbsp;&nbsp;&nbsp;</span>
+}}
+
+'''Charizard''' ('''{{ja|リザードン|Rizādon}} ''Lizardon''''' en japonés) es un Pokémon de [[tipo Fuego]] y [[tipo Volador]] introducido en la [[primera generación]]. Es la [[evolución]] de [[Charmeleon]].
+
+== Etimología ==
+*Su nombre proviene de las palabras inglesas ''char'' (carbonizar, incinerar) y ''lizard'' (lagarto).
+*Su nombre japonés, Lizardon, es una combinación de ''lizard'' (lagarto en inglés) y ''don'' (un sufijo que se utiliza comúnmente en dinosaurios y significa diente).
+*Su nombre francés, Dracaufeu, proviene de las palabras ''draco'' (dragón) y ''feu'' (fuego).
+*Su nombre alemán, Glurak, proviene de ''glühen'' (brillo) y ''drache'' (dragón).
+
+== Biología ==
+[[Archivo:EP136 Charizard del valle entrenando.jpg|300px|miniaturadeimagen|izquierda|Charizard entrenando con los de su misma especie.]]
+La figura de Charizard es la de un dragón erguido sobre sus dos patas traseras, que sostienen su peso. Posee unas poderosas alas y un abrasador aliento de fuego. También posee un cuello largo y una poderosa cola terminada en una llama que arde con más fuerza si ha vivido duros combates, aunque al igual que con su línea evolutiva, si esta se apaga el Pokémon puede llegar a morir.
+
+Es muy presuntuoso, violento, agresivo y muy orgulloso, tanto que rechaza pelear contra un Pokémon más débil y de hacerlo, no usaría sus llamas. Es por esta sencilla razón que prefiere luchar contra oponentes que representen un desafío. Hasta que no derrote a su adversario no parará. Es capaz de fundir hasta rocas, derretir glaciares, fundir el acero o causar incendios forestales con el fuego que escupe, aunque muchas veces lo haga sin querer, este fuego va ganando intensidad conforme suma experiencia en los combates, por lo que comúnmente se le ve volando buscando adversarios para volverse más fuerte. Cuando Charizard se enfurece la llama de la punta de su cola producirá destellos de color azul claro. Puede dormir totalmente relajado, confiado quizás por la enorme fuerza que tiene. Si un ejemplar dormido se encuentra panza arriba, es señal de que posee una fuerza descomunal.
+
+Charizard posee un poderoso e innato sentido del honor, por lo que solo utilizará su fuerza y habilidades para luchar contra oponentes que considere a su altura. El hábitat de Charizard son montañas y zonas volcánicas como sus preevoluciones, en ocasiones se los ve agrupados con [[Charmander]]. Sin embargo, este vive en zonas más altas, aunque igualmente rocosas. Esto se debe a su habilidad de poder volar, con la que además se puede mantener a 1400 metros de altura sin problemas. En la región de [[Johto]] existe un lugar conocido como el [[Valle Charicífico]], donde habitan varios ejemplares de este Pokémon, ahí viven combatiendo entre sí para pulir sus habilidades y hacerse más fuertes.
+{{-|left}}
+=== Diferencia de sexo ===
+{{Diferencia de sexo|Charizard|No}}
+
+=== Mega-Charizard ===
+En la [[Sexta generación|sexta]] y [[séptima generación]] (solo durante los combates) y en [[Leyendas Pokémon: Z-A]] (tanto durante como fuera de los combates), Charizard puede [[Megaevolución|megaevolucionar]] a:
+* '''Mega-Charizard X''' ('''''Mega Charizard X''''' en inglés; '''{{ja|メガリザードンX|Mega Rizādon X}} ''Mega Lizardon X''''' en japonés) con la [[Charizardita X]] equipada, en la [[Sexta generación|sexta]] y [[séptima generación]] y [[Leyendas Pokémon: Z-A]]. Su cuerpo pasa a ser de colores negros y azules, y sus llamas de la cola y la boca, más abrasadoras que nunca, arden con un tono azulado. Cuanta más experiencia acumula en combate, más intensas se vuelven las llamas que emite.
+* '''Mega-Charizard Y''' ('''''Mega Charizard Y''''' en inglés; '''{{ja|メガリザードンY|Mega Rizādon Y}} ''Mega Lizardon Y''''' en japonés) con la [[Charizardita Y]] equipada, en la [[Sexta generación|sexta]] y [[séptima generación]] y [[Leyendas Pokémon: Z-A]]. Cuando se convierte en Mega-Charizard Y, los puntiagudos cuernos y larga cola de este Pokémon le confieren un aspecto imponente, y sus alas se hacen más grandes que nunca. Mega-Charizard Y no tiene rival cuando está en juego demostrar la destreza volando, pues puede alcanzar unas alturas increíbles. Puede volar a altitudes de hasta diez mil metros sin dificultades, incluso a velocidades superiores a las de un jet.
+
+En [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]], basta con tener la Charizardita X o Charizardita Y en la bolsa, puesto que no se pueden equipar objetos.
+
+{| class="evolucion"
+| rowspan="2" style="vertical-align:middle;" | [[Archivo:Charizard.png|120px|Charizard]]<br/>'''Charizard'''<br/>{{t|fuego}}<br/>{{t|volador}}<br/>Habilidades: [[Mar de Llamas/Mar Llamas]]/[[Poder Solar]]<br/>Peso: 90,5 kg<br/>Altura: 1,7 m<br/>Color: Rojo <span style="background-color:#FF6347">&nbsp;&nbsp;&nbsp;&nbsp;</span><br/>[[Archivo:Grito de Charizard.ogg|noicon|Grito de Charizard]]
+| class="flecha" | {{O|Charizardita X|Ed=LPZA}} [[Charizardita X]] equipada
+| [[Archivo:Mega-Charizard X.png|120px|Mega Charizard X]]<br/>'''Mega-Charizard X'''<br/>{{t|fuego}}<br/>{{t|dragón}}<br/>Habilidad: [[Garra Dura]]<br/>Peso: 110,5 kg<br />Altura: 1,7 m<br/>Color: Negro <span style="background-color:#000000">&nbsp;&nbsp;&nbsp;&nbsp;</span><br/>[[Archivo:Grito de Mega-Charizard X.ogg|noicon|Grito de Mega-Charizard X]]
+|-
+| class="flecha" | {{O|Charizardita Y|Ed=LPZA}} [[Charizardita Y]] equipada
+| [[Archivo:Mega-Charizard Y.png|120px|Mega Charizard Y]]<br/>'''Mega-Charizard Y'''<br/>{{t|fuego}}<br/>{{t|volador}}<br/>Habilidad: [[Sequía]]<br/>Peso: 100,5 kg<br/>Altura: 1,7 m<br/>Color: Rojo <span style="background-color:#FF6347">&nbsp;&nbsp;&nbsp;&nbsp;</span><br/>[[Archivo:Grito de Mega-Charizard Y.ogg|noicon|Grito de Mega-Charizard Y]]
+|}
+
+=== Charizard Gigamax ===
+Mediante el fenómeno [[Gigamax]], algunos Charizard son capaces de transformarse durante los combates en '''Charizard Gigamax'''.
+
+Las llamas del interior de su cuerpo se han vuelto más potentes, y rezuma fuego por la boca y por los cuernos, además de por la cola. La intensidad de las llamas parece aumentar cuando ruge. Sus llamas se han imbuido de energía Gigamax y han formado alas en su lomo. Estas alas son más calientes que el magma, y Charizard puede lanzarlas para calcinar a sus oponentes.
+
+Todos los movimientos de [[tipo Fuego]] usados por Charizard Gigamax se transformarán en el movimiento [[gigallamarada]], que causa daño al oponente y daña a todos los Pokémon rivales que no sean de tipo fuego durante 4 [[Combate Pokémon#Turnos|turnos]].
+
+{| class="evolucion"
+| [[Archivo:Charizard.png|110px|Charizard]]<br/>'''Charizard [[Archivo:Icono factor Gigamax.png|25px]]'''<br/>Altura: 1,7 m<br/>[[Archivo:Grito de Charizard.ogg]]
+| class="flecha" | [[Gigamax]]
+| [[Archivo:Charizard Gigamax.png|180px|Charizard Gigamax]]<br/>'''Charizard Gigamax'''<br/>Altura: Más de 28,0 m<br/>Movimiento Gigamax: [[Gigallamarada]]<br/>[[Archivo:Grito de Charizard Gigamax.ogg]]
+|}
+
+== Evolución ==
+Charmander [[Evolución|evoluciona]] a Charmeleon al [[nivel]] 16. Charmeleon evoluciona a Charizard al nivel 36. Charizard no evoluciona.
+
+{| class="evolucion"
+|-
+| [[Archivo:Charmander.png|75px|Charmander]]<br />[[Charmander]]
+| class="flecha" | Nivel 16
+| [[Archivo:Charmeleon.png|100px|Charmeleon]]<br />[[Charmeleon]]
+| class="flecha" | Nivel 36
+| [[Archivo:Charizard.png|170px|Charizard]]<br />Charizard
+|}
+
+== Otros datos ==
+
+{{Otros datos
+| generación = 1
+<!-- Videojuegos principales -->
+| iconos = {{S|Charizard|Ed = Icono|link=No}} {{S|Mega-Charizard X|Ed = Icono|link=No}} {{S|Mega-Charizard Y|Ed = Icono|link=No}} {{S|Charizard Gigamax|Ed = icono G8|link=No}}
+| exp = 1.059.860
+| valoración = parabólico
+| ratioC = 45
+| amistad = 50 (70 antes de la [[octava generación]])
+| eclosión = 5.120
+| hábitat = Montaña
+| objeto = [[Bayamarga]] (intercambiado de la [[primera generación]] a {{OPC}})
+<!-- Pokéthlon -->
+| velocidad = 3
+| poder = 3
+| técnica = 2
+| resistencia = 5
+| salto = 5
+<!-- Pokémon Ranger -->
+| nfloresta = 142
+| nalmia = R-139
+| noblivia = R-208
+| mcfloresta = Quemar [[Archivo:Movimiento de campo quemar.svg]] [[Archivo:Movimiento de campo quemar.svg]] [[Archivo:Movimiento de campo quemar.svg]]
+| mcalmia = Quemar P4 [[Archivo:Movimiento de campo quemar de potencia 4.png]]
+| mcoblivia = Destruir P4 [[Archivo:Movimiento de campo destruir de potencia 4.png]]
+| pokéayuda1 = Fuego
+| pokéayuda2 = Fuego
+| pokéayuda3 = Fuego
+| grupo1 = Fuego
+| grupo2 = Fuego
+| grupo3 = Fuego
+<!-- Pokémon Mundo Misterioso -->
+| masa = 1
+| ratioR1 = No se puede reclutar
+| ratioR2 = -12%
+| gci = C
+<!-- Pokémon GO -->
+| pokémonGO = Sí
+| tablagoespecial = {{Otros datos/Pokémon GO/Charizard}}
+}}
+
+== Descripción Pokédex ==
+{{Pokédex
+| generación = 1
+| rojoyazul = Escupe fuego tan caliente que funde las rocas. Causa incendios forestales sin querer.
+| amarillo = Cuando lanza una descarga de fuego súper caliente, la roja llama de su cola brilla más intensamente.
+| oro = Si Charizard se enfurece, la llama de la punta de su cola producirá destellos de color azul claro.
+| plata = Con sus intensas llamas, derrite casi cualquier cosa. Su aliento causa un terrible dolor al enemigo.
+| cristal = Utiliza las alas para volar muy alto. La temperatura de su fuego aumenta al ganar experiencia.
+| rubí = Charizard se dedica a volar por los cielos en busca de oponentes fuertes. Echa fuego por la boca y es capaz de derretir cualquier cosa. No obstante, si su rival es más débil que él, no usará este ataque.
+| zafiro = rubí
+| esmeralda = Charizard va volando en busca de rivales fuertes. Echa fuego por la boca y es capaz de derretirlo todo. Ahora bien, si su rival es más débil que él, no usará este ataque.
+| rojofuego = Con las alas que tiene puede alcanzar una altura de casi 1.400 m. Suele escupir fuego por la boca.
+| verdehoja = rojoyazul
+| diamante = Se dice que el fuego de Charizard arde con más fuerza si ha vivido duras batallas.
+| perla = diamante
+| platino = diamante
+| oro heartgold = oro
+| plata soulsilver = plata
+| negro = diamante
+| blanco = diamante
+| negro 2 = diamante
+| blanco 2 = diamante
+| x = Cuando lanza una descarga de fuego supercaliente, la roja llama de su cola brilla más intensamente.
+| y = Con las alas que tiene puede alcanzar una altura de casi 1400 m. Suele escupir fuego por la boca.
+| rubí omega = rubí
+| zafiro alfa = rubí
+| lgpe = * '''Charizard:''' Cuando exhala fuego abrasador, la llama de la punta de la cola se aviva y adquiere un intenso color rojo.
+* '''Mega-Charizard X:''' La extraordinaria energía que fluye por su cuerpo le ha ennegrecido la piel y provocado la aparición de intensas llamas azules.
+* '''Mega-Charizard Y:''' El vínculo que lo une a su Entrenador es la fuente de su poder. Su capacidad de vuelo supera la de un avión a reacción.
+| espada = * '''Charizard:''' Escupe un fuego tan caliente que funde las rocas. Causa incendios forestales sin querer.
+* '''Charizard Gigamax:''' La energía del fenómeno Gigamax ha dotado a este Charizard de alas flamígeras y un enorme tamaño.
+| escudo = * '''Charizard:''' Sus potentes alas le permiten volar a una altura de 1400 m. Escupe llamaradas que llegan a alcanzar temperaturas elevadísimas.
+* '''Charizard Gigamax:''' Las llamas del interior de su cuerpo forman un torbellino que alcanza los 2000 °C. Al rugir aumenta todavía más su energía térmica.
+| diamante brillante = Se dice que el fuego de Charizard arde con más fuerza cuantas más duras batallas haya vivido.
+| perla reluciente = diamante brillante
+| escarlata = Cuando se enfurece de verdad, la llama de la punta de su cola se vuelve de color azul claro.
+| púrpura = Utiliza las alas para volar a gran altura. Cuanta más experiencia gane en batalla, mayor será la temperatura de sus llamas.
+| leyendas ZA = * '''Charizard:''' {{n|Sus potentes alas le permiten volar a una altura de 1,400 m. Escupe llamaradas que alcanzan temperaturas muy elevadas.|Sus potentes alas le permiten volar a una altura de 1400 m. Escupe llamaradas que llegan a alcanzar temperaturas elevadísimas.}}
+* '''Mega-Charizard X:''' {{n|La extraordinaria energía que fluye por su cuerpo le oscureció la piel y provocó la aparición de intensas llamas azules.|La extraordinaria energía que fluye por su cuerpo le ha ennegrecido la piel y provocado la aparición de intensas llamas azules.}}
+* '''Mega-Charizard Y:''' {{n|El vínculo que lo une a su Entrenador es la fuente de su poder. Su capacidad de vuelo supera la de un avión de combate.|El vínculo que lo une a su Entrenador es la fuente de su poder. Su capacidad de vuelo supera la de un avión a reacción.}}
+| stadium = Su abrasador aliento alcanza increíbles temperaturas. Puede derretir rápidamente icebergs de 10.000 toneladas.
+| stadium 2 = '''Pokémon Oro insertado''': Con sus intensas llamas, derrite casi cualquier cosa. Su aliento causa un terrible dolor al enemigo.
+'''Pokémon Plata insertado''': Si Charizard se enfurece, la llama de la punta de su cola producirá destellos de color azul claro.
+| go = * '''Charizard:''' Charizard se dedica a volar por los cielos en busca de oponentes fuertes. Echa fuego por la boca y es capaz de derretir cualquier cosa. No obstante, si su rival es más débil que él, no usará este ataque.
+* '''Mega-Charizard X:''' La extraordinaria energía que fluye por su cuerpo le ha ennegrecido la piel y provocado la aparición de intensas llamas azules.
+* '''Mega-Charizard Y:''' {{N|El vínculo que lo une a su Entrenador es la fuente de su poder. Su capacidad de vuelo supera la de un avión de combate.|El vínculo que lo une a su Entrenador es la fuente de su poder. Su capacidad de vuelo supera la de un avión a reacción.}}
+* '''Charizard Gigamax:''' {{N|La energía del fenómeno Gigamax dotó a este Charizard de alas flamígeras y un enorme tamaño.|La energía del fenómeno Gigamax ha dotado a este Charizard de alas flamígeras y un enorme tamaño.}}
+| ranger = Charizard escupe llamas capaces de fundir el hielo y derretir el acero.
+| ranger2 = Ataca escupiendo bolas de fuego y llamas que se extienden.
+| new snap = Este Pokémon se agrupa con Charmander para vivir en entornos volcánicos. Las llamas que expulsa por la boca alcanzan temperaturas comparables a las de la lava.
+| masters = rubí
+| sleep = Se lo ha visto dormitar con porte asombrosamente relajado, quizás por la confianza que le brinda su tremenda fuerza. Si se ve un ejemplar despatarrado boca arriba, tal vez tenga una fuerza descomunal.
+| pokopia = Si este Pokémon expulsa fuego de ráfaga, la llama en la punta de su cola arde con mayor intensidad.
+}}
+
+=== En el anime ===
+{{DA/Encabezado}}
+{{DA/Descripción|Ash|250|ES = Charizard, el Pokémon llama. La potente llama de Charizard puede derretir absolutamente todo.|HA = Charizard, el Pokémon de fuego. Su poderoso fuego puede derretir absolutamente todo.}}
+{{DA/Descripción|Ash|778|ES = Charizard, el Pokémon llama. Charizard es de tipo volador y fuego. Cuando libra combates intensos, su llama se vuelve mucho más potente.|HA = Charizard, el Pokémon flama. Charizard es un tipo volador y fuego. Cuando compite en batallas intensas, la flama de Charizard también se aviva.|Última = Sí}}
+{{DA/Fin}}
+
+== Localización ==
+{{Localización
+| generación = 1
+| rojo = * '''[[Evolución|Evolucionar]]:''' de [[Charmeleon]] (nivel 36)
+| azul = rojo
+| azulJP = rojo
+| amarillo = rojo
+| oro = * '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Rojo y Pokémon Azul|Pokémon Rojo, Pokémon Azul]] o [[Pokémon Amarillo]]
+| plata = oro
+| cristal = oro
+| rubí = * '''[[Intercambio de Pokémon|Intercambiar]]''': de [[Pokémon Rojo Fuego y Pokémon Verde Hoja|Rojo Fuego o Verde Hoja]].
+* '''[[Evento Pokémon|Evento]]''': Repartido por evento ([[#Eventos|ver más abajo]]).
+| zafiro = rubí
+| esmeralda = rubí
+| rojofuego = * '''[[Evolución|Evolucionar]]''': a [[Charmeleon]] (nivel 36).
+* '''[[Evento Pokémon|Evento]]''': Repartido por evento ([[#Eventos|ver más abajo]]).
+| verdehoja = rojofuego
+| diamante = * '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Pokémon Oro HeartGold o Pokémon Plata SoulSilver]]
+* '''[[Parque Compi]]''': [[Zona pradera]]
+| perla = diamante
+| platino = diamante
+| oro heartgold = * '''[[Evolución|Evolucionar]]''': de [[Charmeleon]] (nivel 36)
+* '''[[Parque Compi]]''': [[Zona pradera]].
+| plata soulsilver = oro heartgold
+| negro = * '''[[Pokétransfer]]''': Transferir desde [[Pokémon Diamante y Perla|Diamante, Perla]], [[Pokémon Platino|Platino]], [[Pokémon Oro HeartGold y Plata SoulSilver|Oro HeartGold o Plata SoulSilver]]
+| blanco = negro
+| negro 2 = negro
+| blanco 2 = negro
+| x = rojo
+| y = rojo
+| rubí omega = * '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon X y Pokémon Y|Pokémon X o Pokémon Y]]
+| zafiro alfa = rubí omega
+| sol = * '''[[Banco de Pokémon]]''': Transferir desde videojuegos anteriores
+* '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Ultrasol y Pokémon Ultraluna|Pokémon Ultrasol y Pokémon Ultraluna]]
+| luna = sol
+| ultrasol = rojo
+| ultraluna = rojo
+| lgp = * '''[[Evolución|Evolucionar]]:''' de [[Charmeleon]] (nivel 36)
+*'''[[Pokémon salvaje|Salvaje]]:''' [[Ruta 2 (Kanto)|Ruta 2]], [[Ruta 3 (Kanto)|Ruta 3]], [[Ruta 4 (Kanto)|Ruta 4]], [[Ruta 7 (Kanto)|Ruta 7]], [[Ruta 8 (Kanto)|Ruta 8]], [[Ruta 10 (Kanto)|Ruta 10]], [[Ruta 11 (Kanto)|Ruta 11]], [[Ruta 12 (Kanto)|Ruta 12]], [[Ruta 13 (Kanto)|Ruta 13]], [[Ruta 14 (Kanto)|Ruta 14]], [[Ruta 15 (Kanto)|Ruta 15]], [[Ruta 16 (Kanto)|Ruta 16]], [[Ruta 17 (Kanto)|Ruta 17]], [[Ruta 18 (Kanto)|Ruta 18]], [[Ruta 19 (Kanto)|Ruta 19]], [[Ruta 21 (Kanto)|Ruta 21]], [[Ruta 22 (Kanto)|Ruta 22]], [[Ruta 23 (Kanto)|Ruta 23]], [[Ruta 24 (Kanto)|Ruta 24]] y [[Ruta 25 (Kanto)|Ruta 25]]; al pasar la liga y solo con uso de [[colonia]] y/o alta [[racha de capturas]]
+* '''[[GO Park]]:''' Transferir desde [[Pokémon GO]].
+| lge = lgp
+| espada = * '''[[Incursión Dinamax|Incursiones Dinamax]]:''' Con posible habilidad oculta: [[Cornisa de Artejo#Nido al sur|Cornisa de Artejo, nido al sur]], [[Prado Reverencia#Nido al noreste después del puente|Prado Reverencia, nido al noreste después del puente]] {{IA}}, [[Playa Desafío#Nido al norte|Playa Desafío, nido al norte]] {{IA}}, [[Bahía Circular#Nido en la isla central, sur|Bahía Circular, nido en la isla central, sur]] {{IA}}, [[Cuenca Arenosa#Nido al norte|Cuenca Arenosa, nido al norte]] {{IA}}
+* '''[[Incursión Dinamax|Incursiones Gigamax]]:''' Con posible habilidad oculta: [[Lago del Enfado#Nido al oeste|Lago del Enfado, nido al oeste]]
+* '''[[Evolución|Evolucionar]]:''' a [[Charmeleon]] (nivel 36)
+* '''[[Pokémon HOME]]:''' Transferir desde videojuegos anteriores.
+| escudo = espada
+| diamante brillante = rojo
+| perla reluciente = rojo
+| escarlata = * '''[[Evolución|Evolucionar]]:''' de [[Charmeleon]] (nivel 36)
+* '''[[Teraincursión|Teraincursiones]]:''' [[Teraincursiones de evento/Charizard|evento de Teraincursiones de Charizard]]
+| púrpura = escarlata
+| leyendas ZA = * '''[[Evolución|Evolucionar]]:''' de [[Charmeleon]] (nivel 36)
+* '''[[Pokémon salvaje|Salvaje]]:''' [[Zona salvaje dimensional (4 estrellas)]] y [[Zona salvaje dimensional (5 estrellas)]]. {{MD}}
+}}
+
+=== Otros videojuegos ===
+{{Localización en otros videojuegos
+| generación = 1
+| mm1 = *'''[[Pokémon salvaje|Salvaje]]''': [[Cueva Occidental]] (P89-P98)
+* '''[[Evolución|Evolucionar]]''': a [[Charmeleon]] (nivel 36) en la [[Cueva Luminosa]].
+*'''[[Campamentos|Zona de recreo/campamento]]''': [[Campamentos#Monte Partido|Monte Partido]].
+| mm2 = *'''[[Pokémon salvaje|Salvaje]]''': [[Grieta Espacial]] (P1-P15); [[Grieta Espacial|Corazón Grieta Espacial]] (P1-P9); [[Cráter Oscuro|Fosa Cráter Oscuro]] (P6-P9, P11-P14) e [[Isla Cero]] (P41-49).
+* '''[[Evolución|Evolucionar]]''': a [[Charmeleon]] (nivel 36) en el [[Manantial Luminoso]].
+| mmm = * Se une automáticamente al conectar con [[Whiscash]].
+| ranger = * [[Reliquia Selva]].
+| ranger2 = * [[Cueva Volcán]] (Después del final).
+* Jefe en la [[Arena de Captura (Almia)|Arena de Captura]].
+| ranger3 = * [[Espacio aéreo de Oblivia]]. [[Red Eye]] te suelta uno tras despertar a [[Moltres]] y debes capturarlo volando con Staraptor. Después lo puedes volver a desafiar en la [[Isla Dolzor#En la Isla Dolzor Virtual|Isla Dolzor Virtual]].
+| link = * Nivel eterno 23, Equipo y Nivel infinito 72.
+| colosseum = * '''[[Intercambio|Intercambiar]]:''' de [[Pokémon Esmeralda]], [[Pokémon Rojo Fuego y Verde Hoja|Rojo Fuego]]
+| xd = * '''[[Intercambio|Intercambiar]]:''' de [[Pokémon Esmeralda]], [[Pokémon Rojo Fuego y Verde Hoja|Rojo Fuego]]
+| shuffle = * Fase Extra No. 9.
+| pinball = * Evolucionar a [[Charmeleon]]
+| snap = * [[Volcán (Snap)|Volcán]]
+| pokepark = * [[Zona Ruinas]]. Para que sea tu amigo debes vencerlo en un combate.
+| pokepark2 = * Aparece en la Zona Arcana, para que aparezca tienes que hacerte amigo de [[Scrafty]].
+| conquest = * [[Evolución (Pokémon Conquest)#Guía de evolución|Evolución]]: Evolución de [[Charmeleon]], teniendo [[Características (Pokémon Conquest)#Ataque|ataque]] en 83 o superior
+| rumble = * [[Fundición Llameante]]: Código Especial o Rango A (Jefe) y Rango S.
+| rumble3ds = *[[Valle de la Primavera Eterna]] (4-2) Zona Caverna.
+| rumbleu = * [[Portal de los Sueños]]: Bailando con fuego.
+| rumbleworld = * [[Monte Ascuas (Pokémon Rumble World)|Monte Ascuas]]: [[Cerro del Alto Horno]] (Fondo)
+| rumblerush = * [[Mar de Charizard (Isla de Charizard)]], [[Mar de Gengar]], [[Mar de Celebi]], [[Mar de Mewtwo]], [[Mar de Butterfree]], [[Mar de Charizard (La isla de Charizard y Lugia)]] y [[Mar de Bulbasaur]].
+| picross = * '''Charizard''': [[Lista de niveles de Pokémon Picross#Zona 28|Zona 28]]: Nivel 28-09
+* '''Mega-Charizard X''': [[Lista de niveles de Pokémon Picross#Zona 28|Zona 28]]: Nivel 28-10, después de comprar el megalápiz
+* '''Mega-Charizard Y''': [[Lista de niveles de Pokémon Picross#Zona 28|Zona 28]]: Nivel 28-11, después de comprar el megalápiz
+| aventuraentreteclas = * Risco de la R, Volcán de la P, Torreón de la Función, Estación del 4, Museo Bloq Mayús.
+| quest = * '''Evolucionar''' a [[Charmeleon]] (alcanzando el nivel 36).
+| new snap = * Volcán Laviscoso, Nivel Investigador 3
+| sleep = * [[Isla Verdegal]].
+* [[Cueva Pardagrís]].
+* '''Evolucionar''' a {{Sleep|Charmeleon}}
+}}
+
+=== Eventos ===
+En los siguientes eventos se ha repartido un Charizard:
+
+{| class="tabpokemon" style="text-align: center; margin: auto;"
+|- class="enlacesblancos"
+! Generación
+! Juego
+! Evento
+! Región
+! Fechas
+|-
+| {{gen|2}}
+| {{OPC}}
+| [[Lista de eventos de la segunda generación#Pokémon Center New York: Iniciales de Kanto Variocolor (Charizard Variocolor)|Charizard de Pokémon Center New York]]
+| América
+| Del 15 de marzo de 2002<br/>al 20 de febrero de 2003
+|-
+| {{gen|3}}
+| {{RFVH}}
+| [[Moviplaya 2006#Charizard|Charizard]]
+| España
+| Verano de 2006
+|-
+| {{gen|6}}
+| {{XY}}
+| [[Lista de eventos de la sexta generación#Charizard con charizardita|Charizard con charizardita]]
+| Japón
+| Del 15 de marzo de 2014<br/>al 29 de agosto de 2014
+|-
+| {{gen|6}}
+| {{XY}}
+| [[Lista de eventos de la sexta generación#Charizard con charizardita|Charizard con charizardita]]
+| Europa
+| Del 11 de julio de 2014<br/>al 30 de agosto de 2014
+|-
+| {{gen|6}}
+| {{XY}}/{{ROZA}}
+| [[Lista de eventos de la sexta generación#Pikachu y Charizard variocolor|Pikachu y Charizard variocolor]]
+| Japón
+| Del 15 de marzo de 2014<br/>al 29 de agosto de 2014
+|-
+| {{gen|6}}
+| {{XY}}/{{ROZA}}
+| [[Lista de eventos de la sexta generación#Pikachu y Charizard variocolor|Pikachu y Charizard variocolor]]
+| Europa
+| Del 1 de abril de 2015<br/>al 13 de julio de 2015
+|-
+| {{gen|6}}
+| {{XY}}/{{ROZA}}
+| [[Lista de eventos de la sexta generación#Pokémon de la Pokémon EXPO Gym|Pokémon de la Pokémon EXPO Gym]]
+| Japón
+| Del 19 de noviembre de 2015<br/>al 31 de mayo de 2016
+|-
+| {{gen|6}}
+| {{XY}}/{{ROZA}}
+| [[Lista de eventos de la sexta generación#Pokémon Scrap 2016 segunda parte|Pokémon Scrap 2016 segunda parte]]
+| Japón
+| Del 28 de abril de 2016<br/>al 31 de agosto de 2016
+|-
+| {{gen|7}}
+| {{SL}}
+| [[Lista de eventos de la séptima generación#Charizard de CoroCoro|Charizard de CoroCoro]]
+| Japón
+| Del 15 de marzo de 2017<br/>al 14 de mayo de 2017
+|-
+| {{gen|7}}
+| {{SL}}
+| [[Lista de eventos de la séptima generación#Pokémon de 7-Eleven de la P20|Charizard de Pokémon<br/>de 7-Eleven de la P20]]
+| Japón
+| Del 1 de agosto de 2017<br/>al 3 de septiembre de 2017
+|-
+| {{gen|7}}
+| {{USUL}}
+| [[Lista de eventos de la séptima generación#Charizard de la Charizard-GX Premium Collection Box|Charizard de la Charizard-GX<br/>Premium Collection Box]]
+| América
+| Del 1 de octubre de 2017<br/>al 4 de febrero de 2018
+|-
+| {{gen|8}}
+| {{EpEc}}
+| [[Lista de eventos de la octava generación#Charizard de Ash de la P22|Charizard de Ash de la P22]]
+| Corea del Sur
+| Del 30 de septiembre de 2020<br/>al 30 de noviembre de 2020
+|-
+| {{gen|8}}
+| {{EpEc}}
+| [[Lista de eventos de la octava generación#Charizard Gigamax de Leonardo Bonanomi|Charizard Gigamax de Leonardo Bonanomi<br/>de la Global Exhibition]]
+| Mundial
+| Del 31 de octubre de 2021<br/>al 3 de noviembre de 2021
+|-
+| {{gen|9}}
+| {{EsPu}}
+| [[Lista de eventos de la novena generación#Charizard de teratipo siniestro|Charizard de teratipo siniestro]]
+| Mundial
+| Del 21 de julio de 2023<br/>al 31 de agosto de 2023
+|}
+
+== Movimientos ==
+Charizard puede aprender los siguientes [[movimiento]]s:
+
+=== Subiendo de nivel ===
+
+<tabbertransclude>
+Anexo:Charizard/Movimientos por nivel/LPZA|Leyendas: Z-A
+Anexo:Charizard/Movimientos por nivel/EP|Escarlata y Púrpura
+Anexo:Charizard/Movimientos por nivel/DBPR|Diamante Brillante y Perla Reluciente
+Anexo:Charizard/Movimientos por nivel/G8|Espada y Escudo
+Anexo:Charizard/Movimientos por nivel/LGPE|Let's Go, Pikachu! y Let's Go, Eevee!
+Anexo:Charizard/Movimientos por nivel/G7|Sol, Luna, Ultrasol y Ultraluna
+Anexo:Charizard/Movimientos por nivel/G6|X, Y, Rubí Omega y Zafiro Alfa
+Anexo:Charizard/Movimientos por nivel/G5|Negro, Blanco, Negro 2 y Blanco 2
+Anexo:Charizard/Movimientos por nivel/G4|Diamante, Perla, Platino, Oro HeartGold y Plata SoulSilver
+Anexo:Charizard/Movimientos por nivel/RFVH|Rojo Fuego y Verde Hoja
+Anexo:Charizard/Movimientos por nivel/RZE|Rubí, Zafiro y Esmeralda
+Anexo:Charizard/Movimientos por nivel/G2|Oro, Plata y Cristal
+Anexo:Charizard/Movimientos por nivel/G1|Rojo, Verde, Azul y Amarillo
+</tabbertransclude>
+
+=== MT, DT y MO ===
+
+{{Pokémon aprendizaje MT
+| gen1 = MT01, MT03, MT05, MT06, MT08, MT09, MT10, MT15, MT17, MT18, MT19, MT20, MT23, MT26, MT27, MT28, MT31, MT32, MT33, MT34, MT38, MT39, MT40, MT44, MT50, MO01, MO02 <ref>Solo en [[Pokémon Amarillo]].</ref>, MO04
+| gen2 = MT01, MT02, MT03, MT05, MT06, MT08, MT10, MT11, MT13, MT15, MT17, MT20, MT21, MT23, MT24, MT26, MT27, MT28, MT31, MT32, MT34, MT35, MT37, MT38, MT39, MT40, MT44, MT45, MT47, MT48, MT49, MO01, MO02, MO04
+| gen3 = MT01, MT02, MT05, MT06, MT10, MT11, MT15, MT17, MT21, MT23, MT26, MT27, MT28, MT31, MT32, MT35, MT38, MT40, MT42, MT43, MT44, MT45, MT47, MT50, MO01, MO02, MO04, MO06
+| gen4 = MT01, MT02, MT05, MT06, MT10, MT11, MT15, MT17, MT21, MT22, MT23, MT26, MT27, MT28, MT31, MT32, MT35, MT38, MT39, MT40, MT42, MT43, MT44, MT45, MT47, MT50, MT51, MT52, MT56, MT58, MT59, MT61, MT65, MT68, MT75, MT78, MT80, MT82, MT83, MT87, MT90, MO01, MO02, MO04, MO05DPPT, MO06
+| gen5 = MT01, MT02, MT05, MT06, MT10, MT11, MT15, MT17, MT21, MT22, MT26, MT27, MT28, MT31, MT32, MT35, MT38, MT39, MT40, MT42, MT43, MT44, MT45, MT48, MT49, MT50, MT52, MT56, MT58, MT59, MT61, MT65, MT68, MT75, MT78, MT80, MT82, MT87, MT90, MT94, MO01, MO02, MO04
+| gen6 = MT01, MT02, MT05, MT06, MT10, MT11, MT15, MT17, MT19, MT21, MT22, MT26, MT27, MT28, MT31, MT32, MT35, MT38, MT39, MT40, MT42, MT43, MT44, MT45, MT48, MT49, MT50, MT51, MT52, MT56, MT58, MT59, MT61, MT65, MT68, MT75, MT78, MT80, MT82, MT87, MT88, MT90, MT94XY, MT94ROZA, MT98, MT100, MO01, MO02, MO04, MO06
+| gen7 = MT01, MT02, MT05, MT06, MT10, MT11, MT15, MT17, MT19, MT21, MT22, MT26, MT27, MT31, MT32, MT35, MT38, MT39, MT40, MT42, MT43, MT44, MT45, MT48, MT49, MT50, MT51, MT52, MT56, MT58, MT59, MT61, MT65, MT68, MT75, MT76, MT78, MT80, MT82, MT87, MT88, MT90, MT100
+| lgpe = MT01, MT05, MT07, MT08, MT09, MT10, MT11, MT12, MT13, MT14, MT15, MT17, MT19, MT22, MT23, MT27, MT31, MT34, MT37, MT39, MT41, MT45, MT46, MT48, MT50
+| gen8 = MT00, MT01, MT03, MT05, MT06, MT08, MT09, MT11, MT13, MT15, MT21, MT22, MT24, MT25, MT26, MT30, MT31, MT34, MT37, MT38, MT39, MT40, MT41, MT43, MT46, MT48, MT59, MT65, MT68, MT76, MT78, MT81, MT92, MT94, MT95, MT97, MT99, DT00, DT01, DT02, DT10, DT15, DT20, DT24, DT26, DT27, DT31, DT32, DT36, DT41, DT43, DT47, DT51, DT55, DT62, DT64, DT85, DT88, DT89
+| dbpr = MT01, MT02, MT05, MT10, MT11, MT15, MT17, MT22, MT23, MT26, MT28, MT31, MT32, MT35, MT38, MT39, MT40, MT42, MT44, MT45, MT47, MT50, MT51, MT52, MT54, MT56, MT58, MT59, MT61, MT65, MT68, MT75, MT80, MT82, MT83, MT87, MT90, MT93, MT94, MT96, MT98
+| gen9 = MT001, MT006, MT007, MT008, MT014, MT024, MT025, MT027, MT028, MT032, MT036, MT038, MT040, MT043, MT044, MT047, MT049, MT051, MT055, MT058, MT061, MT065, MT066, MT067, MT068, MT070, MT078, MT085, MT086, MT088, MT097, MT100, MT103, MT107, MT108, MT115, MT118, MT125, MT130, MT141, MT144, MT149, MT152, MT153, MT156, MT157, MT158, MT160, MT163, MT165, MT168, MT171, MT172, MT189, MT192, MT193, MT204, MT207, MT215, MT222, MT226
+| lpza = MT002, MT005, MT010, MT012, MT014, MT017, MT023, MT025, MT027, MT028, MT029, MT030, MT033, MT035, MT036, MT038, MT043, MT044, MT050, MT055, MT056, MT057, MT061, MT062, MT064, MT068, MT069, MT072, MT075, MT079, MT085, MT087, MT093, MT102, MT104, MT109, MT114, MT119, MT120, MT122, MT133, MT134, MT136, MT143, MT146, MT154, MT158
+}}
+
+=== Tutor ===
+Con la ayuda de un [[tutor de movimientos]] Charizard es capaz de aprender:
+
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | {{gen|2}}
+! class="edicion unsortable" | {{gen|3}}
+! class="edicion unsortable" | {{gen|4}}
+! class="edicion unsortable" | {{gen|5}}
+! class="edicion unsortable" | {{gen|6}}
+! class="edicion unsortable" | {{gen|7}}
+! class="edicion unsortable" | {{gen|8}}
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| {{C}} || || || || || ||
+| [[Lanzallamas]]
+| {{t|fuego}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| || {{RFVH}} || {{DPPt}}/{{HGSS}} || {{NB}}/{{N2B2}} || {{XY}}/{{ROZA}} || {{SL}}/{{USUL}} || {{EpEc}}
+| [[Anillo ígneo]]
+| {{t|fuego}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| || {{RFVH}}/{{E}} || || || || ||
+| [[Avalancha]]
+| {{t|roca}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || {{RFVH}}/{{E}} || || || || ||
+| [[Contraataque]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || {{RFVH}}/{{E}} || || || || ||
+| [[Danza espada]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+|-
+| || {{RFVH}}/{{E}}/{{XD}}|| || || || ||
+| [[Doble filo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || {{RFVH}}/{{E}}/{{XD}}|| || || || ||
+| [[Golpe cuerpo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || {{RFVH}}/{{E}} || || || || ||
+| [[Megapatada]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || {{RFVH}}/{{E}} || || || || ||
+| [[Megapuño]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || {{RFVH}}/{{E}}/{{XD}}|| || || || ||
+| [[Mimético]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || {{RFVH}}/{{E}}/{{XD}}|| || || || ||
+| [[Movimiento sísmico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || {{RFVH}}/{{E}}/{{XD}}|| || || || ||
+| [[Sustituto]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || {{E}} || || || || ||
+| [[Aguante]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| || {{E}} || {{Pt}}/{{HGSS}} || || || ||
+| [[Bofetón lodo]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| || {{E}}/{{XD}}|| || || || ||
+| [[Contoneo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || {{E}} || {{Pt}}/{{HGSS}} || || || ||
+| [[Corte furia]]
+| {{t|bicho}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || {{E}} || || || || ||
+| [[Puño dinámico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || {{E}} || {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Puño fuego]]
+| {{t|fuego}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || {{E}} || {{Pt}}/{{HGSS}} || || || ||
+| [[Rapidez]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| || {{E}} || || || || ||
+| [[Rizo defensa]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || {{E}} || {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| || {{E}} || || {{N2B2}} || || ||
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || || {{Pt}}/{{HGSS}} || || || ||
+| [[Aire afilado]]
+| {{t|volador}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| || || {{Pt}}/{{HGSS}} || || || ||
+| [[Ciclón]]
+| {{t|dragón}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| || || {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Enfado]]
+| {{t|dragón}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || || {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Onda ígnea]]
+| {{t|fuego}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| || || {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Puño trueno]]
+| {{t|eléctrico}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || || {{Pt}}/{{HGSS}} || || || ||
+| [[Viento aciago]]
+| {{t|fantasma}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| || || {{HGSS}} || || || ||
+| [[Golpe cabeza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || || {{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Viento afín]]
+| {{t|volador}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| || || || {{NB}}/{{N2B2}} || {{XY}}/{{ROZA}} || {{SL}}/{{USUL}} || {{EpEc}}
+| [[Voto fuego]]
+| {{t|fuego}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| || || || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Cola férrea]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || || || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Pulso dragón]]
+| {{t|dragón}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| || || || {{N2B2}} || || ||
+| [[Respiro]]
+| {{t|volador}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| || || || || {{ROZA}} || {{USUL}} ||
+| [[Puño certero]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || || || || || {{USUL}} ||
+| [[Despejar]]
+| {{t|volador}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| || || || || || || {{EpEc}}
+| [[Ala bis]]
+| {{t|volador}}
+| {{clase|físico}}
+| -
+|-
+| || || || || || || {{EpEc}}
+| [[Arenas ardientes]]
+| {{t|tierra}}
+| {{clase|especial}}
+| -
+|-
+| || || || || || || {{EpEc}}
+| [[Ráfaga escamas]]
+| {{t|dragón}}
+| {{clase|físico}}
+| -
+|}
+
+=== Movimientos de huevo ===
+Charizard es la evolución final de Charmander. Consulta los datos sobre los [[Charmander#Movimientos de huevo|movimientos de huevo de Charmander]] para más información.
+
+=== Movimientos especiales ===
+Mediante métodos especiales Charizard puede conocer los siguientes movimientos:
+
+{| class="movespecial sortable"
+|- class="enlacesblancos"
+! class="ejemplo" | Forma de aprendizaje
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| [[Lista de eventos de la séptima generación#Pokémon de 7-Eleven de la P20|Evento del Charizard de Ash de la P20]]<br/>[[Lista de eventos de la octava generación#Charizard de Ash de la P22|Evento del Charizard de Ash de la P22]]
+| [[Sísmico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|}
+
+=== Pokémon Champions ===
+Esta es una lista de los movimientos que Charizard puede aprender en [[Pokémon Champions]]:
+
+{{:Anexo:Charizard/Movimientos Champions}}
+
+== Características de combate ==
+=== Charizard ===
+Las [[características]] de Charizard son:
+
+{{Características
+| PS = 78
+| Ataque = 84
+| Defensa = 78
+| At. especial = 109
+| Def. especial = 85
+| Velocidad = 100
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 3
+| PEDe = 0
+| PEV = 0
+}}
+
+=== Mega-Charizard X ===
+Las [[características]] de Mega-Charizard X son:
+
+{{Características
+| PS = 78
+| Ataque = 130
+| Defensa = 111
+| At. especial = 130
+| Def. especial = 85
+| Velocidad = 100
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 3
+| PEDe = 0
+| PEV = 0
+}}
+
+=== Mega-Charizard Y ===
+Las [[características]] de Mega-Charizard Y son:
+
+{{Características
+| PS = 78
+| Ataque = 104
+| Defensa = 78
+| At. especial = 159
+| Def. especial = 115
+| Velocidad = 100
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 3
+| PEDe = 0
+| PEV = 0
+}}
+
+== Debilidades y resistencias ==
+Estas son las debilidades y resistencias de Charizard:
+
+;Charizard y Mega-Charizard Y
+{{Debilidades y resistencias
+| tipo1 = Fuego
+| tipo2 = Volador
+}}
+
+;Mega-Charizard X
+{{Debilidades y resistencias
+| tipo1 = Fuego
+| tipo2 = Dragón
+}}
+
+== Iconos ==
+Estos son los iconos de Charizard:
+
+{{Galería iconos
+| nombre = Charizard
+| generación = 1
+| G1 = 00
+| G2 = 38
+| LGPE = Sí
+| EpEc = Sí
+| DBPR = Sí
+| EP = Sí
+| LPZA = Sí
+| megaevolución = 4
+| megaX = #7860E0
+| megaY = #98A8F0
+| megaXtexto = white
+| megaYtexto = black
+| gigamax = #F05030
+| gigatexto = white
+}}
+
+== Sprites ==
+Estos son los sprites de Charizard:
+
+{{Galería sprites
+| nombre = Charizard
+| generación = 1
+}}
+
+== Capturas del modelo 3D ==
+Estas son las capturas del modelo 3D de Charizard:
+
+{{Galería modelos
+| nombre = Charizard
+| LGPE = Sí
+| EpEc = Sí
+| DBPR = Sí
+| EP = Sí
+| LPZA = Sí
+| megaevolución = 1
+| megaX = #4169E1
+| megaY = #FFA500
+| megaXtexto = white
+| megaYtexto = black
+| gigamax = #F05030
+| gigatexto = white
+}}
+
+== Otras apariciones ==
+=== En el anime ===
+{{Pokémon OA|Charizard usando Lanzallamas.png|025|024|Un Charizard aparece cuando [[Ash Ketchum|Ash]] recuerda el comercial que anunciaba cómo ganar la gorra que le había robado [[Mankey]].|Debut=Sí}}
+{{Pokémon OA|Charizard.png|046|043|Tres episodios después de que el [[Charizard de Ash|Charmander de Ash]] evolucionara a [[Charmeleon]], éste vuelve a evolucionar, esta vez en Charizard.|AP=Charizard de Ash}}
+{{Pokémon OA|Charizard de James.png|056|051|Es uno de los Pokémon que [[James]] obtuvo temporalmente para el examen práctico.}}
+{{Pokémon OA|Charla.png|136|130|Es una Charizard que vive en [[Valle Charicífico]] y pertenece a [[Liza (Johto)|Liza]].|AP=Charla}}
+{{Pokémon OA|Dentro del Valle Charirrífico.jpg|136|130|En el [[Valle Charicífico]] habitan muchos Charizard.}}
+{{Pokémon OA|Charizard.png|162|156|Hace parte de la historia narrada en la radio.}}
+{{Pokémon OA| Demostración Lección Pokémon.png|163|extra|En la escena extra, el profesor Oak dice que él no intentaría desafiar a charizard, luego se da cuenta de que su cola se empieza a volver azul y cae en la cuenta de que le está pisando la cola, por eso charizard lo mira y le lanza un lanzallamas.}}
+{{Pokémon OA|Charizard.jpg|166|160|Para combatir un [[Fearow]], el [[Noctowl de Ash]] usa [[Hipnosis]], para así hacerle pensar que es un peligroso Charizard.}}
+{{Pokémon OA|Charizard.jpg|171|168|Participa en el [[concurso de belleza Pokémon]] de [[Villa Bonita]].}}
+{{Pokémon OA|Charizard y Houndoom.png|205|202|[[Vidso]], el manager de [[Brad Van Darn]], le recomienda cambiar su [[Smoochum]] por Pokémon más duros, acordes al papel que realiza en sus películas. Sus sugerencias son dos: Charizard y [[Houndoom]].}}
+{{Pokémon OA|Charizard.jpg|250|247|Pertenece al parque de batalla y es usado por el [[Equipo Rocket/Team Rocket (anime)]].}}
+{{Pokémon OA|Charizard en el concurso Verdegal.jpg|338|332|Un [[Coordinador Pokémon|coordinador]] participa con un Charizard en el [[Concurso Pokémon de Ciudad Verdanturf/Pueblo Verdegal]].}}
+{{Pokémon OA|EE=EH||EH17|CP17|[[Casey]] ayudó a recuperar el espíritu de lucha al Charizard de [[Corey Demario]].|EH17.png}}
+{{ Pokémon OA|Charizard de Clark en acción.png|405|399|[[Clark]], un entrenador que se enfrenta a [[Ash Ketchum|Ash]] en el [[Campeonato de la Liga Hoenn]], posee uno. Es su Pokémon más fuerte.|AP = Charizard de Clark}}
+{{Pokémon OA|Aggron de James y Charizard de Jessie.png|454|448|[[Delibird (Equipo Rocket/Team Rocket)|Delibird]] les lleva a [[Jessie]] y a [[James]] dos [[Pokébola/Poké Ball (anime)]] que contienen un Charizard y un [[Aggron]], y los usan para combatir contra [[Ash Ketchum|Ash]] y [[Brock (anime)|Brock]] para que pudieran robar las {{n|Pokébolas|Poké Balls}} que habían en el [[Gimnasio Pokémon de Ciudad Plateada|Gimnasio Plateada]], aunque en realidad estos dos Pokémon no eran para ellos, sino para [[Butch]] y [[Cassidy]].}}
+{{Pokémon OA|Equipo ACT.jpg|EE05|EE04/02|En este episodio especial de [[Saga Pokémon Mundo misterioso|Pokémon Mundo misterioso]] se menciona que Charizard, [[Alakazam]] y [[Tyranitar]] forman parte de un [[equipo de rescate]] llamado [[Equipo A.C.T.]]|EE=Sí}}
+{{Pokémon OA|Charizard de Alan.png|SME01|SME01/NE|En el [[Especial Pokémon Megaevolución]] es el único Pokémon conocido de [[Alain]]. Lo obtuvo del [[Profesor Sycamore/Ciprés (anime)]] desde que era un [[Charmander]] y puede [[Megaevolución|megaevolucionar]] en Mega-Charizard X.|EE=SME|AP=Charizard de Alain}}
+{{Pokémon OA|Charizard de Trovato.png|928|919|Se revela que el Charmeleon de [[Trevor/Trovato (anime)]] evolucionó. Es el primer Pokémon que usa en su batalla contra [[Alain]] en la [[Liga de Kalos]], y revela que tiene la capacidad de [[Megaevolución|megaevolucionar]] en Mega-Charizard Y.|AP = Charizard de Trevor/Trovato}}
+{{Pokémon OA|Charizard de Kiawe.png|944|936|Es la [[Pokémontura]] de [[Kiawe (anime)|Kiawe]]. Anteriormente le pertenecía a su [[Abuelo de Kiawe|abuelo]].|AP = Charizard de Kiawe}}
+{{Pokémon OA|Pokémon de fuego.png|985|977|Es uno de los Pokémon de [[Kanto]] que los estudiantes de la [[Escuela Pokémon (anime)|Escuela Pokémon]] quieren ver durante su visita a Kanto.}}
+{{Pokémon OA|Charizard de Lionel.jpg|1101|1089|Pertenece al [[Campeón (anime)|campeón]], [[Leon/Lionel (anime)]], el cual lo usa para enfrentarse al [[Gyarados rojo de Lance]] en la final de la [[Serie Mundial de Coronación]].|AP=Charizard de Leon/Lionel}}
+{{Pokémon OA|James y Charizard.png|1108|1096|Cuando el [[Equipo Rocket/Team Rocket (anime)]] se encuentran imaginándose lo que podrían hacer con [[Ditto]] a su lado, [[James]] imagina que Ditto puede transformarse en un Charizard, para así protegerlos.}}
+{{Pokémon OA|Pokémon capturados (5).png|1113|1101|Charizard es uno de los muchos Pokémon robados por los [[Recluta del Team Rocket|reclutas]] del [[Equipo Rocket/Team Rocket (anime)]] a los entrenadores de la [[Zona Descanso]].}}
+{{Pokémon OA|Pokémon de Kanto.png|1135|1123|Aparece durante la presentación del episodio junto a otros Pokémon voladores.}}
+{{Pokémon OA|Charizard.png|1225|1213|Un entrenador y su Charizard aparecen en la ciudad que visitan [[Ash Ketchum|Ash]], [[Goh]] y [[Chloe Cerise/Cerezo|Chloe]] al final del episodio.}}
+{{Pokémon OA|Charizard de Friede.png|1237|1225|Este Charizard le pertenece a [[Friede]], el cual lo usa para enfrentar al [[Ceruledge de Amethio]].|AP=Charizard de Friede}}
+{{Pokémon OA|Pokémon de los estudiantes.png|1327|1312|Charizard es uno de los Pokémon de los entrenadores de la [[Academia Índigo]].}}
+{{Pokémon OA|Siluetas de Pokémon de Unite (2).png|1377|1362|La silueta de [[Charizard (Pokémon UNITE)|Charizard]] aparece entre otras siluetas de Pokémon que participan en Combates UNITE.}}
+
+;Mega-Charizard X
+{{Pokémon OA|Mega-Charizard X de Alain.png|SME01|<small>SME01/NE</small>|El protagonista del especial, [[Alain]], tiene un Charizard con la capacidad de [[Megaevolución|megaevolucionar]] a Mega-Charizard X.|AP=Charizard de Alain|EE=SME|Debut=Sí|DE=en el anime principal es en {{EP2|909}}.}}
+{{Pokémon OA|Escena extra.png|1335|extra|Aparece un Mega-Charizard X en la escena extra de la sección de [[la ¡Mega-Mega! Megaevolución de Mega-Nidotina]], donde [[Doti|Mega-Nidotina]] acaba quemando su disfraz cuando esta se acerca demasiado a las llamas de Mega-Charizard X.}}
+
+;Mega-Charizard Y
+{{Pokémon OA|Mega-Charizard Y con Mega-Latias.png|SME03|<small>SME03/NE</small>|Aparece uno en una promoción de este episodio, combatiendo contra [[Mega-Latias]] usando [[hiperrayo]].|EE=SME|Debut=Sí}}
+{{Pokémon OA|Mega-Charizard Y de Trovato.png|928|919|[[Trevor/Trovato (anime)]] megaevoluciona a su [[Charizard de Trevor/Trovato|Charizard]] durante su combate contra el [[Charizard de Alain]], pero es derrotado una vez [[Alain]] megaevoluciona a su Charizard en [[Mega-Charizard X]].|AP=Charizard de Trevor/Trovato|DE=en el anime principal.}}
+{{Pokémon OA|Mega-Charizard Y.png|1328|1313|Mega-Charizard Y es uno de los Pokémon megaevolucionados que [[Doti|Nidotina]] muestra en un vídeo explicando la [[megaevolución]].}}
+{{Pokémon OA|Escena extra.png|1336|extra|Aparece un Mega-Charizard Y en la escena extra de la sección de [[la ¡Mega-Mega! Megaevolución de Mega-Nidotina]], donde [[Doti|Mega-Nidotina]] monta uno por el cielo, que acaba acelarando hasta adelantar a un avión.}}
+{{Pokémon OA|Mega-Charizard Y de Friede.png|1358|1343|Al final del episodio [[Friede]] revela que su [[Charizard de Friede|Charizard]] también tiene la habilidad de megaevolucionar, y se transforma en Mega-Charizard Y, para llevar a Friede volando hasta [[Devon S. A.]] rápidamente.|AP=Charizard de Friede}}
+
+;Charizard Gigamax
+{{Pokémon OA|Charizard Gigamax.png|1101|1092|[[Leon/Lionel (anime)]] [[gigamax]]iza a su Charizard para enfrentarse al [[Gyarados rojo de Lance]] dinamaxizado en la final de la [[Serie Mundial de Coronación]].|AP=Charizard de Leon/Lionel#Charizard Gigamax|Debut=Sí}}
+{{Pokémon OA|Drednaw Gigamax y Charizard Gigamax.png|1116|1004|Es imaginado por [[Sonia (anime)|Sonia]], cuando está explicando lo sucedido con los Pokémon [[Dinamax]] en la [[Negra Noche]].}}
+
+=== En las películas ===
+{{Pokémon OAP|Charizard clon.png|01|Es uno de los Pokémon clonados por [[Mewtwo (anime)|Mewtwo]].|AP = Pokémon clonados}}
+{{Pokémon OAP|Charizard.png|07|Es un [[Pokémon salvaje]] que aparece en la introducción de esta película, usando [[lanzallamas]].}}
+{{Pokémon OAP|Charizard.png|08|Aparecen varios, siendo usados por el ejército rojo en esta película, junto con [[Houndoom]], [[Rhydon]] y [[Aggron]], entre otros.}}
+{{Pokémon OAP|Charizard.png|17|Aparece durante la introducción de la película [[Megaevolución|megaevolucionando]] junto a los demás [[Pokémon inicial]]es de [[Kanto]].}}
+{{Pokémon OAP|Charizard.png|DP|Es el compañero de [[Sebastian (PDP)|Sebastian]]. Es muy fuerte y tiene una cicatriz ocasionada por el [[Detective Pikachu (PDP)|detective Pikachu]].}}
+
+;Mega-Charizard X
+{{Pokémon OAP|Mega Charizard X.png|17|Aparece durante la introducción de la película [[Megaevolución|megaevolucionando]] junto a los demás [[Pokémon inicial]]es de [[Kanto]].}}
+
+=== En otras animaciones ===
+{{Pokémon OAOA|PO|03|Charizard de Rojo.png|En [[Pokémon: los orígenes]] es el [[Pokémon inicial]] de [[Rojo (Pokémon: los orígenes)|Rojo]], lo tiene desde que era un [[Charmander]] y logra [[Megaevolución|megaevolucionarlo]].|AP=Charizard de Rojo}}
+{{Pokémon OAOA|GEN|18|Ciprés y Charizard.png|Pertenece a [[Kalm]] y aparece acompañándole en la ceremonia del [[Campeón de la Liga Pokémon|campeón]].}}
+{{Pokémon OAOA|TOON|03|Charizard.png|Pertenece al papá de [[Melisa]], el cual aparece como cuidador de su casa.}}
+{{Pokémon OAOA|EVO|01|Charizard.png|Este Charizard le pertenece a [[Lionel|{{n|Leon|Lionel}}]], es utilizado para enfrentar a [[Eternatus]].}}
+{{Pokémon OAOA|EVO|08|Rojo.png|Este Charizard le pertenece a [[Rojo (personaje)|Rojo]], aparece brevemente junto a su entrenador.}}
+{{Pokémon OAOA|PMC|02|Pokémon de los cantantes.png|Es uno de los Pokémon que aparece junto a los cantantes.}}
+{{Pokémon OAOA|VSC||Charizard durmiendo.png|El Invencible Xiao Jun y El Gran Da Ming observan un Charizard [[Pokémon salvaje|salvaje]] durmiendo. Charizard se despierta y los ataca.}} 
+{{Pokémon OAOA|VSC||Pokémon de Da Ming.png|Este Charizard le pertenece a Da Ming. Se enfrenta primero contra [[Yveltal]] y posteriormente contra [[Mewtwo]].}} 
+{{Pokémon OAOA|TAM|01|Pokémon.jpg|Charizard es uno de los Pokémon que aparecen en el mundo real antes de que empiece el [[Campeonato Mundial Pokémon|Campeonato Mundial Pokémon 2023]] de Yokohama.}}
+{{Pokémon OAOA|VOLT|03|Pokémon de Miku.png|Uno de los Pokémon de [[Hatsune Miku]] que aparecen en la canción es Charizard.}}
+{{Pokémon OAOA|VOLT|04|Charizard y Lapras.png|Mientras el protagonista del vídeo musical coge el tren, se imagina un Charizard y [[Lapras]] combatiendo en el cielo.}}
+{{Pokémon OAOA|VOLT|04|Iniciales de Kanto evolucionados.png|[[Venusaur]], Charizard y [[Blastoise]] aparecen junto a la Game Boy en la canción.}}
+{{Pokémon OAOA|VOLT|07|Charizard y Miku.png|El [[Charmander]] de [[Hatsune Miku]] aparece evolucionado en Charizard al final de la canción.}}
+{{Pokémon OAOA|VHIGH|04|Miku, Len y protagonista montando en Charizard.png|Charizard es uno de los Pokémon que aparecen como dedales del protagonista y también con como representación física con [[Hatsune Miku]] y [[Kagamine Len]].}}
+{{Pokémon OAOA|VHIGH|05|Venusaur, Charizard, Blastoise y Pikachu.png|Un Charizard aparece junto a [[Hatsune Miku]], representando a [[Pokémon Rojo]] como su mascota.}}
+{{Pokémon OAOA|AP|02|Charizard.png|El Charmeleon del Chef logra evolucionar a Charizard.|tamaño=146px}}
+{{Pokémon OAOA|BTS||Charizard (2).png|Este Charizard le pertenece a una entrenadora. Aparece volando junto a su entrenador, también se puede observar un [[Flygon]] volando junto a su entrenador.}}
+{{Pokémon OAOA|TAJCC|01|Charizard.png|Este Charizard teracristalizado se encontraba en un combate junto a otros Pokémon salvajes hasta que llega [[N]] junto a su equipo Pokémon para detener el combate.}}
+
+;Mega-Charizard X
+{{Pokémon OAOA|PO|04|Mega-Charizard X VS Mewtwo.png|Es el [[Pokémon inicial]] de [[Rojo (Pokémon: los orígenes)|Rojo]]. Lo tiene desde que era un [[Charmander]] y logra [[Megaevolución|megaevolucionarlo]] en este episodio, en la batalla contra [[Mewtwo]].|AP=Charizard de Rojo}}
+{{Pokémon OAOA|VSC||Mega-Charizard X.png|Le pertenece a Da Ming y es usado para enfrentar al [[Mewtwo]].}}
+
+;Charizard Gigamax
+{{Pokémon OAOA|PAC|07|Charizard Gigamax.png|Le pertenece a [[Lionel]] y es usado para enfrentar al [[Duraludon Gigamax]] de [[Roy]].}}
+
+=== En el manga ===
+{{Pokémon OAM|PMS027 Charizard de Azul.png|027|Es el [[Pokémon inicial]] de [[Blue/Azul]]. Lo tiene desde que era un [[Charmander]], al que evoluciona a [[Charmeleon]] y luego a Charizard.|AP = Charizard de Blue/Azul}}
+{{Pokémon OAM|PMS150 Imaginación.png|150|Aparece siendo mencionados por el [[Presidente de la Asociación Pokémon (Kanto/Johto)|presidente de la Asociación Pokémon]].}}
+{{Pokémon OAM|PMS323 Charizard contra Alakazam.png|323|Pertenece a {{PMS|Tactio}}, el cual lo utiliza para la batalla contra [[Emerald/Esmeralda]].}}
+{{Pokémon OAM|PMS589 Charizard.png|589|AP=Salame/Salamé|Le pertenece a [[X]], evoluciona cuando tiene una batalla contra {{PMS|Malamar de Xerosic/Xero|{{n|Malamar de Xerosic|Malamar de Xero}}}}.}}
+{{Pokémon OAM|PMSSM17 Pokémontura de Charizard y Surfeo Mantine.jpg|SM17|Aparece en la imaginación de {{PMS|Tilo}}, mientras piensa en la [[Pokémontura]] y en el [[surfeo Mantine]].}}
+{{Pokémon OAM|PMSSM37 Pokémontura de Charizard.png|SM37|Pertenece a {{PMS|Kiawe}}, el cual es su [[Pokémontura]].}}
+{{Pokémon OAM|PMSShSw02 Charizard de Lionel.png|SwSh02|Pertenece a {{PMS|Lionel}}, el cual lo utiliza para ayudar a mover a unos [[Wooloo]] que estaban sobre las vías del tren.}}
+{{Pokémon OAM2|MP01 Charizard.png|MP01|Pertenece al [[Equipo Rocket/Team Rocket (anime)]], el cual utilizan contra [[Mewtwo (anime)|Mewtwo]].}}
+{{Pokémon OAM2|MP01 Clones.png|MP01|Pertenece a [[Mewtwo (anime)|Mewtwo]], el cual se trata de un clon para atacar a los entrenadores.|AP=Pokémon clonados}}
+{{Pokémon OAM2|MPR20 Charizard.jpg|MP20 Remix|El Charmeleon de Ash evoluciona a Charizard para combatir contra el [[Incineroar de Cross/Cruz]].|AP= Charizard de Ash}}
+{{Pokémon OAM2|MP22 Pokémon de los protagonistas.png|MP22|Todos los Pokémon de los protagonistas aparecen junto con sus entrenadores comiendo.}}
+{{Pokémon OAM2|MP22 Pokémon Clon.png|MP22|Aparece junto a [[Venusaur]] y [[Blastoise]] clon.|AP=Pokémon clonados}}
+{{Pokémon OAM2|PV001 Pokémon de Ash.png|PV001|Le pertenece a [[Ash Ketchum|Ash]], aparece en un recuerdo de sus aventuras.|AP=Charizard de Ash}}
+{{Pokémon OAM2|PV004 Charizard.png|PV004|Pertenece a [[Leon/Lionel (anime)]], el cual tiene un combate contra el [[Gyarados rojo de Lance]].|AP=Charizard de Leon/Lionel}}
+{{Pokémon OAM2|LNT01 Charizard de Friede.png|LNT01|Pertenece a [[Friede]], el cual utiliza a su Charizard para poder volar y proteger a [[Liko]] del ataque del [[Ceruledge de Amethio]].|AP= Charizard de Friede}}
+{{Pokémon OAM2|HP01 Friede, Liko, Charizard y Sprigatito.png|HP01|[[Friede]] utiliza a su Charizard para proteger a [[Liko]] y [[Meowscarada de Liko|Sprigatito]].|AP= Charizard de Friede}}
+{{Pokémon OAM2|PPM005 Charizard de Kai.png|PPM005|El Charmander de [[Kai Midorikawa]] iba perdiendo en su combate contra el [[Clefairy de Isamu]], así que evoluciona inmediatamente en Charizard.}}
+{{Pokémon OAM2|ETP07 Charizard.png|ETP07|Aparece siendo imaginado por el [[samurái]], al enterarse de la [[Aldea Oculta]].}}
+{{Pokémon OAM2|ETP12 Charizard de Ash.png|ETP12|El Charmander de Ash evoluciono hasta Charizard, el cual tiene como su última opción para participar en la liga.|AP = Charizard de Ash}}
+{{Pokémon OAM2|ETP13 Charizard de Ash y Richie.png|ETP13|Pertenece a [[Richie]], el cual ocupa durante el combate contra {{ETP|Ash}}.|AP = Zippo}}
+{{Pokémon OAM2|GB19 Charizard.png|GB19|Se trata de un Charizard de un entrenador desconocido quien lucha contra [[Lugia]].}}
+{{Pokémon OAM2|JCC Charizard.png|Cartas Pokémon GB: El Comic|Se trata del [[Charizard (Base Set TCG)|Charizard]] que le pertenece a [[Marco]]. Era un [[Charmander (Base Set TCG)|Charmander]], pero cuando este se vuelve Pokémon Activo y gracias a la carta [[Criador de Pokémon (TCG)|Criador de Pokémon]] logra evolucionar directamente a fase 2 para poder enfrentarse al [[Magmar (Base Set TCG)|Magmar]] de [[Ronaldo]].}}
+{{Pokémon OAM2|PMM005 Charizard, Alakazam y Tyranitar.png|PMM003|Son un grupo que fue contratado por [[Gengar]] para detener a [[Ginji]] y [[Mudkip]].}}
+{{Pokémon OAM2|MPU01 Charizard, Greninja y Mr. Mime.png|MPU01|Aparecen en la conferencia de prensa.}}
+{{Pokémon OAM2|PMZ08 Charizard.png|PMZ08|El Charmeleon de Satoshi logra evolucionar a Charizard al vencer al Arcanine de Blaine|AP =Charizard de Satoshi}}
+{{Pokémon OAM2|DTWN30-05 Pokémon de la ciudad.jpg|DTWN30-05|Aparece en la ciudad con su entrenador.}}
+
+;Mega-Charizard X
+{{Pokémon OAM|PMS589 Mega-Charizard X.png|589|Le pertenece a [[X]]. Logra [[Megaevolución|megaevolucionar]] a Mega-Charizard X cuando tiene un combate contra {{PMSHaEs|Xerosic|Xero}}.|AP = Salame/Salamé}}
+
+;Mega-Charizard Y
+{{Pokémon OAM|PMS589 Mega-Charizard Y.png|589|Le pertenece a [[Blue/Azul]]. Logra [[Megaevolución|megaevolucionar]] a Mega-Charizard Y cuando tiene una batalla contra {{PMSHaEs|Xerosic|Xero}}.|AP = Charizard de Blue/Azul}}
+
+;Charizard Gigamax
+{{Pokémon OAM|PMSSwSh26 Charizard Gigamax.png|SwSh26|Pertenece a {{PMS|Lionel}}, el cual ocupa para derrotar a los Pokémon que sufren el [[Dinamax]].}}
+{{Pokémon OAM2|PV004 Charizard Gigamax.png|PV004|Pertenece a [[Leon/Lionel (anime)]], el cual tiene un combate contra el [[Gyarados rojo de Lance]].|AP=Charizard de Leon/Lionel#Charizard Gigamax{{!}}{{N|Charizard de Leon|Charizard de Lionel}}}}
+
+=== En los juegos de mesa ===
+{{OAJM|PME|1997|Charizard ficha (PME).png|Aparece en una de las [[Pokémon Maestro Entrenador#Fichas de Pokémon|fichas de Pokémon]].}}
+{{OAJM|monopoly|KE|Caratula (Kanto Edition).jpg|Es uno de los dos Pokémon que aparecen en la caratula.}} 
+{{OAJM|UNO|XY|2 verde (UNO XY).png|Es el Pokémon que aparece en la carta 2 verde.}}
+{{OAJM|UNO|SL|9 rojo (UNO SL).png|Aparece en la carta 9 rojo.}}
+{{OAJM|UNO|EpEc|4 rojo (UNO EpEc).png|Aparece en las cartas 4.}}
+
+=== En los videojuegos ===
+[[Archivo:Protagonista montado en un Charizard.png|thumb|240px|Vuelo Charizard en [[Pokémon Sol y Pokémon Luna|Pokémon Sol y Luna]].]]
+[[Archivo:Charizard Super Mario Maker.png|thumb|240px|Sprite de Charizard en ''Super Mario Maker''.]]
+* '''[[Pokémon Sol y Pokémon Luna|Pokémon Sol, Luna]], [[Pokémon Ultrasol y Pokémon Ultraluna|Ultrasol y Ultraluna]]:''' Una estructura de Charizard forma parte de una de las esquinas por las que entran los entrenadores al [[Battle Royale]]. Además, es una [[Pokémontura]] llamada Vuelo Charizard disponible de la región de [[Alola]] (que te la entrega [[Kiawe]] una vez que se supere su prueba) y que viene a desempeñar la misma función que la [[MO]] [[vuelo]]; que es transportar al jugador a lugares ya conocidos de la región.
+* '''[[wikipedia:es:Super Mario Maker|Super Mario Maker]]:''' {{S|Charizard|Ed = SMM}} Charizard hace acto de presencia en el juego. A pesar de ser un personaje ''second party'', no posee efectos de sonido propio a diferencia de personajes ''third party'' como [[wikipedia:es:Sonic the Hedgehog (personaje)|Sonic]] o [[wikipedia:es:Mega Man (personaje)|Mega Man]] que sí tienen.
+
+<gallery widths="200px">
+Archivo:Fondo Charizard para el C-Gear.png|Fondo de Charizard para el [[C-Gear]] en [[Pokémon Negro y Pokémon Blanco|Pokémon Negro y Blanco]].
+Archivo:Fondo Charizard para el C-Gear.jpg|Fondo de Charizard para el C-Gear en [[Pokémon Negro 2 y Pokémon Blanco 2|Pokémon Negro 2 y Blanco 2]].
+Archivo:Charizard en Pokémon Ranger- Trazos de Luz.png|Charizard en [[Pokémon Ranger: Trazos de luz]].
+</gallery>
+
+* '''[[Pokkén Tournament]]:''' Aparece como un Pokémon controlable en todas las versiones del videojuego.
+* '''[[Pokémon: Magikarp Jump]]:''' Es uno de los posibles amistadores, su objeto asociado es el [[carbón]].
+:Charizard está clasificado como un Pokémon de tipo Potencia, es capaz de megaevolucionar a Mega-Charizard X.
+* '''[[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]]:''' Es un [[acompañante Pokémon]] que sirve de [[Pokémontura]] aérea. Sirve para encontrarse con [[Pokémon salvaje]]s que vuelan por el aire.
+* '''[[Pokémon Café ReMix]]:''' Charizard es uno de los Pokémon disponibles que pueden ser [[Lista de Pokémon disponibles en Pokémon Café ReMix|encargados]].
+* '''[[Pokémon Masters EX]]:''' Charizard forma una [[Pareja de compis]] con [[Rojo (Masters EX)|Rojo (Traje S)]] y con [[Lionel (Masters EX)|Lionel]].
+
+<gallery widths="200px">
+Archivo:Charizard en Rojo y Verde.png|Charizard en [[Pokémon Rojo, Pokémon Verde y Pokémon Azul|Pokémon Rojo y Verde]].
+Archivo:Charizard (Pokkén Tournament).png|Charizard en [[Pokkén Tournament]].
+Archivo:Charizard Café Mix.png|Charizard en [[Pokémon Café ReMix]].
+Archivo:Charizard Masters.png|Charizard en [[Pokémon Masters EX]].
+</gallery>
+
+==== En Pokémon UNITE ====
+{{AP|Charizard (Pokémon UNITE)}}
+
+Charizard es uno de los Pokémon disponibles como luchadores y un Pokémon equilibrado.
+
+<gallery widths="200px">
+Archivo:Artwork Charizard UNITE.png|Charizard en [[Pokémon UNITE]].
+</gallery>
+
+==== En la [[Super Smash Bros. (serie)|serie Super Smash Bros.]] ====
+{{SmashPedia}}
+{{AP|Charizard (Super Smash Bros.)}}
+<gallery>
+Archivo:Charizard SSB.png|Charizard en SSB (no jugable).
+Archivo:Charizard SSBM.jpg|Charizard en SSBM (no jugable).
+Archivo:Charizard Brawl.png|Charizard en SSBB.
+Archivo:Charizard SSB4.png|Charizard en SSB4.
+Archivo:Charizard SSBU.png|Charizard en SSBU.
+</gallery>
+
+=== En productos ===
+{{Navegación a productos 
+| color = R
+| peluche = Charizard Pokémon Sitting Cuties (primera generación).jpg
+| figura = Charizard First_4_Figures.jpg
+| producto electrónico = GBA SP Charizard (consola y caja).jpg
+| accesorio = Charizard Collar RL.jpg
+}}
+
+=== En el JCC ===
+{{AP|Charizard (TCG)}}
+{{AP|Charizard (TCG Pocket)}}
+
+== En el Pokémon Center Mega Tokyo ==
+Charizard fue una de las mascotas del [[Pokémon Center Mega Tokyo]] desde su inauguración hasta el 2020. En ese tiempo aparecía en su logo con su forma Mega-Charizard Y. También tenía estatuas decorativas de sus dos formas megaevolucionadas. 
+<gallery heights="120px">
+Archivo:Pokémon Center Mega Tokyo.png|Logo con [[Mega-Charizard Y]] 
+Archivo:Mega-Charizard Y del Pokémon Center Mega Tokyo.jpg|Estatua de [[Mega-Charizard Y]] 
+Archivo:Mega-Charizard X del Pokémon Center Mega Tokyo.jpg|Estatua de [[Mega-Charizard X]] 
+</gallery >
+
+== Imágenes ==
+<gallery widths="200px">
+Archivo:Oro junto a un Charizard variocolor.png|Ilustración de [[Eco]] encontrando un Charizard [[Pokémon variocolor|variocolor]].
+Archivo:Ilustración de Mega-Charizard X y Mega-Charizard Y.png|Ilustración de Mega-Charizard X y Mega-Charizard Y.
+Archivo:Ilustración de Mega-Charizard Y.png|Ilustración de Mega-Charizard Y
+Archivo:Ilustración de Mega-Charizard X.png|Ilustración de Mega-Charizard X
+</gallery>
+
+== Curiosidades ==
+* Charizard fue diseñado por [[Atsuko Nishida]].
+* Mega-Charizard X fue diseñado por [[Atsuko Nishida]] y [[Tomohiro Kitakaze]].
+* Charizard tiene las mismas características de base que [[Typhlosion]] y, curiosamente, los dos miden lo mismo.
+* En [[Super Smash Bros.]], uno de los colores de Charizard es la versión [[Pokémon variocolor|variocolor]] de este en la [[segunda generación]].
+* Durante la [[primera generación]] (a excepción de [[Pokémon Amarillo]]), Charizard era incapaz de aprender [[vuelo]].
+* El [[Puente de Fayenza]] también es conocido como Puente Charizard, ya que, según cuenta una chica que allí se encuentra, la forma del puente levadizo al elevarse recuerda a este Pokémon. Sin embargo, este Pokémon no aparece en [[Teselia]] de forma natural.
+* A pesar que es una [[Pokémontura]], este Pokémon no aparece en la [[Pokédex]] de [[Alola]] ni puede ser capturado en la región, solo puede ser obtenible mediante [[Intercambio de Pokémon|intercambio]] o con [[escáner insular]].
+* A pesar de que el modelo 3D de Mega-Charizard X lo hace parecer volando, es afectado por ataques de tipo tierra de todos modos.
+* Es el único de los [[Pokémon iniciales]] que ha recibido dos [[Megaevolución|megaevoluciones]], una [[Gigamax|forma Gigamax]], aparece como [[Pokémontura]] y es peleador en los juegos de [[Super Smash Bros.]] superando incluso al mismo [[Pikachu]], la mascota de la franquicia.
+
+== En otros idiomas ==
+*'''Alemán:''' Glurak
+*'''Chino simplificado:''' {{idioma|zh|喷火龙|Pēnhuǒlóng}}
+*'''Chino tradicional:''' {{idioma|zh|噴火龍|Pānfólùhng}}
+*'''Coreano:''' {{idioma|ko|리자몽|Rizamon}}
+*'''Francés:''' Dracaufeu
+*'''Italiano:''' Charizard
+
+== Anotaciones ==
+<references />
+
+[[Categoría:Pokémon de color rojo]]
+[[Categoría:Pokémon de color negro]]
+[[Categoría:Pokémonturas de Pokémon Sol y Pokémon Luna]]
+[[Categoría:Pokémonturas de Pokémon Ultrasol y Pokémon Ultraluna]]
+[[Categoría:Pokémonturas de Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]]
+[[Categoría:Megaevoluciones de Pokémon X y Pokémon Y]]
+[[Categoría:Pokémon Gigamax]]
+[[Categoría:Pokémon con diferentes formas]]
+
+[[de:Glurak]]
+[[en:Charizard (Pokémon)]]
+[[fr:Dracaufeu]]
+[[it:Charizard]]
+[[ja:リザードン]]
+[[zh:喷火龙]]

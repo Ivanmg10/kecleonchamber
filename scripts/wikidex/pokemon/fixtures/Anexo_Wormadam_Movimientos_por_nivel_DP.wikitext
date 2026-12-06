@@ -1,0 +1,116 @@
+{| class="movnivel"
+|- class="enlacesblancos"
+! class="nivel" | Nivel
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| 1
+| [[Placaje]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| {{cualidad|dureza|DP}}
+|-
+| 10
+| [[Protección]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| {{cualidad|dulzura|DP}}
+|-
+| 20
+| [[Poder oculto]]
+| {{t|normal|DP}}
+| {{clase|especial|HGSS}}
+| {{cualidad|ingenio|DP}}
+|-
+| 23
+| [[Confusión]]
+| {{t|psíquico|DP}}
+| {{clase|especial|HGSS}}
+| {{cualidad|ingenio|DP}}
+|-
+| style="white-space:nowrap;" |26 [[Archivo:Wormadam planta icon.png|22px|Solo Wormadam tronco planta]]
+| [[Hoja afilada]]
+| {{t|planta|DP}}
+| {{clase|físico|HGSS}}
+| {{cualidad|carisma|DP}}
+|-
+| style="white-space:nowrap;" |26 [[Archivo:Wormadam arena icon.png|22px|Solo Wormadam tronco arena]]
+| [[Pedrada]]
+| {{t|roca|DP}}
+| {{clase|físico|HGSS}}
+| {{cualidad|dureza|DP}}
+|-
+| style="white-space:nowrap;" |26 [[Archivo:Wormadam basura icon.png|22px|Solo Wormadam tronco basura]]
+| [[Disparo espejo]]
+| {{t|acero|DP}}
+| {{clase|especial|HGSS}}
+| {{cualidad|belleza|DP}}
+|-
+| style="white-space:nowrap;" |29 [[Archivo:Wormadam planta icon.png|22px|Solo Wormadam tronco planta]]
+| [[Desarrollo]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| {{cualidad|belleza|DP}}
+|-
+| style="white-space:nowrap;" |29 [[Archivo:Wormadam arena icon.png|22px|Solo Wormadam tronco arena]]
+| [[Fortaleza]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| {{cualidad|dureza|DP}}
+|-
+| style="white-space:nowrap;" |29 [[Archivo:Wormadam basura icon.png|22px|Solo Wormadam tronco basura]]
+| [[Eco metálico]]
+| {{t|acero|DP}}
+| {{clase|estado|HGSS}}
+| {{cualidad|ingenio|DP}}
+|-
+| 32
+| [[Psicorrayo]]
+| {{t|psíquico|DP}}
+| {{clase|especial|HGSS}}
+| {{cualidad|belleza|DP}}
+|-
+| 35
+| [[Seducción]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| {{cualidad|dulzura|DP}}
+|-
+| 38
+| [[Azote]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| {{cualidad|dulzura|DP}}
+|-
+| 41
+| [[Atracción]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| {{cualidad|dulzura|DP}}
+|-
+| 44
+| [[Psíquico]]
+| {{t|psíquico|DP}}
+| {{clase|especial|HGSS}}
+| {{cualidad|ingenio|DP}}
+|-
+| style="white-space:nowrap;" |47 [[Archivo:Wormadam planta icon.png|22px|Solo Wormadam tronco planta]]
+| [[Lluevehojas]]
+| {{t|planta|DP}}
+| {{clase|especial|HGSS}}
+| {{cualidad|belleza|DP}}
+|-
+| style="white-space:nowrap;" |47 [[Archivo:Wormadam arena icon.png|22px|Solo Wormadam tronco arena]]
+| [[Fisura]]
+| {{t|tierra|DP}}
+| {{clase|físico|HGSS}}
+| {{cualidad|dureza|DP}}
+|-
+| style="white-space:nowrap;" |47 [[Archivo:Wormadam basura icon.png|22px|Solo Wormadam tronco basura]]
+| [[Cabeza de hierro]]
+| {{t|acero|DP}}
+| {{clase|físico|HGSS}}
+| {{cualidad|dureza|DP}}
+|}

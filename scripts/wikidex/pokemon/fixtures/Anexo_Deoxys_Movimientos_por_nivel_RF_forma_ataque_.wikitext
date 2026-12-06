@@ -1,0 +1,67 @@
+{| class="movnivel"
+|- class="enlacesblancos"
+! class="nivel" | Nivel
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+|-
+| 1
+| [[Malicioso]]
+| {{t|normal|RFVH}}
+| {{clase|estado|HGSS}}
+|-
+| 1
+| [[Constricción]]
+| {{t|normal|RFVH}}
+| {{clase|físico|HGSS}}
+|-
+| 5
+| [[Tinieblas]]
+| {{t|fantasma|RFVH}}
+| {{clase|especial|HGSS}}
+|-
+| 10
+| [[Teletransporte]]
+| {{t|psíquico|RFVH}}
+| {{clase|estado|HGSS}}
+|-
+| 15
+| [[Mofa]]
+| {{t|siniestro|RFVH}}
+| {{clase|estado|HGSS}}
+|-
+| 20
+| [[Persecución]]
+| {{t|siniestro|RFVH}}
+| {{clase|físico|HGSS}}
+|-
+| 25
+| [[Psíquico]]
+| {{t|psíquico|RFVH}}
+| {{clase|especial|HGSS}}
+|-
+| 30
+| [[Fuerza bruta]]
+| {{t|lucha|RFVH}}
+| {{clase|físico|HGSS}}
+|-
+| 35
+| [[Masa cósmica]]
+| {{t|psíquico|RFVH}}
+| {{clase|estado|HGSS}}
+|-
+| 40
+| [[Electrocañón]]
+| {{t|eléctrico|RFVH}}
+| {{clase|especial|HGSS}}
+|-
+| 45
+| [[Psicoataque]]
+| {{t|psíquico|RFVH}}
+| {{clase|especial|HGSS}}
+|-
+| 50
+| [[Hiperrayo]]
+| {{t|normal|RFVH}}
+| {{clase|especial|HGSS}}
+|}

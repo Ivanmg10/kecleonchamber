@@ -1,0 +1,59 @@
+move_id,local_language_id,name
+10,7,Arañazo
+10,9,Scratch
+17,7,Ataque Ala
+17,9,Wing Attack
+33,7,Placaje
+33,9,Tackle
+43,7,Malicioso
+43,9,Leer
+44,7,Mordisco
+44,9,Bite
+45,7,Gruñido
+45,9,Growl
+52,7,Ascuas
+52,9,Ember
+53,7,Lanzallamas
+53,9,Flamethrower
+68,7,Contraataque
+68,9,Counter
+82,7,Furia Dragón
+82,9,Dragon Rage
+83,7,Giro Fuego
+83,9,Fire Spin
+99,7,Furia
+99,9,Rage
+108,7,Pantalla de Humo
+108,9,Smokescreen
+126,7,Llamarada
+126,9,Fire Blast
+154,7,Golpes Furia
+154,9,Fury Swipes
+163,7,Cuchillada
+163,9,Slash
+184,7,Cara Susto
+184,9,Scary Face
+225,7,Dragoaliento
+225,9,Dragon Breath
+232,7,Garra Metal
+232,9,Metal Claw
+242,7,Triturar
+242,9,Crunch
+257,7,Onda Ígnea
+257,9,Heat Wave
+337,7,Garra Dragón
+337,9,Dragon Claw
+394,7,Envite Ígneo
+394,9,Flare Blitz
+403,7,Tajo Aéreo
+403,9,Air Slash
+407,7,Carga Dragón
+407,9,Dragon Rush
+421,7,Garra Umbría
+421,9,Shadow Claw
+424,7,Colmillo Ígneo
+424,9,Fire Fang
+481,7,Pirotecnia
+481,9,Flame Burst
+517,7,Infierno
+517,9,Inferno

@@ -1,0 +1,41 @@
+pokemon_form_id,local_language_id,form_name,pokemon_name
+201,7,A,
+201,9,A,Unown A
+386,7,Forma Normal,
+386,9,Normal Forme,Normal Deoxys
+413,7,Tronco Planta,
+413,9,Plant Cloak,Plant Wormadam
+479,7,Forma de Rotom,
+479,9,Rotom,
+487,7,Forma Modificada,
+487,9,Altered Forme,Altered Giratina
+646,7,Forma de Kyurem,
+646,9,Kyurem,
+10001,7,B,
+10001,9,B,Unown B
+10031,7,Forma Ataque,
+10031,9,Attack Forme,Attack Deoxys
+10032,7,Forma Defensa,
+10032,9,Defense Forme,Defense Deoxys
+10033,7,Forma Velocidad,
+10033,9,Speed Forme,Speed Deoxys
+10036,7,Tronco Arena,
+10036,9,Sandy Cloak,Sandy Wormadam
+10037,7,Tronco Basura,
+10037,9,Trash Cloak,Trash Wormadam
+10058,7,Rotom Calor,
+10058,9,Heat Rotom,Heat Rotom
+10059,7,Rotom Lavado,
+10059,9,Wash Rotom,Wash Rotom
+10060,7,Rotom Frío,
+10060,9,Frost Rotom,Frost Rotom
+10061,7,Rotom Ventilador,
+10061,9,Fan Rotom,Fan Rotom
+10062,7,Rotom Corte,
+10062,9,Mow Rotom,Mow Rotom
+10063,7,Forma Origen,
+10063,9,Origin Forme,Origin Giratina
+10082,7,Kyurem Negro,
+10082,9,Black Kyurem,Black Kyurem
+10083,7,Kyurem Blanco,
+10083,9,White Kyurem,White Kyurem

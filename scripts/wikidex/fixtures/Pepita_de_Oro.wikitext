@@ -1,0 +1,193 @@
+{{Objeto
+| nombre = Pepita de Oro
+| nombreimagen = Pepita de oro
+| ilustración = Pepita EP.png
+| nombreinglés = Nugget
+| nombrejaponés = {{ja|きんのたま|Kin no Tama}}
+| generación = Primera
+| compra = No está a la venta
+| venta = 5000[[Archivo:Pokéyen (blanco).gif]]<br/>10000<ref name = "Leyendas">En [[Leyendas Pokémon: Arceus]]</ref>
+| grupo = Objetos valiosos
+}}
+
+La '''Pepita de Oro''', llamada así tanto en Hispanoamérica como en España ('''''Nugget''''' en inglés; '''{{ja|きんのたま|Kin no Tama}} ''Bola de oro''''' en japonés), llamada '''Pepita''' antes de [[Leyendas Pokémon: Z-A]], es un [[objeto valioso]] introducido en la [[primera generación]].
+
+== Efecto ==
+La Pepita de Oro no tiene otra utilidad más allá de ser vendida.
+
+En la [[quinta generación]] también puede ser vendida al [[Compradores especializados|comprador de rocas]] que se encuentra en el centro Pokémon de [[Ciudad Teja]], por 10.000{{PM}}.
+
+== Sprites ==
+<div class="cajaflexible">
+{{Sprite persona|{{gen|3}} - {{gen|8}}|Pepita.png}}
+{{Sprite persona|DBPRDW|Pepita (Dream World).png|ancho=80px}}
+{{Sprite persona|LPA|Pepita LPA.png|ancho=57px}}
+{{Sprite persona|ESPU|Pepita EP.png|ancho=67px}}
+{{Sprite persona|LPZA|Pepita de oro LPZA.png|ancho=67px}}
+{{Sprite persona|Masters|Pepita Masters.png|ancho=67px}}
+</div>
+
+== Obtención ==
+; [[Pokémon Rojo y Pokémon Azul|Pokémon Rojo, Pokémon Azul]] y [[Pokémon Amarillo]]
+* Un miembro del [[Team Rocket]] la entrega da por derrotar a todos los entrenadores del [[Puente Pepita]], al que posteriormente también se debe derrotar.
+
+; [[Pokémon Oro y Pokémon Plata|Pokémon Oro, Pokémon Plata]] y [[Pokémon Cristal]]
+* A la venta los lunes por la mañana en la tienda de gangas del [[Subterráneo]] de [[Ciudad Trigal]], por 4500{{PM}}.
+* En [[Ruta 25 (Kanto)|Ruta 25]] la entrega un [[entrenador guay]] como premio por derrotar a los seis adversarios que se encuentran en laberinto de árboles.
+* Entre la [[Ruta 38]] y la [[Ruta 39]], entre las [[Miltank]].
+* Equipada en [[Grimer]] y [[Muk]] salvajes, con una probabilidad del 2%.
+* En el canal [[Radio#Las Contraseñas de Buena|Las Contraseñas de Buena]] en la [[Torre Radio de Ciudad Trigal]] por 3 puntos en la [[tarjeta azul]] (solo en Cristal).
+* Al tener registrada en el [[Pokégear]] a la [[Pokéfan]] Julia del [[Parque Nacional]], de vez en cuando llamará al jugador para darle una pepita (solo en Cristal).
+
+; [[Pokémon Rubí y Pokémon Zafiro|Pokémon Rubí, Pokémon Zafiro]] y [[Pokémon Esmeralda]]
+* Equipada en [[Grimer]] y [[Muk]] salvajes, con una probabilidad del 5%.
+* Equipada en los [[Zigzagoon]]/[[Linoone]] del [[niño bien]] Gustavo y la [[damisela]] Cintia de la [[Ruta 104]]. Puedes quitarle el objeto equipado con el movimiento [[ladrón]] o [[antojo]]. Es necesario haber combatido contra ellos 5 veces para que tengan el Pokémon con el objeto equipado.
+* Oculto en la [[Casa Treta]].
+* Equipada en [[Grimer]] salvajes, con una probabilidad del 5%.
+* Es uno de los objetos que puede encontrar un Pokémon con la habilidad [[recogida]] (con 10% de probabilidad de que la recoja en Rubí y Zafiro; al nivel 1-20 con 1% de probabilidad de que la recoja en Esmeralda).
+
+; [[Pokémon Rojo Fuego y Pokémon Verde Hoja]]
+* Un miembro del [[Team Rocket]] la entrega da por derrotar a todos los entrenadores del [[Puente Pepita]], al que posteriormente también se debe derrotar.
+* Se encuentra en la zona central de la [[Zona Safari (Kanto)|Zona Safari]] (se necesita [[surf]]).
+* Es uno de los objetos que puede entregar [[Consu]] en su casa del [[Lugar de Recreo]] como recompensa por mostrarle el Pokémon que pide cada cierto tiempo.
+* Equipada en [[Meowth]] salvajes, con una probabilidad del 5%.
+* Es uno de los objetos que puede encontrar un Pokémon con la habilidad [[recogida]] (con 5% de probabilidad de que la recoja).
+
+; [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]] y [[Pokémon Platino]]
+* Equipada en [[Grimer]] y [[Muk]] salvajes, con una probabilidad del 5%.
+* El hombre de la [[Ruta 229]] que está oculto bajo unos árboles, entrega dos pepitas.
+* Se puede obtener de premio en el [[Puesto del Rasca y Gana]] del [[Frente Batalla (cuarta generación)|Frente Batalla]] (solo en Platino).
+* Es uno de los objetos que puede encontrar un Pokémon con la habilidad [[recogida]] (al nivel 1-20 con 1% de probabilidad de que la recoja).
+
+; [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver]]
+* A la venta los lunes por la mañana en la tienda de gangas del [[Túnel Trigal]] por 4500{{PM}}.
+* Se puede canjear en la [[Torre Radio de Ciudad Trigal]] por 20 puntos de la [[tarjeta azul]].
+* Se puede obtener de premio en el [[Puesto del Rasca y Gana]] del [[Frente Batalla (cuarta generación)|Frente Batalla]].
+* La entrega un [[entrenador guay]] como premio por derrotar a los seis adversarios que se encuentran en laberinto de árboles de la [[Ruta 25 (Kanto)|Ruta 25]].
+* Hay dos en la [[Cueva Celeste]].
+* En la [[Ruta 48]].
+* Equipada en [[Grimer]] y [[Muk]] salvajes, con una probabilidad del 5%.
+* Es uno de los objetos que puede encontrar un Pokémon con la habilidad [[recogida]] (al nivel 1-20 con 1% de probabilidad de que la recoja).
+* Es uno de los objetos que se pueden encontrar en la [[Cueva Calma]] del [[Pokéwalker]].
+
+; [[Pokémon Negro y Pokémon Blanco]]
+* Se reciben dos de unos hermanos en la [[Cueva Electrorroca]].
+* En el sótano 2 de la [[Gruta Superación]].
+* En [[Ciudad Negra]].
+* Equipada en [[Trubbish]] salvajes encontrados en hierba oscura, con una probabilidad del 1%.
+* Equipado en [[Garbodor]] salvajes, con una probabilidad del 5%.
+* Recompensa por completar una de las tareas de encuestas de la [[sede del centro de estadística]] en [[Ciudad Porcelana]].
+* En los [[Estadios (Ciudad Mayólica)|estadios]] de [[Ciudad Mayólica]], algunos entrenadores que reaparecen cada cierto tiempo la entregan al ser derrotados.
+* Aparece a la venta en el mercado de [[Ciudad Negra]] por 50.000{{PM}}, solo si ese día aparece el [[karateka]] Pascual en la ciudad (solo en Negro).
+* Es uno de los objetos que puede encontrar un Pokémon con la habilidad [[recogida]] (al nivel 1-20 con 1% de probabilidad de que la recoja).
+
+; [[Pokémon Negro 2 y Pokémon Blanco 2]]
+* Regalan una en el piso inferior de la [[Cueva Electrorroca]].
+* En el oeste de la [[Ruta 9 (Teselia)|Ruta 9]], después de atravesar toda la hierba.
+* Recompensa por completar una de las tareas de encuestas de la [[sede del centro de estadística]] en [[Ciudad Porcelana]].
+* Recompensa por superar algunas misiones del [[Festival Nexo]].
+* En los [[Estadios (Ciudad Mayólica)|estadios]] de [[Ciudad Mayólica]], algunos entrenadores que reaparecen cada cierto tiempo la entregan al ser derrotados.
+* Es uno de los objetos que pueden regalar una [[enfermera]], [[policía]] o [[preescolar]], dependiendo del final que haya tenido la película creada en los [[Estudios Cinematográficos Pokéwood]].
+* Equipada en [[Trubbish]] salvajes encontrados en hierba oscura, con una probabilidad del 1%.
+* Equipado en [[Garbodor]] salvajes, con una probabilidad del 5%.
+* Es uno de los objetos que puede encontrar un Pokémon con la habilidad [[recogida]] (al nivel 1-20 con 1% de probabilidad de que la recoja).
+
+; [[Pokémon X y Pokémon Y]]
+* Es un objeto común de encontrar que suele aparecer los martes en los basureros del [[Hotel Desolación]].
+* Como recompensa en [[Ciudad Luminalia]] tras un combate contra una [[modelo]].
+* Se encuentra en el huerto al sur de [[Pueblo Fresco]] (objeto oculto).
+* Equipado en [[Garbodor]] salvajes, con una probabilidad del 5%.
+* Es uno de los objetos que puede encontrar un Pokémon con la habilidad [[recogida]] (al nivel 1-20 con 1% de probabilidad de que la recoja).
+
+; [[Pokémon Rubí Omega y Pokémon Zafiro Alfa]]
+* Hay cuatro en el almacén de [[Malvamar]].
+* Es uno de los objetos que pueden entregar los [[amigos secretos]] de la [[Base secreta|superbase secreta]] con la técnica especial "cazatesoros".
+* Es uno de los objetos que puede encontrar un Pokémon con la habilidad [[recogida]] (al nivel 1-20 con 1% de probabilidad de que la recoja).
+
+; [[Pokémon Sol y Pokémon Luna|Pokémon Sol, Pokémon Luna]], [[Pokémon Ultrasol y Pokémon Ultraluna]]
+* Se encuentra en la [[Ruta 1 (Alola)|Ruta 1]], al final del camino del oeste detrás de las rocas que están al sur del [[Pueblo Lilii]] (se necesita la Pokémontura Tauros). 
+* Se encuentra junto a las cuevas de los [[Diglett de Alola]] al norte de la [[Ruta 5 (Alola)|Ruta 5]] (objeto oculto).
+* Se encuentra en la Caldera Remota de la [[Colina Dequilate]]. 
+* Se encuentra en una caja con un pico del [[Túnel Diglett]], al norte de la zona del combate contra el [[Team Skull]] (objeto oculto)
+* La entrega un hombre en la terminal del ferry de [[Ciudad Malíe]].
+* Un [[veraneante]] entrega seis en el [[Centro Pokémon]] de la [[Aldea Marina]] tras vencerle.
+* Se encuentra en el [[Cañón de Poni]], en una roca al norte de la [[mochilera]] Clara (objeto oculto).
+* La pueden dejar caer al debilitar o capturar a [[Wimpod]] salvajes en la [[Ruta 8 (Alola)|Ruta 8]], el [[Túnel del Volcán]], el [[Campos de Poni/Prado de Poni|Prado de Poni]] y el [[Arrecife de Poni]], después de haberlos [[Lugares especiales de aparición de Pokémon#Persecución|perseguido]].
+* Es uno de los objetos que [[Chris]] puede ofrecer en la [[Festi Plaza]] si se rechaza un nuevo puesto.
+* Es una de los posibles premios de la [[Festi Plaza#Tómbolas|tómbola]] "La fiebre del oro" de la [[Festi Plaza]].
+* Es uno de los objetos que se pueden obtener durante la misión "En pos del tesoro perdido" en el [[Poké Resort]].
+* Es uno de los objetos que puede encontrar un Pokémon con la habilidad [[recogida]] (la probabilidad de que la recoja al nivel 1-10 es del 5% y al nivel 11-20 es del 3%).
+
+; [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]]
+* Se encuentra en el [[Monte Moon]] sobre una elevación, en una sala cerrada accesible desde la escalera del centro del primer piso (Sótano 2).
+* Un miembro del [[Team Rocket]] la entrega da por derrotar a todos los entrenadores del [[Puente Pepita]], al que posteriormente también se debe derrotar.
+* Se encuentra en el [[S. S. Anne]] en el cuarto camarote desde la izquierda.
+* Se encuentra enla [[Ruta 17 (Kanto)|Ruta 17]] en la hierba alta de la zona sur.
+* Se encuentra en [[Ciudad Azulona]] en una habitación en el techo del Edificio Azulona.
+* Se encuentra en la [[Torre Pokémon]] en la esquina noreste del cuarto piso.
+* Se encuentra en [[Silph S. A.]] en el pasillo de la derecha de la quinta planta.
+* Se encuentra oculta en la [[Vía Subterránea]].
+* Se encuentra en la [[Guarida Rocket]] en el sótano 2 al noreste del laberinto.
+
+; [[Pokémon Espada y Pokémon Escudo]]
+* Como recompensa al ganar una [[incursión Dinamax]] en la [[Pradera Radiante]], el [[Lago Axew (este)]], el [[Lago Axew (oeste)]], el [[Ojo de Axew]], el [[Lago Milotic (sur)]], el [[Lago Milotic (norte)]], la [[Ribera de Pistón]], el [[Valle Entrepuentes]], la [[Llanura Pétrea]], la [[Cuenca Polvorienta]], el [[Espejo del Gigante]], la [[Cornisa de Artejo]], el [[Gorro del Gigante]] y el [[Lago del Enfado]].
+* Es uno de los objetos que puede encontrar un Pokémon con la habilidad [[recogida]] (al nivel 21-100 con 3% de probabilidad de que la recoja).
+
+; [[Pokémon Diamante Brillante y Pokémon Perla Reluciente]]
+* El hombre de la [[Ruta 229]] que está oculto bajo unos árboles, entrega dos pepitas.
+* Es uno de los objetos que puede encontrar un Pokémon con la habilidad [[recogida]] (la probabilidad de que la recoja al nivel 21-30 es del 3%, al nivel 31-70/81-90 es del 4% y al nivel 71-80/91-100 es del 5%).
+
+; [[Leyendas Pokémon: Arceus]]
+* Se obtiene como recompensa por completar la [[Lista de peticiones de Leyendas Pokémon: Arceus#Petición 26: Revienta los globos|petición 26: Revienta los globos]].
+* Se obtiene como recompensa por completar la [[Lista de peticiones de Leyendas Pokémon: Arceus#Petición 47: Pinchaglobos en la costa|petición 47: Pinchaglobos en la costa]].
+* Se obtiene como recompensa por completar la [[Lista de peticiones de Leyendas Pokémon: Arceus#Petición 79: Pinchaglobos en la tundra|petición 79: Pinchaglobos en la tundra]].
+* Se obtiene como recompensa por completar la [[Lista de peticiones de Leyendas Pokémon: Arceus#Petición 105: La prueba final del pinchaglobos|petición 105: La prueba final del pinchaglobos]].
+* [[Jara]], [[Ortiga]] y [[Zarza]] dejan caer 4 pepitas cada vez que son derrotadas al encontrarlas aleatoriamente por todo Hisui (después de completar la historia principal).
+* Es una de las posibles recompensas por participar en un [[reto onírico]].
+
+; [[Pokémon Escarlata y Pokémon Púrpura]]
+* Se pueden obtener como recompensa de [[Teraincursión|Teraincursiones]] de 3, 4, 5, 6 y 7 estrellas.
+* Se pueden obtener 1 o 3 pepitas como recompensa por ganar una [[Gran Pugna Académica]].
+* Es uno de los objetos que puede encontrar un Pokémon con la habilidad [[recogida]] (al nivel 21-100 con 5% de probabilidad de que la recoja).
+* Se obtienen 3 como recompensa por completar todos los niveles del [[Juego del Cazaogros]] en dificultad fácil por primera vez. {{LMT}}
+* Se puede fabricar en la [[impresora de objetos]] de la [[Sala del Club de la Liga]]. {{EDI}}
+
+; [[Leyendas Pokémon: Z-A]]
+* Se obtiene como recompensa por completar la [[misión secundaria|misión secundaria 006: Mi estilo: la distancia]].
+* Son los objetos valiosos que se pueden entregar a los [[Niño bien|Niños bien]] en [[Luminalia Dimensional]] tras derrotarlos. {{MD}}
+=== En otros videojuegos ===
+; [[Pokémon Colosseum]]
+* Es uno de los objetos que puede encontrar un Pokémon con la habilidad [[recogida]] (con 10% de probabilidad de que la recoja).
+
+; [[Pokémon XD: Tempestad oscura]]
+* Es uno de los objetos que puede encontrar un Pokémon con la habilidad [[recogida]] (al nivel 1-20 con 1% de probabilidad de que la recoja).
+
+== En el anime ==
+=== Serie principal ===
+[[Archivo:EP1016 Pepita.png|thumb|Pepita de Oro en el [[anime]].]]
+La '''Pepita de Oro''' aparece en {{EP|1016}}, siendo encontrada por un chico a la orilla de un lago, pero aparece [[Rapú/Rapooh]] y se la roba.
+{{-}}
+
+=== Evoluciones Pokémon ===
+[[Archivo:EVO08 Pepita.png|thumb|Pepita de Oro en [[Evoluciones Pokémon]].]]
+La '''Pepita de Oro''' aparece en ''[[EVO08|El descubrimiento]]'' de [[Evoluciones Pokémon]], siendo el objeto que lleva el entrenador misterioso en el [[Puente Pepita]].
+
+== En otros idiomas ==
+* '''Alemán:''' Nugget
+* '''Chino simplificado:''' {{idioma|zh|金珠|Jīnzhū}}
+* '''Chino tradicional:''' {{idioma|zh|金珠|Jīnzhū}}
+* '''Coreano:''' {{idioma|ko|금구슬|Geum Guseul}}
+* '''Francés:''' Pépite
+* '''Italiano:''' Pepita
+
+== Anotaciones ==
+<references />
+
+{{Objetos valiosos}}
+
+[[de:Nugget]]
+[[en:Nugget]]
+[[fr:Pépite]]
+[[it:Pepita]]
+[[ja:きんのたま]]
+[[zh:金珠（道具）]]

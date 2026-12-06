@@ -1,0 +1,936 @@
+{{Artículo destacado beta}}
+{{Cuadro Pokémon
+| nombre = Charmander
+| nombrejaponés = {{ja|ヒトカゲ|Hitokage}} (Hitokage)
+| númeronacional = 004
+| nacionalanterior = Venusaur
+| nacionalsiguiente = Charmeleon
+| númerojohto = 229
+| johtoanterior = Venusaur
+| johtosiguiente = Charmeleon
+| númerojohto2 = 234
+| johtoanterior2 = Venusaur
+| johtosiguiente2 = Charmeleon
+| númerokalos = 083
+| zonakalos = Centro
+| kalosanterior = Venusaur
+| kalossiguiente = Charmeleon
+| númerogalar = 378
+| galaranterior = Arctovish
+| galarsiguiente = Charmeleon
+| númeropaldea3 = 167
+| paldeaanterior3 = Venusaur
+| paldeasiguiente3 = Charmeleon
+| númeroza = 151
+| zaanterior = Venusaur
+| zasiguiente = Charmeleon
+| pronunciación = /char.'man.der/<ref>Según la [[Pokédex 3D Pro]].</ref>
+| categoría = Lagartija
+| tipo1 = Fuego
+| habilidad1 = [[Mar de Llamas/Mar Llamas]]
+| habilidad3 = [[Poder Solar]]
+| peso = 8,5
+| altura = 0,6
+| grupohuevo1 = Monstruo
+| grupohuevo2 = Dragón
+| macho = 87,5
+| hembra = 12,5
+| generación = Primera
+| forma corporal = 6
+| color = Rojo
+}}
+
+'''Charmander''' ('''{{ja|ヒトカゲ|Hitokage}} ''Hitokage''''' en japonés) es un Pokémon de [[tipo Fuego]] introducido en la [[primera generación]]. Es uno de los tres [[Pokémon inicial]]es que pueden elegir los [[Entrenador Pokémon|entrenadores]] que empiezan su [[Aventura Pokémon|aventura]] en la [[región]] de [[Kanto]], junto a [[Bulbasaur]] y [[Squirtle]].
+
+== Etimología ==
+* Su nombre proviene de las palabras inglesas ''charcoal'' (carbón) y ''salamander'' ([[wikipedia:es:Salamandra (mitología)|salamandra]]).
+* Su nombre japonés, Hitokage, procede de 火 ''hi'' (fuego) y 蜥蜴 ''tokage'' (lagarto).
+* Su nombre francés, Salamèche, procede de las palabras francesas ''salamandre'' (salamandra) y ''mèche'' (mecha).
+* Su nombre alemán, Glumanda, procede de ''glut'' (brillar) y ''salamander'' ([[wikipedia:es:Salamandra (mitología)|salamandra]])
+
+== Biología ==
+[[Archivo:Charmander expulsando llamas.png|miniaturadeimagen|izquierda|Un Charmander saludable expulsa fuertes llamaradas de su cola.]]
+Charmander es un pequeño monstruo bípedo parecido a un lagarto. Sus características de fuego son resaltadas por su color de piel anaranjado y su cola, cuya punta está envuelta en llamas. Charmander y sus evoluciones, [[Charmeleon]] y [[Charizard]], tienen una pequeña llama en la punta de sus colas desde que nacen. La intensidad con la que ésta arde es un indicador del estado de salud y emocional de este Pokémon: si la llama arde con mucha fuerza, indica que está completamente sano, y si arde muy levemente, significa que se encuentra débil. El Pokémon podría morir si la llama de su cola se apaga. Cuando son bebés aún no están familiarizados con el fuego, pudiendo llegar a quemarse a sí mismos.
+
+Viven en grupos, cuidando las llamas de sus colas entre sí. Prefieren los lugares silenciosos y rocosos. En estos lugares, si se presta mucha atención, se puede llegar a escuchar el tenue chisporroteo de su llama. Los lugares secos y cálidos son mejores para ellos, por lo que frecuentemente son encontrados en cuevas o en las cercanías de volcanes y montañas. En la lluvia es fácil reconocerlos por el vapor que emana de su cola, la cual seguirá ardiendo aunque se moje un poco. Al dormir usan su cola para calentarse.
+{{-|left}}
+
+=== Diferencia de sexo ===
+{{Diferencia de sexo|Charmander|No}}
+
+== Evolución ==
+Charmander [[Evolución|evoluciona]] a [[Charmeleon]] al nivel 16. Charmeleon evoluciona a [[Charizard]] al nivel 36. Charizard no evoluciona.
+
+{| class="evolucion"
+|-
+| [[Archivo:Charmander.png|75px|Charmander]]<br>Charmander
+| class="flecha" | Nivel 16
+| [[Archivo:Charmeleon.png|110px|Charmeleon]]<br>[[Charmeleon]]
+| class="flecha" | Nivel 36
+| [[Archivo:Charizard.png|170px|Charizard]]<br>[[Charizard]]
+|}
+
+== Otros datos ==
+
+{{Otros datos
+| generación = 1
+<!-- Videojuegos principales -->
+| exp = 1.059.860
+| valoración = parabólico
+| ratioC = 45
+| amistad = 50 (70 antes de la [[octava generación]])
+| eclosión = 5120
+| hábitat = Montaña
+| objeto = [[Bayamarga]] (intercambiado de la [[primera generación]] a {{OPC}})
+<!-- Pokéthlon -->
+| velocidad = 3
+| poder = 5
+| técnica = 4
+| resistencia = 3
+| salto = 3
+<!-- Pokémon Ranger -->
+| nfloresta = 140
+| nalmia = R-137
+| noblivia = R-206
+| mcfloresta = Quemar [[Archivo:Movimiento de campo quemar.svg]]
+| mcalmia = Quemar [[Archivo:Movimiento de campo quemar de potencia 1.png]]
+| mcoblivia = Quemar [[Archivo:Movimiento de campo quemar de potencia 1.png]]
+| pokéayuda1 = Fuego
+| pokéayuda2 = Fuego
+| pokéayuda3 = Fuego
+| grupo1 = Fuego 
+| grupo2 = Fuego
+| grupo3 = Fuego
+<!-- Pokémon Mundo Misterioso -->
+| masa = 1
+| ratioR1 = 11.7%
+| ratioR2 = 8.2% 
+| gci = C
+<!-- Pokémon GO -->
+| pokémonGO = Sí
+| ataqueGO = 116
+| defensaGO = 93
+| PSGO = 118
+| pcmáx = 1.108
+| discompañero = 3 
+| caramelos1 = 25/22<ref>Si ha sido purificado</ref>
+| ataquerápido = [[Arañazo]], [[Brasas/Ascuas]]
+| ataquecargado = [[Lanzallamas]], [[Carga de Fuego/Nitrocarga]], [[Golpe de Fuego/Pirotecnia]]
+}}
+
+== Descripción Pokédex ==
+{{Pokédex
+| generación = 1
+| rojoyazul = Prefiere los sitios calientes. Dicen que cuando llueve sale vapor de la punta de su cola.
+| amarillo = La llama en la punta de su cola chisporrotea al arder. Sólo se oye en lugares silenciosos.
+| oro = La llama de su cola indica su fuerza vital. Si está débil, la llama arderá más tenue.
+| plata = La llama de su cola indica la fuerza vital de Charmander. Será brillante si está sano.
+| cristal = Si está sano, la llama que tiene en la cola arderá vigorosamente, aunque se le moje un poco.
+| rubí = La llama que tiene en la punta de la cola arde según sus sentimientos. Llamea levemente cuando está alegre y arde vigorosamente cuando está enfadado.
+| zafiro = rubí
+| esmeralda = rubí
+| rojofuego = Este Pokémon nace con una llama en la punta de la cola. Si la llama se apagara, el Pokémon se debilitaría.
+| verdehoja = Prefiere los sitios cálidos. Dicen que cuando llueve le sale vapor de la punta de la cola.
+| diamante = La llama de la punta de su cola indica su salud. Si Charmander está sano, arderá con más fuerza.
+| perla = diamante
+| platino = diamante
+| oro heartgold = oro
+| plata soulsilver = La llama de su cola indica la fuerza de Charmander. Será brillante si está sano.
+| negro = diamante
+| blanco = diamante
+| negro 2 = diamante
+| blanco 2 = diamante
+| x = plata
+| y = rojofuego
+| rubí omega = rubí
+| zafiro alfa = rubí
+| lgpe = En lugares silenciosos se puede oír el débil chisporroteo de la llama que le arde en la punta de la cola.
+| espada = Prefiere las cosas calientes. Dicen que cuando llueve le sale vapor de la punta de la cola.
+| escudo = Este Pokémon nace con una llama en la punta de la cola. Si se le apagara, fallecería.
+| diamante brillante = La llama de la punta de la cola es un indicador de su salud. Si Charmander está sano, arderá con más fuerza.
+| perla reluciente = diamante brillante
+| escarlata = oro
+| púrpura = Si está sano, la llama de la punta de su cola arderá vigorosamente, aunque se le moje un poco.
+| leyendas ZA = {{N|La llama de la cola indica la fuerza vital de Charmander. Esta arderá vigorosamente si está sano.|La llama de la cola indica la fuerza vital de Charmander. Arderá vigorosamente si está sano.}}
+| stadium = Los recién nacidos tienen colas llameantes. Se dice que los bebés, no familiarizados con el fuego, se queman a sí mismos.
+| stadium 2 = '''Pokémon Oro insertado''': La llama de su cola indica la fuerza vital de Charmander. Será brillante si está sano.
+'''Pokémon Plata insertado''': La llama de su cola indica su fuerza vital. Si está débil, la llama arderá más tenue.
+| go = {{N|La llama que tiene en la punta de la cola arde según sus sentimientos. Llamea levemente cuando Charmander está alegre y arde vigorosamente cuando está enfadado.|La llama que tiene en la punta de la cola arde según sus sentimientos. Llamea levemente cuando está alegre y arde vigorosamente cuando está enfadado.}}
+| ranger = Charmander se sacude el escupir fuego. Es la viva imagen de la vitalidad.
+| ranger2 = Ataca escupiendo brasas.
+| new snap = Los Charmander viven en grupos, cuidando de que no se apaguen las llamas de las colas de sus compañeros. Si ves a uno solo, busca a los demás, que no andarán muy lejos.
+| masters = rubí
+| sleep = Se cree que, cuando se acurruca para dormir, se vale de la llama de la cola para calentarse. En las noches en calma, si se presta atención, se puede oír el tenue crepitar del fuego.
+| pokopia = púrpura
+}}
+
+=== En el anime ===
+{{DA/Encabezado}}
+{{DA/Descripción|Ash|011|ES = Charmander. Una llama arde en el extremo de su cola desde que nace. Se dice que un Charmander muere si su llama deja de arder.|HA = Charmander. Una flama arde en la punta de su cola desde su nacimiento. Se dice que el Charmander muere si su flama llega a apagarse.}}
+{{DA/Descripción|Ash|778|ES = Charmander, el Pokémon lagartija. La salud de Charmander puede medirse por la punta de su cola que arde intensamente cuando goza de buena salud.|HA = Charmander, el Pokémon lagarto. La salud de Charmander puede medirse por la flama en la punta de su cola, la cual arde intensamente cuando tiene buena salud.}}
+{{DA/Descripción|Serena|843|ES = Charmander, el Pokémon lagartija. Si el extremo de la cola de Charmander arde con fuerza, significa que goza de buena salud.|HA = Charmander, el Pokémon lagartija. Cuando la punta de la cola de Charmander brilla intensamente, eso indica que tiene salud.|Última=Sí}}
+{{DA/Fin}}
+
+== Localización ==
+{{Localización
+| generación = 1
+| rojo = * '''Especial''': Es uno de los [[Pokémon iniciales]] que puedes conseguir al inicio de la aventura. Te da a elegir el [[profesor Oak]] en su laboratorio de [[pueblo Paleta]]. Solo uno, al nivel 5.
+* '''Especial''': Regalo entregado al azar de [[Pokémon Stadium]] tras derrotar al [[Alto Mando]].
+| azul = rojo
+| azulJP = rojo
+| amarillo = * '''Especial''': Te lo entrega un chico en la [[Ruta 24 (Kanto)|ruta 24]], arriba del puente pepita, al norte de [[Ciudad Celeste]]. Solo uno, al nivel 10.
+* '''Especial''': Regalo entregado al azar de [[Pokémon Stadium]] tras derrotar al [[Alto Mando]].
+| oro = * '''[[Intercambio de Pokémon|Intercambiar]]''': de [[Pokémon Rojo y Azul|Rojo, Azul]] o [[Pokémon Amarillo|Amarillo]].
+| plata = oro
+| cristal = oro
+| rubí = * '''[[Intercambio de Pokémon|Intercambiar]]''': de [[Pokémon Rojo Fuego y Pokémon Verde Hoja|Rojo Fuego o Verde Hoja]].
+| zafiro = rubí
+| esmeralda = rubí
+| rojofuego = * '''Especial''': Es uno de los [[Pokémon iniciales]] que puedes conseguir al inicio de la aventura. Te da a elegir el [[profesor Oak]] en su laboratorio de [[pueblo Paleta]]. Solo uno, al nivel 5.
+| verdehoja = rojofuego
+| diamante = * '''[[Intercambio de Pokémon|Intercambiar]]''': de [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Oro HeartGold o Plata SoulSilver]].
+* '''[[Parque Compi]]''': [[Zona pradera]].
+| perla = diamante
+| platino = diamante
+| oro heartgold = * '''Especial''': Se puede elegir entre los otros [[Pokémon iniciales]] de [[Kanto]] en el laboratorio del [[profesor Oak]] de [[Pueblo Paleta]]. Solo después de haber conseguido las 16 medallas de [[Johto]] y [[Kanto]] y haber vencido a [[Rojo (personaje)|Rojo]] en el [[Monte Plateado]]. Solo uno, al nivel 5.
+* '''[[Parque Compi]]''': [[Zona pradera]].
+| plata soulsilver = oro heartgold
+| negro = * '''[[Lista de eventos del Pokémon Global Link|Evento]]''': Con la habilidad [[Poder Solar]].
+* '''[[Pokétransfer]]''': Transferir desde [[Pokémon Diamante y Perla|Diamante, Perla]], [[Pokémon Platino|Platino]], [[Pokémon Oro HeartGold y Plata SoulSilver|Oro HeartGold o Plata SoulSilver]].
+| blanco = negro
+| negro 2 = negro
+| blanco 2 = negro
+| x = * '''Especial''': Es uno de los [[Pokémon iniciales]] de [[Kanto]] que te da a elegir el [[profesor Ciprés]] cuando lo derrotas en [[Ciudad Luminalia]]. Solo uno, al nivel 10.
+*'''Safari Amistad''': Posible captura en safaris de [[tipo Fuego]]
+| y = x
+| rubí omega = * '''[[Banco de Pokémon]]''': Transferir desde [[Pokémon X y Pokémon Y]]
+| zafiro alfa = rubí omega
+| sol = * '''[[Banco de Pokémon]]''': Transferir desde [[Pokémon X y Pokémon Y]]
+| luna = sol
+| ultrasol = *'''[[Escáner insular]]:''' [[Ruta 3 (Alola)|Ruta 3]] (domingo)
+| ultraluna = ultrasol
+| lgp = * '''[[Pokémon salvaje|Salvaje]]:''' [[Ruta 3 (Kanto)|Ruta 3]], [[Ruta 4 (Kanto)|Ruta 4]] y [[Túnel Roca]], más probable con uso de [[colonia]] y/o alta [[racha de capturas]]
+* '''Especial:''' Lo entrega un chico en la [[Ruta 24 (Kanto)|Ruta 24]], si se han capturado 50 o más Pokémon
+* '''Especial''': '''[[GO Park]] Transferir desde [[Pokémon GO]]
+| lge = lgp
+| espada = * '''[[Incursión Dinamax|Incursiones Dinamax]]''': [[Cornisa de Artejo#Nido al sur|Cornisa de Artejo, nido al sur]] y [[Lago del Enfado#Nido al oeste|Lago del Enfado, nido al oeste]].
+* '''Especial:''' Lo regala [[Lionel]] en su casa de [[Pueblo Yarda]], tras vencer en la [[Liga Pokémon (Galar)|Liga Pokémon]] (solo uno, posee factor Gigamax)
+| escudo = espada
+| diamante brillante = * '''[[Grutas del Subsuelo]]''': [[Cueva Magma]], [[Caverna Typhlosion]] y [[Cueva Caldarena]]
+| perla reluciente = diamante brillante
+| escarlata = * '''[[Pokémon salvaje|Salvaje]]:''' [[Área Árida]] {{EDI}}, tras aclimatar la zona desde el ordenador de la [[Sala del Club de la Liga]]
+| púrpura = escarlata
+| leyendas ZA = * '''[[Pokémon salvaje|Salvaje]]:''' [[zona salvaje 20]]. [[Zona salvaje dimensional (1 estrella)]], [[Zona salvaje dimensional (2 estrellas)]], [[Zona salvaje dimensional (3 estrellas)]], [[Zona salvaje dimensional (4 estrellas)]] y [[Zona salvaje dimensional (5 estrellas)]] {{MD}}
+* '''Especial''': Es uno de los [[Pokémon inicial]]es de [[Kanto]] que da a elegir [[Mable]] durante la [[Misión secundaria|misión secundaria 022: La llamada de Mable]] (solo uno)
+}}
+
+=== Otros videojuegos ===
+{{Localización en otros videojuegos
+| generación = 1
+| mm1 = *'''[[Pokémon inicial]]''': Chico = Naturaleza fuerte, Chica = Naturaleza audaz. Elegir como acompañante.
+*'''[[Pokémon salvaje|Salvaje]]''': [[Campo de Fuego]] (P5-P8).
+*'''[[Zonas de recreo|Zona de recreo]]''': [[Zonas de recreo#Monte Partido|Monte Partido]].
+| mm2 = *'''[[Pokémon inicial]]''': Chico = Naturaleza Dócil, Chica = Naturaleza Valiente o elegir como acompañante.
+*'''[[Pokémon salvaje|Salvaje]]''': [[Cráter Oscuro]] (P1-P10), [[Volcán Gigante]] (P1-P19).
+| mmm = * Se une automáticamente en un [[Café Pokémon]], después del epílogo.
+| ranger = * [[Reliquia Selva]].
+| ranger2 = * [[Escuela Ranger]] (Después de que encalle el [[carguero]] en la [[Guía de Pokémon Ranger: Sombras de Almia#Octava misión: Encuentra a Barlow|octava misión]]).
+* [[Cueva Volcán]].
+| ranger3 = * [[Volcán Fascuas]].
+| link = *Modo Aventura: [[Gran almacén 5]] y Base Sr. Who.
+*Nivel infinito 11, 40, 58 y 87.
+| linkbattle = * Senda Tizona (Fase 02).
+| shuffle = * [[Bahía Blanca]] - Fase 4
+* [[Lista de fases de Pokémon Shuffle#Salón Cerúleo|Salón Cerúleo]] - Fase 406.
+| colosseum = 
+| xd = 
+| pinball = * [[Pueblo Paleta]] (Tablero Rojo).
+| snap = * [[Volcán (Snap)|Volcán]].
+| channel = * [[Monte Nevado]].
+| pokepark = * [[Zona Magma]]. Para que se una a ti debes ganarle en una batalla.
+| conquest = * [[Pokémon salvaje]]: En la [[Instalaciones#Cueva|cueva]] y [[Instalaciones#Roca flotante|roca flotante]] de [[Ignis]].
+| rumble = * [[Fundición Llameante]]: Modo Normal, Rangos C y A
+| rumble3ds = * [[Valle de la Primavera Eterna]]: Zona Caverna
+| rumbleu = * [[Portal de los Sueños]]: Bailando con fuego
+| rumbleworld = * [[Cerro del Alto Horno]] (Entrada, centro y fondo)
+| rumblerush = * [[Tutorial de Pokémon Rumble Rush|Tutorial]], [[Mar de Charizard (Isla de Charizard)]], [[Mar de Jirachi]], [[Mar de Gengar]], [[Mar de Mewtwo]], [[Mar de Butterfree]], [[Mar de Charizard (La isla de Charizard y Lugia)]] y [[Mar de Bulbasaur]].
+| picross = * [[Lista de niveles de Pokémon Picross#Zona 05|Zona 05]]: Nivel 05-03
+| aventuraentreteclas = Pico de la H y Museo Bloq Mayús
+| new snap = * Volcán Laviscoso
+| quest = * '''[[Cocina en Pokémon Quest|Atraído mediante una de estas recetas]]:''' Sopa rodacubo, Rodagú rojo, Rodacaldo ardiente.
+| smile = * Volcán
+| sleep = * [[Isla Verdegal]].
+* [[Cueva Pardagrís]].
+}}
+
+=== Eventos ===
+En los siguientes eventos se ha repartido un Charmander:
+
+{| class="tabpokemon" style="text-align: center; margin: auto;"
+|- class="enlacesblancos"
+! Generación
+! Juego
+! Evento
+! Región
+! Fechas
+|-
+| {{gen|2}}
+| {{OPC}}
+| [[Lista de eventos de la segunda generación#Pokémon Center New York: Evento de huevos Pokémon (Iniciales de Kanto)|Charmander de huevo de Pokémon Center New York]]
+| América
+| Del 28 de diciembre de 2001 al 31 de enero de 2002<br>Del 17 de enero de 2003 al 23 de enero de 2003
+|-
+| {{gen|6}}
+| {{ROZA}}
+| [[Lista de eventos de la sexta generación#Iniciales de Kanto VGC2016|Iniciales de Kanto VGC2016]]
+| América
+| Del 19 al 21 de agosto del 2016
+|}
+
+== Movimientos ==
+Charmander puede aprender los siguientes [[movimiento]]s:
+
+=== Subiendo de nivel ===
+
+<tabbertransclude>
+Anexo:Charmander/Movimientos por nivel/LPZA|Leyendas: Z-A
+Anexo:Charmander/Movimientos por nivel/EP|Escarlata y Púrpura
+Anexo:Charmander/Movimientos por nivel/DBPR|Diamante Brillante y Perla Reluciente
+Anexo:Charmander/Movimientos por nivel/G8|Espada y Escudo
+Anexo:Charmander/Movimientos por nivel/LGPE|Let's Go, Pikachu! y Let's Go, Eevee!
+Anexo:Charmander/Movimientos por nivel/SLUSUL|Sol, Luna, Ultrasol y Ultraluna
+Anexo:Charmander/Movimientos por nivel/G6|X, Y, Rubí Omega y Zafiro Alfa
+Anexo:Charmander/Movimientos por nivel/G5|Negro, Blanco, Negro 2 y Blanco 2
+Anexo:Charmander/Movimientos por nivel/G4|Diamante, Perla, Platino, Oro HeartGold y Plata SoulSilver
+Anexo:Charmander/Movimientos por nivel/RFVH|Rojo Fuego y Verde Hoja
+Anexo:Charmander/Movimientos por nivel/RZE|Rubí, Zafiro y Esmeralda
+Anexo:Charmander/Movimientos por nivel/G2|Oro, Plata y Cristal
+Anexo:Charmander/Movimientos por nivel/G1|Rojo, Verde, Azul y Amarillo
+</tabbertransclude>
+
+=== MT, DT y MO ===
+{{Pokémon aprendizaje MT
+| gen1 = MT01, MT03, MT05, MT06, MT08, MT09, MT10, MT17, MT18, MT19, MT20, MT23, MT28, MT31, MT32, MT33, MT34, MT38, MT39, MT40, MT44, MO01, MO04
+| gen2 = MT01, MT02, MT03, MT06, MT08, MT10, MT11, MT13, MT17, MT20, MT21, MT23, MT24, MT27, MT28, MT31, MT32, MT34, MT35, MT38, MT39, MT40, MT44, MT45, MT48, MT49, MO01, MO04
+| gen3 = MT01, MT02, MT06, MT10, MT11, MT17, MT21, MT23, MT27, MT28, MT31, MT32, MT35, MT38, MT40, MT42, MT43, MT44, MT45, MT50, MO01, MO04, MO06
+| gen4 = MT01, MT02, MT06, MT10, MT11, MT17, MT21, MT23, MT27, MT28, MT31, MT32, MT35, MT38, MT39, MT40, MT42, MT43, MT44, MT45, MT50, MT56, MT58, MT61, MT65, MT75, MT78, MT80, MT82, MT83, MT87, MT90, MO01, MO04, MO06
+| gen5 = MT01, MT02, MT06, MT10, MT11, MT17, MT21, MT27, MT28, MT31, MT32, MT35, MT38, MT39, MT40, MT42, MT43, MT44, MT45, MT48, MT49, MT50, MT56, MT59, MT61, MT65, MT75, MT80, MT87, MT90, MT94, MO01, MO04
+| gen6 = MT01, MT02, MT06, MT10, MT11, MT17, MT21, MT27, MT28, MT31, MT32, MT35, MT38, MT39, MT40, MT42, MT43, MT44, MT45, MT48, MT49, MT50, MT56, MT59, MT61, MT65, MT75, MT80, MT87, MT88, MT90, MT94XY, MT94ROZA, MT98, MT100, MO01, MO04, MO06
+| gen7 = MT01, MT02, MT06, MT10, MT11, MT17, MT21, MT27, MT31, MT32, MT35, MT38, MT39, MT40, MT42, MT43, MT44, MT45, MT48, MT49, MT50, MT56, MT61, MT65, MT75, MT80, MT87, MT88, MT90, MT100
+| lgpe = MT01, MT05, MT07, MT08, MT09, MT10, MT11, MT12, MT13, MT15, MT19, MT22, MT23, MT27, MT31, MT34, MT37, MT39, MT46
+| gen8 = MT00, MT01, MT03, MT05, MT13, MT15, MT21, MT22, MT24, MT25, MT26, MT31, MT34, MT37, MT38, MT39, MT40, MT41, MT43, MT46, MT48, MT59, MT65, MT68, MT76, MT78, MT94, DT00, DT01, DT02, DT15, DT20, DT24, DT26, DT27, DT31, DT32, DT36, DT43, DT47, DT51, DT55, DT62, DT85
+| dbpr = MT01, MT02, MT10, MT11, MT17, MT23, MT28, MT31, MT32, MT35, MT38, MT39, MT40, MT42, MT44, MT45, MT50, MT54, MT56, MT58, MT59, MT61, MT65, MT75, MT80, MT82, MT87, MT90, MT93, MT96, MT98
+| gen9 = MT001, MT006, MT007, MT008, MT024, MT025, MT031, MT032, MT036, MT038, MT043, MT044, MT047, MT049, MT055, MT057, MT058, MT061, MT066, MT067, MT068, MT070, MT078, MT085, MT086, MT088, MT100, MT103, MT107, MT108, MT115, MT118, MT125, MT130, MT141, MT144, MT156, MT157, MT158, MT165, MT171, MT172, MT192, MT193, MT207, MT222
+| lpza = MT002, MT005, MT010, MT012, MT014, MT017, MT023, MT025, MT027, MT028, MT029, MT030, MT033, MT035, MT036, MT038, MT050, MT057, MT061, MT062, MT068, MT072, MT075, MT085, MT087, MT093, MT102, MT104, MT109, MT114, MT120, MT122
+}}
+
+=== Tutor ===
+Con la ayuda de un [[tutor de movimientos]] Charmander es capaz de aprender:
+
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | {{gen|2}}
+! class="edicion unsortable" | {{gen|3}}
+! class="edicion unsortable" | {{gen|4}}
+! class="edicion unsortable" | {{gen|5}}
+! class="edicion unsortable" | {{gen|6}}
+! class="edicion unsortable" | {{gen|7}}
+! class="edicion unsortable" | {{gen|8}}
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| {{C}} || || || || || ||
+| [[Lanzallamas]]
+| {{t|fuego}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| || {{RFVH}}/{{E}} || || || || ||
+| [[Avalancha]]
+| {{t|roca}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || {{RFVH}}/{{E}} || || || || ||
+| [[Contraataque]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || {{RFVH}}/{{E}} || || || || ||
+| [[Danza espada]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+|-
+| || {{RFVH}}/{{E}}/{{XD}} || || || || ||
+| [[Doble filo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || {{RFVH}}/{{E}}/{{XD}} || || || || ||
+| [[Golpe cuerpo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || {{RFVH}}/{{E}} || || || || ||
+| [[Megapuño]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || {{RFVH}}/{{E}} || || || || ||
+| [[Megapatada]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || {{RFVH}}/{{E}}/{{XD}} || || || || ||
+| [[Mimético]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || {{RFVH}}/{{E}}/{{XD}} || || || || ||
+| [[Sísmico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || {{RFVH}}/{{E}}/{{XD}} || || || || ||
+| [[Sustituto]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || {{E}} || || || || ||
+| [[Aguante]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| || {{E}} || {{Pt}}/{{HGSS}} || || || ||
+| [[Bofetón lodo]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| || {{E}}/{{XD}} || || || || ||
+| [[Contoneo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || {{E}} || {{Pt}}/{{HGSS}} || || || ||
+| [[Corte furia]]
+| {{t|bicho}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || {{E}} || || || || ||
+| [[Puño dinámico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || {{E}} || {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Puño fuego]]
+| {{t|fuego}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || {{E}} || {{Pt}}/{{HGSS}} || || || ||
+| [[Rapidez]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| || {{E}} || || || || ||
+| [[Rizo defensa]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || {{E}} || {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| || {{E}} || || {{N2B2}} || || ||
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| || || {{Pt}}/{{HGSS}} || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Onda ígnea]]
+| {{t|fuego}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| || || {{HGSS}} || || || ||
+| [[Golpe cabeza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| || || || {{NB}}/{{N2B2}} || {{XY}}/{{ROZA}} || {{SL}}/{{USUL}} || {{EpEc}}
+| [[Voto fuego]]
+| {{t|fuego}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| || || || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Cola férrea]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || || || {{N2B2}} || || ||
+| [[Enfado]]
+| {{t|dragón}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || || || {{N2B2}} || {{ROZA}} || {{USUL}} ||
+| [[Puño trueno]]
+| {{t|eléctrico}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| || || || || {{ROZA}} || {{USUL}} ||
+| [[Pulso dragón]]
+| {{t|dragón}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| || || || || {{ROZA}} || {{USUL}} ||
+| [[Puño certero]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|}
+
+=== Movimientos de huevo ===
+Mediante cría, Charmander puede nacer con los siguientes [[Movimiento de huevo|movimientos de huevo]]. En la tabla solo se indica el primer Pokémon de la cadena evolutiva que aprende el movimiento, pero Charmander también puede heredar el movimiento de sus evoluciones, en caso de tenerlas:
+
+{| class="movhuevo sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | {{gen|2}}
+! class="edicion unsortable" | {{gen|3}}
+! class="edicion unsortable" | {{gen|4}}
+! class="edicion unsortable" | {{gen|5}}
+! class="edicion unsortable" | {{gen|6}}
+! class="edicion unsortable" | {{gen|7}}
+! class="edicion unsortable" | {{gen|8}}
+! class="edicion unsortable" | {{gen|9}}
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+! class="ejemplo unsortable" | Padres
+|-
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+| [[Tambor]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+| [[Snorlax]], [[Kommo-o]]; ''[[hierba copia]]''
+|-
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+| [[Poder pasado]]
+| {{t|roca}}
+| {{clase|especial}}
+| {{cualidad|dureza}}
+| [[Cranidos]], [[Shieldon]], [[Tyrunt]], [[Amaura]]; ''[[hierba copia]]''<br>Cadenas de cría{{Sup/8|EpEc}}: [[Lapras]]
+|-
+| ✔ || ✔ || ✔ || || || || ||
+| [[Avalancha]]
+| {{t|roca}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+| [[Larvitar]]
+|-
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+| [[Mordisco]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+| [[Squirtle]], [[Ekans]], [[Gyarados]], [[Snorlax]], [[Totodile]], [[Larvitar]], [[Loudred]], [[Trapinch]], [[Seviper]], [[Bagon]], [[Turtwig]], [[Gible]], [[Axew]], [[Druddigon]], [[Deino]], [[Tyrunt]], [[Bergmite]], [[Noibat]], [[Chewtle]], [[Dreepy]], [[Frigibax]]; ''[[hierba copia]]''
+|-
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔{{sup/8|DBPR}} ||
+| [[Paliza]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+| [[Nidoran♂]], y a su vez de [[Sneasel]], [[Houndour]] o [[Smeargle]], siempre que lo haya aprendido usando [[esquema]]
+|-
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔{{sup/8|DBPR}} ||
+| [[Enfado]]
+| {{t|dragón}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| [[Dratini]], [[Axew]], [[Druddigon]], [[Deino]], [[Goodra]], [[Drampa]], [[Jangmo-o]]
+|-
+| || ✔ || ✔ || || || || ||
+| [[Danza espada]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+| [[Rhyhorn]], y a su vez de [[Raticate]], [[Farfetch’d]], [[Zangoose]], [[Absol]], [[Empoleon]], [[Lucario]] o [[Smeargle]], siempre que lo haya aprendido usando [[esquema]]
+|-
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔{{sup/8|DBPR}} ||
+| [[Danza dragón]]
+| {{t|dragón}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+| [[Horsea]], [[Gyarados]], [[Dratini]], [[Altaria]], [[Axew]], [[Jangmo-o]]
+|-
+| || || ✔ || ✔ || ✔ || ✔ || ✔{{sup/8|DBPR}} ||
+| [[Triturar]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+| [[Arbok]], [[Gyarados]], [[Snorlax]], [[Totodile]], [[Larvitar]], [[Exploud]], [[Seviper]], [[Bagon]], [[Turtwig]], [[Garchomp]], [[Scraggy]], [[Druddigon]], [[Deino]], [[Tyrunt]], [[Avalugg]]
+|-
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+| [[Carga dragón]]
+| {{t|dragón}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| [[Dratini]], [[Vibrava]], [[Gible]], [[Deino]], [[Flapple]], [[Drakloak]]; ''[[hierba copia]]''
+|-
+| || || ✔ || ✔ || ✔ || ✔ || ✔{{sup/8|DBPR}} ||
+| [[Envite ígneo]]
+| {{t|fuego}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+| [[Charizard]], [[Marowak de Alola]]
+|-
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+| [[Garra metal]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| [[Aron]], [[Duraludon]]; ''[[hierba copia]]''
+|-
+| || || ✔{{sup/4|HGSS}} || ✔ || ✔ || ✔ || ✔ || ✔
+| [[Contraataque]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+| [[Chewtle]]; ''[[hierba copia]]''
+|-
+| || || || ✔ || ✔ || ✔ || ||
+| [[Puño certero]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+| [[Scraggy]]
+|-
+| || || || ✔ || ✔ || ✔ || ||
+| [[Pulso dragón]]
+| {{t|dragón}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+| [[Horsea]], [[Ampharos]], [[Swablu]], [[Axew]], [[Deino]], [[Skrelp]], [[Goomy]], [[Salandit]], [[Turtonator]], [[Drampa]]
+|-
+| || || || || ✔ || ✔ || ✔{{sup/8|DBPR}} ||
+| [[Aire afilado]]
+| {{t|volador}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+| Aprendido por de tutor de movimientos: [[Charizard]], [[Dragonite]], [[Swablu]], [[Tropius]], [[Salamence]]
+|-
+| || || || || || || ✔ ||
+| [[Ataque ala]]
+| {{t|volador}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| [[Noibat]], [[Flapple]]
+|-
+| || || || || || || ✔ || ✔
+| [[Cola dragón]]
+| {{t|dragón}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| [[Dratini]], [[Vibrava]], [[Milotic]], [[Salamence]], [[Jangmo-o]], [[Duraludon]], [[Frigibax]], [[Dipplin]]; ''[[hierba copia]]''
+|-
+| || || || || || || || ✔
+| [[Cola férrea]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| [[Goodra de Hisui]]; ''[[hierba copia]]''
+|}
+
+=== Movimientos especiales ===
+{| class="movespecial sortable"
+|- class="enlacesblancos"
+! class="ejemplo" | Forma de aprendizaje
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| [[Lista de eventos de la primera y segunda generación|Evento de huevos de Pokémon Center New York (Iniciales de Kanto)]]
+| [[Triturar]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| Por [[Lista de eventos de la quinta generación|Evento de pegatinas de Bulbasaur, Charmander y Squirtle]] ({{NB}})
+| [[Bloqueo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| Por [[Lista de eventos de la quinta generación|Evento de pegatinas de Bulbasaur, Charmander y Squirtle]] ({{NB}})
+| [[Acróbata]]
+| {{t|volador}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| Por [[Lista de eventos de la quinta generación|Evento de pegatinas de Bulbasaur, Charmander y Squirtle]] ({{NB}})
+| [[Falsotortazo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| Por [[Lista de eventos de la quinta generación|Evento de pegatinas de Bulbasaur, Charmander y Squirtle]] ({{NB}})
+| [[Anillo ígneo]]
+| {{t|fuego}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|}
+
+== Características de combate ==
+Las [[características]] de Charmander son:
+
+{{Características
+| PS = 39
+| Ataque = 52
+| Defensa = 43
+| At. especial = 60
+| Def. especial = 50
+| Velocidad = 65
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 0
+| PEDe = 0
+| PEV = 1 
+}}
+
+== Debilidades y resistencias ==
+Estas son las debilidades y resistencias de Charmander:
+
+{{Debilidades y resistencias
+| tipo1 = Fuego
+}}
+
+== Iconos ==
+Estos son los iconos de Charmander:
+
+{{Galería iconos
+| nombre = Charmander
+| generación = 1
+| G1 = 00
+| G2 = 23
+| LGPE = Sí
+| EpEc = Sí
+| DBPR = Sí
+| EP = Sí
+| LPZA = Sí
+}}
+
+== Sprites ==
+Estos son los sprites de Charmander:
+
+{{Galería sprites
+| nombre = Charmander
+| generación = 1
+}}
+
+== Capturas del modelo 3D ==
+Estas son las capturas del modelo 3D de Charmander:
+
+{{Galería modelos
+| nombre = Charmander
+| LGPE = Sí
+| EpEc = Sí
+| DBPR = Sí
+| EP = Sí
+| LPZA = Sí
+}}
+
+== Otras apariciones ==
+=== En el anime ===
+{{Pokémon OA|Charmander en sueños.png|001|001|La noche antes de empezar su aventura, [[Ash Ketchum|Ash]] sueña con los tres tipos de Pokémon que da a elegir el [[profesor Oak (anime)|profesor Oak]] (Charmander, [[Squirtle]] y [[Bulbasaur]]). También aparece en un póster en el cuarto de Ash y es uno de los Pokémon que el profesor Oak entrega a los entrenadores principiantes.|Debut = Sí}}
+{{Pokémon OA|Charmander contra Pinsir.png|004|004|El [[samurái]] recuerda que fue derrotado por tres entrenadores. Uno de ellos tenía un Charmander.}}
+{{Pokémon OA|Charmander bajo la lluvia.png|011|011|En este episodio, [[Damián (Kanto)|Damián]], un entrenador Pokémon interesado sólo en Pokémon fuertes, abandona a su Charmander en una roca. Le promete que volvería a buscarlo, y el Charmander espera a su entrenador lealmente hasta que se da cuenta de que le habían abandonado. Al final, pasa a ser de [[Ash Ketchum|Ash]].|AP = Charizard de Ash}}
+{{Pokémon OA|Charmander al ataque.png|015|015|Para evitar que el [[Equipo Rocket/Team Rocket (anime)]] robe a sus Pokémon, los entrenadores sacan a sus Charmander a bordo del [[Santa Ana/St. Anne]].}}
+{{Pokémon OA|Charmander.png|027|026|Un Charmander se hallaba en el [[Centro Pokémon]] adormilado por la [[hipnosis]] de un [[Hypno]].}}
+{{Pokémon OA|Charmander.png|028|027|Se puede observar a un Charmander con su entrenador mientras [[Ash Ketchum|Ash]], [[Misty (anime)|Misty]] y [[Brock (anime)|Brock]] están caminando por la [[calle Tijeras]].}}
+{{Pokémon OA|Charmander del examinador.png|056|051|Es el Pokémon que usa el [[examinador de la Liga Pokémon]] para combatir contra la [[enfermera Joy]].}}
+{{Pokémon OA|Clientes dejando sus Pokémon en el centro de crianza.png|057|052|Poco después de ver el anuncio del [[Centro de crianza Cinco Estrellas]], los protagonistas acuden al centro de crianza, y entre la gran cantidad de clientes que encuentran, uno está dejando un Charmander.}}
+{{Pokémon OA|Demonstración Lección Pokémon.png|063|extra|Es el protagonista de la sección [[Lección Pokémon del Profesor Oak]], exclusiva de Japón. El profesor Oak usa las llamas de Charmander para calentar una tetera, pero Charmander estornuda, liberando más llamas por su cola, quemando al profesor.}}
+{{Pokémon OA|Charmander usando cuchillada.jpg|080|076|Es uno de los Pokémon de [[Richie]]. Lo usa para detener al [[Equipo Rocket/Team Rocket (anime)]] junto a [[Ash Ketchum|Ash]]. Más tarde lo usa en la [[Liga Pokémon de la Meseta Añil]].|AP = Zippo}}
+{{Pokémon OA|Participantes de la liga en la ceremonia de cierre (2).png|082|078|Pertenece a uno de los [[Entrenador Pokémon|entrenadores]] que aparecen en la ceremonia de cierre de la [[Liga Pokémon de la Meseta Añil]].}}
+{{Pokémon OA|Charmander.png|119|113|[[Ash Ketchum|Ash]] imagina los [[Pokémon inicial]]es de [[Kanto]] al ver los de [[Johto]], entre ellos, un Charmander.}}
+{{Pokémon OA|Charmander y Nidoran.jpg|291|287|Mientras combaten [[Typhlosion]] y [[Feraligatr]] se ve que un niño de la academia Pokémon tiene uno.}}
+{{Pokémon OA|Charmander cayendo al río.jpg|EH14|CP14|Es uno de los [[Pokémon inicial]]es que tiene disponible el [[Profesor Oak (anime)|profesor Oak]] en su laboratorio para [[Gilbert]]. Se esconde cerca de un río al cual cae accidentalmente. Es rescatado por [[Tracey Sketchit|Tracey]] con la ayuda del [[Mr. Mime de Ash]].|EE = EH}}
+{{Pokémon OA|Torchic y Charmander.jpg|347|343|Charmander es uno de los [[Pokémon inicial]]es que intenta robar el [[Equipo Rocket/Team Rocket (anime)]] cuando el [[Profesor Oak (anime)|profesor Oak]] visita al [[Profesor Birch/Abedul (anime)]] en [[Hoenn]].}}
+{{Pokémon OA|Iniciales de Kanto.png|410|404|El [[Profesor Oak (anime)|profesor Oak]] lo tiene en su laboratorio como uno de los [[Pokémon inicial]]es.}}
+{{Pokémon OA|Charmander.jpg|EE05|EE04/02|En este episodio especial de [[Saga Pokémon Mundo misterioso|Pokémon Mundo misterioso]], Charmander es uno de los miembros del [[Equipo Todo lo puede/Los buscadores]].|EE=Sí}}
+{{Pokémon OA|Charmander.png|778|768|Aparece en un espectáculo en el Festival de Kanto.}}
+{{Pokémon OA|Profesor Oak, Tracey y los Pokémon iniciales de Kanto.jpg|778|768|Aparece un Charmander en el festival Kanto mientras el Profesor Oak muestra los tres Pokémon iniciales de esa región.}}
+{{Pokémon OA|Charmander de Trovato.png|843|832|Le pertenece a [[Trevor/Trovato (anime)]], un chico que Ash y sus amigos conocen en el [[Campamento de verano Pokémon]], este Charmander es muy inquieto y travieso.|AP=Charizard de Trevor/Trovato}}
+{{Pokémon OA|Entrenadores Pokémon.png|977|969|Le pertenece a un entrenador, está esperando en la fila para recibir la corona del Wela e incrementar sus poderes.}}
+{{Pokémon OA|Charmander.png|985|977|Mientras esta dormido en el [[Laboratorio del profesor Oak]], la [[RotomDex (anime)|RotomDex]] alcanza a tomarle una foto.}}
+{{Pokémon OA|Iniciales de Kanto.png|1091|1082|Es una de las opciones que le presenta el [[Profesor Cerise/Cerezo]] a [[Goh]] para comenzar su viaje.}}
+{{Pokémon OA|Lionel y Sonia pequeños.png|1132|1120|Aparece junto a su entrenador [[Leon/Lionel (anime)]] y [[Sonia (anime)|Sonia]] en un recuerdo de cuando eran niños.|AP=Charizard de Leon/Lionel}}
+{{Pokémon OA|Iniciales de Kanto.png|1135|1123|Aparece durante la presentación del episodio junto a otros iniciales de diversas regiones.}}
+{{Pokémon OA|Público.png|1136|1124|Es uno de los Pokémon que aparecen entre el público del [[Gran Concurso de Comida Pokémon/Concurso Pokémon Gran Comilona]].}}
+{{Pokémon OA|Charmander.png|1143|1131|Aparece viendo el rodaje de la película de [[Jacqueline]] y su [[Inteleon]] junto a su [[Entrenador Pokémon|entrenador]].}}
+{{Pokémon OA|Oak presentando los iniciales de Kanto.png|1225|1213|El [[Profesor Oak (anime)|profesor Oak]] muestra a [[Horace/Hernando]] los iniciales de Kanto, entre ellos Charmander.}}
+{{Pokémon OA|Charmander.png|1236|1224|[[Gary Oak|Gary]] entrega a su abuelo el trío de iniciales de [[Kanto]] para entregar a un entrenador novato. Charmander se pierde y acaba en un agujero entre unas rocas del terreno del [[Profesor Oak (anime)|profesor Oak]]. Ash le encuentra y tras intentar ayudarle a salir del agujero, Charmander acaba escalando fuera sin ayuda.}}
+{{Pokémon OA|Iniciales de Kanto.png|1237|1225|Un Charmander de un entrenador aparece brevemente al inicio del episodio.}}
+{{Pokémon OA|Academia Añil.png|1237|1225|Uno de los alumnos que aparecen cuando [[Liko]] entra en la [[Academia Índigo]] por primera vez tiene uno.}}
+{{Pokémon OA|Charmander.png|1237|1225|Un Charmander se acerca a [[Ann]] y [[Liko]] mientras observan el combate de dos alumnos y sus [[Machoke]] y [[Espeon]]. El alumno entrenador de Charmander se disculpa por las molestias y se marcha junto a su Charmander.}}
+{{Pokémon OA|Plaza de la academia.png|1237|1225|Charmander es uno de los Pokémon de uno de los alumnos que aparecen en la plaza de la academia cuando [[Mollie]] y [[Oria]] están buscando a [[Liko]].}}
+{{Pokémon OA|Charmander.png|1241|1229|Charmander es uno de los Pokémon salvajes de la isla que aparecen para ayudar a preparar una merienda para [[Rod]], [[Friede]] y [[Liko]].}}
+{{Pokémon OA|Invitando clientes.png|1294|1279|Charmander es uno de los Pokémon que aparece en la zona de comidas de [[Pueblo Mestura#En la serie principal|Pueblo Mestura]] cuando [[Kingambit]] y [[Rod]] están atrayendo clientes.}}
+{{Pokémon OA|Rod gritando.png|1297|1282|Este Charmander le pertenece a un entrenador. Presencia como espectador el concierto de [[Lima (anime)|Lima]], también los combates entre [[MC Bull-A]], [[Rod]] y Lima realizados en el [[Pueblo Hozkailu]].}}
+{{Pokémon OA|Participantes del curso de iniciación Teracristal.png|1302|1287|Charmander pertenece a uno de los estudiantes que participa en el [[Torneo estudiantil del Teraentrenamiento/Entrenamiento Teracristal]].}}
+{{Pokémon OA|Stufful, Sliggoo y Charmander.png|1361|1346|Charmander es uno de los Pokémon viendo el vídeo de [[Espinel/Espinela]] incriminando a {{n|la|los}} [[Tacleada de Voltionautas/Aeronautas del Placaje Eléctrico]] como villanos tras su rescate de los [[Seis Héroes]].}}
+{{Pokémon OA|Charmander de Friede.png|1386|1371|En un recuerdo sobre cómo se conocieron [[Friede]] y [[Charizard de Friede|Charizard]], se ve cómo se conocieron cuando era un Charmander y se convirtió en su primer Pokémon tras robarle sus gafas y ambos compartir su sueño de volar.|AP=Charizard de Friede}}
+{{Pokémon OA|Entrenador ancestral VS Chien-Pao.png|1390|1375|Según la leyenda sobre las [[leyendas funestas]] contada por [[Cloe (anime)]], Charmander es uno de los Pokémon del Entrenador ancestral que el antiguo Rey de Paldea pide ayuda para detener a las leyendas funestas descontroladas.}}
+
+=== En las películas ===
+{{Pokémon OAP|Amber.png|01|Es uno de los Pokémon que estaban siendo clonados junto a [[Mewtwo (anime)|Mewtwo]] en [[Isla Nueva]], sin embargo, no sobrevive la clonación. Se trata de una escena omitida en occidente de [[El origen de Mewtwo]].}}
+{{Pokémon OAP|Tierno escogiendo a Charmander.png|20|En esta película, es el [[Pokémon inicial]] de un entrenador que llego más temprano que [[Ash]] al laboratorio del [[Profesor Oak (anime)|Profesor Oak]].}}
+{{Pokémon OAP|Charmander y Teddiursa.png|21|Se pueden ver algunos en el [[festival del viento]] de [[Ciudad Fula/Mistral]].}}
+
+=== En los cortos ===
+{{Pokémon OA|Charizard atascado.png|PK01|PK01|Es uno de los Pokémon que aparecen en el [[Paraíso Pokémon (anime)|Paraíso Pokémon]].|EE = PK}}
+{{Pokémon OA|Espectadores del recital (1).png|PK18|PK04/NE|Es uno de los Pokémon que aparece observando el recital de [[Meloetta (anime)|Meloetta]].|EE = PK}}
+
+=== En otras animaciones ===
+{{Pokémon OAOA|PO|01|Charmander de Rojo.png|Es el [[Pokémon inicial]] de [[Rojo (Pokémon: los orígenes)|Rojo]] entregado por el [[Profesor Oak]].|AP=Charizard de Rojo}}
+{{Pokémon OAOA|GEN|01|Pantalla de inicio de Pokémon Rojo.png|Al principio del episodio se puede ver la presentación de [[Pokémon Rojo y Pokémon Azul|Pokémon Rojo]], y como en la presentación de dicho juego, aparece un Charmander junto a [[Rojo (personaje)|Rojo]].}}
+{{Pokémon OAOA|PAC|03|Charmander usando lanzallamas.png|Este Charmander le pertenece a un [[Comefuego]] que actuaba en las calles de [[Pueblo Yarda]].}} 
+{{Pokémon OAOA|VM|01|Pokémon iniciales.png|Aparece junto a los demás [[Pokémon inicial|Pokémon iniciales]] de los videojuegos.}}
+{{Pokémon OAOA|TOON|02|Pikachu y Charmander.png|Aparecen jugando con Pancham.|tamaño=146px}}
+{{Pokémon OAOA|TOON|02|Pokémon de la mina.png|Aparece como Pokémon atrapado en la mina.}}
+{{Pokémon OAOA|EVO|08|Iniciales de Kanto.png|Este Charmander aparece junto a un [[Squirtle]] y un [[Bulbasaur]] en el [[Laboratorio del profesor Oak]].}}
+{{Pokémon OAOA|PMC|02|Pokémon de los cantantes.png|Es uno de los Pokémon que aparece junto a los cantantes.}}
+{{Pokémon OAOA|VOLT|03|Charmander.png|[[Hatsune Miku]] usa un Charmander para combatir contra un [[Golem]], pero pierde.}}
+{{Pokémon OAOA|VOLT|04|Iniciales de Kanto.png|[[Bulbasaur]], Charmander y [[Squirtle]] aparecen junto a la Game Boy en la canción.}}
+{{Pokémon OAOA|VOLT|07|Miku y Charmander.png|Charmander es el Pokémon de [[Hatsune Miku]] en la canción. Al final aparece evolucionado en [[Charizard]].}}
+{{Pokémon OAOA|VHIGH|04|Miku y Charmander.png|Charmander es uno de los Pokémon que aparecen junto al protagonista de la canción, [[Hatsune Miku]] y [[Kagamine Len]]. Más tarde aparece evolucionado a [[Charizard]].}}
+{{Pokémon OAOA|LCP|01|Huéspedes y trabajadores.png|Aparece siendo uno de los huéspedes del [[Resort Pokémon/Complejo hotelero Pokémon]].}}
+{{Pokémon OAOA|BTS||Charmander.png|Un Charmander aparece encendiendo fuegos artificiales junto a su entrenador.}}
+
+=== En el manga ===
+{{Pokémon OAM|PMS001 Poliwhirl, Nidorino y Charmander.png|001|Aparece junto a Poliwhirl y Nidorino cuando [[Red/Rojo]] explica qué es un Pokémon}}
+{{Pokémon OAM|PMS001 Charmander de Azul.png|001|Es el [[Pokémon inicial]] de [[Blue/Azul]], otorgado a manos de su abuelo el {{PMS|profesor Oak}}.|AP = Charizard de Blue/Azul}}
+{{Pokémon OAM|PMS552 Profesor Ciprés.png|552|El {{PMSHaEs|Profesor Sycamore|Profesor Ciprés}} tiene un Charmander, el cual está en el laboratorio observando el vídeo, tiempo después se lo da a [[X]].|AP = Salame/Salamé}}
+
+{{Pokémon OAM2|MPR20 Bulbasaur y Charmander.png|MP20 Remix|Aparece en el recuerdo de Ash de cuando inició su viaje.}}
+{{Pokémon OAM2|PV013 Charmander de Lionel.png|PV013|Aparece en un recuerdo de [[Sonia (anime)|Sonia]].|AP = Charizard de Leon/Lionel}}
+{{Pokémon OAM2|PPM001 Charmander de Kai.png|PPM001|Es el Pokémon inicial de [[Kai Midorikawa]].}}
+{{Pokémon OAM2|ETP01 Pokemon imaginarios.png|ETP01|Aparece cuando Misty le habla sobre los entrenadores Pokémon.}}
+{{Pokémon OAM2|ETP07 Charmander.png|ETP07|Aparece como un Pokémon perdido el cual se encontraba en las cercanías de la Aldea oculta, al finalizar se encuentra con su entrenador [[Damián (Kanto)|Damián]]}}
+{{Pokémon OAM2|ETP08 Pokémon de Ash.png|ETP08|Pertenece a Ash, el cual logra capturarlo.|AP = Charizard de Ash}}
+{{Pokémon OAM2|PMZ01 Charmander.png|PMZ01|Pertenece a [[Satoshi (Zensho)|Satoshi]], el cual es entregado por el profesor Oak.|AP = Charizard de Satoshi}}
+{{Pokémon OAM2|JCC Pokémon de Marco.png|Cartas Pokémon GB: El Comic|Se trata del [[Charmander (Base Set TCG)|Charmander]] que le pertenece a [[Marco]], el cual aparece por primera vez en la Banca junto con [[Bulbasaur (Base Set TCG)|Bulbasaur]]. Después, evolucionaría directamente a [[Charizard (Base Set TCG)|Charizard]] gracias al efecto de [[Criador de Pokémon (TCG)|criador de Pokémon]].}}
+{{Pokémon OAM2|GB09 Charmander.png|GB09|Un Charmander recién nacido aparece en la guardería Pokémon.}}
+
+=== En los juegos de mesa ===
+{{OAJM|PME|1997|Charmander ficha (PME).png|Aparece en una de las [[Pokémon Maestro Entrenador#Fichas de Pokémon inicial|fichas de Pokémon inicial]].}}
+{{OAJM|PME|1997|Tablero der (PME).jpg|Es uno de los Pokémon que aparecen en la derecha del [[Pokémon Maestro Entrenador#Tablero|tablero]].}}
+{{OAJM|monopoly|1999|Figuras (Monopolio Collect).jpeg|Es una de las [[Monopoly Pokémon: Edición para coleccionistas#Figuras|figuras]] que los jugadores mueven por el tablero.}}
+{{OAJM|monopoly|1999|Figuras metálicas (Monopolio Collect).jpeg|Es una de las [[Monopoly Pokémon: Edición para coleccionistas#Versión con figuras de peltre|figuras de peltre]] de la edición especial.}}
+{{OAJM|monopoly|KE|Charmander figura (Monopoly Kanto Edition).png|Es una de las [[Monopoly Pokémon: Kanto Edition#Figuras|figuras]] que los jugadores mueven por el tablero.}} 
+{{OAJM|monopoly|KE|Charmander carta de poder (Monopoly Kanto Edition).png|Aparece en el fondo de su  [[Monopoly Pokémon: Kanto Edition#Cartas de Poder|carta de poder]].}} 
+{{OAJM|UNO|XY|1 verde (UNO XY).png|Es uno de los tres Pokémon que aparecen en la carta 1 verde.}} 
+{{OAJM|laberinto|2021|Charmander peón (laberinto).jpg|Es uno de los [[Pokémon Labyrinth#Peones|peones]] que los jugadores mueven por el tablero.}}
+{{OAJM|monopoly|2024|Charmander (monopoly paldea).png|Aparece en una de las [[Monopoly: Pokémon (2024)#Fichas de Pokémon salvajes|fichas de Pokémon salvajes]].}}
+
+=== En los videojuegos ===
+* '''[[Pokémon Café ReMix]]''', Charmander es uno de los Pokémon disponibles que pueden ser [[Lista de Pokémon disponibles en Pokémon Café ReMix|encargados]].
+*'''[[wikipedia:es:Super Mario Maker|Super Mario Maker]]:''' aparece junto con los disfraces de las figuras [[amiibo]] y el resto de iniciales de la primera generación. Se obtiene mediante el modo de niveles oficiales, junto con otros personajes.
+
+<gallery widths="200px">
+Archivo:Charmander en Rojo y Verde.png|Charmander en [[Pokémon Rojo, Pokémon Verde y Pokémon Azul|Pokémon Rojo y Verde]].
+Archivo:Charmander Stadium.jpg|Charmander en [[Pokémon Stadium]].
+Archivo:Charmander MM Artwork.png|Charmander en [[Pokémon Mundo misterioso: Equipo de rescate rojo y Equipo de rescate azul]].
+Archivo:Charmander Pokémon Mundo Megamisterioso.png|Charmander en [[Pokémon Mundo megamisterioso]].
+Archivo:Charmander Pokémon Mundo misterioso equipo de rescate DX.png|Charmander en [[Pokémon Mundo misterioso: equipo de rescate DX]].
+Archivo:Charmander Café Mix.png|Charmander en [[Pokémon Café ReMix]].
+</gallery>
+
+==== En la [[Super Smash Bros. (serie)|serie Super Smash Bros.]] ====
+{{SmashPedia}}
+* Aparece en [[Super Smash Bros.]] y [[Super Smash Bros. Ultimate]] en el escenario ''Ciudad Azafrán'', donde puede salir uno gritando su nombre y utilizando [[lanzallamas]] durante 7 segundos.
+
+<gallery widths="170px">
+Archivo:Charmander SSB.gif|Charmander en ''Ciudad Azafrán'' en Super Smash Bros.
+</gallery>
+
+* Aparece en [[Super Smash Bros. Brawl]] como trofeo coleccionable.
+
+'''Información del trofeo:'''
+:''Un Pokémon Lagartija al que chifla todo lo caliente. Su cola, siempre llameante, indica su estado de ánimo: cuando la agita suavemente es señal de que está contento y, si arde intensamente, significará que está enfadado. Si la llama se apaga, adiós muy buenas. Cuando llueve sale vapor de la punta de la cola. Evoluciona a CHARMELEON al subir de nivel.''
+::*''GB: Pokémon Rojo y Azul.''
+::*''GBA: Pokémon Rojo Fuego y Verde Hoja.''
+
+<gallery widths="170px">
+Archivo:Trofeo Charmander SSBB.jpg|Trofeo de Charmander en Brawl.
+</gallery>
+
+=== En productos ===
+{{Navegación a productos 
+| color = R
+| peluche = Charmander Pokémon Sitting Cuties (primera generación).jpg
+| figura = Charmander Pokémon Gallery Figures.jpg
+}} 
+
+=== En el JCC ===
+{{AP|Charmander (TCG)}}
+{{AP|Charmander (TCG Pocket)}}
+
+== Imágenes ==
+<gallery widths="220px">
+Archivo:Pokémon iniciales de Kanto RAAm.png|[[Pokémon inicial]]es en [[Pokémon Rojo y Pokémon Azul]].
+Archivo:Pokémon iniciales de Kanto RFVH.png|Pokémon iniciales en [[Pokémon Rojo Fuego y Pokémon Verde Hoja]].
+</gallery>
+
+== Curiosidades ==
+* Charmander, [[Charmeleon]] y [[Charizard]] fueron diseñados por [[Atsuko Nishida]].
+
+== En otros idiomas ==
+*'''Alemán:''' Glumanda
+*'''Chino simplificado:''' {{idioma|zh|小火龙|Xiǎohǔolóng}}
+*'''Chino tradicional:''' {{idioma|zh|小火龍|Síufólùhng}}
+*'''Coreano:''' {{idioma|ko|파이리|Fairit}}
+*'''Francés:''' Salamèche
+*'''Italiano:''' Charmander
+
+== Anotaciones ==
+<references />
+
+{{Iniciales}}
+
+[[de:Glumanda]]
+[[en:Charmander (Pokémon)]]
+[[fr:Salamèche]]
+[[it:Charmander]]
+[[ja:ヒトカゲ]]
+[[zh:小火龙]]

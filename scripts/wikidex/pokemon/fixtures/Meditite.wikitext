@@ -1,0 +1,708 @@
+{{Cuadro Pokémon
+| nombre = Meditite
+| nombrejaponés = {{ja|アサナン|Asanan}} (Asanan)
+| númeronacional = 307
+| nacionalanterior = Aggron
+| nacionalsiguiente = Medicham
+| númerohoenn = 076
+| hoennanterior = Machamp
+| hoennsiguiente = Medicham
+| númerohoenn2 = 078
+| hoennanterior2 = Machamp
+| hoennsiguiente2 = Medicham
+| númerosinnoh = 086
+| sinnohanterior = Skuntank
+| sinnohsiguiente = Medicham
+| númerokalos = 143
+| zonakalos = Centro
+| kalosanterior = Exploud
+| kalossiguiente = Medicham
+| númeropaldea = 161
+| paldeaanterior = Annihilape
+| paldeasiguiente = Medicham
+| númeroza = 083
+| zaanterior = Simipour
+| zasiguiente = Medicham
+| pronunciación = /'me.di.tait/
+| categoría = Meditador
+| tipo1 = Lucha
+| tipo2 = Psíquico
+| habilidad1 = [[Energía Pura]]
+| habilidad3 = [[Telepatía]]
+| peso = 11,2
+| altura = 0,6
+| grupohuevo1 = Humanoide
+| macho = 50
+| hembra = 50
+| generación = Tercera
+| forma corporal = 12
+| color = Azul
+}}
+'''Meditite''' ('''{{ja|アサナン|Asanan}} ''Asanan''''' en japonés) es un Pokémon de [[Tipo Pelea/Tipo Lucha|{{n|tipo Pelea|tipo Lucha}}]] y [[tipo Psíquico]] introducido en la [[tercera generación]].
+
+== Etimología ==
+* Su nombre puede ser una combinación de ''meditate'' (meditar) y ''petite'' (chiquito) o ''tyke'' (crío). También puede venir de ''tight'' (apretado) como en ''tight focus'' (fuerte concentración).
+* Su nombre japonés, Asanan, puede derivarse de ''asana'' (postura corporal en yoga) y posiblemente 軟 ''nan'' (suave, flexible).
+
+== Biología ==
+[[Archivo:EP537 Meditite utilizando meditación.png|miniaturadeimagen|izquierda|Usa la [[meditación]] para incrementar su energía espiritual.]]
+Como su nombre parece indicar los Meditite son Pokémon muy meditadores, por lo cual se les ve asociados con la levitación y el budismo; sin embargo, pueden luchar de una forma increíble. Usa técnicas de yoga para canalizar su energía espiritual, con suficiente entrenamiento puede levitar y volar.
+
+Se dice que si no pelea se pasa todo el día meditando porque esto aumenta su fuerza interior y su espíritu, llegando incluso a poder levitar. Practica yoga a diario, es tan diciplinado que no se pierde de ninguna sesión. Los Meditite suelen aguantar la falta de recursos como la falta de comida gracias a su entrenamiento, se sabe que pueden subsistir comiendo solo una [[baya]] al día; el ayuno fortalece su espíritu y su capacidad de concentración. Habitan en lo profundo de las montañas donde aprovechan la soledad para tener sus entrenamientos mentales exhaustivos.
+{{-|left}}
+=== Diferencia de sexo ===
+{{Diferencia de sexo|Meditite|Sí|La posición de las orejas es diferente: en los machos es arriba y en las hembras es abajo.}}
+
+== Evolución ==
+Meditite [[Evolución|evoluciona]] a [[Medicham]] en el nivel 37.
+
+{| class="evolucion"
+|-
+| [[Archivo:Meditite.png|85px|Meditite]]<br />Meditite
+| class="flecha" | Nivel 37
+| [[Archivo:Medicham.png|110px|Medicham]]<br />[[Medicham]]
+|}
+
+== Otros datos ==
+
+{{Otros datos
+| generación = 3
+<!-- Videojuegos principales -->
+| exp = 1.000.000
+| valoración = medio
+| ratioC = 180
+| amistad = 50 (70 antes de la [[octava generación]])
+| eclosión = 5.120
+| hábitat = Montaña
+<!-- Pokéthlon -->
+| velocidad = 2
+| poder = 2
+| técnica = 5
+| resistencia = 3
+| salto = 5
+<!-- Pokémon Ranger -->
+| nfloresta = 085
+| mcfloresta = Destruir [[Archivo:Movimiento de campo destruir.svg]]
+| pokéayuda1 = Lucha
+| grupo1 = Psíquico
+<!-- Pokémon Mundo Misterioso -->
+| masa = 1
+| ratioR1 = 5.5%
+| ratioR2 = 5.5%
+| gci = C
+| difgen = Sí
+<!-- Pokémon GO -->
+| pokémonGO = Sí
+| ataqueGO = 78
+| defensaGO = 107
+| PSGO = 102
+| pcmáx = 784
+| discompañero = 3
+| caramelos1 = 50
+| ataquerápido = [[Confusión]], [[Golpe Roca]]
+| ataquecargado = [[Choque Psíquico/Psicocarga]], [[Barredora/Puntapié]], [[Puño Hielo]]
+}}
+
+== Descripción Pokédex ==
+{{Pokédex
+| generación = 3
+| rubí = Meditite lleva a cabo un entrenamiento mental exhaustivo en lo más profundo de las montañas. Aunque, cuando medita, pierde toda la concentración y se descentra. Por eso no deja nunca de entrenarse.
+| zafiro = Meditite aumenta su energía interior mediante meditación. Para subsistir le basta con una [[baya]] al día. El comer poco entra dentro de su entrenamiento.
+| esmeralda = Medita sin parar durante muchas horas al día. Su práctica del yoga es rigurosa; como resultado, logra canalizar su energía espiritual hasta llegar a volar.
+| rojofuego = A diario va a yoga, no se pierde ni una sesión. Mediante la meditación, aumenta su fuerza interior.
+| verdehoja = rojofuego
+| diamante = Solo come una baya al día. El ayuno fortalece su espíritu y su capacidad de concentración.
+| perla = Practica yoga todos los días y aumenta su poder espiritual a través de la meditación.
+| platino = Se entrena en la profundidad de las montañas. Cuando aumenta su poder espiritual con meditación, levita.
+| oro heartgold = Solo come una baya al día. Medita para fortalecer su espíritu y llega a levitar.
+| plata soulsilver = oro heartgold
+| negro = platino
+| blanco = platino
+| negro 2 = platino
+| blanco 2 = platino
+| x = platino
+| y = diamante
+| rubí omega = Meditite lleva a cabo un entrenamiento mental exhaustivo en lo más profundo de las montañas. Aunque, cuando medita, pierde toda la concentración y se descentra. Por eso, no deja nunca de entrenarse.
+| zafiro alfa = Meditite aumenta su energía interior mediante meditación. Para subsistir le basta con una baya al día. El comer poco entra dentro de su entrenamiento.
+| diamante brillante = Fortalece su espíritu mediante la meditación. Al parecer, solo come una baya al día.
+| perla reluciente = perla
+| escarlata = Practica yoga a diario y no se pierde ni una sesión. Mediante la meditación, aumenta su fuerza interior.
+| púrpura = Solo come una baya al día. Medita para fortalecer su espíritu y llegar a levitar.
+| leyendas ZA = {{NombreHaEs|Fortalece su espíritu mediante la meditación. Se dice que solo come una baya al día.|Fortalece su espíritu mediante la meditación. Solo come una baya al día.}}
+| go = {{N|Meditite lleva a cabo un entrenamiento mental exhaustivo en lo más profundo de las montañas. Aunque, cuando medita, pierde toda la concentración y se descentra. Por ello, su entrenamiento nunca termina.|Meditite lleva a cabo un entrenamiento mental exhaustivo en lo más profundo de las montañas. Aunque, cuando medita, pierde toda la concentración y se descentra. Por eso, no deja nunca de entrenarse.}}
+| ranger = Meditite golpea con sus manitas. Puede romper paredes débiles con ellas.
+| pinballrz = zafiro
+| masters = rubí
+}}
+
+=== En el anime ===
+{{DA/Encabezado}}
+{{DA/Descripción|May/Aura|306|ES = Meditite, el Pokémon de la meditación. Meditite medita para aumentar su energía mental, se dice que solo come una baya al día.|HA = Meditite, el Pokémon meditador. Meditite medita para reunir su energía mental, se dice que solo come una fruta al día.}}
+{{DA/Descripción|Dawn/Maya|536|ES = Meditite, el Pokémon meditación. Meditite aumenta su poder con la meditación y todos los días hace sus ejercicios de yoga.|HA = Meditite, el Pokémon que medita. Meditite usa la meditación para incrementar su poder. Nunca olvida un día de entrenamiento de yoga.|Última=Sí}}
+{{DA/Fin}}
+
+== Localización ==
+{{Localización
+| generación = 3
+| rubí = * '''[[Pokémon salvaje|Salvaje]]''': [[Monte Pírico]] (exterior), [[Calle Victoria (Hoenn)|Calle Victoria]] (primer sótano).
+| zafiro = rubí
+| esmeralda = * '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Rubí y Pokémon Zafiro|Pokémon Rubí y Zafiro]].
+| rojofuego = esmeralda
+| verdehoja = esmeralda
+| diamante = * '''[[Pokémon salvaje|Salvaje]]''': rutas [[Ruta 208|208]], [[Ruta 210|210]] (norte), [[Ruta 211|211]], [[Ruta 216|216]] y [[Ruta 217|217]], [[Monte Corona]], [[Orilla Agudeza]].
+* '''[[Parque Compi]]''': [[Zona rocosa]].
+| perla = diamante
+| platino = * '''[[Pokémon salvaje|Salvaje]]''': rutas [[Ruta 210|210]] (norte), [[Ruta 211|211]], [[Ruta 216|216]] y [[Monte Corona]].
+* '''[[Parque Compi]]''': [[Zona rocosa]].
+| oro heartgold = * '''[[Sonidos de Hoenn y Sinnoh|Sonidos de Sinnoh]]''': [[Torre Bellsprout]], [[Torre Campana]], y [[Torre Quemada]].
+* '''[[Parque Compi]]''': [[Zona rocosa]].
+* '''[[Pokéwalker]]''': [[Sendero Volcán]].
+| plata soulsilver = oro heartgold
+| negro = *'''[[Pokétransfer]]''': [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Perla]], [[Pokémon Platino|Platino]], [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Oro HeartGold y Plata SoulSilver]].
+*'''[[Pokémon Dream World|Dream World]]''': Con la habilidad [[Telepatía]].
+| blanco = negro
+| negro 2 = * '''[[Crianza Pokémon|Criando]]''': de [[Medicham]].
+| blanco 2 = negro 2
+| x = *'''[[Pokémon salvaje|Salvaje]]''': [[Gruta Tierraunida]].
+* '''[[Safari Amistad]]''': Zona Lucha, al nivel 30.
+| y = x
+| rubí omega = * '''[[Pokémon salvaje|Salvaje]]''': [[Monte Pírico]] (exterior).
+| zafiro alfa = rubí omega
+| sol = * '''[[Banco de Pokémon]]''': Transferir desde videojuegos anteriores.
+| luna = sol
+| ultrasol = * '''[[Crianza Pokémon|Criando]]''': de [[Medicham]].
+| ultraluna = ultrasol
+| diamante brillante = * '''[[Pokémon salvaje|Salvaje]]''': rutas [[Ruta 208|208]], [[Ruta 210|210]] (norte), [[Ruta 211|211]] (este y oeste), [[Ruta 216|216]] y [[Ruta 217|217]], [[Monte Corona]] y [[Orilla Agudeza]].
+*'''[[Grutas del Subsuelo]]''': [[Cueva Centelleo]], [[Caverna Claroestela]] y [[Cueva Ventisca]].
+| perla reluciente = diamante brillante
+| escarlata = * '''[[Pokémon salvaje|Salvaje]]:''' En montañas y cuevas de [[Área 4 del sur]], [[Área 6 del sur]] y [[Área 2 del oeste]].
+* '''[[Aparición masiva de Pokémon#Pokémon Escarlata y Pokémon Púrpura|Aparición masiva de Pokémon]]:''' montaña.
+*'''[[Lista de intercambios Pokémon de los videojuegos|Intercambiar]]:''' por cualquier Pokémon con [[Kendra]] en la [[Sala del Club de la Liga]] {{EDI}}.
+* '''[[Teraincursión]]:''' de [[Teraincursiones de 2 estrellas|2 estrellas]].
+| púrpura = escarlata
+| leyendas ZA = * '''[[Pokémon salvaje|Salvaje]]:''' [[Zona salvaje 6]]. [[Zona salvaje dimensional (1 estrella)]], [[Zona salvaje dimensional (2 estrellas)]], [[Zona salvaje dimensional (3 estrellas)]], [[Zona salvaje dimensional (4 estrellas)]] y [[Zona salvaje dimensional (5 estrellas)]] {{MD}}.
+}}
+
+=== Otros videojuegos ===
+{{Localización en otros videojuegos
+| generación = 3
+| mm1 = * '''[[Pokémon salvaje|Salvaje]]''': [[Monte Acero]] (P5-P8); [[Reliquia Perdida]] (P17-P22); [[Cueva Deseo]] (P11-P14); [[Cueva Solar]] (P4-P8); [[Bosque Pureza]] (P13-P14, no reclutable).
+* '''[[Campamento|Zona de recreo/Campamento]]''': [[Monte Disciplina]].
+| mm2 = * '''[[Pokémon salvaje|Salvaje]]''': [[Monte Tribulaciones]] (P1-19), [[Espesura Perdida]] (P1-17) e [[Isla Cero]] (P16-20).
+| mmc = * '''[[Pokémon salvaje|Salvaje]]''': [[Cueva Fuente|Fosa Fuente]] (P1-4), [[Monte Tribulaciones]] (P1-19), [[Espesura Perdida]] (P1-17) e [[Isla Cero]] (P16-20).
+| mm3 = * '''[[Pokémon salvaje|Salvaje]]''': [[Monte Tribulaciones]] (P1-P19).
+| mmm = * Se une automáticamente al conectar con [[Hitmontop]].
+| ranger = 
+| ranger2 = 
+| link = 
+| linkbattle = 
+| shuffle = * [[Lista de fases de Pokémon Shuffle#Aldea Alba|Aldea Alba]]: Fase 221.
+| colosseum = *Como Pokémon oscuro, en Cueva Pirita ([[Pueblo Pirita]]).
+| xd = *En [[Pueblo Pirita]], Germán/Duking lo intercambia por [[Trapinch]].
+| pinball2 = 
+| pokepark = *En la [[Zona Magma]]. Te hará unas preguntas.
+| rumble = 
+| rumble3ds = 
+| rumbleu = 
+| rumbleworld = 
+| rumblerush = * [[Mar de Gengar]], [[Mar de Aegislash]] y [[Mar de Rayquaza]].
+| aventuraentreteclas = Aldea de la Y, Museo Bloq Mayús.
+}}
+
+== Movimientos ==
+Meditite puede aprender los siguientes [[movimiento]]s:
+
+=== Subiendo de nivel ===
+
+<tabbertransclude>
+Anexo:Meditite/Movimientos por nivel/LPZA|Leyendas: Z-A
+Anexo:Meditite/Movimientos por nivel/EP|Escarlata y Púrpura
+Anexo:Meditite/Movimientos por nivel/DBPR|Diamante Brillante y Perla Reluciente
+Anexo:Meditite/Movimientos por nivel/G7|Sol, Luna, Ultrasol y Ultraluna
+Anexo:Meditite/Movimientos por nivel/ROZA|Rubí Omega y Zafiro Alfa
+Anexo:Meditite/Movimientos por nivel/XY|X e Y
+Anexo:Meditite/Movimientos por nivel/G5|Negro, Blanco, Negro 2 y Blanco 2
+Anexo:Meditite/Movimientos por nivel/G4|Diamante, Perla, Platino, Oro HeartGold y Plata SoulSilver
+Anexo:Meditite/Movimientos por nivel/RFVH|Rojo Fuego y Verde Hoja
+Anexo:Meditite/Movimientos por nivel/RZE|Rubí, Zafiro y Esmeralda
+</tabbertransclude>
+
+=== MT y MO ===
+
+{{Pokémon aprendizaje MT
+| gen3 = MT01, MT04, MT06, MT08, MT10, MT11, MT16, MT17, MT18, MT21, MT27, MT29, MT30, MT31, MT32, MT33, MT39, MT42, MT43, MT44, MT45, MO04, MO05, MO06
+| gen4 = MT01, MT04, MT06, MT08, MT10, MT11, MT16, MT17, MT18, MT21, MT27, MT29, MT30, MT31, MT32, MT33, MT39, MT42, MT43, MT44, MT45, MT52, MT56, MT58, MT60, MT67, MT70, MT77, MT78, MT80, MT82, MT83, MT84, MT85, MT86, MT87, MT90, MO04, MO06
+| gen5 = MT03, MT04, MT06, MT08, MT10, MT11, MT16, MT17, MT18, MT19, MT21, MT27, MT29, MT30, MT31, MT32, MT33, MT39, MT42, MT44, MT45, MT47, MT48, MT52, MT56, MT67, MT70, MT77, MT80, MT83, MT84, MT85, MT86, MT87, MT90, MT94, MO04
+| gen6 = MT03, MT04, MT06, MT08, MT10, MT11, MT16, MT17, MT18, MT21, MT27, MT29, MT30, MT31, MT32, MT33, MT39, MT42, MT44, MT45, MT47, MT48, MT52, MT56, MT67, MT70, MT77, MT80, MT84, MT85, MT86, MT87, MT88, MT90, MT94XY, MT94ROZA, MT98, MT100, MO04, MO06
+| gen7 = MT01, MT03, MT04, MT06, MT08, MT10, MT11, MT16, MT17, MT18, MT21, MT27, MT29, MT30, MT31, MT32, MT33, MT39, MT42, MT44, MT45, MT47, MT48, MT52, MT56, MT77, MT80, MT84, MT85, MT86, MT87, MT88, MT90, MT100
+| dbpr = MT01, MT04, MT08, MT10, MT11, MT16, MT17, MT18, MT27, MT29, MT30, MT31, MT32, MT33, MT39, MT42, MT44, MT45, MT52, MT56, MT58, MT60, MT67, MT70, MT77, MT80, MT82, MT84, MT85, MT86, MT87, MT90, MT96, MT98
+| gen9 = MT001, MT007, MT012, MT016, MT018, MT020, MT025, MT027, MT032, MT036, MT039, MT041, MT042, MT043, MT047, MT049, MT050, MT054, MT058, MT059, MT064, MT066, MT067, MT068, MT069, MT070, MT073, MT074, MT075, MT080, MT081, MT083, MT085, MT086, MT087, MT092, MT098, MT103, MT109, MT114, MT120, MT129, MT130, MT132, MT134, MT138, MT158, MT161, MT167, MT171, MT192, MT202, MT203, MT218, MT229
+| lpza = MT003, MT004, MT006, MT010, MT011, MT012, MT016, MT017, MT018, MT022, MT023, MT024, MT027, MT029, MT031, MT033, MT035, MT036, MT059, MT063, MT074, MT077, MT085, MT095, MT099, MT102, MT103, MT107, MT109, MT113, MT115, MT131, MT141
+}}
+
+=== Tutor ===
+Con la ayuda de un [[tutor de movimientos]] Meditite es capaz de aprender:
+
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | Edición
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Comesueños]]
+| {{t|psíquico}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Movimiento sísmico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}
+| [[Mega puño]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}
+| [[Mega patada]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{RFVH}}/{{E}}
+| [[Contraataque]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Mimético]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Sustituto]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{RFVH}}/{{E}}
+| [[Metrónomo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Doble filo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Golpe cuerpo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{E}}/{{XD}}
+| [[Contoneo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}
+| [[Puño dinámico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}
+| [[Bofetón lodo]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}
+| [[Rapidez]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{E}}
+| [[Aguante]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| {{E}}
+| [[Más psique]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño hielo]]
+| {{t|hielo}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño trueno]]
+| {{t|eléctrico}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño fuego]]
+| {{t|fuego}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Cabezazo zen]]
+| {{t|psíquico}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Doble rayo]]
+| {{t|bicho}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}}
+| [[Onda vacío]]
+| {{t|lucha}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Refuerzo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Truco]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Patada baja]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Divide dolor]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Gravedad]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Capa mágica]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+|-
+| {{HGSS}}/{{N2B2}}
+| [[Imitación]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{HGSS}}
+| [[Golpe cabeza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño drenaje]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Puño certero]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{USUL}}
+| [[Telequinesis]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|}
+
+=== Movimientos de huevo ===
+Mediante [[Crianza Pokémon|cría]], Meditite puede nacer con los siguientes [[Movimiento de huevo|movimientos de huevo]]. En la tabla solo se indica el primer Pokémon de la cadena evolutiva que aprende el movimiento, pero Meditite también puede heredar el movimiento de sus evoluciones, en caso de tenerlas:
+
+{| class="movhuevo sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | Edición
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+! class="ejemplo unsortable" | Padres
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Puño fuego]]
+| {{t|fuego}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+| [[Hitmonchan]]; [[Magmar]]; [[Medicham]]; [[Electivire]]
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Puño hielo]]
+| {{t|hielo}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+| [[Hitmonchan]]; [[Medicham]]
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Puño trueno]]
+| {{t|eléctrico}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| [[Hitmonchan]]; [[Electabuzz]]; [[Medicham]]; [[Magmortar]]
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Profecía]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+| [[Machop]]; [[Hitmonlee]]; [[Sableye]]; [[Buneary]]; [[Lucario]]
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Puño dinámico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| [[Machop]]; [[Timburr]]
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Relevo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+| [[Mr. Mime]]; [[Buneary]]
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Sorpresa]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+| [[Makuhita]]; [[Sableye]]; [[Mienfoo]]; [[Hitmonchan]] (aprendido mientras es un [[Tyrogue]])
+|-
+| {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Cambia fuerza]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+| [[Mr. Mime]]
+|-
+| {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Cambia defensa]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+| [[Mr. Mime]]
+|-
+| {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Puño bala]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+| [[Hitmonchan]]; [[Pangoro]]
+|-
+| {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Psicocorte]]
+| {{t|psíquico}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| [[Kadabra]]
+|-
+| {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Daño secreto]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+| Meditite transferido desde un juego de [[cuarta generación]] y a su vez aprendido por [[MT]]
+|-
+| {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Puño drenaje]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+| [[Mienfoo]]
+|-
+| {{gen|6}} {{gen|7}}
+| [[Anticipo]]
+| {{t|lucha}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+| [[Hitmonchan]]; [[Hitmontop]]; [[Mr. Mime]]; [[Lucario]]; [[Sawk]]; [[Mienfoo]]
+|}
+
+== Características de combate ==
+Las [[características]] de Meditite son:
+
+=== En todos los juegos excepto Leyendas Pokémon: Z-A ===
+
+{{Características
+| PS = 30
+| Ataque = 40
+| Defensa = 55
+| At. especial = 40
+| Def. especial = 55
+| Velocidad = 60
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 0
+| PEDe = 0
+| PEV = 1
+}}
+
+=== En Leyendas Pokémon: Z-A ===
+En [[Leyendas Pokémon: Z-A]], Meditite obtiene 16 puntos extra en ataque. Esto probablemente es hecho para compensar la ausencia de habilidades del juego, que le hace perder acceso a su habilidad [[Energía Pura]].
+
+{{Características
+| PS = 30
+| Ataque = 56
+| Defensa = 55
+| At. especial = 40
+| Def. especial = 55
+| Velocidad = 60
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 0
+| PEDe = 0
+| PEV = 1
+}}
+
+== Debilidades y resistencias ==
+Estas son las debilidades y resistencias de Meditite:
+
+{{Debilidades y resistencias
+| tipo1 = Lucha
+| tipo2 = Psíquico
+}}
+
+== Iconos ==
+Estos son los iconos de Meditite:
+
+{{Galería iconos
+| nombre = Meditite
+| generación = 3
+| DBPR = Sí
+| EP = Sí
+| LPZA = Sí
+| sexoAR = Sí
+}}
+
+== Sprites ==
+Estos son los sprites de Meditite:
+
+{{Galería sprites
+| nombre = Meditite
+| generación = 3
+| sexo = 1
+}}
+
+== Capturas del modelo 3D ==
+Estas son las capturas del modelo 3D de Meditite:
+
+{{Galería modelos
+| nombre = Meditite
+| generación = 6
+| sexo = 1
+| DBPR = Sí
+| EP = Sí
+| LPZA = Sí
+}}
+
+== Otras apariciones ==
+=== En el anime ===
+{{Pokémon OA|Luchadora Shanna y su Meditite.jpg|306|302|[[Shauna]], la aprendiz de [[Brawly/Marcial (anime)]] tiene uno. Lo usa para combatir contra el [[Pikachu de Ash]], pero pierde.|Debut = Sí}}
+{{Pokémon OA|Meditite y entrenador.png|439|433|Es el Pokémon de un coordinador que busca participar en el [[Concurso Pokémon de Isla Crisantemo]].}}
+{{Pokémon OA|Meditite de Brega.png|536|529|[[Maylene/Brega (anime)]] posee una Meditite, la cual usa en una batalla contra [[Dawn/Maya (anime)]]. Meditite lucha contra [[Buneary de Dawn/Maya|Buneary]], a quien derrota, y contra [[Ambipom de Dawn/Maya|Ambipom]] con la cual pierde.|AP = Meditite de Maylene/Brega}}
+{{Pokémon OA|Meditite.png|1103|1094|Es el Pokémon principal de [[Kira (Unova/Teselia)|Kira]], lo usa durante su estancia en la [[Zona Desierto]] y para combatir a un [[Golurk de Goh|Golurk gigante]] en una incursión.}}
+{{Pokémon OA|Meditite en un árbol.png|1316|1301|Meditite es uno de los Pokémon que [[Liko]], [[Rod]], [[Doti]] y [[Friede]] ven en el [[Área Cero]].}}
+
+=== En las películas ===
+{{Pokémon OAP|Medicham y Meditite.png|09|Es uno de los Pokémon que manipulan el agua junto con [[Medicham]] con su ataque [[psíquico]] y así realizar un espectáculo con agua.}}
+
+=== En otras animaciones ===
+{{Pokémon OAOA|TOON|19|Combate Pokémon 2.png|Aparece un Meditite viendo el combate entre Yugo y una entrenadora.}}
+
+=== En el manga ===
+{{Pokémon OAM|PMS251 Meditite.png|251|Pertenece a un entrenador desconocido que lucho en un combate contra {{PMSHaEs|Wallace|Plubio}}.}}
+{{Pokémon OAM|PMS314 Meditite.png|314|Aparece como ejemplo de la función de la Pokédex.}}
+{{Pokémon OAM|PMS356 Meditite de Brega.png|356|Aparece junto con su entrenadora. En donde aparece entrenando junto con ella y Riolu.|AP = Meditite de Brega}}
+{{Pokémon OAM|PMS386 Ruta 216.png|386|Aparecen dos Sneasel en la [[Ruta 216]].}}
+{{Pokémon OAM|PMS421 Pokémon visitantes.png|421|Aparece cerca de sus entrenadores visitando el [[Frente Batalla (cuarta generación)|Frente Batalla]].}}
+
+
+{{Pokémon OAM2|MP09 Meditite.png|MP09-01|Le pertenece a [[Meredith]] y lo utiliza para el espectáculo.}}
+
+=== En los videojuegos ===
+* En '''[[Pokémon Masters EX]]''', Meditite forma una [[Pareja de compis]] con [[Brega (Masters EX)|Brega]].
+
+<gallery widths="200px">
+Archivo:Meditite Masters.png|Meditite en [[Pokémon Masters EX]].
+</gallery>
+
+=== En el JCC ===
+{{AP|Meditite (TCG)}}
+{{AP|Meditite (TCG Pocket)}}
+
+== Curiosidades ==
+* En los videojuegos [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver]] aparece cuando se entona los sonidos de [[Sinnoh]], siendo este un Pokémon nativo de [[Hoenn]].
+*Su forma variocolor es marrón y lila, colores característicos de Tyrogue. Asimismo, la forma variocolor de Tyrogue es azul y gris, coloración típica de Meditite. Quizás sea debido a que, en artes marciales, es importante entrenar tanto el cuerpo (tipo lucha) como la mente (tipo psíquico). Algo similar a lo que ocurre con el dúo de entrenadores [[cuerpo y mente]].
+*En los sprites de la sexta generación ya no levita en forma de meditación, sino que está posado de pie en el suelo.
+
+== En otros idiomas ==
+*'''Alemán''': Meditie
+*'''Chino simplificado:''' {{idioma|zh|瑪沙那|Mǎshānà}}
+*'''Chino tradicional:''' {{idioma|zh|瑪沙那|Máhsānáh}}
+*'''Coreano:''' {{idioma|ko|요가랑|Yogarang}}
+*'''Francés''': Meditikka
+*'''Italiano''': Meditite
+
+[[de:Meditie]]
+[[en:Meditite (Pokémon)]]
+[[fr:Méditikka]]
+[[it:Meditite]]
+[[ja:アサナン]]
+[[zh:玛沙那]]

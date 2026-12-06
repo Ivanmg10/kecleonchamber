@@ -1,0 +1,1036 @@
+{{Cuadro Pokémon
+| nombre = Rotom
+| nombrejaponés = {{ja|ロトム|Rotomu}} (Rotom)
+| númeronacional = 479
+| nacionalanterior = Froslass
+| nacionalsiguiente = Uxie
+| númerosinnoh = 152<ref>Solo en [[Pokémon Platino]], gracias a la [[Lista de Pokémon según la Pokédex de Sinnoh#Expansión de Pokémon Platino|expansión de la Pokédex]].</ref>
+| sinnohanterior = Manaphy
+| sinnohsiguiente = Gligar
+| númerokalos = 068
+| zonakalos = Montaña
+| kalosanterior = Chandelure
+| kalossiguiente = Magnemite
+| númerogalar = 372
+| galaranterior = Duraludon
+| galarsiguiente = Ditto
+| númerohisui = 194
+| hisuianterior = Electrode de Hisui{{!}}Electrode
+| hisuisiguiente = Chingling
+| númeropaldea = 310
+| paldeaanterior = Glimmora
+| paldeasiguiente = Greavard
+| númeropaldea3 = 041
+| paldeaanterior3 = Smeargle
+| paldeasiguiente3 = Milcery
+| númeroza2 = 022
+| zaanterior2 = Glimmora
+| zasiguiente2 = Greavard
+| pronunciación = /'ro.tom/
+| categoría = Plasma
+| tipo1 = Eléctrico
+| tipo2 = Fantasma
+| tipo2raw = <sup class="explain" title="Tipos de Rotom sin cambiar de forma (y solo en la cuarta generación, sus otras formas también tienen este mismo tipo)">FB</sup><br />{{t|eléctrico}} {{t|fuego}}<sup class="explain" title="Tipos de la forma calor (a partir de la quinta generación)">FCa</sup><br />{{t|eléctrico}} {{t|agua}}<sup class="explain" title="Tipos de la forma lavado (a partir de la quinta generación)">FL</sup><br />{{t|eléctrico}} {{t|hielo}}<sup class="explain" title="Tipos de la forma frío (a partir de la quinta generación)">FF</sup><br (>{{t|eléctrico}} {{t|volador}}<sup class="explain" title="Tipos de la forma ventilador (a partir de la quinta generación)">FV</sup><br />{{t|eléctrico}} {{t|planta}}<sup class="explain" title="Tipos de la forma corte (a partir de la quinta generación)">FCo</sup><br />{{t|eléctrico}} {{t|normal}}<sup class="explain" title="Tipos de la forma estéreo">FE</sup>
+| habilidad1 = [[Levitación]]
+| peso = 0,3
+| altura = 0,3
+| grupohuevo1 = Amorfo
+| generación = Cuarta
+| forma corporal = 1
+| color = Rojo
+}}
+
+'''Rotom''' ('''{{ja|ロトム|Rotomu}} ''Rotom''''' en japonés) es un Pokémon de [[tipo Eléctrico]] y [[tipo Fantasma]] introducido en la [[cuarta generación]]. En [[Pokémon Platino]] se añadió la posibilidad de alternar entre [[#Formas|sus varias formas]] y desde la [[quinta generación]] cambia su [[tipo Fantasma]] por el tipo del electrodoméstico escogido.
+
+== Etimología ==
+El nombre Rotom proviene de la palabra inglesa ''motor'' (motor), escrita al revés.
+
+== Biología ==
+Rotom está basado en la leyenda japonesa del [[wikipedia:es:Tsukumogami|''tsukumogami'']], un espíritu anaranjado que se mete en los objetos, generalmente en electrodomésticos.
+
+Su cuerpo está hecho de plasma. Suele habitar en dispositivos eléctricos para hacer travesuras, pudiendo llegar a sobrecargarlos y dañarlos. Se alimenta básicamente de electricidad, y adora sobresaltar a la gente. Desde hace mucho tiempo se estudia su singular motor como fuente de energía motriz y gracias a la inventiva de alguien, se ha iniciado la fabricación de diversos artilugios que aprovechan todo el potencial de Rotom, incluyendo [[RotomDex]], [[Rotomi]], etc.
+
+=== Formas ===
+[[Archivo:Artwork de Rotom cambiando de forma.png|thumb|220px|Rotom cambiando de forma junto a los electrodomésticos.]]
+A partir de [[Pokémon Platino]] Rotom cuenta con cinco formas extra:
+
+*'''Rotom Calor''', llamado así tanto en España como en Hispanoamérica<ref>Llamado anteriormente como '''Calor-Rotom''' en Hispanoamérica en el anime.</ref>, ('''''Heat Rotom''''' en inglés; '''{{ja|ヒートロトム|Hīto Rotomu}} ''Rotom Calor''''' en japonés): El cambio de forma tiene lugar introduciendo a Rotom en un horno microondas. En esta forma Rotom es de [[Tipo Eléctrico|Eléctrico]]/[[tipo Fuego|Fuego]]. Rotom asume esta forma cuando quiere emplear el fuego para cometer fechorías tales como chamuscar la ropa favorita de la gente. Ha tomado posesión de un horno eléctrico que funciona con un motor especial y controla el fuego con maña. En esta forma aprende el movimiento [[Supercalor/Sofoco]].
+*'''Rotom Lavado''', llamado así tanto en España como en Hispanoamérica<ref>Llamado anteriormente como '''Lava-Rotom''' en Hispanoamérica en el anime.</ref>, ('''''Wash Rotom''''' en inglés; '''{{ja|ウォッシュロトム|Uosshu Rotomu}} ''Rotom Lavado''''' en japonés): El cambio de forma tiene lugar introduciendo a Rotom en una lavadora. En esta forma Rotom es de [[Tipo Eléctrico|Eléctrico]]/[[tipo Agua|Agua]]. Rotom asume esta forma cuando quiere utilizar el agua para hacer fechorías tales como inundar habitaciones. Ha tomado posesión de una lavadora que funciona con un motor especial y controla el agua con maña. En esta forma aprende el movimiento [[Hidrobomba]].
+*'''Rotom Frío''', llamado así tanto en España como en Hispanoamérica<ref>Llamado anteriormente como '''Frío-Rotom''' en Hispanoamérica en el anime.</ref>, ('''''Frost Rotom''''' en inglés; '''{{ja|フロストロトム|Furosuto Rotomu}} ''Rotom Congelado''''' en japonés): El cambio de forma tiene lugar introduciendo a Rotom en una nevera. En esta forma Rotom es de [[Tipo Eléctrico|Eléctrico]]/[[tipo Hielo|Hielo]]. Rotom asume esta forma cuando quiere emplear su aire gélido para cometer fechorías tales como congelar el agua caliente de las bañeras. Ha tomado posesión de un frigorífico que funciona con un motor especial y se vale de su aire gélido para combatir. En esta forma aprende el movimiento [[Ventisca]].
+*'''Rotom Ventilador''', llamado así tanto en España como en Hispanoamérica<ref>Llamado anteriormente como '''Venti-Rotom''' en Hispanoamérica en el anime.</ref>, ('''''Fan Rotom''''' en inglés; '''{{ja|スピンロトム|Supin Rotomu}} ''Rotom Giro''''' en japonés): El cambio de forma tiene lugar introduciendo a Rotom en un ventilador. En esta forma Rotom es de [[Tipo Eléctrico|Eléctrico]]/[[tipo Volador|Volador]]. Rotom asume esta forma cuando quiere usar el viento para hacer fechorías tales como esparcir por doquier montañas de documentos importantes. Ha tomado posesión de un ventilador que funciona con un motor especial y lanza a sus rivales volando con fuertes ráfagas de aire. En esta forma aprende el movimiento [[Corte Aéreo/Tajo Aéreo]].
+*'''Rotom Corte''', en España, o '''Rotom Podadora''', en Hispanoamérica<ref>Llamado anteriormente como '''Poda-Rotom''' en Hispanoamérica en el anime.</ref>, ('''''Mow Rotom''''' en inglés; '''{{ja|カットロトム|Katto Rotomu}} ''Rotom Corte''''' en japonés): El cambio de forma tiene lugar introduciendo a Rotom en un cortacésped. En esta forma Rotom es de [[Tipo Eléctrico|Eléctrico]]/[[tipo Planta|Planta]]. Rotom asume esta forma para cometer fechorías relacionadas con las plantas, tales como cortar las flores que alguien ha cuidado con esmero. Ha tomado posesión de un cortacésped que funciona con un motor especial y esparce por todos lados la hierba que ha cortado. En esta forma aprende el movimiento [[Tormenta de Hojas/Lluevehojas]].
+
+{| class="radius10" style="background:#CCC; margin:1em auto; border:1px solid #CCCCCC; font-size:90%; text-align:center;"
+|-
+| [[Archivo:Rotom HOME.png|160px|Rotom]]
+| [[Archivo:Rotom calor HOME.png|160px|Rotom calor]]
+| [[Archivo:Rotom lavado HOME.png|160px|Rotom lavado]]
+|-
+| '''Rotom'''
+| '''Rotom Calor'''
+| '''Rotom Lavado'''
+|-
+| {{t|eléctrico}}<br/>{{t|fantasma}}
+| {{t|eléctrico}}<br/>{{t|fuego}}
+| {{t|eléctrico}}<br/>{{t|agua}}
+|-
+| Movimiento: [[Impactrueno]]
+| Movimiento: [[Supercalor/Sofoco]]
+| Movimiento: [[Hidrobomba]]
+|-
+| [[Archivo:Rotom frío HOME.png|160px|Rotom frío]]
+| [[Archivo:Rotom ventilador HOME.png|160px|Rotom ventilador]]
+| [[Archivo:Rotom corte HOME.png|160px|Rotom corte]]
+|-
+| '''Rotom Frío'''
+| '''Rotom Ventilador'''
+| '''Rotom {{N|Podadora|Corte}}'''
+|-
+| {{t|eléctrico}}<br/>{{t|hielo}}
+| {{t|eléctrico}}<br/>{{t|volador}}
+| {{t|eléctrico}}<br/>{{t|planta}}
+|-
+| Movimiento: [[Ventisca]]
+| Movimiento: [[Corte Aéreo/Tajo Aéreo]]
+| Movimiento: [[Tormenta de Hojas/Lluevehojas]]
+|-
+| colspan="3" | <center><small>'''''Nota:''' En [[Pokémon Platino]], Rotom mantiene su [[tipo Eléctrico]] y [[Tipo Fantasma|Fantasma]] al cambiar de forma.''</small></center>
+|- style="text-align:right;"
+| colspan="3" | &bull; ''[[Lista de Pokémon con diferentes formas|Ver todos los Pokémon con diferentes formas]]''
+|}
+
+[[Archivo:Rotom sala electrodomesticos.png|thumb|Sala de electrodomésticos en [[Pokémon Platino]].]]
+[[Archivo:Cuarto de electrodomésticos en octava generación.jpg|thumb|180px|Sala de electrodomésticos en [[Pokémon Diamante Brillante]].]]
+
+En Pokémon Platino se introdujo un objeto especial llamado [[Llave Secreta (Sinnoh)|Llave Secreta]], solo disponible por evento, que permite abrir una puerta secreta en el [[Edificio del Equipo Galaxia en Ciudad Vetusta]]. Esta puerta se encuentra en la esquina noroeste de la planta baja. Al abrirla, en su interior se encuentran cinco aparatos electrónicos: un microondas, un ventilador, una nevera, una lavadora, y un cortacésped. Al llevar un Rotom en el equipo y seleccionar uno de los cinco aparatos, Rotom se transformará en una de sus cinco formas. Aprenderá un movimiento diferente dependiendo de la forma que tenga. Sin embargo, al cambiar de forma no conservará el ataque y aprenderá uno nuevo. Al seleccionar otro aparato, Rotom cambiará de forma y el aparato que había poseído antes reaparecerá en el lugar donde estaba. Para devolver a Rotom a su primera forma se debe que seleccionar el espacio donde se encontraba el aparato que Rotom poseyó y Rotom volverá a su primera forma.
+
+El cambio de forma de Rotom tiene lugar en consecuentes juegos sin necesidad de eventos de las siguientes maneras:
+*En '''[[Pokémon Oro HeartGold y Pokémon Plata SoulSilver]]''' Rotom puede alternar su forma en [[Silph S. A.]] Al interactuar con el ascensor averiado con un Rotom en el equipo, este lo reparará. Al subir se accede a una sala similar a la de Pokémon Platino con electrodomésticos donde Rotom puede cambiar a sus formas.
+*En '''[[Pokémon Negro y Pokémon Blanco|Pokémon Negro, Pokémon Blanco]], [[Pokémon Negro 2 y Pokémon Blanco 2]]''' Rotom puede cambiar de forma interactuando con unas cajas del almacén del [[Centro Comercial R9]].
+*En '''[[Pokémon X y Pokémon Y]]''' Rotom puede cambiar de forma interactuando con unas cajas de la primera planta del [[laboratorio del profesor Ciprés]].
+*En '''[[Pokémon Rubí Omega y Pokémon Zafiro Alfa]]''' Rotom puede cambiar de forma interactuando con unas cajas que hay a la derecha del laboratorio del [[profesor Abedul]].
+*En '''[[Pokémon Sol y Pokémon Luna|Pokémon Sol, Pokémon Luna]], [[Pokémon Ultrasol y Pokémon Ultraluna]]''' Rotom puede cambiar de forma interactuando con unas cajas que hay en el sótano del [[laboratorio del profesor Kukui]].
+*En '''[[Pokémon Espada y Pokémon Escudo]]''' se introduce el objeto clave [[Catálogo Rotom]], con el cual se puede cambiar de forma desde la [[bolsa]].
+*En '''[[Pokémon Diamante Brillante y Pokémon Perla Reluciente]]''' Rotom cambia de forma de la misma manera que en Pokémon Platino. Después de adquirir una forma nueva, quedará guardada en el [[Catálogo Rotom]], para poder cambiarla usando este objeto desde la bolsa.
+*En '''[[Leyendas Pokémon: Arceus]]''' Rotom puede cambiar de forma interactuando con objetos especiales que cada cierto tiempo vende [[Bilo]] de la [[Compañía Ginkgo]].
+*En '''[[Pokémon Escarlata y Pokémon Púrpura]]''' también se puede cambiar de forma a Rotom usando el [[Catálogo Rotom]] desde la bolsa.
+*En '''[[Leyendas Pokémon: Z-A]]''' también se puede cambiar de forma a Rotom usando el [[Catálogo Rotom]] desde la bolsa.
+
+==== Otras formas ====
+Además de las formas de Rotom que pueden usarse en combates, hay otras formas que se le ha visto adquirir a este Pokémon en diversas circunstancias:
+* '''[[RotomDex]]:''' En [[Pokémon Sol y Pokémon Luna|Pokémon Sol, Pokémon Luna]], [[Pokémon Ultrasol y Pokémon Ultraluna]], el [[profesor Kukui]] desarrolla un tipo de Pokédex capaz de acoger en su interior a Rotom, llamada RotomDex. El Rotom de la RotomDex es capaz de hablar y ayuda al jugador en su viaje por [[Alola]]. De acuerdo con el [[anime]], Rotom en esta forma pasa a ser solamente de [[tipo Eléctrico]].
+* '''[[SmartRotom]]:''' En [[Pokémon Espada y Pokémon Escudo]], el SmartRotom es un dispositivo electrónico especial usada en la región de [[Galar]]. Es un smartphone en cuyo interior, de nuevo, alberga un Rotom. Su función principal es servir como [[Pokédex]], aunque también permite visualizar el [[mapa]] o la [[bolsa]], y tiene otras funciones como la de introducirse en la [[bici Rotom]] para aumentar su velocidad temporalmente. En [[Pokémon Escarlata y Pokémon Púrpura]] también están presentes los SmartRotom con un diseño renovado.
+* '''[[Rotom Dron]]:''' de nuevo en [[Pokémon Espada y Pokémon Escudo]], un Rotom dron aparece durante los combates en los estadios de la región de Galar. Este se encarga de ofrecer las distintas vistas de los Pokémon durante los combates.
+* '''[[Rotomi]]:''' También en la octava generación a Rotom aparece sobre y dentro de los [[PC]] de los [[Centro Pokémon|Centros Pokémon]], encargándose de los [[Poké Encargo]]s y de la generación de [[tarjeta de liga|tarjetas de liga]].
+* '''[[DJ Rotom]]:''' En esta peculiar forma Rotom entró a una máquina de estéreo, y quedó tan encantado con un la música de un disco synth-pop que alguien dejó dentro que la experiencia le dió a Rotom una alegre personalidad. El Rotom Estéreo es una forma introducida en [[Pokémon Pokopia]] que permite poner la banda sonora de distintas zonas del mundo Pokémon. En esta forma, Rotom es de tipo [[Tipo Eléctrico|Eléctrico]]/[[Tipo Normal|Normal]].
+
+{| class="radius10" style="margin:1em auto; border:1px solid #CCCCCC; font-size:90%; text-align:center;"
+|-
+| [[Archivo:RotomDex USUL.png|150px|RotomDex]]
+| [[Archivo:SmartRotom.png|150px|SmartRotom]]
+| [[Archivo:Rotom dron EpEc.png|150px|Rotom dron]]
+| [[Archivo:Rotom forma Rotomi.png|160px|Rotomi]]
+| [[Archivo:DJ Rotom.png|150px|DJ Rotom]]
+|-
+| '''[[RotomDex]]'''
+| '''[[SmartRotom]]'''
+| '''[[Rotom Dron]]'''
+| '''[[Rotomi]]'''
+| '''[[DJ Rotom]]'''
+|}
+
+==== En el anime ====
+{| class="radius10" style="margin:1em auto; border:1px solid #CCCCCC; font-size:90%; text-align:center;"
+|-
+| [[Archivo:EP1000 RotomDex forma calor.png|200px|Rotom forma calor]]
+| [[Archivo:EP790 Rotom forma lavado.png|200px|Rotom forma lavado]]
+| [[Archivo:EP1000 RotomDex forma frío.png|200px|Rotom forma frío]]
+| [[Archivo:EP1166 Rotom ventilador.png|200px|Rotom forma ventilador]]
+|-
+| Forma calor
+| Forma lavado
+| Forma frío
+| Forma ventilador
+|-
+| [[Archivo:EP1000 RotomDex forma corte.png|200px|Rotom forma corte]]
+| [[Archivo:EP946 RotomDex.png|200px|RotomDex]]
+| [[Archivo:EP1092 SmartRotom.png|200px|SmartRotom]]
+| [[Archivo:EP1110 Rotom dron.png|200px|Rotom dron]]
+|-
+| Forma corte
+| RotomDex
+| SmartRotom
+| Rotom dron
+|}
+
+==== En el manga ====
+{| class="radius10" style="margin:1em auto; border:1px solid #CCCCCC; font-size:90%; text-align:center;"
+|-
+| [[Archivo:PMS430 Rotom forma calor.png|100px|Rotom forma calor]]
+| [[Archivo:PMS430 Rotom forma lavado.png|100px|Rotom forma lavado]]
+| [[Archivo:PMS430 Rotom forma frío.png|100px|Rotom forma frío]]
+| [[Archivo:PMS430 Rotom forma ventilador.png|100px|Rotom forma ventilador]]
+|-
+| Forma calor
+| Forma lavado
+| Forma frío
+| Forma ventilador
+|-
+| [[Archivo:PMS430 Rotom forma corte.png|100px|Rotom forma corte]]
+| [[Archivo:PMSSM07 RotomDex.png|100px|RotomDex]]
+| [[Archivo:PMSSwSh03 SmartRotom.png|100px|SmartRotom]]
+| [[Archivo:PMSSwSh16 Rotom Dron.png|100px|Rotom dron]]
+|-
+| Forma corte
+| RotomDex
+| SmartRotom
+| Rotom Dron
+|}
+
+=== Diferencia de sexo ===
+{{Diferencia de sexo especial|Rotom|Sin sexo}}
+
+== Evolución ==
+Rotom no tiene [[evolución]] ni evoluciona de ningún Pokémon.
+
+{| class="evolucion"
+|-
+| [[Archivo:Rotom.png|120px|Rotom]]<br />Rotom
+|}
+
+== Otros datos ==
+{{Otros datos
+| generación = 4
+<!-- Videojuegos principales -->
+| iconos = {{S|Rotom|Ed = Icono|link=No}} {{S|Rotom calor|Ed = Icono|link=No}} {{S|Rotom lavado|Ed = Icono|link=No}}<br />{{S|Rotom frío|Ed = Icono|link=No}} {{S|Rotom ventilador|Ed = Icono|link=No}} {{S|Rotom corte|Ed = Icono|link=No}}
+| exp = 1.000.000
+| valoración = medio
+| ratioC = 45
+| amistad = 50 (70 antes de la [[octava generación]])
+| eclosión = 20
+<!-- Pokéathlon -->
+| pokéthlon = Especial
+| contenidopokéthlon = {{Otros datos/Pokéathlon/Rotom}}
+<!-- Pokémon Ranger -->
+| ranger = no
+<!-- Pokémon Mundo Misterioso -->
+| masa = 1
+| ratioR2 = -12%
+| gci = G
+<!-- Pokédex 3D -->
+| marcadorRAN = {{Otros datos/Pokédex 3D/Rotom}}
+<!-- Pokémon GO -->
+| pokémonGO = Sí
+| tablagoespecial = {{Otros datos/Pokémon GO/Rotom}}
+}}
+
+== Descripción Pokédex ==
+{{Pokédex
+| generación = 4
+| diamante = Su cuerpo está hecho de plasma. Puede infiltrarse en dispositivos electrónicos e inutilizarlos.
+| perla = diamante
+| platino = Con su cuerpo eléctrico puede infiltrarse en algunas máquinas para controlarlas y causar daños.
+| oro heartgold = Desde hace mucho tiempo se estudia su singular motor como fuente de energía motriz.
+| plata soulsilver = oro heartgold
+| negro = platino
+| blanco = platino
+| negro 2 = platino
+| blanco 2 = platino
+| x = oro heartgold
+| y = diamante
+| rubí omega = oro heartgold
+| zafiro alfa = diamante
+| espada = *'''Rotom:''' Gracias a la inventiva de cierto joven, se ha iniciado la fabricación de diversos artilugios que aprovechan todo el potencial de Rotom.
+*'''Rotom calor:''' Ha tomado posesión de un horno eléctrico que funciona con un motor especial. Controla el fuego con maña.
+*'''Rotom lavado:''' Asume esta forma cuando quiere utilizar el agua para hacer fechorías tales como inundar habitaciones.
+*'''Rotom frío:''' Ha tomado posesión de un frigorífico que funciona con un motor especial. Se vale de su aire gélido para combatir.
+*'''Rotom ventilador:''' Asume esta forma cuando quiere usar el viento para hacer fechorías tales como esparcir por doquier montañas de documentos importantes.
+*'''Rotom corte:''' Ha tomado posesión de un cortacésped que funciona con un motor especial. Esparce por todos lados la hierba que ha cortado.
+| escudo = *'''Rotom:''' Su cuerpo de plasma le permite infiltrarse en toda clase de dispositivos electrónicos. Adora sobresaltar a la gente.
+*'''Rotom calor:''' Asume esta forma cuando quiere emplear el fuego para cometer fechorías tales como chamuscar la ropa favorita de la gente.
+*'''Rotom lavado:''' Ha tomado posesión de una lavadora que funciona con un motor especial. Intimida a sus oponentes con potentes chorros de agua.
+*'''Rotom frío:''' Asume esta forma cuando quiere emplear su aire gélido para cometer fechorías tales como congelar el agua caliente de las bañeras.
+*'''Rotom ventilador:''' Ha tomado posesión de un ventilador que funciona con un motor especial. Lanza a sus rivales volando con fuertes ráfagas de aire.
+*'''Rotom corte:''' Asume esta forma para cometer fechorías relacionadas con las plantas, tales como cortar las flores que alguien ha cuidado con esmero.
+| diamante brillante = Su cuerpo está hecho de plasma. Se lo conoce por su capacidad para infiltrarse en dispositivos electrónicos y cometer fechorías.
+| perla reluciente = diamante brillante
+| leyendas Arceus = * '''Rotom:''' Es una suerte de fuego fatuo eléctrico rodeado de incógnitas. Aconsejo cautela, pues es capaz de llevar a cabo diabluras de lo más elaboradas.
+* '''Rotom Calor:''' Reside en el interior de un extraño caldero de procedencia desconocida. Le encanta realizar fechorías exhalando fuego.
+* '''Rotom Lavado:''' Reside en el interior de una especie de cajonera cuya finalidad original se desconoce. Le encanta realizar fechorías esparciendo agua muy fría por doquier.
+* '''Rotom Frío:''' Reside en el interior de una extraña alacena creada a partir de materiales desconocidos. Le encanta realizar fechorías con la escarcha que produce.
+* '''Rotom Ventilador:''' Reside en el interior de un extraño aparato cuya finalidad se desconoce. Le encanta realizar fechorías creando fuertes corrientes de aire.
+* '''Rotom Corte:''' Reside en el interior de una especie de carretilla cuyos mecanismos resultan totalmente inexplicables. Le encanta realizar fechorías cortando plantas.
+| escarlata = * '''Rotom:''' Con su cuerpo eléctrico puede infiltrarse en algunos aparatos para controlarlos y hacer travesuras.
+* '''Rotom Calor:''' Si el horno eléctrico se encuentra en mal estado, la salud del Rotom que reside en su interior se deteriora también.
+* '''Rotom Lavado:''' Asume esta forma cuando toma posesión de una lavadora. Inunda todo a su alrededor para acto seguido asentir con satisfacción.
+* '''Rotom Frío:''' Asume esta forma cuando toma posesión de un frigorífico. Congela todo a su alrededor con aire gélido para acto seguido brincar de alegría.
+* '''Rotom Ventilador:''' Asume esta forma cuando toma posesión de un ventilador. Hace volar por los aires los objetos que tiene alrededor y acto seguido ríe para sí.
+* '''Rotom Corte:''' El cortacésped es uno de los aparatos que impulsaron el desarrollo de la RotomDex.
+| púrpura = * '''Rotom:''' Desde hace mucho tiempo se estudia como fuente de energía motriz para un motor especial.
+* '''Rotom Calor:''' Asume esta forma cuando toma posesión de un horno eléctrico. Calcina los alrededores con el calor abrasador que emite y luego ríe felizmente.
+* '''Rotom Lavado:''' El modelo de lavadora del que Rotom puede tomar posesión ya no se fabrica, por lo que se cotiza a precios muy elevados.
+* '''Rotom Frío:''' El motor especial que hay dentro del frigorífico es la clave para que Rotom cambie de forma.
+* '''Rotom Ventilador:''' Rotom puede tomar posesión de una amplia selección de aparatos, pero el primero de ellos fue el ventilador.
+* '''Rotom Corte:''' Asume esta forma cuando toma posesión de un cortacésped. Corta las flores y el césped y luego se pavonea con orgullo de su trabajo.
+| leyendas ZA = * '''Rotom:''' {{NombreHaEs|Su cuerpo está hecho de plasma. Puede infiltrarse en dispositivos electrónicos e inutilizarlos.|Su cuerpo está hecho de plasma. Se lo conoce por su capacidad para infiltrarse en dispositivos electrónicos y cometer fechorías.}}
+* '''Rotom Calor:''' {{NombreHaEs|Tomó posesión de un horno eléctrico que funciona con un motor especial. Controla el fuego con habilidad.|Ha tomado posesión de un horno eléctrico que funciona con un motor especial. Controla el fuego con maña.}}
+* '''Rotom Lavado:''' {{NombreHaEs|Tomó posesión de una lavadora que funciona con un motor especial. Intimida a sus oponentes con potentes chorros de agua.|Ha tomado posesión de una lavadora que funciona con un motor especial. Intimida a sus oponentes con potentes chorros de agua.}}
+* '''Rotom Frío:''' {{NombreHaEs|Tomó posesión de un refrigerador que funciona con un motor especial. Utiliza su aire gélido para combatir.|Ha tomado posesión de un frigorífico que funciona con un motor especial. Se vale de su aire gélido para combatir.}}
+* '''Rotom Ventilador:''' {{NombreHaEs|Tomó posesión de un ventilador que funciona con un motor especial. Lanza a sus rivales por los aires con fuertes ráfagas.|Ha tomado posesión de un ventilador que funciona con un motor especial. Lanza a sus rivales volando con fuertes ráfagas de aire.}}
+* '''{{NombreHaEs|Rotom Podadora|Rotom Corte}}:''' {{NombreHaEs|Tomó posesión de una podadora que funciona con un motor especial. Esparce por todos lados el césped que cortó.|Ha tomado posesión de un cortacésped que funciona con un motor especial. Esparce por todos lados la hierba que ha cortado.}}
+| go = Su cuerpo está hecho de plasma. Puede infiltrarse en dispositivos electrónicos e inutilizarlos.
+| masters = oro heartgold
+| pokopia = * '''Rotom Estéreo:''' Tomó posesión de una minicadena en la que alguien había dejado puesto un CD de música tecno-pop. Su ritmo le causó tal impacto que su personalidad se volvió más marchosa.
+}}
+
+=== En el anime ===
+{{DA/Encabezado}}
+{{DA/Descripción|Ash|574|ES=Rotom, el Pokémon plasma. Rotom gasta bromas pesadas que lleva a cabo encajando su cuerpo de plasma en dispositivos electrónicos.|HA=Rotom, el Pokémon de plasma. Rotom hace bromas pesadas que lleva al cabo envolviendo su cuerpo de plasma en aparatos electrónicos.}}
+{{DA/Descripción|Ash|790|ES=Rotom, el Pokémon plasma. Su cuerpo compuesto de plasma es capaz de penetrar en algunos dispositivos eléctricos provocando serios problemas.|HA=Rotom, el Pokémon plasma. Como su cuerpo está hecho de plasma, Rotom es capaz de infiltrarse en los dispositivos eléctricos causando así todo tipo de problemas.}}
+{{DA/Descripción|RotomDex|1000|ES=Rotom, Pokémon plasma. Es de [[tipo eléctrico]] y [[Tipo fantasma|fantasma]]. A Rotom le gusta gastar bromas introduciéndose en electrodomésticos. Cuando se mete en una lavadora se le conoce como Rotom lavado.|HA=Rotom, el Pokémon plasma, [[tipo eléctrico]] y [[Tipo fantasma|fantasma]]. Rotom suele jugar bromas al tomar posesión de aparatos domésticos. Cuando uno habita en la lavadora se le conoce como Lava-Rotom.}}
+{{DA/Descripción|Goh|1166|ES = Rotom ventilador, Pokémon plasma. Es de tipo eléctrico y volador. Rotom ventilador vive en un ventilador eléctrico equipado con un motor especial.|HA = Rotom forma ventilador, el Pokémon plasma. Tipo eléctrico y volador. Venti-Rotom vive dentro de un ventilador eléctrico.}}
+{{DA/Descripción|Rod|1344|ES =Rotom Lavado. El Pokémon plasma. Es de [[tipo Eléctrico]] y [[tipo Agua|agua]]. Asume esta forma cuando toma posesión de una lavadora. Con esta forma se divierte haciendo bromas a base de agua.|HA = Rotom Lavado. El Pokémon Plasma. [[Tipo Eléctrico]] y [[Tipo Agua|agua]]. Este Rotom ingresó a una lavadora. En esta forma, disfruta jugar bromas con agua.|Última=Sí}}
+{{DA/Fin}}
+
+== Localización ==
+{{Localización
+| generación = 4
+| diamante = * '''[[Pokémon salvaje|Salvaje]]:''' aparece por la [[tiempo|noche]], solo después de conseguir la [[Pokédex]] Nacional, en la televisión de la segunda habitación del segundo piso de la [[Vieja Mansión]] (solo uno)
+| perla = diamante
+| platino = * '''[[Pokémon salvaje|Salvaje]]:''' aparece por la [[tiempo|noche]] (a partir de las 20:00) en la televisión de la segunda habitación del segundo piso de la [[Vieja Mansión]] (solo uno)
+| oro heartgold = * '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]] o [[Pokémon Platino]].
+| plata soulsilver = oro heartgold
+| negro = * '''[[Lista de intercambios de los videojuegos|Intercambiar]]:''' por un [[Ditto]] en la caravana de la [[Ruta 15 (Teselia)|Ruta 15]]
+| blanco = negro
+| negro 2 = negro
+| blanco 2 = negro
+| x = * '''[[Pokémon salvaje|Salvaje]]:''' [[Hotel Desolación]] (solo los martes)
+| y = x
+| rubí omega = * '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon X y Pokémon Y|Pokémon X o Pokémon Y]]
+| zafiro alfa = rubí omega
+| sol = * '''[[Banco de Pokémon]]:''' Transferir desde videojuegos anteriores.
+* '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Ultrasol y Pokémon Ultraluna|Pokémon Ultrasol o Pokémon Ultraluna]]
+| luna = sol
+| ultrasol = *'''[[Escáner insular]]:''' [[Pendiente de Poni]] (martes)
+| ultraluna = ultrasol
+| espada = *'''[[Pokémon salvaje|Salvaje]]:''' [[Lago del Enfado]] (en [[lluvia]] y [[tormenta]]) y [[Mar Gimnástico]] {{IA}}
+* '''[[Incursión Dinamax|Incursiones Dinamax]]:''' [[Cornisa de Artejo#Nido al noroeste|Cornisa de Artejo, nido al noroeste]]
+*'''[[Evento]]:''' [[Lista de eventos de Pokémon HOME#Rotom de GTS|Rotom de Pokémon HOME]]
+| escudo = espada
+| diamante brillante = * '''[[Pokémon salvaje|Salvaje]]:''' aparece por la [[tiempo|noche]] en la televisión de la segunda habitación del segundo piso de la [[Vieja Mansión]] (solo uno).
+| perla reluciente = diamante brillante
+| leyendas Arceus = *'''[[Pokémon salvaje|Salvaje]]:''' [[Cañón Lítico]] y [[Ágora de la Plegaria]].
+*'''[[Aparición masiva de Pokémon|Aparición supermasiva]]:''' [[Ladera Corona]]
+| escarlata = * '''[[Pokémon salvaje|Salvaje]]:''' [[Área 2 del este]], [[Área 2 del oeste]]; [[Área Árida]] {{EDI}}, [[Área Costera]] {{EDI}}, [[Laberinto Lumbre]] {{EDI}}, [[Área Escarpada]] {{EDI}}, [[Área Polar]] {{EDI}} y [[Gruta Electrorroca]] {{EDI}}
+* '''[[Aparición masiva de Pokémon#Pokémon Escarlata y Pokémon Púrpura|Aparición masiva de Pokémon]]:''' ciudad.
+* '''[[Teraincursión]]:''' [[Teraincursiones de 4 estrellas|de 4]] y [[Teraincursiones de 5 estrellas|5 estrellas]].
+| púrpura = escarlata
+| leyendas ZA = 
+*'''[[Pokémon salvaje|Salvaje]]:''' [[Zona salvaje dimensional (5 estrellas)]]. {{MD}}
+}} 
+
+=== Otros videojuegos ===
+{{Localización en otros videojuegos
+| generación = 4
+| mm2 = * [[Bosque Nocturno]] (P10-P20). En Exploradores del tiempo no aparece.
+| mmm = * '''Rotom normal:''' Se une al completar una misión, disponible al conectar con [[Chansey]].
+* '''Rotom calor:''' Es un Pokémon viajero, se une en un territorio aleatorio.
+* '''Rotom lavado:''' Es un Pokémon viajero, se une en un territorio aleatorio.
+* '''Rotom frío:''' Es un Pokémon viajero, se une en un territorio aleatorio.
+* '''Rotom ventilador:''' Es un Pokémon viajero, se une en un territorio aleatorio.
+* '''Rotom corte:''' Es un Pokémon viajero, se une en un territorio aleatorio.
+| ranger2 = No aparece.
+| linkbattle = * [[Isla Distorsión]]: Fase 04.
+| shuffle = * [[Lista de fases de Pokémon Shuffle#Fases extra|Fase extra 2]]
+* [[Lista de fases de Pokémon Shuffle#Fases especiales|Fases especiales]]: El Pokémon del día 1 (resto de formas)
+| pokepark = * [[Zona Encantada]]
+| rumble = '''Rotom normal'''
+* [[Battle Royale (Pokémon Rumble)|Battle Royale]] Modo Avanzado Rango C, es uno de los jefes finales
+* [[Bosque Sereno]] (Rango A y S modo avanzado)
+* [[Pradera Viento]] (Rango A y S modo avanzado)
+* [[Caverna Gravilla]] (Rango A y S modo avanzado)
+* [[Fundición Llameante]] (Rango A y S modo avanzado)
+* [[Playa Luz]] (Rango A y S modo avanzado)
+* [[Torre Eterna]] (Rango A y S modo avanzado)
+'''Rotom calor'''
+* [[Battle Royale (Pokémon Rumble)|Battle Royale]] Modo Avanzado Rango C, es uno de los jefes finales
+* Canjear por Rotom y [[Flareon]] en el Pokémark
+'''Rotom lavado'''
+* [[Battle Royale (Pokémon Rumble)|Battle Royale]] Modo Avanzado Rango C, es uno de los jefes finales
+* Canjear por Rotom y [[Vaporeon]] en el Pokémark
+'''Rotom frío'''
+* [[Battle Royale (Pokémon Rumble)|Battle Royale]] Modo Avanzado Rango C, es uno de los jefes finales
+* Canjear por Rotom y [[Glaceon]] en el Pokémark
+'''Rotom ventilador'''
+* [[Battle Royale (Pokémon Rumble)|Battle Royale]] Modo Avanzado Rango C, es uno de los jefes finales
+* Canjear por Rotom y [[Jolteon]] en el Pokémark
+'''Rotom corte'''
+* [[Battle Royale (Pokémon Rumble)|Battle Royale]] Modo Avanzado Rango C, es uno de los jefes finales
+* Canjear por Rotom y [[Leafeon]] en el Pokémark
+| rumble3ds = 
+| rumbleu = 
+| rumbleworld = * [[Cráter Diamantino]]: Taller de Juguetes (entrada, centro y fondo)<ref name="Formas">La forma que aparece de Rotom es aleatoria cada vez que se visita la fase donde aparece.</ref>
+| rumblerush = * [[Mar de Jirachi]], [[Mar de Garchomp]] y [[Mar de Mimikyu]].
+| picross = * [[Lista de niveles de Pokémon Picross|Zona 20]]: Nivel 20-12
+| aventuraentreteclas = * Villa oscura del 0
+}}
+
+=== Eventos ===
+En los siguientes eventos se ha repartido un Rotom:
+
+{| class="tabpokemon" style="text-align:center; margin:auto;"
+|- class="enlacesblancos"
+! Generación
+! Juego
+! Evento
+! Región
+! Fechas
+|-
+| {{gen|6}}
+| {{XY}}
+| [[Lista de eventos de la sexta generación#Rotom de Pokémon Tretta|Rotom de Pokémon Tretta]]
+| Japón
+| Del 15 de octubre de 2014<br />al 3 de diciembre del 2014
+|-
+| {{gen|7}}
+| {{USUL}}
+| [[Lista de eventos de la séptima generación#Rotom de LINE|Rotom de LINE]]
+| Japón
+| Del 17 de noviembre del 2017<br />al 30 de abril del 2018
+|}
+
+== Movimientos ==
+Rotom puede aprender los siguientes [[movimiento]]s:
+
+=== Subiendo de nivel ===
+<tabbertransclude>
+Anexo:Rotom/Movimientos por nivel/LPZA|Leyendas: Z-A
+Anexo:Rotom/Movimientos por nivel/EP|Escarlata y Púrpura
+Anexo:Rotom/Movimientos por nivel/LPA|Leyendas: Arceus
+Anexo:Rotom/Movimientos por nivel/DBPR|Diamante Brillante y Perla Reluciente
+Anexo:Rotom/Movimientos por nivel/G8|Espada y Escudo
+Anexo:Rotom/Movimientos por nivel/G7|Sol, Luna, Ultrasol y Ultraluna
+Anexo:Rotom/Movimientos por nivel/G6|X, Y, Rubí Omega y Zafiro Alfa
+Anexo:Rotom/Movimientos por nivel/G5|Negro, Blanco, Negro 2 y Blanco 2
+Anexo:Rotom/Movimientos por nivel/G4|Diamante, Perla, Platino, Oro HeartGold y Plata SoulSilver
+</tabbertransclude>
+
+=== MT, DT y MO ===
+{{Pokémon aprendizaje MT
+| gen4 = MT06, MT10, MT11, MT16, MT17, MT18, MT21, MT24, MT25, MT27, MT30, MT32, MT33, MT34, MT42, MT43, MT44, MT46, MT49, MT57, MT58, MT61, MT70, MT73, MT77, MT79, MT82, MT83, MT85, MT87, MT90
+| gen5 = MT06, MT10, MT11, MT16, MT17, MT18, MT19, MT21, MT24, MT25, MT27, MT30, MT32, MT33, MT42, MT44, MT46, MT48, MT57, MT61, MT70, MT72, MT73, MT77, MT85, MT87, MT90
+| gen6 = MT06, MT10, MT11, MT16, MT17, MT18, MT21, MT24, MT25, MT27, MT30, MT32, MT33, MT42, MT44, MT46, MT48, MT57, MT61, MT70, MT72, MT73, MT77, MT85, MT87, MT88, MT90, MT94ROZA, MT97, MT100
+| gen7 = MT06, MT10, MT11, MT16, MT17, MT18, MT21, MT24, MT25, MT27, MT30, MT32, MT33, MT42, MT44, MT46, MT48, MT57, MT61, MT72, MT73, MT77, MT85, MT87, MT88, MT90, MT97, MT100
+| gen8 = MT14, MT17, MT18, MT21, MT23, MT24, MT25, MT33, MT34, MT38, MT39, MT40, MT41, MT76, MT77, MT80, MT82, MT90, MT93, DT08, DT09, DT20, DT26, DT27, DT33, DT35, DT38, DT42, DT58, DT68, DT80, DT81, DT82, DT83
+| dbpr = MT11, MT16, MT17, MT18, MT24, MT25, MT30, MT32, MT33, MT34, MT42, MT43, MT44, MT46, MT57, MT58, MT61, MT63, MT70, MT73, MT77, MT79, MT82, MT85, MT87, MT90
+| gen9 = MT007, MT017, MT018, MT023, MT025, MT029, MT032, MT041, MT042, MT047, MT048, MT049, MT050, MT062, MT070, MT072, MT074, MT075, MT082, MT085, MT094, MT096, MT103, MT107, MT109, MT114, MT117, MT126, MT130, MT136, MT140, MT166, MT171, MT173, MT177, MT191, MT198, MT202, MT211
+| lpza = MT008, MT016, MT017, MT027, MT031, MT032, MT035, MT039, MT044, MT047, MT057, MT066, MT067, MT071, MT074, MT083, MT085, MT090, MT091, MT095, MT101, MT106, MT109, MT119, MT126, MT127, MT130
+}}
+
+=== Tutor ===
+Con la ayuda de un [[tutor de movimientos]] Rotom es capaz de aprender:
+
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | Edición
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Alboroto]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{EpEc}}
+| [[Alto voltaje]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| -
+|-
+| {{Pt}}/{{HGSS}}
+| [[Bofetón lodo]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{LPA}}
+| [[Bola sombra]]
+| {{t|fantasma}}
+| {{clase|especial}}
+| -
+|-
+| {{USUL}}
+| [[Cambio de banda]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{LPA}}
+| [[Descanso]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| -
+|-
+| {{USUL}}
+| [[Despejar]]
+| {{t|volador}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Divide dolor]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Doble rayo]]
+| {{t|bicho}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Electrotela]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}}
+| [[Golpe bajo]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Juego sucio]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Onda voltio]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{EpEc}}
+| [[Poltergeist]]
+| {{t|fantasma}}
+| {{clase|físico}}
+| -
+|-
+| {{N2B2}}/{{LPA}}
+| [[Pulso umbrío]]
+| {{t|siniestro}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{Pt}}/{{HGSS}}/{{LPA}}
+| [[Rapidez]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{LPA}}
+| [[Rayo]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| -
+|-
+| {{LPA}}
+| [[Rayo carga]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| -
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Rencor]]
+| {{t|fantasma}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Robo]]
+| {{t|siniestro}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{N2B2}}
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{USUL}}
+| [[Telequinesis]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Truco]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{LPA}}
+| [[Viento aciago]]
+| {{t|fantasma}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|}
+
+=== Movimientos de huevo ===
+Rotom no aprende ningún [[movimiento de huevo]] porque no tiene sexo.
+
+=== Movimientos especiales ===
+Por métodos especiales Rotom puede conocer los siguientes movimientos:
+
+{| class="movespecial sortable"
+|- class="enlacesblancos"
+! class="ejemplo" | Forma de aprendizaje
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| De {{Pt}} en adelante al cambiar a la forma calor<ref name="movimientoforma">Este movimiento solo lo conocerá mientras esté en esta forma. Al cambiar de forma el movimiento cambiará automáticamente por el correspondiente al de su forma actual.</ref>
+| [[Sofoco]]
+| {{t|fuego}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| De {{Pt}} en adelante al cambiar a la forma lavado<ref name="movimientoforma" />
+| [[Hidrobomba]]
+| {{t|agua}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| De {{Pt}} en adelante al cambiar a la forma corte<ref name="movimientoforma" />
+| [[Lluevehojas]]
+| {{t|planta}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| De {{Pt}} en adelante al cambiar a la forma frío<ref name="movimientoforma" />
+| [[Ventisca]]
+| {{t|hielo}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| De {{Pt}} en adelante al cambiar a la forma ventilador<ref name="movimientoforma" />
+| [[Tajo aéreo]]
+| {{t|volador}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| De {{Pt}} en adelante al cambiar a la primera forma<br />si no conoce ningún otro movimiento
+| [[Impactrueno]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| Capturándolo en la [[Villa Antigua]] del [[Dream World]]
+| [[Doble rayo]]
+| {{t|bicho}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| Evento de [[Lista de eventos de la séptima generación#Rotom de LINE|Rotom de LINE]]
+| [[Confidencia]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| Evento de [[Lista de eventos de la séptima generación#Rotom de LINE|Rotom de LINE]]
+| [[Voz cautivadora]]
+| {{t|hada}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|}
+
+=== Pokémon Champions ===
+Esta es una lista de los movimientos que Rotom puede aprender en [[Pokémon Champions]]:
+
+<tabbertransclude>
+:Anexo:Rotom/Movimientos Champions (Forma de Rotom)|Forma de Rotom
+:Anexo:Rotom/Movimientos Champions (Rotom Calor)|Rotom Calor
+:Anexo:Rotom/Movimientos Champions (Rotom Lavado)|Rotom Lavado
+:Anexo:Rotom/Movimientos Champions (Rotom Frío)|Rotom Frío
+:Anexo:Rotom/Movimientos Champions (Rotom Ventilador)|Rotom Ventilador
+:Anexo:Rotom/Movimientos Champions (Rotom Corte)|Rotom Corte
+</tabbertransclude>
+
+== Características de combate ==
+Las [[características]] de Rotom en su primera forma son:
+
+{{Características
+| PS = 50
+| Ataque = 50
+| Defensa = 77
+| At. especial = 95
+| Def. especial = 77
+| Velocidad = 91
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 1
+| PEDe = 0
+| PEV = 1
+}}
+
+Las [[características]] de Rotom en el resto de sus formas son:
+
+{{Características
+| PS = 50
+| Ataque = 65
+| Defensa = 107
+| At. especial = 105
+| Def. especial = 107
+| Velocidad = 86
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 1
+| PEDe = 0
+| PEV = 1
+}}
+
+== Debilidades y resistencias ==
+Estas son las debilidades y resistencias de Rotom:
+
+;Primera forma
+{{Debilidades y resistencias
+| tipo1 = eléctrico
+| tipo2 = fantasma
+| habilidad = Levitación
+}}
+
+;Forma calor
+{{Debilidades y resistencias
+| tipo1 = eléctrico
+| tipo2 = fuego
+| habilidad = Levitación
+}}
+
+;Forma lavado
+{{Debilidades y resistencias
+| tipo1 = eléctrico
+| tipo2 = agua
+| habilidad = Levitación
+}}
+
+;Forma frío
+{{Debilidades y resistencias
+| tipo1 = eléctrico
+| tipo2 = hielo
+| habilidad = Levitación
+}}
+
+;Forma ventilador
+{{Debilidades y resistencias
+| tipo1 = eléctrico
+| tipo2 = volador
+| habilidad = Levitación
+}}
+
+;Forma corte
+{{Debilidades y resistencias
+| tipo1 = eléctrico
+| tipo2 = planta
+| habilidad = Levitación
+}}
+
+== Iconos ==
+Estos son los iconos de Rotom:
+
+{{Galería iconos/formas
+| nombre = Rotom
+| generación = 4
+| EpEc = Sí
+| LPA = Sí
+| DBPR = Sí
+| EP = Sí
+| LPZA = Sí
+| nombre1 = Rotom
+| forma1 = Rotom
+| color1 = #FF8559
+| texto1 = white
+| nombre2 = Forma calor
+| forma2 = Rotom calor
+| color2 = #FA1D32
+| texto2 = white
+| nombre3 = Forma lavado
+| forma3 = Rotom lavado
+| color3 = #1854F1
+| texto3 = white
+| nombre4 = Forma frío
+| forma4 = Rotom frío
+| color4 = #E252EE
+| texto4 = white
+| nombre5 = Forma ventilador
+| forma5 = Rotom ventilador
+| color5 = #F7D311
+| texto5 = white
+| nombre6 = Forma corte
+| forma6 = Rotom corte
+| color6 = #09C823
+| texto6 = white
+}}
+
+== Sprites ==
+Estos son los sprites de Rotom:
+
+{{Galería sprites/Rotom}}
+
+== Capturas del modelo 3D ==
+Estos son las capturas del modelo 3D de Rotom:
+
+{{Galería modelos/formas
+| generación = 6
+| forma1 = Rotom
+| fondo1 = #FF8559
+| colortexto1 = white
+| forma2 = Rotom calor
+| nombre2 = Forma calor
+| fondo2 = #FA1D32
+| colortexto2 = white
+| forma3 = Rotom lavado
+| nombre3 = Forma lavado
+| fondo3 = #1854F1
+| colortexto3 = white
+| forma4 = Rotom frío
+| nombre4 = Forma frío
+| fondo4 = #E252EE
+| colortexto4 = white
+| forma5 = Rotom ventilador
+| nombre5 = Forma ventilador
+| fondo5 = #F7D311
+| colortexto5 = white
+| forma6 = Rotom corte
+| nombre6 = Forma corte
+| fondo6 = #09C823
+| colortexto6 = white
+| fin = No
+| EP = Sí
+}}
+{{Galería modelos/formas/EspecialG8
+| generación = 8
+| forma1 = Rotom
+| fondo1 = #FF8559
+| colortexto1 = white
+| EpEc1 = Sí
+| DBPR1 = Sí
+| LPA1 = Sí
+| forma2 = Rotom calor
+| nombre2 = Forma calor
+| fondo2 = #FA1D32
+| colortexto2 = white
+| EpEc2 = Sí
+| DBPR2 = Sí
+| LPA2 = Sí
+| forma3 = Rotom lavado
+| nombre3 = Forma lavado
+| fondo3 = #1854F1
+| colortexto3 = white
+| EpEc3 = Sí
+| DBPR3 = Sí
+| LPA3 = Sí
+| forma4 = Rotom frío
+| nombre4 = Forma frío
+| fondo4 = #E252EE
+| colortexto4 = white
+| EpEc4 = Sí
+| DBPR4 = Sí
+| LPA4 = Sí
+| forma5 = Rotom ventilador
+| nombre5 = Forma ventilador
+| fondo5 = #F7D311
+| colortexto5 = white
+| EpEc5 = Sí
+| DBPR5 = Sí
+| LPA5 = Sí
+| forma6 = Rotom corte
+| nombre6 = Forma corte
+| fondo6 = #09C823
+| colortexto6 = white
+| EpEc6 = Sí
+| DBPR6 = Sí
+| LPA6 = Sí
+| fin = No
+}}
+{{Galería modelos/formas/EspecialG9
+| generación = 9
+| forma1 = Rotom
+| fondo1 = #FF8559
+| colortexto1 = white
+| EP1 = Sí
+| LPZA1 = Sí
+| forma2 = Rotom calor
+| nombre2 = Forma calor
+| fondo2 = #FA1D32
+| colortexto2 = white
+| EP2 = Sí
+| LPZA2 = Sí
+| forma3 = Rotom lavado
+| nombre3 = Forma lavado
+| fondo3 = #1854F1
+| colortexto3 = white
+| EP3 = Sí
+| LPZA3 = Sí
+| forma4 = Rotom frío
+| nombre4 = Forma frío
+| fondo4 = #E252EE
+| colortexto4 = white
+| EP4 = Sí
+| LPZA4 = Sí
+| forma5 = Rotom ventilador
+| nombre5 = Forma ventilador
+| fondo5 = #F7D311
+| colortexto5 = white
+| EP5 = Sí
+| LPZA5 = Sí
+| forma6 = Rotom corte
+| nombre6 = Forma corte
+| fondo6 = #09C823
+| colortexto6 = white
+| EP6 = Sí
+| LPZA6 = Sí
+| fin = No
+}}
+{{Galería modelos/formas/EspecialHOME
+| generación = HOME
+| forma1 = Rotom
+| fondo1 = #FF8559
+| colortexto1 = white
+| HOME1 = Sí
+| forma2 = Rotom calor
+| nombre2 = Forma calor
+| fondo2 = #FA1D32
+| colortexto2 = white
+| HOME2 = Sí
+| forma3 = Rotom lavado
+| nombre3 = Forma lavado
+| fondo3 = #1854F1
+| colortexto3 = white
+| HOME3 = Sí
+| forma4 = Rotom frío
+| nombre4 = Forma frío
+| fondo4 = #E252EE
+| colortexto4 = white
+| HOME4 = Sí
+| forma5 = Rotom ventilador
+| nombre5 = Forma ventilador
+| fondo5 = #F7D311
+| colortexto5 = white
+| HOME5 = Sí
+| forma6 = Rotom corte
+| nombre6 = Forma corte
+| fondo6 = #09C823
+| colortexto6 = white
+| HOME6 = Sí
+}}
+
+== Otras apariciones ==
+=== En el anime ===
+{{Pokémon OA|Rotom.png|574|567|Rotom persigue a los protagonistas y al [[Equipo Rocket/Team Rocket (anime)]] por toda una mansión convirtiéndose en sus diferentes formas. Cuando el [[Pikachu de Ash]] y el [[Piplup de Dawn/Maya]] atacan juntos, Rotom revela su verdadera identidad. Al final, Rotom es vencido y se arrepiente de lo que ha hecho, pero antes de irse les da una descarga a todos.|Debut=Sí|DE=de las formas {{I|Rotom}}, {{I|Rotom calor}}, {{I|Rotom lavado}}, {{I|Rotom ventilador}}, {{I|Rotom frío}} y {{I|Rotom corte}}}}
+{{Pokémon OA|Rotom.png|790|780|En este episodio aparecen tres Rotom salvajes en la [[Isla Torom/Isla Motorrotom]] causando travesuras en la ciudad. El [[Profesor Oak (anime)|profesor Oak]] intenta capturar uno para poder investigar sobre sus cambios de forma y al final del episodio, consigue capturar uno después de que se haya encariñado con él.|AP = Rotom del profesor Oak}}
+{{Pokémon OA|Rotom.png|884|874|Es el Pokémon de [[Weston]], el dueño del [[Hotel Desolación]]. En el pasado huyó del combate contra [[Mantle/Macario]] y su [[Krookodile]], por lo que Weston perdió el hotel. Después de volver al pasado junto a [[Ash Ketchum|Ash]] y los demás, logran crear una estrategia junto a Weston y derrotar a Mantle/Macario, evitando así que Weston perdiera el hotel en el futuro.}}
+{{Pokémon OA|Rotom de Ash.png|946|937|Es un Rotom que vive dentro de una Pokédex, transformándose así en una RotomDex. Acompaña a Ash registrando y actualizando sus datos a petición del [[Profesor Kukui (anime)|profesor Kukui]].|AP = RotomDex (anime)}}
+{{Pokémon OA|Rotom siendo expulsados de sus artilugios.png|1000|991|Un Rotom metido en una lavadora y [[RotomDex (anime)|RotomDex]] intercambian sus artilugios por accidente tras ser electrocutados por el [[Pikachu de Ash]]. Al final del episodio, el cada Rotom vuelve a su artilugio, y el que viaja con Ash regresa a su forma RotomDex.}}
+{{Pokémon OA|Rotom.png|1092|1083|El [[profesor Cerise/Cerezo]] les entrega un par de Rotom a Ash y [[Goh]] para que sus móviles se transformen en unos [[SmartRotom (anime)|SmartRotom]].}}
+{{Pokémon OA|Rotom ventilador.png|1166|1154|Este Rotom le pertenece a [[Volkner/Lectro (anime)]], es utilizado en una batalla contra Ash durante la [[Serie Mundial de Coronación]].}}
+{{Pokémon OA|Rotom del SmartRotom de Liko.png|1237|1225|El Rotom del [[SmartRotom (anime)|SmartRotom]] de [[Liko]] aparece en la pantalla de instalación de la aplicación de la [[Pokédex]] dentro de la SmartRotom.}}
+{{Pokémon OA|Furret, Rotom y Roselia.png|1244|1232|Uno de los entrenadores del pueblo donde los [[Tacleada de Voltionautas/Aeronautas del Placaje Eléctrico]] se para para reponer provisiones tiene uno.}}
+{{Pokémon OA|Rotom, Flaaffy, Palpitoad y Tropius.png|1286|1271|Rotom son unos de los Pokémon que aparecen viendo el combate de [[E-Nigma (anime)]] y [[Doti]].}}
+{{Pokémon OA|Ciudadanos de Ciudad Leudal.png|1325|1310|Rotom es uno de los Pokémon que aparece viendo la entrevista de [[Espinel/Espinela]] en [[Ciudad Leudal]] al final del episodio.}}
+{{Pokémon OA|Rotom lavado de Diana.png|1344|1329|[[Diana (serie Horizontes Pokémon)|Diana]] revela haber capturado un Rotom lavado después de que este poseyera su lavadora. Lo usa en su combate doble contra [[Liko]], donde muestra su predilección por mojar a los demás.|AP=Rotom de Diana}}
+{{Pokémon OA|Rotom corte de Hamber.png|1359|1344|[[Hámber/Ambros]] aparece junto a un Rotom corte durante el relato de [[Diana (serie Horizontes Pokémon)]] de cómo capturó a [[Pecharunt de Diana|Pecharunt]].|AP=Rotom de Hámber/Ambros}}
+{{Pokémon OA|Rotom Calor de Ambros.png|1393|1378|[[Hámber/Ambros|Dandy H]] ordena a su Rotom meterse en un microondas y cambiar a su Forma Calor para calentar la cebolla de su duelo de curri contra [[Landon|Súper G]].|AP=Rotom de Hámber/Ambros}}
+;RotomDex
+{{AP|RotomDex (anime)}}
+;SmartRotom
+{{AP|SmartRotom (anime)}}
+;Rotomi
+{{AP|Rotomi#En el anime}}
+;Rotom dron
+{{AP|Rotom Dron#En el anime}}
+
+=== En otras animaciones ===
+{{Pokémon OAOA|PAC|05|Rotom.png|Este Rotom causa varios problemas en los sistemas de la empresa, hasta que [[Olivia]] usa una codificación para derrotarlo.}}
+{{Pokémon OAOA|TAM|01|Pokémon.jpg|Rotom es uno de los Pokémon que aparecen en el mundo real antes de que empiece el [[Campeonato Mundial Pokémon|Campeonato Mundial Pokémon 2023]] de Yokohama.}}
+{{Pokémon OAOA|VOLT|18|Miku veneno y eléctrica.png|[[Hatsune Miku|Miku Eléctrico]] aparece junto a su Rotom varias veces en la canción.}}
+{{Pokémon OAOA|VHIGH|02|Rotom calor.png|[[Hatsune Miku|Miku]] y [[Kasane Teto|Teto]] descifran a un Rotom calor solo por su silueta en el concurso en el que están compitiendo.}}
+{{Pokémon OAOA|VHIGH|05|Miku Eléctrico y Rotom.png|[[Hatsune Miku|Miku Eléctrico]] y su Rotom aparecen varias veces en la canción.}}
+
+=== En el manga ===
+{{AP|RotomDex (Pocket Monsters Special)}}
+{{AP|SmartRotom (Pocket Monsters Special)}}
+{{Pokémon OAM|PMS345 Rotom.jpg|345|Aparece generando problemas a [[Diamond/Diamante]] y [[Pearl/Perla]] en la [[Vieja Mansión]] del [[Bosque Vetusto]] durante todo el capítulo. Solo al final del episodio se ve su silueta dentro de la televisión. En la saga Platino es capturado por Diamond/Diamante.|AP = Rotom de Diamond/Diamante}} 
+{{Pokémon OAM|PMSSwSh03 Rotom.png|SwSh03|La {{PMS|profesora Magnolia}} le comenta a {{PMS|Luis}} que Rotom puede estar en los celulares en [[Galar]].|}}
+
+=== En los videojuegos ===
+* '''[[Pokkén Tournament]]:''' Rotom aparece como un Pokémon de apoyo en todas las versiones del videojuego. Pertenece al Set 9 junto a [[Togekiss]]. Está clasificado como un Pokémon de tipo Sabotaje y tiene un tiempo de carga rápido. Utiliza el movimiento [[impactrueno]], un ataque teledirigido que baja la velocidad del oponente.
+* En '''[[Pokémon Masters EX]]''', Rotom forma una [[pareja de compis]] con [[Camila (Masters EX)|Camila (Traje S)]].
+* En '''[[Pokémon Café ReMix]]''', Rotom es uno de los Pokémon disponibles que pueden ser [[Lista de Pokémon disponibles en Pokémon Café ReMix|encargados]].
+
+<gallery widths="200px">
+Archivo:Rotom DBPR (Ilustración).png|Rotom en [[Pokémon Diamante Brillante y Pokémon Perla Reluciente|Pokémon Diamante Brillante y Perla Reluciente]].
+Archivo:Rotom (Pokkén Tournament).png|Rotom en [[Pokkén Tournament]].
+Archivo:Rotom Masters.png|Rotom en [[Pokémon Masters EX]].
+Archivo:Rotom Café Mix.png|Rotom en [[Pokémon Café ReMix]].
+</gallery>
+
+=== En el JCC ===
+{{AP|Rotom (TCG)}}
+{{AP|Rotom (TCG Pocket)}}
+
+== Curiosidades ==
+[[Archivo:PMS430 Sombra de Pokémon.png|thumb|250px|En el manga se muestra la sombra de Rotom entre las de los [[Pokémon legendario]]s y {{EnlaceHaEs|Pokémon singular|míticos|singulares}}.]]
+* En los videojuegos principales de la [[cuarta generación]], Rotom está programado como un [[Pokémon legendario]], a pesar de no ser considerado como tal:
+** A la hora de proceder con la captura de Rotom en [[Sinnoh]], tanto la animación como la música de combate corresponde a la de un Pokémon legendario.
+** En [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver]], las reacciones de un Rotom [[Acompañante Pokémon|acompañante]] pertenecen a una categoría exclusiva de Pokémon legendarios pequeños o dulces (junto a Pokémon como [[Mew]], [[Celebi]], el [[Pokémon eón|dúo eón]] o el [[trío del lago]]).
+** En {{CPMS|430}} del manga [[Pocket Monsters Special]], a [[Rotom de Diamond/Diamante|Rotom]] también se le considera un Pokémon legendario, ya que {{PMS|Plutón}} lo coloca entre los apuntes de los Pokémon legendarios y {{NombreHaEs|míticos|singulares}} de dicha región.
+* Las distintas formas de Rotom fueron diseñadas cada una por una persona diferente:
+** La forma normal fue diseñada por [[Ken Sugimori]].
+** La forma calor fue diseñada por [[Lee HyunJung]].
+** La forma lavado fue diseñada por [[Hiroki Fuchino]].
+** La forma frío fue diseñada por [[Hironobu Yoshida]].
+** La forma ventilador fue diseñada por [[Motofumi Fujiwara]].
+** La forma corte fue diseñada por [[Yusuke Ohmura]].
+* En [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver]], al entrar en [[Silph S. A.]] con un Rotom, desaparece todo el personal.
+* En la sala secreta del [[edificio del Equipo Galaxia en Ciudad Vetusta]] se puede encontrar un viejo cuaderno escrito por [[Plutón]] que reza lo siguiente:
+{{Cita|Nuestro encuentro fue repentino. Sucedió al hallar mi robot de juguete, se había extraviado anteriormente. ¡En ese instante, un Pokémon surgió del motor del cortacésped! Mientras hacía con fuerzas el robot, lo miré, paralizado por la ``extraña visión´´. El Pokémon flotaba en el aire, impulsado por una energía invisible. Como si sintiera curiosidad, y sin ningún miedo, voló hacia mí. Lo acompañaban sonidos chispeantes, como de electricidad estática. ¡Por raro que parezca, el Pokémon era fuente de tal energía! Alarmado, me estremecí, seguro de que mi cara recibiría un chispazo! Para mi sorpresa, el Pokémon pareció honrarme con una sonrisa. Finalmente comprendí que el Pokémon solo deseaba ser mi amigo. He decidido llamar 'ROTOM' a este asombroso Pokémon. No es muy original, ya que ROTOM surgió ante mí del motor de un cortacésped. Motor y ROTOM... ¡La relación es obvia! ROTOM es un Pokémon sencillamente sensacional. El hecho de que pueda hacerse invisible es solo el comienzo. ¡Lo que lo hace único es su capacidad de introducirse en máquina y manejarlas! ROTOM y yo nos hicimos muy amigos. Siempre estábamos juntos. Sin embargo, la electricidad que emanaba de él impedía el contacto. No podíamos tocarnos, por no hablar de abrazarnos o darnos la mano, pero no nos importaba. Porque nuestro vínculo era mucho más profundo e incorpóreo. Un día tuve el impulso de cometer una travesura imprudente. Mientras veía flotar a ROTOM, decidí sobresaltarlo... Desconozco por qué sentí ese impulso. Quizás por el susto, ROTOM descargó más energía de lo habitual. Caí, sin sentido, víctima de mi insensatez... Cuando recuperé la conciencia, vi con horror que ROTOM había desaparecido. Busqué a mi amigo por todas partes, consternado y desesperado. 'No te atormentes' 'La culpa es mía, no ha pasado nada'. 'Vamos a jugar como siempre' Por más que repetí estas palabras, no obtuve señal de que las hubiera oído... Mi búsqueda de ROTOM me llevó muy lejos de mi hogar. Fue en el vertedero de la ciudad donde hallé mi viejo robot de juguete. Nuestros ojos se encontraron y el robot agitó las manos, saludándome. Entonces supe que había encontrado al amigo que perdí. corrí hacia él y lo abracé con fuerza, sin dejar de parlotear. Los ojos del robot se iluminaron de alegría mientras lo abrazaba. Estoy seguro de que, dentro de él, ROTOM emitía montones de electricidad. Por alguna razón, sentí que comprendía mejor su modo de pensar. Además, me di cuenta de que seríamos amigos toda la vida...|Viejo cuaderno}}
+* La Pokédex de Hisui dice que, cuando se encuentra en sus distintas formas, reside en aparatos de origen desconocido, ya que estos proceden del futuro.
+[[Archivo:EP1126 RotomDex en la SmartRotom.png|thumb|250px|RotomDex en el SmartRotom de Ash]] 
+* En el anime, cuando el [[SmartRotom]] de [[Ash Ketchum|Ash]] proporciona la descripción Pokédex de [[RotomDex (anime)|RotomDex]], indica que es de [[tipo Eléctrico]] puro.
+* Pese a que en todas sus formas Rotom posee la habilidad Levitación, en su forma ventilador ya es immune de por sí al tipo Tierra al ser de tipo Volador.
+
+== En otros idiomas ==
+*'''Alemán:''' Rotom
+*'''Chino simplificado:''' {{idioma|zh|洛托姆|Luòtuōmǔ}}
+*'''Chino tradicional:''' {{idioma|zh|洛托姆|Loktokmóuh}}
+*'''Coreano:''' {{idioma|ko|로토무|Rotomu}}
+*'''Francés:''' Motisma
+*'''Italiano:''' Rotom
+
+== Anotaciones ==
+<references />
+
+[[Categoría:Pokémon con diferentes formas]]
+
+[[de:Rotom]]
+[[en:Rotom (Pokémon)]]
+[[fr:Motisma]]
+[[it:Rotom]]
+[[ja:ロトム]]
+[[zh:洛托姆]]

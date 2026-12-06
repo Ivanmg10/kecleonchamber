@@ -1,0 +1,239 @@
+{{Incompleto|Falta mostrar las apariciones de la Poción en la serie principal}}
+{{Otros usos|Poción (clase de objeto)|el artículo general sobre las pociones}}
+{{Objeto
+| nombre = Poción
+| nombreinglés = Potion
+| nombrejaponés = {{ja|キズぐすり|Kizu Gusuri}}
+| ilustración = Poción EP.png
+| generación = Primera
+| compra = 200<ref>300{{PM}} hasta la sexta generación.</ref>
+| venta = 100<ref>150{{PM}} hasta la sexta generación.</ref>[[Archivo:Pokéyen (blanco).gif]]<br/>50<ref name = "Leyendas">En [[Leyendas Pokémon: Arceus]]</ref>
+| grupoA = Objetos curativos
+| grupo = Pociones
+}}
+
+La '''Poción''', llamada así tanto en Hispanoamérica como en España ('''''Potion''''' en inglés; '''{{ja|キズぐすり|Kizu Gusuri}} ''Medicina para las heridas''''' en japonés), es un [[objeto curativo]] y un tipo de [[Poción (clase de objeto)|Poción]] introducida en la [[primera generación]].
+
+== Efecto ==
+;Desde la primera generación
+:Al ser usada desde la [[bolsa]] con un Pokémon, la Poción recupera 20 [[PS]] a ese Pokémon, tras lo cual se consume.
+
+;Leyendas Pokémon&#58; Arceus
+:Ahora restaura 60 PS. También aumenta la [[amistad]] del Pokémon con su entrenador.
+
+; A partir de la novena generación
+:Vuelve a restaurar 20 PS.
+
+== Sprites ==
+<div class="cajaflexible">
+{{Sprite persona|{{gen|3}} - {{gen|8}}|Poción.png}}
+{{Sprite persona|DBPRDW|Poción (Dream World).png|ancho=50px}}
+{{Sprite persona|LPA|Poción LPA.png|ancho=80px}}
+{{Sprite persona|ESPU|Poción EP.png|ancho=80px}}
+{{Sprite persona|LPZA|Poción LPZA.png|ancho=80px}}
+{{Sprite persona|Picross|Poción Picross.png|ancho=60px}}
+{{Sprite persona|GO|Poción GO.png|ancho=70px}}
+{{Sprite persona|Masters|Poción Masters.png|ancho=80px}}
+{{Sprite persona|UNITE|Poción UNITE.png|ancho=80px}}
+</div>
+
+== Obtención ==
+; [[Pokémon Rojo y Pokémon Azul|Pokémon Rojo, Pokémon Azul]] y [[Pokémon Amarillo]]
+* A la venta en la mayoría de las [[Tienda Pokémon|tiendas Pokémon]] por 300{{PM}}.
+* En el [[PC]] del jugador.
+* En la [[Ruta 1 (Kanto)|ruta 1]], el encargado de la tienda Pokémon de [[Ciudad Verde]] entrega una como muestra gratuita.
+* Como objeto en el suelo u [[Objeto oculto|oculto]] en multitud de lugares. 
+* En el árbol que se puede cortar en [[Ciudad Verde]] viniendo desde el lado de la [[Calle Victoria (Kanto)|Calle Victoria]].
+
+; [[Pokémon Oro y Pokémon Plata|Pokémon Oro, Pokémon Plata]] y [[Pokémon Cristal]]
+* A la venta en la mayoría de las [[Tienda Pokémon|tiendas Pokémon]] por 300{{PM}}.
+* En el [[PC]] del jugador.
+* Como objeto en el suelo u [[Objeto oculto|oculto]] en multitud de lugares.
+* En la [[ruta 29]], al noroeste.
+
+; [[Pokémon Rubí y Pokémon Zafiro|Pokémon Rubí, Pokémon Zafiro]] y [[Pokémon Esmeralda]]
+* A la venta en la mayoría de las [[Tienda Pokémon|tiendas Pokémon]] por 300{{PM}}.
+* En el [[PC]] del jugador.
+* En la [[ruta 101]], el encargado de la tienda Pokémon de [[Pueblo Escaso]] entrega una como muestra gratuita.
+* Como objeto en el suelo u [[Objeto oculto|oculto]] en multitud de lugares.
+* Recogida por un Pokémon con la habilidad [[Recolección/Recogida]] (al nivel 1-10 con 30% de probabilidad de que la recoja solo en Esmeralda).
+
+; [[Pokémon Rojo Fuego y Pokémon Verde Hoja]]
+* Se puede comprar en la mayoría de las [[Tienda Pokémon|tiendas Pokémon]] por 300{{PM}}.
+* En el [[PC]] del jugador.
+* En la [[Ruta 1 (Kanto)|ruta 1]], el encargado de la tienda Pokémon de [[Ciudad Verde]] entrega una como muestra gratuita.
+* Como objeto en el suelo u [[Objeto oculto|oculto]] en multitud de lugares.
+
+; [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]] y [[Pokémon Platino]]
+* A la venta en las [[Tienda Pokémon|tiendas Pokémon]] por 300{{PM}}.
+* En la [[ruta 201]], el encargado de la tienda Pokémon de [[Pueblo Arena]] entrega una como muestra gratuita.
+* Como objeto en el suelo u [[Objeto oculto|oculto]] en multitud de lugares.
+* Recogida por un Pokémon con la habilidad [[Recolección/Recogida]] (al nivel 1-10 con 30% de probabilidad de que la recoja).
+
+; [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver]]
+* A la venta en las [[Tienda Pokémon|tiendas Pokémon]] por 300{{PM}}.
+* Como objeto en el suelo u [[Objeto oculto|oculto]] en multitud de lugares.
+* En la [[ruta 29]], al noroeste.
+* Recogida por un Pokémon con la habilidad [[recogida]] (al nivel 1-10 con 30% de probabilidad de que la recoja).
+* Es uno de los objetos que se pueden encontrar en el [[Prado Tranquilo]], la [[Urbanización]], el [[Sendero Volcán]] y [[Acontecimiento]] del [[Pokéwalker]].
+
+; [[Pokémon Negro y Pokémon Blanco]]
+* A la venta en las [[Tienda Pokémon|tiendas Pokémon]] por 300{{PM}}.
+* En la [[Ruta 2 (Teselia)|ruta 2]].
+* En el [[Solar de los Sueños]], en la parte oeste de la segunda planta.
+* Recogida por un Pokémon con la habilidad [[Recolección/Recogida]] (al nivel 1-10 con 30% de probabilidad de que la recoja).
+
+; [[Pokémon Negro 2 y Pokémon Blanco 2]]
+* A la venta en las [[Tienda Pokémon|tiendas Pokémon]] por 300{{PM}}.
+* Oculta en la [[Ruta 20 (Teselia)|ruta 20]] (solo en otoño).
+* Regaladas por algunos de los clientes de la [[Galería Unión]].
+* La entrega la investigadora de las [[Cloacas Porcelana]] que está más al este. Uno cada día cuando dice que los resultados están dentro de la media.
+* En los [[Estadios (Ciudad Mayólica)|estadios]] de [[Ciudad Mayólica]], es entregada por los entrenadores que aparecen tras obtener la tercera o cuarta [[medalla]], al ser derrotados.
+* En cualquier [[claro oculto]] (con un 6,25% de probabilidad de aparecer).
+* Es uno de los objetos que podría regalar un [[guitarrista]], dependiendo del final que haya tenido la película creada en los [[Estudios Cinematográficos Pokéwood]].
+* Recogida por un Pokémon con la habilidad [[Recolección/Recogida]] (al nivel 1-10 con 30% de probabilidad de que la recoja).
+
+; [[Pokémon X y Pokémon Y]]
+* A la venta en cualquier [[Centro Pokémon|centro Pokémon]] por 300{{PM}}.
+* En [[Pueblo Boceto]], regalada por la [[madre]] tras obtener la [[Pokédex]].
+* En una tienda de [[Pueblo Acuarela]], a la izquierda. Además, un hombre regala una en este mismo pueblo.
+* En el [[Bosque de Novarte]], cerca de la entrada.
+* Recogida por un Pokémon con la habilidad [[Recolección/Recogida]] (al nivel 1-10 con 30% de probabilidad de que la recoja).
+
+; [[Pokémon Rubí Omega y Pokémon Zafiro Alfa]]
+* A la venta en las [[Tienda Pokémon|tiendas Pokémon]] por 300{{PM}}.
+* Como objeto en el suelo u [[Objeto oculto|oculto]] en multitud de lugares.
+* Recogida por un Pokémon con la habilidad [[Recolección/Recogida]] (al nivel 1-10 con 30% de probabilidad de que la recoja).
+
+; [[Pokémon Sol y Pokémon Luna|Pokémon Sol, Pokémon Luna]], [[Pokémon Ultrasol y Pokémon Ultraluna]]
+* A la venta en las [[Tienda Pokémon|tiendas Pokémon]] por 200{{PM}}.
+* Recogida por un Pokémon con la habilidad [[Recolección/Recogida]] (al nivel 1-10 con 25% de probabilidad de que la recoja).
+
+; [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]] 
+* A la venta en las [[Tienda Pokémon|tiendas Pokémon]] y en el [[Centro Comercial de Azulona]] por 200{{PM}}.
+* En la [[Ruta 1 (Kanto)|ruta 1]], entregado por el dependiente de la tienda Pokémon tras haber entregado el paquete a Oak.
+* En la [[Ruta 3 (Kanto)|ruta 3]], al sur del entrenador Calixto .
+* En la [[Ciudad Plateada]], [[Trace]] entrega 5 pociones al entrar a la ciudad por primera vez.
+* En el [[Monte Moon]], al suroeste del primer piso y al noroeste del recluta del Team Rocket cerca de las escaleras del sótano 2.
+* Como objeto en el suelo u [[Objeto oculto|oculto]] en multitud de lugares, incluyendo el [[Bosque Verde]], [[Monte Moon]] y la [[Vía Subterránea]].
+
+; [[Pokémon Espada y Pokémon Escudo]]
+* A la venta en las [[Tienda Pokémon|tiendas Pokémon]] por 200{{PM}}.
+* Como objeto en el suelo u [[Objeto oculto|oculto]] en multitud de lugares.
+* Recogida por un Pokémon con la habilidad [[Recolección/Recogida]] (al nivel 1-10 con 25% de probabilidad de que la recoja).
+
+; [[Pokémon Diamante Brillante y Pokémon Perla Reluciente]]
+* A la venta en las [[Tienda Pokémon|tiendas Pokémon]] por 300{{PM}}.
+* En la [[ruta 201]], el encargado de la tienda Pokémon de [[Pueblo Arena]] entrega una como muestra gratuita.
+* Recogida por un Pokémon con la habilidad [[Recolección/Recogida]] (al nivel 1-10 con 35% de probabilidad de que la recoja).
+
+; [[Leyendas Pokémon: Arceus]]
+* Se puede fabricar con el [[kit de artesanía]] usando 1 [[baya Aranja]] y 1 [[puerro medicinal]] (la receta para fabricarla la entrega [[Luka]]/[[Kira]] durante la [[Lista de encomiendas de Leyendas Pokémon: Arceus|encomienda 4]]).
+* A la venta en el bazar de [[Villa Jubileo]] por 200{{PM}}.
+* A la venta en los [[Campamento base|campamentos base]] por 200{{PM}}.
+
+; [[Pokémon Escarlata y Pokémon Púrpura]]
+* A la venta en las [[Tienda Pokémon|tiendas Pokémon]] por 200{{PM}} o 200 [[PL]].
+* A la venta en la tienda de la [[Academia Naranja/Uva|Academia Naranja]]{{Sup/9|E}} o [[Academia Naranja/Uva|Academia Uva]]{{Sup/9|P}} por 200{{PM}} o 200 [[PL]].
+* Es uno de los objetos que pueden estar a la venta en las subastas del [[mercado de Pueblo Marinada]].
+* Se encuentran escondidas por todo [[Pueblo Cahíz]].
+* A la venta en el [[Bazar Meloc]] de [[Villa Versui]] por 200{{PM}} o 200 [[PL]]. {{LMT}}
+* A la venta en las máquinas expendedoras del [[Biodomo]] por 200{{PM}}. {{EDI}}
+* Recogida por un Pokémon con la habilidad [[Recolección/Recogida]] (la probabilidad de que la recoja al nivel 1-10 es del 35% y al nivel 11-20 es del 10%).
+
+== En otros videojuegos ==
+=== [[Pokémon XD: Tempestad oscura]] ===
+La Poción se puede obtener por un Pokémon con la habilidad [[recogida]] (al nivel 1-10 con 30% de probabilidad de que la recoja).
+
+=== [[Pokémon GO]] ===
+[[Archivo:Poción GO.png|thumb|130px|Poción en [[Pokémon GO]].]]
+La '''Poción''' es un objeto en [[Pokémon GO]].
+
+Se obtiene de las siguientes formas:
+* Pueden salir de forma aleatoria en las [[Pokémon GO#Poképaradas|Poképaradas]] a partir del nivel 5.
+* Como recompensa al subir los niveles 5, 6, 7, 8 y 9. Siempre se otorgan 10.
+{{-}}
+
+=== [[Pokémon UNITE]] ===
+[[Archivo:Poción UNITE.png|thumb|Poción en [[Pokémon UNITE]].]]
+La '''Poción''' es un [[Objeto de combate (Pokémon UNITE)|objeto de combate]] en [[Pokémon UNITE]]. Restablece algunos PS y tiene un tiempo de recarga de 30 segundos. Se obtiene como recompensa al subir al nivel 4.
+{{-}}
+
+== En el anime ==
+=== Serie principal ===
+La '''Poción'''<ref>Llamada erróneamente como '''loción''' en el {{EnlaceSinDisplayTitle|EP972}}, al igual que en la versión en inglés.</ref> ha aparecido en varias ocasiones en el anime:
+
+<gallery widths="220px'>
+Archivo:EP1347 Poción.png|Poción en la [[serie Horizontes Pokémon]].
+</gallery>
+
+=== POKÉTOON ===
+[[Archivo:TOON10 Viendo el combate online.png|thumb|Poción en [[POKÉTOON]].]]
+La '''Poción''' aparece en el corto {{EE|TOON|10}}. Uno de los niños que observa online el combate entre el entrenador de [[Primeape]] y el campeón con el [[Baxcalibur]] tiene una Poción en su cuarto.
+{{-}}
+
+== En el manga ==
+[[Archivo:EYE02 Nickit, Purrloin y Skwovet.png|thumb|Poción en [[Erabenai yo, Eievui]].]]
+La '''Poción''' aparece en el [[EYE02|segundo capítulo]] de [[Erabenai yo, Eievui]], siendo uno de los objetos que un grupo de Pokémon salvajes le robó a algunos estudiantes.
+{{-}}
+
+== En los juegos de mesa ==
+;[[Pokémon Maestro Entrenador]]
+[[Archivo:Poción Carta Objeto (PME).png|left|100px]] 
+Se ve una Poción en una de las [[Pokémon Maestro Entrenador#Cartas Objeto|Carta Objeto]]. 
+{{-}} 
+;Monopoly 
+En una de las tarjetas de la [[Monopoly Pokémon: Collector's Edition|edición del 1999]] aparece una Poción, y en esa tarjeta en [[Monopoly Pokémon: Kanto Edition|Kanto Edition]] se ve al [[Profesor Oak]] recomendando abastecerse de pociones. 
+<gallery widths="150px">
+Archivo:Poción Oak (Monopolio coleccionista).jpg|Tarjeta de Poción<br>([[Monopoly Pokémon: Collector's Edition|1999]]) 
+Archivo:Oak Profesor (Monopoly Kanto Edition).jpg|Tarjeta de Poción<br>([[Monopoly Pokémon: Kanto Edition|Kanto Edition]]) 
+</gallery >
+
+== En el JCC ==
+Estas son las cartas del [[Juego de Cartas Coleccionables Pokémon|JCC Pokémon]] relacionadas con la Poción:
+
+{{TCG/Encabezado|nombre=Poción|tipo=psíquica}}
+{{TCG/Carta|nombre=[[Poción (TCG)|Poción]]|tipo=entrenador|expansión=Base Set (TCG)|rareza=Común|num=94/102
+|expansión2=ex (TCG): Rubí & Zafiro|rareza2=Común|num2=91/109
+|expansión3=ex (TCG): Fuerzas Ocultas|rareza3=Común|num3=95/115
+|expansión4=Diamante & Perla (TCG): Diamante & Perla|rareza4=Común|num4=118/130
+|expansión5=Diamante & Perla (TCG): Maravillas Secretas|rareza5=Común|num5=127/132
+|expansión6=Diamante & Perla (TCG): Frente Tormentoso|rareza6=Común|num6=92/106}}
+{{TCG/Carta|nombre=[[Potion (TCG)|Potion]]|tipo=entrenador|expansión=Base Set 2 (TCG)|rareza=Común|num=122/130
+|expansión2=Expedition (TCG)|rareza2=Común|num2=156/165
+|expansión3=ex (TCG): FireRed & LeafGreen|rareza3=Común|num3=101/112
+|expansión4=ex (TCG): Delta Species|rareza4=Común|num4=101/113
+|expansión5=ex (TCG): Crystal Guardians|rareza5=Común|num5=87/100}}
+{{TCG/Carta|nombre=[[Poción (TCG)|Poción]]|tipo=objeto|expansión=Negro y Blanco (TCG): Negro y Blanco|rareza=Común|num=100/114
+|expansión2=Negro y Blanco (TCG): Fronteras Cruzadas|rareza2=Común|num2=132/149
+|expansión3=XY (TCG): Bienvenidos a Kalos|rareza3=|num3=37/39
+|expansión4=Sol y Luna (TCG): Sol y Luna|rareza4=Infrecuente|num4=127/149
+|expansión5=Espada y Escudo (TCG): Espada y Escudo|rareza5=Infrecuente|num5=177/202
+|expansión6=Camino de Campeones (TCG)|rareza6=Común|num6=061/073
+|expansión7=Cenit Supremo (TCG)|rareza7=Común|num7=139/159
+|expansión8=Escarlata y Púrpura (TCG): Escarlata y Púrpura|rareza8=Común|num8=188/198}}
+{{TCG/Carta|nombre=[[Potion Energy (TCG)|Potion Energy]]|tipo=incolora|expansión=Team Rocket (TCG)|rareza=Infrecuente|num=82/82
+|expansión2=Legendary Collection (TCG)|rareza2=Infrecuente|num2=101/110|Última=Sí}}
+{{TCG/Fin}}
+
+== En otros idiomas ==
+*'''Alemán:''' Trank
+*'''Chino simplificado:''' {{idioma|zh|伤药|}}
+*'''Chino tradicional:''' {{idioma|zh|傷藥|}}
+*'''Coreano:''' {{idioma|ko|상처약|}}
+*'''Francés:''' Potion
+*'''Italiano:''' Pozione
+
+==Anotaciones ==
+<references />
+
+== Véase también ==
+
+{{Pociones}}
+
+[[de:Trank]]
+[[en:Potion]]
+[[fr:Potion]]
+[[it:Pozione]]
+[[ja:キズぐすり]]
+[[zh:伤药（道具）]]

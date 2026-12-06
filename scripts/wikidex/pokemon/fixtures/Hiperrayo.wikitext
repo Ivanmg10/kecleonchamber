@@ -1,0 +1,6489 @@
+{{Cuadro Movimiento
+| nombre = Hiperrayo
+| imagen = Hiperrayo USUL.png
+| nombreinglés = Hyper Beam
+| nombrejaponés = {{ja|はかいこうせん|Rayo destructor}}
+| nombrejaponésrom = Hakai Kōsen
+| generación = Primera
+| tipo = Normal
+| clase = Especial
+| potencia = 150
+| precisión = 90
+| pp = 5 (8)
+| blanco = Elegido
+| contacto = 0
+| capamágica = 0
+| detección = 1
+| robo = 0
+| rocarey = 1
+| tipoconcurso = Carisma
+| exhibición = 4
+| inhibición = 4
+| puntosdeatracción4 = 2
+| tipoconcurso6 = Carisma
+| exhibición6 = 4
+| interferencia6 = 4
+| puntosdegala8 = 3
+}}
+'''Hiperrayo''', llamado así tanto en Hispanoamérica como en España ('''''Hyper Beam''''' en inglés; '''{{ja|はかいこうせん|Hakai Kōsen}} ''Rayo destructor''''' en japonés), llamado '''Híper Rayo''' antes de la [[tercera generación]], es un [[movimiento]] de [[tipo Normal]] introducido en la [[primera generación]].
+
+== Efecto ==
+=== En combate ===
+;Primera generación
+:Hiperrayo causa daño y no tiene ningún efecto secundario. El usuario descansará el segundo turno, durante el cual no se podrán ejecutar movimientos, usar [[objeto]]s o [[Cambio de Pokémon|cambiar de Pokémon]]. Si el movimiento falla no se deberá recargar. Si Hiperrayo debilita al oponente o a un [[Sustituto]], el usuario no deberá descansar al turno siguiente. Esto último no se cumple en [[Pokémon Stadium]], ya que si se debilita a un Sustituto o un oponente sí se deberá descansar.
+
+;A partir de la segunda generación
+:Si Hiperrayo golpea al oponente, el usuario siempre deberá descansar al turno siguiente, independientemente de si debilita al oponente (o a un Sustituto) o no.
+
+;Leyendas Pokémon&#58; Arceus
+:Hiperrayo tiene 120 de potencia, y en vez de forzar al Pokémon a descansar, reduce la velocidad a la que llegan sus turnos.
+
+=== Movimiento Z ===
+{{Efecto movimiento Z
+| movimiento Z = Carrera Arrolladora
+| cristal = Normastal Z
+| tipo = normal
+| potencia = 200
+}}
+
+=== En concursos ===
+;Concurso
+:Inhibe a los otros Pokémon, pero su usuario pierde un turno sin exhibirse.
+
+;Súper concurso
+:Suma +3 si el Pokémon anterior atrajo la máxima atención.
+
+;Gran concurso
+:Inhibe a los otros Pokémon, pero su usuario pierde un turno sin exhibirse.
+
+;Gala superconcurso
+:Si el Pokémon no está entusiasmado, se añaden 3 puntos adicionales a los puntos de gala que obtengas.
+
+== Obtención ==
+{{Obtención máquina|MT|15}}
+{{Obtención máquina|MT|48|séptima|LGPE=Sí}}
+{{Obtención máquina|MT|08|octava}}
+{{Obtención máquina|MT|163|novena}}
+
+== Imágenes ==
+<gallery widths="200px">
+Archivo:Hiperrayo Am.png|Hiperrayo en la [[primera generación]].
+Archivo:Hiperrayo OPC.png|Hiperrayo en la [[segunda generación]].
+Archivo:Hiperrayo RZE.gif|Hiperrayo en la [[tercera generación]].
+Archivo:Hiperrayo DP.png|Hiperrayo en {{DPPt}}.
+Archivo:Hiperrayo HGSS.png|Hiperrayo en {{HGSS}}.
+Archivo:Hiperrayo NB.gif|Hiperrayo en la [[quinta generación]].
+Archivo:Hiperrayo XY.png|Hiperrayo en la [[sexta generación]].
+Archivo:Hiperrayo USUL.png|Hiperrayo en la [[séptima generación]].
+Archivo:Hiperrayo EpEc.webm|Hiperrayo en la [[octava generación]].
+Archivo:Hiperrayo LPA.png|Hiperrayo en {{LPA}}.
+Archivo:Hiperrayo St2.jpg|Hiperrayo en [[Pokémon Stadium 2]].
+Archivo:Hiperrayo Colosseum.png|Hiperrayo en [[Pokémon Colosseum]].
+Archivo:Hiperrayo Champions.webm|Hiperrayo en [[Pokémon Champions]].
+Archivo:Hiperrayo (Mighty Tyranitar).webm|Hiperrayo en [[Mighty Tyranitar]].
+</gallery>
+
+== Aprendizaje ==
+Estos son los Pokémon que, en las diferentes generaciones y mediante distintos métodos, pueden aprender Hiperrayo:
+
+=== Por nivel ===
+Estos son los Pokémon que pueden aprender Hiperrayo de manera natural, es decir, subiendo de [[nivel]]:
+
+{| class="tabmov" style="text-align:center;"
+|- class="enlacesblancos"
+! rowspan="2" class="movnumero" | [[Lista de Pokémon|#]]
+! rowspan="2" class="movpokemon" colspan="2" | Pokémon
+! rowspan="2" class="movtipo" | [[Tipo|Tipo(s)]]
+! colspan="10" class="movnivel" | [[Nivel]]
+|- class="enlacesblancos"
+! {{gen|1}}
+! {{gen|2}}
+! {{gen|3}}
+! {{gen|4}}
+! {{gen|5}}
+! {{gen|6}}
+! {{gen|7}}
+! {{LGPE}}
+! {{gen|8}}
+! {{gen|9}}
+|-
+| 0126
+| {{I|Magmar}}
+| [[Magmar]]
+| {{t|fuego}}
+| || || || || || || || || {{ed|64|EpEcDBPR|Solo en}} || 64
+|-
+| 0130
+| {{I|Gyarados}}
+| [[Gyarados]]
+| {{t|agua}} {{t|volador}}
+| 52 || 50 || 55 || 47 || 47 || {{ed|47|XY}} / {{ed|50|ROZA}} || 54 || 51 || {{ed|52|EpEcDBPR}} / {{ed|57|LPA}} || 52
+|-
+| 0137
+| {{I|Porygon}}
+| [[Porygon]]
+| {{t|normal}}
+| || || || || || || || 40 || {{ed|47|LPA|Solo en}} || -
+|-
+| 0142
+| {{I|Aerodactyl}}
+| [[Aerodactyl]]
+| {{t|roca}} {{t|volador}}
+| 54 || 50 || 50 || 57 || 65 || 65 || 65 || 63 || 55 || —
+|-
+| 0143
+| {{I|Snorlax}}
+| [[Snorlax]]
+| {{t|normal}}
+| 56 || 57 || {{ed|51|RZE}} / {{ed|53|RFVH}} || - || - || - || - || - || - || -
+|-
+| 0147
+| {{I|Dratini}}
+| [[Dratini]]
+| {{t|dragón}}
+| 50 || 57 || 57 || 55 || 61 || 61 || 61 || 49 || 60 || 60
+|-
+| 0148
+| {{I|Dragonair}}
+| [[Dragonair]]
+| {{t|dragón}}
+| 55 || 65 || 65 || 67 || 75 || 75 || 75 || 64 || 74 || 74
+|-
+| 0149
+| {{I|Dragonite}}
+| [[Dragonite]]
+| {{t|dragón}} {{t|volador}}
+| 60 || 75 || 75 || 73 || 75 || 75 || 75 || 70 || 80 || 80
+|-
+| 0223
+| {{I|Remoraid}}
+| [[Remoraid]]
+| {{t|agua}}
+| || 55 || 55 || 45 || {{ed|45|NB}} / {{ed|46|N2B2}} || 46 || 46 || — || {{ed|44|EpEcDBPR}} / {{ed|43|LPA}} || —
+|-
+| 0224
+| {{I|Octillery}}
+| [[Octillery]]
+| {{t|agua}}
+| || 70 || 70 || 55 || {{Ed|55|NB}}/{{Ed|58|N2B2}} || 58 || 58 || — || {{ed|54|EpEcDBPR}} / {{ed|43|LPA}} || —
+|-
+| 0233
+| {{I|Porygon2}}
+| [[Porygon2]]
+| {{t|normal}}
+| || || || 67 || 67 || 67 || 67 || — || {{ed|65|EpEcDBPR}} / {{ed|47|LPA}} || 60
+|-
+| 0246
+| {{I|Larvitar}}
+| [[Larvitar]]
+| {{t|roca}} {{t|tierra}}
+| || 57 || 57 || 50 || 55 || 55 || 55 || — || 42 || 42
+|-
+| 0247
+| {{I|Pupitar}}
+| [[Pupitar]]
+| {{t|roca}} {{t|tierra}}
+| || 65 || 65 || 60 || 67 || 67 || 67 || — || 52 || 52
+|-
+| 0248
+| {{I|Tyranitar}}
+| [[Tyranitar]]
+| {{t|roca}} {{t|siniestro}}
+| || 75 || 75 || 70 || 73 || 73 || 73 || — || 52 || 52
+|-
+| 0295
+| {{I|Exploud}}
+| [[Exploud]]
+| {{t|normal}}
+| || || 40 || 71 || 79 || {{ed|79|XY}} / {{ed|64|ROZA}} || 64 || — || 81 || —
+|-
+| 0328
+| {{I|Trapinch}}
+| [[Trapinch]]
+| {{t|tierra}}
+| || || 57 || 57 || {{ed|57|NB}} / {{ed|49|N2B2}} || {{ed|49|XY}} / {{ed|43|ROZA}} || 43 || — || - || -
+|-
+| 0329
+| {{I|Vibrava}}
+| [[Vibrava]]
+| {{t|tierra}} {{t|dragón}}
+| || || 57 || 57 || {{ed|57|NB}} / {{ed|49|N2B2}} || {{ed|49|XY}} / {{ed|43|ROZA}} || 43 || — || - || -
+|-
+| 0330
+| {{I|Flygon}}
+| [[Flygon]]
+| {{t|tierra}} {{t|dragón}}
+| || || 65 || 57 || {{ed|57|NB}} / {{ed|49|N2B2}} || {{ed|49|XY}} / {{ed|43|ROZA}} || 43 || — || - || -
+|-
+| 0344
+| {{I|Claydol}}
+| [[Claydol]]
+| {{t|tierra}} {{t|psíquico}}
+| || || 36 || 36 || 36 || 36 || {{Evol}} || — || {{Evol}}; 1 || —
+|-
+| 0375
+| {{I|Metang}}
+| [[Metang]]
+| {{t|acero}} {{t|psíquico}}
+| || || 62 || 56 || {{ed|56|NB}} / {{ed|50|N2B2}} || 50 || 50 || — || 74 || 74
+|-
+| 0376
+| {{I|Metagross}}
+| [[Metagross]]
+| {{t|acero}} {{t|psíquico}}
+| || || 77 || 71 || {{ed|71|NB}} / {{ed|62|N2B2}} || {{ed|62|XY}} / {{ed|60|ROZA}} || 60 || — || 82 || 82
+|-
+| 0377
+| {{I|Regirock}}
+| [[Regirock]]
+| {{t|roca}}
+| || || 65 || 89 || 89 || {{ed|89|XY}} / {{ed|67|ROZA}} || 67 || — || 72 || 72
+|-
+| 0378
+| {{I|Regice}}
+| [[Regice]]
+| {{t|hielo}}
+| || || 65 || 89 || 89 || {{ed|89|XY}} / {{ed|67|ROZA}} || 67 || — || 72 || 72
+|-
+| 0379
+| {{I|Registeel}}
+| [[Registeel]]
+| {{t|acero}}
+| || || 65 || 89 || 89 || {{ed|89|XY}} / {{ed|67|ROZA}} || 67 || — || 72 || 72
+|-
+| 0384
+| {{I|Rayquaza}}
+| [[Rayquaza]]
+| {{t|dragón}} {{t|volador}}
+| || || 79 || {{ed|65|DPPT}} / {{ed|80|HGSS}} || 80 || {{ed|80|XY}} / {{ed|90|ROZA}} || 90 || — || 90 || 90
+|-
+| 0386
+| {{I|Deoxys}}
+| [[Deoxys]]<br/><small>(forma normal)</small>
+| {{t|psíquico}}
+| || || 50 || 97 || 97 || {{ed|97|XY}} / {{ed|73|ROZA}} || 73 || — || 73 || 73
+|-
+| 0386
+| {{I|Deoxys ataque}}
+| [[Deoxys]]<br/><small>(forma ataque)</small>
+| {{t|psíquico}}
+| || || 50 || 97 || 97 || {{ed|97|XY}} / {{ed|73|ROZA}} || 73 || — || 73 || 73
+|-
+| 0467
+| {{I|Magmortar}}
+| [[Magmortar]]
+| {{t|fuego}}
+| || || || 67 || {{ed|68|NB}} / {{ed|62|N2B2}} || 62 || 62 || — || {{ed|64|EpEcDBPR|Solo en}} || 64
+|-
+| 0474
+| {{I|Porygon-Z}}
+| [[Porygon-Z]]
+| {{t|normal}}
+| || || || 67 || 67 || 67 || 67 || — || {{ed|65|EpEcDBPR}} / {{ed|47|LPA}} || 65
+|-
+| 0493
+| {{I|Arceus}}
+| [[Arceus]]
+| {{t|normal}}
+| || || || 80 || 80 || 80 || 80 || — || {{ed|80|EpEcDBPR}} / {{ed|57|LPA}} || 80
+|-
+| 0599
+| {{I|Klink}}
+| [[Klink]]
+| {{t|acero}}
+| || || || || 57 || 57 || 57 || — || 48 || —
+|-
+| 0600
+| {{I|Klang}}
+| [[Klang]]
+| {{t|acero}}
+| || || || || 64 || 64 || 64 || — || 54 || —
+|-
+| 0601
+| {{I|Klinklang}}
+| [[Klinklang]]
+| {{t|acero}}
+| || || || || 72 || 72 || 72 || — || 56 || —
+|-
+| 0635
+| {{I|Hydreigon}}
+| [[Hydreigon]]
+| {{t|siniestro}} {{t|dragón}}
+| || || || || || || || || 76 || 76
+|-
+| 0649
+| {{I|Genesect}}
+| [[Genesect]]
+| {{t|bicho}} {{t|acero}}
+| || || || || 73 || 73 || 73 || — || - || —
+|-
+| 0668
+| {{I|Pyroar}}
+| [[Pyroar]]
+| {{t|fuego}} {{t|normal}}
+| || || || || || 1 || 1 || — || — || 1
+|-
+| 0698
+| {{I|Amaura}}
+| [[Amaura]]
+| {{t|roca}} {{t|hielo}}
+| || || || || || 57 || 57 || — || 56 || —
+|-
+| 0699
+| {{I|Aurorus}}
+| [[Aurorus]]
+| {{t|roca}} {{t|hielo}}
+| || || || || || 63 || 63 || — || 66 || —
+|-
+| 0717
+| {{I|Yveltal}}
+| [[Yveltal]]
+| {{t|siniestro}} {{t|volador}}
+| || || || || || 88 || 88 || — || 85 || —
+|-
+| 0792
+| {{I|Lunala}}
+| [[Lunala]]
+| {{t|psíquico}} {{t|fantasma}}
+| || || || || || || 73 || — || 84 || -
+|-
+| 0809
+| {{I|Melmetal}}
+| [[Melmetal]]
+| {{t|acero}}
+| || || || || || || || 90 || 96 || —
+|-
+| 0884
+| {{I|Duraludon}}
+| [[Duraludon]]
+| {{t|acero}} {{t|dragón}}
+| || || || || || || || || 66 || 66
+|-
+| 0890
+| {{I|Eternatus}}
+| [[Eternatus]]
+| {{t|veneno}} {{t|dragón}}
+| || || || || || || || || 80 || 80
+|-
+| 0894
+| {{I|Regieleki}}
+| [[Regieleki]]
+| {{t|eléctrico}}
+| || || || || || || || || 72 || 72
+|-
+| 0895
+| {{I|Regidrago}}
+| [[Regidrago]]
+| {{t|dragón}}
+| || || || || || || || || 72 || 72
+|-
+| 0993
+| {{I|Ferrocuello}}
+| [[Ferrocuello]]
+| {{t|siniestro}} {{t|volador}}
+| || || || || || || || || || 91
+|-
+| 1008
+| {{I|Miraidon}}
+| [[Miraidon]]
+| {{t|eléctrico}} {{t|dragón}}
+| || || || || || || || || || 98
+|-
+| 1018
+| {{I|Archaludon}}
+| [[Archaludon]]
+| {{t|acero}} {{t|dragón}}
+| || || || || || || || || || 66
+|-
+| 1023
+| {{I|Ferrotesta}}
+| [[Ferrotesta]]
+| {{t|acero}} {{t|psíquico}}
+| || || || || || || || || || 91
+|}
+
+=== Por MT ===
+Estos son los Pokémon que pueden aprender Hiperrayo gracias a una [[MT]]:
+
+{| class="tabmov" style="text-align:center;"
+|- class="enlacesblancos"
+! class="movnumero" | [[Lista de Pokémon|#]]
+! class="movpokemon" colspan="2" | Pokémon
+! class="movtipo" | [[Tipo|Tipo(s)]]
+! {{gen|1}}<br/>[[MT15]]
+! {{gen|2}}<br/>[[MT15]]
+! {{gen|3}}<br/>[[MT15]]
+! {{gen|4}}<br/>[[MT15]]
+! {{gen|5}}<br/>[[MT15]]
+! {{gen|6}}<br/>[[MT15]]
+! {{gen|7}}<br/>[[MT15]]{{sup/7|SLUSUL}}<br/>[[MT48]]{{sup/7|PE}}
+! {{gen|8}}<br/>[[MT08]]{{sup/8|EpEc}}<br/>[[MT15]]{{sup/8|DBPR}}
+! {{gen|9}}<br/>[[MT163]]{{sup/9|EP}}<br/>[[MT044]]{{sup/9|LPZA}}
+|-
+| 0003
+| {{I|Venusaur}}
+| [[Venusaur]]
+| {{t|planta}} {{t|veneno}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0006
+| {{I|Charizard}}
+| [[Charizard]]
+| {{t|fuego}} {{t|volador}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0009
+| {{I|Blastoise}}
+| [[Blastoise]]
+| {{t|agua}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0012
+| {{I|Butterfree}}
+| [[Butterfree]]
+| {{t|bicho}} {{t|volador}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0015
+| {{I|Beedrill}}
+| [[Beedrill]]
+| {{t|bicho}} {{t|veneno}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0018
+| {{I|Pidgeot}}
+| [[Pidgeot]]
+| {{t|normal}} {{t|volador}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0020
+| {{I|Raticate}}
+| [[Raticate]]
+| {{t|normal}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0020
+| {{I|Raticate de Alola}}
+| [[Raticate de Alola|Raticate<br/>de Alola]]
+| {{t|siniestro}} {{t|normal}}
+| || || || || || || ✔ || — || —
+|-
+| 0022
+| {{I|Fearow}}
+| [[Fearow]]
+| {{t|normal}} {{t|volador}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0024
+| {{I|Arbok}}
+| [[Arbok]]
+| {{t|veneno}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0026
+| {{I|Raichu}}
+| [[Raichu]]
+| {{t|eléctrico}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0026
+| {{I|Raichu de Alola}}
+| [[Raichu de Alola|Raichu<br/>de Alola]]
+| {{t|eléctrico}} {{t|psíquico}}
+| || || || || || || ✔ || ✔ || ✔
+|-
+| 0028
+| {{I|Sandslash}}
+| [[Sandslash]]
+| {{t|tierra}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0028
+| {{I|Sandslash de Alola}}
+| [[Sandslash de Alola|Sandslash<br/>de Alola]]
+| {{t|hielo}} {{t|acero}}
+| || || || || || || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0031
+| {{I|Nidoqueen}}
+| [[Nidoqueen]]
+| {{t|veneno}} {{t|tierra}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0034
+| {{I|Nidoking}}
+| [[Nidoking]]
+| {{t|veneno}} {{t|tierra}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0036
+| {{I|Clefable}}
+| [[Clefable]]
+| {{t|hada}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0038
+| {{I|Ninetales}}
+| [[Ninetales]]
+| {{t|fuego}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0038
+| {{I|Ninetales de Alola}}
+| [[Ninetales de Alola|Ninetales<br/>de Alola]]
+| {{t|hielo}} {{t|hada}}
+| || || || || || || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0040
+| {{I|Wigglytuff}}
+| [[Wigglytuff]]
+| {{t|normal}} {{t|hada}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0042
+| {{I|Golbat}}
+| [[Golbat]]
+| {{t|veneno}} {{t|volador}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0045
+| {{I|Vileplume}}
+| [[Vileplume]]
+| {{t|planta}} {{t|veneno}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0047
+| {{I|Parasect}}
+| [[Parasect]]
+| {{t|bicho}} {{t|planta}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0049
+| {{I|Venomoth}}
+| [[Venomoth]]
+| {{t|bicho}} {{t|veneno}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0051
+| {{I|Dugtrio}}
+| [[Dugtrio]]
+| {{t|tierra}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0051
+| {{I|Dugtrio de Alola}}
+| [[Dugtrio de Alola|Dugtrio<br/>de Alola]]
+| {{t|tierra}} {{t|acero}}
+| || || || || || || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0053
+| {{I|Persian}}
+| [[Persian]]
+| {{t|normal}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0053
+| {{I|Persian de Alola}}
+| [[Persian de Alola|Persian<br/>de Alola]]
+| {{t|siniestro}}
+| || || || || || || ✔ || ✔ || ✔
+|-
+| 0055
+| {{I|Golduck}}
+| [[Golduck]]
+| {{t|agua}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0057
+| {{I|Primeape}}
+| [[Primeape]]
+| {{t|lucha}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0059
+| {{I|Arcanine}}
+| [[Arcanine]]
+| {{t|fuego}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0059
+| {{I|Arcanine de Hisui}}
+| [[Arcanine de Hisui|Arcanine<br/>de Hisui]]
+| {{t|fuego}} {{t|roca}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0062
+| {{I|Poliwrath}}
+| [[Poliwrath]]
+| {{t|agua}} {{t|lucha}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0065
+| {{I|Alakazam}}
+| [[Alakazam]]
+| {{t|psíquico}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0068
+| {{I|Machamp}}
+| [[Machamp]]
+| {{t|lucha}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0071
+| {{I|Victreebel}}
+| [[Victreebel]]
+| {{t|planta}} {{t|veneno}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0073
+| {{I|Tentacruel}}
+| [[Tentacruel]]
+| {{t|agua}} {{t|veneno}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0076
+| {{I|Golem}}
+| [[Golem]]
+| {{t|roca}} {{t|tierra}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0076
+| {{I|Golem de Alola}}
+| [[Golem de Alola|Golem<br/>de Alola]]
+| {{t|roca}} {{t|eléctrico}}
+| || || || || || || ✔ || — || {{ed|✔|EP|Solo en}}
+|-
+| 0078
+| {{I|Rapidash}}
+| [[Rapidash]]
+| {{t|fuego}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0078
+| {{I|Rapidash de Galar}}
+| [[Rapidash de Galar|Rapidash<br/>de Galar]]
+| {{t|psíquico}} {{t|hada}}
+| || || || || || || || ✔ || —
+|-
+| 0080
+| {{I|Slowbro}}
+| [[Slowbro]]
+| {{t|agua}} {{t|psíquico}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0080
+| {{I|Slowbro de Galar}}
+| [[Slowbro de Galar|Slowbro<br/>de Galar]]
+| {{t|agua}} {{t|psíquico}}
+| || || || || || || || ✔ || ✔
+|-
+| 0082
+| {{I|Magneton}}
+| [[Magneton]]
+| {{t|eléctrico}} {{t|acero}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0085
+| {{I|Dodrio}}
+| [[Dodrio]]
+| {{t|normal}} {{t|volador}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0087
+| {{I|Dewgong}}
+| [[Dewgong]]
+| {{t|agua}} {{t|hielo}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0088
+| {{I|Grimer de Alola}}
+| [[Grimer de Alola|Grimer<br/>de Alola]]
+| {{t|veneno}} {{t|siniestro}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0089
+| {{I|Muk}}
+| [[Muk]]
+| {{t|veneno}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0089
+| {{I|Muk de Alola}}
+| [[Muk de Alola|Muk<br/>de Alola]]
+| {{t|veneno}} {{t|siniestro}}
+| || || || || || || ✔ || — || {{ed|✔|EP|Solo en}}
+|-
+| 0091
+| {{I|Cloyster}}
+| [[Cloyster]]
+| {{t|agua}} {{t|hielo}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0094
+| {{I|Gengar}}
+| [[Gengar]]
+| {{t|fantasma}} {{t|veneno}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0097
+| {{I|Hypno}}
+| [[Hypno]]
+| {{t|psíquico}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0099
+| {{I|Kingler}}
+| [[Kingler]]
+| {{t|agua}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0101
+| {{I|Electrode}}
+| [[Electrode]]
+| {{t|eléctrico}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0101
+| {{I|Electrode de Hisui}}
+| [[Electrode de Hisui|Electrode<br/>de Hisui]]
+| {{t|eléctrico}} {{t|planta}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0103
+| {{I|Exeggutor}}
+| [[Exeggutor]]
+| {{t|planta}} {{t|psíquico}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0103
+| {{I|Exeggutor de Alola}}
+| [[Exeggutor de Alola|Exeggutor<br/>de Alola]]
+| {{t|planta}} {{t|dragón}}
+| || || || || || || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0105
+| {{I|Marowak}}
+| [[Marowak]]
+| {{t|tierra}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0105
+| {{I|Marowak de Alola}}
+| [[Marowak de Alola|Marowak<br/>de Alola]]
+| {{t|fuego}} {{t|fantasma}}
+| || || || || || || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0108
+| {{I|Lickitung}}
+| [[Lickitung]]
+| {{t|normal}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0110
+| {{I|Weezing}}
+| [[Weezing]]
+| {{t|veneno}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0110
+| {{I|Weezing de Galar}}
+| [[Weezing de Galar|Weezing<br/>de Galar]]
+| {{t|veneno}} {{t|hada}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0112
+| {{I|Rhydon}}
+| [[Rhydon]]
+| {{t|tierra}} {{t|roca}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0113
+| {{I|Chansey}}
+| [[Chansey]]
+| {{t|normal}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0114
+| {{I|Tangela}}
+| [[Tangela]]
+| {{t|planta}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0115
+| {{I|Kangaskhan}}
+| [[Kangaskhan]]
+| {{t|normal}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0117
+| {{I|Seadra}}
+| [[Seadra]]
+| {{t|agua}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0119
+| {{I|Seaking}}
+| [[Seaking]]
+| {{t|agua}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0121
+| {{I|Starmie}}
+| [[Starmie]]
+| {{t|agua}} {{t|psíquico}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0122
+| {{I|Mr. Mime}}
+| [[Mr. Mime]]
+| {{t|psíquico}} {{t|hada}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0122
+| {{I|Mr. Mime de Galar}}
+| [[Mr. Mime de Galar|Mr. Mime<br/>de Galar]]
+| {{t|hielo}} {{t|psíquico}}
+| || || || || || || || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0123
+| {{I|Scyther}}
+| [[Scyther]]
+| {{t|bicho}} {{t|volador}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0124
+| {{I|Jynx}}
+| [[Jynx]]
+| {{t|hielo}} {{t|psíquico}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0125
+| {{I|Electabuzz}}
+| [[Electabuzz]]
+| {{t|eléctrico}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0126
+| {{I|Magmar}}
+| [[Magmar]]
+| {{t|fuego}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0127
+| {{I|Pinsir}}
+| [[Pinsir]]
+| {{t|bicho}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0128
+| {{I|Tauros}}
+| [[Tauros]]
+| {{t|normal}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0128
+| {{I|Tauros de Paldea combatiente}}
+| [[Tauros de Paldea|Tauros<br/>de Paldea]]<br/><small>(variedad combatiente)</small>
+| {{t|lucha}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0128
+| {{I|Tauros de Paldea ardiente}}
+| [[Tauros de Paldea|Tauros<br/>de Paldea]]<br/><small>(variedad ardiente)</small>
+| {{t|lucha}} {{t|fuego}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0128
+| {{I|Tauros de Paldea acuática}}
+| [[Tauros de Paldea|Tauros<br/>de Paldea]]<br/><small>(variedad acuática)</small>
+| {{t|lucha}} {{t|agua}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0130
+| {{I|Gyarados}}
+| [[Gyarados]]
+| {{t|agua}} {{t|volador}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0131
+| {{I|Lapras}}
+| [[Lapras]]
+| {{t|agua}} {{t|hielo}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0134
+| {{I|Vaporeon}}
+| [[Vaporeon]]
+| {{t|agua}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0135
+| {{I|Jolteon}}
+| [[Jolteon]]
+| {{t|eléctrico}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0136
+| {{I|Flareon}}
+| [[Flareon]]
+| {{t|fuego}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0137
+| {{I|Porygon}}
+| [[Porygon]]
+| {{t|normal}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0139
+| {{I|Omastar}}
+| [[Omastar]]
+| {{t|roca}} {{t|agua}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0141
+| {{I|Kabutops}}
+| [[Kabutops]]
+| {{t|roca}} {{t|agua}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0142
+| {{I|Aerodactyl}}
+| [[Aerodactyl]]
+| {{t|roca}} {{t|volador}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0143
+| {{I|Snorlax}}
+| [[Snorlax]]
+| {{t|normal}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0144
+| {{I|Articuno}}
+| [[Articuno]]
+| {{t|hielo}} {{t|volador}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0144
+| {{I|Articuno de Galar}}
+| [[Articuno de Galar|Articuno<br/>de Galar]]
+| {{t|psíquico}} {{t|volador}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0145
+| {{I|Zapdos}}
+| [[Zapdos]]
+| {{t|eléctrico}} {{t|volador}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0145
+| {{I|Zapdos de Galar}}
+| [[Zapdos de Galar|Zapdos<br/>de Galar]]
+| {{t|lucha}} {{t|volador}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0146
+| {{I|Moltres}}
+| [[Moltres]]
+| {{t|fuego}} {{t|volador}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0146
+| {{I|Moltres de Galar}}
+| [[Moltres de Galar|Moltres<br/>de Galar]]
+| {{t|siniestro}} {{t|volador}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0147
+| {{I|Dratini}}
+| [[Dratini]]
+| {{t|dragón}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0148
+| {{I|Dragonair}}
+| [[Dragonair]]
+| {{t|dragón}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0149
+| {{I|Dragonite}}
+| [[Dragonite]]
+| {{t|dragón}} {{t|volador}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0150
+| {{I|Mewtwo}}
+| [[Mewtwo]]
+| {{t|psíquico}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0151
+| {{I|Mew}}
+| [[Mew]]
+| {{t|psíquico}}
+| ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0154
+| {{I|Meganium}}
+| [[Meganium]]
+| {{t|planta}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0157
+| {{I|Typhlosion}}
+| [[Typhlosion]]
+| {{t|fuego}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0157
+| {{I|Typhlosion de Hisui}}
+| [[Typhlosion de Hisui|Typhlosion<br/>de Hisui]]
+| {{t|fuego}} {{t|fantasma}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0160
+| {{I|Feraligatr}}
+| [[Feraligatr]]
+| {{t|agua}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0162
+| {{I|Furret}}
+| [[Furret]]
+| {{t|normal}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0164
+| {{I|Noctowl}}
+| [[Noctowl]]
+| {{t|normal}} {{t|volador}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0166
+| {{I|Ledian}}
+| [[Ledian]]
+| {{t|bicho}} {{t|volador}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0168
+| {{I|Ariados}}
+| [[Ariados]]
+| {{t|bicho}} {{t|veneno}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0169
+| {{I|Crobat}}
+| [[Crobat]]
+| {{t|veneno}} {{t|volador}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0171
+| {{I|Lanturn}}
+| [[Lanturn]]
+| {{t|agua}} {{t|eléctrico}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0176
+| {{I|Togetic}}
+| [[Togetic]]
+| {{t|hada}} {{t|volador}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0178
+| {{I|Xatu}}
+| [[Xatu]]
+| {{t|psíquico}} {{t|volador}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0181
+| {{I|Ampharos}}
+| [[Ampharos]]
+| {{t|eléctrico}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0182
+| {{I|Bellossom}}
+| [[Bellossom]]
+| {{t|planta}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0184
+| {{I|Azumarill}}
+| [[Azumarill]]
+| {{t|agua}} {{t|hada}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0185
+| {{I|Sudowoodo}}
+| [[Sudowoodo]]
+| {{t|roca}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0186
+| {{I|Politoed}}
+| [[Politoed]]
+| {{t|agua}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0189
+| {{I|Jumpluff}}
+| [[Jumpluff]]
+| {{t|planta}} {{t|volador}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0192
+| {{I|Sunflora}}
+| [[Sunflora]]
+| {{t|planta}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0195
+| {{I|Quagsire}}
+| [[Quagsire]]
+| {{t|agua}} {{t|tierra}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0196
+| {{I|Espeon}}
+| [[Espeon]]
+| {{t|psíquico}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0197
+| {{I|Umbreon}}
+| [[Umbreon]]
+| {{t|siniestro}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0198
+| {{I|Murkrow}}
+| [[Murkrow]]
+| {{t|siniestro}} {{t|volador}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0199
+| {{I|Slowking}}
+| [[Slowking]]
+| {{t|agua}} {{t|psíquico}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0199
+| {{I|Slowking de Galar}}
+| [[Slowking de Galar|Slowking<br/>de Galar]]
+| {{t|veneno}} {{t|psíquico}}
+| || || || || || || || ✔ || ✔
+|-
+| 0200
+| {{I|Misdreavus}}
+| [[Misdreavus]]
+| {{t|fantasma}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0203
+| {{I|Girafarig}}
+| [[Girafarig]]
+| {{t|normal}} {{t|psíquico}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0205
+| {{I|Forretress}}
+| [[Forretress]]
+| {{t|bicho}} {{t|acero}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0206
+| {{I|Dunsparce}}
+| [[Dunsparce]]
+| {{t|normal}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0208
+| {{I|Steelix}}
+| [[Steelix]]
+| {{t|acero}} {{t|tierra}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0210
+| {{I|Granbull}}
+| [[Granbull]]
+| {{t|hada}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0212
+| {{I|Scizor}}
+| [[Scizor]]
+| {{t|bicho}} {{t|acero}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0214
+| {{I|Heracross}}
+| [[Heracross]]
+| {{t|bicho}} {{t|lucha}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0217
+| {{I|Ursaring}}
+| [[Ursaring]]
+| {{t|normal}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0219
+| {{I|Magcargo}}
+| [[Magcargo]]
+| {{t|fuego}} {{t|roca}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0221
+| {{I|Piloswine}}
+| [[Piloswine]]
+| {{t|hielo}} {{t|tierra}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0223
+| {{I|Remoraid}}
+| [[Remoraid]]
+| {{t|agua}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0224
+| {{I|Octillery}}
+| [[Octillery]]
+| {{t|agua}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0225
+| {{I|Delibird}}
+| [[Delibird]]
+| {{t|hielo}} {{t|volador}}
+| || || || || || || || || ✔
+|-
+| 0226
+| {{I|Mantine}}
+| [[Mantine]]
+| {{t|agua}} {{t|volador}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0227
+| {{I|Skarmory}}
+| [[Skarmory]]
+| {{t|acero}} {{t|volador}}
+| || || || || || || || || ✔
+|-
+| 0229
+| {{I|Houndoom}}
+| [[Houndoom]]
+| {{t|siniestro}} {{t|fuego}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0230
+| {{I|Kingdra}}
+| [[Kingdra]]
+| {{t|agua}} {{t|dragón}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0232
+| {{I|Donphan}}
+| [[Donphan]]
+| {{t|tierra}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0233
+| {{I|Porygon2}}
+| [[Porygon2]]
+| {{t|normal}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0234
+| {{I|Stantler}}
+| [[Stantler]]
+| {{t|normal}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0241
+| {{I|Miltank}}
+| [[Miltank]]
+| {{t|normal}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0242
+| {{I|Blissey}}
+| [[Blissey]]
+| {{t|normal}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0243
+| {{I|Raikou}}
+| [[Raikou]]
+| {{t|eléctrico}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0244
+| {{I|Entei}}
+| [[Entei]]
+| {{t|fuego}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0245
+| {{I|Suicune}}
+| [[Suicune]]
+| {{t|agua}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0246
+| {{I|Larvitar}}
+| [[Larvitar]]
+| {{t|roca}} {{t|tierra}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0247
+| {{I|Pupitar}}
+| [[Pupitar]]
+| {{t|roca}} {{t|tierra}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0248
+| {{I|Tyranitar}}
+| [[Tyranitar]]
+| {{t|roca}} {{t|siniestro}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0249
+| {{I|Lugia}}
+| [[Lugia]]
+| {{t|psíquico}} {{t|volador}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0250
+| {{I|Ho-Oh}}
+| [[Ho-Oh]]
+| {{t|fuego}} {{t|volador}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0251
+| {{I|Celebi}}
+| [[Celebi]]
+| {{t|psíquico}} {{t|planta}}
+| || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0254
+| {{I|Sceptile}}
+| [[Sceptile]]
+| {{t|planta}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0257
+| {{I|Blaziken}}
+| [[Blaziken]]
+| {{t|fuego}} {{t|lucha}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0260
+| {{I|Swampert}}
+| [[Swampert]]
+| {{t|agua}} {{t|tierra}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0262
+| {{I|Mightyena}}
+| [[Mightyena]]
+| {{t|siniestro}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0264
+| {{I|Linoone}}
+| [[Linoone]]
+| {{t|normal}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0264
+| {{I|Linoone de Galar}}
+| [[Linoone de Galar|Linoone<br/>de Galar]]
+| {{t|siniestro}} {{t|normal}}
+| || || || || || || || ✔ || —
+|-
+| 0267
+| {{I|Beautifly}}
+| [[Beautifly]]
+| {{t|bicho}} {{t|volador}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0269
+| {{I|Dustox}}
+| [[Dustox]]
+| {{t|bicho}} {{t|veneno}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0272
+| {{I|Ludicolo}}
+| [[Ludicolo]]
+| {{t|agua}} {{t|planta}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0274
+| {{I|Nuzleaf}}
+| [[Nuzleaf]]
+| {{t|planta}} {{t|siniestro}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || -
+|-
+| 0275
+| {{I|Shiftry}}
+| [[Shiftry]]
+| {{t|planta}} {{t|siniestro}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0277
+| {{I|Swellow}}
+| [[Swellow]]
+| {{t|normal}} {{t|volador}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0279
+| {{I|Pelipper}}
+| [[Pelipper]]
+| {{t|agua}} {{t|volador}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0281
+| {{I|Kirlia}}
+| [[Kirlia]]
+| {{t|psíquico}} {{t|hada}}
+| || || || || || || || || ✔
+|-
+| 0282
+| {{I|Gardevoir}}
+| [[Gardevoir]]
+| {{t|psíquico}} {{t|hada}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0284
+| {{I|Masquerain}}
+| [[Masquerain]]
+| {{t|bicho}} {{t|volador}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0286
+| {{I|Breloom}}
+| [[Breloom]]
+| {{t|planta}} {{t|lucha}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0289
+| {{I|Slaking}}
+| [[Slaking]]
+| {{t|normal}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0291
+| {{I|Ninjask}}
+| [[Ninjask]]
+| {{t|bicho}} {{t|volador}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0292
+| {{I|Shedinja}}
+| [[Shedinja]]
+| {{t|bicho}} {{t|fantasma}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0295
+| {{I|Exploud}}
+| [[Exploud]]
+| {{t|normal}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0297
+| {{I|Hariyama}}
+| [[Hariyama]]
+| {{t|lucha}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0301
+| {{I|Delcatty}}
+| [[Delcatty]]
+| {{t|normal}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0302
+| {{I|Sableye}}
+| [[Sableye]]
+| {{t|siniestro}} {{t|fantasma}}
+| || || || || || || || || ✔
+|-
+| 0303
+| {{I|Mawile}}
+| [[Mawile]]
+| {{t|acero}} {{t|hada}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0306
+| {{I|Aggron}}
+| [[Aggron]]
+| {{t|acero}} {{t|roca}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0308
+| {{I|Medicham}}
+| [[Medicham]]
+| {{t|lucha}} {{t|psíquico}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0310
+| {{I|Manectric}}
+| [[Manectric]]
+| {{t|eléctrico}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0317
+| {{I|Swalot}}
+| [[Swalot]]
+| {{t|veneno}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0319
+| {{I|Sharpedo}}
+| [[Sharpedo]]
+| {{t|agua}} {{t|siniestro}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0321
+| {{I|Wailord}}
+| [[Wailord]]
+| {{t|agua}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0323
+| {{I|Camerupt}}
+| [[Camerupt]]
+| {{t|fuego}} {{t|tierra}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0324
+| {{I|Torkoal}}
+| [[Torkoal]]
+| {{t|fuego}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0326
+| {{I|Grumpig}}
+| [[Grumpig]]
+| {{t|psíquico}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0328
+| {{I|Trapinch}}
+| [[Trapinch]]
+| {{t|tierra}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0329
+| {{I|Vibrava}}
+| [[Vibrava]]
+| {{t|tierra}} {{t|dragón}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0330
+| {{I|Flygon}}
+| [[Flygon]]
+| {{t|tierra}} {{t|dragón}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0332
+| {{I|Cacturne}}
+| [[Cacturne]]
+| {{t|planta}} {{t|siniestro}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0334
+| {{I|Altaria}}
+| [[Altaria]]
+| {{t|dragón}} {{t|volador}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0335
+| {{I|Zangoose}}
+| [[Zangoose]]
+| {{t|normal}}
+| || || || || || || || || ✔
+|-
+| 0336
+| {{I|Seviper}}
+| [[Seviper]]
+| {{t|veneno}}
+| || || || || || || || || ✔
+|-
+| 0337
+| {{I|Lunatone}}
+| [[Lunatone]]
+| {{t|roca}} {{t|psíquico}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0338
+| {{I|Solrock}}
+| [[Solrock]]
+| {{t|roca}} {{t|psíquico}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0340
+| {{I|Whiscash}}
+| [[Whiscash]]
+| {{t|agua}} {{t|tierra}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0342
+| {{I|Crawdaunt}}
+| [[Crawdaunt]]
+| {{t|agua}} {{t|siniestro}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0344
+| {{I|Claydol}}
+| [[Claydol]]
+| {{t|tierra}} {{t|psíquico}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0346
+| {{I|Cradily}}
+| [[Cradily]]
+| {{t|roca}} {{t|planta}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0348
+| {{I|Armaldo}}
+| [[Armaldo]]
+| {{t|roca}} {{t|bicho}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0350
+| {{I|Milotic}}
+| [[Milotic]]
+| {{t|agua}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0354
+| {{I|Banette}}
+| [[Banette]]
+| {{t|fantasma}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0356
+| {{I|Dusclops}}
+| [[Dusclops]]
+| {{t|fantasma}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0357
+| {{I|Tropius}}
+| [[Tropius]]
+| {{t|planta}} {{t|volador}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0359
+| {{I|Absol}}
+| [[Absol]]
+| {{t|siniestro}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0362
+| {{I|Glalie}}
+| [[Glalie]]
+| {{t|hielo}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0365
+| {{I|Walrein}}
+| [[Walrein]]
+| {{t|hielo}} {{t|agua}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0367
+| {{I|Huntail}}
+| [[Huntail]]
+| {{t|agua}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0368
+| {{I|Gorebyss}}
+| [[Gorebyss]]
+| {{t|agua}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0369
+| {{I|Relicanth}}
+| [[Relicanth]]
+| {{t|agua}} {{t|roca}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0373
+| {{I|Salamence}}
+| [[Salamence]]
+| {{t|dragón}} {{t|volador}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0375
+| {{I|Metang}}
+| [[Metang]]
+| {{t|acero}} {{t|psíquico}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0376
+| {{I|Metagross}}
+| [[Metagross]]
+| {{t|acero}} {{t|psíquico}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0377
+| {{I|Regirock}}
+| [[Regirock]]
+| {{t|roca}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0378
+| {{I|Regice}}
+| [[Regice]]
+| {{t|hielo}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0379
+| {{I|Registeel}}
+| [[Registeel]]
+| {{t|acero}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0380
+| {{I|Latias}}
+| [[Latias]]
+| {{t|dragón}} {{t|psíquico}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0381
+| {{I|Latios}}
+| [[Latios]]
+| {{t|dragón}} {{t|psíquico}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0382
+| {{I|Kyogre}}
+| [[Kyogre]]
+| {{t|agua}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0383
+| {{I|Groudon}}
+| [[Groudon]]
+| {{t|tierra}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0384
+| {{I|Rayquaza}}
+| [[Rayquaza]]
+| {{t|dragón}} {{t|volador}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0385
+| {{I|Jirachi}}
+| [[Jirachi]]
+| {{t|acero}} {{t|psíquico}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0386
+| {{I|Deoxys}}
+| [[Deoxys]]
+| {{t|psíquico}}
+| || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0389
+| {{I|Torterra}}
+| [[Torterra]]
+| {{t|planta}} {{t|tierra}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0392
+| {{I|Infernape}}
+| [[Infernape]]
+| {{t|fuego}} {{t|lucha}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0395
+| {{I|Empoleon}}
+| [[Empoleon]]
+| {{t|agua}} {{t|acero}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0398
+| {{I|Staraptor}}
+| [[Staraptor]]
+| {{t|normal}} {{t|volador}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0400
+| {{I|Bibarel}}
+| [[Bibarel]]
+| {{t|normal}} {{t|agua}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0402
+| {{I|Kricketune}}
+| [[Kricketune]]
+| {{t|bicho}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0405
+| {{I|Luxray}}
+| [[Luxray]]
+| {{t|eléctrico}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0407
+| {{I|Roserade}}
+| [[Roserade]]
+| {{t|planta}} {{t|veneno}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0409
+| {{I|Rampardos}}
+| [[Rampardos]]
+| {{t|roca}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0411
+| {{I|Bastiodon}}
+| [[Bastiodon]]
+| {{t|roca}} {{t|acero}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0413
+| {{I|Wormadam planta}}
+| [[Wormadam]]<br/><small>(tronco planta)</small>
+| {{t|bicho}} {{t|planta}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0413
+| {{I|Wormadam arena}}
+| [[Wormadam]]<br/><small>(tronco arena)</small>
+| {{t|bicho}} {{t|tierra}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0413
+| {{I|Wormadam basura}}
+| [[Wormadam]]<br/><small>(tronco basura)</small>
+| {{t|bicho}} {{t|acero}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0414
+| {{I|Mothim}}
+| [[Mothim]]
+| {{t|bicho}} {{t|volador}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0416
+| {{I|Vespiquen}}
+| [[Vespiquen]]
+| {{t|bicho}} {{t|volador}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0417
+| {{I|Pachirisu}}
+| [[Pachirisu]]
+| {{t|eléctrico}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0419
+| {{I|Floatzel}}
+| [[Floatzel]]
+| {{t|agua}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0421
+| {{I|Cherrim}}
+| [[Cherrim]]
+| {{t|planta}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0423
+| {{I|Gastrodon}}
+| [[Gastrodon]]
+| {{t|agua}} {{t|tierra}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0424
+| {{I|Ambipom}}
+| [[Ambipom]]
+| {{t|normal}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0426
+| {{I|Drifblim}}
+| [[Drifblim]]
+| {{t|fantasma}} {{t|volador}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0428
+| {{I|Lopunny}}
+| [[Lopunny]]
+| {{t|normal}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0429
+| {{I|Mismagius}}
+| [[Mismagius]]
+| {{t|fantasma}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0430
+| {{I|Honchkrow}}
+| [[Honchkrow]]
+| {{t|siniestro}} {{t|volador}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0432
+| {{I|Purugly}}
+| [[Purugly]]
+| {{t|normal}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0435
+| {{I|Skuntank}}
+| [[Skuntank]]
+| {{t|veneno}} {{t|siniestro}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0437
+| {{I|Bronzong}}
+| [[Bronzong]]
+| {{t|acero}} {{t|psíquico}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0442
+| {{I|Spiritomb}}
+| [[Spiritomb]]
+| {{t|fantasma}} {{t|siniestro}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0445
+| {{I|Garchomp}}
+| [[Garchomp]]
+| {{t|dragón}} {{t|tierra}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0448
+| {{I|Lucario}}
+| [[Lucario]]
+| {{t|lucha}} {{t|acero}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0450
+| {{I|Hippowdon}}
+| [[Hippowdon]]
+| {{t|tierra}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0452
+| {{I|Drapion}}
+| [[Drapion]]
+| {{t|veneno}} {{t|siniestro}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0454
+| {{I|Toxicroak}}
+| [[Toxicroak]]
+| {{t|veneno}} {{t|lucha}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0455
+| {{I|Carnivine}}
+| [[Carnivine]]
+| {{t|planta}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0457
+| {{I|Lumineon}}
+| [[Lumineon]]
+| {{t|agua}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0460
+| {{I|Abomasnow}}
+| [[Abomasnow]]
+| {{t|planta}} {{t|hielo}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0461
+| {{I|Weavile}}
+| [[Weavile]]
+| {{t|siniestro}} {{t|hielo}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0462
+| {{I|Magnezone}}
+| [[Magnezone]]
+| {{t|eléctrico}} {{t|acero}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0463
+| {{I|Lickilicky}}
+| [[Lickilicky]]
+| {{t|normal}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0464
+| {{I|Rhyperior}}
+| [[Rhyperior]]
+| {{t|tierra}} {{t|roca}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0465
+| {{I|Tangrowth}}
+| [[Tangrowth]]
+| {{t|planta}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0466
+| {{I|Electivire}}
+| [[Electivire]]
+| {{t|eléctrico}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0467
+| {{I|Magmortar}}
+| [[Magmortar]]
+| {{t|fuego}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0468
+| {{I|Togekiss}}
+| [[Togekiss]]
+| {{t|hada}} {{t|volador}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0469
+| {{I|Yanmega}}
+| [[Yanmega]]
+| {{t|bicho}} {{t|volador}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0470
+| {{I|Leafeon}}
+| [[Leafeon]]
+| {{t|planta}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0471
+| {{I|Glaceon}}
+| [[Glaceon]]
+| {{t|hielo}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0472
+| {{I|Gliscor}}
+| [[Gliscor]]
+| {{t|tierra}} {{t|volador}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0473
+| {{I|Mamoswine}}
+| [[Mamoswine]]
+| {{t|hielo}} {{t|tierra}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0474
+| {{I|Porygon-Z}}
+| [[Porygon-Z]]
+| {{t|normal}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0475
+| {{I|Gallade}}
+| [[Gallade]]
+| {{t|psíquico}} {{t|lucha}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0476
+| {{I|Probopass}}
+| [[Probopass]]
+| {{t|roca}} {{t|acero}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0477
+| {{I|Dusknoir}}
+| [[Dusknoir]]
+| {{t|fantasma}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0478
+| {{I|Froslass}}
+| [[Froslass]]
+| {{t|hielo}} {{t|fantasma}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0479
+| {{I|Rotom}}
+| [[Rotom]]
+| {{t|eléctrico}} {{t|fantasma}}
+| || || || || || || || || {{ed|✔|LPZA|Solo en}}
+|-
+| 0480
+| {{I|Uxie}}
+| [[Uxie]]
+| {{t|psíquico}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0481
+| {{I|Mesprit}}
+| [[Mesprit]]
+| {{t|psíquico}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0482
+| {{I|Azelf}}
+| [[Azelf]]
+| {{t|psíquico}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0483
+| {{I|Dialga}}
+| [[Dialga]]
+| {{t|acero}} {{t|dragón}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0484
+| {{I|Palkia}}
+| [[Palkia]]
+| {{t|agua}} {{t|dragón}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0485
+| {{I|Heatran}}
+| [[Heatran]]
+| {{t|fuego}} {{t|acero}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0486
+| {{I|Regigigas}}
+| [[Regigigas]]
+| {{t|normal}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0487
+| {{I|Giratina}}
+| [[Giratina]]
+| {{t|fantasma}} {{t|dragón}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0488
+| {{I|Cresselia}}
+| [[Cresselia]]
+| {{t|psíquico}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0490
+| {{I|Manaphy}}
+| [[Manaphy]]
+| {{t|agua}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0491
+| {{I|Darkrai}}
+| [[Darkrai]]
+| {{t|siniestro}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0492
+| {{I|Shaymin}}
+| [[Shaymin]]
+| {{t|planta}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0493
+| {{I|Arceus}}
+| [[Arceus]]
+| {{t|normal}}
+| || || || ✔ || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0494
+| {{I|Victini}}
+| [[Victini]]
+| {{t|psíquico}} {{t|fuego}}
+| || || || || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0497
+| {{I|Serperior}}
+| [[Serperior]]
+| {{t|planta}}
+| || || || || ✔ || ✔ || ✔ || — || {{ed|✔|EP|Solo en}}
+|-
+| 0500
+| {{I|Emboar}}
+| [[Emboar]]
+| {{t|fuego}} {{t|lucha}}
+| || || || || ✔ || ✔ || ✔ || — || ✔
+|-
+| 0503
+| {{I|Samurott}}
+| [[Samurott]]
+| {{t|agua}}
+| || || || || ✔ || ✔ || ✔ || — || {{ed|✔|EP|Solo en}}
+|-
+| 0503
+| {{I|Samurott de Hisui}}
+| [[Samurott de Hisui|Samurott<br/>de Hisui]]
+| {{t|agua}} {{t|siniestro}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0505
+| {{I|Watchog}}
+| [[Watchog]]
+| {{t|normal}}
+| || || || || ✔ || ✔ || ✔ || — || {{ed|✔|LPZA|Solo en}}
+|-
+| 0508
+| {{I|Stoutland}}
+| [[Stoutland]]
+| {{t|normal}}
+| || || || || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0510
+| {{I|Liepard}}
+| [[Liepard]]
+| {{t|siniestro}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0512
+| {{I|Simisage}}
+| [[Simisage]]
+| {{t|planta}}
+| || || || || ✔ || ✔ || ✔ || — || {{ed|✔|LPZA|Solo en}}
+|-
+| 0514
+| {{I|Simisear}}
+| [[Simisear]]
+| {{t|fuego}}
+| || || || || ✔ || ✔ || ✔ || — || {{ed|✔|LPZA|Solo en}}
+|-
+| 0516
+| {{I|Simipour}}
+| [[Simipour]]
+| {{t|agua}}
+| || || || || ✔ || ✔ || ✔ || — || {{ed|✔|LPZA|Solo en}}
+|-
+| 0518
+| {{I|Musharna}}
+| [[Musharna]]
+| {{t|psíquico}}
+| || || || || ✔ || ✔ || ✔|| ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0521
+| {{I|Unfezant}}
+| [[Unfezant]]
+| {{t|normal}} {{t|volador}}
+| || || || || ✔ || ✔ || ✔|| ✔ || —
+|-
+| 0523
+| {{I|Zebstrika}}
+| [[Zebstrika]]
+| {{t|eléctrico}}
+| || || || || ✔ || ✔ || ✔ || — || {{ed|✔|EP|Solo en}}
+|-
+| 0526
+| {{I|Gigalith}}
+| [[Gigalith]]
+| {{t|roca}}
+| || || || || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0528
+| {{I|Swoobat}}
+| [[Swoobat]]
+| {{t|psíquico}} {{t|volador}}
+| || || || || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0530
+| {{I|Excadrill}}
+| [[Excadrill]]
+| {{t|tierra}} {{t|acero}}
+| || || || || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0531
+| {{I|Audino}}
+| [[Audino]]
+| {{t|normal}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0534
+| {{I|Conkeldurr}}
+| [[Conkeldurr]]
+| {{t|lucha}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0537
+| {{I|Seismitoad}}
+| [[Seismitoad]]
+| {{t|agua}} {{t|tierra}}
+| || || || || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0542
+| {{I|Leavanny}}
+| [[Leavanny]]
+| {{t|bicho}} {{t|planta}}
+| || || || || ✔ || ✔ || ✔ || — || {{ed|✔|EP|Solo en}}
+|-
+| 0545
+| {{I|Scolipede}}
+| [[Scolipede]]
+| {{t|bicho}} {{t|veneno}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0547
+| {{I|Whimsicott}}
+| [[Whimsicott]]
+| {{t|planta}} {{t|hada}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0549
+| {{I|Lilligant}}
+| [[Lilligant]]
+| {{t|planta}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0549
+| {{I|Lilligant de Hisui}}
+| [[Lilligant de Hisui|Lilligant<br/>de Hisui]]
+| {{t|planta}} {{t|lucha}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0550
+| {{I|Basculin roja}}
+| [[Basculin]]<br/><small>(raya roja)</small>
+| {{t|agua}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0550
+| {{I|Basculin azul}}
+| [[Basculin]]<br/><small>(raya azul)</small>
+| {{t|agua}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0553
+| {{I|Krookodile}}
+| [[Krookodile]]
+| {{t|tierra}} {{t|siniestro}}
+| || || || || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0555
+| {{I|Darmanitan}}
+| [[Darmanitan]]
+| {{t|fuego}}
+| || || || || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0555
+| {{I|Darmanitan de Galar}}
+| [[Darmanitan de Galar|Darmanitan<br/>de Galar]]
+| {{t|hielo}}
+| || || || || || || || ✔ || —
+|-
+| 0558
+| {{I|Crustle}}
+| [[Crustle]]
+| {{t|bicho}} {{t|roca}}
+| || || || || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0560
+| {{I|Scrafty}}
+| [[Scrafty]]
+| {{t|siniestro}} {{t|lucha}}
+| || || || || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0561
+| {{I|Sigilyph}}
+| [[Sigilyph]]
+| {{t|psíquico}} {{t|volador}}
+| || || || || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0563
+| {{I|Cofagrigus}}
+| [[Cofagrigus]]
+| {{t|fantasma}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0565
+| {{I|Carracosta}}
+| [[Carracosta]]
+| {{t|agua}} {{t|roca}}
+| || || || || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0567
+| {{I|Archeops}}
+| [[Archeops]]
+| {{t|roca}} {{t|volador}}
+| || || || || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0569
+| {{I|Garbodor}}
+| [[Garbodor]]
+| {{t|veneno}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0570
+| {{I|Zorua de Hisui}}
+| [[Zorua de Hisui|Zorua<br/>de Hisui]]
+| {{t|normal}} {{t|fantasma}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0571
+| {{I|Zoroark}}
+| [[Zoroark]]
+| {{t|siniestro}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0571
+| {{I|Zoroark de Hisui}}
+| [[Zoroark de Hisui|Zoroark<br/>de Hisui]]
+| {{t|normal}} {{t|fantasma}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0573
+| {{I|Cinccino}}
+| [[Cinccino]]
+| {{t|normal}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+
+|-
+| 0576
+| {{I|Gothitelle}}
+| [[Gothitelle]]
+| {{t|psíquico}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0579
+| {{I|Reuniclus}}
+| [[Reuniclus]]
+| {{t|psíquico}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0581
+| {{I|Swanna}}
+| [[Swanna]]
+| {{t|agua}} {{t|volador}}
+| || || || || ✔ || ✔ || ✔ || — || {{ed|✔|EP|Solo en}}
+|-
+| 0584
+| {{I|Vanilluxe}}
+| [[Vanilluxe]]
+| {{t|hielo}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0586
+| {{I|Sawsbuck}}
+| [[Sawsbuck]]
+| {{t|normal}} {{t|planta}}
+| || || || || ✔ || ✔ || ✔ || — || {{ed|✔|EP|Solo en}}
+|-
+| 0589
+| {{I|Escavalier}}
+| [[Escavalier]]
+| {{t|bicho}} {{t|acero}}
+| || || || || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0591
+| {{I|Amoonguss}}
+| [[Amoonguss]]
+| {{t|planta}} {{t|veneno}}
+| || || || || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0593
+| {{I|Jellicent}}
+| [[Jellicent]]
+| {{t|agua}} {{t|fantasma}}
+| || || || || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0594
+| {{I|Alomomola}}
+| [[Alomomola]]
+| {{t|agua}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0596
+| {{I|Galvantula}}
+| [[Galvantula]]
+| {{t|bicho}} {{t|eléctrico}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0598
+| {{I|Ferrothorn}}
+| [[Ferrothorn]]
+| {{t|planta}} {{t|acero}}
+| || || || || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0599
+| {{I|Klink}}
+| [[Klink]]
+| {{t|acero}}
+| || || || || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0600
+| {{I|Klang}}
+| [[Klang]]
+| {{t|acero}}
+| || || || || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0601
+| {{I|Klinklang}}
+| [[Klinklang]]
+| {{t|acero}}
+| || || || || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0604
+| {{I|Eelektross}}
+| [[Eelektross]]
+| {{t|eléctrico}}
+| || || || || ✔ || ✔ || ✔ || — || ✔
+|-
+| 0606
+| {{I|Beheeyem}}
+| [[Beheeyem]]
+| {{t|psíquico}}
+| || || || || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0609
+| {{I|Chandelure}}
+| [[Chandelure]]
+| {{t|fantasma}} {{t|fuego}}
+| || || || || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0612
+| {{I|Haxorus}}
+| [[Haxorus]]
+| {{t|dragón}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0614
+| {{I|Beartic}}
+| [[Beartic]]
+| {{t|hielo}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0615
+| {{I|Cryogonal}}
+| [[Cryogonal]]
+| {{t|hielo}}
+| || || || || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0617
+| {{I|Accelgor}}
+| [[Accelgor]]
+| {{t|bicho}}
+| || || || || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0620
+| {{I|Mienshao}}
+| [[Mienshao]]
+| {{t|lucha}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0621
+| {{I|Druddigon}}
+| [[Druddigon]]
+| {{t|dragón}}
+| || || || || ✔ || ✔ || ✔ || ✔ || —
+|-
+| 0623
+| {{I|Golurk}}
+| [[Golurk]]
+| {{t|tierra}} {{t|fantasma}}
+| || || || || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0625
+| {{I|Bisharp}}
+| [[Bisharp]]
+| {{t|siniestro}} {{t|acero}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0628
+| {{I|Braviary}}
+| [[Braviary]]
+| {{t|normal}} {{t|volador}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0628
+| {{I|Braviary de Hisui}}
+| [[Braviary de Hisui|Braviary<br/>de Hisui]]
+| {{t|psíquico}} {{t|volador}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0630
+| {{I|Mandibuzz}}
+| [[Mandibuzz]]
+| {{t|siniestro}} {{t|volador}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0635
+| {{I|Hydreigon}}
+| [[Hydreigon]]
+| {{t|siniestro}} {{t|dragón}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0637
+| {{I|Volcarona}}
+| [[Volcarona]]
+| {{t|bicho}} {{t|fuego}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0638
+| {{I|Cobalion}}
+| [[Cobalion]]
+| {{t|acero}} {{t|lucha}}
+| || || || || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0639
+| {{I|Terrakion}}
+| [[Terrakion]]
+| {{t|roca}} {{t|lucha}}
+| || || || || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0640
+| {{I|Virizion}}
+| [[Virizion]]
+| {{t|planta}} {{t|lucha}}
+| || || || || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0641
+| {{I|Tornadus}}
+| [[Tornadus]]
+| {{t|volador}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0642
+| {{I|Thundurus}}
+| [[Thundurus]]
+| {{t|eléctrico}} {{t|volador}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0643
+| {{I|Reshiram}}
+| [[Reshiram]]
+| {{t|dragón}} {{t|fuego}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0644
+| {{I|Zekrom}}
+| [[Zekrom]]
+| {{t|dragón}} {{t|eléctrico}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0645
+| {{I|Landorus}}
+| [[Landorus]]
+| {{t|tierra}} {{t|volador}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0646
+| {{I|Kyurem}}
+| [[Kyurem]]
+| {{t|dragón}} {{t|hielo}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0647
+| {{I|Keldeo}}
+| [[Keldeo]]
+| {{t|agua}} {{t|lucha}}
+| || || || || ✔ || ✔ || ✔ || ✔ || ✔
+|-
+| 0648
+| {{I|Meloetta}}
+| [[Meloetta]]
+| {{t|normal}} {{t|psíquico}}
+| || || || || ✔ || ✔ || ✔ || — || ✔
+|-
+| 0649
+| {{I|Genesect}}
+| [[Genesect]]
+| {{t|bicho}} {{t|acero}}
+| || || || || ✔ || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0652
+| {{I|Chesnaught}}
+| [[Chesnaught]]
+| {{t|planta}} {{t|lucha}}
+| || || || || || ✔ || ✔ || — || ✔
+|-
+| 0655
+| {{I|Delphox}}
+| [[Delphox]]
+| {{t|fuego}} {{t|psíquico}}
+| || || || || || ✔ || ✔ || — || ✔
+|-
+| 0658
+| {{I|Greninja}}
+| [[Greninja]]
+| {{t|agua}} {{t|siniestro}}
+| || || || || || ✔ || ✔ || — || ✔
+|-
+| 0660
+| {{I|Diggersby}}
+| [[Diggersby]]
+| {{t|normal}} {{t|tierra}}
+| || || || || || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0663
+| {{I|Talonflame}}
+| [[Talonflame]]
+| {{t|fuego}} {{t|volador}}
+| || || || || || ✔ || ✔ || ✔ || ✔
+|-
+| 0666
+| {{I|Vivillon}}
+| [[Vivillon]]
+| {{t|bicho}} {{t|volador}}
+| || || || || || ✔ || ✔ || — || ✔
+|-
+| 0668
+| {{I|Pyroar}}
+| [[Pyroar]]
+| {{t|fuego}} {{t|normal}}
+| || || || || || ✔ || ✔ || — || ✔
+|-
+| 0670
+| {{I|Floette eterna}}
+| [[Floette]]<br/><small>(flor eterna)</small>
+| {{t|hada}}
+| || || || || || || || || {{ed|✔|LPZA|Solo en}}
+|-
+| 0671
+| {{I|Florges}}
+| [[Florges]]
+| {{t|hada}}
+| || || || || || ✔ || ✔ || — || ✔
+|-
+| 0673
+| {{I|Gogoat}}
+| [[Gogoat]]
+| {{t|planta}}
+| || || || || || ✔ || ✔ || — || ✔
+|-
+| 0675
+| {{I|Pangoro}}
+| [[Pangoro]]
+| {{t|lucha}} {{t|siniestro}}
+| || || || || || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0676
+| {{I|Furfrou}}
+| [[Furfrou]]
+| {{t|normal}}
+| || || || || || || || || {{ed|✔|LPZA|Solo en}}
+|-
+| 0678
+| {{I|Meowstic}}
+| [[Meowstic]]<br/><small>(macho)</small>
+| {{t|psíquico}}
+| || || || || || ✔ || ✔ || ✔ || ✔
+|-
+| 0678
+| {{I|Meowstic|G=Hembra}}
+| [[Meowstic]]<br/><small>(hembra)</small>
+| {{t|psíquico}}
+| || || || || || ✔ || ✔ || ✔ || ✔
+|-
+| 0681
+| {{I|Aegislash}}
+| [[Aegislash]]
+| {{t|acero}} {{t|fantasma}}
+| || || || || || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0683
+| {{I|Aromatisse}}
+| [[Aromatisse]]
+| {{t|hada}}
+| || || || || || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0685
+| {{I|Slurpuff}}
+| [[Slurpuff]]
+| {{t|hada}}
+| || || || || || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0687
+| {{I|Malamar}}
+| [[Malamar]]
+| {{t|siniestro}} {{t|psíquico}}
+| || || || || || ✔ || ✔ || ✔ || ✔
+|-
+| 0689
+| {{I|Barbaracle}}
+| [[Barbaracle]]
+| {{t|roca}} {{t|agua}}
+| || || || || || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0691
+| {{I|Dragalge}}
+| [[Dragalge]]
+| {{t|veneno}} {{t|dragón}}
+| || || || || || ✔ || ✔ || ✔ || ✔
+|-
+| 0693
+| {{I|Clawitzer}}
+| [[Clawitzer]]
+| {{t|agua}}
+| || || || || || ✔ || ✔ || ✔ || ✔
+|-
+| 0695
+| {{I|Heliolisk}}
+| [[Heliolisk]]
+| {{t|eléctrico}} {{t|normal}}
+| || || || || || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0697
+| {{I|Tyrantrum}}
+| [[Tyrantrum]]
+| {{t|roca}} {{t|dragón}}
+| || || || || || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0698
+| {{I|Amaura}}
+| [[Amaura]]
+| {{t|roca}} {{t|hielo}}
+| || || || || || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0699
+| {{I|Aurorus}}
+| [[Aurorus]]
+| {{t|roca}} {{t|hielo}}
+| || || || || || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0700
+| {{I|Sylveon}}
+| [[Sylveon]]
+| {{t|hada}}
+| || || || || || ✔ || ✔ || ✔ || ✔
+|-
+| 0701
+| {{I|Hawlucha}}
+| [[Hawlucha]]
+| {{t|lucha}} {{t|volador}}
+| || || || || || || || || ✔
+|-
+| 0702
+| {{I|Dedenne}}
+| [[Dedenne]]
+| {{t|eléctrico}} {{t|hada}}
+| || || || || || || || || ✔
+|-
+| 0703
+| {{I|Carbink}}
+| [[Carbink]]
+| {{t|roca}} {{t|hada}}
+| || || || || || || || || ✔
+|-
+| 0706
+| {{I|Goodra}}
+| [[Goodra]]
+| {{t|dragón}}
+| || || || || || ✔ || ✔ || ✔ || ✔
+|-
+| 0706
+| {{I|Goodra de Hisui}}
+| [[Goodra de Hisui|Goodra<br/>de Hisui]]
+| {{t|acero}} {{t|dragón}}
+| || || || || || || || || ✔
+|-
+| 0707
+| {{I|Klefki}}
+| [[Klefki]]
+| {{t|acero}} {{t|hada}}
+| || || || || || ✔ || ✔ || ✔ || ✔
+|-
+| 0709
+| {{I|Trevenant}}
+| [[Trevenant]]
+| {{t|fantasma}} {{t|planta}}
+| || || || || || ✔ || ✔ || ✔ || ✔
+|-
+| 0711
+| {{I|Gourgeist}}
+| [[Gourgeist]]
+| {{t|fantasma}} {{t|planta}}
+| || || || || || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0713
+| {{I|Avalugg}}
+| [[Avalugg]]
+| {{t|hielo}}
+| || || || || || ✔ || ✔ || ✔ || ✔
+|-
+| 0713
+| {{I|Avalugg de Hisui}}
+| [[Avalugg de Hisui|Avalugg<br/>de Hisui]]
+| {{t|hielo}} {{t|roca}}
+| || || || || || || || || ✔
+|-
+| 0715
+| {{I|Noivern}}
+| [[Noivern]]
+| {{t|volador}} {{t|dragón}}
+| || || || || || ✔ || ✔ || ✔ || ✔
+|-
+| 0716
+| {{I|Xerneas}}
+| [[Xerneas]]
+| {{t|hada}}
+| || || || || || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0717
+| {{I|Yveltal}}
+| [[Yveltal]]
+| {{t|siniestro}} {{t|volador}}
+| || || || || || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0718
+| {{I|Zygarde}}
+| [[Zygarde]]
+| {{t|dragón}} {{t|tierra}}
+| || || || || || ✔ || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0719
+| {{I|Diancie}}
+| [[Diancie]]
+| {{t|roca}} {{t|hada}}
+| || || || || || ✔ || ✔ || ✔ || ✔
+|-
+| 0720
+| {{I|Hoopa}}
+| [[Hoopa]]
+| {{t|psíquico}} {{t|fantasma}}
+| || || || || || ✔ || ✔ || — || ✔
+|-
+| 0721
+| {{I|Volcanion}}
+| [[Volcanion]]
+| {{t|fuego}} {{t|agua}}
+| || || || || || ✔ || ✔ || ✔ || ✔
+|-
+| 0724
+| {{I|Decidueye}}
+| [[Decidueye]]
+| {{t|planta}} {{t|fantasma}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0724
+| {{I|Decidueye de Hisui}}
+| [[Decidueye de Hisui|Decidueye<br/>de Hisui]]
+| {{t|planta}} {{t|lucha}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0727
+| {{I|Incineroar}}
+| [[Incineroar]]
+| {{t|fuego}} {{t|siniestro}}
+| || || || || || || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0730
+| {{I|Primarina}}
+| [[Primarina]]
+| {{t|agua}} {{t|hada}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0733
+| {{I|Toucannon}}
+| [[Toucannon]]
+| {{t|normal}} {{t|volador}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0735
+| {{I|Gumshoos}}
+| [[Gumshoos]]
+| {{t|normal}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0738
+| {{I|Vikavolt}}
+| [[Vikavolt]]
+| {{t|bicho}} {{t|eléctrico}}
+| || || || || || || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0740
+| {{I|Crabominable}}
+| [[Crabominable]]
+| {{t|lucha}} {{t|hielo}}
+| || || || || || || || || ✔
+|-
+| 0743
+| {{I|Ribombee}}
+| [[Ribombee]]
+| {{t|bicho}} {{t|hada}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0748
+| {{I|Toxapex}}
+| [[Toxapex]]
+| {{t|veneno}} {{t|agua}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0750
+| {{I|Mudsdale}}
+| [[Mudsdale]]
+| {{t|tierra}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0752
+| {{I|Araquanid}}
+| [[Araquanid]]
+| {{t|agua}} {{t|bicho}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0754
+| {{I|Lurantis}}
+| [[Lurantis]]
+| {{t|planta}}
+| || || || || || || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0756
+| {{I|Shiinotic}}
+| [[Shiinotic]]
+| {{t|planta}} {{t|hada}}
+| || || || || || || || ✔ || —
+|-
+| 0758
+| {{I|Salazzle}}
+| [[Salazzle]]
+| {{t|veneno}} {{t|fuego}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0760
+| {{I|Bewear}}
+| [[Bewear]]
+| {{t|normal}} {{t|lucha}}
+| || || || || || || ✔ || ✔ || —
+|-
+| 0763
+| {{I|Tsareena}}
+| [[Tsareena]]
+| {{t|planta}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0764
+| {{I|Comfey}}
+| [[Comfey]]
+| {{t|hada}}
+| || || || || || || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0765
+| {{I|Oranguru}}
+| [[Oranguru]]
+| {{t|normal}} {{t|psíquico}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0766
+| {{I|Passimian}}
+| [[Passimian]]
+| {{t|lucha}}
+| || || || || || || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0768
+| {{I|Golisopod}}
+| [[Golisopod]]
+| {{t|bicho}} {{t|agua}}
+| || || || || || || || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0770
+| {{I|Palossand}}
+| [[Palossand]]
+| {{t|fantasma}} {{t|tierra}}
+| || || || || || || || || ✔
+|-
+| 0772
+| {{I|Código Cero}}
+| [[Código Cero]]
+| {{t|normal}}
+| || || || || || || || ✔ || —
+|-
+| 0773
+| {{I|Silvally}}
+| [[Silvally]]
+| {{t|normal}}
+| || || || || || || ✔ || ✔ || —
+|-
+| 0774
+| {{I|Minior}}
+| [[Minior]]
+| {{t|roca}} {{t|volador}}
+| || || || || || || ✔ || — || {{ed|✔|EP|Solo en}}
+|-
+| 0775
+| {{I|Komala}}
+| [[Komala]]
+| {{t|normal}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0776
+| {{I|Turtonator}}
+| [[Turtonator]]
+| {{t|fuego}} {{t|dragón}}
+| || || || || || || ✔ || ✔ || —
+|-
+| 0777
+| {{I|Togedemaru}}
+| [[Togedemaru]]
+| {{t|eléctrico}} {{t|acero}}
+| || || || || || || || ✔ || —
+|-
+| 0778
+| {{I|Mimikyu}}
+| [[Mimikyu]]
+| {{t|fantasma}} {{t|hada}}
+| || || || || || || ✔ || ✔ || ✔
+|-
+| 0779
+| {{I|Bruxish}}
+| [[Bruxish]]
+| {{t|agua}} {{t|psíquico}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0780
+| {{I|Drampa}}
+| [[Drampa]]
+| {{t|normal}} {{t|dragón}}
+| || || || || || || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0781
+| {{I|Dhelmise}}
+| [[Dhelmise]]
+| {{t|fantasma}} {{t|planta}}
+| || || || || || || ✔ || ✔ || —
+|-
+| 0784
+| {{I|Kommo-o}}
+| [[Kommo-o]]
+| {{t|dragón}} {{t|lucha}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0785
+| {{I|Tapu Koko}}
+| [[Tapu Koko]]
+| {{t|eléctrico}} {{t|hada}}
+| || || || || || || ✔ || ✔ || —
+|-
+| 0786
+| {{I|Tapu Lele}}
+| [[Tapu Lele]]
+| {{t|psíquico}} {{t|hada}}
+| || || || || || || ✔ || ✔ || —
+|-
+| 0787
+| {{I|Tapu Bulu}}
+| [[Tapu Bulu]]
+| {{t|planta}} {{t|hada}}
+| || || || || || || ✔ || ✔ || —
+|-
+| 0788
+| {{I|Tapu Fini}}
+| [[Tapu Fini]]
+| {{t|agua}} {{t|hada}}
+| || || || || || || ✔ || ✔ || —
+|-
+| 0791
+| {{I|Solgaleo}}
+| [[Solgaleo]]
+| {{t|psíquico}} {{t|acero}}
+| || || || || || || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0792
+| {{I|Lunala}}
+| [[Lunala]]
+| {{t|psíquico}} {{t|fantasma}}
+| || || || || || || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0795
+| {{I|Pheromosa}}
+| [[Pheromosa]]
+| {{t|bicho}} {{t|lucha}}
+| || || || || || || ✔ || ✔ || —
+|-
+| 0796
+| {{I|Xurkitree}}
+| [[Xurkitree]]
+| {{t|eléctrico}}
+| || || || || || || ✔ || ✔ || —
+|-
+| 0797
+| {{I|Celesteela}}
+| [[Celesteela]]
+| {{t|acero}} {{t|volador}}
+| || || || || || || ✔ || ✔ || —
+|-
+| 0799
+| {{I|Guzzlord}}
+| [[Guzzlord]]
+| {{t|siniestro}} {{t|dragón}}
+| || || || || || || ✔ || ✔ || —
+|-
+| 0800
+| {{I|Necrozma}}
+| [[Necrozma]]
+| {{t|psíquico}}
+| || || || || || || ✔ || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0801
+| {{I|Magearna}}
+| [[Magearna]]
+| {{t|acero}} {{t|hada}}
+| || || || || || || ✔ || ✔ || ✔
+|-
+| 0802
+| {{I|Marshadow}}
+| [[Marshadow]]
+| {{t|lucha}} {{t|fantasma}}
+| || || || || || || || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0804
+| {{I|Naganadel}}
+| [[Naganadel]]
+| {{t|veneno}} {{t|dragón}}
+| || || || || || || ✔ || ✔ || —
+|-
+| 0806
+| {{I|Blacephalon}}
+| [[Blacephalon]]
+| {{t|fuego}} {{t|fantasma}}
+| || || || || || || ✔ || ✔ || —
+|-
+| 0807
+| {{I|Zeraora}}
+| [[Zeraora]]
+| {{t|eléctrico}}
+| || || || || || || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0809
+| {{I|Melmetal}}
+| [[Melmetal]]
+| {{t|acero}}
+| || || || || || || ✔ || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0812
+| {{I|Rillaboom}}
+| [[Rillaboom]]
+| {{t|planta}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0815
+| {{I|Cinderace}}
+| [[Cinderace]]
+| {{t|fuego}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0818
+| {{I|Inteleon}}
+| [[Inteleon]]
+| {{t|agua}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0820
+| {{I|Greedent}}
+| [[Greedent]]
+| {{t|normal}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0823
+| {{I|Corviknight}}
+| [[Corviknight]]
+| {{t|volador}} {{t|acero}}
+| || || || || || || || ✔ || ✔
+|-
+| 0826
+| {{I|Orbeetle}}
+| [[Orbeetle]]
+| {{t|bicho}} {{t|psíquico}}
+| || || || || || || || ✔ || —
+|-
+| 0828
+| {{I|Thievul}}
+| [[Thievul]]
+| {{t|siniestro}}
+| || || || || || || || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0830
+| {{I|Eldegoss}}
+| [[Eldegoss]]
+| {{t|planta}}
+| || || || || || || || ✔ || —
+|-
+| 0832
+| {{I|Dubwool}}
+| [[Dubwool]]
+| {{t|normal}}
+| || || || || || || || ✔ || —
+|-
+| 0834
+| {{I|Drednaw}}
+| [[Drednaw]]
+| {{t|agua}} {{t|roca}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0836
+| {{I|Boltund}}
+| [[Boltund]]
+| {{t|eléctrico}}
+| || || || || || || || ✔ || —
+|-
+| 0839
+| {{I|Coalossal}}
+| [[Coalossal]]
+| {{t|roca}} {{t|fuego}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0841
+| {{I|Flapple}}
+| [[Flapple]]
+| {{t|planta}} {{t|dragón}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0842
+| {{I|Appletun}}
+| [[Appletun]]
+| {{t|planta}} {{t|dragón}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0844
+| {{I|Sandaconda}}
+| [[Sandaconda]]
+| {{t|tierra}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0845
+| {{I|Cramorant}}
+| [[Cramorant]]
+| {{t|volador}} {{t|agua}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0847
+| {{I|Barraskewda}}
+| [[Barraskewda]]
+| {{t|agua}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0849
+| {{I|Toxtricity aguda}}
+| [[Toxtricity]]<br/><small>(forma aguda)</small>
+| {{t|eléctrico}} {{t|veneno}}
+| || || || || || || || ✔ || ✔
+|-
+| 0849
+| {{I|Toxtricity grave}}
+| [[Toxtricity]]<br/><small>(forma grave)</small>
+| {{t|eléctrico}} {{t|veneno}}
+| || || || || || || || ✔ || ✔
+|-
+| 0851
+| {{I|Centiskorch}}
+| [[Centiskorch]]
+| {{t|fuego}} {{t|bicho}}
+| || || || || || || || ✔ || —
+|-
+| 0853
+| {{I|Grapploct}}
+| [[Grapploct]]
+| {{t|lucha}}
+| || || || || || || || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0855
+| {{I|Polteageist}}
+| [[Polteageist]]
+| {{t|fantasma}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0858
+| {{I|Hatterene}}
+| [[Hatterene]]
+| {{t|psíquico}} {{t|hada}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0861
+| {{I|Grimmsnarl}}
+| [[Grimmsnarl]]
+| {{t|siniestro}} {{t|hada}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0862
+| {{I|Obstagoon}}
+| [[Obstagoon]]
+| {{t|siniestro}} {{t|normal}}
+| || || || || || || || ✔ || —
+|-
+| 0863
+| {{I|Perrserker}}
+| [[Perrserker]]
+| {{t|acero}}
+| || || || || || || || ✔ || ✔
+|-
+| 0864
+| {{I|Cursola}}
+| [[Cursola]]
+| {{t|fantasma}}
+| || || || || || || || ✔ || —
+|-
+| 0866
+| {{I|Mr. Rime}}
+| [[Mr. Rime]]
+| {{t|hielo}} {{t|psíquico}}
+| || || || || || || || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0867
+| {{I|Runerigus}}
+| [[Runerigus]]
+| {{t|tierra}} {{t|fantasma}}
+| || || || || || || || ✔ || {{ed|✔|LPZA|Solo en}}
+|-
+| 0869
+| {{I|Alcremie}}
+| [[Alcremie]]
+| {{t|hada}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0870
+| {{I|Falinks}}
+| [[Falinks]]
+| {{t|lucha}}
+| || || || || || || || ✔ || ✔
+|-
+| 0871
+| {{I|Pincurchin}}
+| [[Pincurchin]]
+| {{t|eléctrico}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0873
+| {{I|Frosmoth}}
+| [[Frosmoth]]
+| {{t|hielo}} {{t|bicho}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0874
+| {{I|Stonjourner}}
+| [[Stonjourner]]
+| {{t|roca}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0875
+| {{I|Eiscue}}
+| [[Eiscue]]
+| {{t|hielo}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0879
+| {{I|Copperajah}}
+| [[Copperajah]]
+| {{t|acero}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0880
+| {{I|Dracozolt}}
+| [[Dracozolt]]
+| {{t|eléctrico}} {{t|dragón}}
+| || || || || || || || ✔ || —
+|-
+| 0881
+| {{I|Arctozolt}}
+| [[Arctozolt]]
+| {{t|eléctrico}} {{t|hielo}}
+| || || || || || || || ✔ || —
+|-
+| 0882
+| {{I|Dracovish}}
+| [[Dracovish]]
+| {{t|agua}} {{t|dragón}}
+| || || || || || || || ✔ || —
+|-
+| 0883
+| {{I|Arctovish}}
+| [[Arctovish]]
+| {{t|agua}} {{t|hielo}}
+| || || || || || || || ✔ || —
+|-
+| 0884
+| {{I|Duraludon}}
+| [[Duraludon]]
+| {{t|acero}} {{t|dragón}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0887
+| {{I|Dragapult}}
+| [[Dragapult]]
+| {{t|dragón}} {{t|fantasma}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0888
+| {{I|Zacian}}
+| [[Zacian]]
+| {{t|hada}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0889
+| {{I|Zamazenta}}
+| [[Zamazenta]]
+| {{t|lucha}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0890
+| {{I|Eternatus}}
+| [[Eternatus]]
+| {{t|veneno}} {{t|dragón}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0893
+| {{I|Zarude}}
+| [[Zarude]]
+| {{t|siniestro}} {{t|planta}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0894
+| {{I|Regieleki}}
+| [[Regieleki]]
+| {{t|eléctrico}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0895
+| {{I|Regidrago}}
+| [[Regidrago]]
+| {{t|dragón}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0896
+| {{I|Glastrier}}
+| [[Glastrier]]
+| {{t|hielo}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0897
+| {{I|Spectrier}}
+| [[Spectrier]]
+| {{t|fantasma}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0898
+| {{I|Calyrex}}
+| [[Calyrex]]
+| {{t|psíquico}} {{t|planta}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0898
+| {{I|Calyrex jinete glacial}}
+| [[Calyrex]]<br/><small>(jinete glacial)</small>
+| {{t|psíquico}} {{t|hielo}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0898
+| {{I|Calyrex jinete espectral}}
+| [[Calyrex]]<br/><small>(jinete espectral)</small>
+| {{t|psíquico}} {{t|fantasma}}
+| || || || || || || || ✔ || {{ed|✔|EP|Solo en}}
+|-
+| 0899
+| {{I|Wyrdeer}}
+| [[Wyrdeer]]
+| {{t|normal}} {{t|psíquico}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0900
+| {{I|Kleavor}}
+| [[Kleavor]]
+| {{t|bicho}} {{t|roca}}
+| || || || || || || || || ✔
+|-
+| 0901
+| {{I|Ursaluna}}
+| [[Ursaluna]]
+| {{t|tierra}} {{t|normal}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0901
+| {{I|Ursaluna luna carmesí}}
+| [[Ursaluna]]<br/><small>(luna carmesí)</small>
+| {{t|tierra}} {{t|normal}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0902
+| {{I|Basculegion}}
+| [[Basculegion]]
+| {{t|agua}} {{t|fantasma}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0903
+| {{I|Sneasler}}
+| [[Sneasler]]
+| {{t|lucha}} {{t|veneno}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0904
+| {{I|Overqwil}}
+| [[Overqwil]]
+| {{t|siniestro}} {{t|veneno}}
+| || || || || || || || || ✔
+|-
+| 0905
+| {{I|Enamorus}}
+| [[Enamorus]]
+| {{t|hada}} {{t|volador}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0908
+| {{I|Meowscarada}}
+| [[Meowscarada]]
+| {{t|planta}} {{t|siniestro}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0911
+| {{I|Skeledirge}}
+| [[Skeledirge]]
+| {{t|fuego}} {{t|fantasma}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0914
+| {{I|Quaquaval}}
+| [[Quaquaval]]
+| {{t|agua}} {{t|lucha}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0916
+| {{I|Oinkologne}}
+| [[Oinkologne]]
+| {{t|normal}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0923
+| {{I|Pawmot}}
+| [[Pawmot]]
+| {{t|eléctrico}} {{t|lucha}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0925
+| {{I|Maushold}}
+| [[Maushold]]
+| {{t|normal}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0927
+| {{I|Dachsbun}}
+| [[Dachsbun]]
+| {{t|hada}}
+| || || || || || || || || ✔
+|-
+| 0930
+| {{I|Arboliva}}
+| [[Arboliva]]
+| {{t|planta}} {{t|normal}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0931
+| {{I|Squawkabilly}}
+| [[Squawkabilly]]
+| {{t|normal}} {{t|volador}}
+| || || || || || || || || ✔
+|-
+| 0933
+| {{I|Naclstack}}
+| [[Naclstack]]
+| {{t|roca}}
+| || || || || || || || || ✔
+|-
+| 0934
+| {{I|Garganacl}}
+| [[Garganacl]]
+| {{t|roca}}
+| || || || || || || || || ✔
+|-
+| 0936
+| {{I|Armarouge}}
+| [[Armarouge]]
+| {{t|fuego}} {{t|psíquico}}
+| || || || || || || || || {{ed|✔|LPZA|Solo en}}
+|-
+| 0939
+| {{I|Bellibolt}}
+| [[Bellibolt]]
+| {{t|eléctrico}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0941
+| {{I|Kilowattrel}}
+| [[Kilowattrel]]
+| {{t|eléctrico}} {{t|volador}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0943
+| {{I|Mabosstiff}}
+| [[Mabosstiff]]
+| {{t|siniestro}}
+| || || || || || || || || ✔
+|-
+| 0947
+| {{I|Brambleghast}}
+| [[Brambleghast]]
+| {{t|planta}} {{t|fantasma}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0949
+| {{I|Toedscruel}}
+| [[Toedscruel]]
+| {{t|tierra}} {{t|planta}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0950
+| {{I|Klawf}}
+| [[Klawf]]
+| {{t|roca}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0952
+| {{I|Scovillain}}
+| [[Scovillain]]
+| {{t|planta}} {{t|fuego}}
+| || || || || || || || || ✔
+|-
+| 0954
+| {{I|Rabsca}}
+| [[Rabsca]]
+| {{t|bicho}} {{t|psíquico}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0956
+| {{I|Espathra}}
+| [[Espathra]]
+| {{t|psíquico}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0959
+| {{I|Tinkaton}}
+| [[Tinkaton]]
+| {{t|hada}} {{t|acero}}
+| || || || || || || || || {{ed|✔|LPZA|Solo en}}
+|-
+| 0961
+| {{I|Wugtrio}}
+| [[Wugtrio]]
+| {{t|agua}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0962
+| {{I|Bombirdier}}
+| [[Bombirdier]]
+| {{t|volador}} {{t|siniestro}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0964
+| {{I|Palafin}}
+| [[Palafin]]
+| {{t|agua}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0966
+| {{I|Revavroom}}
+| [[Revavroom]]
+| {{t|acero}} {{t|veneno}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0967
+| {{I|Cyclizar}}
+| [[Cyclizar]]
+| {{t|dragón}} {{t|normal}}
+| || || || || || || || || ✔
+|-
+| 0968
+| {{I|Orthworm}}
+| [[Orthworm]]
+| {{t|acero}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0970
+| {{I|Glimmora}}
+| [[Glimmora]]
+| {{t|roca}} {{t|veneno}}
+| || || || || || || || || ✔
+|-
+| 0972
+| {{I|Houndstone}}
+| [[Houndstone]]
+| {{t|fantasma}}
+| || || || || || || || || ✔
+|-
+| 0973
+| {{I|Flamigo}}
+| [[Flamigo]]
+| {{t|volador}} {{t|lucha}}
+| || || || || || || || || ✔
+|-
+| 0974
+| {{I|Cetoddle}}
+| [[Cetoddle]]
+| {{t|hielo}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0975
+| {{I|Cetitan}}
+| [[Cetitan]]
+| {{t|hielo}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0976
+| {{I|Veluza}}
+| [[Veluza]]
+| {{t|agua}} {{t|psíquico}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0977
+| {{I|Dondozo}}
+| [[Dondozo]]
+| {{t|agua}}
+| || || || || || || || || ✔
+|-
+| 0978
+| {{I|Tatsugiri}}
+| [[Tatsugiri]]
+| {{t|dragón}} {{t|agua}}
+| || || || || || || || || ✔
+|-
+| 0979
+| {{I|Annihilape}}
+| [[Annihilape]]
+| {{t|lucha}} {{t|fantasma}}
+| || || || || || || || || ✔
+|-
+| 0980
+| {{I|Clodsire}}
+| [[Clodsire]]
+| {{t|veneno}} {{t|tierra}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0981
+| {{I|Farigiraf}}
+| [[Farigiraf]]
+| {{t|normal}} {{t|psíquico}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0982
+| {{I|Dudunsparce}}
+| [[Dudunsparce]]
+| {{t|normal}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0983
+| {{I|Kingambit}}
+| [[Kingambit]]
+| {{t|siniestro}} {{t|acero}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0984
+| {{I|Colmilargo}}
+| [[Colmilargo]]
+| {{t|tierra}} {{t|lucha}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0985
+| {{I|Colagrito}}
+| [[Colagrito]]
+| {{t|hada}} {{t|psíquico}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0986
+| {{I|Furioseta}}
+| [[Furioseta]]
+| {{t|planta}} {{t|siniestro}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0987
+| {{I|Melenaleteo}}
+| [[Melenaleteo]]
+| {{t|fantasma}} {{t|hada}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0988
+| {{I|Reptalada}}
+| [[Reptalada]]
+| {{t|bicho}} {{t|lucha}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0989
+| {{I|Pelarena}}
+| [[Pelarena]]
+| {{t|eléctrico}} {{t|tierra}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0990
+| {{I|Ferrodada}}
+| [[Ferrodada]]
+| {{t|tierra}} {{t|acero}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0991
+| {{I|Ferrosaco}}
+| [[Ferrosaco]]
+| {{t|hielo}} {{t|agua}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0992
+| {{I|Ferropalmas}}
+| [[Ferropalmas]]
+| {{t|lucha}} {{t|eléctrico}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0993
+| {{I|Ferrocuello}}
+| [[Ferrocuello]]
+| {{t|siniestro}} {{t|volador}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0994
+| {{I|Ferropolilla}}
+| [[Ferropolilla]]
+| {{t|fuego}} {{t|veneno}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0995
+| {{I|Ferropúas}}
+| [[Ferropúas]]
+| {{t|roca}} {{t|eléctrico}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 0998
+| {{I|Baxcalibur}}
+| [[Baxcalibur]]
+| {{t|dragón}} {{t|hielo}}
+| || || || || || || || || ✔
+|-
+| 1000
+| {{I|Gholdengo}}
+| [[Gholdengo]]
+| {{t|acero}} {{t|fantasma}}
+| || || || || || || || || ✔
+|-
+| 1001
+| {{I|Wo-Chien}}
+| [[Wo-Chien]]
+| {{t|siniestro}} {{t|planta}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 1002
+| {{I|Chien-Pao}}
+| [[Chien-Pao]]
+| {{t|siniestro}} {{t|hielo}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 1003
+| {{I|Ting-Lu}}
+| [[Ting-Lu]]
+| {{t|siniestro}} {{t|tierra}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 1004
+| {{I|Chi-Yu}}
+| [[Chi-Yu]]
+| {{t|siniestro}} {{t|fuego}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 1005
+| {{I|Bramaluna}}
+| [[Bramaluna]]
+| {{t|dragón}} {{t|siniestro}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 1006
+| {{I|Ferropaladín}}
+| [[Ferropaladín]]
+| {{t|hada}} {{t|lucha}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 1007
+| {{I|Koraidon}}
+| [[Koraidon]]
+| {{t|lucha}} {{t|dragón}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 1008
+| {{I|Miraidon}}
+| [[Miraidon]]
+| {{t|eléctrico}} {{t|dragón}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 1009
+| {{I|Ondulagua}}
+| [[Ondulagua]]
+| {{t|agua}} {{t|dragón}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 1010
+| {{I|Ferroverdor}}
+| [[Ferroverdor]]
+| {{t|planta}} {{t|psíquico}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 1011
+| {{I|Dipplin}}
+| [[Dipplin]]
+| {{t|planta}} {{t|dragón}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 1013
+| {{I|Sinistcha}}
+| [[Sinistcha]]
+| {{t|planta}} {{t|fantasma}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 1014
+| {{I|Okidogi}}
+| [[Okidogi]]
+| {{t|veneno}} {{t|lucha}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 1015
+| {{I|Munkidori}}
+| [[Munkidori]]
+| {{t|veneno}} {{t|psíquico}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 1016
+| {{I|Fezandipiti}}
+| [[Fezandipiti]]
+| {{t|veneno}} {{t|hada}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 1017
+| {{I|Ogerpon}}
+| [[Ogerpon]]
+| {{t|planta}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 1018
+| {{I|Archaludon}}
+| [[Archaludon]]
+| {{t|acero}} {{t|dragón}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 1019
+| {{I|Hydrapple}}
+| [[Hydrapple]]
+| {{t|planta}} {{t|dragón}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 1020
+| {{I|Flamariete}}
+| [[Flamariete]]
+| {{t|fuego}} {{t|dragón}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 1021
+| {{I|Electrofuria}}
+| [[Electrofuria]]
+| {{t|eléctrico}} {{t|dragón}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 1022
+| {{I|Ferromole}}
+| [[Ferromole]]
+| {{t|roca}} {{t|psíquico}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 1023
+| {{I|Ferrotesta}}
+| [[Ferrotesta]]
+| {{t|acero}} {{t|psíquico}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|-
+| 1024
+| {{I|Terapagos}}
+| [[Terapagos]]
+| {{t|normal}}
+| || || || || || || || || {{ed|✔|EP|Solo en}}
+|}
+
+=== Por Tutor de Movimientos ===
+* '''Leyendas Pokémon: Arceus:''' Lo enseña [[Crispa]] en el [[Dojo (Hisui)|Dojo]], a cambio de 4000{{PM}}. 
+
+{| class="tabmov" style="text-align:center;"
+|- class="enlacesblancos"
+! class="movnumero" | [[Lista de Pokémon|#]]
+! class="movpokemon" colspan="2" | Pokémon
+! class="movtipo" | [[Tipo|Tipo(s)]]
+! {{gen|8}}<br/>{{LPA}}
+|-
+| 0026
+| {{I|Raichu}}
+| [[Raichu]]
+| {{t|eléctrico}}
+| ✔
+|-
+| 0036
+| {{I|Clefable}}
+| [[Clefable]]
+| {{t|hada}}
+| ✔
+|-
+| 0038
+| {{I|Ninetales}}
+| [[Ninetales]]
+| {{t|fuego}}
+| ✔
+|-
+| 0038
+| {{I|Ninetales de Alola}}
+| [[Ninetales de Alola|Ninetales<br/>de Alola]]
+| {{t|hielo}} {{t|hada}}
+| ✔
+|-
+| 0042
+| {{I|Golbat}}
+| [[Golbat]]
+| {{t|veneno}} {{t|volador}}
+| ✔
+|-
+| 0047
+| {{I|Parasect}}
+| [[Parasect]]
+| {{t|bicho}} {{t|planta}}
+| ✔
+|-
+| 0055
+| {{I|Golduck}}
+| [[Golduck]]
+| {{t|agua}}
+| ✔
+|-
+| 0059
+| {{I|Arcanine de Hisui}}
+| [[Arcanine de Hisui|Arcanine<br/>de Hisui]]
+| {{t|fuego}} {{t|roca}}
+| ✔
+|-
+| 0065
+| {{I|Alakazam}}
+| [[Alakazam]]
+| {{t|psíquico}}
+| ✔
+|-
+| 0068
+| {{I|Machamp}}
+| [[Machamp]]
+| {{t|lucha}}
+| ✔
+|-
+| 0073
+| {{I|Tentacruel}}
+| [[Tentacruel]]
+| {{t|agua}} {{t|veneno}}
+| ✔
+|-
+| 0076
+| {{I|Golem}}
+| [[Golem]]
+| {{t|roca}} {{t|tierra}}
+| ✔
+|-
+| 0078
+| {{I|Rapidash}}
+| [[Rapidash]]
+| {{t|fuego}}
+| ✔
+|-
+| 0082
+| {{I|Magneton}}
+| [[Magneton]]
+| {{t|eléctrico}} {{t|acero}}
+| ✔
+|-
+| 0094
+| {{I|Gengar}}
+| [[Gengar]]
+| {{t|fantasma}} {{t|veneno}}
+| ✔
+|-
+| 0101
+| {{I|Electrode de Hisui}}
+| [[Electrode de Hisui|Electrode<br/>de Hisui]]
+| {{t|eléctrico}} {{t|planta}}
+| ✔
+|-
+| 0108
+| {{I|Lickitung}}
+| [[Lickitung]]
+| {{t|normal}}
+| ✔
+|-
+| 0112
+| {{I|Rhydon}}
+| [[Rhydon]]
+| {{t|tierra}} {{t|roca}}
+| ✔
+|-
+| 0113
+| {{I|Chansey}}
+| [[Chansey]]
+| {{t|normal}}
+| ✔
+|-
+| 0114
+| {{I|Tangela}}
+| [[Tangela]]
+| {{t|planta}}
+| ✔
+|-
+| 0122
+| {{I|Mr. Mime}}
+| [[Mr. Mime]]
+| {{t|psíquico}} {{t|hada}}
+| ✔
+|-
+| 0123
+| {{I|Scyther}}
+| [[Scyther]]
+| {{t|bicho}} {{t|volador}}
+| ✔
+|-
+| 0125
+| {{I|Electabuzz}}
+| [[Electabuzz]]
+| {{t|eléctrico}}
+| ✔
+|-
+| 0126
+| {{I|Magmar}}
+| [[Magmar]]
+| {{t|fuego}}
+| ✔
+|-
+| 0130
+| {{I|Gyarados}}
+| [[Gyarados]]
+| {{t|agua}} {{t|volador}}
+| ✔
+|-
+| 0134
+| {{I|Vaporeon}}
+| [[Vaporeon]]
+| {{t|agua}}
+| ✔
+|-
+| 0135
+| {{I|Jolteon}}
+| [[Jolteon]]
+| {{t|eléctrico}}
+| ✔
+|-
+| 0136
+| {{I|Flareon}}
+| [[Flareon]]
+| {{t|fuego}}
+| ✔
+|-
+| 0137
+| {{I|Porygon}}
+| [[Porygon]]
+| {{t|normal}}
+| ✔
+|-
+| 0143
+| {{I|Snorlax}}
+| [[Snorlax]]
+| {{t|normal}}
+| ✔
+|-
+| 0157
+| {{I|Typhlosion de Hisui}}
+| [[Typhlosion de Hisui|Typhlosion<br/>de Hisui]]
+| {{t|fuego}} {{t|fantasma}}
+| ✔
+|-
+| 0169
+| {{I|Crobat}}
+| [[Crobat]]
+| {{t|veneno}} {{t|volador}}
+| ✔
+|-
+| 0176
+| {{I|Togetic}}
+| [[Togetic]]
+| {{t|hada}} {{t|volador}}
+| ✔
+|-
+| 0196
+| {{I|Espeon}}
+| [[Espeon]]
+| {{t|psíquico}}
+| ✔
+|-
+| 0197
+| {{I|Umbreon}}
+| [[Umbreon]]
+| {{t|siniestro}}
+| ✔
+|-
+| 0208
+| {{I|Steelix}}
+| [[Steelix]]
+| {{t|acero}} {{t|tierra}}
+| ✔
+|-
+| 0212
+| {{I|Scizor}}
+| [[Scizor]]
+| {{t|bicho}} {{t|acero}}
+| ✔
+|-
+| 0214
+| {{I|Heracross}}
+| [[Heracross]]
+| {{t|bicho}} {{t|lucha}}
+| ✔
+|-
+| 0217
+| {{I|Ursaring}}
+| [[Ursaring]]
+| {{t|normal}}
+| ✔
+|-
+| 0221
+| {{I|Piloswine}}
+| [[Piloswine]]
+| {{t|hielo}} {{t|tierra}}
+| ✔
+|-
+| 0223
+| {{I|Remoraid}}
+| [[Remoraid]]
+| {{t|agua}}
+| ✔
+|-
+| 0224
+| {{I|Octillery}}
+| [[Octillery]]
+| {{t|agua}}
+| ✔
+|-
+| 0226
+| {{I|Mantine}}
+| [[Mantine]]
+| {{t|agua}} {{t|volador}}
+| ✔
+|-
+| 0233
+| {{I|Porygon2}}
+| [[Porygon2]]
+| {{t|normal}}
+| ✔
+|-
+| 0242
+| {{I|Blissey}}
+| [[Blissey]]
+| {{t|normal}}
+| ✔
+|-
+| 0267
+| {{I|Beautifly}}
+| [[Beautifly]]
+| {{t|bicho}} {{t|volador}}
+| ✔
+|-
+| 0269
+| {{I|Dustox}}
+| [[Dustox]]
+| {{t|bicho}} {{t|veneno}}
+| ✔
+|-
+| 0282
+| {{I|Gardevoir}}
+| [[Gardevoir]]
+| {{t|psíquico}} {{t|hada}}
+| ✔
+|-
+| 0340
+| {{I|Whiscash}}
+| [[Whiscash]]
+| {{t|agua}} {{t|tierra}}
+| ✔
+|-
+| 0356
+| {{I|Dusclops}}
+| [[Dusclops]]
+| {{t|fantasma}}
+| ✔
+|-
+| 0362
+| {{I|Glalie}}
+| [[Glalie]]
+| {{t|hielo}}
+| ✔
+|-
+| 0365
+| {{I|Walrein}}
+| [[Walrein]]
+| {{t|hielo}} {{t|agua}}
+| ✔
+|-
+| 0389
+| {{I|Torterra}}
+| [[Torterra]]
+| {{t|planta}} {{t|tierra}}
+| ✔
+|-
+| 0392
+| {{I|Infernape}}
+| [[Infernape]]
+| {{t|fuego}} {{t|lucha}}
+| ✔
+|-
+| 0395
+| {{I|Empoleon}}
+| [[Empoleon]]
+| {{t|agua}} {{t|acero}}
+| ✔
+|-
+| 0398
+| {{I|Staraptor}}
+| [[Staraptor]]
+| {{t|normal}} {{t|volador}}
+| ✔
+|-
+| 0400
+| {{I|Bibarel}}
+| [[Bibarel]]
+| {{t|normal}} {{t|agua}}
+| ✔
+|-
+| 0402
+| {{I|Kricketune}}
+| [[Kricketune]]
+| {{t|bicho}}
+| ✔
+|-
+| 0405
+| {{I|Luxray}}
+| [[Luxray]]
+| {{t|eléctrico}}
+| ✔
+|-
+| 0407
+| {{I|Roserade}}
+| [[Roserade]]
+| {{t|planta}} {{t|veneno}}
+| ✔
+|-
+| 0409
+| {{I|Rampardos}}
+| [[Rampardos]]
+| {{t|roca}}
+| ✔
+|-
+| 0411
+| {{I|Bastiodon}}
+| [[Bastiodon]]
+| {{t|roca}} {{t|acero}}
+| ✔
+|-
+| 0413
+| {{I|Wormadam planta}}
+| [[Wormadam]]<br/><small>(tronco planta)</small>
+| {{t|bicho}} {{t|planta}}
+| ✔
+|-
+| 0413
+| {{I|Wormadam arena}}
+| [[Wormadam]]<br/><small>(tronco arena)</small>
+| {{t|bicho}} {{t|tierra}}
+| ✔
+|-
+| 0413
+| {{I|Wormadam basura}}
+| [[Wormadam]]<br/><small>(tronco basura)</small>
+| {{t|bicho}} {{t|acero}}
+| ✔
+|-
+| 0414
+| {{I|Mothim}}
+| [[Mothim]]
+| {{t|bicho}} {{t|volador}}
+| ✔
+|-
+| 0416
+| {{I|Vespiquen}}
+| [[Vespiquen]]
+| {{t|bicho}} {{t|volador}}
+| ✔
+|-
+| 0419
+| {{I|Floatzel}}
+| [[Floatzel]]
+| {{t|agua}}
+| ✔
+|-
+| 0421
+| {{I|Cherrim}}
+| [[Cherrim]]
+| {{t|planta}}
+| ✔
+|-
+| 0423
+| {{I|Gastrodon}}
+| [[Gastrodon]]
+| {{t|agua}} {{t|tierra}}
+| ✔
+|-
+| 0424
+| {{I|Ambipom}}
+| [[Ambipom]]
+| {{t|normal}}
+| ✔
+|-
+| 0426
+| {{I|Drifblim}}
+| [[Drifblim]]
+| {{t|fantasma}} {{t|volador}}
+| ✔
+|-
+| 0428
+| {{I|Lopunny}}
+| [[Lopunny]]
+| {{t|normal}}
+| ✔
+|-
+| 0429
+| {{I|Mismagius}}
+| [[Mismagius]]
+| {{t|fantasma}}
+| ✔
+|-
+| 0430
+| {{I|Honchkrow}}
+| [[Honchkrow]]
+| {{t|siniestro}} {{t|volador}}
+| ✔
+|-
+| 0432
+| {{I|Purugly}}
+| [[Purugly]]
+| {{t|normal}}
+| ✔
+|-
+| 0435
+| {{I|Skuntank}}
+| [[Skuntank]]
+| {{t|veneno}} {{t|siniestro}}
+| ✔
+|-
+| 0437
+| {{I|Bronzong}}
+| [[Bronzong]]
+| {{t|acero}} {{t|psíquico}}
+| ✔
+|-
+| 0442
+| {{I|Spiritomb}}
+| [[Spiritomb]]
+| {{t|fantasma}} {{t|siniestro}}
+| ✔
+|-
+| 0445
+| {{I|Garchomp}}
+| [[Garchomp]]
+| {{t|dragón}} {{t|tierra}}
+| ✔
+|-
+| 0448
+| {{I|Lucario}}
+| [[Lucario]]
+| {{t|lucha}} {{t|acero}}
+| ✔
+|-
+| 0450
+| {{I|Hippowdon}}
+| [[Hippowdon]]
+| {{t|tierra}}
+| ✔
+|-
+| 0452
+| {{I|Drapion}}
+| [[Drapion]]
+| {{t|veneno}} {{t|siniestro}}
+| ✔
+|-
+| 0454
+| {{I|Toxicroak}}
+| [[Toxicroak]]
+| {{t|veneno}} {{t|lucha}}
+| ✔
+|-
+| 0455
+| {{I|Carnivine}}
+| [[Carnivine]]
+| {{t|planta}}
+| ✔
+|-
+| 0457
+| {{I|Lumineon}}
+| [[Lumineon]]
+| {{t|agua}}
+| ✔
+|-
+| 0460
+| {{I|Abomasnow}}
+| [[Abomasnow]]
+| {{t|planta}} {{t|hielo}}
+| ✔
+|-
+| 0461
+| {{I|Weavile}}
+| [[Weavile]]
+| {{t|siniestro}} {{t|hielo}}
+| ✔
+|-
+| 0462
+| {{I|Magnezone}}
+| [[Magnezone]]
+| {{t|eléctrico}} {{t|acero}}
+| ✔
+|-
+| 0463
+| {{I|Lickilicky}}
+| [[Lickilicky]]
+| {{t|normal}}
+| ✔
+|-
+| 0464
+| {{I|Rhyperior}}
+| [[Rhyperior]]
+| {{t|tierra}} {{t|roca}}
+| ✔
+|-
+| 0465
+| {{I|Tangrowth}}
+| [[Tangrowth]]
+| {{t|planta}}
+| ✔
+|-
+| 0466
+| {{I|Electivire}}
+| [[Electivire]]
+| {{t|eléctrico}}
+| ✔
+|-
+| 0467
+| {{I|Magmortar}}
+| [[Magmortar]]
+| {{t|fuego}}
+| ✔
+|-
+| 0468
+| {{I|Togekiss}}
+| [[Togekiss]]
+| {{t|hada}} {{t|volador}}
+| ✔
+|-
+| 0469
+| {{I|Yanmega}}
+| [[Yanmega]]
+| {{t|bicho}} {{t|volador}}
+| ✔
+|-
+| 0470
+| {{I|Leafeon}}
+| [[Leafeon]]
+| {{t|planta}}
+| ✔
+|-
+| 0471
+| {{I|Glaceon}}
+| [[Glaceon]]
+| {{t|hielo}}
+| ✔
+|-
+| 0472
+| {{I|Gliscor}}
+| [[Gliscor]]
+| {{t|tierra}} {{t|volador}}
+| ✔
+|-
+| 0473
+| {{I|Mamoswine}}
+| [[Mamoswine]]
+| {{t|hielo}} {{t|tierra}}
+| ✔
+|-
+| 0474
+| {{I|Porygon-Z}}
+| [[Porygon-Z]]
+| {{t|normal}}
+| ✔
+|-
+| 0475
+| {{I|Gallade}}
+| [[Gallade]]
+| {{t|psíquico}} {{t|lucha}}
+| ✔
+|-
+| 0476
+| {{I|Probopass}}
+| [[Probopass]]
+| {{t|roca}} {{t|acero}}
+| ✔
+|-
+| 0477
+| {{I|Dusknoir}}
+| [[Dusknoir]]
+| {{t|fantasma}}
+| ✔
+|-
+| 0478
+| {{I|Froslass}}
+| [[Froslass]]
+| {{t|hielo}} {{t|fantasma}}
+| ✔
+|-
+| 0480
+| {{I|Uxie}}
+| [[Uxie]]
+| {{t|psíquico}}
+| ✔
+|-
+| 0481
+| {{I|Mesprit}}
+| [[Mesprit]]
+| {{t|psíquico}}
+| ✔
+|-
+| 0482
+| {{I|Azelf}}
+| [[Azelf]]
+| {{t|psíquico}}
+| ✔
+|-
+| 0483
+| {{I|Dialga}}
+| [[Dialga]]
+| {{t|acero}} {{t|dragón}}
+| ✔
+|-
+| 0484
+| {{I|Palkia}}
+| [[Palkia]]
+| {{t|agua}} {{t|dragón}}
+| ✔
+|-
+| 0485
+| {{I|Heatran}}
+| [[Heatran]]
+| {{t|fuego}} {{t|acero}}
+| ✔
+|-
+| 0486
+| {{I|Regigigas}}
+| [[Regigigas]]
+| {{t|normal}}
+| ✔
+|-
+| 0487
+| {{I|Giratina}}
+| [[Giratina]]
+| {{t|fantasma}} {{t|dragón}}
+| ✔
+|-
+| 0488
+| {{I|Cresselia}}
+| [[Cresselia]]
+| {{t|psíquico}}
+| ✔
+|-
+| 0490
+| {{I|Manaphy}}
+| [[Manaphy]]
+| {{t|agua}}
+| ✔
+|-
+| 0491
+| {{I|Darkrai}}
+| [[Darkrai]]
+| {{t|siniestro}}
+| ✔
+|-
+| 0492
+| {{I|Shaymin}}
+| [[Shaymin]]
+| {{t|planta}}
+| ✔
+|-
+| 0493
+| {{I|Arceus}}
+| [[Arceus]]
+| {{t|normal}}
+| ✔
+|-
+| 0503
+| {{I|Samurott de Hisui}}
+| [[Samurott de Hisui|Samurott<br/>de Hisui]]
+| {{t|agua}} {{t|siniestro}}
+| ✔
+|-
+| 0549
+| {{I|Lilligant de Hisui}}
+| [[Lilligant de Hisui|Lilligant<br/>de Hisui]]
+| {{t|planta}} {{t|lucha}}
+| ✔
+|-
+| 0571
+| {{I|Zoroark de Hisui}}
+| [[Zoroark de Hisui|Zoroark<br/>de Hisui]]
+| {{t|normal}} {{t|fantasma}}
+| ✔
+|-
+| 0628
+| {{I|Braviary de Hisui}}
+| [[Braviary de Hisui|Braviary<br/>de Hisui]]
+| {{t|psíquico}} {{t|volador}}
+| ✔
+|-
+| 0641
+| {{I|Tornadus}}
+| [[Tornadus]]
+| {{t|volador}}
+| ✔
+|-
+| 0642
+| {{I|Thundurus}}
+| [[Thundurus]]
+| {{t|eléctrico}} {{t|volador}}
+| ✔
+|-
+| 0645
+| {{I|Landorus}}
+| [[Landorus]]
+| {{t|tierra}} {{t|volador}}
+| ✔
+|-
+| 0700
+| {{I|Sylveon}}
+| [[Sylveon]]
+| {{t|hada}}
+| ✔
+|-
+| 0706
+| {{I|Goodra de Hisui}}
+| [[Goodra de Hisui|Goodra<br/>de Hisui]]
+| {{t|acero}} {{t|dragón}}
+| ✔
+|-
+| 0713
+| {{I|Avalugg de Hisui}}
+| [[Avalugg de Hisui|Avalugg<br/>de Hisui]]
+| {{t|hielo}} {{t|roca}}
+| ✔
+|-
+| 0724
+| {{I|Decidueye de Hisui}}
+| [[Decidueye de Hisui|Decidueye<br/>de Hisui]]
+| {{t|planta}} {{t|lucha}}
+| ✔
+|-
+| 0899
+| {{I|Wyrdeer}}
+| [[Wyrdeer]]
+| {{t|normal}} {{t|psíquico}}
+| ✔
+|-
+| 0900
+| {{I|Kleavor}}
+| [[Kleavor]]
+| {{t|bicho}} {{t|roca}}
+| ✔
+|-
+| 0901
+| {{I|Ursaluna}}
+| [[Ursaluna]]
+| {{t|tierra}} {{t|normal}}
+| ✔
+|-
+| 0902
+| {{I|Basculegion}}
+| [[Basculegion]]
+| {{t|agua}} {{t|fantasma}}
+| ✔
+|-
+| 0903
+| {{I|Sneasler}}
+| [[Sneasler]]
+| {{t|lucha}} {{t|veneno}}
+| ✔
+|-
+| 0904
+| {{I|Overqwil}}
+| [[Overqwil]]
+| {{t|siniestro}} {{t|veneno}}
+| ✔
+|-
+| 0905
+| {{I|Enamorus}}
+| [[Enamorus]]
+| {{t|hada}} {{t|volador}}
+| ✔
+|}
+
+=== En Pokémon Champions ===
+Estos son los Pokémon que pueden aprender Hiperrayo en [[Pokémon Champions]]:
+
+{| class="tabmov" style="text-align:center;"
+|- class="enlacesblancos"
+! class="movnumero" | [[Lista de Pokémon|#]]
+! class="movpokemon" colspan="2" | Pokémon
+! class="movtipo" | [[Tipo|Tipo(s)]]
+! Champions
+|-
+| 0003
+| {{I|Venusaur|Champions}}
+| [[Venusaur]]
+| {{t|planta|LPZA}} {{t|veneno|LPZA}}
+| ✔
+|-
+| 0006
+| {{I|Charizard|Champions}}
+| [[Charizard]]
+| {{t|fuego|LPZA}} {{t|volador|LPZA}}
+| ✔
+|-
+| 0009
+| {{I|Blastoise|Champions}}
+| [[Blastoise]]
+| {{t|agua|LPZA}}
+| ✔
+|-
+| 0015
+| {{I|Beedrill|Champions}}
+| [[Beedrill]]
+| {{t|bicho|LPZA}} {{t|veneno|LPZA}}
+| ✔
+|-
+| 0018
+| {{I|Pidgeot|Champions}}
+| [[Pidgeot]]
+| {{t|normal|LPZA}} {{t|volador|LPZA}}
+| ✔
+|-
+| 0024
+| {{I|Arbok|Champions}}
+| [[Arbok]]
+| {{t|veneno|LPZA}}
+| ✔
+|-
+| 0026
+| {{I|Raichu|Champions}}
+| [[Raichu]]
+| {{t|eléctrico|LPZA}}
+| ✔
+|-
+| 0026
+| {{I|Raichu de Alola|Champions}}
+| [[Raichu de Alola|Raichu<br/>de Alola]]
+| {{t|eléctrico|LPZA}} {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0036
+| {{I|Clefable|Champions}}
+| [[Clefable]]
+| {{t|hada|LPZA}}
+| ✔
+|-
+| 0038
+| {{I|Ninetales|Champions}}
+| [[Ninetales]]
+| {{t|fuego|LPZA}}
+| ✔
+|-
+| 0038
+| {{I|Ninetales de Alola|Champions}}
+| [[Ninetales de Alola|Ninetales<br/>de Alola]]
+| {{t|hielo|LPZA}} {{t|hada|LPZA}}
+| ✔
+|-
+| 0040
+| {{I|Wigglytuff|Champions}}
+| [[Wigglytuff]]
+| {{t|normal|LPZA}} {{t|hada|LPZA}}
+| ✔
+|-
+| 0045
+| {{I|Vileplume|Champions}}
+| [[Vileplume]]
+| {{t|planta|LPZA}} {{t|veneno|LPZA}}
+| ✔
+|-
+| 0053
+| {{I|Persian|Champions}}
+| [[Persian]]
+| {{t|normal|LPZA}}
+| ✔
+|-
+| 0053
+| {{I|Persian de Alola|Champions}}
+| [[Persian de Alola|Persian<br/>de Alola]]
+| {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0059
+| {{I|Arcanine|Champions}}
+| [[Arcanine]]
+| {{t|fuego|LPZA}}
+| ✔
+|-
+| 0059
+| {{I|Arcanine de Hisui|Champions}}
+| [[Arcanine de Hisui|Arcanine<br/>de Hisui]]
+| {{t|fuego|LPZA}} {{t|roca|LPZA}}
+| ✔
+|-
+| 0065
+| {{I|Alakazam|Champions}}
+| [[Alakazam]]
+| {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0068
+| {{I|Machamp|Champions}}
+| [[Machamp]]
+| {{t|lucha|LPZA}}
+| ✔
+|-
+| 0071
+| {{I|Victreebel|Champions}}
+| [[Victreebel]]
+| {{t|planta|LPZA}} {{t|veneno|LPZA}}
+| ✔
+|-
+| 0080
+| {{I|Slowbro|Champions}}
+| [[Slowbro]]
+| {{t|agua|LPZA}} {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0080
+| {{I|Slowbro de Galar|Champions}}
+| [[Slowbro de Galar|Slowbro<br/>de Galar]]
+| {{t|veneno|LPZA}} {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0094
+| {{I|Gengar|Champions}}
+| [[Gengar]]
+| {{t|fantasma|LPZA}} {{t|veneno|LPZA}}
+| ✔
+|-
+| 0115
+| {{I|Kangaskhan|Champions}}
+| [[Kangaskhan]]
+| {{t|normal|LPZA}}
+| ✔
+|-
+| 0121
+| {{I|Starmie|Champions}}
+| [[Starmie]]
+| {{t|agua|LPZA}} {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0122
+| {{I|Mr. Mime|Champions}}
+| [[Mr. Mime]]
+| {{t|psíquico|LPZA}} {{t|hada|LPZA}}
+| ✔
+|-
+| 0127
+| {{I|Pinsir|Champions}}
+| [[Pinsir]]
+| {{t|bicho|LPZA}}
+| ✔
+|-
+| 0128
+| {{I|Tauros|Champions}}
+| [[Tauros]]
+| {{t|normal|LPZA}}
+| ✔
+|-
+| 0128
+| {{I|Tauros de Paldea combatiente|Champions}}
+| [[Tauros de Paldea|Tauros<br/>de Paldea]]<br/>(Variedad Combatiente)
+| {{t|lucha|LPZA}}
+| ✔
+|-
+| 0128
+| {{I|Tauros de Paldea ardiente|Champions}}
+| [[Tauros de Paldea|Tauros<br/>de Paldea]]<br/>(Variedad Ardiente)
+| {{t|lucha|LPZA}} {{t|fuego|LPZA}}
+| ✔
+|-
+| 0128
+| {{I|Tauros de Paldea acuática|Champions}}
+| [[Tauros de Paldea|Tauros<br/>de Paldea]]<br/>(Variedad Acuática)
+| {{t|lucha|LPZA}} {{t|agua|LPZA}}
+| ✔
+|-
+| 0130
+| {{I|Gyarados|Champions}}
+| [[Gyarados]]
+| {{t|agua|LPZA}} {{t|volador|LPZA}}
+| ✔
+|-
+| 0134
+| {{I|Vaporeon|Champions}}
+| [[Vaporeon]]
+| {{t|agua|LPZA}}
+| ✔
+|-
+| 0135
+| {{I|Jolteon|Champions}}
+| [[Jolteon]]
+| {{t|eléctrico|LPZA}}
+| ✔
+|-
+| 0136
+| {{I|Flareon|Champions}}
+| [[Flareon]]
+| {{t|fuego|LPZA}}
+| ✔
+|-
+| 0142
+| {{I|Aerodactyl|Champions}}
+| [[Aerodactyl]]
+| {{t|roca|LPZA}} {{t|volador|LPZA}}
+| ✔
+|-
+| 0143
+| {{I|Snorlax|Champions}}
+| [[Snorlax]]
+| {{t|normal|LPZA}}
+| ✔
+|-
+| 0149
+| {{I|Dragonite|Champions}}
+| [[Dragonite]]
+| {{t|dragón|LPZA}} {{t|volador|LPZA}}
+| ✔
+|-
+| 0154
+| {{I|Meganium|Champions}}
+| [[Meganium]]
+| {{t|planta|LPZA}}
+| ✔
+|-
+| 0157
+| {{I|Typhlosion|Champions}}
+| [[Typhlosion]]
+| {{t|fuego|LPZA}}
+| ✔
+|-
+| 0157
+| {{I|Typhlosion de Hisui|Champions}}
+| [[Typhlosion de Hisui|Typhlosion<br/>de Hisui]]
+| {{t|fuego|LPZA}} {{t|fantasma|LPZA}}
+| ✔
+|-
+| 0160
+| {{I|Feraligatr|Champions}}
+| [[Feraligatr]]
+| {{t|agua|LPZA}}
+| ✔
+|-
+| 0168
+| {{I|Ariados|Champions}}
+| [[Ariados]]
+| {{t|bicho|LPZA}} {{t|veneno|LPZA}}
+| ✔
+|-
+| 0181
+| {{I|Ampharos|Champions}}
+| [[Ampharos]]
+| {{t|eléctrico|LPZA}}
+| ✔
+|-
+| 0184
+| {{I|Azumarill|Champions}}
+| [[Azumarill]]
+| {{t|agua|LPZA}} {{t|hada|LPZA}}
+| ✔
+|-
+| 0186
+| {{I|Politoed|Champions}}
+| [[Politoed]]
+| {{t|agua|LPZA}}
+| ✔
+|-
+| 0196
+| {{I|Espeon|Champions}}
+| [[Espeon]]
+| {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0197
+| {{I|Umbreon|Champions}}
+| [[Umbreon]]
+| {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0199
+| {{I|Slowking|Champions}}
+| [[Slowking]]
+| {{t|agua|LPZA}} {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0199
+| {{I|Slowking de Galar|Champions}}
+| [[Slowking de Galar|Slowking<br/>de Galar]]
+| {{t|veneno|LPZA}} {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0205
+| {{I|Forretress|Champions}}
+| [[Forretress]]
+| {{t|bicho|LPZA}} {{t|acero|LPZA}}
+| ✔
+|-
+| 0208
+| {{I|Steelix|Champions}}
+| [[Steelix]]
+| {{t|acero|LPZA}} {{t|tierra|LPZA}}
+| ✔
+|-
+| 0212
+| {{I|Scizor|Champions}}
+| [[Scizor]]
+| {{t|bicho|LPZA}} {{t|acero|LPZA}}
+| ✔
+|-
+| 0214
+| {{I|Heracross|Champions}}
+| [[Heracross]]
+| {{t|bicho|LPZA}} {{t|lucha|LPZA}}
+| ✔
+|-
+| 0227
+| {{I|Skarmory|Champions}}
+| [[Skarmory]]
+| {{t|acero|LPZA}} {{t|volador|LPZA}}
+| ✔
+|-
+| 0229
+| {{I|Houndoom|Champions}}
+| [[Houndoom]]
+| {{t|siniestro|LPZA}} {{t|fuego|LPZA}}
+| ✔
+|-
+| 0248
+| {{I|Tyranitar|Champions}}
+| [[Tyranitar]]
+| {{t|roca|LPZA}} {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0254
+| {{I|Sceptile|Champions}}
+| [[Sceptile]]
+| {{t|planta|LPZA}}
+| ✔
+|-
+| 0257
+| {{I|Blaziken|Champions}}
+| [[Blaziken]]
+| {{t|fuego|LPZA}} {{t|lucha|LPZA}}
+| ✔
+|-
+| 0260
+| {{I|Swampert|Champions}}
+| [[Swampert]]
+| {{t|agua|LPZA}} {{t|tierra|LPZA}}
+| ✔
+|-
+| 0279
+| {{I|Pelipper|Champions}}
+| [[Pelipper]]
+| {{t|agua|LPZA}} {{t|volador|LPZA}}
+| ✔
+|-
+| 0282
+| {{I|Gardevoir|Champions}}
+| [[Gardevoir]]
+| {{t|psíquico|LPZA}} {{t|hada|LPZA}}
+| ✔
+|-
+| 0302
+| {{I|Sableye|Champions}}
+| [[Sableye]]
+| {{t|siniestro|LPZA}} {{t|fantasma|LPZA}}
+| ✔
+|-
+| 0303
+| {{I|Mawile|Champions}}
+| [[Mawile]]
+| {{t|acero|LPZA}} {{t|hada|LPZA}}
+| ✔
+|-
+| 0306
+| {{I|Aggron|Champions}}
+| [[Aggron]]
+| {{t|acero|LPZA}} {{t|roca|LPZA}}
+| ✔
+|-
+| 0308
+| {{I|Medicham|Champions}}
+| [[Medicham]]
+| {{t|lucha|LPZA}} {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0310
+| {{I|Manectric|Champions}}
+| [[Manectric]]
+| {{t|eléctrico|LPZA}}
+| ✔
+|-
+| 0317
+| {{I|Swalot|Champions}}
+| [[Swalot]]
+| {{t|veneno|LPZA}}
+| ✔
+|-
+| 0319
+| {{I|Sharpedo|Champions}}
+| [[Sharpedo]]
+| {{t|agua|LPZA}} {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0323
+| {{I|Camerupt|Champions}}
+| [[Camerupt]]
+| {{t|fuego|LPZA}} {{t|tierra|LPZA}}
+| ✔
+|-
+| 0324
+| {{I|Torkoal|Champions}}
+| [[Torkoal]]
+| {{t|fuego|LPZA}}
+| ✔
+|-
+| 0334
+| {{I|Altaria|Champions}}
+| [[Altaria]]
+| {{t|dragón|LPZA}} {{t|volador|LPZA}}
+| ✔
+|-
+| 0350
+| {{I|Milotic|Champions}}
+| [[Milotic]]
+| {{t|agua|LPZA}}
+| ✔
+|-
+| 0354
+| {{I|Banette|Champions}}
+| [[Banette]]
+| {{t|fantasma|LPZA}}
+| ✔
+|-
+| 0359
+| {{I|Absol|Champions}}
+| [[Absol]]
+| {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0362
+| {{I|Glalie|Champions}}
+| [[Glalie]]
+| {{t|hielo|LPZA}}
+| ✔
+|-
+| 0373
+| {{I|Salamence|Champions}}
+| [[Salamence]]
+| {{t|dragón|LPZA}} {{t|volador|LPZA}}
+| ✔
+|-
+| 0376
+| {{I|Metagross|Champions}}
+| [[Metagross]]
+| {{t|acero|LPZA}} {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0389
+| {{I|Torterra|Champions}}
+| [[Torterra]]
+| {{t|planta|LPZA}} {{t|tierra|LPZA}}
+| ✔
+|-
+| 0392
+| {{I|Infernape|Champions}}
+| [[Infernape]]
+| {{t|fuego|LPZA}} {{t|lucha|LPZA}}
+| ✔
+|-
+| 0395
+| {{I|Empoleon|Champions}}
+| [[Empoleon]]
+| {{t|agua|LPZA}} {{t|acero|LPZA}}
+| ✔
+|-
+| 0398
+| {{I|Staraptor|Champions}}
+| [[Staraptor]]
+| {{t|normal|LPZA}} {{t|volador|LPZA}}
+| ✔
+|-
+| 0405
+| {{I|Luxray|Champions}}
+| [[Luxray]]
+| {{t|eléctrico|LPZA}}
+| ✔
+|-
+| 0407
+| {{I|Roserade|Champions}}
+| [[Roserade]]
+| {{t|planta|LPZA}} {{t|veneno|LPZA}}
+| ✔
+|-
+| 0409
+| {{I|Rampardos|Champions}}
+| [[Rampardos]]
+| {{t|roca|LPZA}}
+| ✔
+|-
+| 0411
+| {{I|Bastiodon|Champions}}
+| [[Bastiodon]]
+| {{t|roca|LPZA}} {{t|acero|LPZA}}
+| ✔
+|-
+| 0428
+| {{I|Lopunny|Champions}}
+| [[Lopunny]]
+| {{t|normal|LPZA}}
+| ✔
+|-
+| 0442
+| {{I|Spiritomb|Champions}}
+| [[Spiritomb]]
+| {{t|fantasma|LPZA}} {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0445
+| {{I|Garchomp|Champions}}
+| [[Garchomp]]
+| {{t|dragón|LPZA}} {{t|tierra|LPZA}}
+| ✔
+|-
+| 0448
+| {{I|Lucario|Champions}}
+| [[Lucario]]
+| {{t|lucha|LPZA}} {{t|acero|LPZA}}
+| ✔
+|-
+| 0450
+| {{I|Hippowdon|Champions}}
+| [[Hippowdon]]
+| {{t|tierra|LPZA}}
+| ✔
+|-
+| 0454
+| {{I|Toxicroak|Champions}}
+| [[Toxicroak]]
+| {{t|veneno|LPZA}} {{t|lucha|LPZA}}
+| ✔
+|-
+| 0460
+| {{I|Abomasnow|Champions}}
+| [[Abomasnow]]
+| {{t|planta|LPZA}} {{t|hielo|LPZA}}
+| ✔
+|-
+| 0461
+| {{I|Weavile|Champions}}
+| [[Weavile]]
+| {{t|siniestro|LPZA}} {{t|hielo|LPZA}}
+| ✔
+|-
+| 0464
+| {{I|Rhyperior|Champions}}
+| [[Rhyperior]]
+| {{t|tierra|LPZA}} {{t|roca|LPZA}}
+| ✔
+|-
+| 0470
+| {{I|Leafeon|Champions}}
+| [[Leafeon]]
+| {{t|planta|LPZA}}
+| ✔
+|-
+| 0471
+| {{I|Glaceon|Champions}}
+| [[Glaceon]]
+| {{t|hielo|LPZA}}
+| ✔
+|-
+| 0472
+| {{I|Gliscor|Champions}}
+| [[Gliscor]]
+| {{t|tierra|LPZA}} {{t|volador|LPZA}}
+| ✔
+|-
+| 0473
+| {{I|Mamoswine|Champions}}
+| [[Mamoswine]]
+| {{t|hielo|LPZA}} {{t|tierra|LPZA}}
+| ✔
+|-
+| 0475
+| {{I|Gallade|Champions}}
+| [[Gallade]]
+| {{t|psíquico|LPZA}} {{t|lucha|LPZA}}
+| ✔
+|-
+| 0478
+| {{I|Froslass|Champions}}
+| [[Froslass]]
+| {{t|hielo|LPZA}} {{t|fantasma|LPZA}}
+| ✔
+|-
+| 0497
+| {{I|Serperior|Champions}}
+| [[Serperior]]
+| {{t|planta|LPZA}}
+| ✔
+|-
+| 0500
+| {{I|Emboar|Champions}}
+| [[Emboar]]
+| {{t|fuego|LPZA}} {{t|lucha|LPZA}}
+| ✔
+|-
+| 0503
+| {{I|Samurott|Champions}}
+| [[Samurott]]
+| {{t|agua|LPZA}}
+| ✔
+|-
+| 0503
+| {{I|Samurott de Hisui|Champions}}
+| [[Samurott de Hisui|Samurott<br/>de Hisui]]
+| {{t|agua|LPZA}} {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0505
+| {{I|Watchog|Champions}}
+| [[Watchog]]
+| {{t|normal|LPZA}}
+| ✔
+|-
+| 0510
+| {{I|Liepard|Champions}}
+| [[Liepard]]
+| {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0512
+| {{I|Simisage|Champions}}
+| [[Simisage]]
+| {{t|planta|LPZA}}
+| ✔
+|-
+| 0514
+| {{I|Simisear|Champions}}
+| [[Simisear]]
+| {{t|fuego|LPZA}}
+| ✔
+|-
+| 0516
+| {{I|Simipour|Champions}}
+| [[Simipour]]
+| {{t|agua|LPZA}}
+| ✔
+|-
+| 0518
+| {{I|Musharna|Champions}}
+| [[Musharna]]
+| {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0530
+| {{I|Excadrill|Champions}}
+| [[Excadrill]]
+| {{t|tierra|LPZA}} {{t|acero|LPZA}}
+| ✔
+|-
+| 0531
+| {{I|Audino|Champions}}
+| [[Audino]]
+| {{t|normal|LPZA}}
+| ✔
+|-
+| 0534
+| {{I|Conkeldurr|Champions}}
+| [[Conkeldurr]]
+| {{t|lucha|LPZA}}
+| ✔
+|-
+| 0545
+| {{I|Scolipede|Champions}}
+| [[Scolipede]]
+| {{t|bicho|LPZA}} {{t|veneno|LPZA}}
+| ✔
+|-
+| 0547
+| {{I|Whimsicott|Champions}}
+| [[Whimsicott]]
+| {{t|planta|LPZA}} {{t|hada|LPZA}}
+| ✔
+|-
+| 0553
+| {{I|Krookodile|Champions}}
+| [[Krookodile]]
+| {{t|tierra|LPZA}} {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0560
+| {{I|Scrafty|Champions}}
+| [[Scrafty]]
+| {{t|siniestro|LPZA}} {{t|lucha|LPZA}}
+| ✔
+|-
+| 0563
+| {{I|Cofagrigus|Champions}}
+| [[Cofagrigus]]
+| {{t|fantasma|LPZA}}
+| ✔
+|-
+| 0569
+| {{I|Garbodor|Champions}}
+| [[Garbodor]]
+| {{t|veneno|LPZA}}
+| ✔
+|-
+| 0571
+| {{I|Zoroark|Champions}}
+| [[Zoroark]]
+| {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0571
+| {{I|Zoroark de Hisui|Champions}}
+| [[Zoroark de Hisui|Zoroark<br/>de Hisui]]
+| {{t|normal|LPZA}} {{t|fantasma|LPZA}}
+| ✔
+|-
+| 0579
+| {{I|Reuniclus|Champions}}
+| [[Reuniclus]]
+| {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0584
+| {{I|Vanilluxe|Champions}}
+| [[Vanilluxe]]
+| {{t|hielo|LPZA}}
+| ✔
+|-
+| 0604
+| {{I|Eelektross|Champions}}
+| [[Eelektross]]
+| {{t|eléctrico|LPZA}}
+| ✔
+|-
+| 0609
+| {{I|Chandelure|Champions}}
+| [[Chandelure]]
+| {{t|fantasma|LPZA}} {{t|fuego|LPZA}}
+| ✔
+|-
+| 0614
+| {{I|Beartic|Champions}}
+| [[Beartic]]
+| {{t|hielo|LPZA}}
+| ✔
+|-
+| 0623
+| {{I|Golurk|Champions}}
+| [[Golurk]]
+| {{t|tierra|LPZA}} {{t|fantasma|LPZA}}
+| ✔
+|-
+| 0635
+| {{I|Hydreigon|Champions}}
+| [[Hydreigon]]
+| {{t|siniestro|LPZA}} {{t|dragón|LPZA}}
+| ✔
+|-
+| 0637
+| {{I|Volcarona|Champions}}
+| [[Volcarona]]
+| {{t|bicho|LPZA}} {{t|fuego|LPZA}}
+| ✔
+|-
+| 0652
+| {{I|Chesnaught|Champions}}
+| [[Chesnaught]]
+| {{t|planta|LPZA}} {{t|lucha|LPZA}}
+| ✔
+|-
+| 0655
+| {{I|Delphox|Champions}}
+| [[Delphox]]
+| {{t|fuego|LPZA}} {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0658
+| {{I|Greninja|Champions}}
+| [[Greninja]]
+| {{t|agua|LPZA}} {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0660
+| {{I|Diggersby|Champions}}
+| [[Diggersby]]
+| {{t|normal|LPZA}} {{t|tierra|LPZA}}
+| ✔
+|-
+| 0663
+| {{I|Talonflame|Champions}}
+| [[Talonflame]]
+| {{t|fuego|LPZA}} {{t|volador|LPZA}}
+| ✔
+|-
+| 0666
+| {{I|Vivillon|Champions}}
+| [[Vivillon]]
+| {{t|bicho|LPZA}} {{t|volador|LPZA}}
+| ✔
+|-
+| 0668
+| {{I|Pyroar|Champions}}
+| [[Pyroar]]
+| {{t|fuego|LPZA}} {{t|normal|LPZA}}
+| ✔
+|-
+| 0670
+| {{I|Floette eterna|Champions}}
+| [[Floette]]<br/><small>(Flor Eterna)</small>
+| {{t|hada|LPZA}}
+| ✔
+|-
+| 0671
+| {{I|Florges|Champions}}
+| [[Florges]]
+| {{t|hada|LPZA}}
+| ✔
+|-
+| 0673
+| {{I|Gogoat|Champions}}
+| [[Gogoat]]
+| {{t|planta|LPZA}}
+| ✔
+|-
+| 0675
+| {{I|Pangoro|Champions}}
+| [[Pangoro]]
+| {{t|lucha|LPZA}} {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0678
+| {{I|Meowstic|Champions}}
+| [[Meowstic]]<br/><small>(Macho)</small>
+| {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0678
+| {{I|Meowstic|Champions|G = Hembra}}
+| [[Meowstic]]<br/><small>(Hembra)</small>
+| {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0681
+| {{I|Aegislash|Champions}}
+| [[Aegislash]]
+| {{t|acero|LPZA}} {{t|fantasma|LPZA}}
+| ✔
+|-
+| 0683
+| {{I|Aromatisse|Champions}}
+| [[Aromatisse]]
+| {{t|hada|LPZA}}
+| ✔
+|-
+| 0685
+| {{I|Slurpuff|Champions}}
+| [[Slurpuff]]
+| {{t|hada|LPZA}}
+| ✔
+|-
+| 0687
+| {{I|Malamar|Champions}}
+| [[Malamar]]
+| {{t|siniestro|LPZA}} {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0689
+| {{I|Barbaracle|Champions}}
+| [[Barbaracle]]
+| {{t|roca|LPZA}} {{t|agua|LPZA}}
+| ✔
+|-
+| 0691
+| {{I|Dragalge|Champions}}
+| [[Dragalge]]
+| {{t|veneno|LPZA}} {{t|dragón|LPZA}}
+| ✔
+|-
+| 0693
+| {{I|Clawitzer|Champions}}
+| [[Clawitzer]]
+| {{t|agua|LPZA}}
+| ✔
+|-
+| 0695
+| {{I|Heliolisk|Champions}}
+| [[Heliolisk]]
+| {{t|eléctrico|LPZA}} {{t|normal|LPZA}}
+| ✔
+|-
+| 0697
+| {{I|Tyrantrum|Champions}}
+| [[Tyrantrum]]
+| {{t|roca|LPZA}} {{t|dragón|LPZA}}
+| ✔
+|-
+| 0699
+| {{I|Aurorus|Champions}}
+| [[Aurorus]]
+| {{t|roca|LPZA}} {{t|hielo|LPZA}}
+| ✔
+|-
+| 0700
+| {{I|Sylveon|Champions}}
+| [[Sylveon]]
+| {{t|hada|LPZA}}
+| ✔
+|-
+| 0701
+| {{I|Hawlucha|Champions}}
+| [[Hawlucha]]
+| {{t|lucha|LPZA}} {{t|volador|LPZA}}
+| ✔
+|-
+| 0702
+| {{I|Dedenne|Champions}}
+| [[Dedenne]]
+| {{t|eléctrico|LPZA}} {{t|hada|LPZA}}
+| ✔
+|-
+| 0706
+| {{I|Goodra|Champions}}
+| [[Goodra]]
+| {{t|dragón|LPZA}}
+| ✔
+|-
+| 0706
+| {{I|Goodra de Hisui|Champions}}
+| [[Goodra de Hisui|Goodra<br/>de Hisui]]
+| {{t|acero|LPZA}} {{t|dragón|LPZA}}
+| ✔
+|-
+| 0707
+| {{I|Klefki|Champions}}
+| [[Klefki]]
+| {{t|acero|LPZA}} {{t|hada|LPZA}}
+| ✔
+|-
+| 0709
+| {{I|Trevenant|Champions}}
+| [[Trevenant]]
+| {{t|fantasma|LPZA}} {{t|planta|LPZA}}
+| ✔
+|-
+| 0711
+| {{I|Gourgeist|Champions}}
+| [[Gourgeist]]
+| {{t|fantasma|LPZA}} {{t|planta|LPZA}}
+| ✔
+|-
+| 0713
+| {{I|Avalugg|Champions}}
+| [[Avalugg]]
+| {{t|hielo|LPZA}}
+| ✔
+|-
+| 0713
+| {{I|Avalugg de Hisui|Champions}}
+| [[Avalugg de Hisui|Avalugg<br/>de Hisui]]
+| {{t|hielo|LPZA}} {{t|roca|LPZA}}
+| ✔
+|-
+| 0715
+| {{I|Noivern|Champions}}
+| [[Noivern]]
+| {{t|volador|LPZA}} {{t|dragón|LPZA}}
+| ✔
+|-
+| 0724
+| {{I|Decidueye|Champions}}
+| [[Decidueye]]
+| {{t|planta|LPZA}} {{t|fantasma|LPZA}}
+| ✔
+|-
+| 0724
+| {{I|Decidueye de Hisui|Champions}}
+| [[Decidueye de Hisui|Decidueye<br/>de Hisui]]
+| {{t|planta|LPZA}} {{t|lucha|LPZA}}
+| ✔
+|-
+| 0727
+| {{I|Incineroar|Champions}}
+| [[Incineroar]]
+| {{t|fuego|LPZA}} {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0730
+| {{I|Primarina|Champions}}
+| [[Primarina]]
+| {{t|agua|LPZA}} {{t|hada|LPZA}}
+| ✔
+|-
+| 0733
+| {{I|Toucannon|Champions}}
+| [[Toucannon]]
+| {{t|normal|LPZA}} {{t|volador|LPZA}}
+| ✔
+|-
+| 0740
+| {{I|Crabominable|Champions}}
+| [[Crabominable]]
+| {{t|lucha|LPZA}} {{t|hielo|LPZA}}
+| ✔
+|-
+| 0748
+| {{I|Toxapex|Champions}}
+| [[Toxapex]]
+| {{t|veneno|LPZA}} {{t|agua|LPZA}}
+| ✔
+|-
+| 0750
+| {{I|Mudsdale|Champions}}
+| [[Mudsdale]]
+| {{t|tierra|LPZA}}
+| ✔
+|-
+| 0752
+| {{I|Araquanid|Champions}}
+| [[Araquanid]]
+| {{t|agua|LPZA}} {{t|bicho|LPZA}}
+| ✔
+|-
+| 0758
+| {{I|Salazzle|Champions}}
+| [[Salazzle]]
+| {{t|veneno|LPZA}} {{t|fuego|LPZA}}
+| ✔
+|-
+| 0763
+| {{I|Tsareena|Champions}}
+| [[Tsareena]]
+| {{t|planta|LPZA}}
+| ✔
+|-
+| 0765
+| {{I|Oranguru|Champions}}
+| [[Oranguru]]
+| {{t|normal|LPZA}} {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0766
+| {{I|Passimian|Champions}}
+| [[Passimian]]
+| {{t|lucha|LPZA}}
+| ✔
+|-
+| 0768
+| {{I|Golisopod|Champions}}
+| [[Golisopod]]
+| {{t|bicho|LPZA}} {{t|agua|LPZA}}
+| ✔
+|-
+| 0778
+| {{I|Mimikyu|Champions}}
+| [[Mimikyu]]
+| {{t|fantasma|LPZA}} {{t|hada|LPZA}}
+| ✔
+|-
+| 0780
+| {{I|Drampa|Champions}}
+| [[Drampa]]
+| {{t|normal|LPZA}} {{t|dragón|LPZA}}
+| ✔
+|-
+| 0784
+| {{I|Kommo-o|Champions}}
+| [[Kommo-o]]
+| {{t|dragón|LPZA}} {{t|lucha|LPZA}}
+| ✔
+|-
+| 0812
+| {{I|Rillaboom|Champions}}
+| [[Rillaboom]]
+| {{t|planta|LPZA}}
+| ✔
+|-
+| 0815
+| {{I|Cinderace|Champions}}
+| [[Cinderace]]
+| {{t|fuego|LPZA}}
+| ✔
+|-
+| 0818
+| {{I|Inteleon|Champions}}
+| [[Inteleon]]
+| {{t|agua|LPZA}}
+| ✔
+|-
+| 0823
+| {{I|Corviknight|Champions}}
+| [[Corviknight]]
+| {{t|volador|LPZA}} {{t|acero|LPZA}}
+| ✔
+|-
+| 0828
+| {{I|Thievul|Champions}}
+| [[Thievul]]
+| {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0841
+| {{I|Flapple|Champions}}
+| [[Flapple]]
+| {{t|planta|LPZA}} {{t|dragón|LPZA}}
+| ✔
+|-
+| 0842
+| {{I|Appletun|Champions}}
+| [[Appletun]]
+| {{t|planta|LPZA}} {{t|dragón|LPZA}}
+| ✔
+|-
+| 0844
+| {{I|Sandaconda|Champions}}
+| [[Sandaconda]]
+| {{t|tierra|LPZA}}
+| ✔
+|-
+| 0849
+| {{I|Toxtricity aguda|Champions}}
+| [[Toxtricity]]<br/><small>(Forma Aguda)</small>
+| {{t|eléctrico|LPZA}} {{t|veneno|LPZA}}
+| ✔
+|-
+| 0849
+| {{I|Toxtricity grave|Champions}}
+| [[Toxtricity]]<br/><small>(Forma Grave)</small>
+| {{t|eléctrico|LPZA}} {{t|veneno|LPZA}}
+| ✔
+|-
+| 0853
+| {{I|Grapploct|Champions}}
+| [[Grapploct]]
+| {{t|lucha|LPZA}}
+| ✔
+|-
+| 0855
+| {{I|Polteageist|Champions}}
+| [[Polteageist]]
+| {{t|fantasma|LPZA}}
+| ✔
+|-
+| 0858
+| {{I|Hatterene|Champions}}
+| [[Hatterene]]
+| {{t|psíquico|LPZA}} {{t|hada|LPZA}}
+| ✔
+|-
+| 0861
+| {{I|Grimmsnarl|Champions}}
+| [[Grimmsnarl]]
+| {{t|siniestro|LPZA}} {{t|hada|LPZA}}
+| ✔
+|-
+| 0863
+| {{I|Perrserker|Champions}}
+| [[Perrserker]]
+| {{t|acero|LPZA}}
+| ✔
+|-
+| 0866
+| {{I|Mr. Rime|Champions}}
+| [[Mr. Rime]]
+| {{t|hielo|LPZA}} {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0867
+| {{I|Runerigus|Champions}}
+| [[Runerigus]]
+| {{t|tierra|LPZA}} {{t|fantasma|LPZA}}
+| ✔
+|-
+| 0869
+| {{I|Alcremie|Champions}}
+| [[Alcremie]]
+| {{t|hada|LPZA}}
+| ✔
+|-
+| 0870
+| {{I|Falinks|Champions}}
+| [[Falinks]]
+| {{t|lucha|LPZA}}
+| ✔
+|-
+| 0871
+| {{I|Pincurchin|Champions}}
+| [[Pincurchin]]
+| {{t|eléctrico|LPZA}}
+| ✔
+|-
+| 0887
+| {{I|Dragapult|Champions}}
+| [[Dragapult]]
+| {{t|dragón|LPZA}} {{t|fantasma|LPZA}}
+| ✔
+|-
+| 0899
+| {{I|Wyrdeer|Champions}}
+| [[Wyrdeer]]
+| {{t|normal|LPZA}} {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0900
+| {{I|Kleavor|Champions}}
+| [[Kleavor]]
+| {{t|bicho|LPZA}} {{t|roca|LPZA}}
+| ✔
+|-
+| 0902
+| {{I|Basculegion|Champions}}
+| [[Basculegion]]
+| {{t|agua|LPZA}} {{t|fantasma|LPZA}}
+| ✔
+|-
+| 0903
+| {{I|Sneasler|Champions}}
+| [[Sneasler]]
+| {{t|lucha|LPZA}} {{t|veneno|LPZA}}
+| ✔
+|-
+| 0904
+| {{I|Overqwil|Champions}}
+| [[Overqwil]]
+| {{t|siniestro|LPZA}} {{t|veneno|LPZA}}
+| ✔
+|-
+| 0908
+| {{I|Meowscarada|Champions}}
+| [[Meowscarada]]
+| {{t|planta|LPZA}} {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0911
+| {{I|Skeledirge|Champions}}
+| [[Skeledirge]]
+| {{t|fuego|LPZA}} {{t|fantasma|LPZA}}
+| ✔
+|-
+| 0914
+| {{I|Quaquaval|Champions}}
+| [[Quaquaval]]
+| {{t|agua|LPZA}} {{t|lucha|LPZA}}
+| ✔
+|-
+| 0923
+| {{I|Pawmot|Champions}}
+| [[Pawmot]]
+| {{t|eléctrico|LPZA}} {{t|lucha|LPZA}}
+| ✔
+|-
+| 0925
+| {{I|Maushold|Champions}}
+| [[Maushold]]
+| {{t|normal|LPZA}}
+| ✔
+|-
+| 0930
+| {{I|Arboliva|Champions}}
+| [[Arboliva]]
+| {{t|planta|LPZA}} {{t|normal|LPZA}}
+| ✔
+|-
+| 0931
+| {{I|Squawkabilly verde|Champions}}
+| [[Squawkabilly]]<br/><small>(Plumaje Verde)</small>
+| {{t|normal|LPZA}} {{t|volador|LPZA}}
+| ✔
+|-
+| 0931
+| {{I|Squawkabilly azul|Champions}}
+| [[Squawkabilly]]<br/><small>(Plumaje Azul)</small>
+| {{t|normal|LPZA}} {{t|volador|LPZA}}
+| ✔
+|-
+| 0931
+| {{I|Squawkabilly amarillo|Champions}}
+| [[Squawkabilly]]<br/><small>(Plumaje Amarillo)</small>
+| {{t|normal|LPZA}} {{t|volador|LPZA}}
+| ✔
+|-
+| 0931
+| {{I|Squawkabilly blanco|Champions}}
+| [[Squawkabilly]]<br/><small>(Plumaje Blanco)</small>
+| {{t|normal|LPZA}} {{t|volador|LPZA}}
+| ✔
+|-
+| 0934
+| {{I|Garganacl|Champions}}
+| [[Garganacl]]
+| {{t|roca|LPZA}}
+| ✔
+|-
+| 0936
+| {{I|Armarouge|Champions}}
+| [[Armarouge]]
+| {{t|fuego|LPZA}} {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0939
+| {{I|Bellibolt|Champions}}
+| [[Bellibolt]]
+| {{t|eléctrico|LPZA}}
+| ✔
+|-
+| 0943
+| {{I|Mabosstiff|Champions}}
+| [[Mabosstiff]]
+| {{t|siniestro|LPZA}}
+| ✔
+|-
+| 0952
+| {{I|Scovillain|Champions}}
+| [[Scovillain]]
+| {{t|planta|LPZA}} {{t|fuego|LPZA}}
+| ✔
+|-
+| 0956
+| {{I|Espathra|Champions}}
+| [[Espathra]]
+| {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0964
+| {{I|Palafin|Champions}}
+| [[Palafin]]
+| {{t|agua|LPZA}}
+| ✔
+|-
+| 0968
+| {{I|Orthworm|Champions}}
+| [[Orthworm]]
+| {{t|acero|LPZA}}
+| ✔
+|-
+| 0970
+| {{I|Glimmora|Champions}}
+| [[Glimmora]]
+| {{t|roca|LPZA}} {{t|veneno|LPZA}}
+| ✔
+|-
+| 0972
+| {{I|Houndstone|Champions}}
+| [[Houndstone]]
+| {{t|fantasma|LPZA}}
+| ✔
+|-
+| 0979
+| {{I|Annihilape|Champions}}
+| [[Annihilape]]
+| {{t|lucha|LPZA}} {{t|fantasma|LPZA}}
+| ✔
+|-
+| 0981
+| {{I|Farigiraf|Champions}}
+| [[Farigiraf]]
+| {{t|normal|LPZA}} {{t|psíquico|LPZA}}
+| ✔
+|-
+| 0983
+| {{I|Kingambit|Champions}}
+| [[Kingambit]]
+| {{t|siniestro|LPZA}} {{t|acero|LPZA}}
+| ✔
+|-
+| 0998
+| {{I|Baxcalibur|Champions}}
+| [[Baxcalibur]]
+| {{t|dragón|LPZA}} {{t|hielo|LPZA}}
+| ✔
+|-
+| 1000
+| {{I|Gholdengo|Champions}}
+| [[Gholdengo]]
+| {{t|acero|LPZA}} {{t|fantasma|LPZA}}
+| ✔
+|-
+| 1013
+| {{I|Sinistcha|Champions}}
+| [[Sinistcha]]
+| {{t|planta|LPZA}} {{t|fantasma|LPZA}}
+| ✔
+|-
+| 1018
+| {{I|Archaludon|Champions}}
+| [[Archaludon]]
+| {{t|acero|LPZA}} {{t|dragón|LPZA}}
+| ✔
+|-
+| 1019
+| {{I|Hydrapple|Champions}}
+| [[Hydrapple]]
+| {{t|planta|LPZA}} {{t|dragón|LPZA}}
+| ✔
+|}
+
+== En otros videojuegos ==
+=== Pokémon GO ===
+
+{{Movimiento GO
+| nombre = Hiperrayo
+| tipo = Normal
+| clase = Ataque cargado
+| potencia = 150
+| duración = 4.0
+| coste energía = 100
+| barras energía = 1
+| potencia2 = 150
+| coste energía2 = 80
+| barras energía2 = 1
+| Pokémon = {{I|Raticate}} {{I|Raticate de Alola}} {{I|Wigglytuff}} {{I|Electrode}} {{I|Lickitung}} {{I|Weezing de Galar}} {{I|Chansey}} {{I|Porygon}} {{I|Aerodactyl}} {{I|Snorlax}} {{I|Dragonite}} {{I|Mew}} {{I|Furret}} {{I|Ursaring}} {{I|Porygon2}} {{I|Smeargle}} {{I|Blissey}} {{I|Celebi}} {{I|Slaking}} {{I|Wailord}} {{I|Milotic}} {{I|Registeel}} {{I|Deoxys}} {{I|Bibarel}} {{I|Luxray}} {{I|Cherrim encapotado}} {{I|Cherrim soleado}} {{I|Ambipom}} {{I|Lopunny}} {{I|Lickilicky}} {{I|Porygon-Z}}<!-- {{I|Arceus}}--> {{I|Unfezant}} {{I|Unfezant|G=Hembra}} {{I|Audino}} {{I|Lilligant}} {{I|Cinccino}} {{I|Sawsbuck primavera}} {{I|Sawsbuck verano}} {{I|Sawsbuck otoño}} {{I|Sawsbuck invierno}} {{I|Klinklang}} {{I|Druddigon}} {{I|Tornadus avatar}} {{I|Meloetta lírica}}<!-- {{I|Meloetta danza}}--> {{I|Genesect}} {{I|Diggersby}} {{I|Malamar}} {{I|Aurorus}} {{I|Yveltal}} {{I|Zygarde al 10%}} {{I|Zygarde al 50%}} {{I|Zygarde completo}} {{I|Melmetal}} {{I|Obstagoon}} {{I|Duraludon}} {{I|Regieleki}} {{I|Regidrago}}
+| élite = {{I|Mewtwo}}
+}}
+
+=== Pokémon Quest ===
+{{Movimiento Quest
+| tipo = normal
+| recarga = 1
+| eco = 1
+| expansión = 1
+| ráfaga = 1
+| atq = 300
+| tr = 10
+| descripción = Concentra energía y la lanza en un potente ataque que inflige un daño tremendo a los enemigos alcanzados.
+}}
+
+=== Pokémon UNITE ===
+{{Movimiento UNITE
+| Pokémon = Dragonite
+| recarga = 10
+| tipo = Largo alcance
+| descripción = Fija como objetivo a un rival y concentra energía para luego expulsarla en forma de un poderoso y destructor haz de luz, que hiere a los enemigos en su trayectoria y les inflige daño adicional en función de sus PS máximos. El usuario queda incapacitado temporalmente tras usar este movimiento.
+| aprendizaje = Nivel 8
+}}
+
+== En el anime ==
+El movimiento '''Hiperrayo'''<sup>[[#Variaciones del nombre|[*]]]</sup>, llamado así tanto en Hispanoamérica como en España, ha aparecido en varias ocasiones en el [[anime]]:
+
+<gallery widths="200px">
+Archivo:EP109 Snorlax usando hiperrayo.png|[[Snorlax de Ash]] usando Hiperrayo.
+Archivo:EP282 Tyranitar usando hiperrayo.png|[[Tyranitar]] de [[Rico]] usando Hiperrayo.
+Archivo:EP408 Metagross usando hiperrayo.png|[[Metagross de Tyson]] usando Hiperrayo.
+Archivo:EP653 Empoleon usando hiperrayo.png|[[Empoleon de Barry/Benito]] usando Hiperrayo.
+Archivo:EP759 Landorus Forma tótem usando Hiperrayo.png|[[Fuerzas de la naturaleza (anime)|Landorus forma tótem]] usando Hiperrayo.
+Archivo:EP937 Mega-Gyarados usando hiperrayo.png|{{EnlaceHaEs|Gyarados de Lysandre/Lysson|Mega-Gyarados de Lysandre|Mega-Gyarados de Lysson}} usando Hiperrayo.
+Archivo:EP1067 Rayquaza usando hiperrayo.png|Un [[Rayquaza]] usando Hiperrayo.
+Archivo:EP1205 Dragonite usando hiperrayo.png|[[Dragonite de Lance]] usando Hiperrayo.
+Archivo:EP1343 Mega-Dragonite usando hiperrayo.png|{{EnlaceHaEs|Dragonite de Ult/Unai|Mega-Dragonite de Ult|Mega-Dragonite de Unai}} usando Hiperrayo.
+Archivo:EE20 Machamp usando hiperrayo.png|[[Machamp]] de Ren usando Hiperrayo en el [[EE20]].
+Archivo:P01 Gengar usando hiperrayo.png|[[Gengar de Agatha]] usando Hiperrayo en la {{P2|01}}.
+Archivo:P04 Tyranitar usando hiperrayo.png|[[Tyranitar]] de [[Vicius]] usando Hiperrayo en la {{P2|04}}.
+Archivo:P05 Aerodactyl usando hiperrayo.png|Un [[Aerodactyl]] usando Hiperrayo en la {{P2|05}}.
+Archivo:P06 Dusclops usando hiperrayo.png|[[Dusclops]] de [[Butler]] usando Hiperrayo en la {{P2|06}}.
+Archivo:P07 Rayquaza usando hiperrayo.png|[[Rayquaza (séptima película)|Rayquaza]] usando Hiperrayo en la {{P2|07}}.
+Archivo:P08 Registeel usando hiperrayo.png|[[Gigantes legendarios (octava película)|Registeel]] usando Hiperrayo en la {{P2|08}}.
+Archivo:P09 Kyogre usando hiperrayo.png|[[Kyogre (novena película)|Kyogre]] usando Hiperrayo en la {{P2|09}}.
+Archivo:P10 Lickilicky utilizando hiperrayo (2).png|[[Lickilicky]] del [[barón Alberto]] usando Hiperrayo en la {{P2|10}}.
+Archivo:P14 Golurk usando hiperrayo.png|[[Golurk de Juanita]] usando Hiperrayo en la {{P2|14}}.
+Archivo:P15 Terrakion usando hiperrayo.png|[[Espadachines místicos (anime)|Terrakion]] usando Hiperrayo en la {{P2|15}}.
+Archivo:P16 Persian usando hiperrayo.png|Un [[Persian]] usando Hiperrayo en la {{P2|16}}.
+Archivo:P17 Yveltal usando hiperrayo.png|[[Yveltal (decimoséptima película)|Yveltal]] usando Hiperrayo en la {{P2|17}}.
+Archivo:P18 Mega-Rayquaza usando hiperrayo.png|[[Rayquaza (decimoctava película)|Mega-Rayquaza]] {{EnlaceHaEs|Pokémon variocolor|brillante|variocolor}} usando Hiperrayo en la {{P2|18}}.
+Archivo:P19 Mega-Salamence usando hiperrayo.png|[[Salamence|Mega-Salamence]] de [[Dohga y Ether]] usando Hiperrayo en la {{P2|19}}.
+Archivo:P20 Nidoking usando hiperrayo.png|Un [[Nidoking]] usando Hiperrayo en la {{P2|20}}.
+Archivo:PO03 Snorlax usando hiperrayo.png|[[Snorlax]] de [[Rojo (Pokémon: los orígenes)|Rojo]] usando Hiperrayo en el [[PO03]].
+Archivo:GEN04 Dragonite usando hiperrayo.png|[[Dragonite]] de [[Lance]] usando Hiperrayo en el [[GEN04]].
+Archivo:TAV01 Serperior usando hiperrayo.png|[[Serperior]] de [[Nanci]] usando Hiperrayo en el [[Pokémon Negro 2 y Pokémon Blanco 2 Tráiler animado|tráiler animado de N2B2]].
+Archivo:EGVB Staraptor usando hiperrayo.png|[[Staraptor]] usando Hiperrayo en [[El gran viaje de Bidoof]].
+</gallery>
+
+=== Variaciones del nombre ===
+;En Hispanoamérica
+*'''Hiperrayo''' (actual): llamado así en la mayoría de sus apariciones.
+*'''Superrayo''': llamado así en {{EP|408}} y en {{EP|392}}.
+
+== En el manga ==
+El movimiento '''Hiperrayo''', llamado así tanto en Hispanoamérica como en España, ha aparecido en varias ocasiones en el manga:
+
+<gallery widths="200px"> 
+Archivo:PMS024 Gyarados usando hiperrayo.jpg|[[Gyara|Gyarados de Misty]] usando Hiperrayo.
+Archivo:PMS088 Pokémon de Lance usando hiperrayo.png|[[Gyarados de Lance|Gyarados]] y [[Dragonair de Lance]] usando Hiperrayo.
+Archivo:PMS114 Gyarados usando hiperrayo.png|[[Gyarados de Silver/Plata]] usando Hiperrayo.
+Archivo:PMS209 Pokémon de Ruby.png|{{EnlaceHaEs|Nana|Mightyena de Ruby|Mightyena de Rubí}} usando Hiperrayo.
+Archivo:PMS280 Starmie usando hiperrayo.png|[[Starmie de Sird]] usando Hiperrayo.
+Archivo:PMS304 Swalot usando hiperrayo.jpg|Un [[Swalot]] de renta usando Hiperrayo.
+Archivo:PMS417 Alakazam vs Blissey.png|[[Blissey de Malta]] usando Hiperrayo.
+Archivo:PMS457 Dragonite usando hiperrayo.png|{{PMS|Dragonite de Lance}} usando Hiperrayo.
+Archivo:PMS496 Pokémon atacando.png|[[Lilligant]] del {{PMS|Trío Sombrío}} usando Hiperrayo.
+Archivo:PMS568 Gardevoir usando hiperrayo.png|[[Gardevoir de Diantha/Dianta (Pocket Monsters Special)|Gardevoir de {{NombreHaEs|Diantha|Dianta}}]] usando Hiperrayo.
+Archivo:PMSSM21 Hariyama y Bewear luchando contra los ultraentes.png|[[Bewear]] de {{PMS|Kaudan}} usando Hiperrayo.
+Archivo:PV021 Regice usando hiperrayo.png|Un [[Regice]] salvaje usando Hiperrayo en el [[PV021]].
+Archivo:MP12 Dialga y Dialga usando hiperrayo.png|[[Dialga (anime)|Dialga]] y [[Palkia (anime)|Palkia]] usando Hiperrayo en el [[MP12]].
+Archivo:MP14 Golurk usando hiperrayo.png|[[Golurk de Juanita]] usando Hiperrayo en el [[MP14]].
+Archivo:MP22 Gyarados usando hiperrayo.png|[[Gyarados]] de [[Fergus]] usando Hiperrayo en el [[MP22]].
+Archivo:ETP11 Gyarados usando hiperrayo.png|Varios [[Gyarados]] [[Pokémon salvaje|salvajes]] usando Hiperrayo en el [[ETP11]].
+Archivo:GB23 Tyranitar usando hiperrayo.png|Un [[Tyranitar]] utiliza Hiperrayo en el [[GB23]].
+Archivo:DPA24 Dragonite usando hiperrayo.png|[[Dragonite de Jun]] usando Hiperrayo en el [[DPA24]].
+Archivo:PT7-08 Mismagius usando hiperrayo.png|[[Mismagius]] de un [[Lily (Phantom Thief Pokémon 7)|recluta del Equipo Galaxia]] usando Hiperrayo en el [[PT7-08]].
+Archivo:PMZ10 Dragonite usando hiperrayo.png|[[Dragonite]] de [[Lance]] usando Hiperrayo en [[PMZ10]].
+Archivo:SP24 Dusclops usando hiperrayo.png|[[Dusclops de Timmy]] usando Hiperrayo en [[SP24]].
+</gallery>
+
+== En los productos ==
+En una de las figuras de [[Pokémon Gallery Figures]] se muestra a [[Dragonite]] usando '''Hiperrayo'''. 
+<gallery widths=150px">
+Archivo: Dragonite Pokémon Gallery Figures.jpg|Figura de [[Dragonite]] 
+</gallery >
+
+Y en la figura de [[Gyarados]] de [[Pokémon X First 4 Figures]] también se representa usando '''Hiperrayo'''. 
+<gallery widths="150px">
+Archivo:Gyarados First_4_Figures.jpg|Figura de [[Gyarados]] 
+</gallery >
+
+== Curiosidades ==
+* Es de los pocos ataques, junto con [[Fuerza Psíquica/Psíquico]], [[Pesadilla]], [[Aura Esfera/Esfera Aural]], [[Abismo Negro/Brecha Negra]], [[Megacuerno]], [[Hidrocañón]], [[Fuego Sagrado]] y [[Enfado]] que cambian su animación de {{DPPt}} a {{HGSS}}.
+* [[Dratini]] y [[Dragonair]] aprenden Hiperrayo por nivel, pero no pueden aprenderlo mediante la [[MT15]] hasta la [[tercera generación]].
+* Los Pokémon que pueden aprenderlo por [[MT]] generalmente son la última [[evolución]] o Pokémon que no tienen evolución.
+* A partir de la [[sexta generación]], el efecto de sonido de este ataque pasa a ser el que era en la [[Primera generación|primera]] y [[segunda generación]].
+
+== Similitudes ==
+* [[Anillo de Fuego/Anillo Ígneo]]
+* [[Rugido Temporal/Distorsión]]
+* [[Gigaimpacto]]
+* [[Hidrocañón]]
+* [[Planta Feroz]]
+* [[Romperrocas]]
+
+== En otros idiomas ==
+* '''Alemán:''' Hyperstrahl
+* '''Coreano:''' {{idioma|ko|파괴광선|Pagoe Gwangseon}}
+* '''Francés:''' Ultralaser
+* '''Italiano:''' Iper Raggio
+
+[[Categoría:Movimientos que obligan al usuario a descansar durante un turno]]
+
+[[de:Hyperstrahl]]
+[[en:Hyper Beam (move)]]
+[[fr:Ultralaser]]
+[[it:Iper Raggio]]
+[[ja:はかいこうせん]]
+[[zh:破坏光线（招式）]]
