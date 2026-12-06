@@ -1,8 +1,7 @@
 import { createHash } from "node:crypto"
-import { execFile } from "node:child_process"
+import { spawn } from "node:child_process"
 import { access, mkdir, readFile, rename, writeFile } from "node:fs/promises"
 import path from "node:path"
-import { promisify } from "node:util"
 
 export type Validacion<T> = { ok: true; valor: T } | { ok: false; motivo: string }
 export interface TareaLlm<T> {
@@ -24,7 +23,7 @@ export interface OpcionesLlm {
   dirCache?: string
 }
 
-const execFileP = promisify(execFile)
+const MAX_SALIDA = 10 * 1024 * 1024
 
 function claveLlm(modelo: string, instrucciones: string, entrada: unknown): string {
   return createHash("sha1")
@@ -67,6 +66,10 @@ function idDe(elemento: unknown): string | null {
   return null
 }
 
+function informarLoteFallido(modelo: string, numero: number, motivo: string): void {
+  console.error(`[${modelo}] lote ${numero} fallido: ${motivo.replace(/\s+/g, " ").trim().slice(0, 240)}`)
+}
+
 export async function ejecutarLlm<T>(
   instrucciones: string,
   tareas: TareaLlm<T>[],
@@ -93,6 +96,7 @@ export async function ejecutarLlm<T>(
       } else {
         errores.get(t.id)!.push(`${r.motivo} (${modelo})`)
         rechazadas.push(t)
+        return r.motivo
       }
     }
 
@@ -115,13 +119,24 @@ export async function ejecutarLlm<T>(
         throw new Error(`Prompt demasiado largo (${prompt.length} caracteres); reduce el lote`)
       }
 
-      let array = parsearArray(await ejecutar(modelo, prompt))
-      if (!array) array = parsearArray(await ejecutar(modelo, prompt))
+      let array: unknown[] | null = null
+      let ultimoError: string | undefined
+      for (let intento = 0; intento < 2 && !array; intento++) {
+        try {
+          array = parsearArray(await ejecutar(modelo, prompt))
+          ultimoError = undefined
+        } catch (error) {
+          ultimoError = error instanceof Error ? error.message : String(error)
+          for (const t of lote) errores.get(t.id)!.push(`${ultimoError} (${modelo})`)
+        }
+      }
+      const numeroLote = i / tamLote + 1
       if (!array) {
         for (const t of lote) {
-          errores.get(t.id)!.push(`JSON inválido (${modelo})`)
+          if (ultimoError === undefined) errores.get(t.id)!.push(`JSON inválido (${modelo})`)
           rechazadas.push(t)
         }
+        informarLoteFallido(modelo, numeroLote, ultimoError ?? "JSON inválido")
         continue
       }
 
@@ -130,16 +145,20 @@ export async function ejecutarLlm<T>(
         const id = idDe(el)
         if (id !== null && !porId.has(id)) porId.set(id, el)
       }
+      let motivoLote: string | undefined
       for (const t of lote) {
         if (!porId.has(t.id)) {
           errores.get(t.id)!.push(`sin respuesta (${modelo})`)
           rechazadas.push(t)
+          motivoLote ??= "sin respuesta"
           continue
         }
         const crudo = porId.get(t.id)
         await guardarCache(path.join(dirLlm, claveLlm(modelo, instrucciones, t.entrada) + ".json"), crudo)
-        evaluar(t, crudo)
+        const motivo = evaluar(t, crudo)
+        motivoLote ??= motivo
       }
+      if (motivoLote !== undefined) informarLoteFallido(modelo, numeroLote, motivoLote)
     }
     pendientes = rechazadas
   }
@@ -159,15 +178,71 @@ export async function ejecutarOpencode(modelo: string, prompt: string): Promise<
   }
   const cwd = path.resolve(process.cwd(), ".wikidex-cache", "llm-workdir")
   await mkdir(cwd, { recursive: true })
-  const promesa = execFileP(bin, ["run", "--model", modelo, prompt], {
-    cwd,
-    timeout: 300000,
-    maxBuffer: 10 * 1024 * 1024,
-    encoding: "utf8",
-    windowsHide: true,
+  return new Promise((resolve, reject) => {
+    const child = spawn(bin, ["run", "--model", modelo, prompt], {
+      cwd,
+      windowsHide: true,
+      // Opencode espera el fin de stdin antes de responder.
+      stdio: ["ignore", "pipe", "pipe"],
+    })
+    const stdout: Buffer[] = []
+    const stderr: Buffer[] = []
+    let terminado = false
+
+    const fallar = (error: Error) => {
+      if (terminado) return
+      terminado = true
+      clearTimeout(timer)
+      reject(error)
+      if (child.pid !== undefined) {
+        if (process.platform === "win32") {
+          const taskkill = spawn("taskkill", ["/PID", String(child.pid), "/T", "/F"], {
+            stdio: "ignore",
+            windowsHide: true,
+          })
+          taskkill.on("error", () => child.kill("SIGKILL"))
+          taskkill.once("exit", (codigo) => {
+            if (codigo !== 0) child.kill("SIGKILL")
+          })
+          taskkill.unref()
+        } else {
+          child.kill("SIGKILL")
+        }
+      }
+      child.stdout.destroy()
+      child.stderr.destroy()
+      child.unref()
+    }
+    const timer = setTimeout(() => fallar(new Error("opencode no respondió en 300 s")), 300000)
+
+    for (const [nombre, stream, chunks] of [
+      ["stdout", child.stdout, stdout],
+      ["stderr", child.stderr, stderr],
+    ] as const) {
+      let bytes = 0
+      stream.on("data", (chunk: Buffer) => {
+        if (terminado) return
+        bytes += chunk.length
+        if (bytes > MAX_SALIDA) {
+          fallar(new Error(`opencode superó el límite de 10 MB en ${nombre}`))
+          return
+        }
+        chunks.push(chunk)
+      })
+    }
+
+    child.on("error", fallar)
+    child.once("close", (codigo, senal) => {
+      if (terminado) return
+      terminado = true
+      clearTimeout(timer)
+      if (codigo === 0) {
+        resolve(Buffer.concat(stdout).toString("utf8"))
+      } else {
+        const ultimasLineas = Buffer.concat(stderr).toString("utf8").trimEnd().split(/\r?\n/).slice(-5).join("\n")
+        const motivo = senal ? `señal ${senal}` : `código ${codigo}`
+        reject(new Error([`opencode terminó con ${motivo}`, ultimasLineas].filter(Boolean).join("\n")))
+      }
+    })
   })
-  // Sin esto, opencode espera a que se cierre stdin y no responde nunca.
-  promesa.child.stdin?.end()
-  const { stdout } = await promesa
-  return stdout
 }
