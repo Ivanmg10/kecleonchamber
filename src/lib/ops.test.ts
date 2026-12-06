@@ -27,7 +27,7 @@ test("validarOps rechaza juego desconocido, tipo raro, clave con mayúsculas o l
   assert.equal(validarOps([{ ...buena, clave: "Poción" }]).ok, false)
   assert.equal(validarOps([{ ...buena, clave: "A" }]).ok, false)
   assert.equal(validarOps([{ ...buena, clave: "" }]).ok, false)
-  assert.equal(validarOps([{ ...buena, clave: "a".repeat(81) }]).ok, false)
+  assert.equal(validarOps([{ ...buena, clave: "a".repeat(121) }]).ok, false)
   assert.equal(validarOps([{ ...buena, valor: "true" }]).ok, false)
   assert.equal(validarOps([{ ...buena, valor: 1 }]).ok, false)
   assert.equal(validarOps([null]).ok, false)
@@ -38,4 +38,10 @@ test("validarOps quita campos de más", () => {
   const r = validarOps([{ ...buena, extra: "x" }])
   assert.ok(r.ok)
   if (r.ok) assert.deepEqual(r.ops, [buena])
+})
+
+test("validarOps admite claves de 120 caracteres y marcas del lugar con el slug más largo", () => {
+  const slug = "guarida-magma-pokemon-rubi-y-pokemon-rubi-omega-guarida-aqua-pokemon-zafiro-y-pokemon-esmeralda"
+  assert.equal(validarOps([{ ...buena, clave: "a".repeat(120) }]).ok, true)
+  assert.equal(validarOps([{ ...buena, tipo: "recogido", clave: `${slug}-99` }]).ok, true)
 })

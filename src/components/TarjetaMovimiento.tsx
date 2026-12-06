@@ -6,15 +6,15 @@ import { CLASES, TIPOS } from "@/lib/nombres"
 import { SIMBOLO_CLASE } from "@/lib/catsym"
 import s from "./TarjetaMovimiento.module.css"
 
-type Props = { mov: MovFila; juego: ClaveJuego; izquierda?: { rotulo: string; valor: string }; nota?: string }
+type Props = { mov: MovFila; juego: ClaveJuego; izquierda?: { rotulo: string; valor: string }; nota?: string; href?: string }
 
-export default function TarjetaMovimiento({ mov, juego, izquierda, nota }: Props) {
+export default function TarjetaMovimiento({ mov, juego, izquierda, nota, href }: Props) {
   const tipo = TIPOS[mov.tipo]
   const style = { "--t": tipo.color, "--sym": `url("${SIMBOLO_CLASE[mov.clase]}")` } as CSSProperties
 
   return (
     <li className={s.tarjeta} style={style}>
-      <Link href={`/${juego}/movimientos/${mov.slug}`} className={s.enlace}>
+      <Link href={href ?? `/${juego}/movimientos/${mov.slug}`} className={s.enlace}>
         {izquierda && <span className={s.pre}><small>{izquierda.rotulo}</small>{izquierda.valor}</span>}
         <span className={s.nombre}><b>{mov.nombre}</b><small>{tipo.nombre} · {CLASES[mov.clase]}</small></span>
         <span className={s.numeros}>

@@ -6,6 +6,7 @@ import s from "./CabeceraRegistro.module.css"
 type Props = {
   escenario: ReactNode
   tipo?: Tipo
+  variante?: "dex" | "move" | "map" | "shadow" | "item"
   titulo: string
   secundaria: string
   chips?: ReactNode
@@ -18,11 +19,15 @@ type Props = {
 }
 
 export default function CabeceraRegistro({
-  escenario, tipo, titulo, secundaria, chips, descripcion, datos, datosEnCompanero, numero, rotuloNumero, ariaNumero,
+  escenario, tipo, variante = tipo ? "move" : "dex", titulo, secundaria, chips, descripcion, datos,
+  datosEnCompanero, numero, rotuloNumero, ariaNumero,
 }: Props) {
+  const cabecera = [s.head, variante === "map" && s.place, datosEnCompanero && s.datosEnCompanero]
+    .filter(Boolean).join(" ")
+  const escenarioClase = variante === "item" ? `${s.dex} ${s.item}` : s[variante]
   return (
-    <section className={datosEnCompanero ? `${s.head} ${s.datosEnCompanero}` : s.head}>
-      <div className={`${s.stage} ${tipo ? s.move : s.dex}`}
+    <section className={cabecera}>
+      <div className={`${s.stage} ${escenarioClase}`}
         style={tipo ? { "--t": TIPOS[tipo].color } as CSSProperties : undefined}>
         {escenario}
       </div>

@@ -4,6 +4,7 @@ import { useId, useSyncExternalStore } from "react"
 import Link from "next/link"
 import type { ClaveJuego } from "@/lib/juegos"
 import { CLAVE_RECIENTES, delJuego, leerRecientes } from "@/lib/recientes"
+import Icono from "./Icono"
 import Sprite from "./Sprite"
 import s from "./Recientes.module.css"
 
@@ -38,7 +39,10 @@ export default function Recientes({ juego }: { juego: ClaveJuego }) {
       <ul className={s.lista} aria-labelledby={id} role="list">
         {recientes.map(({ href, nombre, icono }) => (
           <li key={href}>
-            <Link href={href}><Sprite src={icono} alt="" tam={32} /><b>{nombre}</b></Link>
+            <Link href={href}>
+              {icono === "lugar" ? <Icono nombre="lugar" /> : <Sprite src={icono} alt="" tam={32} />}
+              <b>{nombre}</b>
+            </Link>
           </li>
         ))}
       </ul>

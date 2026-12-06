@@ -1,6 +1,6 @@
 import assert from "node:assert/strict"
 import { test } from "node:test"
-import { nombreGrupoHuevo, numero3, ORDEN_TIPOS, TIPOS, tiposDeGen } from "./nombres"
+import { cifra, nombreGrupoHuevo, numero3, ORDEN_TIPOS, precio, TIPOS, tiposDeGen } from "./nombres"
 
 test("los tipos siguen el catálogo y su disponibilidad por generación", () => {
   assert.deepEqual(tiposDeGen(2), ORDEN_TIPOS)
@@ -15,4 +15,10 @@ test("formatea el número nacional y conserva las claves de grupo desconocidas",
   assert.equal(numero3(1024), "#1024")
   assert.equal(nombreGrupoHuevo("agua-1"), "Agua 1")
   assert.equal(nombreGrupoHuevo("otro-grupo"), "otro-grupo")
+})
+
+test("formatea cifras de cuatro o más dígitos y precios en español", () => {
+  assert.equal(cifra(1400), "1.400")
+  assert.equal(cifra(15000), "15.000")
+  assert.equal(precio(3000, "pm"), "3.000 ₽")
 })

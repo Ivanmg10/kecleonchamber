@@ -12,6 +12,7 @@
   font-size:14px; text-decoration:none; transition:border-color .15s,background-color .15s,transform .2s;
 }
 .lista b { font-weight:600; overflow-wrap:anywhere }
+.lista a > :global(.ic) { width:24px; height:24px; margin:4px; color:var(--mut) }
 .lista a:hover { background:var(--panel2); border-color:var(--mut) }
 .lista a:hover b { color:var(--ed-text) }
 @media (max-height:480px) {

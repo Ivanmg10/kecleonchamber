@@ -9,7 +9,7 @@ export interface Op {
 }
 
 const TIPOS: readonly string[] = ["captura", "vencido", "recogido"]
-const CLAVE = /^[a-z0-9-]{1,80}$/
+const CLAVE = /^[a-z0-9-]{1,120}$/
 
 export function esOp(x: unknown): x is Op {
   if (typeof x !== "object" || x === null) return false
@@ -22,7 +22,7 @@ export function esOp(x: unknown): x is Op {
   )
 }
 
-/** De 1 a 200 operaciones, cada una con juego del catálogo, tipo del enum, clave `[a-z0-9-]{1,80}` y valor booleano. */
+/** De 1 a 200 operaciones, cada una con juego del catálogo, tipo del enum, clave `[a-z0-9-]{1,120}` y valor booleano. */
 export function validarOps(x: unknown): { ok: true; ops: Op[] } | { ok: false; motivo: string } {
   if (!Array.isArray(x) || x.length === 0) return { ok: false, motivo: "hace falta al menos una operación" }
   if (x.length > 200) return { ok: false, motivo: "demasiadas operaciones (máximo 200)" }

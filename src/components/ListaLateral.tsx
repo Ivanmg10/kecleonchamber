@@ -1,28 +1,41 @@
+import { Fragment } from "react"
 import Link from "next/link"
 import type { ClaveJuego } from "@/lib/juegos"
-import type { FilaDex } from "@/lib/pokemon"
-import { numero3 } from "@/lib/nombres"
-import { iconoMenu } from "@/lib/sprites"
 import CentrarActual from "./CentrarActual"
+import Icono from "./Icono"
+import Sprite from "./Sprite"
 import s from "./ListaLateral.module.css"
 
-type Props = { juego: ClaveJuego; filas: FilaDex[]; actual: string }
+export type FilaLateral = {
+  clave: string
+  href: string
+  nombre: string
+  icono?: string | "lugar"
+  numero?: string
+  grupo?: string
+}
 
-export default function ListaLateral({ juego, filas, actual }: Props) {
+type Props = { etiqueta: string; filas: FilaLateral[]; actual: string; juego: ClaveJuego }
+
+export default function ListaLateral({ etiqueta, juego, filas, actual }: Props) {
   return (
-    <nav className={s.lista} aria-label="Pokédex nacional">
+    <nav className={s.lista} aria-label={etiqueta}>
       <CentrarActual actual={actual} juego={juego} />
-      <h2>Pokédex nacional <span>{filas.length}</span></h2>
+      <h2>{etiqueta} <span>{filas.length}</span></h2>
       <ul role="list">
-        {filas.map(({ slug, especie, nacional, nombre }) => (
-          <li key={especie}>
-            <Link href={`/${juego}/pokemon/${slug}`} prefetch={false}
-              aria-current={especie === actual ? "page" : undefined}>
-              <img className="px" src={iconoMenu(nacional, juego)} width={32} height={32} alt="" loading="lazy" />
-              <span className={s.numero}>{numero3(nacional)}</span>
-              <span className={s.nombre}>{nombre}</span>
-            </Link>
-          </li>
+        {filas.map(({ clave, href, nombre, icono, numero, grupo }, i) => (
+          <Fragment key={clave}>
+            {grupo && grupo !== filas[i - 1]?.grupo && <li className={s.gr}>{grupo}</li>}
+            <li>
+              <Link href={href} prefetch={false} aria-current={clave === actual ? "page" : undefined}
+                className={numero === undefined ? s.sinNumero : undefined}>
+                {icono === "lugar" ? <Icono nombre="lugar" /> :
+                  icono ? <Sprite src={icono} tam={32} alt="" /> : <span aria-hidden="true" />}
+                {numero !== undefined && <span className={s.numero}>{numero}</span>}
+                <span className={s.nombre}>{nombre}</span>
+              </Link>
+            </li>
+          </Fragment>
         ))}
       </ul>
     </nav>

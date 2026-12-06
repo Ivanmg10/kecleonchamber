@@ -448,7 +448,8 @@ export async function extraerLugares(op: OpcionesExtraccionLugares = {}): Promis
     lugar.mapa = mapa ? rutas.get(mapa) ?? null : null
     const juegos = juegosDelLugar.filter((juego) => CAMPOS.some((campo) => !esMarca(lugar[campo][juego])))
     indice.push({
-      slug: lugar.slug, nombre: lugar.nombre, tipo: lugar.tipo, regiones: lugar.regiones,
+      slug: lugar.slug, nombre: lugar.nombre, titulo: lugar.titulo, nombreHispano: lugar.nombreHispano,
+      tipo: lugar.tipo, regiones: lugar.regiones,
       juegos: juegos.length ? juegos : juegosDelLugar, imagen: lugar.imagen,
     })
   }

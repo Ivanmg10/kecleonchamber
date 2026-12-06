@@ -1,4 +1,5 @@
-import type { Clase, Gen, Metodo, Tipo } from "@data/tipos"
+import type { Cana, Clase, Gen, Metodo, MetodoEncuentro, MetodoObjeto, Momento, Moneda, Tipo, TipoLugar } from "@data/tipos"
+import type { NombreIcono } from "@/components/Icono"
 
 export const TIPOS: Record<Tipo, { nombre: string; color: string; tinta: string }> = {
   normal: { nombre: "Normal", color: "#A8A878", tinta: "#111511" },
@@ -71,3 +72,74 @@ export const ORDINALES: Record<Gen, string> = {
 }
 
 export const numero3 = (n: number): string => `#${String(n).padStart(3, "0")}`
+
+export const METODOS_ENCUENTRO: Record<MetodoEncuentro, { texto: string; icono: NombreIcono }> = {
+  hierba: { texto: "En la hierba", icono: "hierba" },
+  "hierba-oscura": { texto: "En la hierba oscura", icono: "hierbaOscura" },
+  "hierba-movimiento": { texto: "Cuando la hierba se mueve", icono: "hierbaMovimiento" },
+  caminando: { texto: "Caminando", icono: "caminando" },
+  surfeando: { texto: "Surfeando", icono: "surf" },
+  "surfeando-sombra": { texto: "Surfeando en la sombra del agua", icono: "surfSombra" },
+  pescando: { texto: "Pescando", icono: "cana" },
+  "pescando-sombra": { texto: "Pescando en la sombra del agua", icono: "canaSombra" },
+  buceando: { texto: "Buceando", icono: "buceo" },
+  "nube-polvo": { texto: "En nube de polvo", icono: "polvo" },
+  charcos: { texto: "En los charcos", icono: "charco" },
+  aire: { texto: "Por el aire", icono: "aire" },
+  "claro-oculto": { texto: "Claro oculto", icono: "claro" },
+  "golpe-cabeza": { texto: "Con Golpe Cabeza", icono: "arbol" },
+  "golpe-roca": { texto: "Con Golpe Roca", icono: "roca" },
+  pokeradar: { texto: "Pokéradar", icono: "radar" },
+  manada: { texto: "En manada", icono: "manada" },
+  especial: { texto: "Pokémon especiales", icono: "especial" },
+  regalo: { texto: "Regalado", icono: "regalo" },
+  intercambio: { texto: "Intercambiando", icono: "intercambio" },
+  fosil: { texto: "Reviviendo un fósil", icono: "fosil" },
+  "pokemon-de-n": { texto: "Pokémon de N", icono: "corona" },
+  "interior-gimnasio": { texto: "En el gimnasio", icono: "gimnasio" },
+  "poke-espacio": { texto: "Poké espacio", icono: "pokeEspacio" },
+}
+
+export const METODOS_OBJETO: Record<MetodoObjeto, { texto: string; icono: NombreIcono }> = {
+  suelo: { texto: "En el suelo", icono: "suelo" },
+  oculto: { texto: "Oculto", icono: "oculto" },
+  tienda: { texto: "Tienda", icono: "tienda" },
+  regalo: { texto: "Regalo", icono: "regalo" },
+  canje: { texto: "Canje", icono: "canje" },
+  premio: { texto: "Premio", icono: "premio" },
+  salvaje: { texto: "Lo lleva un Pokémon salvaje", icono: "hierba" },
+  recogida: { texto: "Recogida", icono: "recogida" },
+  evento: { texto: "Evento", icono: "evento" },
+  otro: { texto: "Otro", icono: "lugar" },
+}
+
+export const CANAS: Record<Cana, { texto: string; sprite: string }> = {
+  vieja: { texto: "Caña vieja", sprite: "old-rod" },
+  buena: { texto: "Caña buena", sprite: "good-rod" },
+  super: { texto: "Supercaña", sprite: "super-rod" },
+}
+
+export const MOMENTOS: Record<Momento, string> = { manana: "Mañana", dia: "Día", noche: "Noche" }
+
+export const TIPOS_LUGAR: Record<TipoLugar, { singular: string; plural: string }> = {
+  ruta: { singular: "Ruta", plural: "Rutas" },
+  ciudad: { singular: "Ciudad", plural: "Ciudades" },
+  pueblo: { singular: "Pueblo", plural: "Pueblos" },
+  bosque: { singular: "Bosque", plural: "Bosques" },
+  cueva: { singular: "Cueva", plural: "Cuevas" },
+  isla: { singular: "Isla", plural: "Islas" },
+  edificio: { singular: "Edificio", plural: "Edificios" },
+  gimnasio: { singular: "Gimnasio", plural: "Gimnasios" },
+  otro: { singular: "Lugar", plural: "Otros" },
+}
+
+const formatoCifra = new Intl.NumberFormat("es-ES", { useGrouping: "always" })
+const SIMBOLOS_MONEDA: Record<Moneda, string> = { pm: "₽", pb: "PB", pv: "PV", fichas: "fichas" }
+
+export function cifra(n: number): string {
+  return formatoCifra.format(n)
+}
+
+export function precio(n: number, moneda: Moneda): string {
+  return `${cifra(n)} ${SIMBOLOS_MONEDA[moneda]}`
+}
