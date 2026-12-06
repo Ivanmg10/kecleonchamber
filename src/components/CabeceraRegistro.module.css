@@ -1,0 +1,51 @@
+.head {
+  display:grid; grid-template-columns:160px minmax(0,1fr) auto; gap:8px 28px;
+  align-items:start; padding:24px 28px 34px; border-radius:var(--r-lg) var(--r-lg) 0 0;
+  background:var(--ed-wash); transition:background-color .25s ease-out;
+  mask:linear-gradient(#000 0 0) top/100% calc(100% - 10px) no-repeat,var(--teeth) bottom/20px 10px repeat-x;
+}
+.stage {
+  position:relative; display:grid; place-items:center; width:160px; height:160px;
+  border-radius:var(--r-lg);
+}
+.stage > :global(.px), .stage > :global(.px-miss) { max-width:100%; max-height:100% }
+.dex {
+  border:1px solid color-mix(in srgb,var(--ed) 40%,transparent);
+  background:radial-gradient(circle at 50% 42%,color-mix(in srgb,var(--ed) 26%,transparent),transparent 68%),
+    radial-gradient(color-mix(in srgb,var(--ink) 9%,transparent) 1px,transparent 1.2px) 0 0/6px 6px,
+    color-mix(in srgb,var(--ground) 55%,var(--ed-wash));
+  box-shadow:inset 0 0 0 5px color-mix(in srgb,var(--ground) 35%,transparent);
+}
+.move { background:color-mix(in srgb,var(--t) 26%,var(--ground)); border:1px solid color-mix(in srgb,var(--t) 50%,transparent) }
+.move > :global(.ic) { width:72px; height:72px; stroke-width:1.4; color:var(--t) }
+.main { min-width:0; overflow-wrap:anywhere }
+.head h1 { margin:6px 0 0; font:800 52px/1 var(--head); letter-spacing:-.025em }
+.sub { margin:8px 0 0; color:var(--mut) }
+.desc { margin:8px 0 0; max-width:60ch }
+.chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:12px }
+.facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(110px,100%),1fr)); gap:12px 24px; margin:18px 0 0 }
+.facts dt { font-size:13px; color:var(--mut) }
+.facts dd { margin:2px 0 0; font-weight:600 }
+.catno {
+  margin:0; display:flex; flex-direction:column; align-items:flex-end;
+  font:400 72px/.9 var(--mono); letter-spacing:-.05em; color:var(--ed-text);
+}
+.catno small { margin-top:8px; font:600 13px var(--text); letter-spacing:0; color:var(--mut) }
+@media (max-width:760px) {
+  .head { grid-template-columns:96px minmax(0,1fr); padding:16px 16px 30px; gap:4px 16px }
+  .stage { width:96px; height:96px }
+  .head h1 { font-size:36px }
+  .catno { grid-column:2; grid-row:1; justify-self:end; font-size:40px }
+  .catno small { display:none }
+  .main { grid-column:1/-1 }
+}
+@media (max-height:480px) {
+  .head { grid-template-columns:auto minmax(0,1fr) auto; align-items:center; padding:6px 12px 18px; gap:0 12px }
+  .stage { width:64px; height:64px }
+  .move > :global(.ic) { width:48px; height:48px }
+  .main { grid-column:auto }
+  .head h1 { margin:0; font-size:24px }
+  .sub, .desc, .facts, .catno small { display:none }
+  .chips { margin-top:4px }
+  .catno { grid-column:auto; grid-row:auto; font-size:26px }
+}

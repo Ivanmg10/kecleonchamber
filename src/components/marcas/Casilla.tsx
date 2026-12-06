@@ -5,9 +5,9 @@ import { useMarcas } from "./MarcasProvider"
 import type { TipoMarca } from "@/lib/ops"
 import s from "./Casilla.module.css"
 
-type Props = { tipo: TipoMarca; clave: string; etiqueta: string }
+type Props = { tipo: TipoMarca; clave: string; etiqueta: string; bola?: boolean }
 
-export default function Casilla({ tipo, clave, etiqueta }: Props) {
+export default function Casilla({ tipo, clave, etiqueta, bola }: Props) {
   const id = useId()
   const { tiene, marcar } = useMarcas()
   return (
@@ -20,11 +20,11 @@ export default function Casilla({ tipo, clave, etiqueta }: Props) {
         checked={tiene(tipo, clave)}
         onChange={(e) => marcar(tipo, clave, e.target.checked)}
       />
-      <label className={s.box} htmlFor={id}>
+      <label className={bola ? s.ball : s.box} htmlFor={id}>
         <i>
-          <svg viewBox="0 0 24 24" aria-hidden="true">
+          {!bola && <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" strokeWidth="3" />
-          </svg>
+          </svg>}
         </i>
       </label>
     </>

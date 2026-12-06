@@ -1,0 +1,19 @@
+.statbox { margin:0; border:1px solid var(--rule); border-radius:var(--r); background:var(--panel) }
+.fila {
+  display:grid; grid-template-columns:minmax(0,96px) minmax(0,1fr); gap:12px; align-items:center;
+  padding:10px 16px; border-bottom:1px solid var(--rule); font-size:15px;
+}
+.fila:last-child { border-bottom:0 }
+.fila dd {
+  display:grid; grid-template-columns:48px minmax(0,1fr); align-items:center; gap:12px;
+  margin:0; text-align:right; font:16px var(--mono);
+}
+.zb {
+  position:relative; display:block; height:8px; overflow:hidden;
+  background:color-mix(in srgb,var(--ink) 14%,transparent);
+  mask:var(--zz) repeat-x 0 0/16px 8px;
+}
+.zb i {
+  position:absolute; inset:0 auto 0 0; width:var(--w); background:var(--ed);
+  transition:width .6s cubic-bezier(.22,1,.36,1);
+}

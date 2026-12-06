@@ -1,0 +1,98 @@
+import { Fragment, type CSSProperties } from "react"
+import Link from "next/link"
+import type { Condicion } from "@data/tipos"
+import type { ClaveJuego } from "@/lib/juegos"
+import type { TarjetaEvo, VistaEvo } from "@/lib/pokemon"
+import { numero3 } from "@/lib/nombres"
+import { iconoObjeto, spriteGenerico, spriteJuego } from "@/lib/sprites"
+import ChipTipo from "./ChipTipo"
+import Icono from "./Icono"
+import Sprite from "./Sprite"
+import s from "./Evolucion.module.css"
+
+type Props = { vista: VistaEvo; juego: ClaveJuego; actual: string }
+
+function Tarjeta({ tarjeta, juego, actual }: Omit<Props, "vista"> & { tarjeta: TarjetaEvo }) {
+  const { slug, nacional, nombre, sprite, tipos } = tarjeta
+  return (
+    <Link className={s.tarjeta} href={`/${juego}/pokemon/${slug}`}
+      aria-current={slug === actual ? "page" : undefined}>
+      <Sprite src={spriteJuego(sprite, juego)} respaldo={spriteGenerico(sprite)} alt="" tam={128} className={s.sprite} />
+      <span className={s.nombre}><b>{nombre}</b><small>{numero3(nacional)}</small></span>
+      {tipos.length > 0 && (
+        <span className={s.tipos}>{tipos.map((tipo) => <ChipTipo key={tipo} tipo={tipo} pequeno />)}</span>
+      )}
+    </Link>
+  )
+}
+
+function Requisito({ condicion }: { condicion: Condicion }) {
+  const { objeto, momento, texto } = condicion
+  return (
+    <small className={s.condicion}>
+      {objeto?.sprite && <Sprite src={iconoObjeto(objeto.sprite)} alt="" tam={30} />}
+      {momento && (
+        <span className={s.momento} role="img" aria-label={momento === "dia" ? "Día" : "Noche"}>
+          <Icono nombre={momento === "dia" ? "sol" : "luna"} />
+        </span>
+      )}
+      {texto}
+    </small>
+  )
+}
+
+export default function Evolucion({ vista, juego, actual }: Props) {
+  const { etapas } = vista
+  const tarjeta = (t: TarjetaEvo) => <Tarjeta key={t.slug} tarjeta={t} juego={juego} actual={actual} />
+  const [base, ramas] = etapas
+
+  if (vista.modo === "estrella" && etapas.length === 2 && base.length === 1 && ramas.length >= 5) {
+    const radio = 210
+    const direcciones = ramas.map((_, i) => {
+      const angulo = i / ramas.length * 2 * Math.PI - Math.PI / 2
+      return { x: Math.cos(angulo), y: Math.sin(angulo) }
+    })
+
+    return (
+      <div className={s.evo}>
+        <div className={s.estrella}>
+          <div className={s.centro}>{tarjeta(base[0])}</div>
+          <svg className={s.rayos} viewBox="-260 -260 520 520" aria-hidden="true">
+            {direcciones.map(({ x, y }, i) => (
+              <line key={ramas[i].slug} x1={x * 70} y1={y * 70} x2={x * (radio - 80)} y2={y * (radio - 80)} />
+            ))}
+          </svg>
+          {ramas.map((rama, i) => (
+            <div className={s.satelite} key={rama.slug}
+              style={{ "--x": `${direcciones[i].x * radio}px`, "--y": `${direcciones[i].y * radio}px` } as CSSProperties}>
+              {tarjeta(rama)}
+              {rama.condicion && <Requisito condicion={rama.condicion} />}
+            </div>
+          ))}
+        </div>
+      </div>
+    )
+  }
+
+  return (
+    <div className={s.evo}>
+      <div className={s.fila}>
+        {etapas.map((etapa, i) => (
+          <Fragment key={i}>
+            {i > 0 && (
+              <div className={s.columna}>
+                {etapa.map(({ slug, condicion }) => (
+                  <div className={s.flecha} key={slug}>
+                    <Icono nombre="flecha" />
+                    {condicion && <Requisito condicion={condicion} />}
+                  </div>
+                ))}
+              </div>
+            )}
+            <div className={s.columna}>{etapa.map(tarjeta)}</div>
+          </Fragment>
+        ))}
+      </div>
+    </div>
+  )
+}

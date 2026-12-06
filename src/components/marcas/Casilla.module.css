@@ -5,3 +5,15 @@
 .chk:checked + .box i{background:var(--ed);border-color:var(--ed)}
 .chk:checked + .box i svg{opacity:1}
 .chk:focus-visible + .box i{outline:2px solid var(--ink);outline-offset:2px}
+.ball { display:grid; place-items:center; width:44px; height:44px; cursor:pointer; flex:none }
+.ball i {
+  width:18px; height:18px; border-radius:50%; border:1.5px solid var(--mut);
+  background:linear-gradient(transparent 45%,var(--mut) 45% 55%,transparent 55%);
+  transition:transform .2s;
+}
+.ball:hover i { border-color:var(--ink) }
+.chk:checked + .ball i {
+  border-color:var(--ed); background:linear-gradient(var(--ed) 45%,var(--ink) 45% 55%,var(--panel) 55%);
+}
+.chk:focus-visible + .ball i { outline:2px solid var(--ink); outline-offset:2px }
+@media (prefers-reduced-motion:no-preference) { .ball:hover i { transform:rotate(-20deg) } }

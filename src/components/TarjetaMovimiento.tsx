@@ -1,0 +1,28 @@
+import type { CSSProperties } from "react"
+import Link from "next/link"
+import type { ClaveJuego } from "@/lib/juegos"
+import type { MovFila } from "@/lib/pokemon"
+import { CLASES, TIPOS } from "@/lib/nombres"
+import { SIMBOLO_CLASE } from "@/lib/catsym"
+import s from "./TarjetaMovimiento.module.css"
+
+type Props = { mov: MovFila; juego: ClaveJuego; izquierda?: { rotulo: string; valor: string } }
+
+export default function TarjetaMovimiento({ mov, juego, izquierda }: Props) {
+  const tipo = TIPOS[mov.tipo]
+  const style = { "--t": tipo.color, "--sym": `url("${SIMBOLO_CLASE[mov.clase]}")` } as CSSProperties
+
+  return (
+    <li className={s.tarjeta} style={style}>
+      <Link href={`/${juego}/movimientos/${mov.slug}`} className={s.enlace}>
+        {izquierda && <span className={s.pre}><small>{izquierda.rotulo}</small>{izquierda.valor}</span>}
+        <span className={s.nombre}><b>{mov.nombre}</b><small>{tipo.nombre} · {CLASES[mov.clase]}</small></span>
+        <span className={s.numeros}>
+          <span><small>Pot.</small> {mov.potencia ?? "—"}</span>{" · "}
+          <span><small>Prec.</small> {mov.precision ?? "—"}</span>{" · "}
+          <span><small>PP</small> {mov.pp ?? "—"}</span>
+        </span>
+      </Link>
+    </li>
+  )
+}

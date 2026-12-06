@@ -1,0 +1,6 @@
+.type {
+  display:inline-flex; align-items:center; height:24px; padding:0 10px;
+  border-radius:var(--r-sm); font:600 12px/1 var(--text);
+  background:var(--t); color:var(--t-ink); white-space:nowrap;
+}
+.pequeno { height:20px; padding:0 7px; font-size:11px }
