@@ -30,8 +30,11 @@ export function numeroMt(slug: string, k: ClaveJuego, mt: MtJson): string | null
   return grupo ? mt[grupo].find(([, movimiento]) => movimiento === slug)?.[0] ?? null : null
 }
 
-export const ppMax = (pp: number) => Math.floor((pp * 8) / 5)
+export function ppMax(pp: number, gen: number): number {
+  return gen <= 2 ? pp + 3 * Math.min(7, Math.floor(pp / 5)) : Math.floor((pp * 8) / 5)
+}
 
 export function efectoEn(efecto: Movimiento["efecto"], gen: number): string | null {
-  return efecto.find(({ desde, hasta }) => desde <= gen && (hasta === null || gen <= hasta))?.texto ?? null
+  const tramos = efecto.filter(({ desde, hasta }) => desde <= gen && (hasta === null || gen <= hasta))
+  return tramos.length ? tramos.map(({ texto }) => texto).join(" ") : null
 }

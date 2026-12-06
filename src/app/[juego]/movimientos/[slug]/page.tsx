@@ -99,15 +99,16 @@ export default async function PaginaMovimiento({ params }: Props) {
     { dt: "Clase", dd: CLASES[datos.clase] },
     { dt: "Potencia", dd: datos.potencia ?? "—" },
     { dt: "Precisión", dd: datos.precision ?? "—" },
-    { dt: "PP", dd: datos.pp == null ? "—" : `${datos.pp} (máx. ${ppMax(datos.pp)})` },
+    { dt: "PP", dd: datos.pp == null ? "—" : `${datos.pp} (máx. ${ppMax(datos.pp, gen)})` },
   ] : []
-  if (codigo) atributos.push({ dt: "MT", dd: codigo })
+  if (codigo) atributos.push({ dt: codigo.startsWith("MO") ? "MO" : "MT", dd: codigo })
 
   return (
     <main className={s.page}>
       <Disponible juegos={juegosDe(mov.generacion)} />
       {icono && <AnotarReciente reciente={{ juego: clave, href: `/${clave}/movimientos/${slug}`, nombre, icono }} />}
       <CabeceraRegistro
+        datosEnCompanero
         escenario={datos && icono && <Sprite src={icono} alt={`MT de tipo ${TIPOS[datos.tipo].nombre}`} tam={120} />}
         tipo={datos?.tipo} titulo={nombre} secundaria={`Movimiento · ${ORDINALES[mov.generacion]} generación`}
         chips={datos && <ChipTipo tipo={datos.tipo} />} descripcion={efectoEn(mov.efecto, gen) ?? undefined} datos={atributos}

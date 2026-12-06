@@ -8,7 +8,7 @@ export function juegosDe(generacion: number): ClaveJuego[] {
   return JUEGOS.filter(({ gen }) => generacion <= gen).map(({ clave }) => clave)
 }
 
-export type FilaDex = { slug: string; nacional: number; nombre: string; tipos: Tipo[] }
+export type FilaDex = { slug: string; especie: string; nacional: number; nombre: string; tipos: Tipo[] }
 
 function tiposEn(p: PokemonIndice, gen: Gen): Tipo[] {
   const datos = p.porGen[gen]
@@ -20,7 +20,18 @@ export function pokedexDe(indice: PokemonIndice[], k: ClaveJuego): FilaDex[] {
   return indice
     .filter((p) => p.slug === p.especie && p.nacional <= MAX_NACIONAL[gen])
     .sort((a, b) => a.nacional - b.nacional)
-    .map((p) => ({ slug: p.slug, nacional: p.nacional, nombre: p.nombre, tipos: tiposEn(p, gen) }))
+    .map((p) => ({ slug: p.slug, especie: p.especie, nacional: p.nacional, nombre: p.nombre, tipos: tiposEn(p, gen) }))
+}
+
+function noDisponibleEn(p: Pokemon, k: ClaveJuego): boolean {
+  const aprendizaje = enJuego(p.movimientos, k)
+  return esMarca(aprendizaje) && aprendizaje.estado === "no_disponible"
+}
+
+export function formaDelJuego(base: Pokemon, formas: Pokemon[], k: ClaveJuego): string {
+  if (!noDisponibleEn(base, k)) return base.slug
+  const disponibles = formas.filter((forma) => !noDisponibleEn(forma, k))
+  return disponibles.length === 1 ? disponibles[0].slug : base.slug
 }
 
 export type TarjetaEvo = {
@@ -68,17 +79,32 @@ export type VistaMovs =
     tutor: MovFila[] | Marca
   }
 
+function filaMovimiento(slug: string, gen: Gen, movs: Map<string, MovimientoIndice>): MovFila | null {
+  const mov = movs.get(slug)
+  const datos = mov?.porGen[gen]
+  if (!mov || !datos || esMarca(datos)) return null
+  const nombre = mov.nombrePorGen[gen]
+  return { slug, nombre: typeof nombre === "string" ? nombre : mov.nombre, ...datos }
+}
+
+export function especialesEn(p: Pokemon, k: ClaveJuego, movs: Map<string, MovimientoIndice>):
+  { mov: MovFila | null; nombre: string; texto: string }[] {
+  const gen = genDe(k)
+  return p.especiales.filter(({ juego }) => juego === k).map(({ movimiento, nombre, texto }) => ({
+    mov: movimiento ? filaMovimiento(movimiento, gen, movs) : null,
+    nombre,
+    texto,
+  }))
+}
+
 export function aprendizajeEn(p: Pokemon, k: ClaveJuego, movs: Map<string, MovimientoIndice>): VistaMovs {
   const aprendizaje = enJuego(p.movimientos, k)
   if (esMarca(aprendizaje)) return aprendizaje
   const gen = genDe(k)
 
   function fila<T extends object>(slug: string, extras: T): (MovFila & T)[] {
-    const mov = movs.get(slug)
-    const datos = mov?.porGen[gen]
-    if (!mov || !datos || esMarca(datos)) return []
-    const nombre = mov.nombrePorGen[gen]
-    return [{ slug, nombre: typeof nombre === "string" ? nombre : mov.nombre, ...datos, ...extras }]
+    const mov = filaMovimiento(slug, gen, movs)
+    return mov ? [{ ...mov, ...extras }] : []
   }
 
   const { nivel, mt, huevo, tutor } = aprendizaje

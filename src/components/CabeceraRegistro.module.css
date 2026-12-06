@@ -46,6 +46,8 @@
   .main { grid-column:auto }
   .head h1 { margin:0; font-size:24px }
   .sub, .desc, .facts, .catno small { display:none }
+  .datosEnCompanero .desc { display:block }
+  .datosEnCompanero .facts { display:grid; gap:4px 12px; margin-top:8px }
   .chips { margin-top:4px }
   .catno { grid-column:auto; grid-row:auto; font-size:26px }
 }

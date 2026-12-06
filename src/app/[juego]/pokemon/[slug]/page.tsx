@@ -15,13 +15,13 @@ import explorador from "@/components/ListaLateral.module.css"
 import Obtencion from "@/components/Obtencion"
 import Pestanas from "@/components/Pestanas"
 import Sprite from "@/components/Sprite"
-import TarjetaMovimiento from "@/components/TarjetaMovimiento"
+import TarjetaMovimiento, { TarjetaMovimientoSinEnlace } from "@/components/TarjetaMovimiento"
 import mvd from "@/components/TarjetaMovimiento.module.css"
 import TextoOriginal from "@/components/TextoOriginal"
-import { fichaPokemon, indiceMovimientos, indicePokemon, indicePorSlug } from "@/lib/datos"
+import { fichaPokemon, indiceMovimientos, indicePorSlug, pokedexConFormas } from "@/lib/datos"
 import { esClaveJuego, juego, nombreJuego, type ClaveJuego } from "@/lib/juegos"
 import { nombreGrupoHuevo, numero3 } from "@/lib/nombres"
-import { aprendizajeEn, evolucionEn, juegosDe, pokedexDe, type MovFila } from "@/lib/pokemon"
+import { aprendizajeEn, especialesEn, evolucionEn, juegosDe, type MovFila } from "@/lib/pokemon"
 import { iconoMenu, spriteGenerico, spriteJuego } from "@/lib/sprites"
 import s from "./page.module.css"
 
@@ -130,12 +130,10 @@ function EstadoMovimientos({ ficha, clave, marca }: FichaProps & { marca: Marca 
 type FilaAprendizaje = MovFila & { nivel?: number; codigo?: string }
 
 function MovimientosPokemon({ ficha, clave }: FichaProps) {
-  const aprendizaje = aprendizajeEn(ficha, clave, indiceMovimientos())
-  const titulo = <h2>Movimientos en {nombreJuego(clave)}</h2>
-  if (esMarca(aprendizaje)) {
-    return <>{titulo}<div className={s.contenido}><EstadoMovimientos ficha={ficha} clave={clave} marca={aprendizaje} /></div></>
-  }
-  const partes: { titulo: string; filas: FilaAprendizaje[] | Marca | null }[] = [
+  const movs = indiceMovimientos()
+  const aprendizaje = aprendizajeEn(ficha, clave, movs)
+  const especiales = especialesEn(ficha, clave, movs)
+  const partes: { titulo: string; filas: FilaAprendizaje[] | Marca | null }[] = esMarca(aprendizaje) ? [] : [
     { titulo: "Por nivel", filas: aprendizaje.nivel },
     { titulo: "MT y MO", filas: aprendizaje.mt },
     { titulo: "Huevo", filas: aprendizaje.huevo },
@@ -143,7 +141,10 @@ function MovimientosPokemon({ ficha, clave }: FichaProps) {
   ]
   return (
     <>
-      {titulo}
+      <h2>Movimientos en {nombreJuego(clave)}</h2>
+      {esMarca(aprendizaje) && (
+        <div className={s.contenido}><EstadoMovimientos ficha={ficha} clave={clave} marca={aprendizaje} /></div>
+      )}
       {partes.map(({ titulo, filas }) => {
         if (esMarca(filas)) {
           return (
@@ -165,6 +166,16 @@ function MovimientosPokemon({ ficha, clave }: FichaProps) {
           </section>
         )
       })}
+      {especiales.length > 0 && (
+        <section>
+          <h3>Especiales</h3>
+          <ol className={mvd.lista} role="list">
+            {especiales.map(({ mov, nombre, texto }, i) => mov
+              ? <TarjetaMovimiento key={i} mov={mov} juego={clave} nota={texto} />
+              : <TarjetaMovimientoSinEnlace key={i} nombre={nombre} nota={texto} />)}
+          </ol>
+        </section>
+      )}
     </>
   )
 }
@@ -184,7 +195,7 @@ export default async function PaginaPokemon({ params }: Props) {
     <main className={explorador.explorer}>
       <Disponible juegos={juegosDe(ficha.generacion)} />
       <AnotarReciente reciente={{ juego: clave, href: `${ruta}/${slug}`, nombre: ficha.nombre, icono: iconoMenu(ficha.nacional, clave) }} />
-      <ListaLateral juego={clave} filas={pokedexDe(indicePokemon(), clave)} actual={ficha.especie} />
+      <ListaLateral juego={clave} filas={pokedexConFormas(clave)} actual={ficha.especie} />
       <article className={explorador.record}>
         <EnlaceVolver href={`/${clave}/pokedex`} texto="Pokédex nacional" />
         <CabeceraRegistro
@@ -203,7 +214,7 @@ export default async function PaginaPokemon({ params }: Props) {
             ))}
           </Facetas>
         )}
-        <Pestanas inicial="obt" paneles={[
+        <Pestanas inicial="obt" orden={["obt", "mov", "dat"]} paneles={[
           { id: "dat", etiqueta: "Datos", contenido: <DatosPokemon ficha={ficha} clave={clave} datos={datos} /> },
           { id: "obt", etiqueta: "Obtención", contenido: <ObtencionPokemon ficha={ficha} clave={clave} /> },
           { id: "mov", etiqueta: "Movimientos", contenido: <MovimientosPokemon ficha={ficha} clave={clave} /> },

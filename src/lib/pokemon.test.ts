@@ -2,7 +2,7 @@ import assert from "node:assert/strict"
 import { test } from "node:test"
 import { esMarca } from "@data/enJuego"
 import { fichaPokemon, indiceMovimientos, indicePokemon, indicePorSlug } from "./datos"
-import { aprendizajeEn, evolucionEn, existeEn, juegosDe, pokedexDe } from "./pokemon"
+import { aprendizajeEn, especialesEn, evolucionEn, existeEn, juegosDe, pokedexDe } from "./pokemon"
 
 test("la Pokédex nacional lista solo especies base en orden", () => {
   const indice = indicePokemon()
@@ -15,8 +15,19 @@ test("la Pokédex nacional lista solo especies base en orden", () => {
     })
   }
   assert.deepEqual(pokedexDe(indice, "esmeralda")[0], {
-    slug: "bulbasaur", nacional: 1, nombre: "Bulbasaur", tipos: ["planta", "veneno"],
+    slug: "bulbasaur", especie: "bulbasaur", nacional: 1, nombre: "Bulbasaur", tipos: ["planta", "veneno"],
   })
+})
+
+test("Butterfree tiene Sol matinal en XD y ningún especial en Rojo", () => {
+  const ficha = fichaPokemon("butterfree")
+  assert.ok(ficha)
+  const movs = indiceMovimientos()
+  const [especial] = especialesEn(ficha, "xd", movs)
+  assert.equal(especial.nombre, "Sol matinal")
+  assert.equal(especial.mov?.slug, "sol-matinal")
+  assert.equal(especial.texto, "Tras ser purificado en Pokémon XD")
+  assert.deepEqual(especialesEn(ficha, "rojo", movs), [])
 })
 
 test("la disponibilidad por generación incluye los juegos derivados", () => {

@@ -1,7 +1,10 @@
-.enlace { display:none }
-@media (max-width:1100px) and (min-height:481px) {
-  .enlace {
-    display:inline-flex; align-items:center; gap:6px; min-width:44px; min-height:44px;
-    margin-bottom:8px; font-weight:600;
-  }
+.enlace {
+  display:none; align-items:center; gap:6px; min-width:44px; min-height:44px;
+  margin-bottom:8px; font-weight:600;
+}
+@media (max-width:1100px) and (height > 480px) {
+  .enlace { display:inline-flex }
+}
+@media (width < 700px) and (max-height:480px) {
+  .enlace { display:inline-flex; margin-bottom:4px }
 }

@@ -1,7 +1,6 @@
-import { indicePokemon } from "@/lib/datos"
+import { pokedexConFormas } from "@/lib/datos"
 import { esClaveJuego, juego, MAX_NACIONAL, nombreJuego } from "@/lib/juegos"
 import { tiposDeGen } from "@/lib/nombres"
-import { pokedexDe } from "@/lib/pokemon"
 import Pokedex from "./Pokedex"
 
 type Props = { params: Promise<{ juego: string }> }
@@ -18,6 +17,6 @@ export default async function PaginaPokedex({ params }: Props) {
   const { juego: clave } = await params
   if (!esClaveJuego(clave)) return null
   const { gen } = juego(clave)
-  return <Pokedex juego={clave} filas={pokedexDe(indicePokemon(), clave)} tipos={tiposDeGen(gen)}
+  return <Pokedex juego={clave} filas={pokedexConFormas(clave)} tipos={tiposDeGen(gen)}
     maximo={MAX_NACIONAL[gen]} gen={gen} />
 }

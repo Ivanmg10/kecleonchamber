@@ -14,10 +14,10 @@ export default function ListaLateral({ juego, filas, actual }: Props) {
       <CentrarActual actual={actual} juego={juego} />
       <h2>Pokédex nacional <span>{filas.length}</span></h2>
       <ul role="list">
-        {filas.map(({ slug, nacional, nombre }) => (
-          <li key={slug}>
+        {filas.map(({ slug, especie, nacional, nombre }) => (
+          <li key={especie}>
             <Link href={`/${juego}/pokemon/${slug}`} prefetch={false}
-              aria-current={slug === actual ? "page" : undefined}>
+              aria-current={especie === actual ? "page" : undefined}>
               <img className="px" src={iconoMenu(nacional, juego)} width={32} height={32} alt="" loading="lazy" />
               <span className={s.numero}>{numero3(nacional)}</span>
               <span className={s.nombre}>{nombre}</span>

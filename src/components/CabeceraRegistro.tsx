@@ -11,16 +11,17 @@ type Props = {
   chips?: ReactNode
   descripcion?: string
   datos: { dt: string; dd: ReactNode }[]
+  datosEnCompanero?: boolean
   numero?: string
   rotuloNumero?: string
   ariaNumero?: string
 }
 
 export default function CabeceraRegistro({
-  escenario, tipo, titulo, secundaria, chips, descripcion, datos, numero, rotuloNumero, ariaNumero,
+  escenario, tipo, titulo, secundaria, chips, descripcion, datos, datosEnCompanero, numero, rotuloNumero, ariaNumero,
 }: Props) {
   return (
-    <section className={s.head}>
+    <section className={datosEnCompanero ? `${s.head} ${s.datosEnCompanero}` : s.head}>
       <div className={`${s.stage} ${tipo ? s.move : s.dex}`}
         style={tipo ? { "--t": TIPOS[tipo].color } as CSSProperties : undefined}>
         {escenario}

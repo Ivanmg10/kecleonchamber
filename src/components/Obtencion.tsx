@@ -20,16 +20,19 @@ function IconoMetodo({ metodo }: { metodo: Metodo }) {
 export default function Obtencion({ obtencion }: { obtencion: DatosObtencion; juego: ClaveJuego }) {
   return (
     <ul className={s.lista} role="list">
-      {obtencion.vias.map(({ metodo, lugares, condicion, nivel }, i) => (
-        <li key={i} className={metodo === "salvaje" ? s.hierba : undefined}>
-          <IconoMetodo metodo={metodo} />
-          <span className={s.via}>
-            <b>{lugares.join(", ") || METODOS[metodo]}</b>
-            {condicion && <small>{condicion}</small>}
-          </span>
-          {nivel && <span className={s.nivel}>nv. {nivel}</span>}
-        </li>
-      ))}
+      {obtencion.vias.map(({ metodo, lugares, condicion, nivel, texto }, i) => {
+        const detalle = condicion || texto
+        return (
+          <li key={i} className={metodo === "salvaje" ? s.hierba : undefined}>
+            <IconoMetodo metodo={metodo} />
+            <span className={s.via}>
+              <b>{lugares.join(", ") || METODOS[metodo]}</b>
+              {detalle && <small>{detalle}</small>}
+            </span>
+            {nivel && <span className={s.nivel}>nv. {nivel}</span>}
+          </li>
+        )
+      })}
     </ul>
   )
 }

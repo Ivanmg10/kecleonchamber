@@ -2,8 +2,11 @@
 import { readFileSync } from "node:fs"
 import { join } from "node:path"
 import type { Movimiento, MovimientoIndice, MtJson, Pokemon, PokemonIndice } from "@data/tipos"
+import type { ClaveJuego } from "./juegos"
+import { formaDelJuego, pokedexDe, type FilaDex } from "./pokemon"
 
 const archivos = new Map<string, unknown>()
+const pokedexPorJuego = new Map<ClaveJuego, FilaDex[]>()
 let pokemonPorSlug: Map<string, PokemonIndice> | undefined
 let movimientosPorSlug: Map<string, MovimientoIndice> | undefined
 
@@ -32,6 +35,22 @@ export function indiceMovimientos(): Map<string, MovimientoIndice> {
 export function fichaPokemon(slug: string): Pokemon | null {
   if (!indicePorSlug().has(slug)) return null
   return leerJson<Pokemon>("pokemon", `${slug}.json`)
+}
+
+export function pokedexConFormas(k: ClaveJuego): FilaDex[] {
+  const guardada = pokedexPorJuego.get(k)
+  if (guardada) return guardada
+
+  const filas = pokedexDe(indicePokemon(), k).map((fila) => {
+    const base = fichaPokemon(fila.slug)
+    if (!base || base.formas.length <= 1) return fila
+
+    const formas = base.formas.filter(({ slug }) => slug !== base.slug)
+      .map(({ slug }) => fichaPokemon(slug)).filter((forma) => forma !== null)
+    return { ...fila, slug: formaDelJuego(base, formas, k) }
+  })
+  pokedexPorJuego.set(k, filas)
+  return filas
 }
 
 export function fichaMovimiento(slug: string): Movimiento | null {
