@@ -5,8 +5,6 @@ import { MarcasProvider } from "@/components/marcas/MarcasProvider"
 import { esClaveJuego, JUEGOS } from "@/lib/juegos"
 import s from "./layout.module.css"
 
-export const dynamicParams = false
-
 export function generateStaticParams() {
   return JUEGOS.map((j) => ({ juego: j.clave }))
 }

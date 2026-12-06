@@ -22,6 +22,7 @@ Game Freak, Creatures Inc. ni The Pokémon Company.
 - Repositorio **PokeAPI/sprites** (github.com/PokeAPI/sprites), servido vía
   raw.githubusercontent.com: sprites por juego. Arte de Pokémon: © Nintendo/Creatures
   Inc./GAME FREAK.
+- **Pokémon Showdown** (github.com/smogon/pokemon-showdown-client): los símbolos de clase de movimiento (Físico, Especial, Estado), sacados de las insignias de Diamante y Perla. © Nintendo/Creatures Inc./GAME FREAK.
 
 ## Datos de PokeAPI
 

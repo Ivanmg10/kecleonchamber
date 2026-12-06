@@ -1,0 +1,20 @@
+.carga { grid-column:-2 }
+.evostats { display:grid; grid-template-columns:minmax(0,1fr); gap:32px; align-items:start }
+.sub > h2 { margin:0 0 12px; font:800 26px/1.1 var(--head); letter-spacing:-.015em }
+.variantes { margin-top:32px }
+.rejillaVariantes { display:grid; grid-template-columns:repeat(auto-fill,minmax(96px,1fr)); gap:8px }
+.rejillaVariantes figure {
+  display:grid; justify-items:center; align-content:start; gap:4px; margin:0; padding:8px;
+  background:var(--panel); border:1px solid var(--rule); border-radius:var(--r);
+  font-size:13px; text-align:center; overflow-wrap:anywhere;
+}
+.contenido { margin-top:12px }
+.nota { margin:12px 0 0; font-size:13px; color:var(--mut) }
+@media (min-width:1301px) {
+  .evostats:has(> :nth-child(2)) { grid-template-columns:minmax(0,2fr) minmax(0,1fr) }
+}
+@media (max-height:480px) {
+  .sub > h2 { font-size:16px; margin-bottom:6px }
+  .contenido { margin-top:0 }
+  .contenido + .nota { margin-top:8px }
+}

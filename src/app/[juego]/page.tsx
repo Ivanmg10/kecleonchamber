@@ -6,6 +6,8 @@ import { esClaveJuego, nombreJuego } from "@/lib/juegos"
 
 type Props = { params: Promise<{ juego: string }> }
 
+export const dynamicParams = false
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { juego } = await params
   return { title: esClaveJuego(juego) ? nombreJuego(juego) : undefined }
