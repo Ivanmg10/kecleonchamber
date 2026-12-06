@@ -1,16 +1,16 @@
 # Localizaciones de WikiDex
 
-Lugares: 567
+Lugares: 592
 
 ## Por tipo
 
 - bosque: 10
-- ciudad: 46
+- ciudad: 52
 - cueva: 67
-- edificio: 133
+- edificio: 140
 - gimnasio: 44
 - isla: 13
-- otro: 91
+- otro: 103
 - pueblo: 24
 - ruta: 139
 
@@ -21,131 +21,132 @@ Lugares: 567
 - hoenn: 148
 - sinnoh: 154
 - teselia: 133
+- aura: 25
 
 ## encuentros
 
 | Juego | ok | igualQue | no_disponible | sin_datos_en_origen |
 | --- | ---: | ---: | ---: | ---: |
-| rojo | 48 | 0 | 478 | 41 |
-| azul | 23 | 25 | 478 | 41 |
-| amarillo | 44 | 4 | 478 | 41 |
-| oro | 83 | 0 | 408 | 76 |
-| plata | 35 | 48 | 408 | 76 |
-| cristal | 61 | 23 | 408 | 75 |
-| rubi | 69 | 0 | 429 | 69 |
-| zafiro | 16 | 53 | 429 | 69 |
-| esmeralda | 38 | 43 | 429 | 57 |
-| rojofuego | 45 | 2 | 478 | 42 |
-| verdehoja | 35 | 12 | 478 | 42 |
-| diamante | 71 | 0 | 415 | 81 |
-| perla | 22 | 49 | 415 | 81 |
-| platino | 68 | 8 | 415 | 76 |
-| heartgold | 97 | 2 | 389 | 79 |
-| soulsilver | 56 | 43 | 389 | 79 |
-| negro | 49 | 0 | 434 | 84 |
-| blanco | 26 | 24 | 434 | 83 |
-| negro2 | 64 | 0 | 434 | 69 |
-| blanco2 | 43 | 21 | 434 | 69 |
+| rojo | 48 | 0 | 503 | 41 |
+| azul | 23 | 25 | 503 | 41 |
+| amarillo | 44 | 4 | 503 | 41 |
+| oro | 83 | 0 | 433 | 76 |
+| plata | 35 | 48 | 433 | 76 |
+| cristal | 61 | 23 | 433 | 75 |
+| rubi | 69 | 0 | 454 | 69 |
+| zafiro | 16 | 53 | 454 | 69 |
+| esmeralda | 38 | 43 | 454 | 57 |
+| rojofuego | 45 | 2 | 503 | 42 |
+| verdehoja | 35 | 12 | 503 | 42 |
+| diamante | 71 | 0 | 440 | 81 |
+| perla | 22 | 49 | 440 | 81 |
+| platino | 68 | 8 | 440 | 76 |
+| heartgold | 97 | 2 | 414 | 79 |
+| soulsilver | 56 | 43 | 414 | 79 |
+| negro | 49 | 0 | 459 | 84 |
+| blanco | 26 | 24 | 459 | 83 |
+| negro2 | 64 | 0 | 459 | 69 |
+| blanco2 | 43 | 21 | 459 | 69 |
 
 ## objetos
 
 | Juego | ok | igualQue | no_disponible | sin_datos_en_origen |
 | --- | ---: | ---: | ---: | ---: |
-| rojo | 46 | 0 | 478 | 43 |
-| azul | 0 | 46 | 478 | 43 |
-| amarillo | 1 | 45 | 478 | 43 |
-| oro | 95 | 0 | 408 | 64 |
-| plata | 1 | 94 | 408 | 64 |
-| cristal | 32 | 64 | 408 | 63 |
-| rubi | 85 | 0 | 429 | 53 |
-| zafiro | 1 | 84 | 429 | 53 |
-| esmeralda | 17 | 68 | 429 | 53 |
-| rojofuego | 49 | 5 | 478 | 35 |
-| verdehoja | 0 | 54 | 478 | 35 |
-| diamante | 93 | 0 | 415 | 59 |
-| perla | 1 | 92 | 415 | 59 |
-| platino | 49 | 44 | 415 | 59 |
-| heartgold | 113 | 10 | 389 | 55 |
-| soulsilver | 2 | 121 | 389 | 55 |
-| negro | 91 | 0 | 434 | 42 |
-| blanco | 2 | 90 | 434 | 41 |
-| negro2 | 47 | 44 | 434 | 42 |
-| blanco2 | 3 | 88 | 434 | 42 |
+| rojo | 46 | 0 | 503 | 43 |
+| azul | 0 | 46 | 503 | 43 |
+| amarillo | 1 | 45 | 503 | 43 |
+| oro | 95 | 0 | 433 | 64 |
+| plata | 1 | 94 | 433 | 64 |
+| cristal | 32 | 64 | 433 | 63 |
+| rubi | 85 | 0 | 454 | 53 |
+| zafiro | 1 | 84 | 454 | 53 |
+| esmeralda | 17 | 68 | 454 | 53 |
+| rojofuego | 49 | 5 | 503 | 35 |
+| verdehoja | 0 | 54 | 503 | 35 |
+| diamante | 93 | 0 | 440 | 59 |
+| perla | 1 | 92 | 440 | 59 |
+| platino | 49 | 44 | 440 | 59 |
+| heartgold | 113 | 10 | 414 | 55 |
+| soulsilver | 2 | 121 | 414 | 55 |
+| negro | 91 | 0 | 459 | 42 |
+| blanco | 2 | 90 | 459 | 41 |
+| negro2 | 47 | 44 | 459 | 42 |
+| blanco2 | 3 | 88 | 459 | 42 |
 
 ## tiendas
 
 | Juego | ok | igualQue | no_disponible | sin_datos_en_origen |
 | --- | ---: | ---: | ---: | ---: |
-| rojo | 11 | 0 | 478 | 78 |
-| azul | 0 | 11 | 478 | 78 |
-| amarillo | 1 | 10 | 478 | 78 |
-| oro | 23 | 1 | 408 | 135 |
-| plata | 0 | 24 | 408 | 135 |
-| cristal | 0 | 24 | 408 | 135 |
-| rubi | 20 | 2 | 429 | 116 |
-| zafiro | 0 | 22 | 429 | 116 |
-| esmeralda | 0 | 22 | 429 | 116 |
-| rojofuego | 8 | 3 | 478 | 78 |
-| verdehoja | 0 | 11 | 478 | 78 |
-| diamante | 19 | 2 | 415 | 131 |
-| perla | 0 | 21 | 415 | 131 |
-| platino | 2 | 19 | 415 | 131 |
-| heartgold | 22 | 7 | 389 | 149 |
-| soulsilver | 0 | 29 | 389 | 149 |
-| negro | 21 | 2 | 434 | 110 |
-| blanco | 1 | 22 | 434 | 110 |
-| negro2 | 1 | 22 | 434 | 110 |
-| blanco2 | 0 | 23 | 434 | 110 |
+| rojo | 11 | 0 | 503 | 78 |
+| azul | 0 | 11 | 503 | 78 |
+| amarillo | 1 | 10 | 503 | 78 |
+| oro | 23 | 1 | 433 | 135 |
+| plata | 0 | 24 | 433 | 135 |
+| cristal | 0 | 24 | 433 | 135 |
+| rubi | 20 | 2 | 454 | 116 |
+| zafiro | 0 | 22 | 454 | 116 |
+| esmeralda | 0 | 22 | 454 | 116 |
+| rojofuego | 8 | 3 | 503 | 78 |
+| verdehoja | 0 | 11 | 503 | 78 |
+| diamante | 19 | 2 | 440 | 131 |
+| perla | 0 | 21 | 440 | 131 |
+| platino | 2 | 19 | 440 | 131 |
+| heartgold | 22 | 7 | 414 | 149 |
+| soulsilver | 0 | 29 | 414 | 149 |
+| negro | 21 | 2 | 459 | 110 |
+| blanco | 1 | 22 | 459 | 110 |
+| negro2 | 1 | 22 | 459 | 110 |
+| blanco2 | 0 | 23 | 459 | 110 |
 
 ## entrenadores
 
 | Juego | ok | igualQue | no_disponible | sin_datos_en_origen |
 | --- | ---: | ---: | ---: | ---: |
-| rojo | 45 | 0 | 478 | 44 |
-| azul | 0 | 45 | 478 | 44 |
-| amarillo | 36 | 9 | 478 | 44 |
-| oro | 75 | 4 | 408 | 80 |
-| plata | 0 | 79 | 408 | 80 |
-| cristal | 3 | 77 | 408 | 79 |
-| rubi | 62 | 0 | 429 | 76 |
-| zafiro | 4 | 58 | 429 | 76 |
-| esmeralda | 38 | 5 | 429 | 95 |
-| rojofuego | 41 | 4 | 478 | 44 |
-| verdehoja | 0 | 45 | 478 | 44 |
-| diamante | 63 | 0 | 415 | 89 |
-| perla | 0 | 63 | 415 | 89 |
-| platino | 76 | 0 | 415 | 76 |
-| heartgold | 81 | 4 | 389 | 93 |
-| soulsilver | 0 | 85 | 389 | 93 |
-| negro | 81 | 0 | 434 | 52 |
-| blanco | 0 | 81 | 434 | 52 |
-| negro2 | 0 | 0 | 434 | 133 |
-| blanco2 | 0 | 0 | 434 | 133 |
+| rojo | 45 | 0 | 503 | 44 |
+| azul | 0 | 45 | 503 | 44 |
+| amarillo | 36 | 9 | 503 | 44 |
+| oro | 75 | 4 | 433 | 80 |
+| plata | 0 | 79 | 433 | 80 |
+| cristal | 3 | 77 | 433 | 79 |
+| rubi | 62 | 0 | 454 | 76 |
+| zafiro | 4 | 58 | 454 | 76 |
+| esmeralda | 38 | 5 | 454 | 95 |
+| rojofuego | 41 | 4 | 503 | 44 |
+| verdehoja | 0 | 45 | 503 | 44 |
+| diamante | 63 | 0 | 440 | 89 |
+| perla | 0 | 63 | 440 | 89 |
+| platino | 76 | 0 | 440 | 76 |
+| heartgold | 81 | 4 | 414 | 93 |
+| soulsilver | 0 | 85 | 414 | 93 |
+| negro | 81 | 0 | 459 | 52 |
+| blanco | 0 | 81 | 459 | 52 |
+| negro2 | 0 | 0 | 459 | 133 |
+| blanco2 | 0 | 0 | 459 | 133 |
 
 ## imagen
 
 | Juego | ok | igualQue | no_disponible | sin_datos_en_origen |
 | --- | ---: | ---: | ---: | ---: |
-| rojo | 46 | 0 | 478 | 43 |
-| azul | 46 | 0 | 478 | 43 |
-| amarillo | 39 | 0 | 478 | 50 |
-| oro | 106 | 0 | 408 | 53 |
-| plata | 106 | 0 | 408 | 53 |
-| cristal | 86 | 0 | 408 | 73 |
-| rubi | 115 | 0 | 429 | 23 |
-| zafiro | 115 | 0 | 429 | 23 |
-| esmeralda | 72 | 0 | 429 | 66 |
-| rojofuego | 52 | 0 | 478 | 37 |
-| verdehoja | 52 | 0 | 478 | 37 |
-| diamante | 121 | 0 | 415 | 31 |
-| perla | 121 | 0 | 415 | 31 |
-| platino | 75 | 0 | 415 | 77 |
-| heartgold | 104 | 0 | 389 | 74 |
-| soulsilver | 104 | 0 | 389 | 74 |
-| negro | 95 | 0 | 434 | 38 |
-| blanco | 95 | 0 | 434 | 38 |
-| negro2 | 8 | 0 | 434 | 125 |
-| blanco2 | 8 | 0 | 434 | 125 |
+| rojo | 46 | 0 | 503 | 43 |
+| azul | 46 | 0 | 503 | 43 |
+| amarillo | 39 | 0 | 503 | 50 |
+| oro | 106 | 0 | 433 | 53 |
+| plata | 106 | 0 | 433 | 53 |
+| cristal | 86 | 0 | 433 | 73 |
+| rubi | 115 | 0 | 454 | 23 |
+| zafiro | 115 | 0 | 454 | 23 |
+| esmeralda | 72 | 0 | 454 | 66 |
+| rojofuego | 52 | 0 | 503 | 37 |
+| verdehoja | 52 | 0 | 503 | 37 |
+| diamante | 121 | 0 | 440 | 31 |
+| perla | 121 | 0 | 440 | 31 |
+| platino | 75 | 0 | 440 | 77 |
+| heartgold | 104 | 0 | 414 | 74 |
+| soulsilver | 104 | 0 | 414 | 74 |
+| negro | 95 | 0 | 459 | 38 |
+| blanco | 95 | 0 | 459 | 38 |
+| negro2 | 8 | 0 | 459 | 125 |
+| blanco2 | 8 | 0 | 459 | 125 |
 
 ## Pokémon sin resolver (0)
 
@@ -160,36 +161,91 @@ Lugares: 567
 - Mansión Batalla: entrenador «Dama del Combate Meridia» descartado por un Pokémon fuera de Gen I–V: «Dragalge»
 - Mansión Batalla: entrenador «Dama del Combate Aurora» descartado por un Pokémon fuera de Gen I–V: «Klefki»
 
-## Movimientos sin resolver (546 apariciones), nombres distintos (26)
+## Movimientos sin resolver (1024 apariciones), nombres distintos (53)
 
+- Armad. ácida
 - At. rápido
+- Ataque oscuro
 - Autodestruc
 - Beso drenaje
 - Bola de humo
 - Brillo Mágico
+- Bruma oscura
+- Brío oscuro
+- Carga oscura
 - Ciclón Hojas
+- Cielo oscuro
+- Colmillo ven
 - Colmillo venenoso
+- Def. férrea
 - Disp. demora
+- Disp. lodo
+- Fin oscuro
+- Fuego oscuro
 - Fuerza lunar
 - Gota vital
+- Hielo oscuro
 - Lanza rocas
+- Miedo oscuro
+- Mitad oscura
 - Mov. sísmico
+- Muda oscura
+- Ocaso oscuro
+- Onda oscura
 - Paralizar
+- Pat. s. alta
 - Picotazo ven
 - Picotazo ven.
 - Picotazo venenoso
 - Pistola de agua
+- Placaje eléc
 - Puya Mociva
+- Rabia oscura
+- Rayo oscuro
 - Remolino (tipo normal)
+- Soplo oscuro
+- Tifón oscuro
 - Torbellino (tipo agua)
+- Torm. arena
 - Tornado (tipo volador)
+- Traba oscura
+- V. cortante
 - Vel. extrema
+- Vigor oscuro
 - Voz cautivadora
 - brillo mágico
 - picotazo venenoso
 - puño incremento
 
-## Bloques asignados a los juegos del lugar por no tener sección que lo diga (509)
+## Slugs de objetos y artículos de tienda
+
+- Resueltos: 8372
+- Sin resolver: 350
+
+## Nombres de objetos sin resolver más frecuentes (20)
+
+- Pokédex: 12
+- Deportivas: 6
+- Poké dulce: 6
+- Tarjeta Radio: 6
+- Cinta esfuerzo: 5
+- Rokikos: 4
+- Llave almacén: 3
+- Muñeco Azurill: 3
+- Muñeco Marill: 3
+- Muñeco Skitty: 3
+- Tabla: 3
+- Adorno arena: 2
+- Árbol grande: 2
+- Bandera: 2
+- Barba tupida: 2
+- Bola de lodo: 2
+- Buscabayas: 2
+- C-Gear: 2
+- Caja de regalo: 2
+- Cinta huella: 2
+
+## Bloques asignados a los juegos del lugar por no tener sección que lo diga (531)
 
 - Acceso al Frente: objetos sin sección que diga el juego en «Objetos», asignados a los juegos del lugar
 - Acceso al Frente: tienda sin sección que diga el juego en «Tienda Pokémon» (Poké Balls), asignada a los juegos del lugar
@@ -200,6 +256,11 @@ Lugares: 567
 - Almacenes Frigoríficos: objetos sin sección que diga el juego en «Interior», asignados a los juegos del lugar
 - Almacenes Frigoríficos: entrenadores sin sección que diga el juego en «Exterior», asignados a los juegos del lugar
 - Almacenes Frigoríficos: entrenadores sin sección que diga el juego en «Interior», asignados a los juegos del lugar
+- Básix: objetos sin sección que diga el juego en «Objetos», asignados a los juegos del lugar
+- Básix: tienda sin sección que diga el juego en «Tiendas» (Medicinas), asignada a los juegos del lugar
+- Básix: tienda sin sección que diga el juego en «Tiendas» (MT), asignada a los juegos del lugar
+- Básix: tienda sin sección que diga el juego en «Herbolario» (Medicinas), asignada a los juegos del lugar
+- Básix: tienda sin sección que diga el juego en «Máquina expendedora» (Tienda), asignada a los juegos del lugar
 - Bosque Blanco: tienda sin sección que diga el juego en «Tienda Pokémon» (Poké Balls), asignada a los juegos del lugar
 - Bosque Blanco: tienda sin sección que diga el juego en «Tienda Pokémon» (Medicinas), asignada a los juegos del lugar
 - Bosque Blanco: tienda sin sección que diga el juego en «Tienda Pokémon» (Otros objetos), asignada a los juegos del lugar
@@ -396,6 +457,7 @@ Lugares: 567
 - Cloacas Porcelana: objetos sin sección que diga el juego en «Objetos», asignados a los juegos del lugar
 - Cloacas Porcelana: entrenadores sin sección que diga el juego en «Dentro de las Cloacas Porcelana», asignados a los juegos del lugar
 - Cloacas Porcelana: entrenadores sin sección que diga el juego en «En el callejón», asignados a los juegos del lugar
+- Club Krabby: objetos sin sección que diga el juego en «Objetos», asignados a los juegos del lugar
 - Colina Desafío: objetos sin sección que diga el juego en «Premios», asignados a los juegos del lugar
 - Colina Desafío: objetos sin sección que diga el juego en «Premios», asignados a los juegos del lugar
 - Colina Desafío: objetos sin sección que diga el juego en «Premios», asignados a los juegos del lugar
@@ -406,9 +468,13 @@ Lugares: 567
 - Colina Desafío: entrenadores sin sección que diga el juego en «Ascenso variado», asignados a los juegos del lugar
 - Colina Desafío: entrenadores sin sección que diga el juego en «Ascenso único», asignados a los juegos del lugar
 - Colina Desafío: entrenadores sin sección que diga el juego en «Ascenso difícil», asignados a los juegos del lugar
+- Coliseo Básix: objetos sin sección que diga el juego en «Objetos», asignados a los juegos del lugar
+- Coliseo Colosal: objetos sin sección que diga el juego en «Objetos», asignados a los juegos del lugar
+- Coliseo Minérea: objetos sin sección que diga el juego en «Objetos», asignados a los juegos del lugar
 - Cuenca Gigante/Boquete Gigante: entrenadores sin sección que diga el juego en «Entrenadores», asignados a los juegos del lugar
 - Cuenca Gigante/Boquete Gigante: entrenadores sin sección que diga el juego en «Ghechis», asignados a los juegos del lugar
 - Cueva Celeste: entrenadores sin sección que diga el juego en «Entrenadores», asignados a los juegos del lugar
+- Cueva de Pirita: objetos sin sección que diga el juego en «Objetos», asignados a los juegos del lugar
 - Cueva Extravío (Sinnoh): objetos sin sección que diga el juego en «Zona oscura», asignados a los juegos del lugar
 - Cueva Extravío (Sinnoh): objetos sin sección que diga el juego en «Zona secreta», asignados a los juegos del lugar
 - Cueva Marina/Gruta Marina: objetos sin sección que diga el juego en «Objetos», asignados a los juegos del lugar
@@ -434,6 +500,7 @@ Lugares: 567
 - Entrada Safari: tienda sin sección que diga el juego en «Tiendas» (Vitaminas), asignada a los juegos del lugar
 - Entrada Safari: tienda sin sección que diga el juego en «Tiendas» (Otros objetos), asignada a los juegos del lugar
 - Estadios (Ciudad Mayólica): entrenadores sin sección que diga el juego en «Entrenadores aleatorios», asignados a los juegos del lugar
+- Fábrica Cífer: objetos sin sección que diga el juego en «Objetos», asignados a los juegos del lugar
 - Farmacia de Ciudad Orquídea: tienda sin sección que diga el juego en «Farmacia de Ciudad Orquídea» (Medicinas), asignada a los juegos del lugar
 - Floristería Arco Iris: objetos sin sección que diga el juego en «Objetos», asignados a los juegos del lugar
 - Forja Fuego: objetos sin sección que diga el juego en «Interior», asignados a los juegos del lugar
@@ -475,7 +542,9 @@ Lugares: 567
 - Isla Libertad: entrenadores sin sección que diga el juego en «Interior», asignados a los juegos del lugar
 - Isla Libertad: entrenadores sin sección que diga el juego en «Sótano», asignados a los juegos del lugar
 - Isla Lunallena/Isla Plenilunio: objetos sin sección que diga el juego en «Objetos», asignados a los juegos del lugar
+- Isla Tempesta: objetos sin sección que diga el juego en «Objetos», asignados a los juegos del lugar
 - Laboratorio Doble P/Laboratorio P+P: objetos sin sección que diga el juego en «Objetos», asignados a los juegos del lugar
+- Laboratorio Pokémon (Aura): objetos sin sección que diga el juego en «Objetos», asignados a los juegos del lugar
 - Malvalona Gourmet: objetos sin sección que diga el juego en «Premios», asignados a los juegos del lugar
 - Malvalona Gourmet: objetos sin sección que diga el juego en «Premios», asignados a los juegos del lugar
 - Malvalona Gourmet: objetos sin sección que diga el juego en «Premios», asignados a los juegos del lugar
@@ -534,6 +603,8 @@ Lugares: 567
 - Pasadizo Ancestral: objetos sin sección que diga el juego en «Objetos», asignados a los juegos del lugar
 - Pasadizo Ancestral: entrenadores sin sección que diga el juego en «Entrenadores», asignados a los juegos del lugar
 - Paso Acantilado: objetos sin sección que diga el juego en «Objetos», asignados a los juegos del lugar
+- Pilar Legendario: objetos sin sección que diga el juego en «Objetos», asignados a los juegos del lugar
+- Poké espacio: objetos sin sección que diga el juego en «Objetos», asignados a los juegos del lugar
 - Pokémon World Tournament: tienda sin sección que diga el juego en «Tienda de la izquierda» (Tienda), asignada a los juegos del lugar
 - Pokémon World Tournament: tienda sin sección que diga el juego en «Tienda de la derecha» (Tienda), asignada a los juegos del lugar
 - Polígono Hormigón: objetos sin sección que diga el juego en «Objetos», asignados a los juegos del lugar
@@ -585,6 +656,10 @@ Lugares: 567
 - Pueblo Terracota: tienda sin sección que diga el juego en «Tienda Pokémon» (Poké Balls), asignada a los juegos del lugar
 - Pueblo Terracota: tienda sin sección que diga el juego en «Tienda Pokémon» (Medicinas), asignada a los juegos del lugar
 - Pueblo Terracota: tienda sin sección que diga el juego en «Tienda Pokémon» (Otros objetos), asignada a los juegos del lugar
+- Puerto Ancla: objetos sin sección que diga el juego en «Objetos», asignados a los juegos del lugar
+- Puerto Ancla: tienda sin sección que diga el juego en «Tienda» (Poké Balls), asignada a los juegos del lugar
+- Puerto Ancla: tienda sin sección que diga el juego en «Tienda» (Medicinas), asignada a los juegos del lugar
+- Puerto Ancla: tienda sin sección que diga el juego en «Tienda» (Otros objetos), asignada a los juegos del lugar
 - Quinta Horroris/Villa Horroris: objetos sin sección que diga el juego en «Objetos», asignados a los juegos del lugar
 - Quinta Horroris/Villa Horroris: entrenadores sin sección que diga el juego en «Entrenadores», asignados a los juegos del lugar
 - Rancho Ocre: objetos sin sección que diga el juego en «Objetos», asignados a los juegos del lugar
@@ -686,6 +761,9 @@ Lugares: 567
 - Tienda Pokémon: tienda sin sección que diga el juego en «Objetos comunes» (Poké Balls), asignada a los juegos del lugar
 - Tienda Pokémon: tienda sin sección que diga el juego en «Objetos comunes» (Medicinas), asignada a los juegos del lugar
 - Tienda Pokémon: tienda sin sección que diga el juego en «Objetos comunes» (Otros objetos), asignada a los juegos del lugar
+- Torre Colosal: tienda sin sección que diga el juego en «Tienda» (Medicinas), asignada a los juegos del lugar
+- Torre Colosal: tienda sin sección que diga el juego en «Tienda» (MT), asignada a los juegos del lugar
+- Torre Colosal: tienda sin sección que diga el juego en «Tienda» (Otros objetos), asignada a los juegos del lugar
 - Torre de Batalla/Torre Batalla (Pokémon Cristal): objetos sin sección que diga el juego en «Premios», asignados a los juegos del lugar
 - Torre Dracoespiral/Torre Duodraco: entrenadores sin sección que diga el juego en «Exterior», asignados a los juegos del lugar
 - Torre Dracoespiral/Torre Duodraco: entrenadores sin sección que diga el juego en «Cuarto piso», asignados a los juegos del lugar
@@ -1048,8 +1126,9 @@ Lugares: 567
 - Parque Hansa
 - Resort de Batalla/Resort Batalla
 
-## Imágenes que fallaron (0)
+## Imágenes que fallaron (1)
 
+- Mansión de Mecán (Aura) Mapa.jpg
 
 ## Páginas que faltan (0)
 
@@ -1067,16 +1146,8 @@ Lugares: 567
 - Ruleta Batalla: Ilustración de la Ruleta Batalla.png
 - Sala Batalla: Ilustración de la Sala Batalla.png
 
-## Otros avisos (117)
+## Otros avisos (120)
 
-- Movimiento «carambano» ambiguo entre carambano y chuzos. Se usa carambano
-- Clave compacta de movimiento «carambano» ambigua entre carambano y chuzos. Se omite
-- Movimiento «torbellino» ambiguo entre remolino y torbellino. Se usa remolino
-- Clave compacta de movimiento «torbellino» ambigua entre remolino y torbellino. Se omite
-- Movimiento «remolino» ambiguo entre remolino y torbellino. Se usa remolino
-- Clave compacta de movimiento «remolino» ambigua entre remolino y torbellino. Se omite
-- Movimiento «tornado» ambiguo entre ciclon y tornado. Se usa ciclon
-- Clave compacta de movimiento «tornado» ambigua entre ciclon y tornado. Se omite
 - Anticuario (Galería Unión): sin infobox
 - Auditorio Pokémon: sin infobox
 - Bazar (Galería Unión): sin infobox
@@ -1084,6 +1155,7 @@ Lugares: 567
 - Café Revancha: sin infobox
 - Cafetería (Galería Unión): sin infobox
 - Cámara de Pruebas: sin infobox
+- Cámara de Purificación: sin infobox
 - Camino de bicis: sin infobox
 - Campo magnético especial: sin infobox
 - Cápsula del tiempo: sin infobox
@@ -1100,8 +1172,14 @@ Lugares: 567
 - Claro oculto: sin infobox
 - Claro Reflexión/Claro Filosofía: sin infobox
 - Club de Fans de entrenadores: sin infobox
+- Coliseo Aura: sin infobox
+- Coliseo Básix: sin infobox
+- Coliseo Colosal: sin infobox
+- Coliseo Minérea: sin infobox
 - Cueva Acantilado: sin infobox
+- Cueva de Pirita: sin infobox
 - Cuidados Pokémon: sin infobox
+- Edificio de Televisión ONBS: sin infobox
 - Escondite Team Rocket: encuentro sin método para «Koffing»
 - Escondite Team Rocket: encuentro sin método para «Voltorb»
 - Escondite Team Rocket: encuentro sin método para «Geodude»
@@ -1118,6 +1196,7 @@ Lugares: 567
 - Imprenta del Periódico Local Pokémon: sin infobox
 - Isla Cereza: sin infobox
 - Isla Milos: sin infobox
+- Isla Tempesta: sin infobox
 - Jardín de infancia (Galería Unión): sin infobox
 - Laboratorio Pokémon del Profesor Abedul: sin infobox
 - Laboratorio Pokémon del Profesor Serbal: sin infobox
@@ -1127,8 +1206,11 @@ Lugares: 567
 - Malvamar: entrenador «Hermanas misteriosas Lisa y Nerea» descartado por un movimiento fuera de Gen I–V: «Beso drenaje»
 - Mansión Batalla: entrenador «Dama del Combate Nocta» descartado por un movimiento fuera de Gen I–V: «Voz cautivadora»
 - Máquina de redes: sin infobox
+- Monte Batalla: sin infobox
 - Paraje espejismo: sin infobox
 - Periódico Local Pokémon: sin infobox
+- Pilar Legendario: sin infobox
+- Poké espacio: sin infobox
 - Pokémon Daisuki Club/Club de Fans de Pokémon: sin infobox
 - Puesto del Rasca y Gana: sin infobox
 - Restaurante Siete Estrellas/Restaurante Cinco Tenedores: entrenador «Pokécolector Eugenio» descartado por un movimiento fuera de Gen I–V: «Gota vital»
@@ -1186,3 +1268,84 @@ Lugares: 567
 - Zona Safari (Kanto): encuentro sin método para «Kangaskhan»
 - Zona Safari (Kanto): encuentro sin método para «Tauros»
 - Zona Safari (Kanto): encuentro sin método para «Venomoth»
+
+## Lugares de Aura y sus juegos (25)
+
+- Básix: colosseum, xd
+- Cámara de Purificación: xd
+- Ciudad Oasis: colosseum, xd
+- Club Krabby: xd
+- Coliseo Aura: colosseum, xd
+- Coliseo Básix: colosseum
+- Coliseo Colosal: colosseum, xd
+- Coliseo Minérea: colosseum
+- Cueva de Pirita: colosseum, xd
+- Edificio de Televisión ONBS: colosseum, xd
+- Fábrica Cífer: xd
+- Guarida del Equipo Cepo: colosseum, xd
+- Isla Tempesta: xd
+- Laboratorio Cífer: colosseum, xd
+- Laboratorio Pokémon (Aura): colosseum, xd
+- Mansión de Mecán: colosseum, xd
+- Monte Batalla: colosseum, xd
+- Pilar Legendario: colosseum, xd
+- Poké espacio: xd
+- Pueblo Pirita: colosseum, xd
+- Puerto Ancla: xd
+- Puesto de Servicio: colosseum, xd
+- Taller de Tornil: xd
+- Torre Colosal: colosseum, xd
+- Villa Ágata: colosseum, xd
+
+## Lugares de Aura sin juego explícito asignados a los dos (0)
+
+
+## Entrenadores y Pokémon oscuros de Aura
+
+| Juego | Entrenadores | Pokémon oscuros distintos |
+| --- | ---: | ---: |
+| colosseum | 387 | 47 |
+| xd | 254 | 81 |
+
+Los juegos tienen 48 Pokémon oscuros en Colosseum y 83 en XD.
+
+## Páginas de Aura con sección «Pokémon oscuros» sin leer (8)
+
+- Ciudad Oasis
+- Cueva de Pirita
+- Edificio de Televisión ONBS
+- Isla Tempesta
+- Laboratorio Cífer
+- Laboratorio Pokémon (Aura)
+- Monte Batalla
+- Puerto Ancla
+
+## Plantillas Equipo sin leer (4 apariciones), páginas (3)
+
+- Cueva de Pirita: 1
+- Monte Batalla: 2
+- Pueblo Pirita: 1
+
+## Plantillas Pokémon EP sin leer (10 apariciones), páginas (1)
+
+- Coliseo Aura: 10
+
+## Movimientos sin resolver en Aura (174 apariciones), nombres distintos (17)
+
+- Armad. ácida
+- At. rápido
+- Colmillo ven
+- Def. férrea
+- Disp. demora
+- Disp. lodo
+- Mov. sísmico
+- Pat. s. alta
+- Picotazo ven
+- Picotazo venenoso
+- Placaje eléc
+- Remolino (tipo normal)
+- Torbellino (tipo agua)
+- Torm. arena
+- Tornado (tipo volador)
+- V. cortante
+- Vel. extrema

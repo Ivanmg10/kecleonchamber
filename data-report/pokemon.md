@@ -8,7 +8,7 @@
 - Notas resueltas por regex: 306
 - nota: 43 consultas, 43 resueltas por el modelo, 0 sin respuesta
 - evolucion: 171 consultas, 169 resueltas por el modelo, 2 sin respuesta
-- obtencion: 456 consultas, 431 resueltas por el modelo, 25 sin respuesta
+- obtencion: 549 consultas, 522 resueltas por el modelo, 27 sin respuesta
 
 ## Por campo
 
@@ -19,7 +19,7 @@
 | rojo | 149 (23.0%) | 0 (0.0%) | 498 (76.7%) | 0 (0.0%) | 2 (0.3%) | 649 |
 | azul | 42 (6.5%) | 108 (16.6%) | 498 (76.7%) | 0 (0.0%) | 1 (0.2%) | 649 |
 | amarillo | 90 (13.9%) | 57 (8.8%) | 498 (76.7%) | 0 (0.0%) | 4 (0.6%) | 649 |
-| oro | 221 (34.1%) | 28 (4.3%) | 398 (61.3%) | 0 (0.0%) | 2 (0.3%) | 649 |
+| oro | 222 (34.2%) | 28 (4.3%) | 398 (61.3%) | 0 (0.0%) | 1 (0.2%) | 649 |
 | plata | 31 (4.8%) | 220 (33.9%) | 398 (61.3%) | 0 (0.0%) | 0 (0.0%) | 649 |
 | cristal | 120 (18.5%) | 131 (20.2%) | 398 (61.3%) | 0 (0.0%) | 0 (0.0%) | 649 |
 | rubi | 369 (56.9%) | 16 (2.5%) | 263 (40.5%) | 0 (0.0%) | 1 (0.2%) | 649 |
@@ -36,8 +36,8 @@
 | blanco | 156 (24.0%) | 493 (76.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 649 |
 | negro2 | 385 (59.3%) | 258 (39.8%) | 0 (0.0%) | 0 (0.0%) | 6 (0.9%) | 649 |
 | blanco2 | 51 (7.9%) | 598 (92.1%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 649 |
-| colosseum | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 649 (100.0%) | 0 (0.0%) | 649 |
-| xd | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 649 (100.0%) | 0 (0.0%) | 649 |
+| colosseum | 170 (26.2%) | 0 (0.0%) | 476 (73.3%) | 0 (0.0%) | 3 (0.5%) | 649 |
+| xd | 238 (36.7%) | 3 (0.5%) | 408 (62.9%) | 0 (0.0%) | 0 (0.0%) | 649 |
 | battle-revolution | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 649 (100.0%) | 0 (0.0%) | 649 |
 
 ### Condición de evolución por generación (formas base, ramas con condición)
@@ -90,18 +90,20 @@
 
 ## Listas
 
-### Lo sin_estructurar (página · campo: juego o generación) (21)
+### Lo sin_estructurar (página · campo: juego o generación) (23)
 
 - bulbasaur · obtención: amarillo, heartgold
 - charmander · obtención: heartgold
 - squirtle · obtención: heartgold
-- spearow · obtención: oro, heartgold
+- spearow · obtención: heartgold
 - psyduck · obtención: rojo, azul, amarillo
 - jynx · obtención: rojo, rojofuego
 - magmar · obtención: amarillo
 - snorlax · obtención: oro, heartgold
 - dratini · obtención: amarillo
-- togepi · obtención: negro2
+- togepi · obtención: negro2, colosseum
+- mareep · obtención: colosseum
+- scizor · obtención: colosseum
 - lugia · obtención: negro2
 - ho-oh · obtención: negro2
 - zigzagoon · obtención: rubi
@@ -147,8 +149,10 @@
 - Traba oscura
 - Vigor oscuro
 
-### Avisos (4)
+### Avisos (6)
 
+- Clave de lugar ambigua: «ruta de la victoria»
+- Clave de lugar ambigua: «torre de batalla»
 - Ariados · mt gen5: MT81 con nota ignorada «Ariados solo puede aprender la MT81 en Pokémon Negro 2 y Pokémon Blanco 2.»
 - Cabeza de Hierro · efecto: 2 bloques sin rango de generaciones
 - Pulso Nocturno/Pulso Noche · efecto: 2 bloques sin rango de generaciones
