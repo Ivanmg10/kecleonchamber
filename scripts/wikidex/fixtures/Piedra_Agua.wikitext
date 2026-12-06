@@ -1,0 +1,249 @@
+{{Objeto
+| nombre = Piedra Agua
+| nombreimagen = Piedra agua
+| ilustración = Piedra agua EP.png
+| nombreinglés = Water Stone
+| nombrejaponés = {{ja|みずのいし|Mizu no Ishi}}
+| generación = Primera
+| compra = 2100<ref>Solo se puede comprar en [[Pokémon Rojo]], [[Pokémon Azul|Azul]], [[Pokémon Verde|Verde]], [[Pokémon Amarillo|Amarillo]], [[Pokémon Rojo Fuego|Rojo Fuego]], [[Pokémon Verde Hoja|Verde Hoja]], [[Pokémon X y Pokémon Y|X e Y]].</ref>
+| venta = 1050[[Archivo:Pokéyen (blanco).gif]]<br/>750<ref name = "Leyendas">En [[Leyendas Pokémon: Arceus]].</ref>
+| grupoA = Objetos evolutivos
+| grupo = Piedras evolutivas
+}}
+La '''Piedra Agua''', llamada así tanto en Hispanoamérica como en España ('''''Water Stone''''' en inglés; '''{{ja|みずのいし|Mizu no Ishi}} ''Piedra de agua''''' en japonés), es una [[piedra evolutiva]] introducido en la [[primera generación]].
+
+== Efecto ==
+Al ser usada desde la [[bolsa]] con ciertas especies de Pokémon, la Piedra Agua permite que estas [[Evolución|evolucionen]], tras lo cual se consume. No se puede cancelar la evolución.
+
+Los Pokémon que pueden evolucionar gracias a una Piedra Agua son los siguientes:
+
+* [[Poliwhirl]] evoluciona a [[Poliwrath]].
+* [[Shellder]] evoluciona a [[Cloyster]].
+* [[Staryu]] evoluciona a [[Starmie]].
+* [[Eevee]] evoluciona a [[Vaporeon]].
+* [[Lombre]] evoluciona a [[Ludicolo]].
+* [[Panpour]] evoluciona a [[Simipour]].
+
+El [[Eevee]] inicial de [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!|Pokémon: Let's Go, Eevee!]] no puede evolucionar por este método.
+
+{| class="evolucion"
+|-
+| [[Archivo:Poliwhirl.png|100px|link=Poliwhirl]]<br/>[[Poliwhirl]]
+| class="flecha" | [[Archivo:Blank.gif|25px|link=]]{{O|Piedra agua}}[[Archivo:Blank.gif|25px|link=]]
+| [[Archivo:Poliwrath.png|120px|link=Poliwrath]]<br/>[[Poliwrath]]
+|-
+| [[Archivo:Shellder.png|100px|link=Shellder]]<br>[[Shellder]]
+| class="flecha" | [[Archivo:Blank.gif|25px|link=]]{{O|Piedra agua}}[[Archivo:Blank.gif|25px|link=]]
+| [[Archivo:Cloyster.png|100px|link=Cloyster]]<br>[[Cloyster]]
+|-
+| [[Archivo:Staryu.png|100px|link=Staryu]]<br>[[Staryu]]
+| class="flecha" | [[Archivo:Blank.gif|25px|link=]]{{O|Piedra agua}}[[Archivo:Blank.gif|25px|link=]]
+| [[Archivo:Starmie.png|100px|link=Starmie]]<br>[[Starmie]]
+|-
+| [[Archivo:Eevee.png|100px|link=Eevee]]<br>[[Eevee]]
+| class="flecha" | [[Archivo:Blank.gif|25px|link=]]{{O|Piedra agua}}[[Archivo:Blank.gif|25px|link=]]
+| [[Archivo:Vaporeon.png|100px|link=Vaporeon]]<br>[[Vaporeon]]
+|-
+| [[Archivo:Lombre.png|100px|link=Lombre]]<br>[[Lombre]]
+| class="flecha" | [[Archivo:Blank.gif|25px|link=]]{{O|Piedra agua}}[[Archivo:Blank.gif|25px|link=]]
+| [[Archivo:Ludicolo.png|100px|link=Ludicolo]]<br>[[Ludicolo]]
+|-
+| [[Archivo:Panpour.png|100px|link=Panpour]]<br>[[Panpour]]
+| class="flecha" | [[Archivo:Blank.gif|25px|link=]]{{O|Piedra agua}}[[Archivo:Blank.gif|25px|link=]]
+| [[Archivo:Simipour.png|100px|link=Simipour]]<br>[[Simipour]]
+|}
+
+== Sprites ==
+<div class="cajaflexible">
+{{Sprite persona|{{gen|3}} - {{gen|8}}|Piedra agua.png}}
+{{Sprite persona|DBPRDW|Piedra agua (Dream World).png|ancho=70px}}
+{{Sprite persona|LPA|Piedra agua LPA.png}}
+{{Sprite persona|ESPU|Piedra agua EP.png|ancho=80px}}
+{{Sprite persona|LPZA|Piedra agua LPZA.png|ancho=80px}}
+{{Sprite persona|DPPt|Piedra agua en el subsuelo.png|[[Subsuelo]]}}
+{{Sprite persona|DBPR|Piedra agua en las Grutas del Subsuelo.png|[[Grutas del Subsuelo]]|ancho=80px}}
+{{Sprite persona|RAdar Pokémon|Piedra agua RAdar Pokémon.png|ancho=80px}}
+{{Sprite persona|Sleep|Piedra agua Sleep.png|ancho=80px}}
+</div>
+
+== Obtención ==
+; [[Pokémon Rojo y Pokémon Azul|Pokémon Rojo, Pokémon Azul]] y [[Pokémon Amarillo]]
+* A la venta en el [[Centro Comercial de Azulona]] por 2100{{PM}}.
+
+; [[Pokémon Oro y Pokémon Plata|Pokémon Oro, Pokémon Plata]] y [[Pokémon Cristal]]
+* Te la da el abuelo de [[Bill]] si le enseñas un [[Staryu]], en Kanto.
+* Al tener registrado en el [[Pokégear]] al [[pescador]] Óscar de la [[ruta 42]], de vez en cuando llamará al jugador para darle una piedra agua (solo en Cristal).
+
+; [[Pokémon Rubí y Pokémon Zafiro|Pokémon Rubí, Pokémon Zafiro]] y [[Pokémon Esmeralda]]
+* En la [[Nao Abandonada]], se requiere [[buceo]].
+* La entrega el [[cazatesoros]] a cambio de una [[parte azul]].
+
+; [[Pokémon Rojo Fuego y Pokémon Verde Hoja]]
+* A la venta en el tercer piso del [[Centro Comercial de Azulona|centro comercial]] de [[Ciudad Azulona]], por 2100{{PM}}.
+* En las [[Islas Espuma]].
+
+; [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]] y [[Pokémon Platino]]
+* Usando [[surf]] en la [[ruta 213]].
+* Excavando en el [[Subsuelo]].
+* En la isla de la [[ruta 230]]. Es necesario usar [[golpe roca]].
+* En las [[Ruinas Sosiego (Sinnoh)|Ruinas Sosiego]].
+
+; [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver]]
+* Se puede encontrar en las [[Islas Espuma]] en Kanto.
+* En la [[Carpa Pokéathlon]], los miércoles, a cambio de 2500 [[puntos atleta]]. Después de conseguir la [[Pokédex Nacional]], también se puede adquirir los lunes, martes y viernes.
+* Es uno de los posibles premios por quedar en primer lugar en el [[concurso de captura de bichos]], después de haber obtenido la [[Pokédex Nacional]].
+* La entrega el [[abuelo de Bill]] al enseñarle un [[Marill]] (en Oro HeartGold) o un [[Staryu]] (en Plata SoulSilver) en Kanto.
+* Al tener registrado en el [[Pokégear]] al [[pescador]] Óscar de la [[ruta 42]], de vez en cuando llamará al jugador para darle una piedra agua.
+* Equipada en los [[Staryu]] salvajes del [[Ultramar]] del [[Pokéwalker]].
+
+; [[Pokémon Negro y Pokémon Blanco]]
+* Es uno de los objetos que se pueden obtener de las [[Lugares especiales de aparición de Pokémon#Nube de polvo|nubes de polvo]] en cualquier cueva de [[Teselia]].
+* La entrega un [[científico]] en el primer muelle de la [[Ciudad Porcelana]], si le respondes que elegiste a [[Panpour]].
+* Se encuentra en [[Ciudad Fayenza]], usando [[surf]] hacia donde está el faro.
+* Aparece a la venta en el mercado de [[Ciudad Negra]] por 10.000{{PM}}, solo si ese día aparece el [[Pokémon Ranger (entrenador)|Pokémon Ranger]] Melas en la ciudad (solo en Negro).
+* Aparece en el suelo del [[Bosque Blanco]], solo si ese día aparece el [[Pokémon Ranger (entrenador)|Pokémon Ranger]] Melas en el bosque (solo en Blanco).
+
+; [[Pokémon Negro 2 y Pokémon Blanco 2]]
+* Se puede canjear en el Servicio de Intercambio del [[Metro Batalla]] y el [[Pokémon World Tournament]] por 3 [[PB]].
+* Es uno de los objetos que se pueden obtener de las [[Lugares especiales de aparición de Pokémon#Nube de polvo|nubes de polvo]] en cualquier cueva de [[Teselia]] (excepto el [[Pasadizo Ancestral]] y la [[Montaña Reversia]]).
+* Haciendo [[surf]] en la [[Ruta 19 (Teselia)|ruta 19]].
+* Oculto en una roca en el [[Túnel Yakón]].
+* A la venta en uno de los cuatro puestos del [[Bosque Blanco]] por 2000{{PM}}, de lunes a viernes, tras completar la zona 5 del [[Cavernogal Blanco]] (solo en Blanco 2).
+* En los [[Claro oculto|claros ocultos]] de las rutas [[Ruta 2 (Teselia)|2]], [[Ruta 3 (Teselia)|3]], [[Ruta 5 (Teselia)|5]], [[Ruta 6 (Teselia)|6]], [[Ruta 7 (Teselia)|7]], [[Ruta 9 (Teselia)|9]], [[Ruta 13 (Teselia)|13]], [[Ruta 18 (Teselia)|18]], [[Ruta 22 (Teselia)|22]], [[Ruta 23 (Teselia)|23]], el [[Rancho Ocre]], el [[Boquete Gigante]], el [[Santuario Abundancia]], el [[Bosque de los Perdidos]] y el [[Bosque Azulejo]] (con un 0,25% de probabilidad de aparecer).
+* Transferirla desde el [[RAdar Pokémon]] (disponible tras haber capturado a [[Thundurus]]).
+
+; [[Pokémon X y Pokémon Y]]
+* En la [[Ruta 8 (Kalos)|Ruta 8]].
+* Se vende en la boutique de la piedra, en [[Ciudad Luminalia]].
+* Como objeto oculto, en la [[Ruta 12 (Kalos)|Ruta 12]], usando [[surf]] hacia el oeste, desde [[Ciudad Témpera]].
+* Se puede obtener al completar los [[Superentrenamiento|superentrenamientos secretos]] "Compite por la piedra agua" o "¿Quién es el más fuerte?".
+* Es uno de los objetos que se pueden obtener al usar [[avalancha]] o [[vozarrón]] contra la [[Objeto que se puede obtener del escenario de combate|arena endurecida]] que hay detrás del escenario de combate en las rutas [[Ruta 8 (Kalos)|8]], [[Ruta 9 (Kalos)|9]], [[Ruta 13 (Kalos)|13]], [[Ruta 18 (Kalos)|18]] y [[Ruta 19 (Kalos)|19]].
+* En la [[Ruta 18 (Kalos)|ruta 18]] es uno de los objetos que podría entregar una vez al día el [[médium]] Axel tras vencerle en un [[combate inverso]] con una puntuación de entre 7 y 9 (si en el combate no se debilita ningún Pokémon del jugador, entregará 3).
+* Se puede obtener en el minijuego Globos Flotantes (nivel 2) del Club Poké Millas del [[Pokémon Global Link]].
+
+; [[Pokémon Rubí Omega y Pokémon Zafiro Alfa]]
+* Se encuentra en la [[Ruta 124]].
+* Se puede obtener al completar los [[Superentrenamiento|superentrenamientos secretos]] "Compite por la piedra agua" o "¿Quién es el más fuerte?".
+* En [[Ciudad Malvalona]] es uno de los objetos que podría entregar una vez al día el [[médium]] Axel tras vencerle en un [[combate inverso]] con una puntuación de entre 7 y 9 (si en el combate no se debilita ningún Pokémon del jugador, entregará 3).
+* Se puede cambiar por una parte azul en la casa del buscatesoros, en la [[ruta 124]].
+* Te la puede entregar el [[pescador]] Eloy después de vencerlo en la [[ruta 106]] (5% probabilidad en cada revancha).
+* Se puede obtener en el minijuego Globos Flotantes (nivel 2) del Club Poké Millas del [[Pokémon Global Link]].
+* Es uno de los objetos que pueden entregar los [[amigos secretos]] de la [[Base secreta|superbase secreta]] con la técnica especial "recogepiedras".
+
+; [[Pokémon Sol y Pokémon Luna|Pokémon Sol, Pokémon Luna]], [[Pokémon Ultrasol y Pokémon Ultraluna]]
+* En [[Ciudad Konikoni]], en la joyería de [[Mayla]] por 3000{{PM}}.
+* En la [[Ruta 8 (Alola)|ruta 8]], bajo el agua frente al motel.
+* En el [[Poké Resort]], es uno de los posibles objetos que se pueden conseguir en el [[Cayo Aventura]].
+* La entrega una [[Criapokémon]] en el [[Rancho Ohana]] si le enseñas un [[Eevee]] nacido de un [[Huevo Pokémon|huevo]] (solo en [[Pokémon Ultrasol y Pokémon Ultraluna]] ).
+
+; [[Pokémon: Let's Go, Pikachu! y Pokémon: Let's Go, Eevee!]]
+* En la [[Ruta 12 (Kanto)|ruta 12]].
+* En la [[Ruta 21 (Kanto)|ruta 21]].
+* Se puede comprar en el [[Centro Comercial de Azulona]] por 5000 {{PM}}.
+
+; [[Pokémon Espada y Pokémon Escudo]]
+* Te la pueden dar como recompensa los [[Hermanos Pozuelo]] situados al lado del [[Cuidados Pokémon]] del [[Área Silvestre]] en el [[Valle Entrepuentes]]
+* En la zona norte del [[Área Silvestre|Área Silvestre (Valle Entrepuentes)]], al lado de las murallas de [[Ciudad Pistón]]
+* Detrás de las piedras que forman un círculo en el [[Lago del Enfado]].
+
+; [[Pokémon Diamante Brillante y Pokémon Perla Reluciente]]
+* En la [[Ruta 213]].
+* Excavando en las [[Grutas del Subsuelo]].
+
+; [[Leyendas Pokémon: Arceus]]
+* [[Bilo]] la puede ofrecer en [[Villa Jubileo]], bajo el nombre de "piedra acuosa", por 5000{{PM}}.
+* Se puede canjear en el puesto de trueque de [[Villa Jubileo]] por 1000 [[PG]].
+* Es uno de los objetos que pueden aparecer dentro de una [[distorsión espaciotemporal]].
+
+; [[Pokémon Escarlata y Pokémon Púrpura]]
+* En los trofeos de la [[Pokédex]], al tener 80 entradas en ella.
+* A la venta en cualquier [[Delibazar]] por 3000{{PM}} o 3000 [[PL]], tras tener 3 o más [[medalla]]s de [[Gimnasio Pokémon|gimnasio]].
+* Se pueden obtener como recompensa de [[Teraincursiones de evento]] de [[Eevee]].
+* Se puede fabricar en la [[impresora de objetos]] de la [[Sala del Club de la Liga]]. {{EDI}}
+
+=== En otros videojuegos ===
+; [[Pokémon Mundo misterioso: Equipo de rescate rojo y Equipo de rescate azul]]
+* Pueden aparecer varias repartidas por el P29 del [[Campo Ventoso]].
+
+; [[Pokémon XD: Tempestad oscura|Pokémon XD: Tempestad Oscura]]
+* [[Ciudad Oasis]], en el [[Estadio Oasis]] cofre inferior izquierdo.
+
+; [[Pokémon Mundo misterioso: Exploradores del tiempo y Exploradores de la oscuridad|Pokémon Mundo misterioso: Exploradores del tiempo, Exploradores de la oscuridad]] y [[Pokémon Mundo misterioso: Exploradores del cielo|Exploradores del cielo]]
+* A la venta en las [[Tienda Kecleon|Tiendas Kecleon]] del [[Bosque Misterio (Exploradores del tiempo, oscuridad y cielo)|Bosque Misterio]], el [[Lago Recóndito]] y el [[Bosque Nocturno]] por 1000{{Poké}}.
+
+; [[Pokémon Mundo misterioso: Portales al infinito]]
+* En la mazmorra descargable [[Tesorería Técnica]] y posible premio en [[Curling Beartic]].
+
+; [[Pokémon Sleep]]
+{{AP|Piedra agua (Sleep)}}
+
+== En el anime ==
+=== Serie principal ===
+La '''Piedra Agua'''<sup>[[#Variaciones del nombre|[*]]]</sup>, llamada así tanto en Hispanoamérica como en España, ha aparecido en las siguientes ocasiones en el anime:
+* Aparece por primera vez en {{EP|040}}, siendo una de las piedras evolutivas que los [[hermanos Eevee]] poseen.
+* En {{EP|382}}, el [[Ludicolo de Brock|Lombre de Brock]] toma una de la mochila de [[Samantha]], evolucionando en [[Ludicolo]].
+* En {{EP|608}}, el [[Profesor Oak (anime)|profesor Oak]] la usa para evolucionar a un [[Lombre]] triste en [[Ludicolo]].
+* En {{EP|643}}, [[Úrsula]] la usa para evolucionar a uno de sus [[Eevee]] en [[Vaporeon de Úrsula|Vaporeon]].
+* En {{EP|797}}, es parte del tesoro perdido de una [[Isla sin nombre 3 (Islas Decolora/Decoloras)|isla sin nombre]] junto con las demás piedras evolutivas. Más adelante, un Eevee evoluciona a un [[Vaporeon]] con esta piedra.
+* En {{EP|1152}}, [[Kiley]] le entrega una a [[Chloe Cerise/Cerezo|Chloe]] para que evolucione a su [[Eevee de Chloe|Eevee]].
+
+<gallery widths="200px">
+Archivo:EP040 JamesPiedraAgua.jpg|Piedra Agua en la [[serie El Comienzo]].
+Archivo:EP643 Ursula piedra agua.jpg|Piedra Agua en la [[serie Diamante y Perla]].
+Archivo:EP797 Piedra agua.png|Piedra Agua en la [[serie Negro y Blanco]].
+Archivo:EP1152 Piedra agua.png|Piedra Agua en la [[serie Viajes Pokémon]].
+</gallery>
+
+==== Variaciones del nombre ====
+;En Hispanoamérica
+*'''Piedra agua''' (actual): llamada así desde {{EP|608}}.
+*'''Piedra de agua''': llamada así en {{EP|382}}.
+*'''Roca acuática''': llamada así en {{EP|040}}.
+
+=== POKÉTOON ===
+[[Archivo:TOON10 Varios objetos.png|thumb|Piedra Fuego en [[POKÉTOON]].]]
+La '''Piedra Fuego''' aparece en el corto {{EE|TOON|10}}, siendo uno de los objetos que el protagonista intenta fotografiar junto a su [[Primeape]].
+{{-}}
+
+== En el manga ==
+=== Pocket Monsters Special ===
+La '''Piedra Agua'''  ha aparecido en varias ocasiones en [[Pocket Monsters Special]]:
+* Aparece por primera vez en {{CPMS|058}}, siendo parte de la leyenda de las cuatro piedras evolutivas que no se consumen al usarse, las cuales podrían estar ocultas en [[Ciudad Carmín]]. Al final, [[Yellow/Amarillo]] no la encuentra donde estaba oculta y supone que [[Red/Rojo]] la había tomado para usarla con su [[Vee|Eevee]].
+* En {{CPMS|189}}, [[Silvina (Equipo Aqua)|Silvina]] la usa para evolucionar a su [[Lombre]] en [[Ludicolo]].
+* En {{CPMS|196}}, es mencionada por [[Steven Stone/Máximo Peñas (Pocket Monsters Special)]].
+* En {{CPMS|519}}, [[Cress/Maíz (Pocket Monsters Special)]] logra encontrar una y la usa para evolucionar a su [[Simipour de Cress/Maíz|Panpour]] en [[Simipour]].
+* En {{CPMS|SV25}}, [[Púrpura Lang]] le entrega una a {{PMS|Damián}} para que evolucione a su [[Cloyster de Damián|Cloyster]].
+
+<gallery widths="200px">
+Archivo:PMS058.jpg|Piedra Agua en [[Saga Rojo, Verde y Azul]].
+Archivo:PMS196 Piedras evolutivas.jpg|Piedra Agua en [[Saga Rubí y Zafiro]]
+Archivo:PMS519 Piedra agua.png|Piedra Agua en [[Saga Negro y Blanco]].
+Archivo:PMSSV25 Piedra agua.png|Piedra Agua en [[Saga Escarlata y Púrpura]].
+</gallery>
+
+=== Pokémon Pocket Monsters ===
+[[Archivo:PPM017 Piedra agua.png|thumb|150px|Piedra Agua en [[Pokémon Pocket Monsters]].]]
+La '''Piedra Agua''' aparece por primera vez en [[PPM017]] de [[Pokémon Pocket Monsters]], siendo usada por [[Isamu Akai]] para que un [[Flareon]] salvaje se transforme en [[Vaporeon]].
+
+En [[PPM023]], el [[profesor Hitotsubashi]] la usa para que su [[Jolteon]] se transforme en [[Vaporeon]].
+{{-}}
+
+== En otros idiomas ==
+*'''Alemán:''' Wasserstein
+*'''Chino simplificado:''' {{idioma|zh|水之石|}}
+*'''Chino tradicional:''' {{idioma|zh|水之石|}}
+*'''Coreano:''' {{idioma|ko|물의돌|}}
+*'''Francés:''' Pierre Eau
+*'''Italiano:''' Pietraidrica
+
+== Anotaciones ==
+<references/>
+
+{{Piedras evolutivas|tipo=Agua}}
+
+[[de:Wasserstein]]
+[[en:Water Stone]]
+[[fr:Pierre Eau]]
+[[it:Pietraidrica]]
+[[ja:みずのいし]]
+[[zh:水之石（道具）]]

@@ -1,0 +1,914 @@
+{{Expandir|lugares}}
+[[Archivo:Monte Batalla.jpg‎|thumb|300px|Entrada al '''Monte Batalla'''.]]
+El '''Monte Batalla''' ('''''Mt. Battle''''' en inglés; '''{{ja|バトル山|Batoru Yama}} ''Montaña Batalla''''' en japonés) es un lugar que aparece en los videojuegos [[Pokémon Colosseum]] y [[Pokémon XD: Tempestad oscura]]. Es un gran volcán situado en el centro de la región del [[Aura (región)|Aura]] que acoge una especie de [[Torre Batalla]] en la que los participantes se enfrentan a un total de 100 entrenadores a medida que van subiendo por el volcán hasta llegar a la cima. En la historia se obliga al jugador a participar en unas pocas batallas la primera vez que se visita el lugar, aunque no se tienen en cuenta para el desafío en sí, el cual es siempre opcional.
+
+En la recepción del Monte Batalla hay un [[Centro Pokémon]], el puesto de canje de [[Pokévale]]s, y el [[Quita-movimientos]]. En Pokémon XD: Tempestad oscura se incluye también al [[Recuerda-movimientos]], aunque requiere Pokévales. Estos se obtienen al superar un tramo del Monte Batalla (es decir, derrotar a 10 entrenadores seguidos).
+
+== Objetos ==
+=== Pokémon Colosseum ===
+{{TP/Encabezado/Objeto}}
+{{TP/Objeto|Disco A|Tras derrotar a Mol, por el suelo como objeto brillante.|Objeto clave = Sí}}
+{{TP/Objeto|Flauta del tiempo|Tras derrotar a Mol, Dimas nos la dará al hablar con él.}}
+{{TP/Objeto|MT47|Tras derrotar a Mol, en el Centro Pokémon a la derecha.|[[Ala de acero]]|MT = acero}}
+{{TP/Objeto|Flauta del tiempo|Justo al entrar en la plataforma 100, a la {{Imagen pop-up|imagen = Flauta del tiempo en el Monte Batalla Colosseum.png|tamaño = frame|ver = derecha}} (solo en el modo Historia).|Último = Sí}}
+{{TP/Fin}}
+
+=== Pokémon XD: Tempestad oscura ===
+{{TP/Encabezado/Objeto}}
+{{TP/Objeto|Cura total|Fuera del recinto, al lado de la entrada.|Imagen = Sí|Último = Sí}}
+{{TP/Fin}}
+
+== Canje de Pokévales ==
+Estos son los [[objeto]]s que se pueden canjear por [[Pokévale]]s:
+
+=== Pokémon Colosseum ===
+{{TP/Encabezado/Tienda}}
+{{TP/Objeto|MT32|1500 [[Pokévale]]s|[[Doble equipo]]|MT = normal|Tipo = Ciudad}}
+{{TP/Objeto|MT29|3500 [[Pokévale]]s|[[Psíquico]]|MT = psíquico|Tipo = Ciudad}}
+{{TP/Objeto|MT13|4000 [[Pokévale]]s|[[Rayo hielo]]|MT = hielo|Tipo = Ciudad}}
+{{TP/Objeto|MT24|4000 [[Pokévale]]s|[[Rayo]]|MT = eléctrico|Tipo = Ciudad}}
+{{TP/Objeto|MT35|4000 [[Pokévale]]s|[[Lanzallamas]]|MT = fuego|Tipo = Ciudad}}
+{{TP/Objeto|Hierba mental|8000 [[Pokévale]]s|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Hierba blanca|8000 [[Pokévale]]s|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Garra rápida|10.000 [[Pokévale]]s|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Cinta focus|10.000 [[Pokévale]]s|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Polvo brillo|10.000 [[Pokévale]]s|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Roca del rey|10.000 [[Pokévale]]s|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Periscopio|10.000 [[Pokévale]]s|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Cinta elegida|10.000 [[Pokévale]]s|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Restos|10.000 [[Pokévale]]s|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Baya Gonlan|15.000 [[Pokévale]]s|Imagen = Baya|Tipo = Ciudad}}
+{{TP/Objeto|Baya Aslac|15.000 [[Pokévale]]s|Imagen = Baya|Tipo = Ciudad}}
+{{TP/Objeto|Baya Yapati|15.000 [[Pokévale]]s|Imagen = Baya|Tipo = Ciudad}}
+{{TP/Objeto|Baya Aricoc|15.000 [[Pokévale]]s|Imagen = Baya|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+=== Pokémon XD: Tempestad oscura ===
+{{TP/Encabezado/Tienda}}
+{{TP/Objeto|MT29|3500 [[Pokévale]]s|[[Psíquico]]|MT = psíquico|Tipo = Ciudad}}
+{{TP/Objeto|MT13|4000 [[Pokévale]]s|[[Rayo hielo]]|MT = hielo|Tipo = Ciudad}}
+{{TP/Objeto|MT24|4000 [[Pokévale]]s|[[Rayo]]|MT = eléctrico|Tipo = Ciudad}}
+{{TP/Objeto|MT35|4000 [[Pokévale]]s|[[Lanzallamas]]|MT = fuego|Tipo = Ciudad}}
+{{TP/Objeto|MT30|4500 [[Pokévale]]s|[[Bola sombra]]|MT = fantasma|Tipo = Ciudad}}
+{{TP/Objeto|Hierba mental|6000 [[Pokévale]]s|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Hierba blanca|6000 [[Pokévale]]s|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Garra rápida|8000 [[Pokévale]]s|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Cinta focus|8000 [[Pokévale]]s|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Polvo brillo|8000 [[Pokévale]]s|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Roca del rey|8000 [[Pokévale]]s|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Periscopio|8000 [[Pokévale]]s|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Cinta elegida|8000 [[Pokévale]]s|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Campana concha|8000 [[Pokévale]]s|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Baya Gonlan|15.000 [[Pokévale]]s|Imagen = Baya|Tipo = Ciudad}}
+{{TP/Objeto|Baya Aslac|15.000 [[Pokévale]]s|Imagen = Baya|Tipo = Ciudad}}
+{{TP/Objeto|Baya Yapati|15.000 [[Pokévale]]s|Imagen = Baya|Tipo = Ciudad}}
+{{TP/Objeto|Baya Aricoc|15.000 [[Pokévale]]s|Imagen = Baya|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+== Pokémon oscuros ==
+;Pokémon Colosseum
+{| class="lista" style="width:100%;"
+|- class="encabezado"
+! Pokémon
+! Movimientos
+! Entrenador
+! Localización
+|-
+! {{S|Entei|Ed = Colosseum}}<br>[[Entei]] Nv.40 || [[Ataque oscuro]] || Admin. Cífer [[Mol]] || La primera vez que se llega a la plataforma 10. En caso de no capturarlo, puede volverse a intentar en la [[Torre Colosal]].
+|}
+
+== Entrenadores ==
+A continuación se muestran los entrenadores fuera del desafío del Combate contra 100.
+
+=== Pokémon Colosseum ===
+==== Interior ====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista (hombre)
+| GenEntr = Colosseum
+| Nombre = Turo
+| Desafío = {{Cita 2|¿Adónde vas? Creo que te has despistado un poco. Se han suspendido los entrenamientos. Pero ya que tienes tantas ganas, yo lucharé contigo.}}
+| Perder = {{Cita 2|¡Tú no necesitas entrenarte as!}}
+| Después = {{Cita 2|Brrrr… MOL no va a estar muy contento…}}
+| Ganancias = 350
+|-
+| P1 = Trapinch
+| GP1 = ♂
+| NvP1 = 35
+| T1P1 = Tierra
+| ObjP1 = 
+| HabP1 = Corte fuerte
+| M1P1 = Excavar
+| M2P1 = Ataque arena
+| M3P1 = Mordisco
+| M4P1 = 
+|-
+| P2 = Numel
+| GP2 = ♂
+| NvP2 = 34
+| T1P2 = Fuego
+| T2P2 = Tierra
+| ObjP2 = 
+| HabP2 = Despiste
+| M1P2 = Ascuas
+| M2P2 = Magnitud
+| M3P2 = Pisotón
+| M4P2 = 
+|-
+| P3 = Sandshrew
+| GP3 = ♀
+| NvP3 = 35
+| T1P3 = Tierra
+| ObjP3 = 
+| HabP3 = Velo arena
+| M1P3 = Arañazo
+| M2P3 = Ataque arena
+| M3P3 = Picotazo veneno
+| M4P3 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Cazador
+| GenEntr = Colosseum
+| Nombre = Migue
+| Desafío = {{Cita 2|¿Qué haces aquí? Has vencido a TURO, ¿verdad? Sabía que no se podía confiar en él. Da igual, ¡me vas a entretener un rato!}}
+| Perder = {{Cita 2|¡No!}}
+| Después = {{Cita 2|¡Buena la he hecho!}}
+| Ganancias = 592
+|-
+| P1 = Swinub
+| GP1 = ♂
+| NvP1 = 35
+| T1P1 = Hielo
+| T2P1 = Tierra
+| ObjP1 = 
+| HabP1 = Despiste
+| M1P1 = Nieve polvo
+| M2P1 = Excavar
+| M3P1 = Amnesia
+| M4P1 = 
+|-
+| P2 = Baltoy
+| NvP2 = 36
+| T1P2 = Tierra
+| T2P2 = Psíquico
+| ObjP2 = 
+| HabP2 = Levitación
+| M1P2 = Bofetón lodo
+| M2P2 = Confusión
+| M3P2 = Masa cósmica
+| M4P2 = 
+|-
+| P3 = Larvitar
+| GP3 = ♀
+| NvP3 = 37
+| T1P3 = Roca
+| T2P3 = Tierra
+| ObjP3 = 
+| HabP3 = Agallas
+| M1P3 = Golpe roca
+| M2P3 = Excavar
+| M3P3 = Mordisco
+| M4P3 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista (mujer)
+| GenEntr = Colosseum
+| Nombre = Lidia
+| Desafío = {{Cita 2|¿Como es posible? ¿Has vencido a TURO y a MIGUE? Eso no es nada. ¡Conmigo no podrás!}}
+| Perder = {{Cita 2|Pues sí que has podido…}}
+| Después = {{Cita 2|Bueno, te dejaré ir…}}
+| Ganancias = 370
+|-
+| P1 = Sandshrew
+| GP1 = ♀
+| NvP1 = 37
+| T1P1 = Tierra
+| ObjP1 = 
+| HabP1 = Velo arena
+| M1P1 = Rapidez
+| M2P1 = Excavar
+| M3P1 = 
+| M4P1 = 
+|-
+| P2 = Geodude
+| GP2 = ♀
+| NvP2 = 36
+| T1P2 = Roca
+| T2P2 = Tierra
+| ObjP2 = 
+| HabP2 = Robustez
+| M1P2 = Lanzarrocas
+| M2P2 = Magnitud
+| M3P2 = 
+| M4P2 = 
+|-
+| P3 = Numel
+| GP3 = ♂
+| NvP3 = 36
+| T1P3 = Fuego
+| T2P3 = Tierra
+| ObjP3 = 
+| HabP3 = Despiste
+| M1P3 = Ascuas
+| M2P3 = Magnitud
+| M3P3 = 
+| M4P3 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Motorista (hombre)
+| GenEntr = Colosseum
+| Nombre = Tarsi
+| Desafío = {{Cita 2|Así que has vencido a los otros tres… Bah, si los comparas con comida, no son más que aperitivos… ¡Prepárate para el plato fuerte!}}
+| Perder = {{Cita 2|¡No, por favor!}}
+| Después = {{Cita 2|¡No llegarás muy lejos!}}
+| Ganancias = 370
+|-
+| P1 = Pineco
+| GP1 = ♂
+| NvP1 = 35
+| T1P1 = Bicho
+| ObjP1 = 
+| HabP1 = Robustez
+| M1P1 = Golpe roca
+| M2P1 = Placaje
+| M3P1 = 
+| M4P1 = 
+|-
+| P2 = Baltoy
+| NvP2 = 35
+| T1P2 = Tierra
+| T2P2 = Psíquico
+| ObjP2 = 
+| HabP2 = Levitación
+| M1P2 = Psicorrayo
+| M2P2 = Excavar
+| M3P2 = 
+| M4P2 = 
+|-
+| P3 = Houndour
+| GP3 = ♀
+| NvP3 = 37
+| T1P3 = Siniestro
+| T2P3 = Fuego
+| ObjP3 = 
+| HabP3 = Madrugar
+| M1P3 = Ascuas
+| M2P3 = Mordisco
+| M3P3 = 
+| M4P3 = 
+|-
+| P4 = Graveler
+| GP4 = ♂
+| NvP4 = 37
+| T1P4 = Roca
+| T2P4 = Tierra
+| ObjP4 = 
+| HabP4 = Robustez
+| M1P4 = Lanzarrocas
+| M2P4 = Magnitud
+| M3P4 = 
+| M4P4 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Cazadora
+| GenEntr = Colosseum
+| Nombre = Telia
+| Desafío = {{Cita 2|No está mal… Has llegado lejos… Deberías estar orgulloso… Pero prepárate para perder… ¡Te tengo en mi punto de mira y nunca fallo!}}
+| Perder = {{Cita 2|¡He fallado!}}
+| Después = {{Cita 2|¡La próxima vez, no te dejaré escapar!}}
+| Ganancias = 608
+|-
+| P1 = Trapinch
+| GP1 = ♀
+| NvP1 = 38
+| T1P1 = Tierra
+| ObjP1 = 
+| HabP1 = Trampa arena
+| M1P1 = Excavar
+| M2P1 = Finta
+| M3P1 = Tornado (tipo volador){{!}}{{NombreHaEs|Ráfaga de aire|Tornado}}
+| M4P1 = Tormenta arena
+|-
+| P2 = Barboach
+| GP2 = ♀
+| NvP2 = 36
+| T1P2 = Agua
+| T2P2 = Tierra
+| ObjP2 = 
+| HabP2 = Despiste
+| M1P2 = Pistola agua
+| M2P2 = Magnitud
+| M3P2 = Chispa
+| M4P2 = Tormenta arena
+|-
+| P3 = Trapinch
+| GP3 = ♀
+| NvP3 = 38
+| T1P3 = Tierra
+| ObjP3 = 
+| HabP3 = Trampa arena
+| M1P3 = Excavar
+| M2P3 = Mordisco
+| M3P3 = Fuerza
+| M4P3 = Tormenta arena
+|-
+| P4 = Lileep
+| GP4 = ♂
+| NvP4 = 36
+| T1P4 = Roca
+| T2P4 = Planta
+| ObjP4 = 
+| HabP4 = Ventosas
+| M1P4 = Ácido
+| M2P4 = Impresionar
+| M3P4 = Arraigo
+| M4P4 = Tormenta arena
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Artista
+| GenEntr = Colosseum
+| Nombre = Nor
+| Desafío = {{Cita 2|¡Hola, hola, hola! Si quieres pasar por aquí, ¡tendrás que presenciar mi actuación! ¡Que comience el espectáculo!}}
+| Perder = {{Cita 2|¡Qué actuación tan desastrosa!}}
+| Después = {{Cita 2|Nadie pagaría por ver un espectáculo así…}}
+| Ganancias = 592
+|-
+| P1 = Cacnea
+| GP1 = ♀
+| NvP1 = 37
+| T1P1 = Planta
+| ObjP1 = 
+| HabP1 = Velo arena
+| M1P1 = Danza caos
+| M2P1 = Ataque arena
+| M3P1 = Brazo pincho
+| M4P1 = 
+|-
+| P2 = Spinda
+| GP2 = ♀
+| NvP2 = 37
+| T1P2 = Normal
+| ObjP2 = 
+| HabP2 = Ritmo propio
+| M1P2 = Danza caos
+| M2P2 = Ayuda
+| M3P2 = Psicorrayo
+| M4P2 = 
+|-
+| P3 = Kadabra
+| GP3 = ♂
+| NvP3 = 37
+| T1P3 = Psíquico
+| ObjP3 = 
+| HabP3 = Foco interno
+| M1P3 = Kinético
+| M2P3 = Otra vez
+| M3P3 = Premonición
+| M4P3 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Cazador
+| GenEntr = Colosseum
+| Nombre = Derae
+| Desafío = {{Cita 2|¿Y los otros seis? ¿Derrotados? ¿Cómo se puede ser tan incompetente? ¡Se te ha acabado la suerte!}}
+| Perder = {{Cita 2|¡Yo sí que no tengo suerte!}}
+| Después = {{Cita 2|¡He perdido! ¿Te das cuenta de que has acabado con mi carrera?}}
+| Ganancias = 592
+|-
+| P1 = Graveler
+| GP1 = ♂
+| NvP1 = 36
+| T1P1 = Roca
+| T2P1 = Tierra
+| ObjP1 = 
+| HabP1 = Robustez
+| M1P1 = Lanzarrocas
+| M2P1 = Magnitud
+| M3P1 = Rizo defensa
+| M4P1 = Fuerza
+|-
+| P2 = Sandslash
+| GP2 = ♂
+| NvP2 = 37
+| T1P2 = Tierra
+| ObjP2 = 
+| HabP2 = Velo arena
+| M1P2 = Excavar
+| M2P2 = Tumba rocas
+| M3P2 = Picotazo veneno
+| M4P2 = 
+|-
+| P3 = Vibrava
+| GP3 = ♂
+| NvP3 = 37
+| T1P3 = Tierra
+| T2P3 = Dragón
+| ObjP3 = 
+| HabP3 = Levitación
+| M1P3 = Excavar
+| M2P3 = Mordisco
+| M3P3 = Tornado (tipo volador){{!}}{{NombreHaEs|Ráfaga de aire|Tornado}}
+| M4P3 = Tumba rocas
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Adte. Cífer (mujer)
+| GenEntr = Colosseum
+| Nombre = Isona
+| Desafío = {{Cita 2|Supongo que te hemos subestimado un pelín. Te has ganado mi respeto. ¡Pero te arrepentirás de haber venido!}}
+| Perder = {{Cita 2|¡No puede ser! ¡No es justo!}}
+| Después = {{Cita 2|No tendría que haberme enfrentado a ti…}}
+| Ganancias = 1480
+|-
+| P1 = Houndour
+| GP1 = ♂
+| NvP1 = 37
+| T1P1 = Siniestro
+| T2P1 = Fuego
+| ObjP1 = 
+| HabP1 = Madrugar
+| M1P1 = Giro fuego
+| M2P1 = Mordisco
+| M3P1 = Tormento
+| M4P1 = Fuego fatuo
+|-
+| P2 = Koffing
+| GP2 = ♂
+| NvP2 = 37
+| T1P2 = Veneno
+| ObjP2 = 
+| HabP2 = Levitación
+| M1P2 = Residuos
+| M2P2 = Onda voltio
+| M3P2 = Legado
+| M4P2 = Fuego fatuo
+|-
+| P3 = Duskull
+| GP3 = ♂
+| NvP3 = 36
+| T1P3 = Fantasma
+| ObjP3 = 
+| HabP3 = Levitación
+| M1P3 = Finta
+| M2P3 = Profecía
+| M3P3 = Anulación
+| M4P3 = Fuego fatuo
+|-
+| P4 = Kirlia
+| GP4 = ♀
+| NvP4 = 36
+| T1P4 = Psíquico
+| ObjP4 = 
+| HabP4 = Rastro
+| M1P4 = Confusión
+| M2P4 = Paz mental
+| M3P4 = Anulación
+| M4P4 = Fuego fatuo
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Adte. Cífer (hombre)
+| GenEntr = Colosseum
+| Nombre = Julián
+| Desafío = {{Cita 2|Has conseguido llegar hasta aquí, pero se acabó lo que se daba. ¡Voy a acabar contigo!}}
+| Perder = {{Cita 2|¿Cómo puedes ser tan fuerte?}}
+| Después = {{Cita 2|No te emociones por haberme vencido… No tienes nada que hacer contra MOL.}}
+| Ganancias = 1520
+|-
+| P1 = Geodude
+| GP1 = ♂
+| NvP1 = 36
+| T1P1 = Roca
+| T2P1 = Tierra
+| ObjP1 = 
+| HabP1 = Robustez
+| M1P1 = Autodestrucción
+| M2P1 = Lanzarrocas
+| M3P1 = 
+| M4P1 = 
+|-
+| P2 = Geodude
+| GP2 = ♀
+| NvP2 = 36
+| T1P2 = Roca
+| T2P2 = Tierra
+| ObjP2 = 
+| HabP2 = Robustez
+| M1P2 = Autodestrucción
+| M2P2 = Excavar
+| M3P2 = 
+| M4P2 = 
+|-
+| P3 = Sandslash
+| GP3 = ♂
+| NvP3 = 38
+| T1P3 = Tierra
+| ObjP3 = 
+| HabP3 = Velo arena
+| M1P3 = Excavar
+| M2P3 = Cuchillada
+| M3P3 = Azote
+| M4P3 = Protección
+}}
+<tabber>Con oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Admin. Cífer Mol
+| GenEntr = Colosseum
+| Nombre = 
+| Desafío = {{Cita 2|Vamos, que diga lo que diga, no hay forma de que me la des, ¿no? Pues muy bien, tú lo has querido. ¡Toma, esto es lo que se ganan los cabezotas que me llevan la contraria! (…) ¡Ja, ja, ja! ¿Que yo soy el cobarde? ¡Pero si contigo no tengo ni para empezar, monigote! ¡Si eres un enclenque! Si te hubieras limitado a entregarme la FLAUTA del TIEMPO, no habría pasado nada. Si te has hecho daño, es por tu culpa. Ya que no cooperas, no me dejas otra que llevarte al LABORATORIO de EIN. ¿Y tú quién eres? No sé a qué se dedican mis hombre, ¿qué están, contemplando el paisaje? ¿Cómo te han dejado llegar hasta aquí? El abrigo ese que llevas me suena… ¡Tú desde ser el que derrotó a IGOR en el BOSQUE de CELEBI! ¡Y ahora te atreves a enfrentarte a mí, al gran MOL! ¡Haces que me carcajee! ¡Voy a darte una lección que no se te va a olvidar en la vida!}}
+| Perder = {{Cita 2|¡Aaah! ¡No puedo con el entrometido este!}}
+| Después = {{Cita 2|Tu técnica es impresionante. Tú sí que entiendes de POKéMON. ¿Quién eres? (…) Ah, hola, IGOR. No me extraña que te ganara sin problemas. La verdad es que no tenías ninguna posibilidad contra él. Bueno, me retiro. Vosotros, id al LABORATORIO de EIN a echar una mano. (…) ¡Esto aún no ha acabado! ¡Crearemos POKéMON aún más fuertes! Yo que tú me entrenaría bien para cuando nos volvamos a ver. ¡Ja, ja, ja!}}
+| Ganancias = 4000
+|-
+| P1 = Metang
+| NvP1 = 37
+| T1P1 = Acero
+| T2P1 = Psíquico
+| ObjP1 = 
+| HabP1 = Cuerpo puro
+| M1P1 = Garra metal
+| M2P1 = Psíquico
+| M3P1 = Terremoto
+| M4P1 = Protección
+|-
+| P2 = Marshtomp
+| GP2 = ♂
+| NvP2 = 36
+| T1P2 = Agua
+| T2P2 = Tierra
+| ObjP2 = 
+| HabP2 = Torrente
+| M1P2 = Agua lodosa
+| M2P2 = Disparo lodo
+| M3P2 = Pisotón
+| M4P2 = Bofetón lodo
+|-
+| P3 = Golem
+| GP3 = ♀
+| NvP3 = 38
+| T1P3 = Roca
+| T2P3 = Tierra
+| ObjP3 = 
+| HabP3 = Cabeza roca
+| M1P3 = Lanzarrocas
+| M2P3 = Terremoto
+| M3P3 = Doble filo
+| M4P3 = Protección
+|-
+| P4 = Camerupt
+| GP4 = ♂
+| NvP4 = 38
+| T1P4 = Fuego
+| T2P4 = Tierra
+| ObjP4 = 
+| HabP4 = Escudo magma
+| M1P4 = Lanzallamas
+| M2P4 = Terremoto
+| M3P4 = Derribo
+| M4P4 = Protección
+|-
+| P5 = Entei
+| NvP5 = 40
+| T1P5 = Fuego
+| OscuroP5 = Sí
+| ObjP5 = 
+| HabP5 = Presión
+| M1P5 = Ataque oscuro
+| M2P5 = Llamarada
+| M3P5 = Malicioso
+| M4P5 = Mordisco
+}}|-|Sin oscuro=
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Admin. Cífer Mol
+| GenEntr = Colosseum
+| Nombre = 
+| Desafío = {{Cita 2|¡Ja, ja, ja! Me parece que no te acabas de enterar. ¿Cuántas veces voy a tener que decirte que no vas a poder conmigo?}}
+| Perder = {{Cita 2|¡Aaah! ¡No puedo con el entrometido este!}}
+| Después = {{Cita 2|Tu técnica es impresionante. Tú sí que entiendes de POKéMON. ¿Quién eres? (…) Ah, hola, IGOR. No me extraña que te ganara sin problemas. La verdad es que no tenías ninguna posibilidad contra él. Bueno, me retiro. Vosotros, id al LABORATORIO de EIN a echar una mano. (…) ¡Esto aún no ha acabado! ¡Crearemos POKéMON aún más fuertes! Yo que tú me entrenaría bien para cuando nos volvamos a ver. ¡Ja, ja, ja!}}
+| Ganancias = 3800
+|-
+| P1 = Metang
+| NvP1 = 37
+| T1P1 = Acero
+| T2P1 = Psíquico
+| ObjP1 = 
+| HabP1 = Cuerpo puro
+| M1P1 = Garra metal
+| M2P1 = Psíquico
+| M3P1 = Terremoto
+| M4P1 = Protección
+|-
+| P2 = Marshtomp
+| GP2 = ♂
+| NvP2 = 36
+| T1P2 = Agua
+| T2P2 = Tierra
+| ObjP2 = 
+| HabP2 = Torrente
+| M1P2 = Agua lodosa
+| M2P2 = Disparo lodo
+| M3P2 = Pisotón
+| M4P2 = Bofetón lodo
+|-
+| P3 = Golem
+| GP3 = ♀
+| NvP3 = 38
+| T1P3 = Roca
+| T2P3 = Tierra
+| ObjP3 = 
+| HabP3 = Cabeza roca
+| M1P3 = Lanzarrocas
+| M2P3 = Terremoto
+| M3P3 = Doble filo
+| M4P3 = Protección
+|-
+| P4 = Camerupt
+| GP4 = ♂
+| NvP4 = 38
+| T1P4 = Fuego
+| T2P4 = Tierra
+| ObjP4 = 
+| HabP4 = Escudo magma
+| M1P4 = Lanzallamas
+| M2P4 = Terremoto
+| M3P4 = Derribo
+| M4P4 = Protección
+}}</tabber>
+
+==== Exterior ====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Atleta (mujer)
+| GenEntr = Colosseum
+| Nombre = Aidel<ref>Después de vencer a Mol podemos desafiarla.</ref>
+| Desafío = {{Cita 2|¿Tú? ¿Tú los derrotaste a todos? ¡Es increíble! Espero que no te ofendas, pero eso tengo que verlo.}}
+| Perder = {{Cita 2|Pues sí que va a ser verdad…}}
+| Después = {{Cita 2|¡El mundo estaría a salvo en tus manos!}}
+| Ganancias = 624
+|-
+| P1 = Vulpix
+| GP1 = ♀
+| NvP1 = 38
+| T1P1 = Fuego
+| ObjP1 = 
+| HabP1 = Absorbe fuego
+| M1P1 = Giro fuego
+| M2P1 = Látigo
+| M3P1 = Ataque rápido
+| M4P1 = Velo sagrado
+|-
+| P2 = Pikachu
+| GP2 = ♂
+| NvP2 = 39
+| T1P2 = Eléctrico
+| ObjP2 = 
+| HabP2 = Electricidad estática
+| M1P2 = Onda voltio
+| M2P2 = Gruñido
+| M3P2 = Ataque rápido
+| M4P2 = Pantalla luz
+}}
+
+==== Revanchas ====
+{{TE/Encabezado}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Atleta (mujer)
+| GenEntr = Colosseum
+| Nombre = Aidel<ref>Tras recoger la llave entrada en Básix</ref>
+| Desafío = {{Cita 2|Uffff… El MONTE BATALLA ha vuelto a la normalidad… Ahora puedo inscribirme en el desafío. Pero antes, voy a entrar en calor luchando contigo.}}
+| Perder = {{Cita 2|¡Qué mala suerte tengo!}}
+| Después = {{Cita 2|Tanto correr después de un combate no podía ser bueno… Uffff…}}
+| Ganancias = 640
+|-
+| P1 = Vulpix
+| GP1 = ♀
+| NvP1 = 39
+| T1P1 = Fuego
+| HabP1 = Absorbe fuego
+| M1P1 = Lanzallamas
+| M2P1 = Látigo
+| M3P1 = Ataque rápido
+| M4P1 = Velo sagrado
+|-
+| P2 = Pikachu
+| GP2 = ♂
+| NvP2 = 40
+| T1P2 = Eléctrico
+| ObjP2 = 
+| HabP2 = Electricidad estática
+| M1P2 = Rayo
+| M2P2 = Gruñido
+| M3P2 = Ataque rápido
+| M4P2 = Pantalla luz
+|-
+| P3 = Abra
+| GP3 = ♂
+| NvP3 = 38
+| T1P3 = Psíquico
+| HabP3 = Sincronía
+| M1P3 = Psíquico
+| M2P3 = Paz mental
+| M3P3 = Reflejo
+| M4P3 = Pantalla luz
+}}
+
+=== Pokémon XD: Tempestad oscura ===
+{{TE/Encabezado}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Bella
+| GenEntr = XD
+| Nombre = Miru
+| Desafío = {{Cita 2|Pero… Acabo de terminar mi entrenamiento, ¿y ya me viene un contrincante? ¿Qué hago?… ¡Vaya, no sé qué hacer!}}
+| Perder = {{Cita 2|¡Aaaaaaaaaaaaaaaag! ¡Ya sabía yo que no estábamos preparados!}}
+| Después = {{Cita 2|¿Mm? ¿Has venido a ver a DIMAS? ¿Y me has hecho luchar para nada? DIMAS está formando a los ENTRENADORES en una PLATAFORMA más arriba.}}
+| Ganancias = 180
+|-
+| P1 = Wurmple
+| GP1 = ♂
+| NvP1 = 9
+| T1P1 = Bicho
+| ObjP1 = 
+| HabP1 = 
+| M1P1 = Placaje
+| M2P1 = Disp. demora
+| M3P1 = Picotazo ven
+| M4P1 = 
+|-
+| P2 = Wingull
+| GP2 = ♂
+| NvP2 = 9
+| T1P2 = Agua
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Pistola agua
+| M2P2 = Gruñido
+| M3P2 = 
+| M4P2 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Tipo Normal
+| GenEntr = XD
+| Nombre = Cridel
+| Desafío = {{Cita 2|No puedo con mis nervios… No sé si lo de entrenar POKéMON es para mí. Sí, tengo una POKé BALL en la mano y todo eso, pero… ¡Bah, olvídalo! ¡Voy a hacerlo en vez de pensar tanto!}}
+| Perder = {{Cita 2|Ayyyyyyyyy! ¡Estoy perdiendo la confianza que tenía en mí!}}
+| Después = {{Cita 2|¡Eres demasiado fuerte como para estar entrenando en el TRAMO 1! ¿Eh? ¿A ver a DIMAS? ¡Ah, acabáramos! Creo que DIMAS sigue entrenando ahí arriba. Puede que esté en la próxima PLATAFORMA.}}
+| Ganancias = 200
+|-
+| P1 = Corphish
+| GP1 = ♂
+| NvP1 = 9
+| T1P1 = Agua
+| ObjP1 = 
+| HabP1 = Corte fuerte
+| M1P1 = Burbuja
+| M2P1 = Fortaleza
+| M3P1 = 
+| M4P1 = 
+|-
+| P2 = Swablu
+| GP2 = ♀
+| NvP2 = 10
+| T1P2 = Normal
+| T2P2 = Volador
+| ObjP2 = 
+| HabP2 = 
+| M1P2 = Picotazo
+| M2P2 = Gruñido
+| M3P2 = 
+| M4P2 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Entrenador guay
+| GenEntr = XD
+| Nombre = Bardo
+| Desafío = {{Cita 2|Vale, DIMAS. Ya entiendo. (…) ¡Gracias por entrenarte conmigo!}}
+| Perder = {{Cita 2|¡Me siento como si hubiera suspendido un examen final!}}
+| Ganancias = 300
+|-
+| P1 = Doduo
+| GP1 = ♂
+| NvP1 = 10
+| T1P1 = Normal
+| T2P1 = Volador
+| ObjP1 = 
+| HabP1 = Madrugar
+| M1P1 = Persecución
+| M2P1 = Picotazo
+| M3P1 = Gruñido
+| M4P1 = 
+|-
+| P2 = Spoink
+| GP2 = ♂
+| NvP2 = 10
+| T1P2 = Psíquico
+| ObjP2 = 
+| HabP2 = Sebo
+| M1P2 = Psicoonda
+| M2P2 = Rastreo
+| M3P2 = 
+| M4P2 = 
+}}
+
+== Combate contra 100 ==
+=== Pokémon Colosseum ===
+En el modo Historia, el Monte Batalla estará inoperativo tras los sucesos con [[Mol]] hasta obtener la llave entrada en [[Básix]]. Tras ello, se podrá participar en el Combate contra 100 del modo Historia donde se deben derrotar a 100 Entrenadores con Pokémon al nivel 75, pudiendo descansar tras superar un tramo (derrotar a 10 entrenadores seguidos). Alcanzar la plataforma final en este modo permite abrir un cofre con una [[flauta del tiempo]] antes de entrar en el último combate.
+
+{{AP|Monte Batalla: Modo Historia (Colosseum)}}
+
+Por otro lado, a través del modo Combate en el menú principal se puede acceder a otras modalidades del Combate contra 100 del Monte Batalla. Están la modalidad individual y la modalidad doble, y todos los Pokémon estarán al mismo nivel que el del Pokémon más alto de tu equipo (mínimo al nivel 50). A diferencia del desafío del modo Historia, aquí se puede descansar entre ronda y ronda. Superar uno de estos desafíos recompensa con un [[Ho-Oh]].
+
+{{AP|Monte Batalla: Modo Combate Individual (Colosseum)}}
+{{AP|Monte Batalla: Modo Combate Doble (Colosseum)}}
+
+{{Equipo
+| generación = 3
+| EdPok = Colosseum
+|-
+| P1 = Ho-Oh
+| T1P1 = Fuego
+| T2P1 = Volador
+| NvP1 = 70
+| HabP1 = [[Presión]]
+| ObjP1 = 
+| M1P1 = [[Recuperación]]
+| M2P1 = [[Llamarada]]
+| M3P1 = [[Día soleado]]
+| M4P1 = [[Rapidez]]
+}}
+
+=== Pokémon XD: Tempestad oscura ===
+El desafío del Combate contra 100 solo está disponible en el modo Historia en Pokémon XD: Tempestad oscura, siendo accesible tras marchar del Monte Batalla, después de hablar con [[Dimas]] y abrir el acceso del [[Laboratorio Cífer]]. Aparte de Pokévales se obtienen también diferentes [[MT]]s al completar tramos. Superar el desafío recompensa con un [[Chikorita]] con [[planta feroz]] ({{Imagen pop-up|Planta feroz XD.jpg|frame|descripción=Chikorita usando planta feroz.}}), un [[Cyndaquil]] con [[anillo ígneo]] ({{Imagen pop-up|Lanzando anillo ígneo XD.jpg|frame|descripción=Cyndaquil lanzando anillo ígneo...}}) &bull; ({{Imagen pop-up|Anillo ígneo XD.jpg|descripción=...que luego impacta contra el oponente.}}), o un [[Totodile]] con [[hidrocañón]] ({{Imagen pop-up| Preparando hidrocañón XD.jpg|frame|descripción=Totodile preparando hidrocañón...}}) &bull; ({{Imagen pop-up|Hidrocañón XD.jpg|descripción=...que luego impacta contra el oponente.}}), requiriendo superarlo 3 veces para obtener a los tres Pokémon.
+
+En caso de haber superado los 100 combates sin cambiar de Pokémon en el equipo, recibirán unas [[Cinta|cintas conmemorativas]].
+
+{{AP|Monte Batalla: Modo Historia (XD)}}
+
+{{Equipo
+| generación = 3
+| EdPok = Colosseum
+|-
+| P1 = Chikorita
+| T1P1 = Planta
+| NvP1 = 5
+| GP1 = ?
+| HabP1 = [[Espesura]]
+| ObjP1 = 
+| M1P1 = [[Poder pasado]]
+| M2P1 = [[Placaje]]
+| M3P1 = [[Gruñido]]
+| M4P1 = [[Planta feroz]]
+|-
+| P2 = Cyndaquil
+| T1P2 = Fuego
+| NvP2 = 5
+| GP2 = ?
+| HabP2 = [[Mar llamas]]
+| ObjP2 = 
+| M1P2 = [[Inversión]]
+| M2P2 = [[Placaje]]
+| M3P2 = [[Malicioso]]
+| M4P2 = [[Anillo ígneo]]
+|-
+| P3 = Totodile
+| T1P3 = Agua
+| NvP3 = 5
+| GP3 = ?
+| HabP3 = [[Torrente]]
+| ObjP3 = 
+| M1P3 = [[Triturar]]
+| M2P3 = [[Arañazo]]
+| M3P3 = [[Malicioso]]
+| M4P3 = [[Hidrocañón]]
+}}
+
+== Información del mapa ==
+'''En Pokémon XD: Tempestad oscura'''
+{{Cita|Lugar de entrenamiento para combates POKéMON abierto a todo ENTRENADOR}}
+
+== Anotaciones ==
+<references />
+
+{{Aura}}
+[[Categoría:Lugares de Aura]]
+
+[[de:Duellberg]]
+[[en:Mt. Battle]]
+[[fr:Mont Bataille]]
+[[it:Monte Lotta]]
+[[ja:バトル山]]
+[[zh:对战山]]

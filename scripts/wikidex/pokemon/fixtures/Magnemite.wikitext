@@ -1,0 +1,771 @@
+{{Cuadro Pokémon
+| nombre = Magnemite
+| nombrejaponés = {{ja|コイル|Koiru}} (Coil)
+| númeronacional = 081
+| nacionalanterior = Slowbro
+| nacionalsiguiente = Magneton
+| númerojohto = 118
+| johtoanterior = Muk
+| johtosiguiente = Magneton
+| númerojohto2 = 119
+| johtoanterior2 = Muk
+| johtosiguiente2 = Magneton
+| númerohoenn = 082
+| hoennanterior = Minun
+| hoennsiguiente = Magneton
+| númerohoenn2 = 084
+| hoennanterior2 = Minun
+| hoennsiguiente2 = Magneton
+| númerosinnoh = 178<ref>Solo en [[Pokémon Platino]], gracias a la [[Lista de Pokémon según la Pokédex de Sinnoh#Pokémon Platino|expansión de la Pokédex]].</ref>
+| sinnohanterior = Houndoom
+| sinnohsiguiente = Magneton
+| númeroteselia2 = 048
+| teseliaanterior2 = Weezing
+| teseliasiguiente2 = Magneton
+| númerokalos = 069
+| zonakalos = Montaña
+| kalosanterior = Rotom
+| kalossiguiente = Magneton
+| númeroalola = 047
+| alolaanterior = Persian de Alola{{!}}Persian
+| alolasiguiente = Magneton
+| númeroalola2 = 054
+| alolaanterior2 = Persian de Alola{{!}}Persian
+| alolasiguiente2 = Magneton
+| númerogalar2 = 105
+| galaranterior2 = Morpeko
+| galarsiguiente2 = Magneton
+| númerohisui = 177
+| hisuianterior = Magmortar
+| hisuisiguiente = Magneton
+| númeropaldea = 209
+| paldeaanterior = Electrode
+| paldeasiguiente = Magneton
+| númeropaldea3 = 116
+| paldeaanterior3 = Altaria
+| paldeasiguiente3 = Magneton
+| pronunciación = /'mag.ne.mait/
+| categoría = Imán
+| tipo1 = Eléctrico
+| tipo2 = Acero
+| tipo2raw = <ref name="tipo-Acero">El tipo Acero se agrega a partir de la [[segunda generación]]. Antes era solamente de [[tipo Eléctrico]]</ref>
+| habilidad1 = [[Imán (habilidad)|Imán]]
+| habilidad2 = [[Robustez]]
+| habilidad3 = [[Cálculo Final]]
+| peso = 6,0
+| altura = 0,3
+| grupohuevo1 = Mineral
+| generación = Primera
+| forma corporal = 4
+| color = Gris
+}}
+
+'''Magnemite''' ('''{{ja|コイル|Koiru}} ''Coil''''' en japonés) es un Pokémon de [[tipo Eléctrico]] y [[tipo Acero]]<ref name="tipo-Acero"/> introducido en la [[primera generación]].
+
+== Etimología ==
+*Su nombre proviene de las palabras inglesas ''magnet'' (imán) y ''emit'' (emitir).
+*Su nombre japonés, Coil, procede de la palabra inglesa ''coil'' (bobina eléctrica).
+*Su nombre en francés, Magnéti, proviene de las palabras francesas ''magnétique'' (magnético) y ''petit'' (pequeño).
+
+== Biología ==
+[[Archivo:EP1182 Magnemite alimentándose.png|thumb|left|Magnemite alimentándose de la electricidad de los postes de luz.]]
+Magnemite está basado en un imán. Magnemite tiene un sólido núcleo metálico donde se encuentra un único ojo. Posee dos grandes imanes a ambos lados, los cuales se mantienen a cierta distancia del núcleo, logrando un movimiento libre de ellos. Además tiene tres pequeños tornillos, uno de ellos en el centro de la cabeza, apuntando hacia arriba.
+
+Magnemite se mantiene en el aire gracias a la habilidad de anular la gravedad usando campos magnéticos que genera rotando los imanes de ambos lados de su cuerpo. Aún dormido, se mantiene flotando, aunque en raras ocasiones y quizá por un error en sus ondas lo hace trazando bucles en el aire. De hecho, la gran cantidad de electricidad que libera por los lados le convierte en un potente imán, generando magnetismo suficiente para atraer objetos de hierro que estén a 100 metros de distancia. Es atraído por ondas electromagnéticas, por lo que frecuentemente se acerca a entrenadores que estén usando el [[Pokégear]]. Estos Pokémon se agrupan en zonas donde hay electricidad. A veces hasta se los ve merodeando alrededor de las torres eléctricas, o se engancha a las líneas de tensión para nutrirse de electricidad. Al tocarlo mientras está alimentándose, uno puede electrocutarse. Cuando se producen apagones en las casas, se recomienda a la gente revisar el automático y comprobar que no hay Magnemite colgados de la caja de fusibles. Algunas centrales eléctricas emiten unas ondas que detestan para ahuyentarlos, para evitar estos apagones. Si un Magnemite se queda sin energía, se desploma contra el suelo, pero basta una pequeña batería para reanimarlos.
+
+En el anime, se muestra que son Pokémon que son fácilmente afectados por las transmisiones satelitales, lo cual los puede impulsar a juntarse para evolucionar. En un [[EP1182|episodio]] del anime se revela que pueden alcanzar una evolución completamente distinta a [[Magneton]] o [[Magnezone]] cuando se agrupan muchos de su especie. Aunque el proceso de evolución es detenido por el [[Pikachu de Ash]] y nunca se muestra esta nueva especie. Esta evolución de Magnemite no aparece y ni es mencionada en ningún otro producto de la franquicia.
+{{-|left}}
+=== Diferencia de sexo ===
+{{Diferencia de sexo especial|Magnemite|Sin sexo}}
+
+== Evolución ==
+Magnemite [[evolución|evoluciona]] a [[Magneton]] al nivel 30. A partir de la [[cuarta generación]], Magneton evoluciona a [[Magnezone]] subiendo un nivel en un [[campo magnético especial]] y a partir de la [[octava generación]] lo hace con una [[piedra trueno]]. Magnezone no evoluciona.
+
+{| class="evolucion"
+|-
+| [[Archivo:Magnemite.png|90px|Magnemite]]<br>Magnemite
+| class="flecha" | Nivel 30
+| [[Archivo:Magneton.png|110px|Magneton]]<br>[[Magneton]]
+| class="flecha" | Subir un nivel en un [[campo magnético especial]]<ref>Antes de la octava generación</ref>;<br>o [[piedra trueno]]<ref>A partir de la octava generación</ref> {{O|Piedra trueno|Ed=EP}}
+| [[Archivo:Magnezone.png|150px|Magnezone]]<br>[[Magnezone]]
+|}
+
+== Otros datos ==
+
+{{Otros datos
+| generación = 1
+<!-- Videojuegos principales -->
+| exp = 1.000.000
+| valoración = medio
+| ratioC = 190
+| amistad = 50 (70 antes de la [[octava generación]])
+| eclosión = 20
+| hábitat = Campo
+| objeto = [[Baya]] (intercambiado de la [[primera generación]] a {{OPC}})
+| objeto2 = {{O|Revestimiento metálico}} [[Revestimiento metálico]] (8% {{OPC}}, 5% {{RZE}}/{{DPPt}}/{{HGSS}}/{{NB}}/{{N2B2}}/{{XY}}/{{ROZA}}/{{SL}}/{{USUL}}/{{EpEc}})
+<!-- Pokéthlon -->
+| velocidad = 4
+| poder = 2
+| técnica = 4
+| resistencia = 2
+| salto = 4
+<!-- Pokémon Ranger -->
+| nfloresta = 056
+| nalmia = 
+| mcfloresta = Recargar [[Archivo:Movimiento de campo recargar.svg]]
+| mcalmia = 
+| pokéayuda1 = Eléctrico
+| pokéayuda2 = 
+| grupo1 = Eléctrico
+| grupo2 = 
+<!-- Pokémon Mundo Misterioso -->
+| masa = 1
+| ratioR1 = 12.8% 
+| ratioR2 = 8.2% 
+| gci = A
+<!-- Pokémon GO -->
+| pokémonGO = Sí
+| ataqueGO = 165
+| defensaGO = 121
+| PSGO = 93
+| pcmáx = 1.540
+| discompañero = 3
+| caramelos1 = 25/22<ref>Si ha sido purificado</ref>
+| ataquerápido = [[Chispa]], [[Sonido Metálico/Eco Metálico]], [[Impactrueno]], [[Cambiavoltaje/Voltiocambio]]
+| ataquecargado = [[Magnetobomba/Bomba Imán]], [[Chispazo]], [[Atactrueno/Rayo]]
+}}
+
+== Descripción Pokédex ==
+
+{{Pokédex
+| generación = 1
+| rojoyazul = Anula la gravedad para mantenerse en el aire. Sin previo aviso usa la ondatrueno y parecidos.
+| amarillo = Puede desafiar a la gravedad desde su nacimiento. Flota en el aire gracias a ondas electromagnéticas.
+| oro = Atraído por ondas electromagnéticas, podría acercarse a los entrenadores que estén usando el Pokégear.
+| plata = Las unidades a los lados de su cuerpo generan energía antigravitatoria para mantenerlo en el aire.
+| cristal = La gran cantidad de electricidad que libera por todos lados, le convierte en un potente imán.
+| rubí = Magnemite se engancha a las líneas de tensión para nutrirse de electricidad. Si se produce un apagón en tu casa, mira el automático, no vaya a ser que haya un montón de estos Pokémon colgados de la caja de fusibles.
+| zafiro = Magnemite flota en el aire emitiendo ondas electromagnéticas a través de las unidades de las extremidades, que bloquean la gravedad. Si se agota su suministro de electricidad interno, es incapaz de mantenerse flotando.
+| esmeralda = Las unidades de las extremidades son imanes de largo alcance. Generan magnetismo suficiente para atraer objetos de hierro que estén a 100 m de distancia.
+| rojofuego = Está suspendido en el aire y no para de moverse. A través de las extremidades laterales dispara onda trueno.
+| verdehoja = Anula la gravedad para mantenerse en el aire. Sin previo aviso usa onda trueno y parecidos.
+| diamante = Las unidades laterales crean ondas electromagnéticas que le permiten flotar. Se alimenta de electricidad.
+| perla = diamante
+| platino = Cuanto más rápido rotan las unidades laterales, mayor fuerza magnética generan.
+| oro heartgold = oro
+| plata soulsilver = plata
+| negro = platino
+| blanco = platino
+| negro 2 = Las unidades laterales crean ondas electromagnéticas que contrarrestan la gravedad y le permiten flotar.
+| blanco 2 = negro 2
+| x = plata
+| y = rojofuego
+| rubí omega = Magnemite se engancha a las líneas de tensión para nutrirse de electricidad. Cuando se producen apagones en las casas, es aconsejable revisar el automático y comprobar que no hay Pokémon de este tipo colgados de la caja de fusibles.
+| zafiro alfa = zafiro
+| sol = Estos Pokémon se agrupan en zonas donde hay electricidad. A veces hasta se los ve merodeando alrededor de las torres eléctricas.
+| luna = Flota gracias a las ondas electromagnéticas que desprende. Al tocarlo mientras está alimentándose, uno puede electrocutarse.
+| ultrasol = Frecuentemente son la causa de apagones, por lo que algunas centrales eléctricas emiten unas ondas que detestan para ahuyentarlos.
+| ultraluna = Debido a que el tendido eléctrico es ahora soterrado, han aumentado los asaltos a centrales eléctricas causados por Magnemite.
+| lgpe = Puede desafiar la gravedad desde su nacimiento. Flota en el aire gracias a las ondas electromagnéticas que emite.
+| espada = A veces se desploman al suelo tras agotar su suministro eléctrico interno, pero basta una pequeña batería para reanimarlos.
+| escudo = Se nutre de electricidad. Puede flotar en el aire gracias a las ondas electromagnéticas que emite a través de las unidades de sus extremidades.
+| diamante brillante = diamante
+| perla reluciente = diamante
+| leyendas Arceus = Su aspecto de bola metálica con un ojo resulta verdaderamente extraño. Suponemos que flota gracias al magnetismo de los imanes con forma de herradura a ambos lados de su cuerpo.
+| escarlata = negro 2
+| púrpura = Se desplaza flotando por el aire mientras emite ondas electromagnéticas y similares a través de las unidades laterales.
+| stadium = Aparece salido de ninguna parte. Flota utilizando anti-gravedad y descarga electricidad con sus dos unidades laterales.
+| stadium 2 = '''Pokémon Oro insertado''': Las unidades a los lados de su cuerpo generan energía antigravitatoria para mantenerlo en el aire.
+'''Pokémon Plata insertado''': Atraído por ondas electromagnéticas, podría acercarse a los entrenadores que estén usando el Pokégear.
+| go = {{N|Magnemite se engancha a las líneas de tensión para nutrirse de electricidad. Cuando se producen apagones en las casas, es aconsejable revisar la instalación eléctrica y comprobar que no hay Pokémon de este tipo en la caja de fusibles.|Magnemite se engancha a las líneas de tensión para nutrirse de electricidad. Cuando se producen apagones en las casas, es aconsejable revisar el automático y comprobar que no hay Pokémon de este tipo colgados de la caja de fusibles.}}
+| ranger = Magnemite libera electricidad para atacar. También puede recargar tu Capturador.
+| ranger2 = Ataca liberando descargas eléctricas.
+| pinballrz = zafiro
+| masters = ultrasol
+| sleep = Se mantiene en el aire gracias a las ondas electromagnéticas que genera con las unidades laterales. En raras ocasiones y quizás por un error con las ondas, duerme trazando bucles en el aire.
+| pokopia = negro 2
+}}
+
+=== En el anime ===
+{{DA/Encabezado}}
+{{DA/Descripción|Ash|030|ES = Magnemite, el Pokémon magnético. Se desconoce el medio por el que flota en el aire. Este Pokémon tan misterioso es del tipo eléctrico.|HA = Magnemite, un Pokémon magnético. Sus medios de flotación en el aire no son comprendidos. Este misterioso Pokémon es de los del tipo eléctrico.}}
+{{DA/Descripción|Ash|103|ES = Magnemite, Pokémon imán. Es capaz de flotar en el aire y emite ondas trueno a través de los imanes que tiene situados en los costados.|HA = Magnemite, el Pokémon magneto. Es capaz de flotar en el aire y emite ondas trueno a través de las unidades en forma de magneto ubicadas a sus lados.}}
+{{DA/Descripción|Goh|1182|ES = Magnemite, Pokémon imán. Es de tipo eléctrico y acero. Magnemite se alimenta de electricidad, durante el vuelo emite ondas electromagnéticas desde las unidades de sus extremidades.|HA = Magnemite, el Pokémon imán. Tipo eléctrico y acero. Magnemite come electricidad. Al volar, emite ondas electromagnéticas de ambas unidades a sus lados.|Última=Sí}}
+{{DA/Fin}}
+
+== Localización ==
+
+{{Localización
+| generación = 1
+| rojo = *'''[[Pokémon salvaje|Salvaje]]:''' [[Central de Energía]]
+| azul = rojo
+| azulJP = rojo
+| amarillo = *'''[[Pokémon salvaje|Salvaje]]:''' [[Ruta 10 (Kanto)|Ruta 10]] y [[Central de Energía]]
+| oro = *'''[[Pokémon salvaje|Salvaje]]:''' [[Ruta 6 (Kanto)|Ruta 6]], [[Ruta 11 (Kanto)|ruta 11]], [[ruta 38]] y [[ruta 39]]
+| plata = oro
+| cristal = oro
+| rubí = *'''[[Pokémon salvaje|Salvaje]]:''' [[Malvalanova]]
+| zafiro = rubí
+| esmeralda = rubí
+| rojofuego = rojo
+| verdehoja = rojo
+| diamante = * '''[[Manada Pokémon|Manada]]:''' [[Forja Fuego]]
+*'''[[Parque Compi]]:''' [[Zona rocosa]]
+| perla = diamante
+| platino = *'''[[Pokémon salvaje|Salvaje]]:''' [[Forja Fuego]] y [[ruta 222]]
+*'''[[Parque Compi]]:''' [[Zona rocosa]]
+| oro heartgold = *'''[[Pokémon salvaje|Salvaje]]:''' [[Ruta 6 (Kanto)|Ruta 6]], [[Ruta 11 (Kanto)|ruta 11]], [[ruta 38]], [[ruta 39]] y [[Zona Safari (Johto)|Zona Safari]] (páramo y peña)
+*'''[[Pokéwalker]]:''' [[Urbanización]]
+*'''[[Parque Compi]]:''' [[Zona rocosa]]
+| plata soulsilver = oro heartgold
+| negro = *'''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Blanco]], [[Pokémon Negro 2 y Pokémon Blanco 2|Pokémon Negro 2 o Pokémon Blanco 2]]
+*'''[[Pokémon Dream World|Dream World]]:''' [[Monte Escarpado]]
+| blanco = *'''[[Pokémon salvaje|Salvaje]]:''' [[Bosque Blanco]]
+*'''[[Pokémon Dream World|Dream World]]:''' [[Monte Escarpado]]
+| negro 2 = *'''[[Pokémon salvaje|Salvaje]]:''' [[Polígono Hormigón]]
+*'''[[Pokémon Dream World|Dream World]]:''' [[Monte Escarpado]]
+| blanco 2 = negro 2
+| x = *'''[[Crianza|Criar]]:''' de [[Magneton]] o de [[Magnezone]]
+| y = x
+| rubí omega = *'''[[Pokémon salvaje|Salvaje]]:''' [[Ruta 110|Ruta 110]] ([[encuentro de horda]]) y [[Malvalanova]]
+| zafiro alfa = rubí omega
+| sol = *'''[[Pokémon salvaje|Salvaje]]:''' [[Ciudad Hauoli]], [[Escuela de entrenadores (Alola)|Escuela de entrenadores]] y [[Cabo de las Afueras]]
+* '''[[Poké Resort]]:''' [[Cayo Recreo]], tras llegar a [[Akala]]
+| luna = sol
+| ultrasol = *'''[[Pokémon salvaje|Salvaje]]:''' [[Ciudad Hauoli]], [[Escuela de entrenadores (Alola)|Escuela de entrenadores]] y [[Cabo de las Afueras]]
+| ultraluna = ultrasol
+| lgp = rojo
+| lge = rojo
+| espada = * '''[[Pokémon salvaje|Salvaje]]:''' [[Playa Desafío]] {{IA}}
+* '''[[Incursión Dinamax|Incursiones Dinamax]]:''' nidos en [[Prado Reverencia]] {{IA}}, [[Bosque Concentración]] {{IA}}, [[Playa Desafío]], [[Cueva Contienda]] {{IA}}, [[Cueva Tenacidad]] {{IA}}, [[Mar Andana]] {{IA}} y [[Mar Meloso]] {{IA}}
+| escudo = espada
+| diamante brillante = * '''[[Manada Pokémon|Manada]]:''' [[Forja Fuego]].
+* '''[[Grutas del Subsuelo]]:''' [[Cueva Espaciosa]], [[Cueva Ventisca]], [[Cueva Carámbano]] y [[Caverna Glaciar (Sinnoh)|Caverna Glaciar]].
+| perla reluciente = diamante brillante
+| leyendas Arceus = * '''[[Pokémon salvaje|Salvaje]]:''' [[Distorsión espaciotemporal]] en [[Costa Cobalto]].
+| escarlata = * '''[[Pokémon salvaje|Salvaje]]:'''  [[Área 2 del este]], [[Área 3 del este]]; [[Área Escarpada]] {{EDI}}, [[Área Polar]] {{EDI}} y [[Gruta Electrorroca]] {{EDI}}
+* '''[[Aparición masiva de Pokémon#Pokémon Escarlata y Pokémon Púrpura|Aparición masiva de Pokémon]]:''' campo y ciudad.
+*'''[[Lista de intercambios Pokémon de los videojuegos|Intercambiar]]:''' por cualquier Pokémon con [[e-Nigma]] en la [[Sala del Club de la Liga]] {{EDI}}.
+* '''[[Teraincursión]]:'''[[Teraincursiones de 2 estrellas|de 2 estrellas]].
+| púrpura = escarlata
+}}
+
+=== Otros videojuegos ===
+{{Localización en otros videojuegos
+| generación = 1
+| mm1 = * '''Especial:''' Se une al superar el [[Monte Acero]]
+* '''[[Pokémon salvaje|Salvaje]]:''' [[Campo Centella]] (P1-P7); [[Cueva Deseo]] (P1-P3)
+* '''[[Campamentos|Zona de recreo/campamento]]:''' [[Campamentos#Central Energía|Central Energía]]
+| mm2 = * '''[[Pokémon salvaje|Salvaje]]:''' [[Torre del Tiempo]] (en un Futuro Oscuro, P1-10), [[Archipiélago Sureste]] (P1-25) y [[Escalera Celeste]]
+| mmm = * Se une automáticamente en [[Villa Serena]] después del epílogo
+| ranger = 
+| ranger2 = * [[Portópolis]] y [[Barranco Peligro]]
+| ranger3 = * [[Estación de radio]], [[Vía Mironda]], [[Vieja mansión (Oblivia)|Vieja mansión]] y [[Ruinas del Alba]]
+| link = * Almacén secreto 2
+| linkbattle = * [[Isla Distorsión]]: Fase 02
+| shuffle = * [[Lista de fases de Pokémon Shuffle#Desierto Chai|Desierto Chai]]: fase 325
+| colosseum = *'''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Rubí y Pokémon Zafiro|Pokémon Rubí, Pokémon Zafiro]], [[Pokémon Esmeralda]] [[Pokémon Rojo Fuego y Pokémon Verde Hoja|Pokémon Rojo Fuego o Pokémon Verde Hoja]]
+| xd = *'''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Rubí y Pokémon Zafiro|Pokémon Rubí, Pokémon Zafiro]], [[Pokémon Esmeralda]] [[Pokémon Rojo Fuego y Pokémon Verde Hoja|Pokémon Rojo Fuego o Pokémon Verde Hoja]]
+| pinball = * [[Pueblo Lavanda]] (tablero rojo)
+| pinball2 = * Llanura (ambas mesas)
+| snap = * [[Túnel (Snap)|Túnel]]
+| channel = * [[El Jardín]]
+| pokepark = *[[Zona Cueva]]: rompiendo cajas
+| rumble3ds = * [[Montaña Ígnea]]: Zona Fábrica
+| rumbleu = * [[Mundo Aventura]]: Un terreno antojadizo
+* [[Circuito de Prácticas]]: ¡Ruge, motor electromagnético!
+| rumbleworld = * [[Origen Recóndito]]: Laboratorio del Aura (entrada, centro, fondo y santuario)
+| rumblerush = * [[Tutorial de Pokémon Rumble Rush|Tutorial]], [[Mar de Zapdos]], [[Mar de Garchomp]], [[Mar de Aegislash]] y [[Mar de Bulbasaur]]
+| picross = * [[Lista de niveles de Pokémon Picross#Zona 20|Zona 20]]: Nivel 20-05
+| quest = * '''[[Cocina en Pokémon Quest|Atraído mediante las recetas]]:''' Sopa rodacubo, Rodagratín blanco, Rodarroz eléctrico
+| smile = * Ciudad
+| sleep = 
+}}
+
+=== Eventos ===
+En los siguientes eventos se ha repartido un Magnemite:
+
+{| class="tabpokemon" style="text-align: center; margin: auto;"
+|- class="enlacesblancos"
+! Generación
+! Juego
+! Evento
+! Región
+! Fechas
+|-
+| {{gen|2}}
+| {{OPC}}
+| [[Lista de eventos de la segunda generación#Pokémon Center New York: Evento de huevos Pokémon (Pokémon de Plantas de Energía)|Magnemite del Pokémon Center de NY]]
+| Estados Unidos
+| Del 04 de octubre al 10 de octubre de 2002
+|}
+
+== Movimientos ==
+Magnemite puede aprender los siguientes [[movimiento]]s:
+
+=== Subiendo de nivel ===
+<tabbertransclude>
+Anexo:Magnemite/Movimientos por nivel/EP|Escarlata y Púrpura
+Anexo:Magnemite/Movimientos por nivel/LPA|Leyendas: Arceus
+Anexo:Magnemite/Movimientos por nivel/DBPR|Diamante Brillante y Perla Reluciente
+Anexo:Magnemite/Movimientos por nivel/G8|Espada y Escudo
+Anexo:Magnemite/Movimientos por nivel/LGPE|Let's Go, Pikachu! y Let's Go, Eevee!
+Anexo:Magnemite/Movimientos por nivel/USUL|Ultrasol y Ultraluna
+Anexo:Magnemite/Movimientos por nivel/SL|Sol y Luna
+Anexo:Magnemite/Movimientos por nivel/ROZA|Rubí Omega y Zafiro Alfa
+Anexo:Magnemite/Movimientos por nivel/XY|X e Y
+Anexo:Magnemite/Movimientos por nivel/N2B2|Negro 2 y Blanco 2
+Anexo:Magnemite/Movimientos por nivel/NB|Negro y Blanco
+Anexo:Magnemite/Movimientos por nivel/G4|Diamante, Perla, Platino, Oro HeartGold y Plata SoulSilver
+Anexo:Magnemite/Movimientos por nivel/G3|Rubí, Zafiro, Esmeralda, Rojo Fuego y Verde Hoja
+Anexo:Magnemite/Movimientos por nivel/G2|Oro, Plata y Cristal
+Anexo:Magnemite/Movimientos por nivel/G1|Rojo, Verde, Azul y Amarillo
+</tabbertransclude>
+
+=== MT, DT y MO ===
+{{Pokémon aprendizaje MT
+| gen1 = MT06, MT09, MT10, MT20, MT24, MT25, MT30, MT31, MT32, MT33, MT34, MT39, MT44, MT45, MT50, MO05
+| gen2 = MT03, MT04, MT06, MT07, MT10, MT13, MT17, MT18, MT20, MT21, MT25, MT27, MT32, MT34, MT35, MT39, MT44, MO05
+| gen3 = MT06, MT10, MT11, MT17, MT18, MT21, MT24, MT25, MT27, MT32, MT33, MT34, MT42, MT43, MT44, MO05
+| gen4 = MT06, MT10, MT11, MT16, MT17, MT18, MT21, MT24, MT25, MT27, MT32, MT33, MT34, MT42, MT43, MT44, MT57, MT58, MT64, MT67, MT70, MT73, MT74, MT77, MT82, MT83, MT87, MT90, MT91
+| gen5 = MT06, MT10, MT11, MT16, MT17, MT18, MT21, MT24, MT25, MT27, MT32, MT33, MT42, MT44, MT48, MT57, MT64, MT70, MT72, MT73, MT74, MT77, MT87, MT90, MT91, MT93
+| gen6 = MT06, MT10, MT11, MT16, MT17, MT18, MT21, MT24, MT25, MT27, MT32, MT33, MT42, MT44, MT48, MT57, MT64, MT70, MT72, MT73, MT74, MT77, MT87, MT88, MT90, MT91, MT93, MT94ROZA, MT100
+| gen7 = MT06, MT10, MT11, MT16, MT17, MT18, MT21, MT24, MT25, MT27, MT32, MT33, MT42, MT44, MT48, MT57, MT64, MT72, MT73, MT74, MT77, MT87, MT88, MT90, MT91, MT93, MT100
+| lgpe = MT01, MT04, MT05, MT06, MT07, MT08, MT09, MT12, MT16, MT27, MT36, MT38, MT54
+| gen8 = MT14, MT16, MT17, MT18, MT21, MT24, MT25, MT33, MT34, MT39, MT40, MT76, MT80, MT82, DT08, DT09, DT20, DT26, DT27, DT46, DT52, DT70, DT80, DT86
+| dbpr = MT11, MT16, MT17, MT18, MT24, MT25, MT32, MT33, MT34, MT42, MT43, MT44, MT57, MT58, MT64, MT67, MT70, MT73, MT74, MT77, MT82, MT87, MT90, MT91
+| gen9 = MT001, MT007, MT017, MT023, MT025, MT032, MT047, MT048, MT049, MT050, MT051, MT070, MT072, MT074, MT075, MT082, MT085, MT093, MT096, MT099, MT103, MT104, MT121, MT126, MT130, MT136, MT147, MT166, MT170, MT171, MT173, MT178, MT180, MT211, MT223
+}}
+
+=== Tutor ===
+Con la ayuda de un [[tutor de movimientos]] Magnemite es capaz de aprender:
+
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | Edición
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| {{E}}
+| [[Aguante]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| {{EpEc}}
+| [[Alto voltaje]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| -
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Capa mágica]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+|-
+| {{E}}/{{XD}}
+| [[Contoneo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Defensa férrea]]
+| {{t|acero}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| {{LPA}}
+| [[Descanso]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| -
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Doble filo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Doble rayo]]
+| {{t|bicho}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Electrotela]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{LPA}}
+| [[Foco resplandor]]
+| {{t|acero}}
+| {{clase|especial}}
+| -
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Gravedad]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Levitón]]
+| {{t|eléctrico}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{EpEc}}/{{LPA}}
+| [[Metaláser]]
+| {{t|acero}}
+| {{clase|especial}}
+| -
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Mimético]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Onda trueno]]
+| {{t|eléctrico}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Onda voltio]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{LPA}}
+| [[Rapidez]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{C}}/{{LPA}}
+| [[Rayo]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{LPA}}
+| [[Rayo carga]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| -
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Reciclaje]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}
+| [[Rodar]]
+| {{t|roca}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{N2B2}}
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Sustituto]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{LPA}}
+| [[Voltio cruel]]
+| {{t|eléctrico}}
+| {{clase|físico}}
+| -
+|}
+
+=== Movimientos de huevo ===
+Mediante cría, Magnemite puede nacer con los siguientes [[movimiento de huevo|movimientos de huevo]]. En la tabla solo se indica el primer Pokémon de la línea evolutiva que aprende el movimiento, pero Magnemite también puede heredar el movimiento de sus evoluciones, en caso de tenerlas:
+
+{| class="movhuevo sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | {{gen|2}}
+! class="edicion unsortable" | {{gen|3}}
+! class="edicion unsortable" | {{gen|4}}
+! class="edicion unsortable" | {{gen|5}}
+! class="edicion unsortable" | {{gen|6}}
+! class="edicion unsortable" | {{gen|7}}
+! class="edicion unsortable" | {{gen|8}}
+! class="edicion unsortable" | {{gen|9}}
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+! class="ejemplo unsortable" width=70% | Padres
+|-
+| || || || || || || || ✔
+| [[Electrotela]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+| ''[[Hierba copia]]''
+|-
+| || || || || || || || ✔
+| [[Explosión]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+| ''[[Hierba copia]]''
+|}
+
+=== Movimientos especiales ===
+Mediante métodos especiales Magnemite puede conocer los siguientes movimientos:
+
+{| class="movespecial sortable"
+|- class="enlacesblancos"
+! class="ejemplo" | Forma de aprendizaje
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| Capturándolo en [[Pokémon Dream World]]
+| [[Reciclaje]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| Capturándolo en [[Pokémon Dream World]]
+| [[Gravedad]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+|}
+
+== Características de combate ==
+Las [[características]] de Magnemite son:
+
+{{Características
+| PS = 25
+| Ataque = 35
+| Defensa = 70
+| At. especial = 95
+| Def. especial = 55
+| Velocidad = 45
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 1
+| PEDe = 0
+| PEV = 0
+}}
+
+== Debilidades y resistencias ==
+Estas son las debilidades y resistencias de Magnemite:
+
+{{Debilidades y resistencias
+| tipo1 = Eléctrico
+| tipo2 = Acero
+}}
+
+== Iconos ==
+Estos son los iconos de Magnemite:
+
+{{Galería iconos
+| nombre = Magnemite
+| generación = 1
+| G1 = 01
+| G2 = 20
+| LGPE = Sí
+| EpEc = Sí
+| LPA = Sí
+| DBPR = Sí
+| EP = Sí
+}}
+
+== Sprites ==
+Estos son los sprites de Magnemite:
+
+{{Galería sprites
+| nombre = Magnemite
+| generación = 1
+| sexo = no
+}}
+
+== Capturas del modelo 3D ==
+Estas son las capturas del modelo 3D de Magnemite:
+
+{{Galería modelos
+| nombre = Magnemite
+| generación = 6
+| LGPE = Sí
+| EpEc = Sí
+| DBPR = Sí
+| LPA = Sí
+| EP = Sí
+}}
+
+== Otras apariciones ==
+=== En el anime ===
+{{Pokémon OA|Magnemite.png|030|029|Mientras [[Ash Ketchum|Ash]], [[Misty (anime)|Misty]] y [[Brock (anime)]] inspeccionan la central hidroeléctrica de [[Ciudad Gringey]] para conseguir volver a ponerla en funcionamiento, se encuentran con un Magnemite que les sigue. Finalmente, ese Magnemite llama a otros Magnemite y [[Magneton]] que salvan a los protagonistas de los [[Grimer]], que causaban la avería en la central.|Debut=Sí}}
+{{Pokémon OA|Magnemite.png|071|067|Son unos de los Pokémon que trabajan en la película de [[Cleavon Schpielbunk]], encargándose de la iluminación.}}
+{{Pokémon OA|Pokémon eléctricos.png|088|084|Varios Pokémon eléctricos, entre ellos tres Magnemite, están hipnotizados y atacan a Ash y sus amigos.}}
+{{Pokémon OA|Magnemite de Ethan.png|103|097|[[Ethan]] tiene una pequeña manada de Magnemite usados para proveer de electricidad los pueblos adyacentes. El [[número 6]] es catalogado como problemático.}}
+{{Pokémon OA|Magnemite.jpg|103|097|Los Magnemite del [[Centro Pokémon]] se sobrecalientan y no pueden solucionar el apagón del pueblo.}}
+{{Pokémon OA|Demonstración Lección Pokémon.png|130|extra|En la escena extra el profesor Oak le pide a Magnemite que si le puede quitar el tornillo de la cabeza para poder controlarlo, entonces Magnemite atrae con su imán el destornillador del profesor Oak y huye.}}
+{{Pokémon OA|Magnemite.jpg|197|194|Varios Magnemite le pertenecen a los [[falsos intérpretes Pokémon]].}}
+{{Pokémon OA|Magnemite.jpg|201|198|Varios Magnemite forman parte de la seguridad de la Central Eléctrica.}}
+{{Pokémon OA|Yasmina con Magnemite (3).png|210|207|Magnemite es uno de los Pokémon de [[Jasmine/Yasmina (anime)]], la [[Líder de Gimnasio (anime)|Líder de Gimnasio]] de [[Ciudad Olivo|Ciudad {{n|Olivine|Olivo}}]]. Lo utiliza contra [[Ash Ketchum|Ash]] en su combate por la [[medalla Mineral]].}}
+{{Pokémon OA|Magnemite de Anthony.png|286|283|Magnemite es el Pokémon de [[Anthony (Hoenn)|Anthony]] y lo esconde dentro de la boca de su [[Pelipper]]. Atacaba usando [[Atactrueno/Rayo]] desde la boca de Pelipper sin que nadie lo supiera, hasta que su secreto es descubierto por el [[Equipo Rocket/Team Rocket (anime)]].}}
+{{Pokémon OA|Magnemite de Alyssa.jpg|314|309|Este Magnemite le pertenece a [[Alyssa]] y lo usa para atacar a [[Ash Ketchum|Ash]] creyendo que este quería robar la roca de luz, pero es derrotado fácilmente por el [[Pikachu de Ash]].}}
+{{Pokémon OA|Pokémon salvajes.png|316|311|Varios Magnemite junto con [[Magneton]] y [[Voltorb]] viven en la {{EnlaceHaEs|Malvalanova|planta eléctrica|central eléctrica}} de [[Ciudad Malvalona|Ciudad {{n|Mauville|Malvalona}}]].}}
+{{Pokémon OA|Magnemite de Erico.png|316|311|Magnemite es uno de los Pokémon que el [[Líder de Gimnasio (anime)|Líder de Gimnasio]] [[Wattson]] usa su combate contra [[Ash Ketchum|Ash]]. Pierde rápidamente ante el sobrecargado [[Pikachu de Ash]], al igual que su [[Voltorb]] y su [[Magneton]].}}
+{{Pokémon OA|Skarmory y Magnemite.jpg|334|330|Un Magnemite es miembro de una pandilla en el Valle de Metal donde [[Ash Ketchum|Ash]] captura a [[Torkoal]].}}
+{{Pokémon OA|Campamento de Entrenamiento Pokémon.png|498|498|Es uno de los Pokémon que se encuentran junto a su entrenador en el campamento de entrenadores Pokémon.}}
+{{Pokémon OA|Magnemite (2).png|557|550|El primer día {{n|de la|del}} [[Academia Pokémon de verano/Campamento Pokémon]], los participantes debían elegir un Pokémon al azar. El objetivo era que se hicieran amigos y al día siguiente combatiesen en un combate Pokémon para poner a prueba esa amistad. El Pokémon que le toca a [[Brock (anime)|Brock]] es un Magnemite.}}
+{{Pokémon OA|Magnemite.png|618|610|Magnemite es uno de los Pokémon del [[Profesor Kodama]]. Mantiene una aparente enemistad con otro de los Pokémon de Kodama, [[Quagsire]], con el que acostumbra a entablar batalla, lo que motiva al profesor a inventar una máquina que fuerza la amistad entre los Pokémon de tipo eléctrico y agua.}}
+{{Pokémon OA|Magnemite.jpg|640|632|Un [[coordinador Pokémon]] usa un Magnemite en la ronda de actuaciones del [[Concurso Pokémon de Arruruz]].}}
+{{Pokémon OA|Magnemite.jpg|749|739|Cuando [[Iris (anime)|Iris]] y [[Dawn/Maya (anime)]] se pierden en la Isla [[Onix]], se encuentran con un Magnemite y un [[Foongus]]. Iris comenzó a acariciar a Magnemite porque le pareció tierno e inofensivo, pero este se enfada y la ataca con un rayo.}}
+{{Pokémon OA|Magnemite usando Impactrueno.png|751|741|Estos Magnemite le pertenecen a los guardias de la central eléctrica de [[Pueblo Arenisca|Pueblo {{n|Undella|Arenisca}}]] y atacan con impactrueno a todos aquellos que entren sin permiso.}}
+{{Pokémon OA|Magnemite.png|774|764|El [[Equipo Plasma (anime)|Equipo Plasma]] usa varios Magnemite para realizar sus planes malvados.}}
+{{Pokémon OA|Pokémon de la ciudad (2).png|805|795|Se ve a dos Magnemite junto a sus entrenadores a las afueras de la ciudad.}}
+{{Pokémon OA|Magnemite de Lem.png|813|803|Magnemite es uno de los Pokémon que [[Clemont/Lem (anime)]] posee en el [[Gimnasio Pokémon de Ciudad Luminalia|Gimnasio Pokémon de Ciudad {{n|Lumiose|Luminalia}}]].|AP=Magnemite de Clemont/Lem}}
+{{Pokémon OA|Pokémon eléctricos (1).png|866|856|Magnemite es uno de los muchos Pokémon de tipo de eléctrico que el [[Equipo Rocket/Team Rocket (anime)]] logra controlar por medio de unas ondas enviadas desde la [[Central de Kalos]].}}
+{{Pokémon OA|Magnemite, Heliolisk y Swirlix de Frank.png|EE16|EP883|Magnemite es uno de los Pokémon de Frank, que aparece usando [[destello]] como un efecto especial de la película.|EE=Sí}}
+{{Pokémon OA|Madre e hija.png|1033|1025|Magnemite es uno de los Pokémon que están presentes junto a sus entrenadores en los altares de los [[kahuna]].}}
+{{Pokémon OA|Magnemite y Charjabug.png|1062|1053|Este Magnemite le pertenece a uno de los asistentes como público a la [[carrera de Vikavolt]].}}
+{{Pokémon OA|Liam saludando a sus fans.png|1073|1064|Es uno de los Pokémon que observa los combates de la [[Liga de Alola]] desde las gradas, junto al público.}}
+{{Pokémon OA|Fantasía de Meowth.png|1078|1069|Magnemite aparece en una fantasía de [[Meowth (Equipo Rocket/Team Rocket)|Meowth]], cuando se imagina robarlo para el [[Equipo Rocket/Team Rocket (anime)]].}}
+{{Pokémon OA|Magnemite y Petilil.png|1078|1069|Es uno de los Pokémon que aparecen junto a los espectadores viendo el combate de la [[Liga de Alola]] de [[Gladion/Gladio (anime)]] y [[Kiawe (anime)|Kiawe]].}}
+{{Pokémon OA|Público.png|1084|1072|Aparece junto a su [[Entrenador Pokémon|entrenador]] en el [[Estadio Manalo]], donde ve el combate de exhibición entre [[Ash Ketchum|Ash]] y el [[Profesor Kukui (anime)|profesor Kukui]].}}
+{{Pokémon OA|Magnemite.png|1100|1091|Magnemite es el Pokémon de [[Ren]], a quien ayuda en la reparación de un cortocircuito en el [[Laboratorio Cerise/Cerezo]]. Posee el mote de François.|AP=François}}
+{{Pokémon OA|Magnemite y Ditto.png|1110|1101|Magnemite pertenece a un entrenador que se encuentra en la entrada del [[Centro Pokémon]] de [[Ciudad Carmín]].|tamaño=146px}}
+{{Pokémon OA|Grimer, Magnemite y Vaporeon.png|1127|1115|Aparece junto a su entrenador en el [[Museo de la Ciencia de Ciudad Plateada]].|tamaño=146px}}
+{{Pokémon OA|Pokémon eléctricos.png|1129|1117|Varios Magnemite aparecen en la [[Central de Energía]] donde se reúnen y reciben la descarga eléctrica de [[Zapdos]].}}
+{{Pokémon OA|Mew transformado en Magnemite.png|1135|1123|Es uno de los Pokémon en los que se transforma [[Mew]] durante la presentación del episodio, tras ver un Magnemite cerca.}}
+{{Pokémon OA|Público (2).png|1136|1124|Es uno de los Pokémon que aparecen entre el público del [[Gran Concurso de Comida Pokémon/Concurso Pokémon Gran Comilona]].}}
+{{Pokémon OA|Viendo la puntuación.png|1165|1153|Pertenece a un [[Entrenador Pokémon|entrenador]] que va a ver la [[Carrera de Capturas Pokémon/Carrera Aventura de Captura Pokémon]].}}
+{{Pokémon OA|Magnemite salvaje usando impactrueno.png|1182|1170|Los Magnemite de [[Ciudad Carmín]] se ven afectados por una transmisión errónea lanzada por un satélite que estaba fallando a causa de una tormenta solar.}}
+{{Pokémon OA|Linea evolutiva de Magnemite.png|1182|1170|Aparece en una fantasía de [[Ren]] cuando menciona que los Magnemite pueden evolucionar a [[Magneton]] y posteriormente a [[Magnezone]] si se juntan, pero en esta ocasión son demasiados.}}
+{{Pokémon OA|Magnemite y Sandshrew de Alola.png|1198|1186|Este Magnemite le pertenece a un entrenador que se encontraba en el [[Estadio de Artejo|Estadio de {{n|Ciudad Hammerlocke|Artejo}}]] observando el combate de la [[Serie Mundial de Coronación]] entre [[Ash Ketchum|Ash]] y [[Roy (anime)|Roy]].}}
+{{Pokémon OA|Entrenadores.png|1201|1189|Uno de los entrenadores que va a ver el [[Battle Royale]] de [[Ash Ketchum|Ash]], [[Profesor Kukui (anime)|Kukui]], [[Gladion/Gladio (anime)]] y [[Kiawe (anime)|Kiawe]] tiene uno.}}
+{{Pokémon OA|Público (1).png|1201|1189|Aparece entre el público de la [[Battle Royale]] de [[Ash Ketchum|Ash]], [[Profesor Kukui (anime)|Kukui]], [[Gladion/Gladio (anime)]] y [[Kiawe (anime)|Kiawe]], animando a Ash, el campeón de Alola.}}
+{{Pokémon OA|Magnemite y Magneton.png|1225|1213|Unos Magnemite aparecen en una ciudad mientras [[Lugia]] sobrevuela [[Kanto]] con [[Ash Ketchum|Ash]] y [[Goh]] en su espalda.}}
+{{Pokémon OA|Pokémon salvajes.png|1249|1237|Varios Magnemite salvajes aparecen brevemente mientras [[Rod]] perseguía a un [[Wattrel]]. Aparece junto a un [[Marill]], varios [[Rookidee]], un [[Shroodle]], un [[Deerling#Formas|Deerling verano]] y un [[Skiploom]].}}
+{{Pokémon OA|Tienda de dulces de Murdock y Mitchell.png|1255|1240|Un Magnemite y su [[entrenador Pokémon|entrenador]] visitan la antigua tienda de dulces de [[Murdock]] y [[Mitchell (Galar)|Mitchell]].}}
+{{Pokémon OA|Ciudadanos.png|1275|1260|Este Magnemite le pertenece a un entrenador de [[Pueblo Ferromoldado/Aceralia]].}}
+{{Pokémon OA|Dreepy, Kangaskhan, Drifloon y Magnemite.png|1286|1271|Magnemite es uno de los Pokémon que aparecen  viendo el combate de [[E-Nigma (anime)|e-Nigma]] y [[Doti]].}}
+{{Pokémon OA|Quaxly bailando.png|1295|1280|Este Magnemite le pertenece a un entrenador. Presencia en directo los bailes de [[Diva]] y su [[Oricorio#Formas|Oricorio apasionado]]; y de [[Quaquaval de Doti|Quaxly de Doti]] realizado en las calles del [[Pueblo Mestura]].}}
+{{Pokémon OA|Ciudadanos de Ciudad Leudal.png|1325|1310|Magnemite es uno de los Pokémon que aparece viendo la entrevista de [[Espinel/Espinela]] en [[Ciudad Leudal]] al final del episodio.}}
+{{Pokémon OA|Público del concurso (3).png|1383|1368|Magnemite es uno de los Pokémon que van a ver el Concurso Pokémon en persona y aparece entre el público.}}
+{{Pokémon OA|Equipo Dragón Rugiente en cabeza.png|1384|1369|Magnemite es uno de los Pokémon viendo la [[Carrera Cyclizar]] en [[Ciudad Meseta]].}}
+
+=== En las películas ===
+{{Pokémon OAP|Pokémon terrestres.png|02|Magnemite s uno de los Pokémon que acuden para ayudar en caso de que Ash falle con su misión.}}
+{{Pokémon OAP|Magneton y Magnemite.png|11|[[Zero]] posee una cantidad ingente de Magnemite para acorralar, aprisionar y perseguir a los objetivos.}}
+{{Pokémon OAP|Magnemite y Clefairy.png|21|Se pueden ver algunos Magnemite entre la gente que asiste al [[festival del viento]] en {{EnlaceHaEs|Ciudad Fula/Mistral|Ciudad Fula|Ciudad Mistral}}.}}
+
+=== En los cortos ===
+{{Pokémon OA|Snubbull.png|PK01|PK01|Es uno de los Pokémon que aparecen en el [[Paraíso Pokémon (anime)|Paraíso Pokémon]].|EE=PK}}
+{{Pokémon OA|Magnemite.png|PK01|PK01|Es uno de los Pokémon que aparecen en una de las transiciones del corto.|EE=PK}}
+{{Pokémon OA|Pokémon del bosque.png|PK02|PK02|Varios Magnemite habitan en el bosque y dan la bienvenida al grupo.|EE=PK|tamaño=146px}}
+{{Pokémon OA|Magnemite.jpg|PK07|NE|Magnemite es quien avisa a [[Aggron]] de que hay intrusos en la isla.|EE=PK}}
+
+=== En otras animaciones ===
+{{Pokémon OAOA|GEN|02|Magnemite de la policía.png|La policía utiliza un Magnemite para abrir la puerta del [[Gimnasio Pokémon de Ciudad Verde]].}}
+{{Pokémon OAOA|GEN|04|Grimer, Magnemite, Houndoom y Golbat.png|Magnemite es uno de los Pokémon utilizados por el [[Team Rocket]] para luchar contra [[Lance]].}}
+{{Pokémon OAOA|GEN|18|Gran guerra de Kalos (2).png|Magnemite es uno de los Pokémon usados en la guerra de Kalos en el pasado.}}
+{{Pokémon OAOA|EVO|07|Niña.png|Uno de los niños del festival de [[Ciudad Iris]] tiene uno.}}
+{{Pokémon OAOA|TAM|01|Pokémon.jpg|Magnemite es uno de los Pokémon que aparecen en el mundo real antes de que empiece el Campeonato Mundial de Pokémon 2023 de Yokohama.}}
+{{Pokémon OAOA|VP|04|Público.png|Magnemite es uno de los Pokémon que aparecen entre el público del concierto de [[Lima]].}}
+{{Pokémon OAOA|BTS||Magnemite.png|Este Magnemite le pertenece a un entrenador.}}
+{{Pokémon OAOA|TOON|16|Ceruledge listo para combatir.png|Magnemite es uno de los Pokémon que aparece viendo el combate entre el [[Armarouge]] de [[Yūto]] y el [[Ceruledge]] [[Pokémon variocolor|variocolor]] en [[Ciudad Meseta]].}}
+
+=== En el manga ===
+{{Pokémon OAM|PMS010 Magnemite y Electrode.png|010|Magnemite le pertenece a {{EnlaceHaEs|Teniente Surge/Lt. Surge|Teniente Surge|Lt. Surge}}. Lo tiene en el barco [[S.S. Anne]] para atrapar a los intrusos.}}
+{{Pokémon OAM|PMS026 Team Rocket.png|026|Magnemite es uno de los Pokémon del {{PMS|Equipo Rocket/Team Rocket|{{NombreHaEs|Equipo Rocket|Team Rocket}}}} usado contra los Pokémon de {{PMS|Blaine}}.}}
+{{Pokémon OAM|PMS050 Magnemite salvaje.png|050|Aparecen Magnemite dentro de la [[Central de Energía]].}}
+{{Pokémon OAM|PMS051 Magnemite.png|051|Un grupo de Magnemite y Magneton atacan a {{EnlaceHaEs|Blue/Azul|Blue|Azul}} y {{EnlaceHaEs|Phil/Pablo|Phil|Pablo}}.}}
+{{Pokémon OAM|PMS204 Pokémon de Wattson.png|204|Pertenece a {{EnlaceHaEs|Wattson/Erico|Wattson|Erico}}, el cual lo utiliza en el combate contra los niños de la Ciudad Malvalona.}}
+{{Pokémon OAM|PMS219 Magnemite de Teo.png|219|Pertenece a [[Gabi y Teo|Teo]] el cual utiliza para protegerse del ataque del Equipo Magma.}}
+{{Pokémon OAM|PMS334.jpg|334|Aparece luchando contra los protagonistas, está bajo control de [[Guile Hideout]].}}
+{{Pokémon OAM|PMS562 Pokémon de tipo eléctrico haciendo descarga.png|562|El gimnasio de Ciudad Luminalia tiene varios Magnemite y Pokémon de tipo eléctrico que ayudan a dar energía eléctrica a la ciudad.}}
+
+{{Pokémon OAM2|MP11 Pokémon de Zero.png|MP11|Pertenece a [[Zero]], el cual utiliza para atacar a Ash y sus Pokémon.}}
+{{Pokémon OAM2|PPM020 Magnemite.png|PPM020|Es usado por el Charmander de [[Kai Midorikawa]] para hacer trampa en la prueba de lanzamiento de bala, haciéndolo pasar como la bola de acero que debía lanzar en la prueba.}}
+{{Pokémon OAM2|PPMe Magnemite.png|PPMe|Ayuda a [[Isamu Akai]] y Kai a detectar láseres invisibles en la guarida del [[Team Rocket]].}}
+{{Pokémon OAM2|GB04 varios Pokémon.png|GB04|Aparecen varios Magnemite jugando al baloncesto con otros Pokémon.}} 
+{{Pokémon OAM2|GB14 combate.png|GB14|Son varios Pokémon que [[Akira (Golden Boys)|Akira]] lucha en el festival.}}
+{{Pokémon OAM2|PMZ04 Pokémon del Teniente Surge.png|PMZ04|Pertenece al [[Teniente Surge (Zensho)|Teniente Surge]] el cual es uno de los Pokémon que se sabe que tenia.}}
+
+=== En los juegos de mesa ===
+{{OAJM|PME|1997|Magnemite ficha (PME).png|Aparece en una de las [[Pokémon Maestro Entrenador#Fichas de Pokémon|fichas de Pokémon]].}}
+{{OAJM|monopoly|1999|Magnemite Ash (Monopolio coleccionista).jpg|Aparece en una de las tarjetas de [[Monopoly Pokémon: Edición para coleccionistas#Baraja de Batalla contra entrenador|Batalla contra entrenador]].}} 
+{{OAJM|monopoly|KE|Magnemite Trainer (Monopoly Kanto Edition).jpg|Aparece en una de las tarjetas de  [[Monopoly Pokémon: Kanto Edition#Tarjetas de Batalla de Entrenador|Batalla de Entrenador]].}}
+
+=== En los videojuegos ===
+* '''[[Pokémon Channel]]:''' Un grupo de Magnemite aparecen como ayudantes del [[Profesor Oak (anime)|profesor Oak]], siendo los encargados de entregarle al jugador los televisores y el Smeargle Plus de parte del profesor.
+
+:Por otro lado, aparecen otros Magnemite salvajes en el juego. Uno de ellos trabaja para el "[[BIP]]" como reportero, ofreciendo la posibilidad de grabar a [[Pikachu]] para las noticias en caso de aparecer en alguna zona con su cámara. Otros dos aparecen trabajando para [[Slowpoke]], siendo los encargados de llevarse el cartel de los climas cuando este termina su programa en la zona.
+
+<gallery widths="200px">
+Archivo:Magnemite en Rojo y Verde.png|Magnemite en [[Pokémon Rojo, Pokémon Verde y Pokémon Azul|Pokémon Rojo y Verde]].
+</gallery>
+
+==== En la [[Super Smash Bros. (serie)|serie Super Smash Bros.]] ====
+* Aparece en [[Super Smash Bros. para Nintendo 3DS]] como parte del escenario ''Torre Prisma'', donde aparecen tres flotando en el fondo y como un trofeo coleccionable.
+
+:;:Descripción del trofeo: ''Este Pokémon Imán, reconocible al instante por los imanes con forma de herradura que tiene a ambos lados del cuerpo, usa ondas electromagnéticas para flotar en el aire, desafiando la gravedad. Este Pokémon ha estado presente desde los primeros títulos de la serie.''
+
+<gallery widths="170px">
+Archivo:Magnemite en la Torre Prisma SSB4 3DS.png|Tres Magnemite en el escenario ''Torre Prisma''.
+Archivo:Trofeo de Magnemite SSB4 (3DS).png|Trofeo de Magnemite en SSB4 para Nintendo 3DS.
+</gallery>
+
+* En [[Super Smash Bros. Ultimate]] aparecen en el mismo escenario cumpliendo la misma función.
+
+=== En productos ===
+{{Navegación a productos}} 
+
+=== En el JCC ===
+{{AP|Magnemite (TCG)}}
+{{AP|Magnemite (TCG Pocket)}}
+
+== Curiosidades ==
+[[Archivo:EP1182 Fusión gigante de Magnemite.png|thumb|210px|right|Varios Magnemite evolucionando en una especie desconocida.]]
+* Magnemite fue diseñado por [[Ken Sugimori]].
+* En la [[quinta generación]] Magnemite fue el Pokémon más intercambiado mediante la conexión con el [[Terminal Global]]. Fue intercambiado de manera masiva por todos los jugadores del mundo debido a su fácil acceso y su habilidad [[Imán (habilidad)|Imán]] para atraer otros Magnemite salvajes, para conseguir muchos ID diferentes.
+* En el anime, se muestra que pueden evolucionar en una especie completamente diferente a [[Magneton]] o [[Magnezone]] al combinarse, pero esto no es posible en ningún juego de la franquicia hasta el momento.
+
+== En otros idiomas ==
+*'''Alemán:''' Magnetilo
+*'''Chino simplificado:''' {{idioma|zh|小磁怪|Xiǎocíguài}}
+*'''Chino tradicional:''' {{idioma|zh|小磁怪|Síuchìhgwaai}}
+*'''Coreano:''' {{idioma|ko|코일|Koil}}
+*'''Francés:''' Magnéti
+*'''Italiano:''' Magnemite
+
+== Anotaciones ==
+<references />
+
+[[de:Magnetilo]]
+[[en:Magnemite (Pokémon)]]
+[[fr:Magnéti]]
+[[it:Magnemite]]
+[[ja:コイル]]
+[[zh:小磁怪]]

@@ -1,0 +1,681 @@
+{{Cuadro Pokémon
+| nombre = Makuhita
+| nombrejaponés = {{ja|マクノシタ|Makunoshita}} (Makunoshita)
+| númeronacional = 296
+| nacionalanterior = Exploud
+| nacionalsiguiente = Hariyama
+| númerohoenn = 048
+| hoennanterior = Exploud
+| hoennsiguiente = Hariyama
+| númerohoenn2 = 049
+| hoennanterior2 = Exploud
+| hoennsiguiente2 = Hariyama
+| númerokalos = 095
+| zonakalos = Costa
+| kalosanterior = Probopass
+| kalossiguiente = Hariyama
+| númeroalola = 056
+| alolaanterior = Hypno
+| alolasiguiente = Hariyama
+| númeroalola2 = 068
+| alolaanterior2 = Hypno
+| alolasiguiente2 = Hariyama
+| númeropaldea = 116
+| paldeaanterior = Mismagius
+| paldeasiguiente = Hariyama
+| pronunciación = /ma.ku.'ji.ta/
+| categoría = Valiente
+| tipo1 = Lucha
+| habilidad1 = [[Sebo]]
+| habilidad2 = [[Agallas]]
+| habilidad3 = [[Potencia Bruta]]
+| peso = 86,4
+| altura = 1,0
+| grupohuevo1 = Humanoide
+| macho = 75
+| hembra = 25
+| generación = Tercera
+| forma corporal = 12
+| color = Amarillo
+}}
+'''Makuhita''' ('''{{ja|マクノシタ|Makunoshita}} ''Makunoshita''''' en japonés) es un Pokémon de [[Tipo Pelea/Tipo Lucha|{{n|tipo Pelea|tipo Lucha}}]] introducido en la [[tercera generación]].
+
+== Etimología ==
+Su nombre proviene de la palabra en japonés ''Makushita'', término utilizado para designar a los luchadores pertenecientes al tercer orden jerárquico en la [[wikipedia:es:Sumo|lucha sumo]].
+
+== Biología ==
+[[Archivo:Makuhita victoria.png|miniaturadeimagen|izquierda|De un espíritu inquebrantable, nunca se da por vencido hasta obtener la victoria.]]
+Makuhita está basado en un luchador de sumo. Se trata de un Pokémon muy tenaz que tiene un espíritu inagotable, por muchas peleas que realice nunca se cansa ni se da por vencido. De hecho, cada vez que se recupera, acumula más energía para poder evolucionar y ser más fuerte. Para estar siempre lleno de energía tiene como hábitos de vida: el comer mucho, dormir bastante y entrenar de forma metódica. Le encanta fortalecer el cuerpo, por lo que en lo profundo de las cuevas se pueden sentir vibraciones y sonidos que retumban a consecuencia de sus entrenamientos, lo que le permite ser bastante resistente a ante cualquier ataque. En {{Imagen pop-up|imagen=VEP04 Makuhita golpeando los troncos de los grandes árboles.png|tamaño=220px|ver=los bosques usa a los troncos de los grandes árboles para golpearlos a mano abierta}}, esto le sirve para endurecer su cuerpo y forjar su espíritu inquebrantable, por lo que es común ver árboles golpeados cerca de su hogar.
+
+A pesar de habitar en varias regiones, los Makuhita de Alola ahora son los más populares de todos. Sus entrenadores les dan un guiso tradicional para hacerlos más fuertes de lo que ya son. Es común ver a los [[Hariyama]] veteranos ya retirados de los combates entrenar a los Makuhita en sus técnicas. Habita en montañas, cuevas y bosques, cualquier lugar es bueno mientras le permita avanzar en sus entrenamientos. En [[Alola]], Makuhita a veces se confunde y golpea por error a un [[Exeggutor de Alola]] creyendo que es un árbol, quien molesto lo manda a volar. 
+{{-|left}}
+=== Diferencia de sexo ===
+{{Diferencia de sexo|Makuhita|No}}
+
+== Evolución ==
+Makuhita [[Evolución|evoluciona]] a [[Hariyama]] en el nivel 24. Hariyama no evoluciona.
+
+{| class="evolucion"
+|-
+| [[Archivo:Makuhita.png|85px|Makuhita]]<br />Makuhita
+| class="flecha" | Nivel 24
+| [[Archivo:Hariyama.png|110px|Hariyama]]<br />[[Hariyama]]
+|}
+
+== Otros datos ==
+
+{{Otros datos
+| generación = 3
+<!-- Videojuegos principales -->
+| exp = 1.640.000
+| valoración = fluctuante
+| ratioC = 180
+| amistad = 50 (70 antes de la [[octava generación]])
+| eclosión = 5120
+| hábitat = Montaña
+| objeto = {{O|Cinturón negro}} [[Cinturón negro]] (5% {{ROZA}}/{{SL}})
+| objeto2 = 
+<!-- Pokéthlon -->
+| velocidad = 3
+| poder = 5
+| técnica = 3
+| resistencia = 4
+| salto = 5
+<!-- Pokémon Ranger -->
+| nfloresta = 083
+| nalmia = 028
+| mcfloresta = Placaje [[Archivo:Movimiento de campo placaje.svg]] [[Archivo:Movimiento de campo placaje.svg]]
+| mcalmia = Destruir P2 [[Archivo:Movimiento de campo destruir de potencia 2.png|Movimiento de campo destruir de potencia 2]]
+| pokéayuda1 = Lucha
+| pokéayuda2 = Lucha
+| grupo1 = Lucha
+| grupo2 = Lucha
+<!-- Pokémon Mundo Misterioso -->
+| masa = 1
+| ratioR1 = 10.2%
+| ratioR2 = 4%
+| gci = E
+<!-- Pokémon GO -->
+| pokémonGO = Sí
+| ataqueGO = 99
+| defensaGO = 54
+| PSGO = 176
+| pcmáx = 924
+| discompañero = 3
+| caramelos1 = 50/45<ref>Si ha sido purificado</ref>
+| ataquerápido = [[Golpe Roca]], [[Tacleada/Placaje]]
+| ataquecargado = [[Golpe Pesado/Cuerpo Pesado]], [[Palma Rauda]], [[Barredora/Puntapié]], [[Golpe Cruzado/Tajo Cruzado]]
+}}
+
+== Descripción Pokédex ==
+{{Pokédex
+| generación = 3
+| rubí = Makuhita es tenaz. Da igual las veces que le venzan; volverá a ponerse en pie y a atacar. De hecho, cada vez que se recupera, acumula más energía para poder evolucionar.
+| zafiro = Makuhita tiene un ánimo inagotable. Nunca pierde la esperanza. Come mucho, duerme bastante y se entrena de forma metódica. Siguiendo estos hábitos de vida, este Pokémon tiene siempre mucha energía.
+| esmeralda = Lo que más le gusta es fortalecer su cuerpo. Si notas que el suelo de una cueva tiembla y el sonido retumba, es porque Makuhita está entrenándose.
+| rojofuego = A base de duro entrenamiento se hace cada vez más fuerte. Es tan resistente que puede soportar cualquier ataque.
+| verdehoja = rojofuego
+| diamante = Endurece su cuerpo golpeando grandes árboles. Cerca de su hogar suele haber árboles golpeados.
+| perla = diamante
+| platino = diamante
+| oro heartgold = Endurece su cuerpo golpeando grandes árboles sin perder jamás el ánimo.
+| plata soulsilver = oro heartgold
+| negro = diamante
+| blanco = diamante
+| negro 2 = diamante
+| blanco 2 = diamante
+| x = oro heartgold
+| y = rojofuego
+| rubí omega = rubí
+| zafiro alfa = zafiro
+| sol = Aunque son originarios de otras regiones, los Makuhita de Alola son ahora los más populares de todos.
+| luna = Su jornada gira en torno al entrenamiento intensivo, que solo interrumpe para comer y para echarse una siestecilla.
+| ultrasol = Entrena golpeando los troncos de los árboles con la mano abierta. A veces le da por error a un Exeggutor y este lo lanza volando.
+| ultraluna = Dicen que los Entrenadores dan de comer a sus Makuhita un guiso tradicional para que se hagan más fuertes todavía.
+| diamante brillante = Endurece su cuerpo golpeando árboles gruesos. Cerca de su hogar suele haber una gran cantidad de árboles derribados.
+| perla reluciente = diamante brillante
+| escarlata = rojofuego
+| púrpura = Golpea grandes árboles para fortalecer su cuerpo y forjar un espíritu inquebrantable.
+| go = {{n|Makuhita es tenaz. Sin importar las veces que lo venzan, volverá a ponerse de pie y a atacar. De hecho, cada vez que se recupera, acumula más energía para poder evolucionar.|Makuhita es tenaz. Da igual las veces que le venzan; volverá a ponerse en pie y a atacar. De hecho, cada vez que se recupera, acumula más energía para poder evolucionar.}}
+| ranger = Makuhita es pequeño, pero tiene fuerza para mover obstáculos.
+| ranger2 = Ataca lanzando puñetazos y embistiendo.
+| pinballrz = zafiro
+| masters = ultrasol
+| pokopia = púrpura
+}}
+
+=== En el anime ===
+{{DA/Encabezado}}
+{{DA/Descripción|Ash|296|ES = Makuhita, el Pokémon agallas. Makuhita nunca se rinde aunque se tumbe una y otra vez, siempre se vuelve a levantarse y cada vez que se levanta, su cuerpo se carga de energía.|HA = Makuhita, el Pokémon valiente. Makuhita jamás se rinde, siempre se pone de pie no importa cuantas veces sea derribado, cada vez que se levanta recarga energía en su cuerpo.|Última=Sí}}
+{{DA/Fin}}
+
+== Localización ==
+
+{{Localización
+| generación = 3
+| rubí = * '''[[Pokémon salvaje|Salvaje]]''': [[Cueva Granito]] (planta baja y primer sótano), [[Calle Victoria (Hoenn)|Calle Victoria]] (planta baja).
+* '''[[Lista de intercambios de los videojuegos|Intercambio del videojuego]]:''' por un [[Slakoth]] en una casa al lado del gimnasio, en [[Ciudad Férrica]].
+| zafiro = rubí
+| esmeralda = * '''[[Pokémon salvaje|Salvaje]]''': [[Cueva Granito]] (planta baja y primer sótano), [[Calle Victoria (Hoenn)|Calle Victoria]] (planta baja).
+| rojofuego = * '''[[Intercambio de Pokémon|Intercambiar]]''': de [[Pokémon Rubí]], [[Pokémon Zafiro|Zafiro]], [[Pokémon Esmeralda|Esmeralda]], [[Pokémon Colosseum]] o [[Pokémon XD]].
+| verdehoja = rojofuego
+| diamante = * '''[[Manada Pokémon|Manada]]''': [[ruta 225]].
+* '''[[Parque Compi]]''': [[Zona rocosa]].
+| perla = diamante
+| platino = diamante
+| oro heartgold = * '''[[Sonidos de Hoenn y Sinnoh|Sonidos de Hoenn]]''': [[Pozo Slowpoke]], [[Cueva Unión]], [[Cueva Oscura]], [[Islas Remolino]], [[Monte Plateado]], [[Ruta Helada]], [[Cueva Acantilado]], [[Cueva Diglett]], [[Monte Moon]], [[Cueva Celeste]], [[Túnel Roca]], [[Islas Espuma]], [[Calle Victoria (Kanto)|Calle Victoria]], [[Cataratas Tohjo]].
+* '''[[Parque Compi]]''': [[Zona rocosa]].
+| plata soulsilver = oro heartgold
+| negro = * '''[[Pokétransfer]]''': de [[Pokémon Diamante y Perla]], [[Pokémon Platino|Platino]] u [[Pokémon Oro HeartGold y Plata SoulSilver|Oro HeartGold y Plata SoulSilver]].
+| blanco = negro
+| negro 2 = * '''[[Crianza Pokémon|Criando]]''': de [[Hariyama]]
+| blanco 2 = negro 2
+| x = * '''[[Crianza Pokémon|Criando]]''': de [[Hariyama]]
+| y = x
+| rubí omega = * '''[[Lista de intercambios de los videojuegos|Intercambio del videojuego]]:''' por un [[Slakoth]] en una casa al lado del gimnasio, en [[Ciudad Férrica]].
+* '''[[Pokémon salvaje|Salvaje]]''': [[Cueva Granito]] (planta baja)
+| zafiro alfa = * '''[[Pokémon salvaje|Salvaje]]''': [[Cueva Granito]] (planta baja)
+| sol = * '''[[Pokémon salvaje|Salvaje]]''': [[Ruta 2 (Alola)|Ruta 2]]
+| luna = sol
+| ultrasol = sol
+| ultraluna = sol
+| diamante brillante = * '''[[Manada Pokémon|Manada]]''': [[ruta 225]].
+| perla reluciente = diamante brillante
+| escarlata = * '''[[Pokémon salvaje|Salvaje]]:''' En minas, zonas rocosas y cuevas de toda la región.
+* '''[[Teraincursión]]:''' de 1 y 3 estrellas.
+| púrpura = escarlata
+}}
+
+=== Otros videojuegos ===
+{{Localización en otros videojuegos
+| generación = 3
+| mm1 = * '''[[Salvaje]]''': [[Reliquia Perdida]] (P30-P34).
+* '''[[Zona de Recreo]]''': [[Monte Disciplina]].
+| mm2 = *'''[[Salvaje]]''': [[Espesura Perdida]] (P1-17).
+| mmm = * Se une automáticamente en [[Pueblo Brisia]] o en [[Pueblo Grama]].
+| ranger = [[Otonia]].
+| ranger2 = [[Carguero]].
+| link = 
+| linkbattle = 
+| shuffle = [[Lista de fases de Pokémon Shuffle#Divercentro Rosado|Divercentro Rosado]]: Fase 263.
+| colosseum = Como Pokémon oscuro, en [[Ciudad Oasis]].
+| xd = Como Pokémon oscuro, en el Edificio ONBS ([[Pueblo Pirita]]).
+| pinball2 = 
+| rumble3ds = 
+| rumbleu = 
+| rumbleworld = 
+| rumblerush = * [[Mar de Snorlax]], [[Mar de Entei]], [[Mar de Lugia]] y [[Mar de Rayquaza]].
+}}
+
+== Movimientos ==
+Makuhita puede aprender los siguientes [[movimiento]]s:
+
+=== Subiendo de nivel ===
+
+<tabbertransclude>
+Anexo:Makuhita/Movimientos por nivel/EP|Escarlata y Púrpura
+Anexo:Makuhita/Movimientos por nivel/DBPR|Diamante Brillante y Perla Reluciente
+Anexo:Makuhita/Movimientos por nivel/G7|Sol, Luna, Ultrasol y Ultraluna
+Anexo:Makuhita/Movimientos por nivel/ROZA|Rubí Omega y Zafiro Alfa
+Anexo:Makuhita/Movimientos por nivel/XY|X e Y
+Anexo:Makuhita/Movimientos por nivel/G5|Negro, Blanco, Negro 2 y Blanco 2
+Anexo:Makuhita/Movimientos por nivel/G4|Diamante, Perla, Platino, Oro HeartGold y Plata SoulSilver
+Anexo:Makuhita/Movimientos por nivel/G3|Rubí, Zafiro, Esmeralda, Rojo Fuego y Verde Hoja
+</tabbertransclude>
+
+=== MT y MO ===
+
+{{Pokémon aprendizaje MT
+| gen3 = MT01, MT06, MT08, MT10, MT11, MT17, MT18, MT21, MT26, MT27, MT28, MT31, MT32, MT39, MT42, MT43, MT44, MT45, MO03, MO04, MO06
+| gen4 = MT01, MT06, MT08, MT10, MT11, MT17, MT18, MT21, MT26, MT27, MT28, MT31, MT32, MT39, MT42, MT43, MT44, MT45, MT52, MT56, MT58, MT78, MT80, MT82, MT83, MT84, MT87, MT90, MO03, MO04, MO05HGSS, MO06, MO08
+| gen5 = MT06, MT08, MT10, MT11, MT17, MT18, MT21, MT23, MT26, MT27, MT28, MT31, MT32, MT39, MT42, MT44, MT45, MT47, MT48, MT52, MT56, MT67, MT78, MT80, MT83, MT84, MT87, MT90, MT94, MO03, MO04
+| gen6 = MT06, MT08, MT10, MT11, MT17, MT18, MT21, MT23, MT26, MT27, MT28, MT31, MT32, MT39, MT42, MT44, MT45, MT47, MT48, MT52, MT56, MT67, MT78, MT80, MT84, MT87, MT88, MT90, MT94XY, MT94ROZA, MT98, MT100, MO03, MO04, MO06
+| gen7 = MT01, MT06, MT08, MT10, MT11, MT17, MT18, MT21, MT23, MT26, MT27, MT31, MT32, MT39, MT42, MT44, MT45, MT47, MT48, MT52, MT56, MT78, MT80, MT84, MT87, MT88, MT90, MT94, MT100
+| dbpr = MT01, MT08, MT10, MT11, MT17, MT18, MT26, MT27, MT28, MT31, MT32, MT39, MT42, MT44, MT45, MT52, MT56, MT58, MT80, MT82, MT83, MT84, MT87, MT90, MT95, MT96, MT98, MT100
+| gen9 = MT001, MT005, MT007, MT012, MT018, MT022, MT025, MT028, MT032, MT035, MT036, MT039, MT043, MT047, MT049, MT050, MT055, MT058, MT059, MT064, MT066, MT067, MT068, MT069, MT070, MT073, MT080, MT083, MT084, MT085, MT086, MT087, MT089, MT103, MT121, MT123, MT130, MT134, MT149, MT150, MT158, MT167, MT171, MT179, MT181, MT184, MT192, MT204, MT213, MT229
+}}
+
+=== Tutor ===
+Con la ayuda de un [[tutor de movimientos]] Makuhita es capaz de aprender:
+
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | Edición
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Movimiento sísmico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}
+| [[Mega puño]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}
+| [[Mega patada]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{RFVH}}/{{E}}
+| [[Avalancha]]
+| {{t|roca}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}
+| [[Contraataque]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Mimético]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Sustituto]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{RFVH}}/{{E}}
+| [[Metrónomo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Doble filo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Golpe cuerpo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{E}}/{{XD}}
+| [[Contoneo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}
+| [[Puño dinámico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}
+| [[Bofetón lodo]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}
+| [[Aguante]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño hielo]]
+| {{t|hielo}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño trueno]]
+| {{t|eléctrico}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño fuego]]
+| {{t|fuego}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Desarme]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Fuerza bruta]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Pt}}/{{HGSS}}
+| [[Onda vacío]]
+| {{t|lucha}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Refuerzo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Patada baja]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}
+| [[Imitación]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{HGSS}}
+| [[Golpe cabeza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Puño certero]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|}
+
+=== Movimientos de huevo ===
+Mediante cría, Makuhita puede nacer con los siguientes [[Movimiento de huevo|movimientos de huevo]]. En la tabla solo se indica el primer Pokémon de la cadena evolutiva que aprende el movimiento, pero Makuhita también puede heredar el movimiento de sus evoluciones, en caso de tenerlas:
+
+{| class="movhuevo sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | Edición
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+! class="ejemplo unsortable" | Padres
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Contraataque]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+| [[Hitmonchan]], [[Hitmontop]], [[Meditite]], [[Lucario]], [[Sawk]]
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Desquite]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+| [[Machop]], [[Hitmonlee]], [[Hitmonchan]], [[Hitmontop]], [[Cacturne]], [[Croagunk]], [[Throh]]
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Detección]]
+| {{t|lucha}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+| [[Hitmonchan]], [[Hitmontop]], [[Sableye]], [[Meditite]], [[Lucario]], [[Mienfoo]], [[Hawlucha]]
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Finta]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+| [[Magmar]], [[Sableye]], [[Spinda]], [[Cacnea]], [[Croagunk]], [[Gothita]], [[Pawniard]]
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Profecía]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+| [[Machop]], [[Hitmonlee]], [[Sableye]], [[Buneary]], [[Lucario]]
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Puño dinámico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| [[Machop]], [[Timburr]]
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Refuerzo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+| [[Volbeat]]
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Tajo cruzado]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| [[Machop]]
+|-
+| {{gen|4}}<ref>Solo en {{HGSS}}</ref> {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Amago]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+| [[Hitmonlee]], [[Hitmonchan]], [[Hitmontop]], [[Meditite]], [[Monferno]], [[Lucario]]
+|-
+| {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Espabila]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+| [[Machop]], [[Drowzee]], Makuhita, [[Timburr]]
+|-
+| {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Puño bala]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+| [[Hitmonchan]], [[Pangoro]]
+|-
+| {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Guardia baja]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+| [[Timburr]]
+|-
+| {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Puño certero]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+| [[Hitmonchan]], [[Timburr]]
+|-
+| {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Vastaguardia]]
+| {{t|roca}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+| [[Machamp]], [[Hitmonlee]], [[Hitmontop]], [[Mr. Mime]], [[Throh]], [[Mienshao]]
+|}
+
+=== Movimientos especiales ===
+
+{| class="movespecial sortable"
+|- class="enlacesblancos"
+! class="ejemplo" | Forma de aprendizaje
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| Tras ser purificado en [[Pokémon XD: Tempestad oscura|Pokémon XD]]
+| [[Alivio]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| Capturándolo en el [[Pokémon Dream World]]
+| [[Puño hielo]]
+| {{t|hielo}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+|}
+
+== Características de combate ==
+Las [[características]] de Makuhita son:
+
+{{Características
+| PS = 72
+| Ataque = 60
+| Defensa = 30
+| At. especial = 20
+| Def. especial = 30
+| Velocidad = 25
+| PEP = 1
+| PEA = 0
+| PED = 0
+| PEAe = 0
+| PEDe = 0
+| PEV = 0
+}}
+
+== Debilidades y resistencias ==
+Estas son las debilidades y resistencias de Makuhita:
+
+{{Debilidades y resistencias
+| tipo1 = Lucha
+| Sebo = Sí
+| SeboEfectoFuego = 0.5
+| SeboEfectoHielo = 0.5
+}}
+
+== Iconos ==
+Estos son los iconos de Makuhita:
+
+{{Galería iconos
+| nombre = Makuhita
+| generación = 3
+| DBPR = Sí
+| EP = Sí
+}}
+
+== Sprites ==
+Estos son los sprites de Makuhita:
+
+{{Galería sprites
+| nombre = Makuhita
+| generación = 3
+}}
+
+== Capturas del modelo 3D ==
+Estas son las capturas del modelo 3D de Makuhita:
+
+{{Galería modelos
+| nombre = Makuhita
+| generación = 6
+| DBPR = Sí
+| EP = Sí
+}}
+
+== Otras apariciones ==
+=== En el anime ===
+{{Pokémon OA|Makuhita de Marcial.jpg|296|292|Pertenece a [[Brawly/Marcial (anime)]], el cual lo utiliza durante su combate contra [[Ash Ketchum|Ash]].|AP=Hariyama de Brawly/Marcial|Debut=Sí}}
+{{Pokémon OA|Shroomish y Makuhita de Sheridan.png|328|324|Es uno de los Pokémon de [[Sheridan]]. Se encuentra dentro de un tambor junto a [[Shroomish]]. Es usado para ayudar a los Pokémon en combate con su [[refuerzo]].}}
+{{Pokémon OA|Clínica de la Dra. Abby.jpg|336|332|Cuando [[Ash Ketchum|Ash]] y los demás llegan al consultorio de la [[doctora Abby]], ven a un entrenador y su Makuhita salir de allí.}}
+{{Pokémon OA|Pokémon de coordinadores.jpg|353|349|Se ve a un coordinador junto a su Makuhita en el recibidor del estadio del [[Concurso Pokémon de Pueblo/Ciudad Rubello]], junto a otros coordinadores y sus Pokémon.|tamaño=146px}}
+{{Pokémon OA|Pokémon y coordinadores.jpg|399|393|Makuhita es el Pokémon de un [[Coordinador Pokémon|coordinador]] que se prepara para el [[Gran Festival de Hoenn]], al igual que muchos otros coordinadores.}}
+{{Pokémon OA|Pokémon de Fortunia.png|435|429|Es uno de los Pokémon de [[Lucy/Fortunia (anime)]]. Lo tiene en su casa junto a otros Pokémon de ojos rasgados.}}
+{{Pokémon OA|Coordinadores y Pokémon.png|439|433|Es el Pokémon de una coordinadora que busca participar en el [[Concurso Pokémon de Isla Crisantemo]].}}
+{{Pokémon OA|Max y Makuhita.jpg|465|459|Pertenece a [[Matt]], un [[criador Pokémon]] que tiene un accidente en su viaje. Se hospeda en el [[Centro Pokémon]], junto a sus Pokémon, donde es atendido por [[May/Aura (anime)]], [[Max]] y [[Brock (anime)]].}}
+{{Pokémon OA|Makuhita y Crawdaunt.png|502|496|Es el Pokémon de un entrenador que busca participar en el [[Concurso de Disfraces Pokémon]].}}
+{{Pokémon OA|Alumnos en la clase.png|557|550|El primer día de {{N|la|del}} [[Academia Pokémon de verano/Campamento Pokémon]], los asistentes debían elegir un Pokémon al azar. El objetivo era que se hicieran amigos y al día siguiente combatiesen en un combate Pokémon para poner a prueba esa amistad. El Pokémon que le tocó a [[Kendall]] fue un Makuhita.}}
+{{Pokémon OA|Tyrogue Makuhita Medicham.jpg|644|636|Makuhita es el Pokémon de un [[Coordinador Pokémon|coordinador]] que aparece en el [[Gran Festival de Sinnoh]].}}
+{{Pokémon OA|Heatran.png|651|643|Un Makuhita es el Pokémon de una entrenadora que estaba en la cola para inscribirse en el [[Torneo de la Liga de Sinnoh]].}}
+{{Pokémon OA|Makuhita.jpg|830|820|Le pertenece a los [[Chicos Berrybaker/Niños Baya-pasteleros]] y los ayuda a hacer sus [[Pokélito]]s. Al final del episodio ganan el [[Concurso de Pokélitos]].}}
+{{Pokémon OA|Croagunk, Sawk, Poliwrath, Heracross y Makuhita.png|839|829|Aparece en un flashback junto a otros Pokémon de [[Tipo Pelea/Tipo Lucha|{{n|tipo Pelea|tipo Lucha}}]].}}
+{{Pokémon OA|Multitud con sus Pokémon.png|SME03|SME03|Pertenece a una de las personas que están observando el combate entre [[Kyogre (anime)|Kyogre]] y [[Groudon (anime)|Groudon]] primigenios.|EE=SME}}
+{{Pokémon OA|Makuhita.png|899|889|Un entrenador lleva a su Makuhita, quién estaba gravemente herido, al [[Centro Pokémon]]. La [[enfermera Joy]] y [[Audino de las enfermeras Joy|Audino]] logran curarlo gracias a su trabajo en equipo, y luego de esto se reconcilian.}}
+{{Pokémon OA|Gente en el festival.png|1015|1007|Aparece uno junto a su entrenadora visitando los puestos del [[Festival del pan de Alola]].}}
+{{Pokémon OA|Fletchling y Makuhita.png|1026|1018|Aparece uno junto a su entrenadora cuando [[Ash Ketchum|Ash]] y [[Lillie/Lylia (anime)]] se resbalan, tirando unas naranjas del puesto de [[Moani]].}}
+{{Pokémon OA|Pokémon practicando.png|1056|1047|Es uno de los Pokémon que se ve en los estudios de la cadena de [[Alola TV/Televisión de Alola]], se le ve ensayando para una audición.}}
+{{Pokémon OA|Makuhita de Kaudan.png|1068|1059|Es el Pokémon principal de [[Kaudan (anime)|Kaudan]] y es recordado por el [[Profesor Kukui (anime)|profesor Kukui]] cuando se enfrenta a un retador en la Gran Prueba.|AP=Hariyama de Kaudan}}
+{{Pokémon OA|Pokémon capturados (2).png|1113|1101|Makuhita es uno de los muchos Pokémon robados por los reclutas del [[Equipo Rocket/Team Rocket (anime)]] a los entrenadores de la [[Zona Descanso]].}}
+{{Pokémon OA|Makuhita y Sableye.png|1194|1182|Este Makuhita le pertenece a un entrenador que se encontraba a las afueras del [[Concurso Pokémon de Lilycove/Calagua]].}}
+{{Pokémon OA|Makuhita y Spoink.png|1230|1218|Un Makuhita y [[Spoink]] se hacen amigos del [[Venonat]] de un entrenador, y acaban atrapados en un incendio, siendo salvados por el [[Squirtle de Ash|Squirtle]], [[Bulbasaur de Ash|Bulbasaur]] y [[Charizard de Ash]].}}
+{{Pokémon OA|Torre Prisma.png|1348|1333|Makuhita es uno de los Pokémon que aparecen en [[Ciudad Luminalia]], en la [[Torre Prisma]].}}
+{{Pokémon OA|Campo de combate en la entrada de la Academia Arándano.png|1351|1336|Uno de los estudiantes de la [[Academia Arándano]] aparece junto a un Makuhita cuando [[Liko]], [[Rod]], [[Doti]]y [[Ult/Unai]] llegan a la entrada en la superficie del mar.}}
+{{Pokémon OA|Makuhita.png|1352|1337|Un estudiante de la [[Academia Arándano]] aparece junto a un Makuhita al inicio del episodio.}}
+{{Pokémon OA|Puesto de venta de esferas fuertes.png|1366|1351|Makuhita es uno de los Pokémon de los entrenadores que van a comprar [[Esfera Fuerte/Esfera Fuerza|{{N|Esferas Fuertes|Esferas Fuerza}}]] al inicio del episodio.}}
+{{Pokémon OA|Makuhita.png|1393|1378|Un Makuhita apoarece brevemente tomando el sol tras finalizar el duelo entre [[Landon|Súper G]] y [[Hámber/Ambros|Dandy H]].}}
+
+=== En otras animaciones ===
+{{Pokémon OAOA|GEN|08|Pokémon del bosque (5).png|Aparece uno tratando de huir del gran diluvio creado por [[Kyogre Primigenio]].}}
+{{Pokémon OAOA|BTS||Makuhita.png|Este Makuhita le pertenece a un entrenador.}}
+{{Pokémon OAOA|VEP|04|Makuhita.png|Makuhita es uno de los protagonistas del episodio. Makuhita entrena golpeando los troncos de los árboles con sus puños. Makuhita se encuentra con un [[Exeggutor]] e intenta atacarlo, pero este se defiende utilizando [[confusión]].}}
+{{Pokémon OAOA|TOON|16|Scovillain vs Krookodile.png|Makuhita es uno de los Pokémon que aparece en la pantalla del [[SmartRotom]] de [[Yūto]] al inicio, y luego viendo el combate entre el [[Armarouge]] de Yūto y el [[Ceruledge]] [[Pokémon variocolor|variocolor]] en [[Ciudad Meseta]].}}
+
+=== En el manga ===
+{{Pokémon OAM|PMS182 Pokémon salvajes.png|182|Aparecen en estado [[Pokémon salvaje|salvaje]] y el [[Profesor Birch/Abedul (Pocket Monsters Special)]] los estudia.}}
+{{Pokémon OAM|PMS193 Makuhita.png|193|AP = Hariyama de Marcial|Pertenece a {{PMS|Marcial}}, el cual está entrenando mediante surfea.}}
+{{Pokémon OAM|PMS317 Makuhita.png|317|Aparece cuando se mencionan las reglas del [[Dojo Batalla]].}}
+{{Pokémon OAM|PMS334.jpg|334|Aparece luchando contra los protagonistas, esta bajo control de [[Guile Hideout]].}}
+{{Pokémon OAM|PMSSV03 Pokémon salvaje.png|SV03|Aparece en estado salvaje, cuando [[Púrpura Lang|Púrpura]] y {{PMS|Damián}} continúan con su viaje.}}
+{{Pokémon OAM|PMSSV08 Pokémon salvaje.png|SV08|Aparece como Pokémon salvaje.}}
+{{Pokémon OAM|PMSSV17.jpg|SV17|Aparece un Makuhita salvaje en el [[Área 3 del sur]].}}
+{{Pokémon OAM|PMSSV20 Pokémon debilitado.png|SV20|Aparece como un Pokémon dañado por el veneno de [[Bosquejada]].}}
+{{Pokémon OAM2|PRB01 Makuhita de Barrow.png|PRB01|Pertenece a [[Barlow]] y le ayuda en sus misiones.}}
+
+=== En los videojuegos ===
+[[Archivo:Barlow y Makuhita.jpg|thumb|200px|[[Barlow]] y Makuhita en [[Pokémon Ranger: Sombras de Almia]].]]
+* En '''[[Pokémon Ranger: Sombras de Almia]]''' es el [[Pokémon acompañante]] de [[Barlow]].
+* En '''[[Pokémon Mundo misterioso: Equipo de rescate rojo y Equipo de rescate azul]]''' es el dueño del [[Dojo Makuhita]].
+* En '''[[Pokémon Masters EX]]''', Makuhita forma una [[Pareja de compis]] con [[Marcial (Masters EX)|Marcial]].
+
+<gallery widths="200px">
+Archivo:Makuhita en Pokémon Mundo Misterioso.png|Makuhita en [[Pokémon Mundo misterioso: Equipo de rescate rojo y Equipo de rescate azul]].
+Archivo:Makuhita Masters.png|Makuhita en [[Pokémon Masters EX]].
+</gallery>
+
+=== En el JCC ===
+{{AP|Makuhita (TCG)}}
+{{AP|Makuhita (TCG Pocket)}}
+
+== En otros idiomas ==
+*'''Alemán:''' Makuhita
+*'''Chino simplificado:''' {{idioma|zh|幕下力士|Mùxiàlìshì}}
+*'''Chino tradicional:''' {{idioma|zh|幕下力士|Mohkhahlihksih}}
+*'''Coreano:''' {{idioma|ko|마크탕|Makeutang}}
+*'''Francés:''' Makuhita
+*'''Italiano:''' Makuhita
+
+== Anotaciones ==
+<references />
+
+[[de:Makuhita]]
+[[en:Makuhita (Pokémon)]]
+[[fr:Makuhita]]
+[[it:Makuhita]]
+[[ja:マクノシタ]]
+[[zh:幕下力士]]

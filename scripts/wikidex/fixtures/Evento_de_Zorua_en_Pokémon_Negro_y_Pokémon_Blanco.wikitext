@@ -1,0 +1,25 @@
+[[Archivo:Evento Zorua NB.png|thumb|250px|Imagen del evento.]]
+
+Para conseguir a [[Zorua]] necesitaremos al [[Celebi]] especial de [[Pokémon Oro HeartGold y Plata SoulSilver]]. Iremos a [[Ciudad Porcelana]] y entrar en un edificio donde hay una chica que admira a Zorua y un chico que dirá "...". Al ir con Celebi, Zorua desvanecerá su ilusión y la chica nos dirá si queremos que Zorua se nos una y entrará en cualquier Poké Ball que elijamos.
+
+
+== Características ==
+
+{{Ficha Pokémon de evento
+| Pokémon = Zorua
+| nivel = 10
+| objeto = 
+| ball = Poké Ball
+| cinta = 
+| EO = 
+| ID =
+| mov1 = Arañazo 
+| mov2 = Malicioso
+| mov3 = Persecución
+| mov4 = Llanto falso
+| naturaleza = 
+| habilidad = Ilusión
+}}
+[[Categoría:Eventos]]
+[[Categoría:Pokémon Negro y Pokémon Blanco]]
+[[Categoría:Zorua]]

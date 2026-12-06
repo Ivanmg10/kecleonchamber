@@ -1,0 +1,774 @@
+Esta es una lista de las '''[[máquinas ocultas]]''' ('''MO''' abreviado, '''''Hidden Machines''''', '''''HM''''' abreviado, en inglés) presentes en los videojuegos de Pokémon según sus características y obtención.
+
+Obtenciones más detalladas, así como una descripción de su utilidad, se pueden encontrar en los artículos individuales de cada máquina.
+
+== Listas ==
+=== Primera generación ===
+Todos los campos de la lista son afines a todos los videojuegos de la generación. Hay un total de 5 máquinas ocultas.
+
+{| class="sortable tablaobjeto tablaobjetomt" align="center" style="width: 100%;"
+! class="celdaobjetoesquina unsortable" width="5px" style="border-right: 0; border-bottom: 0;" | 
+! class="celdaobjeto" style="width: 50px" | №
+! class="celdaobjeto" style="width: 120px"| Movimiento
+! class="celdaobjeto" style="width: 60px" | Tipo
+! class="celdaobjeto" style="width: 60px" | PP
+! class="celdaobjeto" style="width: 60px" | Pot.
+! class="celdaobjeto" style="width: 60px" | Pre.
+! class="celdaobjeto unsortable" | Obtención
+! class="celdaobjeto unsortable" style="width: 100px" | Medalla
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[MO01]]
+! class="celdaobjeto" | [[Corte]]<br /><span style="font-weight: normal;">(''[[Corte|<span style="color: white;">Cut</span>]]'')</span>
+| {{t|normal|RA}}
+| 30
+| 50
+| 95%
+| Se obtiene al darle un masaje en la espalda al capitán del [[S. S. Anne]].
+| [[Medalla Cascada]]<br />([[Misty]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[MO02]]
+! class="celdaobjeto" | [[Vuelo]]<br /><span style="font-weight: normal;">(''[[Vuelo|<span style="color: white;">Fly</span>]]'')</span>
+| {{t|volador|RA}}
+| 15
+| 70
+| 95%
+| Se obtiene en la casa que hay al noroeste de la [[Ruta 16 (Kanto)|Ruta 16]].
+| [[Medalla Trueno]]<br />([[Lt. Surge]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[MO03]]
+! class="celdaobjeto" | [[Surf]]<br /><span style="font-weight: normal;">(''[[Surf|<span style="color: white;">Surf</span>]]'')</span>
+| {{t|agua|RA}}
+| 15
+| 95
+| 100%
+| Se obtiene en la casa del área 3 de la [[Zona Safari (Kanto)|Zona Safari]].
+| [[Medalla Alma]]<br />([[Koga]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[MO04]]
+! class="celdaobjeto" | [[Fuerza]]<br /><span style="font-weight: normal;">(''[[Fuerza|<span style="color: white;">Strength</span>]]'')</span>
+| {{t|normal|RA}}
+| 15
+| 80
+| 100%
+| La entrega el guardián de la Zona Safari en [[Ciudad Fucsia]], al darle los [[dientes oro]].
+| [[Medalla Arcoiris]]<br />([[Erika]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[MO05]]
+! class="celdaobjeto" | [[Destello]]<br /><span style="font-weight: normal;">(''[[Destello|<span style="color: white;">Flash</span>]]'')</span>
+| {{t|normal|RA}}
+| 20
+| -
+| 70%
+| La entrega un ayudante de Oak en la [[Ruta 2 (Kanto)|Ruta 2]] si se han capturado 10 Pokémon o más.
+| [[Medalla Roca (Kanto)|Medalla Roca]]<br />([[Brock]])
+|}
+{{Volver arriba}}
+
+=== Segunda generación ===
+Hay un total de 7 máquinas ocultas, con la introducción de dos nuevas.
+
+{| class="sortable tablaobjeto tablaobjetomt" align="center" style="width: 100%;"
+! class="celdaobjetoesquina unsortable" width="5px" style="border-right: 0; border-bottom: 0;" | 
+! class="celdaobjeto" style="width: 50px" | №
+! class="celdaobjeto" style="width: 120px"| Movimiento
+! class="celdaobjeto" style="width: 60px" | Tipo
+! class="celdaobjeto" style="width: 60px" | PP
+! class="celdaobjeto" style="width: 60px" | Pot.
+! class="celdaobjeto" style="width: 60px" | Pre.
+! class="celdaobjeto unsortable" | Obtención
+! class="celdaobjeto unsortable" style="width: 100px" | Medalla
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[MO01]]
+! class="celdaobjeto" | [[Corte]]<br /><span style="font-weight: normal;">(''[[Corte|<span style="color: white;">Cut</span>]]'')</span>
+| {{t|normal|OP}}
+| 30
+| 50
+| 95%
+| La entrega el carbonero en el [[Encinar]], al hacer que su [[Farfetch’d]] vuelva con él.
+| [[Medalla Colmena]]<br />([[Antón]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[MO02]]
+! class="celdaobjeto" | [[Vuelo]]<br /><span style="font-weight: normal;">(''[[Vuelo|<span style="color: white;">Fly</span>]]'')</span>
+| {{t|volador|OP}}
+| 15
+| 70
+| 95%
+| La entrega la esposa de [[Aníbal]] en [[Ciudad Orquídea]], tras ganar su medalla.
+| [[Medalla Tormenta]]<br />([[Aníbal]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[MO03]]
+! class="celdaobjeto" | [[Surf]]<br /><span style="font-weight: normal;">(''[[Surf|<span style="color: white;">Surf</span>]]'')</span>
+| {{t|agua|OP}}
+| 15
+| 95
+| 100%
+| Se obtiene en el [[teatro de danza]], después de vencer a todas las [[chicas kimono]].
+| [[Medalla Niebla]]<br />([[Morti]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[MO04]]
+! class="celdaobjeto" | [[Fuerza]]<br /><span style="font-weight: normal;">(''[[Fuerza|<span style="color: white;">Strength</span>]]'')</span>
+| {{t|normal|OP}}
+| 15
+| 80
+| 100%
+| La entrega un marinero en el restaurante a la izquierda del Centro Pokémon de [[Ciudad Olivo]].
+| [[Medalla Planicie]]<br />([[Blanca]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[MO05]]
+! class="celdaobjeto" | [[Destello]]<br /><span style="font-weight: normal;">(''[[Destello|<span style="color: white;">Flash</span>]]'')</span>
+| {{t|normal|OP}}
+| 20
+| -
+| 70%
+| La entrega el último monje de la [[Torre Bellsprout]], después de vencerle.
+| [[Medalla Céfiro]]<br />([[Pegaso]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[MO06]]
+! class="celdaobjeto" | {{EnlaceHaEs|Torbellino (tipo agua)|Remolino|Torbellino}}<br /><span style="font-weight: normal;">(''[[Torbellino (tipo agua)|<span style="color: white;">Whirlpool</span>]]'')</span>
+| {{t|agua|OP}}
+| 15
+| 15
+| 70%
+| La entrega [[Lance]] después de derrotar al [[Team Rocket]] en el [[Escondite Team Rocket]].
+| [[Medalla Glaciar]]<br />([[Fredo]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[MO07]]
+! class="celdaobjeto" | [[Cascada]]<br /><span style="font-weight: normal;">(''[[Cascada|<span style="color: white;">Waterfall</span>]]'')</span>
+| {{t|agua|OP}}
+| 15
+| 80
+| 100%
+| Se encuentra en mitad de la [[Ruta Helada]].
+| [[Medalla Dragón (Johto)|Medalla Dragón]]<br />([[Débora]])
+|}
+{{Volver arriba}}
+
+=== Tercera generación ===
+En la tercera generación, solo algunas MOs son afines a todos los videojuegos.
+
+==== Pokémon Rubí, Zafiro y Esmeralda ====
+Máquinas ocultas según su disposición en [[Pokémon Rubí y Pokémon Zafiro|Pokémon Rubí, Zafiro]] y [[Pokémon Esmeralda|Esmeralda]]. Hay un total de 8 máquinas ocultas, con la introducción de dos nuevas.
+
+{| class="sortable tablaobjeto tablaobjetomt" align="center" style="width: 100%;"
+! class="celdaobjetoesquina unsortable" width="5px" style="border-right: 0; border-bottom: 0;" | 
+! class="celdaobjeto" style="width: 50px" | №
+! class="celdaobjeto" style="width: 120px"| Movimiento
+! class="celdaobjeto" style="width: 60px" | Tipo
+! class="celdaobjeto" style="width: 60px" | PP
+! class="celdaobjeto" style="width: 60px" | Pot.
+! class="celdaobjeto" style="width: 60px" | Pre.
+! class="celdaobjeto unsortable" | Obtención
+! class="celdaobjeto unsortable" style="width: 100px" | Medalla
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo normal (III-V).png|link=MO01]] [[MO01]]
+! class="celdaobjeto" | [[Corte]]<br /><span style="font-weight: normal;">(''[[Corte|<span style="color: white;">Cut</span>]]'')</span>
+| {{t|normal|E}}
+| 30
+| 50
+| 95%
+| La entrega el cortador en su casa de [[Ciudad Férrica]].
+| [[Medalla Piedra]]<br />([[Petra]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo volador (III-V).png|link=MO02]] [[MO02]]
+! class="celdaobjeto" | [[Vuelo]]<br /><span style="font-weight: normal;">(''[[Vuelo|<span style="color: white;">Fly</span>]]'')</span>
+| {{t|volador|E}}
+| 15
+| 70
+| 95%
+| La entrega [[Bruno (personaje)|Bruno]] o [[Aura (personaje)|Aura]] tras ganarle en la [[Ruta 119]].
+| [[Medalla Pluma]]<br />([[Alana]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo agua (III-V).png|link=MO03]] [[MO03]]
+! class="celdaobjeto" | [[Surf]]<br /><span style="font-weight: normal;">(''[[Surf|<span style="color: white;">Surf</span>]]'')</span>
+| {{t|agua|E}}
+| 15
+| 95
+| 100%
+| La entrega el padre de [[Blasco]] en [[Ciudad Petalia]] después de vencer a [[Norman]].
+| [[Medalla Equilibrio]]<br />([[Norman]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo normal (III-V).png|link=MO04]] [[MO04]]
+! class="celdaobjeto" | [[Fuerza]]<br /><span style="font-weight: normal;">(''[[Fuerza|<span style="color: white;">Strength</span>]]'')</span>
+| {{t|normal|E}}
+| 15
+| 80
+| 100%
+| La entrega el karateka del [[Túnel Fervergal]] tras romper las rocas con [[golpe roca]].
+| [[Medalla Calor]]<br />([[Candela]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo normal (III-V).png|link=MO05]] [[MO05]]
+! class="celdaobjeto" | [[Destello]]<br /><span style="font-weight: normal;">(''[[Destello|<span style="color: white;">Flash</span>]]'')</span>
+| {{t|normal|E}}
+| 20
+| -
+| 70%
+| La entrega un montañero en la entrada de la [[Cueva Granito]].
+| [[Medalla Puño]]<br />([[Marcial]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo lucha (III-V).png|link=MO06]] [[MO06]]
+! class="celdaobjeto" | [[Golpe roca]]<br /><span style="font-weight: normal;">(''[[Golpe roca|<span style="color: white;">Rock Smash</span>]]'')</span>
+| {{t|lucha|E}}
+| 15
+| 20
+| 100%
+| La entrega un cientíico en la casa al este de la tienda de [[Ciudad Malvalona]].
+| [[Medalla Dinamo]]<br />([[Erico]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo agua (III-V).png|link=MO07]] [[MO07]]
+! class="celdaobjeto" | [[Cascada]]<br /><span style="font-weight: normal;">(''[[Cascada|<span style="color: white;">Waterfall</span>]]'')</span>
+| {{t|agua|E}}
+| 15
+| 80
+| 100%
+| Se encuentra en la [[Cueva Ancestral]]. ({{RZ}})<br />La entrega [[Plubio]] después de resolver la situación climática con [[Rayquaza]]. ({{E}})
+| [[Medalla Lluvia]]<br />([[Plubio]]/[[Galano]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo agua (III-V).png|link=MO08]] [[MO08]]
+! class="celdaobjeto" | [[Buceo]]<br /><span style="font-weight: normal;">(''[[Buceo|<span style="color: white;">Dive</span>]]'')</span>
+| {{t|agua|E}}
+| 10
+| 60
+| 100%
+| Se encuentra en la casa de [[Máximo]], en [[Ciudad Algaria]]. ({{RZ}})<br />La entrega Máximo tras derrotar al [[Equipo Magma]] en el [[Centro Espacial de Algaria]]. ({{E}})
+| [[Medalla Mente]]<br />([[Vito y Leti]])
+|}
+{{Volver arriba}}
+
+==== Pokémon Rojo Fuego y Verde Hoja ====
+Máquinas ocultas según su disposición en [[Pokémon Rojo Fuego y Pokémon Verde Hoja|Pokémon Rojo Fuego y Verde Hoja]]. Hay un total de 7 máquinas ocultas.
+
+{| class="sortable tablaobjeto tablaobjetomt" align="center" style="width: 100%;"
+! class="celdaobjetoesquina unsortable" width="5px" style="border-right: 0; border-bottom: 0;" | 
+! class="celdaobjeto" style="width: 50px" | №
+! class="celdaobjeto" style="width: 120px"| Movimiento
+! class="celdaobjeto" style="width: 60px" | Tipo
+! class="celdaobjeto" style="width: 60px" | PP
+! class="celdaobjeto" style="width: 60px" | Pot.
+! class="celdaobjeto" style="width: 60px" | Pre.
+! class="celdaobjeto unsortable" | Obtención
+! class="celdaobjeto unsortable" style="width: 100px" | Medalla
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo normal (III-V).png|link=MO01]] [[MO01]]
+! class="celdaobjeto" | [[Corte]]<br /><span style="font-weight: normal;">(''[[Corte|<span style="color: white;">Cut</span>]]'')</span>
+| {{t|normal|RFVH}}
+| 30
+| 50
+| 95%
+| Se obtiene al darle un masaje en la espalda al capitán del [[S. S. Anne]].
+| [[Medalla Cascada]]<br />([[Misty]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo volador (III-V).png|link=MO02]] [[MO02]]
+! class="celdaobjeto" | [[Vuelo]]<br /><span style="font-weight: normal;">(''[[Vuelo|<span style="color: white;">Fly</span>]]'')</span>
+| {{t|volador|RFVH}}
+| 15
+| 70
+| 95%
+| Se obtiene en la casa que hay al noroeste de la [[Ruta 16 (Kanto)|Ruta 16]].
+| [[Medalla Trueno]]<br />([[Lt. Surge]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo agua (III-V).png|link=MO03]] [[MO03]]
+! class="celdaobjeto" | [[Surf]]<br /><span style="font-weight: normal;">(''[[Surf|<span style="color: white;">Surf</span>]]'')</span>
+| {{t|agua|RFVH}}
+| 15
+| 95
+| 100%
+| Se obtiene en la casa del área 3 de la [[Zona Safari (Kanto)|Zona Safari]].
+| [[Medalla Alma]]<br />([[Koga]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo normal (III-V).png|link=MO04]] [[MO04]]
+! class="celdaobjeto" | [[Fuerza]]<br /><span style="font-weight: normal;">(''[[Fuerza|<span style="color: white;">Strength</span>]]'')</span>
+| {{t|normal|RFVH}}
+| 15
+| 80
+| 100%
+| La entrega el guardián de la Zona Safari en [[Ciudad Fucsia]], al darle los [[dientes oro]].
+| [[Medalla Arcoiris]]<br />([[Erika]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo normal (III-V).png|link=MO05]] [[MO05]]
+! class="celdaobjeto" | [[Destello]]<br /><span style="font-weight: normal;">(''[[Destello|<span style="color: white;">Flash</span>]]'')</span>
+| {{t|normal|RFVH}}
+| 20
+| -
+| 70%
+| La entrega un ayudante de Oak en la [[Ruta 2 (Kanto)|Ruta 2]] si se han capturado 10 Pokémon o más.
+| [[Medalla Roca (Kanto)|Medalla Roca]]<br />([[Brock]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo lucha (III-V).png|link=MO06]] [[MO06]]
+! class="celdaobjeto" | [[Golpe roca]]<br /><span style="font-weight: normal;">(''[[Golpe roca|<span style="color: white;">Rock Smash</span>]]'')</span>
+| {{t|lucha|RFVH}}
+| 15
+| 20
+| 100%
+| La entrega un anciano en el [[Balneario Ascuas]] de [[Isla Prima]].
+| [[Medalla Pantano]]<br />([[Sabrina]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo agua (III-V).png|link=MO07]] [[MO07]]
+! class="celdaobjeto" | [[Cascada]]<br /><span style="font-weight: normal;">(''[[Cascada|<span style="color: white;">Waterfall</span>]]'')</span>
+| {{t|agua|RFVH}}
+| 15
+| 80
+| 100%
+| Se encuentra al final de la [[Cueva Glaciada]] de [[Isla Quarta]].
+| [[Medalla Volcán]]<br />([[Blaine]])
+|}
+{{Volver arriba}}
+
+=== Cuarta generación ===
+En la cuarta generación, solo algunas MOs son afines a todos los videojuegos.
+
+==== Pokémon Diamante, Perla y Platino ====
+Máquinas ocultas según su disposición en [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Perla]] y [[Pokémon Platino|Platino]]. Hay un total de 8 máquinas ocultas.
+
+{| class="sortable tablaobjeto tablaobjetomt" align="center" style="width: 100%;"
+! class="celdaobjetoesquina unsortable" width="5px" style="border-right: 0; border-bottom: 0;" | 
+! class="celdaobjeto" style="width: 50px" | №
+! class="celdaobjeto" style="width: 120px"| Movimiento
+! class="celdaobjeto" style="width: 60px" | Tipo
+! class="celdaobjeto" style="width: 60px" | PP
+! class="celdaobjeto" style="width: 60px" | Pot.
+! class="celdaobjeto" style="width: 60px" | Pre.
+! class="celdaobjeto unsortable" | Obtención
+! class="celdaobjeto unsortable" style="width: 100px" | Medalla
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo normal (III-V).png|link=MO01]] [[MO01]]
+! class="celdaobjeto" | [[Corte]]<br /><span style="font-weight: normal;">(''[[Corte|<span style="color: white;">Cut</span>]]'')</span>
+| {{t|normal|DP}}
+| 30
+| 50
+| 95%
+| La entrega [[Cintia]] en [[Ciudad Vetusta]].
+| [[Medalla Bosque]]<br />([[Gardenia]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo volador (III-V).png|link=MO02]] [[MO02]]
+! class="celdaobjeto" | [[Vuelo]]<br /><span style="font-weight: normal;">(''[[Vuelo|<span style="color: white;">Fly</span>]]'')</span>
+| {{t|volador|DP}}
+| 15
+| 90
+| 95%
+| Se encuentra en el [[Almacén Galaxia]] de [[Ciudad Rocavelo]].
+| [[Medalla Adoquín]]<br />([[Brega]])
+|-
+| rowspan="2" class="celdaobjetoMO" | 
+! rowspan="2" class="celdaobjeto" | [[Archivo:MO tipo agua (III-V).png|link=MO03]] [[MO03]]
+! rowspan="2" class="celdaobjeto" | [[Surf]]<br /><span style="font-weight: normal;">(''[[Surf|<span style="color: white;">Surf</span>]]'')</span>
+| rowspan="2" | {{t|agua|DP}}
+| rowspan="2" | 15
+| rowspan="2" | 95
+| rowspan="2" | 100%
+| rowspan="2" | La entrega la [[abuela de Cintia]] en el santuario de [[Pueblo Caelestis]].
+| [[Medalla Reliquia]]<br />([[Fantina]]) - ({{DP}})
+|-
+| style="background-color: #FFFFFF;" | [[Medalla Ciénaga]]<br />([[Mananti]]) - ({{Pt}})
+|- style="background-color: #E3EAFF;"
+| class="celdaobjetoMO" | 
+! class="celdaobjeto" | [[Archivo:MO tipo normal (III-V).png|link=MO04]] [[MO04]]
+! class="celdaobjeto" | [[Fuerza]]<br /><span style="font-weight: normal;">(''[[Fuerza|<span style="color: white;">Strength</span>]]'')</span>
+| {{t|normal|DP}}
+| 15
+| 80
+| 100%
+| Se encuentra en el último piso de [[Torre Perdida]] de la [[Ruta 209]]. ({{DP}})<br />La entrega [[Quinoa]] en [[Isla Hierro]] tras ayudarle. ({{Pt}})
+| [[Medalla Mina]]<br />([[Acerón]])
+|- style="background-color: #FFFFFF;"
+| rowspan="2" class="celdaobjetoMO" | 
+! rowspan="2" class="celdaobjeto" | [[Archivo:MO tipo volador (III-V).png|link=MO05]] [[MO05]]
+! rowspan="2" class="celdaobjeto" | [[Despejar]]<br /><span style="font-weight: normal;">(''[[Despejar|<span style="color: white;">Defog</span>]]'')</span>
+| rowspan="2" | {{t|volador|DP}}
+| rowspan="2" | 15
+| rowspan="2" | -
+| rowspan="2" | -
+| rowspan="2" | La entrega un chico en el [[Gran Pantano]] de [[Ciudad Pradera]]. ({{DP}})<br />Se encuentra en las [[Ruinas Sosiego (Sinnoh)|Ruinas Sosiego]]. ({{Pt}})
+| [[Medalla Ciénaga]]<br />([[Mananti]]) - ({{DP}})
+|-
+| style="background-color: #FFFFFF;" | [[Medalla Reliquia]]<br />([[Fantina]]) - ({{Pt}})
+|- style="background-color: #E3EAFF;"
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo lucha (III-V).png|link=MO06]] [[MO06]]
+! class="celdaobjeto" | [[Golpe roca]]<br /><span style="font-weight: normal;">(''[[Golpe roca|<span style="color: white;">Rock Smash</span>]]'')</span>
+| {{t|lucha|DP}}
+| 15
+| 40
+| 100%
+| La entrega un montañero en la [[Puerta Pirita]].
+| [[Medalla Lignito]]<br />([[Roco]])
+|- style="background-color: #FFFFFF;"
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo agua (III-V).png|link=MO07]] [[MO07]]
+! class="celdaobjeto" | [[Cascada]]<br /><span style="font-weight: normal;">(''[[Cascada|<span style="color: white;">Waterfall</span>]]'')</span>
+| {{t|agua|DP}}
+| 15
+| 80
+| 100%
+| La entrega [[Yasmina]] en la playa de [[Ciudad Marina]].
+| [[Medalla Faro]]<br />([[Lectro]])
+|- style="background-color: #E3EAFF;"
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo normal (III-V).png|link=MO08]] [[MO08]]
+! class="celdaobjeto" | [[Treparrocas]]<br /><span style="font-weight: normal;">(''[[Treparrocas|<span style="color: white;">Rock Climb</span>]]'')</span>
+| {{t|normal|DP}}
+| 20
+| 90
+| 85%
+| Se encuentra en la [[Ruta 217]], detrás de la casa.
+| [[Medalla Carámbano]]<br />([[Inverna]])
+|}
+{{Volver arriba}}
+
+==== Pokémon Oro HeartGold y Plata SoulSilver ====
+Máquinas ocultas según su disposición en [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Pokémon Oro HeartGold y Plata SoulSilver]]. Hay un total de 8 máquinas ocultas.
+
+{| class="sortable tablaobjeto tablaobjetomt" align="center" style="width: 100%;"
+! class="celdaobjetoesquina unsortable" width="5px" style="border-right: 0; border-bottom: 0;" | 
+! class="celdaobjeto" style="width: 50px" | №
+! class="celdaobjeto" style="width: 120px"| Movimiento
+! class="celdaobjeto" style="width: 60px" | Tipo
+! class="celdaobjeto" style="width: 60px" | PP
+! class="celdaobjeto" style="width: 60px" | Pot.
+! class="celdaobjeto" style="width: 60px" | Pre.
+! class="celdaobjeto unsortable" | Obtención
+! class="celdaobjeto unsortable" style="width: 100px" | Medalla
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo normal (III-V).png|link=MO01]] [[MO01]]
+! class="celdaobjeto" | [[Corte]]<br /><span style="font-weight: normal;">(''[[Corte|<span style="color: white;">Cut</span>]]'')</span>
+| {{t|normal|DP}}
+| 30
+| 50
+| 95%
+| La entrega el carbonero en el [[Encinar]], al hacer que sus [[Farfetch’d]] vuelvan con él.
+| [[Medalla Colmena]]<br />([[Antón]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo volador (III-V).png|link=MO02]] [[MO02]]
+! class="celdaobjeto" | [[Vuelo]]<br /><span style="font-weight: normal;">(''[[Vuelo|<span style="color: white;">Fly</span>]]'')</span>
+| {{t|volador|DP}}
+| 15
+| 90
+| 95%
+| La entrega la esposa de [[Aníbal]] en [[Ciudad Orquídea]], tras ganar su medalla.
+| [[Medalla Tormenta]]<br />([[Aníbal]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo agua (III-V).png|link=MO03]] [[MO03]]
+! class="celdaobjeto" | [[Surf]]<br /><span style="font-weight: normal;">(''[[Surf|<span style="color: white;">Surf</span>]]'')</span>
+| {{t|agua|DP}}
+| 15
+| 95
+| 100%
+| Se obtiene en el [[teatro de danza]], después de vencer al [[recluta del Team Rocket]].
+| [[Medalla Niebla]]<br />([[Morti]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo normal (III-V).png|link=MO04]] [[MO04]]
+! class="celdaobjeto" | [[Fuerza]]<br /><span style="font-weight: normal;">(''[[Fuerza|<span style="color: white;">Strength</span>]]'')</span>
+| {{t|normal|DP}}
+| 15
+| 80
+| 100%
+| La entrega un montañero en la [[Ruta 42]].
+| [[Medalla Planicie]]<br />([[Blanca]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo agua (III-V).png|link=MO05]] [[MO05]]
+! class="celdaobjeto" | {{EnlaceHaEs|Torbellino (tipo agua)|Remolino|Torbellino}}<br /><span style="font-weight: normal;">(''[[Torbellino (tipo agua)|<span style="color: white;">Whirlpool</span>]]'')</span>
+| {{t|agua|DP}}
+| 15
+| 15
+| 70%
+| La entrega [[Lance]] después de derrotar al [[Team Rocket]] en el [[Escondite Team Rocket]].
+| [[Medalla Glaciar]]<br />([[Fredo]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo lucha (III-V).png|link=MO06]] [[MO06]]
+! class="celdaobjeto" | [[Golpe roca]]<br /><span style="font-weight: normal;">(''[[Golpe roca|<span style="color: white;">Rock Smash</span>]]'')</span>
+| {{t|lucha|DP}}
+| 15
+| 40
+| 100%
+| La entrega un chico en la zona este de la [[Ruta 36]].
+| [[Medalla Céfiro]]<br />([[Pegaso]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo agua (III-V).png|link=MO07]] [[MO07]]
+! class="celdaobjeto" | [[Cascada]]<br /><span style="font-weight: normal;">(''[[Cascada|<span style="color: white;">Waterfall</span>]]'')</span>
+| {{t|agua|DP}}
+| 15
+| 80
+| 100%
+| Se encuentra en mitad de la [[Ruta Helada]].
+| [[Medalla Dragón (Johto)|Medalla Dragón]]<br />([[Débora]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo normal (III-V).png|link=MO08]] [[MO08]]
+! class="celdaobjeto" | [[Treparrocas]]<br /><span style="font-weight: normal;">(''[[Treparrocas|<span style="color: white;">Rock Climb</span>]]'')</span>
+| {{t|normal|DP}}
+| 20
+| 90
+| 85%
+| La entrega el [[profesor Oak]] en [[Pueblo Paleta]], tras conseguir todas las medallas de Kanto.
+| style="height: 40px;" | [[Medalla Tierra]]<br />([[Azul (personaje)|Azul]])
+|}
+{{Volver arriba}}
+
+=== Quinta generación ===
+Máquinas ocultas según su disposición en [[Pokémon Negro y Pokémon Blanco|Pokémon Negro y Blanco]] y [[Pokémon Negro 2 y Pokémon Blanco 2|Pokémon Negro 2 y Blanco 2]]. Hay un total de 6 máquinas ocultas.
+
+{| class="sortable tablaobjeto tablaobjetomt" align="center" style="width: 100%;"
+! class="celdaobjetoesquina unsortable" width="5px" style="border-right: 0; border-bottom: 0;" | 
+! class="celdaobjeto" style="width: 50px" | №
+! class="celdaobjeto" style="width: 120px"| Movimiento
+! class="celdaobjeto" style="width: 60px" | Tipo
+! class="celdaobjeto" style="width: 60px" | PP
+! class="celdaobjeto" style="width: 60px" | Pot.
+! class="celdaobjeto" style="width: 60px" | Pre.
+! class="celdaobjeto unsortable" | Obtención
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo normal (III-V).png|link=MO01]] [[MO01]]
+! class="celdaobjeto" | [[Corte]]<br /><span style="font-weight: normal;">(''[[Corte|<span style="color: white;">Cut</span>]]'')</span>
+| {{t|normal|NB}}
+| 30
+| 50
+| 95%
+| La entrega [[Oryza]] para poder rescatar a su [[Munna]] del [[Equipo Plasma]], en [[Ciudad Gres]]. ({{NB}})<br/>La entrega [[Hiedra]] al derrotar a un [[recluta del Equipo Plasma]] en [[Ciudad Hormigón]]. ({{N2B2}})
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo volador (III-V).png|link=MO02]] [[MO02]]
+! class="celdaobjeto" | [[Vuelo]]<br /><span style="font-weight: normal;">(''[[Vuelo|<span style="color: white;">Fly</span>]]'')</span>
+| {{t|volador|NB}}
+| 15
+| 90
+| 95%
+| La entrega [[Bel]] después de derrotarla en [[Ciudad Fayenza]], tras haber derrotado a [[Yakón]]. ({{NB}})<br/>La entrega [[Bel]] en la [[Ruta 5 (Teselia)|Ruta 5]]. ({{N2B2}}) 
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo agua (III-V).png|link=MO03]] [[MO03]]
+! class="celdaobjeto" | [[Surf]]<br /><span style="font-weight: normal;">(''[[Surf|<span style="color: white;">Surf</span>]]'')</span>
+| {{t|agua|NB}}
+| 15
+| 95
+| 100%
+| La entrega [[Mirto]] al salir de [[Ciudad Loza]], después de vencer a [[Cheren]]. ({{NB}})
+La entrega [[Cheren]] en el [[Centro de Estudios Estacionales]]. ({{N2B2}}) 
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo normal (III-V).png|link=MO04]] [[MO04]]
+! class="celdaobjeto" | [[Fuerza]]<br /><span style="font-weight: normal;">(''[[Fuerza|<span style="color: white;">Strength</span>]]'')</span>
+| {{t|normal|NB}}
+| 15
+| 80
+| 100%
+| La entrega un chico en la casa de detrás del [[centro Pokémon]] de [[Ciudad Mayólica]]. ({{NB}})<br/>La entrega [[Matís]] en las [[Cloacas Porcelana]] después de vencer al [[Equipo Plasma]]. ({{N2B2}})
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo agua (III-V).png|link=MO05]] [[MO05]]
+! class="celdaobjeto" | [[Cascada]]<br /><span style="font-weight: normal;">(''[[Cascada|<span style="color: white;">Waterfall</span>]]'')</span>
+| {{t|agua|NB}}
+| 15
+| 80
+| 100%
+| Se encuentra en la zona más al suroeste de la isla de la [[Ruta 18 (Teselia)|Ruta 18]]. ({{NB}})<br/>La entrega [[N]] después de hablar con él en la [[Calle Victoria (Negro 2 y Blanco 2)|Calle Victoria]]. ({{N2B2}})
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo agua (III-V).png|link=MO06]] [[MO06]]
+! class="celdaobjeto" | [[Buceo]]<br /><span style="font-weight: normal;">(''[[Buceo|<span style="color: white;">Dive</span>]]'')</span>
+| {{t|agua|NB}}
+| 15
+| 80
+| 100%
+| La entrega una chica en [[Pueblo Arenisca]], frente a la casa donde está [[Cintia]]. ({{NB}})
+La entrega [[Matís]] en [[Pueblo Arenisca]] al salir hacia la [[Ruta 13 (Teselia)|Ruta 13]] después de completar la [[Liga Pokémon (Teselia)|Liga Pokémon]]. ({{N2B2}})
+|}
+{{Volver arriba}}
+
+=== Sexta generación ===
+==== Pokémon X y Pokémon Y ====
+Máquinas ocultas según su disposición en [[Pokémon X y Pokémon Y]]. Hay un total de 5 máquinas ocultas.
+
+{| class="sortable tablaobjeto tablaobjetomt" align="center" style="width: 100%;"
+! class="celdaobjetoesquina unsortable" width="5px" style="border-right: 0; border-bottom: 0;" | 
+! class="celdaobjeto" style="width: 50px" | №
+! class="celdaobjeto" style="width: 120px"| Movimiento
+! class="celdaobjeto" style="width: 60px" | Tipo
+! class="celdaobjeto" style="width: 60px" | PP
+! class="celdaobjeto" style="width: 60px" | Pot.
+! class="celdaobjeto" style="width: 60px" | Pre.
+! class="celdaobjeto unsortable" | Obtención
+! class="celdaobjeto unsortable" style="width: 100px" | Medalla
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo normal.png|link=MO01]] [[MO01]]
+! class="celdaobjeto" | [[Corte]]<br /><span style="font-weight: normal;">(''[[Corte|<span style="color: white;">Cut</span>]]'')</span>
+| {{t|normal|XY}}
+| 30
+| 50
+| 95%
+| Se encuentra en el jardín trasero del [[Palacio Cénit]], en la parte izquierda.
+| [[Medalla Insecto]]<br />([[Violeta]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo volador.png|link=MO02]] [[MO02]]
+! class="celdaobjeto" | [[Vuelo]]<br /><span style="font-weight: normal;">(''[[Vuelo|<span style="color: white;">Fly</span>]]'')</span>
+| {{t|volador|XY}}
+| 15
+| 90
+| 95%
+| La entrega el [[Profesor Ciprés]] en la estación del monorraíl de [[Ciudad Témpera]].
+| [[Medalla Hoja]]<br />([[Amaro]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo agua.png|link=MO03]] [[MO03]]
+! class="celdaobjeto" | [[Surf]]<br /><span style="font-weight: normal;">(''[[Surf|<span style="color: white;">Surf</span>]]'')</span>
+| {{t|agua|XY}}
+| 15
+| 90
+| 100%
+| La entrega [[Kalm]] o [[Serena]] tras vencer a [[Corelia]] y se tenga el [[megaaro]].
+| [[Medalla Lid]]<br />([[Corelia]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo normal.png|link=MO04]] [[MO04]]
+! class="celdaobjeto" | [[Fuerza]]<br /><span style="font-weight: normal;">(''[[Fuerza|<span style="color: white;">Strength</span>]]'')</span>
+| {{t|normal|XY}}
+| 15
+| 80
+| 100%
+| La entrega [[Lino]] al ir hacia el gimnasio de [[Ciudad Relieve]].
+| [[Medalla Muro]]<br />([[Lino]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo agua.png|link=MO05]] [[MO05]]
+! class="celdaobjeto" | [[Cascada]]<br /><span style="font-weight: normal;">(''[[Cascada|<span style="color: white;">Waterfall</span>]]'')</span>
+| {{t|agua|XY}}
+| 15
+| 80
+| 100%
+| La entregan los amigos en la [[Ruta 19 (Kalos)|Ruta 19]].
+| [[Medalla Iceberg]]<br />([[Édel]])
+|}
+{{Volver arriba}}
+
+==== Pokémon Rubí Omega y Pokémon Zafiro Alfa ====
+Máquinas ocultas según su disposición en [[Pokémon Rubí Omega y Pokémon Zafiro Alfa]]. Hay un total de 7 máquinas ocultas.
+
+{| class="sortable tablaobjeto tablaobjetomt" align="center" style="width: 100%;"
+! class="celdaobjetoesquina unsortable" width="5px" style="border-right: 0; border-bottom: 0;" | 
+! class="celdaobjeto" style="width: 50px" | №
+! class="celdaobjeto" style="width: 120px"| Movimiento
+! class="celdaobjeto" style="width: 60px" | Tipo
+! class="celdaobjeto" style="width: 60px" | PP
+! class="celdaobjeto" style="width: 60px" | Pot.
+! class="celdaobjeto" style="width: 60px" | Pre.
+! class="celdaobjeto unsortable" | Obtención
+! class="celdaobjeto unsortable" style="width: 100px" | Medalla
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo normal.png|link=MO01]] [[MO01]]
+! class="celdaobjeto" | [[Corte]]<br /><span style="font-weight: normal;">(''[[Corte|<span style="color: white;">Cut</span>]]'')</span>
+| {{t|normal|XY}}
+| 30
+| 50
+| 95%
+| La entrega el cortador en su casa de [[Ciudad Férrica]].
+| [[Medalla Piedra]]<br />([[Petra]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo volador.png|link=MO02]] [[MO02]]
+! class="celdaobjeto" | [[Vuelo]]<br /><span style="font-weight: normal;">(''[[Vuelo|<span style="color: white;">Fly</span>]]'')</span>
+| {{t|volador|XY}}
+| 15
+| 90
+| 95%
+| La entrega [[Bruno (personaje)|Bruno]] o [[Aura (personaje)|Aura]] tras ganarle en la [[Ruta 119]].
+| [[Medalla Pluma]]<br />([[Alana]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo agua.png|link=MO03]] [[MO03]]
+! class="celdaobjeto" | [[Surf]]<br /><span style="font-weight: normal;">(''[[Surf|<span style="color: white;">Surf</span>]]'')</span>
+| {{t|agua|XY}}
+| 15
+| 90
+| 100%
+| La entrega el padre de [[Blasco]] en [[Ciudad Petalia]] después de vencer a [[Norman]].
+| [[Medalla Equilibrio]]<br />([[Norman]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo normal.png|link=MO04]] [[MO04]]
+! class="celdaobjeto" | [[Fuerza]]<br /><span style="font-weight: normal;">(''[[Fuerza|<span style="color: white;">Strength</span>]]'')</span>
+| {{t|normal|XY}}
+| 15
+| 80
+| 100%
+| La entrega [[Aura (personaje)|Aura]] o [[Bruno (personaje)|Bruno]] al acceder por primera vez a la [[Ruta 112]].
+| [[Medalla Calor]]<br />([[Candela]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo agua.png|link=MO05]] [[MO05]]
+! class="celdaobjeto" | [[Cascada]]<br /><span style="font-weight: normal;">(''[[Cascada|<span style="color: white;">Waterfall</span>]]'')</span>
+| {{t|agua|XY}}
+| 15
+| 80
+| 100%
+| La entrega [[Plubio]] tras vencerle en el [[Gimnasio Arrecípolis]].
+| [[Medalla Lluvia]]<br />([[Plubio]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo lucha.png|link=MO06]] [[MO06]]
+! class="celdaobjeto" | [[Golpe roca]]<br /><span style="font-weight: normal;">(''[[Golpe roca|<span style="color: white;">Rock Smash</span>]]'')</span>
+| {{t|lucha|XY}}
+| 15
+| 40
+| 100%
+| La entrega el tío de [[Blasco]] tras vencer a su sobrino en [[Ciudad Malvalona]].
+| [[Medalla Dinamo]]<br />([[Erico]])
+|-
+| class="celdaobjetoMO" |
+! class="celdaobjeto" | [[Archivo:MO tipo agua.png|link=MO07]] [[MO07]]
+! class="celdaobjeto" | [[Buceo]]<br /><span style="font-weight: normal;">(''[[Buceo|<span style="color: white;">Dive</span>]]'')</span>
+| {{t|agua|XY}}
+| 10
+| 80
+| 100%
+| La entrega [[Máximo]] en [[Ciudad Algaria]] tras vencer a [[Vito y Leti]].
+| [[Medalla Mente]]<br />([[Vito y Leti]])
+|}
+{{Volver arriba}}
+
+== Véase también ==
+* [[MT]]
+* [[DT]]
+* [[Lista de movimientos aprendidos por MT, MO o DT]]
+* [[Lista de MT por movimiento]]
+* [[Lista de DT]]
+
+[[Categoría:Objetos|MO]]
+[[Categoría:MO| ]]

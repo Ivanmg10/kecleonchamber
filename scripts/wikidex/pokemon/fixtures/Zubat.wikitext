@@ -1,0 +1,824 @@
+{{Cuadro Pokémon
+| nombre = Zubat
+| nombrejaponés = {{ja|ズバット|Zubatto}} (Zubat)
+| númeronacional = 041
+| nacionalanterior = Wigglytuff
+| nacionalsiguiente = Golbat
+| númerojohto = 037
+| johtoanterior = Golem
+| johtosiguiente = Golbat
+| númerojohto2 = 037
+| johtoanterior2 = Golem
+| johtosiguiente2 = Golbat
+| númerohoenn = 063
+| hoennanterior = Delcatty
+| hoennsiguiente = Golbat
+| númerohoenn2 = 065
+| hoennanterior2 = Delcatty
+| hoennsiguiente2 = Golbat
+| númerosinnoh = 028
+| sinnohanterior = Roserade
+| sinnohsiguiente = Golbat
+| númeroteselia2 = 061
+| teseliaanterior2 = Raticate
+| teseliasiguiente2 = Golbat
+| númerokalos = 145
+| zonakalos = Centro
+| kalosanterior = Medicham
+| kalossiguiente = Golbat
+| númeroalola = 068
+| alolaanterior = Mismagius
+| alolasiguiente = Golbat
+| númeroalola2 = 080
+| alolaanterior2 = Honchkrow
+| alolasiguiente2 = Golbat
+| númerogalar3 = 144
+| galaranterior3 = Avalugg
+| galarsiguiente3 = Golbat
+| númerohisui = 034
+| hisuianterior = Sylveon
+| hisuisiguiente = Golbat
+| númeroza2 = 094
+| zaanterior2 = Swalot
+| zasiguiente2 = Golbat
+| pronunciación = /'zu.bat/<ref>Según la [[Pokédex 3D Pro]].</ref>
+| categoría = Murciélago
+| tipo1 = Veneno
+| tipo2 = Volador
+| habilidad1 = [[Fuerza Mental]]
+| habilidad3 = [[Allanamiento]]
+| peso = 7,5
+| altura = 0,8
+| grupohuevo1 = Volador
+| macho = 50
+| hembra = 50
+| generación = Primera
+| forma corporal = 9
+| color = Morado
+}}
+
+'''Zubat''' ('''{{ja|ズバット|Zubatto}} ''Zubat''''' en japonés) es un Pokémon de [[tipo Veneno]] y [[tipo Volador]] introducido en la [[primera generación]].
+
+== Etimología ==
+* Su nombre proviene de una combinación de ずばっと ''zubatto'' (onomatopeya japonesa de algo punzante) y de la palabra inglesa ''bat'' (murciélago).
+* Su nombre francés, Nosferapti, hace referencia a [[wikipedia:es:Nosferatu (palabra)|Nosferatu]] (palabra de origen incierto pero usada como sinónimo de vampiro en la literatura) y de ''petit'' (pequeño).
+
+== Biología ==
+[[Archivo:Zubat emitiendo ondas ultrasónicas.jpg|thumb|left|Zubat usando supersónico para ubicarse en la oscuridad.]]
+Zubat toma su inspiración del [[wikipedia:es:Desmodontinae|murciélago vampiro]]. Su piel es mayoritariamente azul, aunque las zonas membranosas de sus alas y orejas tienen un tono morado. No posee ojos, pero sí que tiene cuatro finos y afilados colmillos.
+
+Su piel es tan fina que, si se expone al sol por mucho tiempo, puede sufrir quemaduras, por lo que evita la luz del día. Hasta llegar la noche permanece oculto en cuevas, bosques o bajo los aleros de casas viejas durmiendo colgado de las patas. Cuando hace frío, se junta acurrucándose con los suyos para entrar en calor.
+
+Debido al tiempo que pasaron en oscuras cavernas, sus ojos se atrofiaron y perdieron su visión. Utilizan ondas ultrasónicas que emite por la boca para comprobar los alrededores, detectar obstáculos, identificar, acercarse a los objetivos, etc. Escuchando el eco de las mismas le indica por dónde tiene que ir en la oscuridad. Es muy bueno en esto, pudiendo volar con pericia, hasta en las cuevas estrechas. La vibración de las ondas ultrasónicas que emite varía de una colonia a otra.
+{{-|left}}
+=== Diferencia de sexo ===
+{{Diferencia de sexo|Zubat|Sí|Los machos tienen los colmillos más largos.}}
+
+== Evolución ==
+Zubat [[Evolución|evoluciona]] a [[Golbat]] al nivel 22. A partir de la [[segunda generación]] Golbat evoluciona a [[Crobat]] subiendo un [[nivel]] cuando tiene alta [[amistad]] con su entrenador (220 hasta la [[séptima generación]] y 160 a partir de la [[octava generación]]).
+
+{| class="evolucion"
+|-
+| [[Archivo:Zubat.png|85px|Zubat]]<br />Zubat
+| class="flecha" | Nivel 22
+| [[Archivo:Golbat.png|110px|Golbat]]<br />[[Golbat]]
+| class="flecha" | [[Amistad]]<br />+ nivel
+| [[Archivo:Crobat.png|150px|Crobat]]<br />[[Crobat]]
+|}
+
+== Otros datos ==
+
+{{Otros datos
+| generación = 1
+<!-- Videojuegos principales -->
+| exp = 1.000.000
+| valoración = medio
+| ratioC = 255
+| amistad = 50 (70 antes de la [[octava generación]])
+| eclosión = 3840
+| hábitat = Caverna
+| objeto = 
+<!-- Pokéthlon -->
+| velocidad = 5
+| poder = 3
+| técnica = 4
+| resistencia = 3
+| salto = 5
+<!-- Pokémon Ranger -->
+| nfloresta = 058
+| nalmia = R-014
+| mcfloresta = No tiene
+| mcalmia = Corte P1 [[Archivo:Movimiento de campo corte de potencia 1.png|Movimiento de campo corte de potencia 1]]
+| pokéayuda1 = Veneno
+| pokéayuda2 = Volador
+| grupo1 = Veneno
+| grupo2 = Volador
+<!-- Pokémon Mundo Misterioso -->
+| masa = 1
+| ratioR1 = 13.7%
+| ratioR2 = 5.5%
+| gci = D
+| difgen = Sí
+<!-- Pokémon GO -->
+| pokémonGO = Sí
+| ataqueGO = 83
+| defensaGO = 73
+| PSGO = 120
+| pcmáx = 754
+| discompañero = 1
+| caramelos1 = 25/22<ref>Si ha sido purificado</ref>
+| ataquerápido = [[Ataque Rápido]], [[Mordida/Mordisco]]
+| ataquecargado = [[Aire Cortante/Aire Afilado]], [[Colmillo Veneno]], [[Meteoros|{{N|Meteoros|Rapidez}}]], [[Bomba Lodo]]{{élite}}
+<!-- Conquest -->
+| conquest = Sí
+| # conquest = 23
+| ataque conquest = 1
+| velocidad conquest = 2
+| defensa conquest = 1
+| PS conquest = 1
+| rango conquest = 4
+| hab1 conquest = Combate cercano
+| hab2 conquest = Foco interno
+| hab3 conquest = Esponja 
+| mov conquest = Ataque ala
+| guerrero1 conquest = Yoshi
+| guerrero1# conquest = 27
+| guerrero2 conquest = Sandayū
+| guerrero2# conquest = 9
+}}
+
+== Descripción Pokédex ==
+{{Pokédex
+| generación = 1
+| rojoyazul = Forma colonias en lugares oscuros. Usa ultrasonidos para identificar y acercarse a los objetivos.
+| amarillo = Emite sonidos ultrasónicos mientras vuela. Los utiliza como sónar para evitar obstáculos.
+| oro = Al volar, emite constantemente ondas ultrasónicas por la boca para comprobar los alrededores.
+| plata = Capaz de volar con seguridad en la oscuridad, emite ultrasonidos para detectar los obstáculos.
+| cristal = Durante el día, se reúne con otros de su especie y se cuelga de los techos de cuevas y edificios.
+| rubí = Durante el día, Zubat permanece inmóvil y a oscuras. Si este Pokémon pasara mucho tiempo expuesto al sol, correría el peligro de sufrir quemaduras.
+| zafiro = Zubat evita la luz del día porque le resulta perjudicial para la salud. Durante el día, permanece en cuevas o bajo los aleros de las casas viejas durmiendo colgado de las patas, cabeza abajo.
+| esmeralda = Debido al tiempo que pasaron en oscuras cavernas, sus ojos están atrofiados y desprovistos de visión. Utilizan ondas ultrasónicas para detectar obstáculos.
+| rojofuego = No tiene ojos. Se guía por las ondas ultrasónicas que emite. El eco le indica por dónde tiene que ir en la oscuridad.
+| verdehoja = rojoyazul
+| diamante = Aunque carezca de ojos, puede detectar obstáculos con las ondas ultrasónicas que emite su boca.
+| perla = No le gusta el sol, por lo que permanece en bosques y cuevas hasta el anochecer.
+| platino = Utiliza las ondas ultrasónicas que emite con la boca para orientarse y evitar obstáculos.
+| oro heartgold = oro
+| plata soulsilver = plata
+| negro = platino
+| blanco = platino
+| negro 2 = No necesita ojos porque utiliza ultrasonidos para escrutar sus alrededores mientras vuela.
+| blanco 2 = negro 2
+| x = diamante
+| y = rojofuego
+| rubí omega = rubí
+| zafiro alfa = zafiro
+| sol = Duerme en cuevas durante el día. Como no tiene ojos, se guía emitiendo ultrasonidos cuando vuela.
+| luna = Si se expone al sol, puede sufrir quemaduras. La vibración de las ondas ultrasónicas que emite varía, curiosamente, de una colonia a otra.
+| ultrasol = Como carece de ojos y no puede ver, emite ultrasonidos que le permiten escrutar el entorno y orientarse.
+| ultraluna = Su piel es tan fina que, si se expone al sol, puede sufrir quemaduras. Cuando hace frío, se junta con los suyos para entrar en calor.
+| lgpe = Emite ultrasonidos que utiliza como sonar para evitar obstáculos cuando vuela.
+| espada = Emite ondas ultrasónicas por la boca para escrutar el entorno, lo que le permite volar con pericia por cuevas angostas.
+| escudo = Habitan en cuevas donde no llegan los rayos del sol. De día, se acurrucan unos junto a otros para entrar en calor mientras duermen.
+| diamante brillante = Aunque carezca de ojos, puede detectar obstáculos con las ondas ultrasónicas que emite por la boca.
+| perla reluciente = No le gusta el sol, por lo que permanece dormido en bosques y cuevas hasta el anochecer.
+| leyendas Arceus = Duerme en cuevas oscuras. Al haber perdido los ojos, no percibe la luz, pero emite ondas ultrasónicas por la boca para examinar los alrededores mientras vuela.
+| leyendas ZA = sol
+| stadium = No tiene ojos ni nariz. Emite gritos ultrasónicos que rebotan en sus grandes orejas, permitiéndole volar a salvo.
+| stadium 2 = '''Pokémon Oro insertado''': Capaz de volar con seguridad en la oscuridad, emite ultrasonidos para detectar los obstáculos.
+'''Pokémon Plata insertado''': Al volar, emite constantemente ondas ultrasónicas por la boca para comprobar los alrededores.
+| go = {{N|Durante el día, Zubat permanece inmóvil y a oscuras, ya que si se expone al sol por largos periodos, corre el peligro de sufrir quemaduras.|Durante el día, Zubat permanece inmóvil y a oscuras. Si este Pokémon pasara mucho tiempo expuesto al sol, correría el peligro de sufrir quemaduras.}}
+| ranger = Zubat prefiere lugares oscuros, como cuevas, y ataca con ondas ultrasónicas.
+| ranger2 = Revolotea y ataca con ondas ultrasónicas.
+| pinballrz = zafiro
+| masters = ultrasol
+| pokopia = rojofuego
+}}
+
+=== En el anime ===
+{{DA/Encabezado}}
+{{DA/Descripción|Ash|006|ES = Zubat, Pokémon volador con poderes supersónicos. Los Zubat viven en cuevas y no soportan volar a la luz del día.|HA = Zubat, Pokémon volador con poderes supersónicos. Vive en cuevas y odia salir a volar con luz del día.|Última=Sí}}
+{{DA/Fin}}
+
+== Localización ==
+{{Localización
+| generación = 1
+| rojo = * '''[[Pokémon salvaje|Salvaje]]:''' [[Monte Moon]], [[Túnel Roca]], [[Islas Espuma]] y [[Calle Victoria (Kanto)|Calle Victoria]].
+| azul = rojo
+| azulJP = rojo
+| amarillo = rojo
+| oro = * '''[[Pokémon salvaje|Salvaje]]:'''
+** [[Cueva Oscura]], [[Cueva Unión]], [[Pozo Slowpoke]], [[Encinar]], [[Torre Quemada]], [[Islas Remolino]], [[Monte Mortero]], [[Ruta Helada]], [[Cataratas Tohjo]], [[Túnel Roca]] y [[Monte Moon]] (todo el día).
+** [[Ruta 3 (Kanto)|Ruta 3]], [[Ruta 4 (Kanto)|Ruta 4]], [[Ruta 32]], [[Ruta 33]] y [[Ruta 42]] (solo de noche).
+| plata = oro
+| cristal = * '''[[Pokémon salvaje|Salvaje]]:'''
+** [[Cueva Oscura]], [[Cueva Unión]], [[Pozo Slowpoke]], [[Torre Quemada]], [[Islas Remolino]], [[Monte Mortero]], [[Ruta Helada]], [[Cataratas Tohjo]], [[Túnel Roca]] y [[Monte Moon]] (todo el día).
+** [[Ruta 3 (Kanto)|Ruta 3]], [[Ruta 4 (Kanto)|Ruta 4]], [[Ruta 9 (Kanto)|Ruta 9]], [[Ruta 10 (Kanto)|Ruta 10]], [[Ruta 30]], [[Ruta 32]], [[Ruta 33]] y [[Ruta 42]] (solo de noche).
+| rubí = *'''[[Pokémon salvaje|Salvaje]]:''' [[Cueva Granito]], [[Cascada Meteoro]], [[Cueva Cardumen]], [[Cueva Ancestral]], [[Caverna Abisal]] y [[Calle Victoria (Hoenn)|Calle Victoria]].
+*'''[[Surf]]eando:''' [[Cascada Meteoro]], [[Cueva Cardumen]] y [[Caverna Abisal]].
+| zafiro = rubí
+| esmeralda = *'''[[Pokémon salvaje|Salvaje]]:''' [[Cueva Granito]], [[Cascada Meteoro]], [[Cueva Cardumen]], [[Cueva Ancestral]], [[Caverna Abisal]], [[Calle Victoria (Hoenn)|Calle Victoria]] y [[Cueva Cambiante]].
+*'''[[Surf]]eando:''' [[Cascada Meteoro]], [[Cueva Cardumen]] y [[Caverna Abisal]].
+| rojofuego = *'''[[Pokémon salvaje|Salvaje]]:''' [[Monte Moon]], [[Túnel Roca]], [[Islas Espuma]], [[Calle Victoria (Kanto)|Calle Victoria]], [[Cueva Glaciada]], [[Cueva Perdida]] y [[Cueva Cambiante]].
+| verdehoja = rojofuego
+| diamante = *'''[[Pokémon salvaje|Salvaje]]:'''
+** [[Puerta Pirita]], [[Mina Pirita]], [[Senda Desolada]], [[Cueva Extravío (Sinnoh)|Cueva Extravío]], [[Monte Corona]], [[Torre Perdida]], [[Isla Hierro]] (todo el día).
+**[[Ruta 203]], [[Ruta 204]], [[Ruta 206]], [[Ruta 207]], [[Ruta 208]], [[Ruta 209]], [[Ruta 211]], [[Ruta 216]], [[Ruta 217]] y [[Orilla Agudeza]] (solo de noche).
+*'''[[Surf]]eando:''' [[Puerta Pirita]], [[Senda Desolada]] y [[Monte Corona]].
+* '''[[Parque Compi]]:''' [[Zona rocosa]].
+| perla = diamante
+| platino = *'''[[Pokémon salvaje|Salvaje]]:'''
+** [[Puerta Pirita]], [[Mina Pirita]], [[Senda Desolada]], [[Cueva Extravío (Sinnoh)|Cueva Extravío]], [[Monte Corona]], [[Torre Perdida]], [[Isla Hierro]] (todo el día).
+**[[Ruta 203]], [[Ruta 204]], [[Ruta 206]], [[Ruta 207]], [[Ruta 208]], [[Ruta 209]], [[Ruta 211]], [[Ruta 214]], [[Ruta 216]], [[Ruta 217]] (solo de noche).
+*'''[[Surf]]eando:''' [[Puerta Pirita]], [[Senda Desolada]] y [[Monte Corona]].
+* '''[[Parque Compi]]:''' [[Zona rocosa]].
+| oro heartgold = * '''[[Pokémon salvaje|Salvaje]]:'''
+** [[Cueva Oscura]], [[Cueva Unión]], [[Pozo Slowpoke]], [[Encinar]], [[Torre Quemada]], [[Islas Remolino]], [[Monte Mortero]], [[Ruta Helada]], [[Cataratas Tohjo]], [[Túnel Roca]], [[Monte Moon]] e [[Islas Espuma]] (todo el día).
+** [[Ruta 3 (Kanto)|Ruta 3]], [[Ruta 4 (Kanto)|Ruta 4]], [[Ruta 32]], [[Ruta 33]], [[Ruta 42]], [[Cueva Acantilado]] y [[Zona Safari (Johto)|Zona Safari]] (solo de noche).
+* '''[[Pokéwalker]]:''' [[Cueva Sombría]] y [[Confín del Cielo]].
+* '''[[Parque Compi]]:''' [[Zona rocosa]].
+| plata soulsilver = oro heartgold
+| negro = * '''[[Crianza Pokémon|Criar]]:''' de [[Golbat]] o [[Crobat]].
+*'''[[Pokémon Dream World|Dream World]]:''' [[Alto Cielo]].
+| blanco = negro
+| negro 2 = *'''[[Pokémon salvaje|Salvaje]]:''' [[Cloacas Porcelana]].
+*'''[[Pokémon Dream World|Dream World]]:''' [[Alto Cielo]].
+| blanco 2 = negro 2
+| x = * '''[[Pokémon salvaje|Salvaje]]:''' [[Gruta Tierraunida]].
+| y = x
+| rubí omega = *'''[[Pokémon salvaje|Salvaje]]:''' [[Cueva Granito]], [[Cascada Meteoro]], [[Gruta Solar]] y [[Cámara Sellada]].
+*'''[[Encuentro de horda]]:''' [[Cueva Granito]], [[Cascada Meteoro]], [[Gruta Solar]], [[Cueva Cardumen]], [[Cueva Ancestral]], [[Caverna Abisal]], [[Cámara Sellada]] y [[Calle Victoria (Hoenn)|Calle Victoria]].
+| zafiro alfa = rubí omega
+| sol = *'''[[Pokémon salvaje|Salvaje]]:''' [[Cementerio de Hauoli]], [[Cueva Sotobosque]], [[Gruta Unemar]], [[Colina Dequilate]], [[Túnel Diglett]], [[Jungla Umbría]] y [[Colina del Recuerdo]].
+* '''[[Poké Resort]]:''' [[Cayo Recreo]], tras llegar a [[Melemele]].
+| luna = sol
+| ultrasol = *'''[[Pokémon salvaje|Salvaje]]:''' [[Cementerio de Hauoli]], [[Cueva Costera (Alola)|Cueva Costera]], [[Cueva Sotobosque]], [[Gruta Unemar]], [[Colina Dequilate]], [[Túnel Diglett]] y [[Colina del Recuerdo]].
+* '''[[Poké Resort]]:''' [[Cayo Recreo]], tras llegar a [[Melemele]].
+| ultraluna = ultrasol
+| lgp = * '''[[Pokémon salvaje|Salvaje]]:''' [[Monte Moon]], [[Cueva Diglett]], [[Túnel Roca]], [[Torre Pokémon]], [[Cueva Celeste]], [[Islas Espuma]] y [[Calle Victoria (Kanto)|Calle Victoria]].
+| lge = lgp
+| espada = * '''[[Pokémon salvaje|Salvaje]]:''' [[Túnel Ascensión]], [[Grutas Sonamar]] y [[Gruta del Lago]] {{NC}}.
+| escudo = espada
+| diamante brillante = *'''[[Pokémon salvaje|Salvaje]]:'''
+** [[Puerta Pirita]], [[Mina Pirita]], [[Senda Desolada]], [[Cueva Extravío (Sinnoh)|Cueva Extravío]], [[Monte Corona]], [[Torre Perdida]], [[Isla Hierro]] (todo el día).
+**[[Ruta 203]], [[Ruta 204]], [[Ruta 206]], [[Ruta 207]], [[Ruta 208]], [[Ruta 209]], [[Ruta 211]], [[Ruta 216]], [[Ruta 217]] y [[Orilla Agudeza]] (solo de noche).
+*'''[[Surf]]eando:''' [[Puerta Pirita]], [[Senda Desolada]] y [[Monte Corona]].
+*'''[[Grutas del Subsuelo]]:''' [[Cueva Espaciosa]], [[Cueva Pradera]], [[Caverna Solana]], [[Cueva Pantanosa]] y [[Caverna Insondable]].
+| perla reluciente =  diamante brillante
+| leyendas Arceus = * '''[[Pokémon salvaje|Salvaje]]:''' [[Pradera Obsidiana]]: Senda del Venado, Alacena del Bosque, Bosque Recóndito y Gruta Pirita. [[Pantanal Carmesí]]: Ladera Derrumbe, Llanura Diamante, Rellano Nebuloso. [[Ladera Corona]]: Loma Sagrada, Cueva Extravío. [[Tundra Alba]]: Templo Puntaneva.
+| leyendas ZA = *'''[[Pokémon salvaje|Salvaje]]:''' [[Zona salvaje dimensional (1 estrella)]], [[Zona salvaje dimensional (2 estrellas)]], [[Zona salvaje dimensional (3 estrellas)]], [[Zona salvaje dimensional (4 estrellas)]] y [[Zona salvaje dimensional (5 estrellas)]] {{MD}}.
+}}
+
+=== Otros videojuegos ===
+{{Localización en otros videojuegos
+| generación = 1
+| mm1 = * '''[[Pokémon salvaje|Salvaje]]:''' [[Mina Lapislázuli]] (P1-P3), [[Paso Rocoso (Equipo de rescate rojo, Equipo de rescate azul y equipo de rescate DX)|Paso Rocoso]] (P1-P4, no reclutable) y [[Vieja Cueva]] (P1-P5).
+* '''[[Campamento|Zona de recreo/Campamento]]:''' [[Campamentos#Cueva del Eco|Cueva del Eco]].
+| mm2 = * '''[[Pokémon salvaje|Salvaje]]:''' [[Cueva Regia|Cueva Regia Ice]] (P1-P3), [[Cueva Regia|Cueva Regia Rock]] (P1-P3), [[Cueva Regia|Cueva Regia Steel]] (P1-P4), [[Cueva Regia|Sima Regia]] (P1-P3 y P5).
+| mmc = * '''[[Pokémon salvaje|Salvaje]]:''' [[Cueva Fuente|Baja Cueva Fuente]] (P2 y P4), [[Cueva Fuente|Fosa Fuente]] (P1-P4), [[Cueva Regia|Cueva Regia Ice]] (P1-P3), [[Cueva Regia|Cueva Regia Rock]] (P1-P3), [[Cueva Regia|Cueva Regia Steel]] (P1-P4), [[Cueva Regia|Sima Regia]] (P1-P3 y P5).
+| mmm = * Se une automáticamente al conectar con [[Noivern]].
+| ranger = * [[Túnel Rocoso]].
+| ranger2 = * [[Escuela Ranger]] y [[Cueva Marina (Almia)|Cueva Marina]].
+| ranger3 = * [[Cueva Rasposa]].
+| link = * Nivel infinito 19.
+| linkbattle = * [[Colina Dragón]]: Fase 05.
+| shuffle = * [[Lista de fases de Pokémon Shuffle#Safari Pokémon (4)|Safari Pokémon]].
+* [[Lista de fases de Pokémon Shuffle#Sendero Pardo|Sendero Pardo]]: Fase 651.
+| colosseum = * '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Rubí y Pokémon Zafiro|Pokémon Rubí, Zafiro]], [[Pokémon Esmeralda|Esmeralda]], [[Pokémon Rojo Fuego y Pokémon Verde Hoja|Rojo Fuego o Verde Hoja]].
+| xd = * '''[[Pokémon salvaje|Salvaje]]:''' [[Poké espacio#Poké espacio Cueva|Poké espacio Cueva]].
+| pinball = * [[Pokémon Pinball#Tablero Azul| Túnel Roca (Tablero Azul)]].
+| pinball2 = * [[Pokémon Pinball: Rubí y Zafiro#Mesa Rubí|Huevo (Mesa Rubí)]].
+| snap = * [[Túnel (Snap)|Túnel]] y [[Cueva (Snap)|Cueva]].
+| channel = * [[Ruinas de la Verdad]].
+| pokepark = * [[Zona Cueva]].
+| conquest = * '''[[Pokémon salvaje|Salvaje]]:''' [[Instalaciones#Jardín del cielo|Jardín del cielo]] de [[Avia]], [[Dragnor]] y [[Nixtorm]]; [[Instalaciones#Montaña nevada|Montaña nevada]] de [[Avia]] y [[Nixtorm]]; [[Instalaciones#Cueva|Cueva]] de [[Cragspur]], [[Ignis]] y [[Viperia]] y [[Instalaciones#Parque|Parque]] de [[Viperia]].
+| rumble = * [[Caverna Gravilla]]: Modo normal y avanzado, rango B.
+| rumble3ds = * [[Valle de la Primavera Eterna]]: Zona Caverna.
+| rumbleu = * [[Jardín Florido (Pokémon Rumble U)|Jardín Florido]]: Festival del Monte de la Luna.
+| rumbleworld = * [[Islas Plateadas]]: Cueva del Desconcierto (entrada, centro, fondo y santuario).
+| rumblerush = * [[Mar de Charizard (Isla de Charizard)]], [[Mar de Dragonite]], [[Mar de Mimikyu]], [[Mar de Rowlet]], [[Mar de Lugia]] y [[Mar de Bulbasaur]].
+| aventuraentreteclas = * Aldea de la Y, Mina del apóstrofo y Museo Bloq Mayús.
+| quest = * '''[[Cocina en Pokémon Quest|Atraído mediante una de estas recetas]]:''' Sopa rodacubo, Rodagratín blanco, Rodagachas tóxicas, Rodabuñuelo de viento.
+| smile = * Cueva.
+}}
+
+== Movimientos ==
+Zubat puede aprender los siguientes [[movimiento]]s:
+
+=== Subiendo de nivel ===
+
+<tabbertransclude>
+Anexo:Zubat/Movimientos por nivel/LPZA|Leyendas: Z-A
+Anexo:Zubat/Movimientos por nivel/LPA|Leyendas: Arceus
+Anexo:Zubat/Movimientos por nivel/DBPR|Diamante Brillante y Perla Reluciente
+Anexo:Zubat/Movimientos por nivel/G8|Espada y Escudo
+Anexo:Zubat/Movimientos por nivel/LGPE|Let's Go, Pikachu! y Let's Go, Eevee!
+Anexo:Zubat/Movimientos por nivel/G7|Sol, Luna, Ultrasol y Ultraluna
+Anexo:Zubat/Movimientos por nivel/ROZA|Rubí Omega y Zafiro Alfa
+Anexo:Zubat/Movimientos por nivel/XY|X e Y
+Anexo:Zubat/Movimientos por nivel/N2B2|Negro 2 y Blanco 2
+Anexo:Zubat/Movimientos por nivel/NB|Negro y Blanco
+Anexo:Zubat/Movimientos por nivel/G4|Diamante, Perla, Platino, Oro HeartGold y Plata SoulSilver
+Anexo:Zubat/Movimientos por nivel/RFVH|Rojo Fuego y Verde Hoja
+Anexo:Zubat/Movimientos por nivel/RZE|Rubí, Zafiro y Esmeralda
+Anexo:Zubat/Movimientos por nivel/G2|Oro, Plata y Cristal
+Anexo:Zubat/Movimientos por nivel/G1|Rojo, Verde, Azul y Amarillo
+</tabbertransclude>
+
+=== MT, DT y MO ===
+
+{{Pokémon aprendizaje MT
+| gen1 = MT02, MT04, MT06, MT09, MT10, MT20, MT21, MT31, MT32, MT34, MT39, MT44, MT50
+| gen2 = MT03, MT06, MT10, MT11, MT13, MT17, MT19, MT20, MT21, MT27, MT32, MT34, MT35, MT39, MT43, MT44, MT45, MT46, MT47
+| gen3 = MT06, MT10, MT11, MT12, MT17, MT18, MT19, MT21, MT27, MT30, MT32, MT36, MT40, MT41, MT42, MT43, MT44, MT45, MT46, MT47, MT49
+| gen4 = MT06, MT10, MT11, MT12, MT17, MT18, MT19, MT21, MT27, MT30, MT32, MT36, MT40, MT41, MT42, MT43, MT44, MT45, MT46, MT47, MT49, MT51, MT58, MT66, MT78, MT82, MT83, MT87, MT88, MT89, MT90, MO02, MO05DPPT
+| gen5 = MT06, MT09, MT10, MT11, MT12, MT17, MT18, MT21, MT27, MT30, MT32, MT36, MT40, MT41, MT42, MT44, MT45, MT46, MT48, MT62, MT66, MT87, MT88, MT89, MT90, MO02
+| gen6 = MT06, MT09, MT10, MT11, MT12, MT17, MT18, MT19, MT21, MT27, MT30, MT32, MT36, MT40, MT41, MT42, MT44, MT45, MT46, MT48, MT51, MT62, MT66, MT87, MT88, MT89, MT90, MT94ROZA, MT100, MO02
+| gen7 = MT06, MT09, MT10, MT11, MT12, MT17, MT18, MT19, MT21, MT27, MT28, MT30, MT32, MT36, MT40, MT41, MT42, MT44, MT45, MT46, MT48, MT51, MT62, MT66, MT76, MT87, MT88, MT89, MT90, MT100
+| lgpe = MT01, MT02, MT05, MT07, MT08, MT12, MT14, MT18, MT27, MT43, MT50, MT52, MT53
+| gen8 = MT06, MT21, MT23, MT24, MT25, MT28, MT30, MT31, MT33, MT34, MT39, MT40, MT56, MT57, MT58, MT74, MT76, MT78, MT95, DT12, DT18, DT20, DT22, DT26, DT27, DT32, DT33, DT35, DT36, DT37, DT66, DT68, DT69, DT91
+| dbpr = MT11, MT12, MT17, MT18, MT19, MT30, MT32, MT36, MT40, MT41, MT42, MT44, MT45, MT46, MT47, MT51, MT58, MT63, MT66, MT82, MT87, MT88, MT89, MT90, MT94, MT97
+| lpza = MT017, MT025, MT027, MT035, MT042, MT043, MT047, MT053, MT059, MT068, MT074, MT082, MT083, MT085, MT091, MT094, MT095, MT109, MT119, MT123, MT134, MT139, MT145
+}}
+
+=== Tutor ===
+Con la ayuda de un [[tutor de movimientos]] Zubat es capaz de aprender:
+
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | Edición
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| {{E}}
+| [[Aguante]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| {{Pt}}/{{HGSS}}
+| [[Aire afilado]]
+| {{t|volador}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{EpEc}}
+| [[Ala bis]]
+| {{t|volador}}
+| {{clase|físico}}
+| -
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Alboroto]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{LPA}}
+| [[Bola sombra]]
+| {{t|fantasma}}
+| {{clase|especial}}
+| -
+|-
+| {{LPA}}
+| [[Bomba lodo]]
+| {{t|veneno}}
+| {{clase|especial}}
+| -
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}/{{LPA}}
+| [[Cabezazo zen]]
+| {{t|psíquico}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+|-
+| {{LPA}}
+| [[Chupavidas]]
+| {{t|bicho}}
+| {{clase|físico}}
+| -
+|-
+| {{Pt}}/{{HGSS}}
+| [[Ciclón]]
+| {{t|dragón}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{E}}/{{XD}}
+| [[Contoneo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{LPA}}
+| [[Descanso]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| -
+|-
+| {{USUL}}
+| [[Despejar]]
+| {{t|volador}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Doble filo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Gigadrenado]]
+| {{t|planta}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+|-
+| {{LPA}}
+| [[Golpe aéreo]]
+| {{t|volador}}
+| {{clase|físico}}
+| -
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Mimético]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Onda ígnea]]
+| {{t|fuego}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{LPA}}
+| [[Rapidez]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{N2B2}}
+| [[Respiro]]
+| {{t|volador}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Robo]]
+| {{t|siniestro}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{N2B2}}
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Superdiente]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Sustituto]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{Pt}}/{{HGSS}}/{{LPA}}
+| [[Viento aciago]]
+| {{t|fantasma}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Viento afín]]
+| {{t|volador}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|}
+
+=== Movimientos de huevo ===
+Mediante cría, Zubat puede nacer con los siguientes [[Movimiento de huevo|movimientos de huevo]] En la tabla solo se indica el primer Pokémon de la cadena evolutiva que aprende el movimiento, pero Zubat también puede heredar el movimiento de sus evoluciones, en caso de tenerlas:
+
+{| class="movhuevo sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | Edición
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+! class="ejemplo unsortable" | Padres
+|-
+| {{gen|2}} {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}} {{gen|8}}
+| [[Ataque rápido]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| [[Pidgey]], [[Doduo]], [[Taillow]], [[Wingull]], [[Starly]], [[Pidove]], [[Archen]], [[Fletchling]]
+|-
+| {{gen|2}} {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Finta]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+| [[Murkrow]]
+|-
+| {{gen|2}} {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Persecución]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+| [[Spearow]], [[Doduo]], [[Murkrow]], [[Wingull]]
+|-
+| {{gen|2}} {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}} {{gen|8}}
+| {{EnlaceHaEs|Remolino (tipo normal)|Torbellino|Remolino}}
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+| [[Pidgey]], [[Starly]], [[Sigilyph]], [[Rufflet]], [[Noibat]]
+|-
+| {{gen|2}} {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}} {{gen|8}}
+| {{EnlaceHaEs|Tornado (tipo volador)|Ráfaga de aire|Tornado}}
+| {{t|volador}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+| [[Pidgey]], [[Pidove]], [[Woobat]], [[Sigilyph]], [[Noibat]]
+|-
+| {{gen|3}} {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}} {{gen|8}}
+| [[Maldición]]
+| {{t|fantasma}}<ref>Antes de la quinta generación [[maldición]] es de [[tipo (?)]]</ref>
+| {{clase|estado}}
+| {{cualidad|dureza}}
+| Cadenas de cría: [[Farfetch’d]], [[Farfetch’d de Galar]]
+|-
+| {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Cabezazo zen]]
+| {{t|psíquico}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+| [[Hoothoot]]
+|-
+| {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}} {{gen|8}}
+| [[Hipnosis]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+| [[Hoothoot]], [[Sigilyph]]
+|-
+| {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Maquinación]]
+| {{t|siniestro}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+| [[Honchkrow]], [[Rowlet]]
+|-
+| {{gen|4}} {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Pájaro osado]]
+| {{t|volador}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| [[Farfetch’d]], [[Taillow]], [[Starly]], [[Ducklett]], [[Rufflet]], [[Talonflame]], [[Rowlet]]
+|-
+| {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Gigadrenado]]<ref>Criar de Pokémon que lo hayan aprendido por MT o tutor de movimientos</ref>
+| {{t|planta}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+| Zubat, [[Natu]], [[Woobat]]
+|-
+| {{gen|5}} {{gen|6}} {{gen|7}}
+| [[Ala de acero]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| [[Skarmory]], [[Fletchling]]
+|-
+| {{gen|5}} {{gen|6}} {{gen|7}} {{gen|8}}
+| [[Despejar]]
+| {{t|volador}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+| [[Farfetch’d de Galar]], [[Ducklett]], [[Rufflet]]
+|-
+| {{gen|6}} {{gen|7}}
+| [[Trampa venenosa]]
+| {{t|veneno}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+| Cadenas de cría: [[Woobat]]
+|-
+| {{gen|8}}
+| [[Ataque ala]]
+| {{t|volador}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+| [[Aerodactyl]], [[Skarmory]], [[Wingull]], [[Archen]], [[Rufflet]], [[Hawlucha]], [[Noibat]]
+|}
+
+=== Movimientos especiales ===
+Mediante métodos especiales Zubat puede conocer los siguientes movimientos:
+
+{| class="movespecial sortable"
+|- class="enlacesblancos"
+! class="ejemplo" | Forma de aprendizaje
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| Capturándolo en el [[Pokémon Dream World]]
+| [[Hipnosis]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| Capturándolo en el [[Pokémon Dream World]]
+| [[Superdiente]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|}
+
+Usando la función [[DexNav]] en [[Pokémon Rubí Omega y Pokémon Zafiro Alfa]] pueden aparecer Zubat que conozcan uno de los [[movimientos de huevo]] que puede aprender en estos juegos mediante crianza, listados anteriormente.
+
+== Características de combate ==
+Las [[características]] de Zubat son:
+
+{{Características
+| PS = 40
+| Ataque = 45
+| Defensa = 35
+| At. especial = 30
+| Def. especial = 40
+| Velocidad = 55
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 0
+| PEDe = 0
+| PEV = 1
+}}
+
+== Debilidades y resistencias ==
+Estas son las debilidades y resistencias de Zubat:
+
+{{Debilidades y resistencias
+| tipo1 = Veneno
+| tipo2 = Volador
+}}
+
+== Iconos ==
+Estos son los iconos de Zubat:
+
+{{Galería iconos
+| nombre = Zubat
+| generación = 1
+| G1 = 00
+| G2 = 31
+| LGPE = Sí
+| EpEc = Sí
+| LPA = Sí
+| sexoAR = Sí
+| DBPR = Sí
+| LPZA = Sí
+}}
+
+== Sprites ==
+Estos son los sprites de Zubat:
+
+{{Galería sprites
+| nombre = Zubat
+| generación = 1
+| sexo = 1
+}}
+
+== Capturas del modelo 3D ==
+Estas son las capturas del modelo 3D de Zubat:
+
+{{Galería modelos
+| nombre = Zubat
+| sexo = 1
+| LGPE = Sí
+| EpEc = Sí
+| DBPR = Sí
+| LPA = Sí
+| LPZA = Sí
+}}
+
+== Otras apariciones ==
+=== En el anime ===
+{{Pokémon OA|Zubat atacando.png|006|006|Un grupo de Zubat ataca a [[Seymour]] a la entrada del [[Monte Moon]].|Debut=Sí}}
+{{Pokémon OA|Zubat de Brock usando supersónico.png|006|006|[[Brock (anime)|Brock]] consigue atrapar un Zubat en la entrada del [[Monte Moon]]. Posteriormente evoluciona a [[Golbat]] y luego a [[Crobat]].|AP=Crobat de Brock}}
+{{Pokémon OA|James imaginando su éxito.jpg|015|015|Es uno de los Pokémon que se puede ver cuando [[James]] se imagina a él rodeado de Pokémon.}}
+{{Pokémon OA|Demonstración Lección Pokémon.png|119|extra|Es el protagonista de la sección [[Lección Pokémon del Profesor Oak]], exclusiva de Japón. El profesor Oak le pide a Zubat que no cree un alboroto alrededor del laboratorio, a lo que Zubat llama a muchos otros Zubat que vuelan alrededor del profesor a gran velocidad.}}
+{{Pokémon OA|Ilusión.jpg|142|136|Aparece cuando [[Muramasa]] explica el problema de [[Shingo]].}}
+{{Pokémon OA|Mimi.jpg|167|161|Es uno de los Pokémon que ayudan a la [[Doctora Anna|Dra. Anna]] en su castillo. Se trata de un Zubat hembra.}}
+{{Pokémon OA|Zubat.png|339|335|Un Zubat salvaje aparece de la nada de entre los arbustos y asusta a los protagonistas.}}
+{{Pokémon OA|Zubat usando supersónico.png|347|343|Aparecen varios Zubat salvajes. Uno de ellos ayuda al [[Profesor Oak (anime)|Profesor Oak]], [[May/Aura (anime)]] y [[Max]] a escapar del [[Equipo Rocket/Team Rocket (anime)]] usando [[supersónico]].}}
+{{Pokémon OA|Murkrow, Zubat, Pidgeot, Noctowl.png|360|360|Es uno de los Pokémon voladores que captura el [[Equipo Rocket/Team Rocket (anime)]] en el [[Festival de las plumas/carnaval de la pluma]] de [[Ciudad Arborada]].}}
+{{Pokémon OA|Doduo y Zubat.png|453|447|Uno de los miembros del [[Equipo Rocket/Team Rocket (anime)]] lucha con su Zubat contra algunos entrenadores luego de que se descubriera la verdad acerca del [[Torneo Pokémon de un día]].}}
+{{Pokémon OA|Pokémon robados (2).png|468|462|Es el Pokémon de uno de los coordinadores que participa en el [[Concurso Pokémon de Pueblo Terracota]]. Es robado junto a otros Pokémon por el [[Equipo Rocket/Team Rocket (anime)]], pero gracias a [[Ash Ketchum|Ash]] y [[May/Aura (anime)]] son recuperados.}}
+{{Pokémon OA|Zubat cargando el trineo.png|578|571|Varios Zubat habitan en las alcantarillas junto con otros Pokémon.}}
+{{Pokémon OA|Staravia y Zubat.jpg|840|830|Le pertenece a un entrenador aéreo que se prepara para luchar.}}
+{{Pokémon OA|Zubat.jpg|944|936|Son enviados por [[Rapp]], una [[recluta del Team Skull]] para combatir al [[Turtonator de Kiawe]] y al [[Pikachu de Ash]], pero son derrotados con facilidad, por el movimiento z de dicho Turtonator.|AP=Zubat de Rapp}}
+{{Pokémon OA|Raticate.png|1138|1126|Es uno de los Pokémon que hay en el parque y el [[Equipo Rocket/Team Rocket (anime)]] intenta robar.}}
+{{Pokémon OA|Interior del Centro Pokémon.png|LPA02|LPA|Es uno de los Pokémon que aparecen la pantalla del [[Centro Pokémon]], sufriendo por las ondas electromagnéticas del [[Equipo Galaxia (anime)|Equipo Galaxia]].|EE=LPA}}
+{{Pokémon OA|Huyendo del fuego.png|LPA02|LPA|Zubat es uno de los Pokémon que huyen del incendio provocado por [[Heatran de Saturn/Saturno|Heatran]].|EE=LPA}}
+{{Pokémon OA| Zubat y Rattata.png|1222|1210|Zubat son unos de los Pokémon que aparecen en la caverna de [[Isla Suprema]].|EP1223}}
+{{Pokémon OA|Zubat.png|1225|1213|Unos Zubat aparecen en una cueva mientras [[Lugia]] sobrevuela [[Kanto]] con [[Ash Ketchum|Ash]] y [[Goh]] en su espalda.}}
+{{Pokémon OA|Zubat.png|1231|1219|Un Zubat vuela hacia la cueva que [[Pikachu de Ash|Pikachu]] y [[Meowth (Equipo Rocket/Team Rocket)|Meowth]] usan para esconderse de los [[Spearow]].}}
+{{Pokémon OA|Mollie huyendo de Zubat.png|1312|1297|Un grupo de Zubat ataca a [[Mollie]] en el pasado cuando esta va una cueva, pensando que las bayas que estos reúnen pueden curar cualquier enfermedad según información que recibió de [[Waisí/Guaisí]].}}
+{{Pokémon OA|Zubat.png|1386|1371|Zubat son unos de los Pokémon que [[Friede]] y [[Charizard de Friede|Charmander]] estudian cuando el primero explora su interés sobre Pokémon.}}
+
+=== En las películas ===
+{{Pokémon OAP|Pokémon en el risco.png|02|Es uno de los Pokémon que buscan viajar a las [[Islas Shamouti]] para ayudar a restaurar el orden.}}
+{{Pokémon OAP|Butterfree.png|07|Aparece brevemente al inicio volando junto con otros Pokémon.}}
+{{Pokémon OAP|Golbat, Venomoth, Zubat y Magnemite.png|20|Es uno de los Pokémon que [[Marshadow (vigésima película)|Marshadow]] controla para detener a Ash y sus amigos.}}
+
+=== En otras animaciones ===
+{{Pokémon OAOA|GEN|05|Invadiendo la torre de radio.png|Es uno de los Pokémon que usa el [[Team Rocket]] para tomar la [[Torre Radio de Ciudad Trigal|torre de radio]]. Aparece en un flashback.}}
+{{Pokémon OAOA|EVO|08|Zubat.png|Varios Zubat atacan a {{EnlaceHaEs|Verde (personaje)|Green|Verde}} al entrar en la [[Cueva Celeste]].}}
+{{Pokémon OAOA|VEP|02|Zubat.png|Aparecen brevemente varios Zubat cuando un [[Graveler]] persigue un [[Dwebble]] a través de un túnel de la montaña.}}
+{{Pokémon OAOA|TOON|17|Zubat.png|Zubat son unos de los Pokémon salvajes que aparecen en el bosque cuando Hiro va en busca de [[Murkrow]] por la noche.}}
+{{Pokémon OAOA|VHIGH|05|Miku Siniestra combatiendo.png|Zubat es uno de los Pokémon usados por los entrenadores que combaten contra [[Hatsune Miku|Miku Siniestra]] y su [[Obstagoon]].}}
+{{Pokémon OAOA|VHIGH|07|Miku con Pokémon subterráneos (1).png|Zubat son unos de los Pokémon que aparecen en una cueva cuando [[Hatsune Miku|Miku]] y [[Meloetta]] viajan juntas.}}
+
+=== En el manga ===
+{{Pokémon OAM|PMS007 Geodude, Diglett y Zubat salvajes.png|007|Aparecen varios Zubat dentro del [[Monte Moon]].}}
+{{Pokémon OAM|PMS017 Siluetas de Pokémon.jpg|017|Es mencionado por [[Green/Verde]] al comentar sobre la cantidad de Pokémon que hay en el mundo.}}
+{{Pokémon OAM|PMS121 Zubat.png|121|Aparece un Zubat en la Cueva Unión.}}
+{{Pokémon OAM|PMS150 Pokémon salvaje.png|150|Aparece junto con Golbat y Crobat, los cuales atacan a {{PMS|Brock}} y {{PMS|Erika}}.}}
+{{Pokémon OAM|PMS194 Zubat y Golbat.png|194|Aparecen en estado salvajes de la cueva Granito.}}
+{{Pokémon OAM|PMS195 Zubat y Golbat.png|195|Aparecen dentro de la cueva Granito, el cual aparecen en estado salvaje y lucha contra [[Sapphire Birch/Zafiro Abedul]].}}
+{{Pokémon OAM|PMS341 Zubat.png|341|Aparece como recuerdo del Señor Foreman, el cual explica sobre la mina Pirita.}}
+{{Pokémon OAM|PMS344 Zubat.jpg|344|Le pertenece a {{PMS|Venus}}. Le utiliza junto a [[Bronzor]] para impedir que [[Diamond/Diamante]], [Pearl/Perla]] y {{EnlaceHaEs|Platinum/Platino Berlitz|Platinum|Platino}} rescaten al padre de la niña.}}
+{{Pokémon OAM|PMS349 Pokémon 1.png|349|Aparece siendo llevados hasta el monte corona.}}
+{{Pokémon OAM|PMS349 Pokémon 2.png|349|Aparece siendo llevados hasta el monte corona.}}
+{{Pokémon OAM|PMS351.jpg|351|Aparece dentro del superconcurso Pokémon que participa {{EnlaceHaEs|Platinum/Platino Berlitz|Platinum|Platino}}.}}
+{{Pokémon OAM|PMS379 Pokémon salvajes.png|379|Aparecen como Pokémon salvajes, en la cual pertenecen a la [[Isla Hierro]].}}
+{{Pokémon OAM|PMS380 Pokemon de la isla de Hierro.png|380|Aparece como uno de los Pokémon salvajes de la Isla Hierro.}}
+{{Pokémon OAM|PMS447 Pokémon de Protón.png|447|Pertenece a {{PMS|Protón}}, el cual aparece cerca de su entrenador.}}
+{{Pokémon OAM2|MPR20-03 Pikachu usando rayo.png|MP20 Remix|Aparece teniendo un combate contra el Pikachu de Ash.}}
+{{Pokémon OAM2|MP22 Pokémon de los protagonistas.png|MP22|Todos los Pokémon de los protagonistas aparecen junto con sus entrenadores comiendo.}}
+{{Pokémon OAM2|PPM004 Zubat.png|PPM004|Aparece cuando [[Isamu Akai|Isamu]] y sus Pokémon buscaban comida en el [[Monte Moon]]. Este les roba un pescado que habían encontrado. Al final, evoluciona a [[Golbat]], pero es capturado por [[Kai Midorikawa]].}}
+{{Pokémon OAM2|ETP01 Ejemplo de Pokémon.png|ETP01|Aparece en una imaginación de lo que es un Pokémon.}}
+{{Pokémon OAM2|MPJ01 Zubat, Fearow y Poliwag.png|MPJ01|Aparece cuando el abuelo habla sobre los Pokémon.}}
+{{Pokémon OAM2|PMZ03 Zubat.png|PMZ03|Pertenece al recluta del Team Rocket, el cual es mencionado por el dueño de la tienda cuando le platica sobre quiénes son a Satoshi.}}
+{{Pokémon OAM2|GB02 Zubat.png|GB02|Pertenece a la esposa del Señor Pokémon.}}
+{{Pokémon OAM2|GB16 Zubat.png|GB16|Aparece en el bosque cuando Gold busca el huevo Pokémon.}}
+{{Pokémon OAM2|DPA02 Zubat del recluta galaxia.png|DPA02|Pertenece a un recluta del Equipo Galaxia, en el cual siempre lo ocupa en las misiones.}}
+{{Pokémon OAM2|DPA03 Pokémon de Venus.png|DPA03|Pertenece a [[Venus]], el cual lo ocupa para invadir el Valle Eólico.}}
+{{Pokémon OAM2|DPA06 Pokémon salvaje.png|DPA06|Aparece como Pokémon del Monte Corona.}}
+{{Pokémon OAM2|DPA10 Pokémon de Hareta.png|DPA10|Hareta logra evolucionar a un Geodude.}}
+{{Pokémon OAM2|PNA03 Zubat.png|PNA03|Aparece como Pokémon salvaje de una cueva.}}
+
+=== En los juegos de mesa ===
+{{OAJM|PME|1997|Zubat ficha (PME).png|Aparece en una de las [[Pokémon Maestro Entrenador#Fichas de Pokémon|fichas de Pokémon]].}}
+{{OAJM|monopoly|KE|Zubat Trainer (Monopoly Kanto Edition).jpg|Aparece en una de las tarjetas de  [[Monopoly Pokémon: Kanto Edition#Tarjetas de Batalla de Entrenador|Batalla de Entrenador]].}}
+
+=== En los videojuegos ===
+<gallery widths="200px">
+Archivo:Zubat en Rojo y Verde.png|Zubat en [[Pokémon Rojo, Pokémon Verde y Pokémon Azul|Pokémon Rojo y Verde]].
+</gallery>
+
+=== En productos ===
+{{Navegación a productos}} 
+
+=== En el JCC ===
+{{AP|Zubat (TCG)}}
+{{AP|Zubat (TCG Pocket)}}
+
+== Imágenes ==
+<gallery widths=200px">
+Archivo:Pintura Noche de luna llena P'atelier.jpg|Zubat en la pintura '''Noche de luna llena''' de [[P'atelier by Pokémon Center]] 
+</gallery >
+
+== En otros idiomas ==
+*'''Alemán:''' Zubat
+*'''Chino simplificado:''' {{idioma|zh|超音蝠|Chāoyīnfú}}
+*'''Chino tradicional:''' {{idioma|zh|超音蝠|Chīuyāmfūk}}
+*'''Coreano:''' {{idioma|ko|주뱃|Zubat}}
+*'''Francés:''' Nosferapti
+*'''Italiano:''' Zubat
+
+== Anotaciones ==
+<references />
+
+[[de:Zubat]]
+[[en:Zubat (Pokémon)]]
+[[fr:Nosferapti]]
+[[it:Zubat]]
+[[ja:ズバット]]
+[[zh:超音蝠]]

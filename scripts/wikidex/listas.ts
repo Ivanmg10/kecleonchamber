@@ -1,4 +1,4 @@
-import { mkdir, writeFile } from "node:fs/promises"
+import { mkdir, readFile, writeFile } from "node:fs/promises"
 import path from "node:path"
 import type { Cliente } from "./client"
 
@@ -69,6 +69,19 @@ export async function construirListas(
   await mkdir(path.dirname(rutaInforme), { recursive: true })
   await writeFile(rutaInforme, listasMarkdown(listas, porCategoria))
   return listas
+}
+
+export async function leerListas(): Promise<Record<Entidad, string[]>> {
+  let crudo: string
+  try {
+    crudo = await readFile(RUTA_LISTAS, "utf8")
+  } catch (e) {
+    if ((e as NodeJS.ErrnoException).code === "ENOENT") {
+      throw new Error("Primero ejecuta: npm run data:wikidex -- listas")
+    }
+    throw e
+  }
+  return (JSON.parse(crudo) as { listas: Record<Entidad, string[]> }).listas
 }
 
 export function listasMarkdown(listas: Record<Entidad, string[]>, porCategoria: Record<string, number>): string {

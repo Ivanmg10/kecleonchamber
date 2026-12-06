@@ -1,0 +1,615 @@
+{{Cuadro Pokémon
+| nombre = Kyurem
+| nombrejaponés = {{ja|キュレム|Kyuremu}} (Kyurem)
+| númeronacional = 646
+| nacionalanterior = Landorus
+| nacionalsiguiente = Keldeo
+| númeroteselia = 152
+| teseliaanterior = Landorus
+| teseliasiguiente = Keldeo
+| númeroteselia2 = 297
+| teseliaanterior2 = Zekrom
+| teseliasiguiente2 = Keldeo
+| pronunciación = /'kiu.rem/
+| categoría = Frontera
+| tipo1 = Dragón
+| tipo2 = Hielo
+| habilidad1 = [[Presión]]<sup class="explain" title="Kyurem">K</sup><br>[[Terravoltaje]]<sup class="explain" title="Kyurem negro">Kn</sup><br>[[Turbollama]]<sup class="explain" title="Kyurem blanco">Kb</sup>
+| peso = 325,0
+| alturas = 3,0 m<sup class="explain" title="Kyurem">K</sup><br>3,3 m<sup class="explain" title="Kyurem negro">Kn</sup><br>3,6 m<sup class="explain" title="Kyurem blanco">Kb</sup>
+| generación = Quinta
+| forma corporal = 6
+| color = Gris
+}}
+
+'''Kyurem''' ('''{{ja|キュレム|Kyuremu}} ''Kyurem''''' en japonés) es un [[Pokémon legendario]] de [[tipo Dragón]] y [[tipo Hielo]] introducido en la [[quinta generación]]. Kyurem negro y Kyurem blanco son las mascotas de [[Pokémon Negro 2 y Pokémon Blanco 2]], respectivamente.
+
+== Etimología ==
+*Su nombre en todos los idiomas proviene de 雪 ''yuki'' (nieve), 冷 ''rei'' (frío) y 急冷 ''kyuurei'' (enfriamiento rápido).
+
+== Biología == 
+[[Archivo:Artwork Kyurem B2N2.png|miniaturadeimagen|izquierda|Puede fusionarse y compartir ADN con [[Reshiram]] o [[Zekrom]], pudiendo controlar las energías del fuego y hielo o eléctricas y hielo.]]
+Kyurem está basado en un [[wikipedia:es:Dragón europeo|dragón europeo]]. Al ser del tipo hielo, puede aludir a la ausencia de energía. También está basado en el [[wikipedia:es:Wuji|wuji]], la ausencia de [[wikipedia:es:Yin y yang|yin y yang]] en el taoísmo, y en el [[wikipedia:es:Cero absoluto|cero absoluto]], la temperatura más baja posible alcanzable (-273,15 °C). Kyurem tiene partes de su cuerpo desiguales, lo que le da aspecto de estar roto. Su ala rota le da un aspecto asimétrico y su protección en la cara está dañada.
+
+Este Pokémon legendario produce en su interior una intensa energía gélida que puede crear corrientes de aire tremendamente frías. En consecuencia, cualquier fuga de esta energía que tenga su cuerpo, hace que este termine congelándose. Es tan poderoso, que su poder supera al de [[Zekrom]] o [[Reshiram]], pero este poder permanece sellado por el frío extremo que genera. La congelación de su cuerpo también le ayuda a estabilizar su estructura celular. Aguarda pacientemente en sitios congelados a aquel héroe que compense el vacío de su cuerpo con verdad e ideales.
+
+=== Leyenda ===
+A Kyurem se le conoce como ''"El monstruo"'' que vino en un meteorito que cayó cerca de [[Pueblo Ladrillo]]. La gente decía que cualquier Pokémon o persona que salía de noche desaparecía, dejando solo un viento helado. Después de eso decidieron rodear la ciudad con muros altos para que no pasara este Pokémon. Desde entonces, la gente no sale de sus casas de noche. El lugar donde cayó el meteorito en el que venía Kyurem es conocido como [[Boquete Gigante]].
+
+Según la leyenda, cuando el Pokémon legendario original que dio lugar a [[Reshiram]] y a [[Zekrom]] se separó, la cascara vacía que quedó dio lugar a Kyurem, por lo que es comprensible la capacidad de Kyurem de absorber a dichos Pokémon. Es posible que, si Kyurem absorbiese tanto a Reshiram como Zekrom, se volviera a formar el Pokémon legendario original.
+{{-|left}}
+=== Formas ===
+A partir de los videojuegos [[Pokémon Negro 2 y Pokémon Blanco 2]] Kyurem es capaz de adquirir dos formas al fusionarse con [[Reshiram]] o [[Zekrom]] mediante la [[punta ADN]]. Esta le permite romper el hielo de sus alas, revelando su auténtica forma. Kyurem expulsa unos rayos de los pinchos de sus alas que capturan a Reshiram/Zekrom y los transforma en el [[orbe claro]]/[[orbe oscuro]]. Después absorbe el orbe claro/orbe oscuro y se transforma. Estas formas afectan a sus características, habilidad y movimientos:
+* '''Kyurem blanco''' ('''''White Kyurem''''' en inglés; '''{{ja|ホワイトキュレム|Howaito Kyuremu}} ''Kyurem blanco''''' en japonés) es la forma que adquiere al fusionarse con Reshiram. Kyurem blanco puede absorber y controlar las energías del fuego y el hielo. Se dice que, como heraldo del mundo verdadero que ha de llegar para humanos y Pokémon, ha asumido la misión de protegerlo. En esta forma adquiere la habilidad [[Turbollama]], aprende los movimientos [[llama fusión]] y [[llama gélida]] y aumenta considerablemente su [[ataque especial]].
+
+* '''Kyurem negro''' ('''''Black Kyurem''''' en inglés; '''{{ja|ブラックキュレム|Burakku Kyuremu}} ''Kyurem negro''''' en japonés) es la forma que adquiere al fusionarse con Zekrom. Kyurem negro puede absorber y controlar la energía eléctrica y la energía del hielo. Se dice que lucha con el objetivo de defender el mundo ideal para humanos y Pokémon que se hará realidad en el futuro. En esta forma adquiere la habilidad [[Terravoltaje]], aprende los movimientos [[rayo fusión]] y [[rayo gélido]] y aumenta considerablemente su [[Ataque (característica)|ataque]].
+
+{| class="radius10 evolucion" style="background:#CCC; margin:1em auto; border:1px solid #CCCCCC; font-size:90%; text-align:center;" cellspacing="0"
+|-
+| rowspan="2" style="vertical-align:middle;" | [[Archivo:Kyurem HOME.png|160px|Kyurem]]<br>'''Kyurem'''<br>Habilidad: [[Presión]]<br>Altura: 3,0 m<br>Huella: [[Archivo:Huella de Kyurem.png|Huella de Kyurem]]
+| class="flecha" style="transform: rotate(180deg); padding-left: 0;" |
+| class="flecha" style="padding-left: 0;" | {{O|Punta ADN}} [[Punta ADN]] +<br>{{I|Reshiram}} [[Reshiram]]
+| [[Archivo:Kyurem blanco HOME.png|200px|Kyurem blanco]]<br>'''Kyurem blanco<br>(forma inactiva)'''
+| class="flecha" | En combate
+| [[Archivo:Kyurem blanco 2.png|200px]]<br>'''Kyurem blanco<br>(forma activa)'''<br>Habilidad: [[Turbollama]]<br>Altura: 3,6 m<br>Huella: [[Archivo:Huella de Kyurem blanco.png|Huella de Kyurem blanco]]<br>[[Archivo:Grito de Kyurem blanco.ogg|noicon|Grito de Kyurem blanco]]
+|-
+| class="flecha" style="transform: rotate(180deg); padding-left: 0;" |
+| class="flecha" style="padding-left: 0;" | {{O|Punta ADN}} [[Punta ADN]] +<br>{{I|Zekrom}} [[Zekrom]]
+| [[Archivo:Kyurem negro HOME.png|200px|Kyurem negro]]<br>'''Kyurem negro<br>(forma inactiva)'''
+| class="flecha" | En combate
+| [[Archivo:Kyurem negro 2.png|200px]]<br>'''Kyurem negro<br>(forma activa)'''<br>Habilidad: [[Terravoltaje]]<br>Altura: 3,3 m<br>Huella: [[Archivo:Huella de Kyurem negro.png|Huella de Kyurem negro]]<br>[[Archivo:Grito de Kyurem negro.ogg|noicon|Grito de Kyurem negro]]
+|- style="text-align:right;"
+| colspan="6" | &bull; ''[[Lista de Pokémon con diferentes formas|Ver todos los Pokémon con diferentes formas]]''
+|}
+
+=== Diferencia de sexo === 
+{{Diferencia de sexo especial|Kyurem|Legendario}}
+
+== Evolución ==
+Kyurem no tiene [[evolución]] ni evoluciona de ningún Pokémon.
+
+{| class="evolucion"
+|-
+| [[Archivo:Kyurem.png|150px|Kyurem]]<br>Kyurem
+|}
+
+== Otros datos ==
+{{Otros datos
+| generación = 5
+<!-- Videojuegos principales -->
+| iconos = {{S|Kyurem|Ed = Icono|link=No}} {{S|Kyurem blanco|Ed = Icono|link=No}} {{S|Kyurem negro|Ed = Icono|link=No}}
+| exp = 1.250.000
+| valoración = lento
+| ratioC = 3
+| amistad = 0
+| eclosión = 30.720
+<!-- Pokéthlon -->
+| pokéthlon = No
+<!-- Pokémon Ranger -->
+| ranger = No
+<!-- Pokémon Mundo Misterioso -->
+| masa = 
+<!-- Pokédex 3D -->
+| marcadorRA1 = normal
+| marcadorRA2 = blanco
+| marcadorRA3 = negro
+<!-- Pokémon GO -->
+| pokémonGO = Sí
+| tablagoespecial = {{Otros datos/Pokémon GO/Kyurem}}
+}}
+
+== Descripción Pokédex ==
+
+{{Pokédex
+| generación = 5
+| negro = Produce en su interior una intensa energía gélida, y cualquier fuga hace que su cuerpo se congele.
+| blanco = Puede crear corrientes de aire tremendamente frías, pero al final acaba congelando su propio cuerpo.
+| negro 2 = Pokémon legendario que aguarda al héroe que compense el vacío de su cuerpo de hielo con verdad e ideales.
+| blanco 2 = negro 2
+| x = negro 2
+| y = negro
+| rubí omega = negro 2
+| zafiro alfa = negro
+| espada = * '''Kyurem:''' Su poder supera al de Reshiram y Zekrom, pero permanece sellado por el frío extremo que genera.
+* '''Kyurem blanco:''' Tras la fusión con Reshiram, con el que comparte el ADN, puede absorber y controlar las energías del fuego y el hielo.
+* '''Kyurem negro:''' Se dice que lucha con el objetivo de defender el mundo ideal para humanos y Pokémon que se hará realidad en el futuro.
+| escudo = * '''Kyurem:''' Mantiene su cuerpo congelado con la intensa energía gélida que él mismo produce para estabilizar su estructura celular.
+* '''Kyurem blanco:''' Como heraldo del mundo verdadero que ha de llegar para humanos y Pokémon, ha asumido la misión de protegerlo.
+* '''Kyurem negro:''' Tras la fusión con Zekrom, con el que comparte el ADN, puede absorber y controlar la energía eléctrica y la energía del hielo.
+| escarlata = no hay
+| púrpura = no hay
+| go = * '''Kyurem:''' Produce en su interior una intensa energía gélida, y cualquier fuga hace que su cuerpo se congele.
+* '''Kyurem Blanco:''' {{N|Tras fusionarse con [[Reshiram]], con el que comparte el ADN, puede absorber y controlar las energías del fuego y el hielo.|Tras la fusión con [[Reshiram]], con el que comparte el ADN, puede absorber y controlar las energías del fuego y el hielo.}}
+* '''Kyurem Negro:''' Se dice que lucha con el objetivo de defender el mundo ideal para humanos y Pokémon que se hará realidad en el futuro.
+| masters = * '''Kyurem:''' Pokémon legendario que aguarda al héroe que compense el vacío de su cuerpo de hielo con verdad e ideales.
+}}
+
+== Localización ==
+{{Localización
+| generación = 5
+| negro = * '''[[Pokémon salvaje|Salvaje]]:''' [[Boquete Gigante]] (solo uno)
+| blanco = negro
+| negro 2 = * '''[[Pokémon salvaje|Salvaje]]:''' [[Boquete Gigante]], después de haber capturado a [[Zekrom]] en la [[Torre Duodraco]] (solo uno)
+| blanco 2 = * '''[[Pokémon salvaje|Salvaje]]:''' [[Boquete Gigante]], después de haber capturado a [[Reshiram]] en la [[Torre Duodraco]] (solo uno)
+| x = * '''[[Poké Trasladador]]:''' Transferir desde videojuegos anteriores
+* '''[[Lista de eventos de la sexta generación#Pokémon legendarios de la P18|Evento]]:''' Repartido por evento ([[#Eventos|ver más abajo]])
+* '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Rubí Omega y Pokémon Zafiro Alfa|Pokémon Rubí Omega o Pokémon Zafiro Alfa]]
+| y = x
+| rubí omega = *'''[[Pokémon salvaje|Salvaje]]:''' [[Boquete Irregular]] (solo uno)
+* '''[[Lista de eventos de la sexta generación#Pokémon legendarios de la P18|Evento]]:''' Repartido por evento ([[#Eventos|ver más abajo]])
+| zafiro alfa = rubí omega
+| sol = * '''[[Banco de Pokémon]]:''' Transferir desde videojuegos anteriores
+* '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Ultrasol y Pokémon Ultraluna|Pokémon Ultrasol o Pokémon Ultraluna]]
+| luna = sol
+| ultrasol = *'''[[Ultraumbral]]:''' [[Ultraespacio Cero]]. Se debe acceder desde un ultraumbral azul con [[Reshiram]] y [[Zekrom]] en el equipo (solo uno)
+| ultraluna = ultrasol
+| espada = * '''[[Aventura Dinamax]]''' {{NC}}
+| escudo = espada
+| escarlata = * '''[[Pokémon salvaje|Salvaje]]:''' [[Gruta Vestura]] (solo uno; se necesita la [[galleta Kyurem]]) {{EDI}}
+| púrpura = escarlata
+}}
+
+=== Otros videojuegos ===
+{{Localización en otros videojuegos
+| generación = 5
+| mm3 = * [[Palacio Glacial]]: Torre del Gigacristal
+| mmm = * Se une en el territorio [[Santuario Gélido]]. Se necesita el rango Diamante (Kyurem)
+* Al final de la [[Santuario Gélido|Sima del Santuario Gélido]] (Kyurem blanco o Kyurem negro, aleatoriamente)
+| linkbattle = * [[Colina Dragón]]: Fase 05 (Kyurem)
+* [[Colina Dragón]]: Fase 03 (Kyurem blanco)
+* [[Colina Dragón]]: Fase 04 (Kyurem negro)
+| shuffle = * [[Lista de fases especiales de Pokémon Shuffle#Fase gradual|Fase gradual de Kyurem]]
+* [[Lista de fases especiales de Pokémon Shuffle#Ultrarreto|Ultrarreto de Kyurem blanco]]
+* [[Lista de fases especiales de Pokémon Shuffle#Ultrarreto|Ultrarreto de Kyurem negro]]
+| rumble3ds = * [[Piso 2 del Pilar del Mundo]]: Zona Glaciar, jefe especial
+| rumbleu = * [[Puerta Vetada]]: Un lugar adonde volver
+| rumbleworld = * [[Tundra de Plasma]]: Cordillera Helada (santuario) (Kyurem)
+* [[Ruinas Azabache]]: Escondrijo Secreto (santuario), tras capturar a Reshiram, entre las 00:00 y la 01:00 y entre las 12:00 y las 13:00 (Kyurem blanco)
+* [[Vestigios Blancos]]: Pilar Albo (santuario), tras capturar a Zekrom, entre las 00:00 y la 01:00, y entre las 12:00 y las 13:00 (Kyurem negro)
+| picross = * [[Lista de niveles de Pokémon Picross#Zona 22|Zona 22]]: Nivel 22-11
+}}
+
+=== Eventos ===
+En los siguientes eventos se ha repartido un Kyurem:
+
+{| class="tabpokemon" style="text-align: center; margin: auto;"
+|- class="enlacesblancos"
+! Generación
+! Juego
+! Evento
+! Región
+! Fechas
+|-
+| {{gen|6}}
+| {{XY}}/{{ROZA}}
+| [[Lista de eventos de la sexta generación#Pokémon legendarios de la P18|Kyurem de la P18]]
+| Japón
+| Del 20 de junio del 2015<br>al 31 de agosto del 2015
+|-
+| {{gen|6}}
+| {{XY}}/{{ROZA}}
+| [[Lista de eventos de la sexta generación#Pokémon legendarios de la P18|Kyurem de la P18]]
+| Corea
+| Del 20 de noviembre del 2015<br>al 31 de enero del 2016
+|}
+
+== Movimientos ==
+Kyurem puede aprender los siguientes [[movimientos]]:
+
+=== Subiendo de nivel ===
+==== Kyurem ====
+
+<tabbertransclude>
+Anexo:Kyurem/Movimientos por nivel/G8|Escarlata y Púrpura, Espada y Escudo
+Anexo:Kyurem/Movimientos por nivel/USUL|Ultrasol y Ultraluna
+Anexo:Kyurem/Movimientos por nivel/G5|Sol y Luna, X, Y, Rubí Omega y Zafiro Alfa, Negro, Blanco, Negro 2 y Blanco 2
+</tabbertransclude>
+
+==== Kyurem blanco ====
+
+<tabbertransclude>
+Anexo:Kyurem/Movimientos por nivel/G8 (blanco)|Escarlata y Púrpura, Espada y Escudo
+Anexo:Kyurem/Movimientos por nivel/USUL (blanco)|Ultrasol y Ultraluna
+Anexo:Kyurem/Movimientos por nivel/N2B2 (blanco)|Sol y Luna, X, Y, Rubí Omega y Zafiro Alfa, Negro 2 y Blanco 2
+</tabbertransclude>
+
+==== Kyurem negro ====
+
+<tabbertransclude>
+Anexo:Kyurem/Movimientos por nivel/G8 (negro)|Escarlata y Púrpura, Espada y Escudo
+Anexo:Kyurem/Movimientos por nivel/USUL (negro)|Ultrasol y Ultraluna
+Anexo:Kyurem/Movimientos por nivel/N2B2 (negro)|Sol y Luna, X, Y, Rubí Omega y Zafiro Alfa, Negro 2 y Blanco 2
+</tabbertransclude>
+
+=== MT, DT y MO ===
+
+{{Pokémon aprendizaje MT
+| gen5 = MT01, MT02, MT06, MT07, MT10, MT11, MT13, MT14, MT15, MT16, MT17, MT18, MT20, MT21, MT27, MT29, MT30, MT32, MT33, MT39, MT42, MT44, MT48, MT49, MT52, MT56, MT65, MT66, MT68, MT71, MT80, MT82, MT87, MT90, MT91, MT94, MO01, MO02, MO04
+| gen6 = MT01, MT02, MT06, MT07, MT10, MT11, MT13, MT14, MT15, MT16, MT17, MT18, MT19, MT20, MT21, MT27, MT29, MT30, MT32, MT33, MT39, MT42, MT44, MT48, MT49, MT51, MT52, MT56, MT65, MT66, MT68, MT71, MT80, MT82, MT87, MT88, MT90, MT91, MT94XY, MT94ROZA, MT100, MO01, MO02, MO04, MO06
+| gen7 = MT02, MT06, MT07, MT10, MT11, MT13, MT14, MT15, MT16, MT17, MT18, MT19, MT20, MT21, MT27, MT29, MT30, MT32, MT33, MT39, MT42, MT44, MT48, MT49, MT51, MT52, MT56, MT59, MT65, MT66, MT68, MT71, MT76, MT80, MT82, MT87, MT88, MT90, MT91, MT100
+| gen8 = MT06, MT08, MT09, MT17, MT18, MT19, MT21, MT22, MT24, MT25, MT26, MT27, MT30, MT33, MT34, MT35, MT39, MT40, MT41, MT44, MT46, MT48, MT51, MT57, MT59, MT65, MT76, MT97, MT99, DT05, DT06, DT11, DT20, DT24, DT26, DT27, DT33, DT42, DT47, DT51, DT62, DT64, DT67, DT69, DT70, DT74, DT75, DT99
+| gen9 = MT001, MT006, MT007, MT010, MT025, MT027, MT032, MT034, MT036, MT043, MT044, MT046, MT047, MT049, MT050, MT052, MT059, MT061, MT066, MT070, MT074, MT075, MT078, MT085, MT086, MT089, MT092, MT093, MT097, MT099, MT100, MT103, MT114, MT115, MT117, MT120, MT130, MT133, MT135, MT143, MT150, MT152, MT156, MT158, MT163, MT169, MT171, MT172, MT187, MT193, MT197, MT200, MT205, MT222, MT226
+}}
+
+=== Tutor ===
+Con la ayuda de un [[tutor de movimientos]] todas las formas de Kyurem son capaz de aprender:
+
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | {{gen|5}}
+! class="edicion unsortable" | {{gen|6}}
+! class="edicion unsortable" | {{gen|7}}
+! class="edicion unsortable" | {{gen|8}}
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Cabeza de hierro]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Cabezazo zen]]
+| {{t|psíquico}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+|-
+| {{NB}}/{{N2B2}} || {{XY}}/{{ROZA}} || {{SL}}/{{USUL}} || {{EpEc}}
+| [[Cometa draco]]
+| {{t|dragón}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Doble rayo]]
+| {{t|bicho}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Enfado]]
+| {{t|dragón}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Esfuerzo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Pulso dragón]]
+| {{t|dragón}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{N2B2}} || || || 
+| [[Respiro]]
+| {{t|volador}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{N2B2}} || || || 
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Tierra viva]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Viento hielo]]
+| {{t|hielo}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{N2B2}} || {{ROZA}} || {{USUL}} || 
+| [[Vozarrón]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| || || {{USUL}} || 
+| [[Aguzar]]
+| {{t|normal}}
+| {{clase|estado}}
+| -
+|-
+| || || || {{EpEc}}
+| [[Ala bis]]
+| {{t|volador}}
+| {{clase|físico}}
+| -
+|-
+| || || || {{EpEc}}
+| [[Ráfaga escamas]]
+| {{t|dragón}}
+| {{clase|físico}}
+| -
+|}
+
+=== Movimientos de huevo ===
+Kyurem no aprende ningún [[movimiento de huevo]] porque no puede criar.
+
+=== Movimientos especiales ===
+Mediante métodos especiales Kyurem puede conocer:
+
+{| class="movespecial"
+|- class="enlacesblancos"
+! class="ejemplo" | Forma de aprendizaje
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+|-
+| Al convertirse en Kyurem negro, solo si conoce [[mundo gélido]] ({{N2B2}} en adelante)
+| [[Rayo gélido]]
+| {{t|hielo}}
+| {{clase|físico}}
+|-
+| Al convertirse en Kyurem blanco, solo si conoce [[mundo gélido]] ({{N2B2}} en adelante)
+| [[Llama gélida]]
+| {{t|hielo}}
+| {{clase|especial}}
+|-
+| Al convertirse en Kyurem negro, solo si conoce [[cara susto]] ({{N2B2}} en adelante)
+| [[Rayo fusión]]
+| {{t|eléctrico}}
+| {{clase|físico}}
+|-
+| Al convertirse en Kyurem blanco, solo si conoce [[cara susto]] ({{N2B2}} en adelante)
+| [[Llama fusión]]
+| {{t|fuego}}
+| {{clase|especial}}
+|}
+
+== Características de combate ==
+Las características de combate de Kyurem son:
+
+=== Kyurem ===
+{{Características
+| PS = 125
+| Ataque = 130
+| Defensa = 90
+| At. especial = 130
+| Def. especial = 90
+| Velocidad = 95
+| PEP = 1
+| PEA = 1
+| PED = 0
+| PEAe = 1
+| PEDe = 0
+| PEV = 0
+}}
+
+=== Kyurem blanco ===
+{{Características
+| PS = 125
+| Ataque = 120
+| Defensa = 90
+| At. especial = 170
+| Def. especial = 100
+| Velocidad = 95
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 3
+| PEDe = 0
+| PEV = 0
+}}
+
+=== Kyurem negro ===
+{{Características
+| PS = 125
+| Ataque = 170
+| Defensa = 100
+| At. especial = 120
+| Def. especial = 90
+| Velocidad = 95
+| PEP = 0
+| PEA = 3
+| PED = 0
+| PEAe = 0
+| PEDe = 0
+| PEV = 0
+}}
+
+== Debilidades y resistencias ==
+Estas son las debilidades y resistencias de Kyurem:
+
+{{Debilidades y resistencias
+| tipo1 = Dragón
+| tipo2 = Hielo
+}}
+
+== Iconos ==
+Estos son los iconos de Kyurem:
+
+{{Galería iconos/formas
+| nombre = Kyurem
+| generación = 5
+| EpEc = Sí
+| EP = Sí
+| nombre1 = Kyurem
+| forma1 = Kyurem
+| color1 = #E0FFFF
+| texto1 = black
+| forma2 = Kyurem blanco
+| color2 = #FA8072
+| texto2 = white
+| forma3 = Kyurem negro
+| color3 = #6495ED
+| texto3 = black
+}}
+
+== Sprites ==
+Estos son los sprites de Kyurem:
+
+{{Galería sprites/Kyurem}}
+
+== Capturas del modelo 3D ==
+Estas son las capturas del modelo 3D de Kyurem:
+
+{{Galería modelos/formas
+| generación = 6
+| forma1 = Kyurem
+| fondo1 = #E0FFFF
+| forma2 = Kyurem blanco inactivo
+| fondo2 = #ebf0ef
+| forma3 = Kyurem blanco activo
+| fondo3 = #f55f5f
+| colortexto3 = white
+| forma4 = Kyurem negro inactivo
+| fondo4 = #2c383b
+| colortexto4 = white
+| forma5 = Kyurem negro activo
+| fondo5 = #22adf2
+| colortexto5 = white
+| fin = No
+}}
+{{Galería modelos/formas
+| inicio = No
+| generación = 8
+| forma1 = Kyurem
+| fondo1 = #E0FFFF
+| EpEc1 = Sí
+| forma2 = Kyurem blanco inactivo
+| fondo2 = #ebf0ef
+| EpEc2 = Sí
+| forma3 = Kyurem blanco activo
+| fondo3 = #f55f5f
+| EpEc3 = Sí
+| colortexto3 = white
+| forma4 = Kyurem negro inactivo
+| fondo4 = #2c383b
+| colortexto4 = white
+| EpEc4 = Sí
+| forma5 = Kyurem negro activo
+| fondo5 = #22adf2
+| colortexto5 = white
+| EpEc5 = Sí
+| fin = No
+}}
+{{Galería modelos/formas
+| inicio = No
+| generación = 9
+| forma1 = Kyurem
+| fondo1 = #E0FFFF
+| forma2 = Kyurem blanco inactivo
+| fondo2 = #ebf0ef
+| forma3 = Kyurem blanco activo
+| fondo3 = #f55f5f
+| colortexto3 = white
+| forma4 = Kyurem negro inactivo
+| fondo4 = #2c383b
+| colortexto4 = white
+| forma5 = Kyurem negro activo
+| fondo5 = #22adf2
+| colortexto5 = white
+| fin = No
+}}
+{{Galería modelos/formas/EspecialHOME
+| generación = HOME
+| forma1 = Kyurem
+| fondo1 = #E0FFFF
+| HOME1 = Sí
+| forma2 = Kyurem blanco
+| nombre2 = Kyurem blanco
+| fondo2 = #f55f5f
+| colortexto2 = white
+| HOME2 = Sí
+| forma3 = Kyurem negro
+| nombre3 = Kyurem negro
+| fondo3 = #22adf2
+| colortexto3 = white
+| HOME3 = Sí
+}}
+
+== Otras apariciones ==
+=== En el anime ===
+{{Pokémon OA|Kyurem.png|1229|1217|[[Ash Ketchum|Ash]] lo menciona cuando ve lo impresionantes que son los poderes de [[Tipo Hielo|Hielo]] de un [[Beartic]] [[Pokémon salvaje|salvaje]].|Debut=Sí}}
+
+=== En las películas ===
+{{Pokémon OAP|Kyurem anime.png|15|Kyurem es el antagonista de la película. Es retado por [[Espadachines místicos (anime)|Keldeo]] y termina congelando al resto de [[Espadachines místicos (anime)|espadachines místicos]]. Es capaz de adoptar las formas de {{Imagen pop-up|imagen=P15 Kyurem Negro (2).png|tamaño=220px|ver=Kyurem negro}} y {{Imagen pop-up|imagen=P15 Kyurem blanco.jpg|tamaño=220px|ver=Kyurem blanco}} libremente.|AP=Kyurem (decimoquinta película)}}
+{{Pokémon OAP|Kyurem.png|18|Kyurem es uno de los [[Pokémon legendario]]s invocados por [[Hoopa (anime)|Hoopa desatado]]. Se enfrenta contra [[Ash Ketchum|Ash]] y Hoopa contenido, adoptando libremente las formas de {{Imagen pop-up|imagen=P18 Kyurem Negro.png|tamaño=220px|ver=Kyurem negro}} y {{Imagen pop-up|imagen=P18 Kyurem Blanco.png|tamaño=220px|ver=Kyurem blanco}}.}}
+
+=== En otras animaciones ===
+{{Pokémon OAOA|TAV|01|Formas de Kyurem.png|Kyurem blanco y negro aparecen al final del tráiler animado de [[Pokémon Negro 2 y Pokémon Blanco 2|Pokémon Negro 2 y Blanco 2]], usando [[llama fusión]] y [[rayo fusión]].}}
+{{Pokémon OAOA|TAV|02|Kyurem.png|Kyurem aparece del techo de la cueva al final del tráiler animado de [[Pokémon Mundo misterioso: Portales al infinito]].}}
+{{Pokémon OAOA|GEN|14|Kyurem.png|Kyurem es capturado por el [[Equipo Plasma]] que, con la ayuda de [[Acromo]], usa su poder para congelar [[Ciudad Caolín]] desde la [[Fragata Plasma]].}}
+{{Pokémon OAOA|GEN|15|Kyurem blanco.png|Gracias a la [[punta ADN]], [[Ghechis]] fusiona a [[Reshiram]] con Kyurem para formar a Kyurem blanco.}}
+{{Pokémon OAOA|VHIGH|05|Kyurem Negro y Kyurem Blanco.png|Un Kyurem Negro y un Kyurem Blanco aparecen junto a [[Hatsune Miku]], representando a [[Pokémon Negro 2 y Pokémon Blanco 2]] como sus mascotas.}}
+
+=== En el manga ===
+{{Pokémon OAM|PMS526 Kyurem.png|526|Kyurem aparece por primera vez cuando {{PMS|Drayden/Lirio|{{NombreHaEs|Drayden|Lirio}}}} les habla a {{PMS|Cheren}} y {{PMS|Bianca/Bel|{{NombreHaEs|Bianca|Bel}}}} sobre el dragón original de la [[región]] de {{EnlaceHaEs|Teselia|Unova|Teselia}}.|AP= Kyurem de Zinzolin/Menek{{!}}{{NombreHaEs|Kyurem de Zinzolin|Kyurem de Menek}}}}
+{{Pokémon OAM2|MP18 legendario 3.png|MP18|Aparece siendo llamado por [[Hoopa (anime)|Hoopa]].}}
+
+=== En los videojuegos ===
+* En '''[[Pokémon Mundo misterioso: Portales al infinito]]''' Kyurem habita en el [[Gran Glaciar]]. Puede ver el futuro y por ello protege el [[Ente Gélido]].
+* En '''[[Pokémon Masters EX]]''', Kyurem forma una [[Pareja de compis]] con [[Ghechis (Masters EX)|Ghechis]] y Kyurem negro con [[N (Masters EX)|N (Traje S)]].
+
+<gallery widths="200px">
+Archivo:Cgear black kyurem.png|Fondo de Kyurem negro para el [[C-Gear]] en [[Pokémon Negro 2 y Pokémon Blanco 2|Pokémon Negro 2 y Blanco 2]].
+Archivo:Cgear whitekyurem.png|Fondo de Kyurem blanco para el C-Gear en Pokémon Negro 2 y Blanco 2.
+Archivo:Art Kyurem MM3D.png|Kyurem en [[Pokémon Mundo misterioso: Portales al infinito]].
+Archivo:Kyurem Masters.png|Kyurem en [[Pokémon Masters EX]].
+Archivo:Kyurem negro Masters.png|Kyurem negro en [[Pokémon Masters EX]].
+</gallery>
+
+==== En la [[Super Smash Bros. (serie)|serie Super Smash Bros.]] ====
+{{SmashPedia}}
+* En [[Super Smash Bros. para Nintendo 3DS y Wii U]] Kyurem aparece de las Poké Balls y Master Balls usando [[viento hielo]] y como trofeo.
+
+;:Descripción del trofeo: ''Dicen que Kyurem surgió de la separación de [[Reshiram]] y [[Zekrom]]. Su energía helada es tan poderosa que puede congelar su propio cuerpo. Cuando Kyurem ha acumulado suficiente energía, puede usar su [[Viento hielo|Viento Hielo]], lanzando espirales de frío a izquierda y derecha. Este ataque daña a los combatientes y luego los congela.''
+::*''NDS: Pokémon Negro 2 y Pokémon Blanco 2 (10/2012)''
+::*''N3DS: Pokémon X y Pokémon Y (10/2013)''
+
+<gallery widths="170px">
+Archivo:Kyurem en SSB4 Wii U.png|Kyurem usando viento hielo en SSB4.
+Archivo:Trofeo de Kyurem SSB4 (Wii U).png|Trofeo de Kyurem en SSB4 para Wii U.
+Archivo:Trofeo de Kyurem SSB4 (3DS).png|Trofeo de Kyurem en SSB4 para Nintendo 3DS.
+</gallery>
+
+=== En el JCC ===
+{{AP|Kyurem (TCG)}}
+
+== Imágenes ==
+<gallery widths="220px">
+Archivo:Artwork Pokémon legendarios P18.png|Ilustración de varios [[Pokémon legendario]]s aparecidos en la [[P18]].
+</gallery>
+
+== Curiosidades ==
+* Kyurem blanco y Kyurem negro fueron diseñados por [[Yusuke Ohmura]].
+*En los sprites frontales de la [[Quinta generación]] se observa como un ala es más grande que otra tal como debe de ser, mientras que los sprites traseros tiene ambas alas de el mismo tamaño
+
+== En otros idiomas ==
+*'''Alemán:''' Kyurem
+*'''Chino simplificado:''' {{idioma|zh|酋雷姆|Qiúléimǔ}}
+*'''Chino tradicional:''' {{idioma|zh|酋雷姆|Yàuhlèuihmóuh}}
+*'''Coreano:''' {{idioma|ko|큐레무|Kyurem}}
+*'''Francés:''' Kyurem
+*'''Italiano:''' Kyurem
+
+{{Legendario}}
+
+[[Categoría:Pokémon con diferentes formas]]
+
+[[de:Kyurem]]
+[[en:Kyurem (Pokémon)]]
+[[fr:Kyurem]]
+[[it:Kyurem]]
+[[ja:キュレム]]
+[[zh:酋雷姆]]

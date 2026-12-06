@@ -1,0 +1,2075 @@
+__FORCETOC__
+{{Listas de MT por generación|DP}}
+Esta es una lista de las '''[[MT|máquinas técnicas]]''' ('''MT''' abreviado, '''''Technical Machines''''', '''''TM''''' abreviado, en inglés) presentes en los videojuegos de Pokémon de la [[cuarta generación]]. Esta se divide en [[Pokémon Diamante y Pokémon Perla|Pokémon Diamante, Pokémon Perla]], [[Pokémon Platino]], [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver]].
+
+Hay un total de 92 máquinas técnicas en esta generación, con la inclusión de 42 nuevas sobre las 50 del resto.
+
+== Lista ==
+En la cuarta generación, los movimientos de las MT son afines a todos los videojuegos, pero no su obtención.
+
+=== Pokémon Diamante, Pokémon Perla y Pokémon Platino ===
+Máquinas técnicas según su disposición en Pokémon Diamante, Pokémon Perla y Pokémon Platino.
+
+{| class="sortable tablaobjeto tablaobjetomt" align="center" style="width: 100%;"
+! class="celdaobjetoesquina unsortable" width="5px" style="border-right: 0; border-bottom: 0;" | 
+! class="celdaobjeto" style="width: 5%" | №
+! class="celdaobjeto" style="width: 10%" | Movimiento
+! class="celdaobjeto" style="width: 5%" | Tipo
+! class="celdaobjeto" style="width: 5%" | Clase
+! class="celdaobjeto" style="width: 5%" | PP
+! class="celdaobjeto" style="width: 5%" | Pot.
+! class="celdaobjeto" style="width: 5%" | Pre.
+! class="celdaobjeto unsortable" style="width: 40%;" | Descripción
+! class="celdaobjeto unsortable" | Obtención
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo lucha (III-V).png|link=MT01]] [[MT01]]
+! class="celdaobjeto" | [[Puño certero]]
+| {{t|lucha|DP}}
+| {{clase|físico|HGSS}}
+| 20
+| 150
+| 100%
+| En el primer turno fija el blanco y en el segundo golpea, pero si el rival realiza un ataque que dañe mientras apunta, el puñetazo no saldrá.
+| [[Puerta Pirita]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo dragón (III-V).png|link=MT02]] [[MT02]]
+! class="celdaobjeto" | [[Garra dragón]]
+| {{t|dragón|DP}}
+| {{clase|físico|HGSS}}
+| 15
+| 80
+| 100%
+| Araña al rival con garras afiladas
+| [[Monte Corona]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo agua (III-V).png|link=MT03]] [[MT03]]
+! class="celdaobjeto" | [[Hidropulso]]
+| {{t|agua|DP}}
+| {{clase|especial|HGSS}}
+| 20
+| 60
+| 100%
+| Ondas ultrasónicas que tienen la probabilidad de 1 entre 5 de confundir al rival.
+| [[Senda Desolada]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo psíquico (III-V).png|link=MT04]] [[MT04]]
+! class="celdaobjeto" | [[Paz mental]]
+| {{t|psíquico|DP}}
+| {{clase|estado|HGSS}}
+| 20
+| -
+| -
+| Sube 1 nivel el [[ataque especial]] y la [[defensa especial]] con concentración.
+| [[Torre Batalla (cuarta generación)|Torre Batalla]] (48 PB)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT05]] [[MT05]]
+! class="celdaobjeto" | [[Rugido]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 20
+| -
+| 100%
+| Si el rival es un Pokémon salvaje, lo ahuyenta y termina el combate. Si es un duelo oficial, cambia de oponente. Siempre ataca el último.
+| [[Ruta 213]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo veneno (III-V).png|link=MT06]] [[MT06]]
+! class="celdaobjeto" | [[Tóxico]]
+| {{t|veneno|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| 85%
+| Movimiento que envenena gravemente al blanco. La cantidad de daño por el veneno aumenta cada turno.
+| [[Ruta 212]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo hielo (III-V).png|link=MT07]] [[MT07]]
+! class="celdaobjeto" | [[Granizo]]
+| {{t|hielo|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| -
+| Tormenta de granizo que dura 5 turnos y que quita por turno 1/16 de los [[Puntos de salud|PS]] máximos de ambos combatientes. No afecta a los Pokémon de tipo hielo.
+| [[Ruta 217]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo lucha (III-V).png|link=MT08]] [[MT08]]
+! class="celdaobjeto" | [[Corpulencia]]
+| {{t|lucha|DP}}
+| {{clase|estado|HGSS}}
+| 20
+| -
+| -
+| Robustece el cuerpo para subir 1 nivel el [[Ataque (estadística)|ataque]] y la [[defensa]].
+| [[Torre Batalla]] (48 PB)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo planta (III-V).png|link=MT09]] [[MT09]]
+! class="celdaobjeto" | [[Recurrente]]
+| {{t|planta|DP}}
+| {{clase|físico|HGSS}}
+| 30
+| 10
+| 100%
+| Dispara de 2 a 5 ráfagas consecutivas de semillas.
+| [[Ruta 204]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT10]] [[MT10]]
+! class="celdaobjeto" | [[Poder oculto]]
+| {{t|normal|DP}}
+| {{clase|especial|HGSS}}
+| 15
+| -
+| 100%
+| Movimiento peculiar que cambia el tipo y el poder según los genes del Pokémon que lo usa.
+| [[Ciudad Jubileo#Dojo PKMN|Dojo PKMN (Ciudad Jubileo)]]{{sup/4|DP}}<br/>[[Casino de Ciudad Rocavelo]]{{sup/4|Pt}}
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo fuego (III-V).png|link=MT11]] [[MT11]]
+! class="celdaobjeto" | [[Día soleado]]
+| {{t|fuego|DP}}
+| {{clase|estado|HGSS}}
+| 5
+| -
+| -
+| Sube los ataques de [[tipo fuego]] durante 5 turnos y reduce a la mitad el poder de los ataques [[tipo agua]]. Evita la congelación.
+| [[Ruta 212]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo siniestro (III-V).png|link=MT12]] [[MT12]]
+! class="celdaobjeto" | [[Mofa]]
+| {{t|siniestro|DP}}
+| {{clase|estado|HGSS}}
+| 20
+| -
+| 100%
+| Anula en el rival los movimientos que no causan daño y hace que sólo use ataques. Dura 2 turnos.
+| [[Ruta 211]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo hielo (III-V).png|link=MT13]] [[MT13]]
+! class="celdaobjeto" | [[Rayo hielo]]
+| {{t|hielo|DP}}
+| {{clase|especial|HGSS}}
+| 10
+| 95
+| 100%
+| Rayo de hielo que tiene la probabilidad de 1 entre 10 de congelar al oponente.
+| [[Ruta 216]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo hielo (III-V).png|link=MT14]] [[MT14]]
+! class="celdaobjeto" | [[Ventisca]]
+| {{t|hielo|DP}}
+| {{clase|especial|HGSS}}
+| 5
+| 120
+| 70%
+| Tormenta de hielo que tiene la probabilidad de 1 entre 10 de congelar al objetivo.
+| [[Lago Agudeza]],<br />[[Centro Comercial de Ciudad Rocavelo|Centro Comercial]] (5500{{PM}})
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT15]] [[MT15]]
+! class="celdaobjeto" | [[Hiperrayo]]
+| {{t|normal|DP}}
+| {{clase|especial|HGSS}}
+| 5
+| 150
+| 90%
+| Es eficaz, pero deja inmóvil al atacante 1 turno después de atacar.
+| [[Centro Comercial de Ciudad Rocavelo|Centro Comercial]] (7500{{PM}})
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo psíquico (III-V).png|link=MT16]] [[MT16]]
+! class="celdaobjeto" | [[Pantalla de luz]]
+| {{t|psíquico|DP}}
+| {{clase|estado|HGSS}}
+| 30
+| -
+| -
+| Una barrera que reduce a la mitad el daño de los ataques especiales del rival durante 5 turnos. Beneficia a todo el equipo Pokémon.
+| [[Centro Comercial de Ciudad Rocavelo|Centro Comercial]] (2000{{PM}})
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT17]] [[MT17]]
+! class="celdaobjeto" | [[Protección]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| -
+| Frustra por completo el ataque del oponente. Si se usa de forma continuada, pierde efectividad.
+| [[Centro Comercial de Ciudad Rocavelo|Centro Comercial]] (2000{{PM}})
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo agua (III-V).png|link=MT18]] [[MT18]]
+! class="celdaobjeto" | [[Danza lluvia]]
+| {{t|agua|DP}}
+| {{clase|estado|HGSS}}
+| 5
+| -
+| -
+| Refuerza los ataques de [[tipo agua]] durante 5 turnos y reduce a la mitad el poder de los ataques [[tipo fuego]]. El Trueno pega siempre.
+| [[Ruta 223]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo planta (III-V).png|link=MT19]] [[MT19]]
+! class="celdaobjeto" | [[Gigadrenado]]
+| {{t|planta|DP}}
+| {{clase|especial|HGSS}}
+| 10
+| 60
+| 100%
+| Absorbe la mitad de los [[PS]] del daño producido al rival.
+| [[Ruta 209]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT20]] [[MT20]]
+! class="celdaobjeto" | [[Velo sagrado]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 25
+| -
+| -
+| Fuerza mística que evita problemas de estado durante 5 turnos.
+| [[Centro Comercial de Ciudad Rocavelo|Centro Comercial]] (2000{{PM}})
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT21]] [[MT21]]
+! class="celdaobjeto" | [[Frustración]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| 20
+| -
+| 100%
+| Es más fuerte si no se aprecia al [[entrenador Pokémon]].
+| [[Edificio del Equipo Galaxia en Ciudad Rocavelo|Edificio Galaxia en Rocavelo]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo planta (III-V).png|link=MT22]] [[MT22]]
+! class="celdaobjeto" | [[Rayo solar]]
+| {{t|planta|DP}}
+| {{clase|especial|HGSS}}
+| 10
+| 120
+| 100%
+| 1er turno: absorbe luz. 2.°: ataca. No es necesario cargar si hace sol. Tiene la mitad de poder si llueve.
+| [[Centro Comercial de Ciudad Rocavelo|Centro Comercial]] (3000{{PM}})
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo acero (III-V).png|link=MT23]] [[MT23]]
+! class="celdaobjeto" | [[Cola férrea]]
+| {{t|acero|DP}}
+| {{clase|físico|HGSS}}
+| 15
+| 100
+| 75%
+| Ataca con una cola férrea y tiene la probabilidad de 1 entre 3 de reducir 1 nivel la [[defensa]] del rival.
+| [[Isla Hierro]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo eléctrico (III-V).png|link=MT24]] [[MT24]]
+! class="celdaobjeto" | [[Rayo]]
+| {{t|eléctrico|DP}}
+| {{clase|especial|HGSS}}
+| 15
+| 95
+| 100%
+| Duro ataque eléctrico que tiene la probabilidad de 1 entre 10 de paralizar al objetivo.
+| [[Valle Eólico]] (Generador)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo eléctrico (III-V).png|link=MT25]] [[MT25]]
+! class="celdaobjeto" | [[Trueno]]
+| {{t|eléctrico|DP}}
+| {{clase|especial|HGSS}}
+| 10
+| 120
+| 70%
+| Un estruendo que tiene la probabilidad de 1 entre 10 de paralizar al blanco. Golpea incluso a Pokémon en Vuelo. Si llueve, da seguro. La precisión baja si hace sol.
+| [[Lago Valor]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo tierra (III-V).png|link=MT26]] [[MT26]]
+! class="celdaobjeto" | [[Terremoto]]
+| {{t|tierra|DP}}
+| {{clase|físico|HGSS}}
+| 10
+| 100
+| 100%
+| Fuerte, pero inútil contra voladores. Duplica el poder en Pokémon que usen Excavar.
+| [[Cueva Extravío (Sinnoh)|Cueva Extravío]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT27]] [[MT27]]
+! class="celdaobjeto" | [[Retribución]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| 20
+| -
+| 100%
+| Ataque que aumenta su poder si el usuario está feliz con su [[entrenador Pokémon]].
+| [[Torre Perdida]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo tierra (III-V).png|link=MT28]] [[MT28]]
+! class="celdaobjeto" | [[Excavar]]
+| {{t|tierra|DP}}
+| {{clase|físico|HGSS}}
+| 10
+| 80
+| 100%
+| 1er turno: cava. 2.°: ataca. Fuera del combate permite huir de cuevas.
+| [[Ruta 214]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo psíquico (III-V).png|link=MT29]] [[MT29]]
+! class="celdaobjeto" | [[Psíquico]]
+| {{t|psíquico|DP}}
+| {{clase|especial|HGSS}}
+| 10
+| 90
+| 100%
+| Fuerte ataque psíquico. Tiene la probabilidad de 1 entre 10 de reducir 1 nivel la [[defensa especial]] del rival.
+| [[Ruta 211]]; [[Casino de Ciudad Rocavelo]] (10000 fichas)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo fantasma (III-V).png|link=MT30]] [[MT30]]
+! class="celdaobjeto" | [[Bola sombra]]
+| {{t|fantasma|DP}}
+| {{clase|especial|HGSS}}
+| 15
+| 80
+| 100%
+| Lanza una bola negra con la probabilidad de 1 entre 5 de reducir 1 nivel la [[defensa especial]] del objetivo.
+| [[Ruta 210]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo lucha (III-V).png|link=MT31]] [[MT31]]
+! class="celdaobjeto" | [[Demolición]]
+| {{t|lucha|DP}}
+| {{clase|físico|HGSS}}
+| 15
+| 75
+| 100%
+| Destruye barreras como Reflejo y Pantalla de luz y además causa daño.
+| [[Puerta Pirita]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT32]] [[MT32]]
+! class="celdaobjeto" | [[Doble equipo]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 15
+| -
+| -
+| Aumenta 1 nivel la [[evasión]].
+| [[Cueva Extravío (Sinnoh)|Cueva Extravío]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo psíquico (III-V).png|link=MT33]] [[MT33]]
+! class="celdaobjeto" | [[Reflejo]]
+| {{t|psíquico|DP}}
+| {{clase|estado|HGSS}}
+| 20
+| -
+| -
+| Pared de luz que reduce a la mitad el poder de los ataques físicos del rival durante 5 turnos. Beneficia a todo el equipo Pokémon.
+| [[Centro Comercial de Ciudad Rocavelo|Centro Comercial]] (2000{{PM}})
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo eléctrico (III-V).png|link=MT34]] [[MT34]]
+! class="celdaobjeto" | [[Onda voltio]]
+| {{t|eléctrico|DP}}
+| {{clase|especial|HGSS}}
+| 20
+| 60
+| -
+| Ataque eléctrico muy rápido que pega siempre.
+| [[Ruta 215]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo fuego (III-V).png|link=MT35]] [[MT35]]
+! class="celdaobjeto" | [[Lanzallamas]]
+| {{t|fuego|DP}}
+| {{clase|especial|HGSS}}
+| 15
+| 95
+| 100%
+| Fuerte ataque que tiene la probabilidad de 1 entre 10 de quemar al objetivo.
+| [[Forja Fuego]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo veneno (III-V).png|link=MT36]] [[MT36]]
+! class="celdaobjeto" | [[Bomba lodo]]
+| {{t|veneno|DP}}
+| {{clase|especial|HGSS}}
+| 10
+| 90
+| 100%
+| Explosión de lodo que tiene la probabilidad de 1 entre 3 de envenenar al objetivo.
+| [[Edificio del Equipo Galaxia en Ciudad Rocavelo|Edificio Galaxia Rocavelo]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo roca (III-V).png|link=MT37]] [[MT37]]
+! class="celdaobjeto" | [[Tormenta arena]]
+| {{t|roca|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| -
+| Tormenta de arena que dura 5 turnos quitando a ambos combatientes 1/16 de los [[PS]] máximos por turno. No afecta a Pokémon de [[tipo acero]], [[Tipo roca|roca]] y [[Tipo tierra|tierra]].
+| [[Ruta 228]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo fuego (III-V).png|link=MT38]] [[MT38]]
+! class="celdaobjeto" | [[Llamarada]]
+| {{t|fuego|DP}}
+| {{clase|especial|HGSS}}
+| 5
+| 120
+| 85%
+| Llama que lo chamusca todo. La probabilidad de quemar al objetivo es de 1 entre 10.
+| [[Lago Veraz]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo roca (III-V).png|link=MT39]] [[MT39]]
+! class="celdaobjeto" | [[Tumba rocas]]
+| {{t|roca|DP}}
+| {{clase|físico|HGSS}}
+| 10
+| 50
+| 80%
+| Tira rocas al rival, lo para y suele bajarle 1 nivel la [[velocidad]].
+| [[Senda Desolada]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo volador (III-V).png|link=MT40]] [[MT40]]
+! class="celdaobjeto" | [[Golpe aéreo]]
+| {{t|volador|DP}}
+| {{clase|físico|HGSS}}
+| 20
+| 60
+| -
+| Ataque tremendamente rápido que no falla.
+| [[Ruta 213]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo siniestro (III-V).png|link=MT41]] [[MT41]]
+! class="celdaobjeto" | [[Tormento]]
+| {{t|siniestro|DP}}
+| {{clase|estado|HGSS}}
+| 15
+| -
+| 100%
+| Agobia e impide el uso reiterado de un ataque.
+| [[Calle Victoria (Sinnoh)|Calle Victoria]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT42]] [[MT42]]
+! class="celdaobjeto" | [[Imagen]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| 20
+| 70
+| 100%
+| Dobla el [[Ataque (estadística)|ataque]] si el usuario está envenenado, paralizado o quemado.
+| [[Zona Descanso]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT43]] [[MT43]]
+! class="celdaobjeto" | [[Daño secreto]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| 20
+| 70
+| 100%
+| Tiene la probabilidad de 1 entre 3 de causar en el rival un efecto adicional dependiendo del terreno. Fuera del combate accede a una [[base secreta]].
+| [[Plaza Amistad]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo psíquico (III-V).png|link=MT44]] [[MT44]]
+! class="celdaobjeto" | [[Descanso]]
+| {{t|psíquico|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| -
+| Duerme durante 2 turnos para curar problemas de estado.
+| [[Casino de Ciudad Rocavelo]] (6000 fichas)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT45]] [[MT45]]
+! class="celdaobjeto" | [[Atracción]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 15
+| -
+| 100%
+| Reduce a la mitad la posibilidad de que el enemigo ataque si éste es del sexo opuesto al del usuario.
+| [[Plaza Amistad]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo siniestro (III-V).png|link=MT46]] [[MT46]]
+! class="celdaobjeto" | [[Ladrón]]
+| {{t|siniestro|DP}}
+| {{clase|físico|HGSS}}
+| 10
+| 40
+| 100%
+| Puede quitarle al rival el objeto que lleve, siempre y cuando el atacante no tenga equipado nada.
+| [[Ciudad Vetusta]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo acero (III-V).png|link=MT47]] [[MT47]]
+! class="celdaobjeto" | [[Ala de acero]]
+| {{t|acero|DP}}
+| {{clase|físico|HGSS}}
+| 25
+| 70
+| 90%
+| Alas rígidas que golpean al rival. Tiene la probabilidad de 1 entre 10 de subir 1 nivel la [[defensa]] del usuario.
+| [[Ruta 209]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo psíquico (III-V).png|link=MT48]] [[MT48]]
+! class="celdaobjeto" | [[Intercambio]]
+| {{t|psíquico|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| 100%
+| Intercambia la [[habilidad]] con el Pokémon rival.
+| [[Ciudad Canal]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo siniestro (III-V).png|link=MT49]] [[MT49]]
+! class="celdaobjeto" | [[Robo]]
+| {{t|siniestro|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| 100%
+| Roba el efecto del ataque que el rival use después.
+| [[Edificio del Equipo Galaxia en Ciudad Rocavelo|Edificio Galaxia Rocavelo]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo fuego (III-V).png|link=MT50]] [[MT50]]
+! class="celdaobjeto" | [[Sofoco]]
+| {{t|fuego|DP}}
+| {{clase|especial|HGSS}}
+| 5
+| 140
+| 90%
+| Ataque en toda regla que baja 2 niveles el [[ataque especial]] del usuario.
+| [[Montaña Dura]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo volador (III-V).png|link=MT51]] [[MT51]]
+! class="celdaobjeto" | [[Respiro]]
+| {{t|volador|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| -
+| Reposa en el suelo recuperando la mitad de sus [[Puntos de salud|PS]].
+| [[Ruta 210]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo lucha (III-V).png|link=MT52]] [[MT52]]
+! class="celdaobjeto" | [[Onda certera]]
+| {{t|lucha|DP}}
+| {{clase|especial|HGSS}}
+| 5
+| 120
+| 70%
+| Quien lo usa ataca con toda su energía. También pude bajar la [[defensa especial]] del enemigo si lo alcanza
+| [[Centro Comercial de Ciudad Rocavelo|Centro Comercial]] (5500{{PM}})
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo planta (III-V).png|link=MT53]] [[MT53]]
+! class="celdaobjeto" | [[Energibola]]
+| {{t|planta|DP}}
+| {{clase|especial|HGSS}}
+| 10
+| 80
+| 100%
+| El usuario toma poder de la naturaleza y la dispara hacia el enemigo. Puede bajar la [[defensa especial]] del enemigo.
+| [[Ruta 226]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT54]] [[MT54]]
+! class="celdaobjeto" | [[Falsotortazo]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| 40
+| 40
+| 100%
+| Deja al menos 1 [[Puntos de salud|PS]] al enemigo.
+| [[Centro Comercial de Ciudad Rocavelo|Centro Comercial]] (2000{{PM}})
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo agua (III-V).png|link=MT55]] [[MT55]]
+! class="celdaobjeto" | [[Salmuera]]
+| {{t|agua|DP}}
+| {{clase|especial|HGSS}}
+| 10
+| 65
+| 100%
+| Si los PS del oponente son menores de la mitad, este ataque golpea con doble poder.
+| [[Gimnasio de Ciudad Pradera]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo siniestro (III-V).png|link=MT56]] [[MT56]]
+! class="celdaobjeto" | [[Lanzamiento]]
+| {{t|siniestro|DP}}
+| {{clase|físico|HGSS}}
+| 10
+| -
+| 100%
+| Lanza el objeto que lleva equipado el usuario.
+| Un hombre en una casa de la [[ruta 222]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo eléctrico (III-V).png|link=MT57]] [[MT57]]
+! class="celdaobjeto" | [[Rayo carga]]
+| {{t|eléctrico|DP}}
+| {{clase|especial|HGSS}}
+| 10
+| 50
+| 90%
+| El usuario ataca con una carga eléctrica, además puede usar cualquier ataque eléctrico para subir su [[ataque especial]].
+| [[Gimnasio de Ciudad Marina]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT58]] [[MT58]]
+! class="celdaobjeto" | [[Aguante]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| 100%
+| Siempre deja al menos 1 [[PS]] al usuario.
+| [[Casino de Ciudad Rocavelo]] (2000 fichas)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo dragón (III-V).png|link=MT59]] [[MT59]]
+! class="celdaobjeto" | [[Pulso dragón]]
+| {{t|dragón|DP}}
+| {{clase|especial|HGSS}}
+| 10
+| 90
+| 100%
+| Ataca al enemigo con una onda expansiva que se genera en la boca de quien lo usa.
+| [[Calle Victoria (Sinnoh)|Calle Victoria]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo lucha (III-V).png|link=MT60]] [[MT60]]
+! class="celdaobjeto" | [[Puño drenaje]]
+| {{t|lucha|DP}}
+| {{clase|físico|HGSS}}
+| 5
+| 60
+| 100%
+| Un golpe que drena energía. El Pokémon recupera la mitad de los [[Puntos de salud|PS]] arrebatados del rival.
+| [[Gimnasio de Ciudad Rocavelo]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo fuego (III-V).png|link=MT61]] [[MT61]]
+! class="celdaobjeto" | [[Fuego fatuo]]
+| {{t|fuego|DP}}
+| {{clase|estado|HGSS}}
+| 15
+| -
+| 75%
+| Ataque que consiste en quemar al enemigo.
+| [[Torre Batalla]] (32PB)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo bicho (III-V).png|link=MT62]] [[MT62]]
+! class="celdaobjeto" | [[Viento plata]]
+| {{t|bicho|DP}}
+| {{clase|especial|HGSS}}
+| 5
+| 60
+| 100%
+| Ataca al enemigo con un vendaval de polvo de escamas. Puede subir todas las características de quien lo usa.
+| [[Ruta 212]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo siniestro (III-V).png|link=MT63]] [[MT63]]
+! class="celdaobjeto" | [[Embargo]]
+| {{t|siniestro|DP}}
+| {{clase|estado|HGSS}}
+| 15
+| -
+| 100%
+| Impide que el rival use el objeto que lleva y que su entrenador use objetos en él.
+| Al hablar con un hombre en [[Ciudad Rocavelo]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT64]] [[MT64]]
+! class="celdaobjeto" | [[Explosión]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| 5
+| 250
+| 100%
+| Es muy potente, pero el usuario cae debilitado.
+| Como recompensa por ganar 10 veces seguidas en la máquina del [[Casino de Ciudad Rocavelo]]{{sup/4|DP}}<br/>Mediante la vendedora de fichas{{sup/4|Pt}}
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo fantasma (III-V).png|link=MT65]] [[MT65]]
+! class="celdaobjeto" | [[Garra umbría]]
+| {{t|fantasma|DP}}
+| {{clase|físico|HGSS}}
+| 15
+| 70
+| 100%
+| Quien lo usa ataca con una afilada garra de sombras. Su índice de golpe crítico es muy alto.
+| [[Gimnasio de Ciudad Corazón]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo siniestro (III-V).png|link=MT66]] [[MT66]]
+! class="celdaobjeto" | [[Vendetta]]
+| {{t|siniestro|DP}}
+| {{clase|físico|HGSS}}
+| 10
+| 50
+| 100%
+| Quien lo usa se carga de energía y luego ataca. Y si ataca después del enemigo, dobla el ataque.
+| [[Ruta 215]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT67]] [[MT67]]
+! class="celdaobjeto" | [[Reciclaje]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| 100%
+| Recicla un objeto de un solo uso.
+| Te lo da una anciana en [[Ciudad Vetusta]].
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT68]] [[MT68]]
+! class="celdaobjeto" | [[Gigaimpacto]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| 5
+| 150
+| 90%
+| Golpe devastador que hace descansar al siguiente turno.
+| [[Casino de Ciudad Rocavelo]] (20000 fichas)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo roca (III-V).png|link=MT69]] [[MT69]]
+! class="celdaobjeto" | [[Pulimento]]
+| {{t|roca|DP}}
+| {{clase|estado|HGSS}}
+| 20
+| -
+| 
+| Incrementa la [[velocidad]] en 2 niveles.
+| [[Monte Corona]] (PB)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT70]] [[MT70]]
+! class="celdaobjeto" | [[Destello]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 20
+| -
+| 100%
+| Lanza una luz cegadora que reduce la precisión del enemigo. También puede usarse para iluminar cuevas.
+| [[Puerta Pirita]] (S1)<br />[[Centro Comercial de Ciudad Rocavelo|Centro Comercial]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo roca (III-V).png|link=MT71]] [[MT71]]
+! class="celdaobjeto" | [[Roca afilada]]
+| {{t|roca|DP}}
+| {{clase|físico|HGSS}}
+| 5
+| 100
+| 80%
+| Apuñala al enemigo desde abajo con una piedra filada. Su índice de golpe crítico es muy alto.
+| [[Calle Victoria (Sinnoh)|Calle Victoria]] (P1)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo hielo (III-V).png|link=MT72]] [[MT72]]
+! class="celdaobjeto" | [[Alud]]
+| {{t|hielo|DP}}
+| {{clase|físico|HGSS}}
+| 10
+| 60
+| 100%
+| Un movimiento de ataque que inflige el doble de daño si quien lo usa ha sido herido por el enemigo en ese turno.
+| [[Gimnasio de Ciudad Puntaneva]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo eléctrico (III-V).png|link=MT73]] [[MT73]]
+! class="celdaobjeto" | [[Onda trueno]]
+| {{t|eléctrico|DP}}
+| {{clase|estado|HGSS}}
+| 20
+| -
+| 100%
+| Débil descarga eléctrica que se lanza contra el enemigo y causa parálisis si es certera.
+| [[Torre Batalla]] (32PB)/[[Frente Batalla (cuarta generación)|Frente Batalla]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo acero (III-V).png|link=MT74]] [[MT74]]
+! class="celdaobjeto" | [[Giro bola]]
+| {{t|acero|DP}}
+| {{clase|físico|HGSS}}
+| 5
+| -
+| 100%
+| Quien lo usa ataca al enemigo como un remolino. Cuanto más lento sea quien lo usa, más daño causa.
+| [[Casino de Ciudad Rocavelo]] (por 15000 fichas)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT75]] [[MT75]]
+! class="celdaobjeto" | [[Danza espada]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 30
+| -
+| 100%
+| Danza frenética que eleva el espíritu combativo. Aumenta drásticamente el ataque de quien lo usa.
+| Como premio en el [[Casino de Ciudad Rocavelo]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo roca (III-V).png|link=MT76]] [[MT76]]
+! class="celdaobjeto" | [[Trampa rocas]]
+| {{t|roca|DP}}
+| {{clase|estado|HGSS}}
+| 20
+| -
+| -
+| Tiende una trampa de piedras que rodean al enemigo. Daña a los rivales que se incorporen al combate.
+| [[Gimnasio de Ciudad Pirita]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT77]] [[MT77]]
+! class="celdaobjeto" | [[Más psique]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| -
+| Quien lo usa se hipnotiza y copia cualquier cambio que haya en las características de su rival.
+| Te la da una [[Entrenador guay|entrenadora guay]] en la [[ruta 211]] (a la izquierda de [[Pueblo Caelestis]])
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT78]] [[MT78]]
+! class="celdaobjeto" | [[Seducción]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 20
+| -
+| 100%
+| Si el enemigo es del sexo opuesto, su [[ataque especial]] caerá drásticamente.
+| [[Calle Victoria (Sinnoh)|Calle Victoria]], [[ruta 204]] (usando corte)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo siniestro (III-V).png|link=MT79]] [[MT79]]
+! class="celdaobjeto" | [[Pulso umbrío]]
+| {{t|siniestro|DP}}
+| {{clase|especial|HGSS}}
+| 15
+| 80
+| 100%
+| Quien lo usa desprende una terrible aura imbuida de pensamientos oscuros. Puede hacer retroceder al objetivo.
+| [[Calle Victoria (Sinnoh)|Calle Victoria]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo roca (III-V).png|link=MT80]] [[MT80]]
+! class="celdaobjeto" | [[Avalancha]]
+| {{t|roca|DP}}
+| {{clase|físico|HGSS}}
+| 10
+| 75
+| 90%
+| Arroja grandes rocas contra el enemigo para infligir daño. También puede hacer retroceder al objetivo.
+| [[Monte Corona]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo bicho (III-V).png|link=MT81]] [[MT81]]
+! class="celdaobjeto" | [[Tijera X]]
+| {{t|bicho|DP}}
+| {{clase|físico|HGSS}}
+| 15
+| 80
+| 100%
+| Ataca al enemigo con cuchillas o garras que se cruzan a modo de tijera.
+| [[Ruta 221]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT82]] [[MT82]]
+! class="celdaobjeto" | [[Sonámbulo]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| 100%
+| Quien lo usa mientras duerme utiliza al azar uno de los movimientos que ha aprendido.
+| [[Ruta 205]] (zona intermedia)
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT83]] [[MT83]]
+! class="celdaobjeto" | [[Don natural]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| 15
+| -
+| 100%
+| Quien lo usa, extrae la energía de la baya que lleva para atacar. La potencia y el efecto depende del tipo de baya.
+| [[Centro Comercial de Ciudad Rocavelo|Centro Comercial]] (2000{{PM}})
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo veneno (III-V).png|link=MT84]] [[MT84]]
+! class="celdaobjeto" | [[Puya nociva]]
+| {{t|veneno|DP}}
+| {{clase|físico|HGSS}}
+| 20
+| 80
+| 100%
+| Ataca al enemigo con un tentáculo o brazo impregnado de veneno y puede llegar a envenenarlo.
+| [[Ruta 212]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo psíquico (III-V).png|link=MT85]] [[MT85]]
+! class="celdaobjeto" | [[Come sueños]]
+| {{t|psíquico|DP}}
+| {{clase|especial|HGSS}}
+| 15
+| 100
+| 100%
+| Si el enemigo esta dormido, hace daño y el usuario recupera PS.
+| [[Lago Valor]], usando treparrocas al lado de una casa con una mujer
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo planta (III-V).png|link=MT86]] [[MT86]]
+! class="celdaobjeto" | [[Hierba lazo]]
+| {{t|planta|DP}}
+| {{clase|especial|HGSS}}
+| 20
+| -
+| 100%
+| Daña más cuanto mas pese el enemigo.
+| [[Gimnasio de Ciudad Vetusta]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT87]] [[MT87]]
+! class="celdaobjeto" | [[Contoneo]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 15
+| -
+| 90%
+| Confunde al enemigo, pero sube mucho su ataque.
+| [[Mansión Pokémon (Sinnoh)|Mansión Pokémon]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo volador (III-V).png|link=MT88]] [[MT88]]
+! class="celdaobjeto" | [[Picoteo]]
+| {{t|volador|DP}}
+| {{clase|físico|HGSS}}
+| 20
+| 60
+| 100%
+| El usuario picotea la baya que el enemigo lleva equipada y toma sus efectos.
+| [[Pueblo Aromaflor]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo bicho (III-V).png|link=MT89]] [[MT89]]
+! class="celdaobjeto" | [[Ida y vuelta]]
+| {{t|bicho|DP}}
+| {{clase|físico|HGSS}}
+| 20
+| 70
+| 100%
+| El usuario ataca y es relevado inmediatamente después.
+| Al sur de [[Ciudad Canal]] usando surf donde están los barcos
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT90]] [[MT90]]
+! class="celdaobjeto" | [[Sustituto]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| -
+| Crea un señuelo con 1/4 de los [[Puntos de salud|PS]] máximos del usuario.
+| [[Casino de Ciudad Rocavelo]]<br />[[Vieja Mansión]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo acero (III-V).png|link=MT91]] [[MT91]]
+! class="celdaobjeto" | [[Foco resplandor]]
+| {{t|acero|DP}}
+| {{clase|especial|HGSS}}
+| 10
+| 80
+| 100%
+| Quien lo usa concentra toda su energía lumínica y la libera en un solo ataque. Puede reducir la [[defensa especial]] del rival.
+| [[Gimnasio de Ciudad Canal]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo psíquico (III-V).png|link=MT92]] [[MT92]]
+! class="celdaobjeto" | [[Espacio raro]]
+| {{t|psíquico|DP}}
+| {{clase|estado|HGSS}}
+| 5
+| -
+| -
+| Distorsiona el espacio de forma que los Pokémon más lentos consiguen moverse en primer lugar durante cinco turnos.
+| [[Orilla Valor]]
+|}
+
+{{Volver arriba|DP}}
+
+=== Pokémon Oro HeartGold y Pokémon Plata SoulSilver ===
+Máquinas técnicas según su disposición en Pokémon Oro HeartGold y Pokémon Plata SoulSilver.
+
+{| class="sortable tablaobjeto tablaobjetomt" align="center" style="width: 100%;"
+! class="celdaobjetoesquina unsortable" width="5px" style="border-right: 0; border-bottom: 0;" | 
+! class="celdaobjeto" style="width: 5%" | №
+! class="celdaobjeto" style="width: 10%" | Movimiento
+! class="celdaobjeto" style="width: 5%" | Tipo
+! class="celdaobjeto" style="width: 5%" | Clase
+! class="celdaobjeto" style="width: 5%" | PP
+! class="celdaobjeto" style="width: 5%" | Pot.
+! class="celdaobjeto" style="width: 5%" | Pre.
+! class="celdaobjeto unsortable" style="width: 40%;" | Descripción
+! class="celdaobjeto unsortable" | Obtención
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo lucha (III-V).png|link=MT01]] [[MT01]]
+! class="celdaobjeto" | [[Puño certero]]
+| {{t|lucha|DP}}
+| {{clase|físico|HGSS}}
+| 20
+| 150
+| 100%
+| En el primer turno fija el blanco y en el segundo golpea, pero si el rival realiza un ataque que dañe mientras apunta, el puñetazo no saldrá.
+| [[Gimnasio de Ciudad Orquídea]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo dragón (III-V).png|link=MT02]] [[MT02]]
+! class="celdaobjeto" | [[Garra dragón]]
+| {{t|dragón|DP}}
+| {{clase|físico|HGSS}}
+| 15
+| 80
+| 100%
+| Araña al rival con garras afiladas
+| [[Ruta 27 (Kanto)|Ruta 27]], domingos. lotería de [[Ciudad Trigal]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo agua (III-V).png|link=MT03]] [[MT03]]
+! class="celdaobjeto" | [[Hidropulso]]
+| {{t|agua|DP}}
+| {{clase|especial|HGSS}}
+| 20
+| 60
+| 100%
+| Ondas ultrasónicas que tienen la probabilidad de 1 entre 5 de confundir al rival.
+| [[Gimnasio de Ciudad Celeste]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo psíquico (III-V).png|link=MT04]] [[MT04]]
+! class="celdaobjeto" | [[Paz mental]]
+| {{t|psíquico|DP}}
+| {{clase|estado|HGSS}}
+| 20
+| -
+| -
+| Sube 1 nivel el [[ataque especial]] y la [[defensa especial]] con concentración.
+| [[Frente Batalla (cuarta generación)|Frente Batalla]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT05]] [[MT05]]
+! class="celdaobjeto" | [[Rugido]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 20
+| -
+| 100%
+| Si el rival es un Pokémon salvaje, lo ahuyenta y termina el combate. Si es un duelo oficial, cambia de oponente. Siempre ataca el último.
+| [[Ruta 32]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo veneno (III-V).png|link=MT06]] [[MT06]]
+! class="celdaobjeto" | [[Tóxico]]
+| {{t|veneno|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| 85%
+| Movimiento que envenena gravemente al blanco. La cantidad de daño por el veneno aumenta cada turno.
+| [[Frente Batalla (cuarta generación)|Frente Batalla]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo hielo (III-V).png|link=MT07]] [[MT07]]
+! class="celdaobjeto" | [[Granizo]]
+| {{t|hielo|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| -
+| Tormenta de granizo que dura 5 turnos y que quita por turno 1/16 de los [[Puntos de salud|PS]] máximos de ambos combatientes. No afecta a los Pokémon de tipo hielo.
+| [[Gimnasio de Pueblo Caoba]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo lucha (III-V).png|link=MT08]] [[MT08]]
+! class="celdaobjeto" | [[Corpulencia]]
+| {{t|lucha|DP}}
+| {{clase|estado|HGSS}}
+| 20
+| -
+| -
+| Robustece el cuerpo para subir 1 nivel el [[Ataque (estadística)|ataque]] y la [[defensa]].
+| [[Frente Batalla (cuarta generación)|Frente Batalla]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo planta (III-V).png|link=MT09]] [[MT09]]
+! class="celdaobjeto" | [[Recurrente]]
+| {{t|planta|DP}}
+| {{clase|físico|HGSS}}
+| 30
+| 10
+| 100%
+| Dispara de 2 a 5 ráfagas consecutivas de semillas.
+| [[Ruta 32]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT10]] [[MT10]]
+! class="celdaobjeto" | [[Poder oculto]]
+| {{t|normal|DP}}
+| {{clase|especial|HGSS}}
+| 15
+| -
+| 100%
+| Movimiento peculiar que cambia el tipo y el poder según los genes del Pokémon que lo usa.
+| [[Lago de la Furia]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo fuego (III-V).png|link=MT11]] [[MT11]]
+! class="celdaobjeto" | [[Día soleado]]
+| {{t|fuego|DP}}
+| {{clase|estado|HGSS}}
+| 5
+| -
+| -
+| Sube los ataques de [[tipo fuego]] durante 5 turnos y reduce a la mitad el poder de los ataques [[tipo agua]]. Evita la congelación.
+| [[Torre Radio de Ciudad Trigal]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo siniestro (III-V).png|link=MT12]] [[MT12]]
+! class="celdaobjeto" | [[Mofa]]
+| {{t|siniestro|DP}}
+| {{clase|estado|HGSS}}
+| 20
+| -
+| 100%
+| Anula en el rival los movimientos que no causan daño y hace que sólo use ataques. Dura 2 turnos.
+| Antes de salir del [[Encinar]], te lo da una chica con un [[Butterfree]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo hielo (III-V).png|link=MT13]] [[MT13]]
+! class="celdaobjeto" | [[Rayo hielo]]
+| {{t|hielo|DP}}
+| {{clase|especial|HGSS}}
+| 10
+| 95
+| 100%
+| Rayo de hielo que tiene la probabilidad de 1 entre 10 de congelar al oponente.
+| [[Islas Espuma]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo hielo (III-V).png|link=MT14]] [[MT14]]
+! class="celdaobjeto" | [[Ventisca]]
+| {{t|hielo|DP}}
+| {{clase|especial|HGSS}}
+| 5
+| 120
+| 70%
+| Tormenta de hielo que tiene la probabilidad de 1 entre 10 de congelar al objetivo.
+| [[Centro Comercial de Ciudad Trigal]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT15]] [[MT15]]
+! class="celdaobjeto" | [[Hiperrayo]]
+| {{t|normal|DP}}
+| {{clase|especial|HGSS}}
+| 5
+| 150
+| 90%
+| Es eficaz, pero deja inmóvil al atacante 1 turno después de atacar.
+| [[Centro Comercial de Ciudad Trigal]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo psíquico (III-V).png|link=MT16]] [[MT16]]
+! class="celdaobjeto" | [[Pantalla de luz]]
+| {{t|psíquico|DP}}
+| {{clase|estado|HGSS}}
+| 30
+| -
+| -
+| Una barrera que reduce a la mitad el daño de los ataques especiales del rival durante 5 turnos. Beneficia a todo el equipo Pokémon.
+| [[Centro Comercial de Ciudad Trigal]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT17]] [[MT17]]
+! class="celdaobjeto" | [[Protección]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| -
+| Frustra por completo el ataque del oponente. Si se usa de forma continuada, pierde efectividad.
+| [[Centro Comercial de Ciudad Trigal]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo agua (III-V).png|link=MT18]] [[MT18]]
+! class="celdaobjeto" | [[Danza lluvia]]
+| {{t|agua|DP}}
+| {{clase|estado|HGSS}}
+| 5
+| -
+| -
+| Refuerza los ataques de [[tipo agua]] durante 5 turnos y reduce a la mitad el poder de los ataques [[tipo fuego]]. El Trueno pega siempre.
+| [[Pozo Slowpoke]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo planta (III-V).png|link=MT19]] [[MT19]]
+! class="celdaobjeto" | [[Gigadrenado]]
+| {{t|planta|DP}}
+| {{clase|especial|HGSS}}
+| 10
+| 60
+| 100%
+| Absorbe la mitad de los [[PS]] del daño producido al rival.
+| [[Gimnasio de Ciudad Azulona]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT20]] [[MT20]]
+! class="celdaobjeto" | [[Velo sagrado]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 25
+| -
+| -
+| Fuerza mística que evita problemas de estado durante 5 turnos.
+| [[Centro Comercial de Azulona]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT21]] [[MT21]]
+! class="celdaobjeto" | [[Frustración]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| 20
+| -
+| 100%
+| Es más fuerte si no se aprecia al [[entrenador Pokémon]].
+| [[Centro Comercial de Azulona]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo planta (III-V).png|link=MT22]] [[MT22]]
+! class="celdaobjeto" | [[Rayo solar]]
+| {{t|planta|DP}}
+| {{clase|especial|HGSS}}
+| 10
+| 120
+| 100%
+| 1er turno: absorbe luz. 2.°: ataca. No es necesario cargar si hace sol. Tiene la mitad de poder si llueve.
+| [[Centro Comercial de Azulona]] y [[Centro Comercial de Ciudad Trigal]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo acero (III-V).png|link=MT23]] [[MT23]]
+! class="celdaobjeto" | [[Cola férrea]]
+| {{t|acero|DP}}
+| {{clase|físico|HGSS}}
+| 15
+| 100
+| 75%
+| Ataca con una cola férrea y tiene la probabilidad de 1 entre 3 de reducir 1 nivel la [[defensa]] del rival.
+| [[Gimnasio de Ciudad Olivo]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo eléctrico (III-V).png|link=MT24]] [[MT24]]
+! class="celdaobjeto" | [[Rayo]]
+| {{t|eléctrico|DP}}
+| {{clase|especial|HGSS}}
+| 15
+| 95
+| 100%
+| Duro ataque eléctrico que tiene la probabilidad de 1 entre 10 de paralizar al objetivo.
+| [[Casino de Ciudad Trigal]]. [[Cueva Celeste]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo eléctrico (III-V).png|link=MT25]] [[MT25]]
+! class="celdaobjeto" | [[Trueno]]
+| {{t|eléctrico|DP}}
+| {{clase|especial|HGSS}}
+| 10
+| 120
+| 70%
+| Un estruendo que tiene la probabilidad de 1 entre 10 de paralizar al blanco. Golpea incluso a Pokémon en Vuelo. Si llueve, da seguro. La precisión baja si hace sol.
+| [[Centro Comercial de Ciudad Trigal]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo tierra (III-V).png|link=MT26]] [[MT26]]
+! class="celdaobjeto" | [[Terremoto]]
+| {{t|tierra|DP}}
+| {{clase|físico|HGSS}}
+| 10
+| 100
+| 100%
+| Fuerte, pero inútil contra voladores. Duplica el poder en Pokémon que usen Excavar.
+| [[Calle Victoria (Kanto)]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT27]] [[MT27]]
+! class="celdaobjeto" | [[Retribución]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| 20
+| -
+| 100%
+| Ataque que aumenta su poder si el usuario está feliz con su [[entrenador Pokémon]].
+| [[Centro Comercial de Azulona]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo tierra (III-V).png|link=MT28]] [[MT28]]
+! class="celdaobjeto" | [[Excavar]]
+| {{t|tierra|DP}}
+| {{clase|físico|HGSS}}
+| 10
+| 80
+| 100%
+| 1er turno: cava. 2.°: ataca. Fuera del combate permite huir de cuevas.
+| [[Parque Nacional]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo psíquico (III-V).png|link=MT29]] [[MT29]]
+! class="celdaobjeto" | [[Psíquico]]
+| {{t|psíquico|DP}}
+| {{clase|especial|HGSS}}
+| 10
+| 90
+| 100%
+| Fuerte ataque psíquico. Tiene la probabilidad de 1 entre 10 de reducir 1 nivel la [[defensa especial]] del rival.
+| casa del [[Sr. Psíquico]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo fantasma (III-V).png|link=MT30]] [[MT30]]
+! class="celdaobjeto" | [[Bola sombra]]
+| {{t|fantasma|DP}}
+| {{clase|especial|HGSS}}
+| 15
+| 80
+| 100%
+| Lanza una bola negra con la probabilidad de 1 entre 5 de reducir 1 nivel la [[defensa especial]] del objetivo.
+| [[Gimnasio de Ciudad Iris]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo lucha (III-V).png|link=MT31]] [[MT31]]
+! class="celdaobjeto" | [[Demolición]]
+| {{t|lucha|DP}}
+| {{clase|físico|HGSS}}
+| 15
+| 75
+| 100%
+| Destruye barreras como Reflejo y Pantalla de luz y además causa daño.
+| [[Frente Batalla (cuarta generación)|Frente Batalla]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT32]] [[MT32]]
+! class="celdaobjeto" | [[Doble equipo]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 15
+| -
+| -
+| Aumenta 1 nivel la [[evasión]].
+| [[Casino de Ciudad Azulona]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo psíquico (III-V).png|link=MT33]] [[MT33]]
+! class="celdaobjeto" | [[Reflejo]]
+| {{t|psíquico|DP}}
+| {{clase|estado|HGSS}}
+| 20
+| -
+| -
+| Pared de luz que reduce a la mitad el poder de los ataques físicos del rival durante 5 turnos. Beneficia a todo el equipo Pokémon.
+| [[Centro Comercial de Ciudad Trigal]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo eléctrico (III-V).png|link=MT34]] [[MT34]]
+! class="celdaobjeto" | [[Onda voltio]]
+| {{t|eléctrico|DP}}
+| {{clase|especial|HGSS}}
+| 20
+| 60
+| -
+| Ataque eléctrico muy rápido que pega siempre.
+| [[Gimnasio de Ciudad Carmín]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo fuego (III-V).png|link=MT35]] [[MT35]]
+! class="celdaobjeto" | [[Lanzallamas]]
+| {{t|fuego|DP}}
+| {{clase|especial|HGSS}}
+| 15
+| 95
+| 100%
+| Fuerte ataque que tiene la probabilidad de 1 entre 10 de quemar al objetivo.
+| [[Ruta 28 (Kanto)|Ruta 28]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo veneno (III-V).png|link=MT36]] [[MT36]]
+! class="celdaobjeto" | [[Bomba lodo]]
+| {{t|veneno|DP}}
+| {{clase|especial|HGSS}}
+| 10
+| 90
+| 100%
+| Explosión de lodo que tiene la probabilidad de 1 entre 3 de envenenar al objetivo.
+| [[Ruta 43]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo roca (III-V).png|link=MT37]] [[MT37]]
+! class="celdaobjeto" | [[Tormenta arena]]
+| {{t|roca|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| -
+| Tormenta de arena que dura 5 turnos quitando a ambos combatientes 1/16 de los [[PS]] máximos por turno. No afecta a Pokémon de [[tipo acero]], [[Tipo roca|roca]] y [[Tipo tierra|tierra]].
+| [[Ruta 27 (Kanto)|Ruta 27]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo fuego (III-V).png|link=MT38]] [[MT38]]
+! class="celdaobjeto" | [[Llamarada]]
+| {{t|fuego|DP}}
+| {{clase|especial|HGSS}}
+| 5
+| 120
+| 85%
+| Llama que lo chamusca todo. La probabilidad de quemar al objetivo es de 1 entre 10.
+| [[Centro Comercial de Ciudad Trigal]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo roca (III-V).png|link=MT39]] [[MT39]]
+! class="celdaobjeto" | [[Tumba rocas]]
+| {{t|roca|DP}}
+| {{clase|físico|HGSS}}
+| 10
+| 50
+| 80%
+| Tira rocas al rival, lo para y suele bajarle 1 nivel la [[velocidad]].
+| [[Cueva Unión]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo volador (III-V).png|link=MT40]] [[MT40]]
+! class="celdaobjeto" | [[Golpe aéreo]]
+| {{t|volador|DP}}
+| {{clase|físico|HGSS}}
+| 20
+| 60
+| -
+| Ataque tremendamente rápido que no falla.
+| [[Monte Mortero]]. En la parte más profunda de la cueva. Se necesita cascada y surf.
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo siniestro (III-V).png|link=MT41]] [[MT41]]
+! class="celdaobjeto" | [[Tormento]]
+| {{t|siniestro|DP}}
+| {{clase|estado|HGSS}}
+| 15
+| -
+| 100%
+| Agobia e impide el uso reiterado de un ataque.
+| [[Centro Comercial de Azulona]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT42]] [[MT42]]
+! class="celdaobjeto" | [[Imagen]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| 20
+| 70
+| 100%
+| Dobla el [[Ataque (estadística)|ataque]] si el usuario está envenenado, paralizado o quemado.
+| [[Lotería Pokémon]] de [[Ciudad Trigal]] viernes.
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT43]] [[MT43]]
+! class="celdaobjeto" | [[Daño secreto]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| 20
+| 70
+| 100%
+| Tiene la probabilidad de 1 entre 3 de causar en el rival un efecto adicional dependiendo del terreno. Fuera del combate accede a una [[base secreta]].
+| [[Lago de la Furia]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo psíquico (III-V).png|link=MT44]] [[MT44]]
+! class="celdaobjeto" | [[Descanso]]
+| {{t|psíquico|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| -
+| Duerme durante 2 turnos para curar problemas de estado.
+| [[Casino de Ciudad Trigal]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT45]] [[MT45]]
+! class="celdaobjeto" | [[Atracción]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 15
+| -
+| 100%
+| Reduce a la mitad la posibilidad de que el enemigo ataque si éste es del sexo opuesto al del usuario.
+| [[Gimnasio de Ciudad Trigal]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo siniestro (III-V).png|link=MT46]] [[MT46]]
+! class="celdaobjeto" | [[Ladrón]]
+| {{t|siniestro|DP}}
+| {{clase|físico|HGSS}}
+| 10
+| 40
+| 100%
+| Puede quitarle al rival el objeto que lleve, siempre y cuando el atacante no tenga equipado nada.
+| [[Guarida Rocket]] de [[Pueblo Caoba]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo acero (III-V).png|link=MT47]] [[MT47]]
+! class="celdaobjeto" | [[Ala de acero]]
+| {{t|acero|DP}}
+| {{clase|físico|HGSS}}
+| 25
+| 70
+| 90%
+| Alas rígidas que golpean al rival. Tiene la probabilidad de 1 entre 10 de subir 1 nivel la [[defensa]] del usuario.
+| [[Ruta 28 (Kanto)|Ruta 28]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo psíquico (III-V).png|link=MT48]] [[MT48]]
+! class="celdaobjeto" | [[Intercambio]]
+| {{t|psíquico|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| 100%
+| Intercambia la [[habilidad]] con el Pokémon rival.
+| [[Gimnasio de Ciudad Azafrán]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo siniestro (III-V).png|link=MT49]] [[MT49]]
+! class="celdaobjeto" | [[Robo]]
+| {{t|siniestro|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| 100%
+| Roba el efecto del ataque que el rival use después.
+| [[Guarida Rocket]] del [[Pueblo Caoba]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo fuego (III-V).png|link=MT50]] [[MT50]]
+! class="celdaobjeto" | [[Sofoco]]
+| {{t|fuego|DP}}
+| {{clase|especial|HGSS}}
+| 5
+| 140
+| 90%
+| Ataque en toda regla que baja 2 niveles el [[ataque especial]] del usuario.
+| [[Gimnasio de Isla Canela]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo volador (III-V).png|link=MT51]] [[MT51]]
+! class="celdaobjeto" | [[Respiro]]
+| {{t|volador|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| -
+| Reposa en el suelo recuperando la mitad de sus [[Puntos de salud|PS]].
+| [[Gimnasio de Ciudad Malva]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo lucha (III-V).png|link=MT52]] [[MT52]]
+! class="celdaobjeto" | [[Onda certera]]
+| {{t|lucha|DP}}
+| {{clase|especial|HGSS}}
+| 5
+| 120
+| 70%
+| Quien lo usa ataca con toda su energía. También pude bajar la [[defensa especial]] del enemigo si lo alcanza
+| [[Centro Comercial de Ciudad Trigal]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo planta (III-V).png|link=MT53]] [[MT53]]
+! class="celdaobjeto" | [[Energibola]]
+| {{t|planta|DP}}
+| {{clase|especial|HGSS}}
+| 10
+| 80
+| 100%
+| El usuario toma poder de la naturaleza y la dispara hacia el enemigo. Puede bajar la [[defensa especial]] del enemigo.
+| [[Frente Batalla (cuarta generación)|Frente Batalla]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT54]] [[MT54]]
+! class="celdaobjeto" | [[Falsotortazo]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| 40
+| 40
+| 100%
+| Deja al menos 1 [[Puntos de salud|PS]] al enemigo.
+| [[Cueva Oscura]] y [[Centro Comercial de Ciudad Trigal]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo agua (III-V).png|link=MT55]] [[MT55]]
+! class="celdaobjeto" | [[Salmuera]]
+| {{t|agua|DP}}
+| {{clase|especial|HGSS}}
+| 10
+| 65
+| 100%
+| Si los PS del oponente son menores de la mitad, este ataque golpea con doble poder.
+| [[Centro Comercial de Azulona]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo siniestro (III-V).png|link=MT56]] [[MT56]]
+! class="celdaobjeto" | [[Lanzamiento]]
+| {{t|siniestro|DP}}
+| {{clase|físico|HGSS}}
+| 10
+| -
+| 100%
+| Lanza el objeto que lleva equipado el usuario.
+| [[Túnel Roca]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo eléctrico (III-V).png|link=MT57]] [[MT57]]
+! class="celdaobjeto" | [[Rayo carga]]
+| {{t|eléctrico|DP}}
+| {{clase|especial|HGSS}}
+| 10
+| 50
+| 90%
+| El usuario ataca con una carga eléctrica, ademas puede usar cualquier ataque eléctrico para subir su [[ataque especial]].
+| [[Lotería Pokémon]] de [[Ciudad Trigal]] los miércoles. [[Central Energía]]. Usando surf en [[Ciudad Olivo]] hacia el faro.
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT58]] [[MT58]]
+! class="celdaobjeto" | [[Aguante]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| 100%
+| Siempre deja al menos 1 [[Puntos de salud|PS]] al usuario.
+| [[Casino de Ciudad Azulona]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo dragón (III-V).png|link=MT59]] [[MT59]]
+! class="celdaobjeto" | [[Pulso dragón]]
+| {{t|dragón|DP}}
+| {{clase|especial|HGSS}}
+| 10
+| 90
+| 100%
+| Ataca al enemigo con una onda expansiva que se genera en la boca de quien lo usa.
+| [[Guarida Dragón]] (líder [[Débora]])
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo lucha (III-V).png|link=MT60]] [[MT60]]
+! class="celdaobjeto" | [[Puño drenaje]]
+| {{t|lucha|DP}}
+| {{clase|físico|HGSS}}
+| 5
+| 60
+| 100%
+| Un golpe que drena energía. El Pokémon recupera la mitad de los [[Puntos de salud|PS]] arrebatados del rival.
+| [[Ruta 39]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo fuego (III-V).png|link=MT61]] [[MT61]]
+! class="celdaobjeto" | [[Fuego fatuo]]
+| {{t|fuego|DP}}
+| {{clase|estado|HGSS}}
+| 15
+| -
+| 75%
+| Ataque que consiste en quemar al enemigo.
+| [[Tienda de batalla]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo bicho (III-V).png|link=MT62]] [[MT62]]
+! class="celdaobjeto" | [[Viento plata]]
+| {{t|bicho|DP}}
+| {{clase|especial|HGSS}}
+| 5
+| 60
+| 100%
+| Ataca al enemigo con un vendaval de polvo de escamas. Puede subir todas las características de quien lo usa.
+| [[Ruta 6 (Kanto)|Ruta 6]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo siniestro (III-V).png|link=MT63]] [[MT63]]
+! class="celdaobjeto" | [[Embargo]]
+| {{t|siniestro|DP}}
+| {{clase|estado|HGSS}}
+| 15
+| -
+| 100%
+| Impide que el rival use el objeto que lleva y que su entrenador use objetos en él.
+| [[Ruta 34]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT64]] [[MT64]]
+! class="celdaobjeto" | [[Explosión]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| 5
+| 250
+| 100%
+| Es muy potente, pero el usuario cae debilitado.
+| [[Ruta 6 (Kanto)|Ruta 6]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo fantasma (III-V).png|link=MT65]] [[MT65]]
+! class="celdaobjeto" | [[Garra umbría]]
+| {{t|fantasma|DP}}
+| {{clase|físico|HGSS}}
+| 15
+| 70
+| 100%
+| Quien lo usa ataca con una afilada garra de sombras. Su índice de golpe crítico es muy alto.
+| [[Ruta 42]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo siniestro (III-V).png|link=MT66]] [[MT66]]
+! class="celdaobjeto" | [[Vendetta]]
+| {{t|siniestro|DP}}
+| {{clase|físico|HGSS}}
+| 10
+| 50
+| 100%
+| Quien lo usa se carga de energía y luego ataca. Y si ataca después del enemigo, dobla el ataque.
+| [[Ruta 35]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT67]] [[MT67]]
+! class="celdaobjeto" | [[Reciclaje]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| 100%
+| Recicla un objeto de un solo uso.
+| [[Ciudad Azulona]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT68]] [[MT68]]
+! class="celdaobjeto" | [[Gigaimpacto]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| 5
+| 150
+| 90%
+| Golpe devastador que hace descansar al siguiente turno.
+| [[Casino de Ciudad Azulona]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo roca (III-V).png|link=MT69]] [[MT69]]
+! class="celdaobjeto" | [[Pulimento]]
+| {{t|roca|DP}}
+| {{clase|estado|HGSS}}
+| 20
+| -
+| 
+| Incrementa la [[velocidad]] en 2 niveles.
+| [[Ruta 10 (Kanto)|Ruta 10]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT70]] [[MT70]]
+! class="celdaobjeto" | [[Destello]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 20
+| -
+| 100%
+| Lanza una luz cegadora que reduce la precisión del enemigo. También puede usarse para iluminar cuevas.
+| [[Torre Bellsprout]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo roca (III-V).png|link=MT71]] [[MT71]]
+! class="celdaobjeto" | [[Roca afilada]]
+| {{t|roca|DP}}
+| {{clase|físico|HGSS}}
+| 5
+| 100
+| 80%
+| Apuñala al enemigo desde abajo con una piedra filada. Su índice de golpe crítico es muy alto.
+| [[Frente Batalla (cuarta generación)|Frente Batalla]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo hielo (III-V).png|link=MT72]] [[MT72]]
+! class="celdaobjeto" | [[Alud]]
+| {{t|hielo|DP}}
+| {{clase|físico|HGSS}}
+| 10
+| 60
+| 100%
+| Un movimiento de ataque que inflige el doble de daño si quien lo usa ha sido herido por el enemigo en ese turno.
+| [[Ruta Helada]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo eléctrico (III-V).png|link=MT73]] [[MT73]]
+! class="celdaobjeto" | [[Onda trueno]]
+| {{t|eléctrico|DP}}
+| {{clase|estado|HGSS}}
+| 20
+| -
+| 100%
+| Débil descarga eléctrica que se lanza contra el enemigo y causa parálisis si es certera.
+| [[Frente Batalla (cuarta generación)|Frente Batalla]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo acero (III-V).png|link=MT74]] [[MT74]]
+! class="celdaobjeto" | [[Giro bola]]
+| {{t|acero|DP}}
+| {{clase|físico|HGSS}}
+| 5
+| -
+| 100%
+| Quien lo usa ataca al enemigo como un remolino. Cuanto más lento sea quien lo usa, más daño causa.
+| [[Casino de Ciudad Azulona]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT75]] [[MT75]]
+! class="celdaobjeto" | [[Danza espada]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 30
+| -
+| 100%
+| Danza frenética que eleva el espíritu combativo. Aumenta drásticamente el ataque de quien lo usa.
+| [[Casino de Ciudad Azulona]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo roca (III-V).png|link=MT76]] [[MT76]]
+! class="celdaobjeto" | [[Trampa rocas]]
+| {{t|roca|DP}}
+| {{clase|estado|HGSS}}
+| 20
+| -
+| -
+| Tiende una trampa de piedras que rodean al enemigo. Daña a los rivales que se incorporen al combate.
+| [[Cueva Monte Plateado]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT77]] [[MT77]]
+! class="celdaobjeto" | [[Más psique]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| -
+| Quien lo usa se hipnotiza y copia cualquier cambio que haya en las características de su rival.
+| [[Bosque Verde]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT78]] [[MT78]]
+! class="celdaobjeto" | [[Seducción]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 20
+| -
+| 100%
+| Si el enemigo es del sexo opuesto, su [[ataque especial]] caerá drásticamente.
+| [[Casino de Ciudad Trigal]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo siniestro (III-V).png|link=MT79]] [[MT79]]
+! class="celdaobjeto" | [[Pulso umbrío]]
+| {{t|siniestro|DP}}
+| {{clase|especial|HGSS}}
+| 15
+| 80
+| 100%
+| Quien lo usa desprende una terrible aura imbuida de pensamientos oscuros. Puede hacer retroceder al objetivo.
+| [[Calle Victoria (Kanto)]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo roca (III-V).png|link=MT80]] [[MT80]]
+! class="celdaobjeto" | [[Avalancha]]
+| {{t|roca|DP}}
+| {{clase|físico|HGSS}}
+| 10
+| 75
+| 90%
+| Arroja grandes rocas contra el enemigo para infligir daño. También puede hacer retroceder al objetivo.
+| [[Gimnasio de Ciudad Plateada]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo bicho (III-V).png|link=MT81]] [[MT81]]
+! class="celdaobjeto" | [[Tijera X]]
+| {{t|bicho|DP}}
+| {{clase|físico|HGSS}}
+| 15
+| 80
+| 100%
+| Ataca al enemigo con cuchillas o garras que se cruzan a modo de tijera.
+| [[Frente Batalla (cuarta generación)|Frente Batalla]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT82]] [[MT82]]
+! class="celdaobjeto" | [[Sonámbulo]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| 100%
+| Quien lo usa mientras duerme utiliza al azar uno de los movimientos que ha aprendido.
+| [[Túnel Trigal]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT83]] [[MT83]]
+! class="celdaobjeto" | [[Don natural]]
+| {{t|normal|DP}}
+| {{clase|físico|HGSS}}
+| 15
+| -
+| 100%
+| Quien lo usa, extrae la energía de la baya que lleva para atacar. La potencia y el efecto depende del tipo de baya.
+| [[Granja Mu-mu]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo veneno (III-V).png|link=MT84]] [[MT84]]
+! class="celdaobjeto" | [[Puya nociva]]
+| {{t|veneno|DP}}
+| {{clase|físico|HGSS}}
+| 20
+| 80
+| 100%
+| Ataca al enemigo con un tentáculo o brazo impregnado de veneno y puede llegar a envenenarlo.
+| [[Gimnasio de Ciudad Fucsia]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo psíquico (III-V).png|link=MT85]] [[MT85]]
+! class="celdaobjeto" | [[Come sueños]]
+| {{t|psíquico|DP}}
+| {{clase|especial|HGSS}}
+| 15
+| 100
+| 100%
+| Si el enemigo esta dormido, hace daño y el usuario recupera PS.
+| [[Ciudad Verde]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo planta (III-V).png|link=MT86]] [[MT86]]
+! class="celdaobjeto" | [[Hierba lazo]]
+| {{t|planta|DP}}
+| {{clase|especial|HGSS}}
+| 20
+| -
+| 100%
+| Daña más cuanto mas pese el enemigo.
+| [[Ruta 11 (Kanto)|Ruta 11]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT87]] [[MT87]]
+! class="celdaobjeto" | [[Contoneo]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 15
+| -
+| 90%
+| Confunde al enemigo, pero sube mucho su ataque.
+| [[Faro de Olivo]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo volador (III-V).png|link=MT88]] [[MT88]]
+! class="celdaobjeto" | [[Picoteo]]
+| {{t|volador|DP}}
+| {{clase|físico|HGSS}}
+| 20
+| 60
+| 100%
+| El usuario picotea la baya que el enemigo lleva equipada y toma sus efectos.
+| [[Ruta 40]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo bicho (III-V).png|link=MT89]] [[MT89]]
+! class="celdaobjeto" | [[Ida y vuelta]]
+| {{t|bicho|DP}}
+| {{clase|físico|HGSS}}
+| 20
+| 70
+| 100%
+| El usuario ataca y es relevado inmediatamente después.
+| [[Gimnasio Pokémon de Pueblo Azalea|Gimnasio de Pueblo Azalea]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo normal (III-V).png|link=MT90]] [[MT90]]
+! class="celdaobjeto" | [[Sustituto]]
+| {{t|normal|DP}}
+| {{clase|estado|HGSS}}
+| 10
+| -
+| -
+| Crea un señuelo con 1/4 de los [[Puntos de salud|PS]] máximos del usuario.
+| [[Casino de Ciudad Trigal]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo acero (III-V).png|link=MT91]] [[MT91]]
+! class="celdaobjeto" | [[Foco resplandor]]
+| {{t|acero|DP}}
+| {{clase|especial|HGSS}}
+| 10
+| 80
+| 100%
+| Quien lo usa concentra toda su energía lumínica y la libera en un solo ataque. Puede reducir la [[defensa especial]] del rival.
+| [[Ruta 9 (Kanto)|Ruta 9]]
+|-
+| class="celdaobjetoMT" | 
+! class="celdaobjeto" | [[Archivo:MT tipo psíquico (III-V).png|link=MT92]] [[MT92]]
+! class="celdaobjeto" | [[Espacio raro]]
+| {{t|psíquico|DP}}
+| {{clase|estado|HGSS}}
+| 5
+| -
+| -
+| Distorsiona el espacio de forma que los Pokémon más lentos consiguen moverse en primer lugar durante cinco turnos.
+| [[Gimnasio de Ciudad Verde]]
+|}
+
+{{Volver arriba|DP}}
+<!-- Navegador -->
+{{Navegador|Nivel 1A = Lista de objetos|Nivel 2A = MT{{!}}Máquinas técnicas (MTs)}}
+[[Categoría:MT| ]]
+[[Categoría:Objetos|MT]]
+
+[[en:List of TM and HM locations in Generation IV]]
+[[it:Elenco delle posizioni delle MT e delle MN (quarta generazione)]]

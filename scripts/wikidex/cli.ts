@@ -1,15 +1,19 @@
-import { mkdir, readFile, writeFile } from "node:fs/promises"
+import { mkdir, writeFile } from "node:fs/promises"
 import path from "node:path"
 import { parseArgs } from "node:util"
 import { censar, censoMarkdown, leerPaginasCacheadas } from "./censo"
 import { crearCliente } from "./client"
 import { registrarComprobaciones } from "./comprobaciones"
+import { extraerEventos } from "./eventos/extraer"
 import { ejecutarGate } from "./gate"
-import { construirListas, ENTIDADES, RUTA_LISTAS } from "./listas"
+import { extraerLugares } from "./lugares/extraer"
+import { construirListas, ENTIDADES, leerListas } from "./listas"
 import type { Entidad } from "./listas"
+import { extraerObjetos } from "./objetos/extraer"
+import { extraerPokemon } from "./pokemon/extraer"
 
 const USO =
-  'Uso: npm run data:wikidex -- <listas|descargar|censo|gate> [--entidad <pokemon|movimientos|objetos|lugares|eventos>] [--refrescar "Título"]...'
+  'Uso: npm run data:wikidex -- <listas|descargar|censo|gate|pokemon|lugares|objetos|eventos> [--entidad <pokemon|movimientos|objetos|lugares|eventos>] [--refrescar "Título"]... [--sin-modelos] [--sin-imagenes]'
 
 async function ordenListas(): Promise<void> {
   const cliente = crearCliente()
@@ -19,19 +23,6 @@ async function ordenListas(): Promise<void> {
   }
   console.log("Escrito data-report/listas.md")
   console.log(`peticiones a WikiDex: ${cliente.peticiones()}`)
-}
-
-async function leerListas(): Promise<Record<Entidad, string[]>> {
-  let crudo: string
-  try {
-    crudo = await readFile(RUTA_LISTAS, "utf8")
-  } catch (e) {
-    if ((e as NodeJS.ErrnoException).code === "ENOENT") {
-      throw new Error("Primero ejecuta: npm run data:wikidex -- listas")
-    }
-    throw e
-  }
-  return (JSON.parse(crudo) as { listas: Record<Entidad, string[]> }).listas
 }
 
 async function ordenDescargar(entidad: Entidad | undefined, refrescar: string[]): Promise<void> {
@@ -75,16 +66,36 @@ async function ordenGate(): Promise<void> {
   }
 }
 
+async function ordenPokemon(sinModelos: boolean, refrescar: string[]): Promise<void> {
+  const r = await extraerPokemon({ sinModelos, refrescar })
+  console.log(`Escrito data/ (${r.pokemon} Pokémon, ${r.movimientos} movimientos)`)
+  console.log(`peticiones a WikiDex: ${r.peticiones}`)
+}
+
+async function ordenLugares(sinImagenes: boolean, refrescar: string[]): Promise<void> {
+  await extraerLugares({ sinImagenes, refrescar })
+}
+
+async function ordenEventos(sinModelos: boolean, refrescar: string[]): Promise<void> {
+  await extraerEventos({ sinModelos, refrescar })
+}
+
+async function ordenObjetos(sinModelos: boolean, refrescar: string[]): Promise<void> {
+  await extraerObjetos({ sinModelos, refrescar })
+}
+
 async function main(): Promise<void> {
   const { positionals, values } = parseArgs({
     allowPositionals: true,
     options: {
       entidad: { type: "string" },
       refrescar: { type: "string", multiple: true },
+      "sin-modelos": { type: "boolean" },
+      "sin-imagenes": { type: "boolean" },
     },
   })
   const orden = positionals[0]
-  if (orden !== "listas" && orden !== "descargar" && orden !== "censo" && orden !== "gate") {
+  if (orden !== "listas" && orden !== "descargar" && orden !== "censo" && orden !== "gate" && orden !== "pokemon" && orden !== "lugares" && orden !== "objetos" && orden !== "eventos") {
     console.log(USO)
     process.exitCode = 1
     return
@@ -106,6 +117,14 @@ async function main(): Promise<void> {
     await ordenDescargar(entidad, values.refrescar ?? [])
   } else if (orden === "censo") {
     await ordenCenso()
+  } else if (orden === "pokemon") {
+    await ordenPokemon(values["sin-modelos"] ?? false, values.refrescar ?? [])
+  } else if (orden === "lugares") {
+    await ordenLugares(values["sin-imagenes"] ?? false, values.refrescar ?? [])
+  } else if (orden === "eventos") {
+    await ordenEventos(values["sin-modelos"] ?? false, values.refrescar ?? [])
+  } else if (orden === "objetos") {
+    await ordenObjetos(values["sin-modelos"] ?? false, values.refrescar ?? [])
   } else {
     await ordenGate()
   }

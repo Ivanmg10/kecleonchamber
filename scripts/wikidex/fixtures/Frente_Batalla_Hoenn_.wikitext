@@ -1,0 +1,349 @@
+{{Lugar
+| nombre = Frente Batalla
+| nombreinglés = Battle Frontier
+| imagen = Frente Batalla.png
+| región = Hoenn
+| localización = Ir en un barco.
+| lugares = [[Ruta 130]] (Norte)
+| generaciones = [[Tercera generación]]
+| transporte = '''[[S.S. Marea]]:'''<br>[[Ciudad Portual]]<br>[[Ciudad Calagua]] 
+| mos = [[Surf]] y [[Cascada]]
+| mapa = Frente Batalla mapa.png
+}}
+[[Archivo:Frente Batalla de Hoenn.png|thumb|300px|Frente batalla en Pokémon Esmeralda.]] [[Archivo:Logo del Frente Batalla (Hoenn).png|thumb|190px|Logo del Frente Batalla]]
+{{otros usos|Frente Batalla|otros usos del término Frente Batalla}}
+
+El '''Frente Batalla''' ('''''Battle Frontier''''' en inglés; '''{{ja|バトルフロンティア|Batoru Furontia}} ''Frente Batalla''''' en japonés) es una isla al sureste de la región [[Hoenn]] (la misma isla donde está la [[Torre Batalla (Hoenn)|Torre Batalla]] en [[Pokémon Rubí y Zafiro|Rubí y Zafiro]] y donde actualmente se encuentra el [[Resort Batalla]] en [[Pokémon Rubí Omega y Pokémon Zafiro Alfa]]) que alberga un complejo manejado por [[Treto]], un buscatalentos que recorre toda la región observando batallas que acrediten a verdaderos entrenadores como capaces de conquistar el reto.
+
+Una vez que el entrenador se convierte en campeón de la [[Liga Pokémon]], recibe un pase de ferry que lo llevará al complejo, donde obtendrá el pase del frente para competir en el Frente Batalla.
+
+== Coliseos ==
+Allí se encuentran 7 coliseos cada uno con un líder, denominado [[As del Frente]]. Tras ganar un determinado número de combates, recibirás puntos de batalla (PB) que podrás canjear por objetos, o movimientos que te puede enseñar un [[tutor de movimientos]].
+
+Al vencer por primera vez a cada as del frente, obtendrás un símbolo plateado. Al vencer por segunda vez a cada as, recibirás un símbolo dorado.
+
+=== Torre Batalla ===
+[[Archivo:Torre Batalla.png|thumb|'''Torre Batalla''']]
+{{AP|Torre Batalla (Hoenn)}}
+Es la común, tiene varios tipos de posibilidades de combate, ya sea tanto individual como dobles, en multijugador como con otro entrenador del videojuego. Por cada 7 batallas ganadas te darán [[Puntos de batalla]]. En la modalidad individual consigues 1 [[Puntos de batalla]] por cada ronda, en la modalidad Combate Múltiple son 3 [[Puntos de batalla]] por cada ronda.
+Si consigues otras 7 batallas ganadas consecutivas a las anteriores dentro de la misma modalidad, conseguirás al acabar un Punto de batalla adicional, que se acumulan a las siguientes rondas.
+
+=== Fábrica Batalla ===
+[[Archivo:Fábrica Batalla.png|thumb|'''Fábrica Batalla''']] 
+{{AP|Fábrica Batalla (Hoenn)|Fábrica Batalla}}
+La Fábrica Batalla es un coliseo de batalla. Al principio te dan a escoger 3 Pokémon de 6 posibles y cada vez que ganas un combate puedes cambiar uno de tus Pokémon por uno de tu rival.
+{{-}}
+=== Dojo Batalla ===
+[[Archivo:Dojo Batalla.png|thumb|110px|'''Dojo Batalla''']]
+{{AP|Dojo Batalla}}
+El Dojo Batalla es un dojo donde se entablan combates de tres turnos. En caso de que tras los tres turnos no haya ningún Pokémon debilitado, los jueces eligen qué Pokémon es el ganador, puntuándolo según su desempeño.
+{{-}}
+=== Palacio Batalla ===
+[[Archivo:Palacio Batalla.png|thumb|'''Palacio Batalla''']] 
+{{AP|Palacio Batalla}}
+El Palacio Batalla, es un coliseo donde los Pokémon deciden qué ataque usar dependiendo de su [[naturaleza]]. Este puede ser uno de los coliseos más difíciles del frente. En él puedes cambiar de Pokémon pero no elegir qué ataque usa el Pokémon que está luchando.
+{{-}}
+=== Sierpe Batalla ===
+[[Archivo:Sierpe Batalla.png|100px|thumb|Sierpe Batalla]] 
+{{AP|Sierpe Batalla}}
+La Sierpe Batalla es un coliseo con forma de [[Seviper]] gigante. En él el progreso depende en gran medida del azar, ya que no en todas las habitaciones será necesario combatir. Hay tres puertas a elegir que comunican con tres salas en las que puede haber desde combates individuales o dobles, hasta una persona que cure los Pokémon del equipo, pasando por Pokémon salvajes o incluso la inducción de estados a alguno de los Pokémon del equipo.
+ 
+[[Fortunia]] es la reina del Sierpe Batalla, que utiliza Pokémon con forma de serpiente. Fortunia desafiará al jugador después de atravesar 13 habitaciones consecutivas. Derrotándola, se obtiene el Símbolo de plata. Tras atravesar 69 habitaciones consecutivas, Fortunia aparecerá de nuevo y ganándole por segunda vez, recibirás el Símbolo de oro de la Suerte.<!-- 
+¿Por qué son 14 salas?
+Vídeo demostrativo:
+https://www.youtube.com/watch?v=nN5R0uFpt8Y
+- 12:10 Es descalificado por reiniciar sin guardar y empieza de cero
+- 14:42 Después de superar 1 ronda (7 salas) comienza una nueva ronda
+- 18:58 En la séptima sala de esta segunda ronda aparece Fortunia
+Por lo tanto 7 salas de la ronda 1 y 7 salas de la ronda 2 = sala 14.
+-->
+{{-}}
+
+=== Cúpula Batalla ===
+[[Archivo:Cúpula Batalla.png|110px|thumb|'''Cúpula Batalla''']] 
+{{AP|Cúpula Batalla}}
+La Cúpula Batalla es una especie de torneo. Entras con 3 Pokémon y puedes ver en una tabla los equipos de los rivales, y partiendo de eso seleccionas los dos Pokémon que vas a usar en el combate. Por cada torneo ganado te darán 1 [[Puntos de batalla|Punto de batalla]].
+
+{{-}}
+
+=== Pirámide Batalla ===
+[[Archivo:Pirámide Batalla.png|thumb|'''Pirámide Batalla''']]
+{{AP|Pirámide Batalla}}
+La Pirámide Batalla es un coliseo de 7 plantas con entrenadores, Pokémon salvajes y objetos para hacer el camino más fácil. El objetivo es llegar a la cima de la pirámide. En este coliseo, los Pokémon que entran no pueden llevar objetos equipados y te cambian tu mochila por una de la pirámide, cuyos objetos no pueden usarse fuera de la pirámide. Por cada vez que llegues a la cima te daran 5 [[PB]].
+{{-}}
+
+== Pokémon ==
+
+En el Frente de Batalla puedes conseguir a los siguientes Pokémon:
+{{TP/Encabezado|Tipo = Ciudad}}
+{{TP/Encabezado/Intercambiando}}
+{{TP/Entrada RZE|Meowth|No|No|Sí|El mismo que el Pokémon intercambiado|Intercambiar por [[Skitty]]|Tipo = Ciudad|Último = Sí}}
+{{TP/Encabezado/Pokémon especiales}}
+{{TP/Entrada RZE|Sudowoodo|No|No|Sí|40|Solo uno|Tipo = Ciudad}}
+{{TP/Entrada RZE|Smeargle|No|No|Sí|40-55|100%, en la [[Cueva Taller]]|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+Para atrapar a [[Sudowoodo]] mire más abajo.
+Para atrapar a [[Smeargle]] debes haber vencido, atrapado o huido del [[Sudowoodo]] ya que impide el paso, de este punto, se debe usar Surf en la orilla cerca de la cascada y doblar a la izquierda. Unos segundos después se llega a la [[Cueva taller]]. En la cueva hay solamente Smeargle salvajes y uno que otro objeto. Para conseguir a [[Meowth]], ve a la casa que está al lado de la [[Torre de Batalla]], habrá una chica que te lo cambiara por [[Skitty]].
+
+En el agua no hay Pokémon salvajes porque una anciana cerca de la entrada te dice que el sistema de repeler Pokémon funciona perfectamente. El pescador que está cerca de la torre de batalla te dirá que no ha podido pescar nada y te preguntará si hay Pokémon ahí. Si dices que no dirá que ha estado ahí para nada, y si dices que sí dirá que aún hay esperanzas para poder pescar algo.
+
+=== Pokémon de entrenadores ===
+Son Pokémon que pueden ser usados por personajes no jugables en los edificios y además también de préstamo en la [[Fábrica Batalla (Hoenn)|Fábrica Batalla]].
+{{AP|Lista de Pokémon en el Frente Batalla de Hoenn}}
+
+=== Pokémon no permitidos ===
+Los Pokémon no permitidos en los edificios de batalla son los siguientes:
+
+{| class="galeria"
+|- class="encabezado"
+! [[Mewtwo]]
+! [[Mew]]
+! [[Lugia]]
+! [[Ho-Oh]]
+! [[Celebi]]
+|-
+| {{S|Mewtwo|Ed=E}}
+| {{S|Mew|Ed=E}}
+| {{S|Lugia|Ed=E}}
+| {{S|Ho-Oh|Ed=E}}
+| {{S|Celebi|Ed=E}}
+
+|- class="encabezado"
+! [[Kyogre]]
+! [[Groudon]]
+! [[Rayquaza]]
+! [[Jirachi]]
+! [[Deoxys]]
+|-
+| {{S|Kyogre|Ed=E}}
+| {{S|Groudon|Ed=E}}
+| {{S|Rayquaza|Ed=E}}
+| {{S|Jirachi|Ed=E}}
+| {{S|Deoxys forma velocidad|Ed=E}}
+|}
+
+*Nota: Los [[Huevo Pokémon|Huevos]] están dentro de la lista. En cada edificio si no cuentas con los Pokémon requeridos te hacen mención de esta lista.
+
+== Otros lugares de interés ==
+=== Juez de genes ===
+{{AP|Juez de genes}}
+En el edificio de detrás del [[centro Pokémon]] se encuentra un personaje que evalúa los [[valores individuales|IVs]] de los Pokémon.
+
+=== Cueva Taller ===
+{{AP|Cueva Taller}}
+Para acceder a la Cueva Taller se debe regar un árbol que se mueve con el [[cubo Wailmer]] y el jugador será atacado por un [[Sudowoodo]]. Siguiendo el único camino disponible se llega a la cueva.
+
+=== Hall de clasificaciones ===
+Aquí se pueden ver los récords que se han obtenido en cada uno de los edificios. También se pueden consultar los récords obtenidos por otros jugadores con los que se hayan mezclado récords en el [[centro Pokémon]].
+
+=== Centro de canjeo ===
+Es un edificio donde se pueden cambiar los [[PB]] obtenidos por objetos, tanto de decoración como para equipar a los Pokémon.
+
+{| style="width: 100%;"
+| style="width: 50%; vertical-align: top;" |
+==== Lado izquierdo ====
+;Primera cajera
+{{TP/Encabezado/Tienda}}
+{{TP/Encabezado/Objetos decorativos}}
+{{TP/Objeto|Póster{{!}}Póster Beso|16 [[PB]]|IMG = Póster beso.png|Tipo = Ciudad}}
+{{TP/Objeto|Cojín{{!}}Cojín Beso|32 [[PB]]|IMG = Cojín Beso.png|Tipo = Ciudad}}
+{{TP/Objeto|Muñeco{{!}}Muñeco de Smoochum|32 [[PB]]|IMG = Muñeco de Smoochum.png|Tipo = Ciudad}}
+{{TP/Objeto|Muñeco{{!}}Muñeco de Togepi|48 [[PB]]|IMG = Muñeco de Togepi.png|Tipo = Ciudad}}
+{{TP/Objeto|Muñeco{{!}}Muñeco de Meowth|48 [[PB]]|IMG = Muñeco de Meowth.png|Tipo = Ciudad}}
+{{TP/Objeto|Muñeco{{!}}Muñeco de Clefairy|48 [[PB]]|IMG = Muñeco de Clefairy.png|Tipo = Ciudad}}
+{{TP/Objeto|Muñeco{{!}}Muñeco de Ditto|48 [[PB]]|IMG = Muñeco de Ditto.png|Tipo = Ciudad}}
+{{TP/Objeto|Muñeco{{!}}Muñeco de Cyndaquil|80 [[PB]]|IMG = Muñeco de Cyndaquil.png|Tipo = Ciudad}}
+{{TP/Objeto|Muñeco{{!}}Muñeco de Chikorita|80 [[PB]]|IMG = Muñeco de Chikorita.png|Tipo = Ciudad}}
+{{TP/Objeto|Muñeco{{!}}Muñeco de Totodile|80 [[PB]]|IMG = Muñeco de Totodile.png|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+;Segunda cajera
+{{TP/Encabezado/Tienda}}
+{{TP/Encabezado/Objetos decorativos}}
+{{TP/Objeto|Muñeco{{!}}Muñeco de Lapras|128 [[PB]]|IMG = Muñeco de Lapras.png|Tipo = Ciudad}}
+{{TP/Objeto|Muñeco{{!}}Muñeco de Snorlax|128 [[PB]]|IMG = Muñeco de Snorlax.png|Tipo = Ciudad}}
+{{TP/Objeto|Muñeco{{!}}Muñeco de Venusaur|256 [[PB]]|IMG = Muñeco de Venusaur.png|Tipo = Ciudad}}
+{{TP/Objeto|Muñeco{{!}}Muñeco de Charizard|256 [[PB]]|IMG = Muñeco de Charizard.png|Tipo = Ciudad}}
+{{TP/Objeto|Muñeco{{!}}Muñeco de Blastoise|256 [[PB]]|IMG = Muñeco de Blastoise.png|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}} 
+| style="width: 50%; vertical-align: top;" |
+==== Lado derecho ====
+;Primera cajera 
+{{TP/Encabezado/Tienda}}
+{{TP/Encabezado/Vitaminas}}
+{{TP/Objeto|Proteína|1 [[PB]]|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Calcio|1 [[PB]]|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Hierro|1 [[PB]]|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Zinc|1 [[PB]]|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Carburante|1 [[PB]]|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Más PS|1 [[PB]]|Imagen = Sí|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+
+;Segunda cajera
+{{TP/Encabezado/Tienda}}
+{{TP/Objeto|Restos|48 [[PB]]|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Garra rápida|48 [[PB]]|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Hierba blanca|48 [[PB]]|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Hierba mental|48 [[PB]]|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Polvo brillo|64 [[PB]]|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Roca del rey|64 [[PB]]|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Cinta focus|64 [[PB]]|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Periscopio|64 [[PB]]|Imagen = Sí|Tipo = Ciudad}}
+{{TP/Objeto|Cinta elegida|64 [[PB]]|Imagen = Sí|Tipo = Ciudad|Último = Sí}}
+{{TP/Fin}}
+|}
+
+=== Tutores de movimientos ===
+Hay un edificio situado a la izquierda de la Cúpula Batalla en el que se encuentran dos ancianas que actúan como [[Tutor de movimientos#Frente batalla|tutoras de movimientos]]. Estas enseñan diferentes movimientos a los Pokémon a cambio de [[PB]].
+
+{| style="width: 100%;"
+| style="width: 50%; vertical-align: top;" |
+;Tutora de la izquierda
+{| cellpadding="5" style="text-align:center; margin:auto; padding: 0.5em; border: 1px solid #999; background: #f8f8f8;"
+! Movimiento
+! Tipo
+! Cantidad de PB
+|-
+| [[Rizo defensa]] || {{t|normal|E}} || 16 [[PB]]
+|-
+| [[Ronquido]] || {{t|normal|E}} || 24 [[PB]]
+|-
+| [[Bofetón lodo]] || {{t|tierra|E}} || 24 [[PB]]
+|-
+| [[Rapidez]] || {{t|normal|E}} || 24 [[PB]]
+|-
+| [[Viento hielo]] || {{t|hielo|E}} || 24 [[PB]]
+|-
+| [[Aguante]] || {{t|normal|E}} || 48 [[PB]]
+|-
+| [[Más psique]] || {{t|normal|E}} || 48 [[PB]]
+|-
+| [[Puño hielo]] || {{t|hielo|E}} || 48 [[PB]]
+|-
+| [[Puño trueno]] || {{t|eléctrico|E}} || 48 [[PB]]
+|-
+| [[Puño fuego]] || {{t|fuego|E}} || 48 [[PB]]
+|}
+| style="width: 50%; vertical-align: top;" |
+; Tutora de la derecha 
+{| cellpadding="5" style="text-align:center; margin:auto; padding: 0.5em; border: 1px solid #999; background: #f8f8f8;"
+! Movimiento
+! Tipo
+! Cantidad de PB
+|-
+| [[Amortiguador]] || {{t|normal|E}} || 16 [[PB]]
+|-
+| [[Movimiento sísmico]] || {{t|lucha|E}} || 24 [[PB]]
+|-
+| [[Comesueños]] || {{t|psíquico|E}} || 24 [[PB]]
+|-
+| [[Mega puño]] || {{t|normal|E}} || 24 [[PB]]
+|-
+| [[Mega patada]] || {{t|normal|E}} || 24 [[PB]]
+|-
+| [[Golpe cuerpo]] || {{t|normal|E}} || 48 [[PB]]
+|-
+| [[Avalancha]] || {{t|roca|E}} || 48 [[PB]]
+|-
+| [[Contraataque|Contador]] || {{t|lucha|E}} || 48 [[PB]]
+|-
+| [[Onda trueno]] || {{t|eléctrico|E}} || 48 [[PB]]
+|-
+| [[Danza espada]] || {{t|normal|E}} || 48 [[PB]]
+|}
+|}
+
+=== Grupo de apuestas ===
+En la casa que está debajo de la [[Pirámide Batalla]] puedes apostar PB con el grupo que está ahí, cuando consigas 3 símbolos de plata el [[montañero]] del grupo te dejara apostar 5, 10 o 15 PB, te dirán en que edificio y modalidad debes de jugar, si ganas una ronda te regresará el doble de los puntos que diste, si pierdes también perderás los puntos apostados. El edificio y modalidad en la que debes jugar cambia al terminar el día.
+
+== En el anime ==
+=== Serie Rubí y Zafiro ===
+{{AP|Batalla de la Frontera/Frente Batalla (anime)}}
+
+En el anime la '''Batalla de la Frontera''' en Hispanoamérica o '''Frente Batalla''' en España es la protagonista al final de la [[Pokémon: Batalla Avanzada/Pokémon: Advanced Battle|octava temporada]] y de la [[Pokémon: Batalla de la Frontera/Pokémon: Battle Frontier|novena temporada]], a diferencia de los videojuegos se encuentran repartidos por toda la [[región]] de [[Kanto]].
+
+<gallery widths="170px" class="center">
+Archivo:EP412 Fábrica Batalla.png|'''{{n|Fábrica de la Batalla|Fábrica Batalla}}.'''.
+Archivo:EP426 Dojo Batalla.png|'''{{n|Arena de la Batalla|Dojo Batalla}}'''.
+Archivo:EP430 Cúpula Batalla.png|'''{{n|Domo de Batalla|Cúpula Batalla}}'''.
+Archivo:EP435 Serpie de Batalla.png|'''{{n|Pico de Batalla|Sierpe Batalla}}'''.
+Archivo:EP441 Palacio de batalla.png|'''{{n|Palacio de Batalla|Palacio Batalla}}'''.
+Archivo:EP446 Torre Batalla.png|'''{{n|Torre de Batalla|Torre Batalla}}'''.
+Archivo:EP455 Pirámide Batalla en el aire.png|'''{{n|Pirámide de Batalla|Pirámide Batalla}}'''.
+</gallery>
+
+=== Serie Viajes Pokémon ===
+En el episodio {{EP|1096}}, [[Ash Ketchum|Ash]] y [[Goh]] visitan {{N|la Batalla de la Frontera|el Frente Batalla}} en la región de Hoenn para participar en un torneo, el cual Ash logra salir vencedor al derrotar a [[Hodge]] y ganar un paquete de [[flauta]]s.
+
+<gallery widths="200px" class="center">
+Archivo:EP1096 Frente batalla.png|Frente de batalla en la región de Hoenn.
+Archivo:EP1096 Centro Pokémon.png|[[Centro Pokémon]] de la Batalla de {{n|la Batalla de la Frontera|el Frente Batalla}} en la región de Hoenn.
+</gallery>
+
+== En el manga ==
+=== Pocket Monsters Special ===
+[[Archivo:PMS304 Frente Batalla.png|thumb|Frente de Batalla en el manga de [[Pocket Monsters Special]].]]
+En el manga [[Pocket Monsters Special]], el '''Frente de Batalla''' aparece por primera vez en la [[Saga Esmeralda]], donde el [[poseedor de la Pokédex]] [[Emerald/Esmeralda]] desafía al Frente Batalla en siete días.
+
+Se menciona en el primer capítulo de la saga, {{CPMS|303}}, donde el Frente de Batalla de la región de [[Hoenn]] todavía se encuentra en construccion. En el [[PMS304|capítulo siguiente]] se celebra la ceremonia de apertura, donde [[Coro]] es la presentadora y comenta que los ases del Frente de Batalla {{PMS|Fortunia}} y {{PMS|Aniceto}} harán un combate de exhibición contra dos entrenadores holográficos. Mientras, {{PMS|Valente}}, {{PMS|Sabino}} y {{PMS|Destra}} observan el combate.
+
+En {{CPMS|305}}, Esmeralda amordaza a Tactio y reta a los ases del frente, aunque Valente y Coro atacan a Esmeralda enfrente de los reporteros que estaban cubriendo la noticia para que se calme. Fortunia propone que como celebración de la apertura del Frente de Batalla Esmeralda tenga que derrotar a todos los ases de la frontera en siete días. El primer combate tiene lugar contra Sabino en la [[Fábrica Batalla (Hoenn)|Fábrica Batalla]] en ese mismo capítulo.
+Los demás edificios aparecen en los siguientes capítulos:
+*En {{CPMS|308}}, Esmeralda llega al Sierpe Batalla, donde le espera el segundo as del frente, Fortunia.
+*En {{CPMS|311}}, Valente se lleva a Esmeralda a la [[Pirámide Batalla]], ya que quiere probar su valentía. 
+*En {{CPMS|317}}, Esmeralda tiene que pelear contra Coro, en el [[Dojo Batalla]].
+*En {{CPMS|312}}, aparece la [[Torre Batalla]] y, mientras Aniceto se lleva a {{PMS|Todd Snap}} para que viera algo.
+*En {{CPMS|318}}, aparece por primera vez el [[Palacio Batalla]], donde Aniceto entra a un lugar misterioso.
+*En {{CPMS|319}}, Esmeralda llega a la [[Cúpula Batalla]], para retar a Tactio. 
+
+<gallery widths="169px">
+Archivo:PMS306 Fábrica batalla.png|[[Fábrica Batalla]]
+Archivo:PMS308 Sierpe Batalla.png|[[Sierpe Batalla]]
+Archivo:PMS311 Pirámide Batalla.png|[[Pirámide Batalla]]
+Archivo:PMS316 Dojo Batalla.png|[[Dojo Batalla]]
+Archivo:PMS318 Palacio Batalla.png|[[Palacio Batalla]]
+Archivo:Torre batalla manga.png|[[Torre Batalla]]
+Archivo:PMS319 Cúpula de batalla.png|[[Cúpula Batalla]]
+</gallery>
+
+=== Pokémon Journeys: The Series ===
+En el [[PV003|capítulo 03]] del manga [[Pokémon Journeys: The Series (manga)|Pokémon Journeys: The Series]], [[Ash Ketchum|Ash]] y [[Goh]] visitan la Batalla de el Frente Batalla  en la región de [[Hoenn]] para participar en una [[Copa Flauta]], el cual Ash logra salir vencedor al derrotar a [[Hodge]] y ganar un paquete de flautas.
+
+<gallery widths="190px">
+Archivo:PV003 Frente Batalla.png|Frente batalla en el manga [[Pokémon Journeys: The Series (manga)|Pokémon Journeys: The Series]]
+</gallery>
+
+== En el JCC ==
+Estas son las cartas del [[JCC Pokémon]] relacionadas con el Frente Batalla:
+
+{{TCG/Encabezado|nombre=Frente Batalla|tipo=agua}}
+{{TCG/Carta|nombre=[[Battle Frontier (TCG)|Battle Frontier]]|tipo=estadio|expansión=ex (TCG): Emerald|rareza=Infrecuente|num=75/106
+|expansión2=ex (TCG): Power Keepers|rareza2=Infrecuente|num2=71/108 |Última=Sí}}
+{{TCG/Fin}}
+
+== Curiosidades ==
+* Las letras iniciales de los [[símbolo]]s coinciden con las letras iniciales de cada [[as del Frente Batalla]]. Por ejemplo [[Valente]], que entrega el [[símbolo de la Valentía]].
+* En el anime, concuerda con los [[Pokémon Rojo Fuego y Verde Hoja|remakes de Pokémon Rojo y Verde]], el hecho que el frente no se encuentre en [[Hoenn]], sino en [[Kanto]], lugar donde se desarrolla la [[primera generación]] tanto en los [[videojuegos]] como en el anime.
+* Si se elige luchar en la [[Torre Batalla (Hoenn)|Torre Batalla]] con un compañero, sus Pokémon entre combates pueden cambiar de [[sexo]].
+* El muñeco [[Charizard]] que se puede canjear por puntos batalla es de color amarillo, pese a que este Pokémon no puede tener ese color de ninguna manera.
+* Un error en [[Pokémon Esmeralda]] permite [[Clonación|clonar]] Pokémon en la Torre Batalla.
+* Todos los [[Pokémon legendario]]s permitidos son usados por algún as del frente.
+* Existe la posibilidad de enfrentarse a un [[Pokémon brillante/Pokémon variocolor]] en cualquier instalación del Frente Batalla, con una probabilidad de 1/8192.
+
+== Véase también ==
+* [[Frente Batalla (cuarta generación)]]
+* [[Batalla de la Frontera/Frente Batalla (anime)|{{N|Batalla de la Frontera|Frente Batalla}} (anime)]]
+
+{{Hoenn}}
+
+[[Categoría:Otros lugares de Hoenn]]
+[[Categoría:Recintos especiales de combate]]
+[[Categoría:Frente Batalla]]
+
+[[de:Kampfzone (Dritte Generation)]]
+[[en:Battle Frontier (Generation III)]]
+[[fr:Zone de Combat (troisième génération)]]
+[[it:Parco Lotta (terza generazione)]]
+[[ja:バトルフロンティア (第三世代)]]
+[[zh:对战开拓区（第三世代）]]

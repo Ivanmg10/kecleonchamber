@@ -1,0 +1,401 @@
+Los '''Poké espacios''' son lugares en [[Pokémon XD: Tempestad oscura]] que fueron descubiertos por [[Germán]] y son los únicos lugares donde se pueden capturar Pokémon salvajes. Se dividen en tres zonas: Poké espacio Roca, Poké espacio Cueva y Poké espacio Remanso.
+
+Son los lugares donde [[Discal]] puede aparecer al activarse el "radar Discal" dispuesto a retar al protagonista con su equipo y con un Pokémon oscuro (si aún no se tienen todos los Pokémon oscuros).
+
+== Poké espacio Roca ==
+Es el primer Poké espacio al que [[Mauro]] entra, allí se encuentra con [[Germán]] y unos reporteros que estarán haciendo un reportaje.
+
+<gallery widths="190px">
+Poké espacio Roca en Pokémon XD.png|Poké espacio Roca.
+</gallery>
+
+=== Pokémon ===
+{| class="tabpokemon sortable"
+|- class="encabezado"
+! #
+! Imagen
+! Nombre
+! Nivel
+! Probabilidad
+|-
+| 023
+| [[Sandshrew]]
+| {{S|Sandshrew|Ed=Colosseum}}
+| 10 - 23
+| 50%
+|-
+| 207
+| [[Gligar]]
+| {{S|Gligar|Ed=Colosseum}}
+| 10 - 20
+| 35%
+|-
+| 328
+| [[Trapinch]]
+| {{S|Trapinch|Ed=Colosseum}}
+| 10 - 20
+| 15%
+|}
+
+== Poké espacio Remanso ==
+Se pueden capturar fácilmente a [[Phanpy]] y [[Hoppip]]. [[Surskit]] es el más raro. Estos Pokémon pueden estar entre el nivel 10 hasta el 22.
+
+En este espacio es más frecuente la aparición del [[Munchlax]] de la herbalista de [[Puerto Ancla]]. También en este espacio es donde el Bonsly perdido aparecerá una vez que haya escapado de su último encuentro con el protagonista; si se le acerca lentamente no huirá otra vez.
+
+<gallery widths="190px">
+Poké espacio Remanso en Pokémon XD.png‎|Poké espacio Remanso‎.
+</gallery>
+
+=== Pokémon ===
+{| class="tabpokemon sortable"
+|- class="encabezado"
+! #
+! Imagen
+! Nombre
+! Nivel
+! Probabilidad
+|-
+| 187
+| [[Hoppip]]
+| {{S|Hoppip|Ed=Colosseum}}
+| 10 - 23
+| 50%
+|-
+| 231
+| [[Phanpy]]
+| {{S|Phanpy|Ed=Colosseum}}
+| 10 - 20
+| 35%
+|-
+| 283
+| [[Surskit]]
+| {{S|Surskit|Ed=Colosseum}}
+| 10 - 20
+| 15%
+|}
+
+== Poké espacio Cueva ==
+Al entrar por primera vez a este lugar Mauro se encontrará con [[Discal]] y sus secuaces, [[Leno]] y [[Nelo]], y tendrá una batalla contra él. Posee un [[Voltorb]] [[Pokémon oscuro|oscuro]] al nivel 19.
+
+<gallery widths="190px">
+Poké espacio Cueva en Pokémon XD.png|Poké espacio Cueva.
+</gallery>
+
+=== Pokémon ===
+{| class="tabpokemon sortable"
+|- class="encabezado"
+! #
+! Imagen
+! Nombre
+! Nivel
+! Probabilidad
+|-
+| 041
+| [[Zubat]]
+| {{S|Zubat|Ed=Colosseum}}
+| 10 - 23
+| 50%
+|-
+| 304
+| [[Aron]]
+| {{S|Aron|Ed=Colosseum}}
+| 10 - 20
+| 35%
+|-
+| 194
+| [[Wooper]]
+| {{S|Wooper|Ed=Colosseum}}
+| 10 - 20
+| 15%
+|}
+
+== Cómo atrapar Pokémon ==
+* Se necesitan [[Poké dulce]]s que se pueden comprar en cualquier tienda.
+* Hay que meter un máximo de 10 Poké dulces en el centro del Poké espacio (es fácil de ver, donde hay un círculo en el centro).
+* La P★AD avisará cuando un Pokémon esté comiendo Poké dulces. En cuanto más se tarde en hallarlo, más Poké dulces se habrá comido.
+* Ir al Poké espacio donde se pusieron los Poké dulces y uno de los Pokémon mencionados anteriormente estará comiendo Poké dulces.
+
+== Objetos ==
+{{TP/Encabezado/Objeto}}
+{{TP/Objeto|Poké dulce|Poké espacio Roca, entregado por [[Germán]] la primera vez que se entra al Poké espacio.|x10}}
+{{TP/Objeto|Radar Discal|Poké espacio Cueva, tras derrotar por primera vez a [[Discal]].|Objeto clave = Sí}}
+{{TP/Objeto|Poké dulce|Cada vez que aparezca el [[Munchlax]] de la herbalista de Puerto Ancla, esta regalará los Poké dulces.|x10|Último = Sí}}
+{{TP/Fin}}
+
+== Entrenadores ==
+{{TE/Encabezado}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Discal
+| GenEntr = XD
+| Nombre = <ref name="obligatorio">Este combate es obligatorio de realizar.</ref>
+| Desafío = {{Cita 2|¡Ja, ja, ja! ¡Eh, toma pose! ¿Habéis conseguido juntar todos esos POKéMON como os pedí? ¿Mmm?… ¡Que pare la música! Snif… ¡Oh, oh! Detecto un delicado aroma POKéMON. ¡Oh, sí, claro que sí! Quizás solo sea casualidad, ¿o eres quizás un buen ENTRENADOR de verdad? ¿Por qué no nos marcamos tú y yo un bailecito y te unes a nosotros? Únete a nosotros y pronto podrás tener todos los POKéMON del mundo. '''Al responder "Sí"''': ¡Oh! Tu boquita dice una cosa, pero tus ojitos parecen decir otra, amiguito. Pero debes decidirte. Piensa bien si quieres ser un delincuente. Así que, dime, ¿vas a bailar al son de la música que marco yo? '''Al responder "No"''': ¡Ja, ja, ja! ¡Lo sabía! ¡Desde el principio he notado ese tufillo, ya sabes, a enemigo! Verás, yo pienso que a las fieras hay que domarlas desde pequeñas. ¡Ja, ja, ja! Ahora te enseñaré hasta dónde llega mi poder. ¡Procura no quedarte demasiado alucinado! ¡Qu suene la música!}}
+| Perder = {{Cita 2|¡Me has cortado el ritmo! ¡No puedo, es que no puedo contigo!}}
+| Después = {{Cita 2|¡Oh, tú, tú, tú! ¡Me pones los pelos de punta! ¡Más de punta! ¡No pienses que esto se acaba aquí! ¡Espera y verás! ¡Un día te vas a llevar un buen pisotón de los míos! ¡Vámonos! ¡Escapemos!}}
+| Ganancias = 340
+|-
+| P1 = Lombre
+| GP1 = ♂
+| NvP1 = 17
+| T1P1 = Agua
+| T2P1 = Planta
+| ObjP1 = 
+| HabP1 = Nado rápido
+| M1P1 = Danza lluvia
+| M2P1 = Megaagotar
+| M3P1 = Pistola agua
+| M4P1 = Impresionar
+|-
+| P2 = Lombre
+| GP2 = ♂
+| NvP2 = 17
+| T1P2 = Agua
+| T2P2 = Planta
+| ObjP2 = 
+| HabP2 = Nado rápido
+| M1P2 = Ladrón
+| M2P2 = Megaagotar
+| M3P2 = Pistola agua
+| M4P2 = Impresionar
+|-
+| P3 = Lombre
+| GP3 = ♀
+| NvP3 = 17
+| T1P3 = Agua
+| T2P3 = Planta
+| ObjP3 = 
+| HabP3 = Nado rápido
+| M1P3 = Danza lluvia
+| M2P3 = Megaagotar
+| M3P3 = Pistola agua
+| M4P3 = Impresionar
+|-
+| P4 = Voltorb
+| NvP4 = 19+
+| T1P4 = Eléctrico
+| OscuroP4 = Sí
+| ObjP4 = Imán (objeto){{!}}Imán
+| HabP4 = 
+| M1P4 = Carga oscura
+| M2P4 = Miedo oscuro
+| M3P4 = 
+| M4P4 = 
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Discal
+| GenEntr = XD
+| Nombre = <ref name="radar">Después de obtener el [[Radar Discal]].</ref>
+| Desafío = {{Cita 2|}}
+| Perder = {{Cita 2|}}
+| Después = {{Cita 2|}}
+| Ganancias = 
+|-
+| P1 = Ludicolo
+| T1P1 = Agua
+| T2P1 = Planta
+| NvP1 = 20
+| GP1 = ♂
+| ObjP1 = 
+| HabP1 = Nado rápido
+| M1P1 = Adaptación
+| M2P1 = Absorber
+| M3P1 = Gruñido
+| M4P1 = Impresionar
+|-
+| P2 = Ludicolo
+| T1P2 = Agua
+| T2P2 = Planta
+| NvP2 = 20
+| GP2 = ♀
+| ObjP2 = 
+| HabP2 = Nado rápido
+| M1P2 = Adaptación
+| M2P2 = Absorber
+| M3P2 = Gruñido
+| M4P2 = Impresionar
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Discal
+| GenEntr = XD
+| Nombre = <ref name="radar"/>
+| Desafío = {{Cita 2|}}
+| Perder = {{Cita 2|}}
+| Después = {{Cita 2|}}
+| Ganancias = 
+|-
+| P1 = Hoppip
+| T1P1 = Planta
+| T2P1 = Volador
+| NvP1 = 20
+| GP1 = ♂
+| ObjP1 = 
+| HabP1 = Clorofila
+| M1P1 = Destello
+| M2P1 = Gigadrenado
+| M3P1 = Placaje
+| M4P1 = Salpicadura
+|-
+| P2 = Ludicolo
+| T1P2 = Agua
+| T2P2 = Planta
+| NvP2 = 20
+| GP2 = ♀
+| ObjP2 = 
+| HabP2 = Nado rápido
+| M1P2 = Adaptación
+| M2P2 = Absorber
+| M3P2 = Gruñido
+| M4P2 = Impresionar
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Discal
+| GenEntr = XD
+| Nombre = <ref name="Golka">Después de derrotar a [[Golka]].</ref>
+| Desafío = {{Cita 2|}}
+| Perder = {{Cita 2|}}
+| Después = {{Cita 2|}}
+| Ganancias = 
+|-
+| P1 = Ludicolo
+| T1P1 = Agua
+| T2P1 = Planta
+| NvP1 = 30
+| GP1 = ♀
+| ObjP1 = 
+| HabP1 = Nado rápido
+| M1P1 = Adaptación
+| M2P1 = Mov. sísmico
+| M3P1 = Daño secreto
+| M4P1 = Impresionar
+|-
+| P2 = Ludicolo
+| T1P2 = Agua
+| T2P2 = Planta
+| NvP2 = 30
+| GP2 = ♂
+| ObjP2 = 
+| HabP2 = Nado rápido
+| M1P2 = Adaptación
+| M2P2 = Gigadrenado
+| M3P2 = Hidropulso
+| M4P2 = Daño secreto
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Discal
+| GenEntr = XD
+| Nombre = <ref name="Golka"/>
+| Desafío = {{Cita 2|}}
+| Perder = {{Cita 2|}}
+| Después = {{Cita 2|}}
+| Ganancias = 
+|-
+| P1 = Skiploom
+| T1P1 = Planta
+| T2P1 = Volador
+| NvP1 = 30
+| GP1 = ♂
+| ObjP1 = 
+| HabP1 = Clorofila
+| M1P1 = Mimético
+| M2P1 = Gigadrenado
+| M3P1 = Placaje
+| M4P1 = Golpe aéreo
+|-
+| P2 = Ludicolo
+| T1P2 = Agua
+| T2P2 = Planta
+| NvP2 = 30
+| GP2 = ♀
+| ObjP2 = 
+| HabP2 = Nado rápido
+| M1P2 = Adaptación
+| M2P2 = Absorber
+| M3P2 = Hidropulso
+| M4P2 = Daño secreto
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Discal
+| GenEntr = XD
+| Nombre = <ref name="Tempesta">Después de llegar a la [[Isla Tempesta]].</ref>
+| Desafío = {{Cita 2|}}
+| Perder = {{Cita 2|}}
+| Después = {{Cita 2|}}
+| Ganancias = 
+|-
+| P1 = Ludicolo
+| T1P1 = Agua
+| T2P1 = Planta
+| NvP1 = 40
+| GP1 = ♀
+| ObjP1 = 
+| HabP1 = Nado rápido
+| M1P1 = Adaptación
+| M2P1 = Demolición
+| M3P1 = Daño secreto
+| M4P1 = Golpe cuerpo
+|-
+| P2 = Ludicolo
+| T1P2 = Agua
+| T2P2 = Planta
+| NvP2 = 40
+| GP2 = ♂
+| ObjP2 = 
+| HabP2 = Nado rápido
+| M1P2 = Adaptación
+| M2P2 = Puño trueno
+| M3P2 = Daño secreto
+| M4P2 = Puño fuego
+}}
+{{TE/Entrenador
+| EdPok = Colosseum
+| Entrenador = Discal
+| GenEntr = XD
+| Nombre = <ref name="Tempesta"/>
+| Desafío = {{Cita 2|}}
+| Perder = {{Cita 2|}}
+| Después = {{Cita 2|}}
+| Ganancias = 
+|-
+| P1 = Jumpluff
+| T1P1 = Planta
+| T2P1 = Volador
+| NvP1 = 40
+| GP1 = ♂
+| ObjP1 = 
+| HabP1 = Clorofila
+| M1P1 = Mimético
+| M2P1 = Gigadrenado
+| M3P1 = Daño secreto
+| M4P1 = Golpe aéreo
+|-
+| P2 = Ludicolo
+| T1P2 = Agua
+| T2P2 = Planta
+| NvP2 = 40
+| GP2 = ♀
+| ObjP2 = 
+| HabP2 = Nado rápido
+| M1P2 = Adaptación
+| M2P2 = Gigadrenado
+| M3P2 = Daño secreto
+| M4P2 = Hidropulso
+}}
+
+== Anotaciones ==
+<references />
+
+{{Aura}}
+
+[[Categoría:Lugares de Aura]]
+
+[[de:Poképlatz]]
+[[en:Poké Spot]]
+[[fr:Poké Place]]
+[[it:Riserve Pokémon]]
+[[ja:ポケスポット]]
+[[zh:宝可场所]]

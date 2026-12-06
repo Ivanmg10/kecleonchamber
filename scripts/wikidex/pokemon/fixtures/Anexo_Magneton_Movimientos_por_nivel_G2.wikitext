@@ -1,0 +1,58 @@
+{| class="movnivel"
+|- class="enlacesblancos"
+! class="nivel" | Nivel
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+|-
+| 1
+| [[Placaje]]
+| {{t|normal|OP}}
+|-
+| 1
+| [[Impactrueno]]
+| {{t|eléctrico|OP}}
+|-
+| 1
+| [[Supersónico]]
+| {{t|normal|OP}}
+|-
+| 1
+| [[Bomba sónica]]
+| {{t|normal|OP}}
+|-
+| 6
+| [[Impactrueno]]
+| {{t|eléctrico|OP}}
+|-
+| 11
+| [[Supersónico]]
+| {{t|normal|OP}}
+|-
+| 16
+| [[Bomba sónica]]
+| {{t|normal|OP}}
+|-
+| 21
+| [[Onda trueno]]
+| {{t|eléctrico|OP}}
+|-
+| 27
+| [[Fijar blanco]]
+| {{t|normal|OP}}
+|-
+| {{ed|35|C|Solo en}}
+| [[Triataque]]
+| {{t|normal|OP}}
+|-
+| {{ed|35|OP|Solo en}}
+| [[Rapidez]]
+| {{t|normal|OP}}
+|-
+| 43
+| [[Chirrido]]
+| {{t|normal|OP}}
+|-
+| 53
+| [[Electrocañón]]
+| {{t|eléctrico|OP}}
+|}

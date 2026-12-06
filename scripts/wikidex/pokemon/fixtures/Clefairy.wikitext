@@ -1,0 +1,993 @@
+{{Cuadro Pokémon
+| nombre = Clefairy
+| nombrejaponés = {{ja|ピッピ|Pippi}} (Pippi)
+| númeronacional = 035
+| nacionalanterior = Nidoking
+| nacionalsiguiente = Clefable
+| númerojohto = 041
+| johtoanterior = Cleffa
+| johtosiguiente = Clefable
+| númerojohto2 = 041
+| johtoanterior2 = Cleffa
+| johtosiguiente2 = Clefable
+| númerosinnoh = 100
+| sinnohanterior = Cleffa
+| sinnohsiguiente = Clefable
+| númeroteselia2 = 089
+| teseliaanterior2 = Cleffa
+| teseliasiguiente2 = Clefable
+| númeroalola = 211
+| alolaanterior = Cleffa
+| alolasiguiente = Clefable
+| númeroalola2 = 273
+| alolaanterior2 = Cleffa
+| alolasiguiente2 = Clefable
+| númerogalar = 255
+| galaranterior = Cleffa
+| galarsiguiente = Clefable
+| númerogalar3 = 044
+| galaranterior3 = Cleffa
+| galarsiguiente3 = Clefable
+| númerohisui = 200
+| hisuianterior = Cleffa
+| hisuisiguiente = Clefable
+| númeropaldea2 = 152
+| paldeaanterior2 = Cleffa
+| paldeasiguiente2 = Clefable
+| númeroza = 056
+| zaanterior = Cleffa
+| zasiguiente = Clefable
+| pronunciación = /kle.'fei.ri/
+| categoría = Hada
+| tipo1 = Hada
+| tipo2raw = <ref name="normal">Se le cambió el [[tipo Normal]] al tipo hada a partir de la [[sexta generación]].</ref>
+| habilidad1 = [[Gran Encanto]]
+| habilidad2 = [[Muro Mágico]]<ref>Tiene la habilidad [[Muro Mágico]] a partir de la [[cuarta generación]].</ref>
+| habilidad3 = [[Compiescolta]]
+| peso = 7,5
+| altura = 0,6
+| grupohuevo1 = Hada
+| macho = 25
+| hembra = 75
+| generación = Primera
+| forma corporal = 6
+| color = Rosa
+}}
+
+'''Clefairy''' ('''{{ja|ピッピ|Pippi}} ''Pippi''''' en japonés) es un Pokémon de [[tipo Hada|tipo hada]]<ref name="normal" /> introducido en la [[primera generación]]. A partir de la [[segunda generación]] es la evolución de [[Cleffa]].
+
+== Etimología ==
+*Su nombre proviene de la palabra francesa ''clef'' (clave musical) y de la palabra inglesa ''fairy'' (hada).
+*Su nombre japonés proviene de un acortamiento de la palabra inglesa [[wikipedia:es:pixie|pixie]].
+*Su nombre francés, Mélofée, procede de las palabras francesas ''mélodie'' (melodía) y ''fée'' (hada).
+
+== Biología ==
+[[Archivo:Clefairy danzando a la luz de la luna.jpg|miniaturadeimagen|left|Clefairy danzando a la luz de la luna llena.]]
+Clefairy está basado en un [[wikipedia:es:pixie|pixie]]. Su redondeado cuerpo es rosa con pequeños brazos y piernas. Tiene un rizo rosa en la cabeza, unas orejas marrones con forma puntiaguda, una cola enrollada y dos pequeñas alitas en la espalda que le ayudan a volar. Clefairy tiene ojos negros.
+
+Aunque es raro de ver normalmente, se le puede ver en las noches de luna llena. En esas ocasiones, salen en grupo para jugar, mientras a su alrededor se genera un misterioso campo magnético. Cuando la luz de la luna baña sus alas, estas emiten un tenue brillo y, sin batirlas siquiera, es capaz de flotar en el aire, lo que le da un aspecto de una adorable hada. Al amanecer, los Clefairy, agotados, regresan a sus refugios de montaña para dormir acurrucados unos con otros. Además Clefairy evoluciona a [[Clefable]] si llega a tocar una [[piedra lunar]] y algunos de estos ejemplares en estado salvaje poseen una piedra equipada, es por estos motivos que mucha gente asocia a estos Pokémon con la luna. Clefairy es un Pokémon muy popular entre todo el mundo por el aspecto tan dulce que tiene, su naturaleza afable y su adorable grito. La escasez de ejemplares lo hace más valioso aún. Se dice que la felicidad llegará a quien vea un grupo de Clefairy bailando a la luz de la luna llena. En el anime se cree que pueden provenir del espacio exterior y se les ha visto que son capaces de crear naves voladoras. Sin embargo<ref>[https://www.pokemon.jp/special/mystery/file/02.html información obtenida de los Mystery files] (en japonés)</ref>, no ha habido un informe de que alguien haya visto a un Clefairy o Clefable en la luna y ni siquiera se sabe con exactitud si las piedras lunares realmente provengan de dicho lugar, por lo tanto aún se encuentran haciendo las investigaciones pertinentes sobre este caso.
+
+Este Pokémon habita las montañas tranquilas donde vive con otros miembros de su especie o familia evolutiva, como el [[Monte Moon]]. 
+{{-|left}}
+=== Diferencia de sexo ===
+{{Diferencia de sexo|Clefairy|No}}
+
+== Evolución ==
+[[Cleffa]] [[Evolución|evoluciona]] a Clefairy subiendo un [[nivel]] y teniendo alta [[amistad]] con su entrenador (220 hasta la [[séptima generación]] y 160 a partir de la [[octava generación]]). Clefairy evoluciona a [[Clefable]] exponiéndolo a una [[piedra lunar]] (no se puede [[Evolución#Cancelación de la evolución|cancelar]] la evolución). Clefable no evoluciona.
+
+{| class="evolucion"
+|-
+| [[Archivo:Cleffa.png|85px|Cleffa]]<br />[[Cleffa]]
+| class="flecha" | [[Amistad]]<br />+ nivel
+| [[Archivo:Clefairy.png|110px|Clefairy]]<br />Clefairy
+| class="flecha" | [[Piedra lunar]] {{O|Piedra lunar|Ed=EP}}
+| [[Archivo:Clefable.png|150px|Clefable]]<br />[[Clefable]]
+|}
+
+== Otros datos ==
+
+{{Otros datos
+| generación = 1
+<!-- Videojuegos principales -->
+| exp = 800.000
+| valoración = rápido
+| ratioC = 150
+| amistad = 140
+| eclosión = 10
+| hábitat = Montaña
+| objeto = {{O|Zanama}} [[Baya Zanama]] (50% {{RZE}}/{{DPPt}}/{{HGSS}}/{{NB}}/{{N2B2}})
+| objeto2 = {{O|Piedra lunar}} [[Piedra lunar]] (8% {{OPC}}, 5% {{RZE}}/{{RFVH}}/{{DPPt}}/{{HGSS}}/{{NB}}/{{N2B2}}/{{XY}}/{{ROZA}}/{{SL}}/{{USUL}}/{{EpEc}})
+| objeto3 = {{O|Fragmento cometa}} [[Fragmento cometa]] (1% en hierba oscura {{NB}}/{{N2B2}})
+<!-- Pokéthlon -->
+| velocidad = 5
+| poder = 3
+| técnica = 5
+| resistencia = 4
+| salto = 3
+<!-- Pokémon Ranger -->
+| ranger = no
+<!-- Pokémon Mundo Misterioso -->
+| masa = 1
+| ratioR1 = -19%
+| ratioR2 = -4.5%
+| gci = B
+<!-- Pokémon GO -->
+| pokémonGO = Sí
+| ataqueGO = 107
+| defensaGO = 108
+| PSGO = 172
+| pcmáx = 1.306
+| discompañero = 1
+| caramelos1 = 50
+| ataquerápido = [[Cabezazo Zen]], [[Destructor]]
+| ataquecargado = [[Fuerza Lunar]], [[Golpe de Cuerpo/Golpe Cuerpo]], [[Meteoros|{{N|Meteoros|Rapidez}}]], [[Voz Encantadora/Voz Cautivadora]]
+}}
+
+== Descripción Pokédex ==
+{{Pokédex
+| generación = 1
+| rojoyazul = Su mágico y adorable aspecto atrae a la gente. Es raro y solo aparece en ciertas áreas.
+| amarillo = Su aspecto jovial y vivaracho lo hace adorable. Piensan que son raros, ya que no son muy comunes.
+| oro = La luz de luna que guarda en las alas de su lomo parece darle la habilidad de flotar en el aire.
+| plata = Su adorable grito y comportamiento lo hacen muy popular. Sin embargo, es muy raro de encontrar.
+| cristal = Aunque no es muy común, se le puede ver por la noche. Curiosamente, ocurre en noches de luna llena.
+| rubí = Siempre que hay luna llena, salen en grupo para jugar. Al amanecer, los Clefairy, agotados, regresan a sus refugios de montaña para dormir acurrucados unos con otros.
+| zafiro = rubí
+| esmeralda = Cuando hay luna llena, salen en grupo para jugar. Al amanecer, los Clefairy, agotados, regresan a sus refugios de montaña para dormir acurrucados unos contra otros.
+| rojofuego = Es una de las mascotas preferidas de todo el mundo por el aspecto tan dulce que tiene. Pero no es fácil dar con él.
+| verdehoja = rojoyazul
+| diamante = El preferido de mucha gente por su naturaleza afable. Se cree que vive en grupo en montañas tranquilas.
+| perla = Sus alas le permiten volar para acumular luz lunar. Es difícil de encontrar.
+| platino = Se dice que la felicidad llegará a quien vea a un grupo de Clefairy bailando a la luz de la luna llena.
+| oro heartgold = oro
+| plata soulsilver = plata
+| negro = platino
+| blanco = platino
+| negro 2 = En noches de luna llena, Clefairy de diversos lugares se reúnen para bailar. La luz de la luna los hace flotar.
+| blanco 2 = negro 2
+| x = platino
+| y = oro
+| rubí omega = rubí
+| zafiro alfa = rubí
+| sol = Tanto niños como adultos de todas las edades los encuentran adorables por su aspecto y su comportamiento. No quedan muchos ejemplares.
+| luna = Cuando hay luna llena, los Clefairy salen en grupo a bailar. A su alrededor se genera un misterioso campo magnético.
+| ultrasol = Es muy popular y la escasez de ejemplares lo hace muy valioso. Quien presume mucho de tener uno se arriesga a que se lo roben.
+| ultraluna = Cuando la luz de la luna baña sus alas, estas emiten un tenue brillo y, sin batirlas siquiera, levita en el aire y comienza a bailar.
+| lgpe = Su aspecto jovial y sus ademanes lo hacen adorable y muy popular, aunque no suelen verse a menudo, tal vez porque su número sea escaso.
+| espada = Se dice que la felicidad llegará a quien vea un grupo de Clefairy bailando a la luz de la luna llena.
+| escudo = Su adorable grito y comportamiento lo hacen muy popular. Sin embargo, raramente se avista.
+| diamante brillante = diamante
+| perla reluciente = Acumula luz lunar en las alas del dorso, lo que le permite levitar. Se trata de un Pokémon difícil de encontrar.
+| leyendas Arceus = Es posible avistarlo en montañas tranquilas durante las noches de luna llena. El tenue brillo que emiten sus alas le confiere el aspecto de una adorable hada cuando baila.
+| escarlata = En las noches de luna llena, Clefairy de diversos lugares se reúnen para bailar bajo su luz, la cual los hace flotar.
+| púrpura = luna
+| leyendas ZA = {{NombreHaEs|La luz de luna que guarda en las alas, al parecer, le da la habilidad de flotar en el aire.|La luz de luna que guarda en las alas del lomo parece darle la habilidad de flotar en el aire.}}
+| stadium = Por su adorable naturaleza, es muy querido como mascota. Sin embargo, es raro y sólo se encuentra en ciertos lugares.
+| stadium 2 = '''Pokémon Oro insertado''': Su adorable grito y comportamiento lo hacen muy popular. Sin embargo, es muy raro de encontrar.
+'''Pokémon Plata insertado''': La luz de luna que guarda en las alas de su lomo parece darle la habilidad de flotar en el aire.
+| sleep = Aunque es esquivo, se le suele ver bastante por las mañanas tras noches de luna llena. Se dice que la felicidad llegará a quienes vean un Clefairy usando [[metrónomo]] mientras duerme, algo de lo más insólito.
+| go = {{N|Siempre que hay luna llena, salen en grupo para jugar. Al amanecer, los Clefairy, agotados, regresan a sus refugios en la montaña para dormir acurrucados unos con otros.|Siempre que hay luna llena, salen en grupo para jugar. Al amanecer, los Clefairy, agotados, regresan a sus refugios de montaña para dormir acurrucados unos con otros.}}
+| new snap = Su relación con la luna está ampliamente documentada, y lo pudiste comprobar en primera persona al observarlo en la cueva con vistas a ese astro. Se dice que el baile de Clefairy porta la felicidad a quien lo vea.
+| masters = ultrasol
+| pokopia = espada
+}}
+
+=== En el anime ===
+{{DA/Encabezado}}
+{{DA/Descripción|Ash|006|ES = Clefairy, este travieso Pokémon es pacífico y amistoso. Se cree que vive en el interior del Monte Moon, aunque son muy pocos los que han sido vistos por los humanos.|HA = Clefairy, este pícaro Pokémon es amistoso y pacífico. Se cree que vive dentro del Monte Luna, aunque muy pocos han sido vistos por humanos.}}
+{{DA/Descripción|Profesor Cerise/Cerezo{{!}}{{N|Cerise|Cerezo}}|1209|ES = Clefairy. Pokémon Hada. Es de [[tipo Hada]]. Su forma de ser y físico son un encanto. Se dice que ver danzar bajo la luna llena a Clefairy puede hacer de lo más feliz a cualquiera.|HA = Clefairy. El Pokémon Hada. Es de [[tipo Hada]]. Encantador en forma y comportamiento. Se dice que la felicidad llegará a quien vea un grupo de Clefairy bailando a la luz de la luna llena.|Última=Sí}}
+{{DA/Fin}}
+
+== Localización ==
+{{Localización
+| generación = 1
+| rojo = *'''[[Pokémon salvaje|Salvaje]]:''' [[Monte Moon]]
+*'''Especial:''' Canjear en el [[Casino Rocket]] por 500 fichas
+| azul = *'''[[Pokémon salvaje|Salvaje]]:''' [[Monte Moon]]
+*'''Especial:''' Canjear en el [[Casino Rocket]] por 750 fichas
+| azulJP = *'''[[Pokémon salvaje|Salvaje]]:''' [[Mt. Moon]] y [[Mazmorra Rara]]
+| amarillo = *'''[[Pokémon salvaje|Salvaje]]:''' [[Monte Moon]]
+| oro = amarillo
+| plata = amarillo
+| cristal = *'''[[Pokémon salvaje|Salvaje]]:''' [[Ruta 3 (Kanto)|Ruta 3]] y [[Ruta 4 (Kanto)|Ruta 4]] (noche) y [[Monte Moon]]
+*'''[[Evolución|Evolucionar]]:''' a [[Cleffa]] ([[amistad]] + nivel)
+| rubí = *'''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Rojo Fuego y Pokémon Verde Hoja|Pokémon Rojo Fuego o Pokémon Verde Hoja]]
+| zafiro = rubí
+| esmeralda = rubí
+| rojofuego = rojo
+| verdehoja = azul
+| diamante = *'''[[Pokémon salvaje|Salvaje]]:''' [[Monte Corona]] y [[Jardín Trofeo]]
+*'''[[Evolución|Evolucionar]]:''' a [[Cleffa]] ([[amistad]] + nivel)
+*'''[[Parque Compi]]:''' [[Zona rocosa]]
+| perla = diamante
+| platino = diamante
+| oro heartgold = *'''[[Pokémon salvaje|Salvaje]]:''' [[Monte Moon]] y [[Zona Safari (Johto)|Zona Safari (parterre)]]
+*'''[[Pokéwalker]]:''' [[Zona Vacacional]] y [[Confín del Cielo]]
+*'''[[Parque Compi]]:''' [[Zona rocosa]]
+| plata soulsilver = oro heartgold
+| negro = *'''[[Pokémon salvaje|Salvaje]]:''' [[Boquete Gigante]]
+| blanco = negro
+| negro 2 = *'''[[Pokémon salvaje|Salvaje]]:''' [[Boquete Gigante]]
+*'''[[Claro oculto]]:''' [[Boquete Gigante]]
+| blanco 2 = negro 2
+| x = * '''Especial:''' [[Safari Amistad]], en algunos safaris de [[tipo Hada]]
+| y = x
+| rubí omega = * '''[[Pokémon salvaje|Salvaje]]:''' [[Cascada Meteoro]] y [[Ruta 115]], usando el [[DexNav]] después de tener la Pokédex Nacional
+| zafiro alfa = rubí omega
+| sol = *''' [[Pokémon salvaje|Salvaje]]:''' [[Pico Hokulani]] ([[Combate con refuerzos|como refuerzo de Cleffa]], solo de noche)
+*'''[[Evolución|Evolucionar]]:''' a [[Cleffa]] ([[amistad]] + nivel)
+| luna = sol
+| ultrasol = sol
+| ultraluna = sol
+| lgp = *'''[[Pokémon salvaje|Salvaje]]:''' [[Monte Moon]]
+| lge = lgp
+| espada = *'''[[Pokémon salvaje|Salvaje]]:''' [[Ribera de Pistón]] y [[Gorro del Gigante]]
+*'''[[Evolución|Evolucionar]]:''' a [[Cleffa]] ([[amistad]] + nivel)
+* '''[[Incursión Dinamax|Incursiones Dinamax]]''': [[Cornisa de Artejo#Nido al centro-oeste|Cornisa de Artejo, nido al centro-oeste]], [[Lago del Enfado#Nido al norte junto al lago|Lago del Enfado, nido al norte junto al lago]], [[Pradera Radiante#Nido al sureste junto al acantilado|Pradera Radiante, nido al sureste junto al acantilado]] y [[Valle Entrepuentes#Nido al norte junto al muro de Ciudad Pistón|Valle Entrepuentes, nido al norte junto al muro de Ciudad Pistón]]. Nidos en [[Prado Reverencia]] {{IA}}, [[Humedal Frescor]] {{IA}}, [[Bosque Concentración]] {{IA}} y [[Mar Islejos]] {{IA}}
+* '''[[Aventura Dinamax]]''' {{NC}}
+| escudo = espada
+| diamante brillante = *'''[[Pokémon salvaje|Salvaje]]:''' [[Monte Corona]] y [[Jardín Trofeo]]
+*'''[[Evolución|Evolucionar]]:''' a [[Cleffa]] ([[amistad]] + nivel)
+| perla reluciente = *'''[[Pokémon salvaje|Salvaje]]:''' [[Monte Corona]] y [[Jardín Trofeo]]
+*'''[[Evolución|Evolucionar]]:''' a [[Cleffa]] ([[amistad]] + nivel)
+| leyendas Arceus = *'''[[Pokémon salvaje|Salvaje]], de noche:''' [[Ladera Corona]]: Fuente de las Hadas.
+*'''[[Evolución|Evolucionar]]:''' a [[Cleffa]] con [[amistad]].
+| escarlata = *'''[[Pokémon salvaje|Salvaje]]:''' [[Centro cultural de Noroteo]] {{LMT}}, [[Fauces del Ogro]] {{LMT}}, [[Lago Cristalino]] {{LMT}}, [[Paso del Averno]] {{LMT}} y [[Senda Jarana]] {{LMT}}
+*'''[[Evolución|Evolucionar]]:''' a [[Cleffa]] ([[amistad]] + nivel)
+* '''[[Teraincursión]]:''' [[Teraincursiones de 3 estrellas|de 3 estrellas]]
+| púrpura = escarlata
+| leyendas ZA = 
+* '''[[Pokémon salvaje|Salvaje]]:''' [[Zona salvaje 19]]. [[Zona salvaje dimensional (2 estrellas)]], [[Zona salvaje dimensional (3 estrellas)]], [[Zona salvaje dimensional (4 estrellas)]] y [[Zona salvaje dimensional (5 estrellas)]] {{MD}}
+* '''[[Pokémon alfa|Alfa]]:''' [[Zona salvaje 19]].
+*'''[[Evolución|Evolucionar]]:''' a [[Cleffa]] ([[amistad]] + nivel)
+}}
+
+=== Otros videojuegos ===
+{{Localización en otros videojuegos
+| generación = 1
+| mm1 = * '''[[Pokémon salvaje|Salvaje]]:''' [[Torre Regocijo]] (P9-P14), [[Bosque Pureza]] (P7-P9) (no reclutable)
+* '''[[Evolución|Evolucionar]]:''' a [[Cleffa]] en la [[Cueva Luminosa]] (por [[Cueva Luminosa#Que se necesita para evolucionar|amistad]])
+* '''[[Campamentos|Zona de recreo/campamento]]:''' [[Monte Selene]]
+| mm2 = * '''[[Pokémon salvaje|Salvaje]]:''' [[La Pesadilla]] (P1-P17) y [[Refugio Marino]] (P1-P18)
+*'''[[Evolución|Evolucionar]]''': a [[Cleffa]] en el [[Manantial Luminoso]] (por [[Manantial Luminoso#Pokémon por felicidad|amistad]])
+| mmm = * Se une automáticamente al conectar con [[Cubone]]
+| link = 
+| linkbattle = * [[Montaña Equilibrio]]: Fase 01
+| colosseum = *'''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Rojo Fuego y Pokémon Verde Hoja|Pokémon Rojo Fuego o Pokémon Verde Hoja]]
+| xd = *'''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Rojo Fuego y Pokémon Verde Hoja|Pokémon Rojo Fuego o Pokémon Verde Hoja]]
+| pinball = * [[Mt. Moon]] (mesa azul)
+| channel = * [[Bosque Verde (Channel)|Bosque Verde]]
+| rumble = * [[Caverna Gravilla]]: modo normal rango C y modo avanzado rango B
+| rumble3ds = * [[Montaña Ígnea]]: Zona Hojarasca
+| rumbleu = * [[Jardín Florido (Pokémon Rumble U)|Jardín Florido]]: Festival en el Monte de la Luna
+| rumbleworld = * [[Mar Zafiro]]: Torre del Eón Azul (entrada, centro, fondo y santuario)
+* [[Origen Recóndito]]: Laboratorio Genético (entrada, centro, fondo y santuario)
+| rumblerush = * [[Mar de Charizard (Isla de Charizard)]], [[Mar de Dragonite]], [[Mar de Mimikyu]] y [[Mar de Bulbasaur]]
+| picross = * [[Lista de niveles de Pokémon Picross#Zona 10|Zona 10]]: Nivel 10-01
+| aventuraentreteclas = * Sendero oscuro de la L, Meteoritos del AltGr, Senda del tabulador y Museo Bloq Mayús
+| new snap = 
+| quest = * '''[[Cocina en Pokémon Quest|Atraído mediante las recetas]]:''' Sopa rodacubo, Rodagratín blanco
+| smile = * Cueva
+| sleep = 
+}}
+
+=== Eventos ===
+En los siguientes eventos se ha repartido un Clefairy:
+
+{| class="tabpokemon" style="text-align: center; margin: auto;"
+|- class="enlacesblancos"
+! Generación
+! Juego
+! Evento
+! Región
+! Fechas
+|-
+| {{gen|8}}
+| {{EpEc}}
+| [[Lista de eventos de la octava generación#Clefairy del Campeonato Nacional de Singapur 2022|Clefairy variocolor del campeonato]]
+| Mundial
+| Del 18 de junio del 2022<br/>al 19 de junio del 2022
+|-
+| {{gen|8}}
+| {{EpEc}}/{{DBPR}}/{{LPA}}
+| [[Lista de eventos de la octava generación#Clefairy del Festival Otsukimi|Clefairy del Festival Otsukimi]]
+| Japón
+| Del 3 de septiembre de 2022<br/> al 11 de septiembre de 2022
+|}
+
+== Movimientos ==
+Clefairy puede aprender los siguientes [[movimiento]]s:
+
+=== Subiendo de nivel ===
+
+<tabbertransclude>
+Anexo:Clefairy/Movimientos por nivel/LPZA|Leyendas: Z-A
+Anexo:Clefairy/Movimientos por nivel/EP|Escarlata y Púrpura
+Anexo:Clefairy/Movimientos por nivel/LPA|Leyendas: Arceus
+Anexo:Clefairy/Movimientos por nivel/DBPR|Diamante Brillante y Perla Reluciente
+Anexo:Clefairy/Movimientos por nivel/G8|Espada y Escudo
+Anexo:Clefairy/Movimientos por nivel/LGPE|Let's Go, Pikachu! y Let's Go, Eevee!
+Anexo:Clefairy/Movimientos por nivel/G7|Sol, Luna, Ultrasol y Ultraluna
+Anexo:Clefairy/Movimientos por nivel/G6|X, Y, Rubí Omega y Zafiro Alfa
+Anexo:Clefairy/Movimientos por nivel/N2B2|Negro 2 y Blanco 2
+Anexo:Clefairy/Movimientos por nivel/NB|Negro y Blanco
+Anexo:Clefairy/Movimientos por nivel/G4|Diamante, Perla, Platino, Oro HeartGold y Plata SoulSilver
+Anexo:Clefairy/Movimientos por nivel/G3|Rubí, Zafiro, Esmeralda, Rojo Fuego y Verde Hoja
+Anexo:Clefairy/Movimientos por nivel/G2|Oro, Plata y Cristal
+Anexo:Clefairy/Movimientos por nivel/G1|Rojo, Verde, Azul y Amarillo
+</tabbertransclude>
+
+=== MT, DT y MO ===
+
+{{Pokémon aprendizaje MT
+| gen1 = MT01, MT05, MT06, MT08, MT09, MT10, MT11, MT12, MT13, MT14, MT17, MT18, MT19, MT20, MT22, MT24, MT25, MT29, MT30, MT31, MT32, MT33, MT34, MT35, MT38, MT40, MT44, MT45, MT46, MT49, MT50, MO04, MO05
+| gen2 = MT01, MT02, MT03, MT04, MT06, MT07, MT09, MT10, MT11, MT13, MT14, MT17, MT18, MT20, MT21, MT22, MT23, MT25, MT27, MT29, MT30, MT31, MT32, MT33, MT34, MT35, MT38, MT40, MT41, MT42, MT43, MT44, MT45, MT48, MT50, MO04, MO05
+| gen3 = MT01, MT03, MT04, MT06, MT10, MT11, MT13, MT14, MT16, MT17, MT18, MT20, MT21, MT22, MT23, MT24, MT25, MT27, MT28, MT29, MT30, MT31, MT32, MT33, MT34, MT35, MT38, MT42, MT43, MT44, MT45, MT49, MO04, MO05
+| gen4 = MT01, MT03, MT04, MT06, MT10, MT11, MT13, MT14, MT16, MT17, MT18, MT20, MT21, MT22, MT23, MT24, MT25, MT27, MT28, MT29, MT30, MT31, MT32, MT33, MT34, MT35, MT38, MT42, MT43, MT44, MT45, MT49, MT56, MT57, MT58, MT60, MT67, MT70, MT73, MT76, MT77, MT78, MT82, MT83, MT85, MT86, MT87, MT90, MO04, MO06
+| gen5 = MT03, MT04, MT06, MT10, MT11, MT13, MT14, MT16, MT17, MT18, MT19, MT20, MT21, MT22, MT24, MT25, MT27, MT28, MT29, MT30, MT31, MT32, MT33, MT35, MT38, MT42, MT44, MT45, MT48, MT49, MT56, MT57, MT59, MT67, MT70, MT73, MT77, MT83, MT85, MT86, MT87, MT90, MT94, MO04
+| gen6 = MT03, MT04, MT06, MT10, MT11, MT13, MT14, MT16, MT17, MT18, MT20, MT21, MT22, MT24, MT25, MT27, MT28, MT29, MT30, MT31, MT32, MT33, MT35, MT38, MT42, MT44, MT45, MT48, MT49, MT56, MT57, MT59, MT67, MT70, MT73, MT77, MT85, MT86, MT87, MT88, MT90, MT94XY, MT94ROZA, MT98, MT99, MT100, MO04, MO06
+| gen7 = MT01, MT03, MT04, MT06, MT10, MT11, MT13, MT14, MT16, MT17, MT18, MT20, MT21, MT22, MT24, MT25, MT27, MT29, MT30, MT31, MT32, MT33, MT35, MT38, MT42, MT44, MT45, MT48, MT49, MT56, MT57, MT73, MT77, MT85, MT86, MT87, MT88, MT90, MT99, MT100
+| lgpe = MT01, MT03, MT04, MT05, MT06, MT07, MT08, MT09, MT10, MT12, MT13, MT15, MT16, MT19, MT23, MT27, MT28, MT31, MT32, MT33, MT35, MT36, MT37, MT38, MT40, MT43, MT44, MT45, MT46, MT51, MT55, MT56, MT59
+| gen8 = MT00, MT01, MT03, MT04, MT05, MT10, MT11, MT14, MT15, MT17, MT18, MT19, MT21, MT24, MT25, MT27, MT29, MT31, MT33, MT34, MT39, MT41, MT43, MT44, MT47, MT52, MT59, MT63, MT71, MT76, MT79, MT87, MT89, MT92, DT01, DT02, DT05, DT06, DT08, DT09, DT11, DT14, DT15, DT17, DT19, DT20, DT25, DT26, DT27, DT29, DT30, DT31, DT33, DT35, DT38, DT42, DT44, DT49, DT69, DT76, DT77, DT82, DT83, DT85, DT90, DT92
+| dbpr = MT01, MT03, MT04, MT10, MT11, MT13, MT14, MT16, MT17, MT18, MT20, MT21, MT22, MT23, MT24, MT25, MT28, MT29, MT30, MT31, MT32, MT33, MT34, MT35, MT38, MT42, MT44, MT45, MT56, MT57, MT58, MT60, MT67, MT70, MT73, MT76, MT77, MT82, MT85, MT86, MT87, MT90, MT96, MT98
+| gen9 = MT001, MT002, MT003, MT007, MT011, MT016, MT018, MT019, MT022, MT023, MT025, MT032, MT033, MT034, MT037, MT041, MT042, MT043, MT047, MT049, MT050, MT054, MT055, MT058, MT059, MT066, MT067, MT068, MT069, MT070, MT073, MT074, MT075, MT079, MT080, MT081, MT082, MT085, MT092, MT098, MT103, MT109, MT114, MT116, MT117, MT120, MT122, MT125, MT126, MT127, MT128, MT129, MT130, MT132, MT135, MT139, MT141, MT143, MT166, MT168, MT171, MT178, MT181, MT191, MT192, MT197, MT201, MT203, MT204, MT205, MT220, MT227
+| lpza = MT001, MT003, MT006, MT008, MT013, MT016, MT017, MT020, MT023, MT024, MT027, MT028, MT029, MT031, MT033, MT035, MT037, MT038, MT051, MT056, MT059, MT062, MT063, MT064, MT067, MT071, MT074, MT085, MT087, MT092, MT097, MT099, MT103, MT105, MT106, MT109, MT110, MT111, MT127, MT130, MT131, MT134, MT147, MT156
+}}
+
+=== Tutor ===
+Con la ayuda de un [[tutor de movimientos]] Clefairy es capaz de aprender:
+
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | Edición
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| {{E}}
+| [[Aguante]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| {{EpEc}}
+| [[Ala bis]]
+| {{t|volador}}
+| {{clase|físico}}
+| -
+|-
+| {{RFVH}}/{{E}}
+| [[Amortiguador]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Antojo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}
+| [[Bofetón lodo]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{LPA}}
+| [[Bola sombra]]
+| {{t|fantasma}}
+| {{clase|especial}}
+| -
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Bote]]
+| {{t|volador}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+|-
+| {{LPA}}
+| [[Brillo mágico]]
+| {{t|hada}}
+| {{clase|especial}}
+| -
+|-
+| {{EpEc}}
+| [[Bruma explosiva]]
+| {{t|hada}}
+| {{clase|especial}}
+| -
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}/{{LPA}}
+| [[Cabezazo zen]]
+| {{t|psíquico}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Campana cura]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Capa mágica]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+|-
+| {{LPA}}
+| [[Carantoña]]
+| {{t|hada}}
+| {{clase|físico}}
+| -
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Cede paso]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}/{{LPA}}
+| [[Cola férrea]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Comesueños]]
+| {{t|psíquico}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+|-
+| {{E}}/{{XD}}
+| [[Contoneo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{RFVH}}/{{E}}
+| [[Contraataque]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Desarme]]
+| {{t|siniestro}}
+| {{clase|físico}}
+| {{cualidad|ingenio}}
+|-
+| {{LPA}}
+| [[Descanso]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| -
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Doble filo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Doble rayo]]
+| {{t|bicho}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Esfuerzo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{HGSS}}
+| [[Golpe cabeza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Golpe cuerpo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{LPA}}
+| [[Golpe roca]]
+| {{t|lucha}}
+| {{clase|físico}}
+| -
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Gravedad]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{ROZA}}/{{USUL}}/{{LPA}}
+| [[Hidropulso]]
+| {{t|agua}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{LPA}}
+| [[Hoja mágica]]
+| {{t|planta}}
+| {{clase|especial}}
+| -
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Imitación]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{C}}/{{LPA}}
+| [[Lanzallamas]]
+| {{t|fuego}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{LPA}}
+| [[Llama embrujada]]
+| {{t|fuego}}
+| {{clase|especial}}
+| -
+|-
+| {{E}}
+| [[Más psique]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{RFVH}}/{{E}}
+| [[Megapatada]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{RFVH}}/{{E}}
+| [[Megapuño]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}
+| [[Metrónomo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Mimético]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{LPA}}
+| [[Ojitos tiernos]]
+| {{t|hada}}
+| {{clase|estado}}
+| -
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Onda trueno]]
+| {{t|eléctrico}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Onda voltio]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{LPA}}
+| [[Paz mental]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| -
+|-
+| {{XD}}
+| [[Pesadilla]]
+| {{t|fantasma}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{LPA}}
+| [[Psíquico]]
+| {{t|psíquico}}
+| {{clase|especial}}
+| -
+|-
+| {{ROZA}}/{{USUL}}
+| [[Puño certero]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{E}}
+| [[Puño dinámico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}/{{LPA}}
+| [[Puño drenaje]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}/{{LPA}}
+| [[Puño fuego]]
+| {{t|fuego}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}/{{LPA}}
+| [[Puño hielo]]
+| {{t|hielo}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}/{{LPA}}
+| [[Puño trueno]]
+| {{t|eléctrico}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{LPA}}
+| [[Rapidez]]
+| {{t|normal}}
+| {{clase|especial}}
+| -
+|-
+| {{C}}/{{LPA}}
+| [[Rayo]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{LPA}}
+| [[Rayo carga]]
+| {{t|eléctrico}}
+| {{clase|especial}}
+| -
+|-
+| {{C}}/{{LPA}}
+| [[Rayo hielo]]
+| {{t|hielo}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{EpEc}}
+| [[Rayo meteórico]]
+| {{t|roca}}
+| {{clase|especial}}
+| -
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Reciclaje]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Refuerzo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{E}}
+| [[Rizo defensa]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Robo]]
+| {{t|siniestro}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}
+| [[Rodar]]
+| {{t|roca}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Sísmico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{E}}/{{N2B2}}
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Sustituto]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{USUL}}
+| [[Telequinesis]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}/{{LPA}}
+| [[Trampa rocas]]
+| {{t|roca}}
+| {{clase|estado}}
+| {{cualidad|carisma}}
+|-
+| {{LPA}}
+| [[Triataque]]
+| {{t|normal}}
+| {{clase|especial}}
+| -
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Truco]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Última baza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dulzura}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}/{{LPA}}
+| [[Viento hielo]]
+| {{t|hielo}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Vozarrón]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Zona extraña]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|}
+
+=== Movimientos de huevo ===
+Clefairy es la evolución de Cleffa. Consulta los datos sobre los [[Cleffa#Movimientos de huevo|movimientos de huevo de Cleffa]] para más información.
+
+== Características de combate ==
+Las [[características]] de Clefairy son:
+
+{{Características
+| PS = 70
+| Ataque = 45
+| Defensa = 48
+| At. especial = 60
+| Def. especial = 65
+| Velocidad = 35
+| PEP = 2
+| PEA = 0
+| PED = 0
+| PEAe = 0
+| PEDe = 0
+| PEV = 0
+}}
+
+== Debilidades y resistencias ==
+Estas son las debilidades y resistencias de Clefairy:
+
+{{Debilidades y resistencias
+| tipo1 = Hada
+}}
+
+== Iconos ==
+Estos son los iconos de Clefairy:
+
+{{Galería iconos
+| nombre = Clefairy
+| generación = 1
+| G1 = 03
+| G2 = 09
+| LGPE = Sí
+| EpEc = Sí
+| LPA = Sí
+| DBPR = Sí
+| EP = Sí
+| LPZA = Sí
+}}
+
+== Sprites ==
+Estos son los sprites de Clefairy:
+
+{{Galería sprites
+| nombre = Clefairy
+| generación = 1
+}}
+
+== Capturas del modelo 3D ==
+Estas son las capturas del modelo 3D de Clefairy:
+
+{{Galería modelos
+| nombre = Clefairy
+| LGPE = Sí
+| EpEc = Sí
+| DBPR = Sí
+| LPA = Sí
+| EP = Sí
+| LPZA = Sí
+}}
+
+== Otras apariciones ==
+=== En el anime ===
+{{Pokémon OA|Clefairy danzando.png|006|006|Estos Clefairy viven en el [[Monte Moon|Monte Luna/Moon]], algunos de ellos [[Evolución|evolucionan]] a [[Clefable]] al entrar en contacto con la [[piedra lunar]].|Debut=Sí}}
+{{Pokémon OA|Pokémon (2).png|047|044|Es uno de los Pokémon que aparecen en una transición entre distintas escenas del episodio. La transición es reutilizada en el [[EP062]] y el [[EP071]].}}
+{{Pokémon OA|Clefairy.png|062|059|Estos Clefairy vinieron en una nave y robaban piezas para poder reconstruirla.}}
+{{Pokémon OA|Demonstración Lección Pokémon.png|098|extra|Es el protagonista de la sección [[Lección Pokémon del Profesor Oak]], exclusiva de Japón. El [[Profesor Oak (anime)|profesor Oak]] ordena a Clefairy usar [[metrónomo]], y el movimiento seleccionado resulta [[kinético]], invocando montones de cucharas que le caen encima al profesor.}}
+{{Pokémon OA|Ilusión.jpg|142|136|Aparece cuando [[Muramasa]] explica el problema de [[Shingo]].}}
+{{Pokémon OA|Clefairy.png|160|154|Clefairy es uno de los Pokémon de [[Whitney/Blanca (anime)]], [[Líder de Gimnasio (anime)|Líder de Gimnasio]] de [[Gimnasio Pokémon de Ciudad Trigal|Ciudad Cañadorada/Trigal]]. Lo utilizó contra [[Ash Ketchum|Ash]] en su combate por la [[Medalla Planicie|medalla Simple/Planicie]].|AP=Clefairy de Whitney/Blanca}}
+{{Pokémon OA|Pokemon.jpg|176|173|Un Clefairy aparece en una imaginación del [[Equipo Rocket/Team Rocket (anime)]].}}
+{{Pokémon OA|Clefairy (3).png|248|245|Se trata de un [[Cleffa]] que se había caído de la nave espacial en la que viajaba. La misma nave en la que viajaban los Clefairy que [[Ash Ketchum|Ash]], [[Misty (anime)|Misty]] y [[Brock (anime)|Brock]] conocieron la última vez. Cleffa [[Evolución|evoluciona]] a Clefairy para poder volar y alcanzar la nave.}}
+{{Pokémon OA|Clefairy de Isamu Akai.png|362|358|Aparece en la película que Ash vio en su infancia.|AP=Clefairy de Isamu}}
+{{Pokémon OA||411|405|Cuando [[Ash Ketchum|Ash]] y sus amigos pasan de nuevo por el [[Monte Moon|Monte Luna/Moon]], deciden ver una vez más su danza tan especial.|EP411.png}}
+{{Pokémon OA|Pokémon robados (3).png|468|462|Clefairy es el Pokémon de uno de los coordinadores que participa en el [[Concurso Pokémon de Pueblo Terracota]]. Es robado junto a otros Pokémon por el [[Equipo Rocket/Team Rocket (anime)]], pero gracias a [[Ash Ketchum|Ash]] y [[May/Aura (anime)]] son recuperados.}}
+{{Pokémon OA|Participantes del concurso y sus Pokémon.png|495|489|Mientras los participantes del [[Concurso Pokémon de Floaroma/Aromaflor]] están con sus Pokémon para practicar, uno de ellos es un Clefairy.}}
+{{Pokémon OA|Clefairy.png|987|979|Clefairy aparece en una fantasía de [[Lillie/Lylia (anime)]], en la cual [[Lusamine/Samina (anime)]] lo hace [[Evolución|evolucionar]] con una [[piedra lunar]].|AP=Clefable de Lusamine/Samina}}
+{{Pokémon OA|Clefairy.png|1076|1067|Es uno de los Pokémon que aparecen junto a los espectadores viendo el combate de la [[Liga de Alola]] de [[Ash Ketchum|Ash]] y [[Tilo (anime)|Tilo]].}}
+{{Pokémon OA|Clefairy, Eevee y Poliwag.png|1083|1071|Pertenece a uno de los [[Entrenador Pokémon|entrenadores]] que son evacuados del [[Estadio Manalo]] cuando aparecen tres [[Guzzlord]] a través de [[Ultraumbrales]].}}
+{{Pokémon OA|Clefairy.png|1121|1109|Clefairy es uno de los Pokémon que [[Goh]] y [[Horace/Hernando]] imaginan cuando visualizan las estrellas.}}
+{{Pokémon OA|Pokémon.png|1147|1135|Es uno de los Pokémon que se pegan a los [[Gulpin]] del [[Equipo Rocket/Team Rocket (anime)]] por culpa de su [[Viscosidad]].}}
+{{Pokémon OA|Fantasía de Goh.png|1156|1144|Este Clefairy aparece en una fantasía de [[Goh]] en propiedad de una entrenadora.}}
+{{Pokémon OA|Clefairy.png|1180|1168|Aparece uno brevemente en la estación [[Ciudad Puntera|Ciudad Wyndon/Puntera]] junto a su [[Entrenador Pokémon|entrenador]].}}
+{{Pokémon OA|Clefairy y Chingling.png|LPA01|LPA|Un Clefairy se ve afectado por la onda liberada por la máquina del [[Equipo Galaxia (anime)|Equipo Galaxia]].|EE=LPA}}
+{{Pokémon OA|Clefairy.png|1187|1175|Este Clefairy le pertenece a un entrenador que se encontraba viendo la presentación del circo de [[Ciudad Carmín]].}}
+{{Pokémon OA|Clefairy.png|1209|1196|Un Clefairy fue salvado por el [[profesor Cerise/Cerezo]] de un [[Beedrill]] cuando era niño, y se hicieron amigos, lo cual lo motivó a ser [[investigador Pokémon]].}}
+{{Pokémon OA|Clefairy salvajes.png|1209|1196|Unos Clefairy bailan alrededor de unas [[Piedra lunar|piedras lunares]] en un ritual de evolución donde [[Evolución|evolucionan]] a [[Clefable]].}}
+{{Pokémon OA|Escena extra.png|1252|extra|Aparecen en la escena extra de la sección [[Seminario Pokémon del Profesor Friede]], donde dos Clefairy aparecen observando la luna llena junto a [[Umbreon]] y el [[Capitán Pikachu]].}}
+{{Pokémon OA|Clefairy y Chimecho.png|1306|1291|Un Clefairy y un [[Chimecho]] cantan en el [[Paso del Averno]] mientras [[Liko]], [[Rod]], [[Doti]] y [[Friede]] viajan hacia el [[Lago Cristalino]].}}
+{{Pokémon OA|Clefable y Clefairy.png|1321|1306|Tres Clefairy aparecen viviendo pacíficamente en [[Laqua]] cuando [[Liko]], [[Rod]], [[Doti]] y [[Friede]] llegan allí. El grupo se los encuentra dormidos, y se esconden cuando casi los despiertan.}}
+{{Pokémon OA|Viendo el combate de Niko y Rob.png|1362|1347|Clefairy es el compañero de uno de los estudiantes de la [[Academia Naranja/Uva#En la serie principal|Academia Naranja]] viendo el combate entre [[Niko]] y [[Rob/Rodi]].}}
+{{Pokémon OA|Estudiantes en el vestíbulo.png|1362|1347|Aparece un Clefairy con un estudiante de la [[Academia Naranja/Uva#En la serie principal|Academia Naranja]] que ve el anuncio prohibiendo [[Esfera Fuerte/Esfera Fuerza|{{N|Esferas Fuertes|Esferas Fuerza}}]] en la academia.}}
+{{Pokémon OA|Clefairy bailando y flotando.png|1381|1366|Un grupo de Clefairy baila bajo la luna llena en el [[Área Delta]], y usan [[Rayo de Confusión/Rayo Confuso]] a través de [[Metrónomo]], confundiendo a {{n|la|los}} [[Tacleada de Voltionautas/Aeronautas del Placaje Eléctrico]] y [[Waisí/Guaisí]], haciéndoles ver alucinaciones de un [[Mega-Rayquaza]].}}
+
+=== En las películas ===
+{{Pokémon OAP|Pokémon corriendo en el hielo.png|02|Clefairy es uno de los Pokémon que buscan viajar a las [[Islas Shamouti]] para ayudar a restaurar el orden.}}
+{{Pokémon OAP|Pokémon del inicio.jpg|07|Clefairy es uno de los Pokémon que aparecen al inicio de la película junto con otros Pokémon.}}
+{{Pokémon OAP|Magnemite y Clefairy.png|21|Se pueden ver algunos Clefairy entre la gente que asiste al [[Festival del viento]] en [[Ciudad Fula/Mistral]].}}
+
+=== En los cortos ===
+{{Pokémon OA|Orilla de la piscina.png|PK01|PK01|Es uno de los Pokémon que aparecen en el [[Paraíso Pokémon (anime)|Paraíso Pokémon]].|EE=PK}}
+{{Pokémon OA|Clefairy.png|PK02|PK02|Aparecen al final de una cueva, usando [[metrónomo]] y mandando a volar a todos con una explosión.|EE=PK|tamaño=146px}}
+
+=== En otras animaciones ===
+{{Pokémon OAOA|EVO|08|Clefairy.png|Unos Clefairy aparecen brevemente danzando bajo la luna.}}
+{{Pokémon OAOA|VOLT|03|Pokémon de Miku.png|Uno de los Pokémon de [[Hatsune Miku]] que aparecen en la canción es Clefairy.}}
+{{Pokémon OAOA|VOLT|07|Equipo de Miku.png|Clefairy es uno de los Pokémon del equipo de [[Hatsune Miku]] cuando canta sobre las estadísticas de los Pokémon.}}
+{{Pokémon OAOA|VOLT|17||Clefairy es uno de los Pokémon [[tipo Hada|Hada]] que aparecen junto a [[Hatsune Miku]] en esta canción.|VOLT17.png}}
+{{Pokémon OAOA|TAJCC|01|Clefairy de Lylia.png|[[Lylia]] y su Clefairy estaban disfrutando de unos postres cuando unos [[Murkrow]] se los roban, pero Clefairy los ataca para recuperarlos.}}
+{{Pokémon OAOA|ECD|01|Clefairy.png|Un grupo de 5 Clefairy bailan en una zona de estudio. Uno de ellos es un Clefairy [[Pokémon variocolor|variocolor]].}}
+{{Pokémon OAOA|ECD|02|Clefairy.png|Aparece durmiendo junto a [[Snorlax]], [[Pikachu]] y [[Mimikyu]].}}
+{{Pokémon OAOA|ECD|03|Pikachu, Clefairy y Mimikyu.png|Aparece comiendo bayas.}}
+{{Pokémon OAOA|TOON|18|Espectadores.png|Aparece un Clefairy observando el combate entre [[Elamis]] y su [[Kangaskhan]] contra [[Teriora]].}}
+{{Pokémon OAOA|TOON|20|Kamina bailando en la plaza.png|Aparece un Clefairy que le pertenece a un entrenadora.}}
+{{Pokémon OAOA|TOON|20|Espectadores 2.png|Aparece un Clefairy viendo el show de [[Kamina]] y [[Altaria]].}}
+
+=== En el manga ===
+{{Pokémon OAM|PMS032 Clefairy.png|032|Clefairy le pertenece a [[Green/Verde]], la cual lo ocupa en su batalla contra {{PMS|Sabrina}}.|AP = Clefy}}
+{{Pokémon OAM|PMS262 Clefairy de Dalia Oak.png|262|Se revela que {{PMS|Dalia Oak}} tiene un Clefairy, el cual era ocupado en los [[Concurso Pokémon|concursos Pokémon]].}}
+{{Pokémon OAM|PMS389 Clefairy.png|389|Clefairy le pertenece a [[Pepe Volata]], dueño de la [[tienda de bicis]] de la [[región]] de [[Sinnoh]].}}
+{{Pokémon OAM|PMS389 Imaginación.png|389|Son imaginarios por [[Pearl/Perla]] al enterarse que los Clefairy son del espacio.}}
+{{Pokémon OAM|PMS414 Pokémon del espacio.png|414|Son mencionados como Pokémon del especio por el {{PMS|Equipo Galaxia}}.}}
+{{Pokémon OAM|PMS534 Participantes con varios Clefairy.png|534|Varios entrenadores que participan en el concurso del Coro tienen un Clefairy.}}
+{{Pokémon OAM|PMSSwSh29 Pokémon salvaje.png|SwSh29|Aparece como [[Pokémon salvaje]] del [[Área Silvestre]].}}
+{{Pokémon OAM2|PPM001 Clefairy de Isamu Akai.png|PPM001|Es uno de los protagonistas del manga [[Pokémon Pocket Monsters]]. Cuando [[Isamu Akai]] estaba siendo atacado por Pokémon salvajes, Clefairy lo ayuda por accidente. Al final, luego de que casualmente Clefairy aparece en el laboratorio del [[profesor Oak]], Isamu decide que este sería su Pokémon inicial.|AP=Clefairy de Isamu}}
+{{Pokémon OAM2|PPM011 Clones de Clefairy.png|PPM011|Clefairy entra en la maquina de clonación que usaba [[Giovanni]] para clonar a [[Porygon]] y accidentalmente crea muchos clones de sí mismo.}}
+{{Pokémon OAM2|PPM018 Ditto transformado en Clefairy.png|PPM018|Se trata de un [[Ditto]] perteneciente a los hermanos [[Giovanni]]. Se hace pasar por Clefairy para inculparlo de los desastres causados en el restaurante.}}
+{{Pokémon OAM2|PPM024 Clefairy de Blaine.png|PPM024|Pertenecen a [[Blaine]]. Atacan a Clefairy por responder mal una de las adivinanzas.}}
+{{Pokémon OAM2|PPM035 Clefairy.png|PPM035|Son creados dentro del estómago de [[Agatha]], luego de que esta succionara la sangre de [[Clefairy de Isamu|Clefairy]]. Tras salir del cuerpo de Agatha, se hacen cada vez más grandes hasta destruir el barco en el que iban.}}
+{{Pokémon OAM2|PMRS023 Clefairy de Red.png|PMRS023|Le pertenece a [[Red]].}}
+{{Pokémon OAM2|ETP03 Clefairy (1).png|ETP03|Ash persigue a un Clefairy el cual entra al [[Monte Moon]].}}
+{{Pokémon OAM2|ETP03 Clefairy (2).png|ETP03|Varios Clefairy aparecen siendo amigos del [[profesor Oak]], el cual los está investigando.}}
+{{Pokémon OAM2|ETP10 Clefairy 1.png|ETP10|Aparecen saliendo de la nave espacial.}}
+{{Pokémon OAM2|ETP10 Clefairy 2.png|ETP10|Aparecen dentro de una película.}}
+{{Pokémon OAM2|ETP10 Clefairy 3.png|ETP10|Aparecen como visitantes a la casa de Mimi.}}
+{{Pokémon OAM2|ETP10 Clefairy 4.png|ETP10|Aparecen dentro de las cloacas.}}
+{{Pokémon OAM2|MPJ02 Clefairy y hermanos Ekans.jpg|MPJ02|Es uno de los protagonistas del manga. Es molestado por un par de hermanos [[Ekans]] por su habilidad de hablar lenguaje humano y por ser aparentemente débil. Sin embargo, demuestra ser mucho más fuerte de lo que él mismo pensaba al derrotarlos. Al final, decide acompañar a [[Hazel]] en sus aventuras.}}
+{{Pokémon OAM2|GB02 Clefairy.png|GB02|Clefairy le pertenece a la esposa del [[señor Pokémon]].}}
+
+=== En los juegos de mesa ===
+{{OAJM|PME|1997|Clefairy ficha (PME).png|Aparece en una de las [[Pokémon Maestro Entrenador#Fichas de Pokémon inicial|fichas de Pokémon inicial]].}}
+{{OAJM|PME|1997|Tablero der (PME).jpg|Es uno de los Pokémon que aparecen en la derecha del [[Pokémon Maestro Entrenador#Tablero|tablero]].}}
+{{OAJM|monopoly|1999|Figuras (Monopolio Collect).jpeg|Es una de las [[Monopoly Pokémon: Edición para coleccionistas#Figuras|figuras]] que los jugadores mueven por el tablero.}} 
+{{OAJM|monopoly|1999||Se hace referencia Clefairy en la descripción de la regla especial de [[Monopoly Pokémon: Edición para coleccionistas#Poderes Pokémon de Dobles|Poder Pokémon de Doble 2]]: "Descansa como #35 Clefairy y consige 200{{PM}} del banco".}}
+
+=== En los videojuegos ===
+* En '''[[Pokémon Masters EX]]''', Clefairy forma una [[Pareja de compis]] con [[Lylia (Masters EX)|Lylia]].
+*En los videojuegos principales, existen objetos de apariencia muy similar a Clefairy:
+** [[Pokémuñeco]], muñeco con apariencia inspirada en [[Clefairy]] que permite huir de un Combate.
+** [[Objeto perdido (Kanto)|Objeto perdido]], objeto similar al [[Pokémuñeco]] perteneciente a la [[Copiona]].
+
+<gallery widths="200px">
+Archivo:Clefairy en Rojo y Verde.png|Clefairy en [[Pokémon Rojo, Pokémon Verde y Pokémon Azul|Pokémon Rojo y Verde]].
+Archivo:Clefairy en Cristal.png|Clefairy en [[Pokémon Cristal]].
+Archivo:Clefairy Masters.png|Clefairy en [[Pokémon Masters EX]].
+</gallery>
+
+==== En la [[Super Smash Bros. (serie)|serie Super Smash Bros.]] ====
+{{SmashPedia}}
+*Aparece en [[Super Smash Bros.]] dentro de las Poké Balls. Al salir de una de ellas, usa el movimiento [[metrónomo]] y puede realizar algunos ataques de los Pokémon ayudantes que aparecen en el juego, los cuales son [[lanzallamas]] de [[Charizard]], [[gas venenoso]] de [[Koffing]], [[día de pago]] de [[Meowth]] y [[vuelo]] de [[Mew]].
+
+<gallery widths="170px">
+Archivo:Clefairy en ssb.gif|Clefairy en SSB.
+</gallery>
+
+*Aparece en [[Super Smash Bros. Melee]] de las Poké Balls usando [[metrónomo]], pero solo realiza ciertos ataques ([[explosión]], {{EnlaceHaEs|Tornado (tipo volador)|ráfaga de aire|tornado}}, [[rueda fuego]] y [[cascada]]). También aparece como trofeo.
+
+'''Información del trofeo''':
+
+:''Los Clefairy son Pokémon con un aspecto mágico y encantador que resulta atractivo. Sin embargo, sólo aparecen en ciertas zonas, por lo que se requiere mucho tiempo y esfuerzo para hacerse con uno. Cuenta la leyenda que los Clefairy son particularmente activos en las noches de luna llena. Estos Pokémon usan el movimiento Metrónomo, que libera una técnica elegida al azar.''
+::*''Pokémon ediciones Roja y Azul''.
+
+<gallery widths="170px">
+Archivo:Movimientos de Clefairy en SSB.jpg|Movimientos de Clefairy en SSB.
+Archivo:Clefairy usando metrónomo SSBM.jpg|Algunos de los efectos de metrónomo en Melee.
+Archivo:Trofeo Clefairy SSBM.png|Trofeo de Clefairy en SSBM.
+</gallery>
+
+=== En el JCC ===
+{{AP|Clefairy (TCG)}}
+{{AP|Clefairy (TCG Pocket)}}
+
+=== Otsukimi Clefairy ===
+{{AP|Otsukimi Clefairy}}
+[[Archivo:Logo circular de Otsukimi Clefairy.png|thumb|150px|Logo circular del proyecto]]
+Otsukimi Clefairy es una campaña protagonizada por Clefairy para celebrar [[wikipedia:es:Festival del Medio Otoño|la luna de la cosecha]].
+
+== Imágenes ==
+<gallery widths="200px">
+Archivo:Pintura Noche de luna llena P'atelier.jpg|'''Noche de luna llena''' de [[P'atelier by Pokémon Center]] 
+</gallery >
+
+== Curiosidades ==
+* Clefairy fue diseñado por [[Ken Sugimori]].
+* Debido a la participación de Clefairy en [[Pokémon Pocket Monsters]], así como lo que representa el objeto [[Poké muñeco]], varios analistas<ref>El libro ''Pikachu's Global Adventure: The Rise and Fall of Pokémon'' de Joseph Tobin, 2004.</ref> sitúan a Clefairy como el Pokémon que iba a ser el icono de la franquicia en sus inicios, algo que a día de hoy no han confirmado desde Game Freak, pero sí confirmaron que finalmente se decidió dar este rol a Pikachu por sus colores más vivos y distintos, y tras la opinión de grupos focales<ref>[http://edition.cnn.com/ASIANOW/time/magazine/99/1122/pokemon6.fullinterview1.html Entrevista a Satoshi Tajiri, 1999] (en inglés).</ref>.
+** Además, Ken Sugimori afirmó en una entrevista que pensaba que Clefairy iba a ser el representante de los "Pokémon tiernos", pero ese título se lo llevó Pikachu tras obtener popularidad.<ref>[http://web.archive.org/web/20181028035632/https://www.pokemon.com/es/noticias-pokemon/charla-con-los-creadores-de-pikachu/ Entrevista en español]</ref>
+* [[Jigglypuff]] y Clefairy son muy similares: ambos son de la [[primera generación]], evolucionan con una [[piedra lunar]], tienen una evolución en la primera generación y una preevolución de la [[segunda generación]], la cual evoluciona con amistad y un nivel; además, ambos son rosados y pequeños. A partir de la sexta generación, ambos adquieren el [[tipo Hada]].
+* El interior del [[Gimnasio Pokémon de Ciudad Trigal]] tiene forma de Clefairy.
+
+== En otros idiomas ==
+*'''Alemán:''' Piepi
+*'''Chino simplificado:''' {{idioma|zh|皮皮|Pípí}}
+*'''Chino tradicional:''' {{idioma|zh|皮皮|Pèihpèih}}
+*'''Coreano:''' {{idioma|ko|삐삐|Ppippi}}
+*'''Francés:''' Mélofée
+*'''Italiano:''' Clefairy
+
+== Anotaciones ==
+<references />
+
+[[de:Piepi]]
+[[en:Clefairy (Pokémon)]]
+[[fr:Mélofée]]
+[[it:Clefairy]]
+[[ja:ピッピ]]
+[[zh:皮皮]]

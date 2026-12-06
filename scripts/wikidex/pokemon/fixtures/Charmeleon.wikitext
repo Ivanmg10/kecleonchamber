@@ -1,0 +1,621 @@
+{{Cuadro Pokémon
+| nombre = Charmeleon
+| nombrejaponés = {{ja|リザード|Rizādo}} (Lizardo)
+| númeronacional = 005
+| númerojohto = 230
+| númerojohto2 = 235
+| númerokalos = 084
+| zonakalos = Centro
+| númerogalar = 379
+| nacionalanterior = Charmander
+| nacionalsiguiente = Charizard
+| johtoanterior = Charmander
+| johtosiguiente = Charizard
+| johtoanterior2 = Charmander
+| johtosiguiente2 = Charizard
+| kalosanterior = Charmander
+| kalossiguiente = Charizard
+| galaranterior = Charmander
+| galarsiguiente = Charizard
+| númeropaldea3 = 168
+| paldeaanterior3 = Charmander
+| paldeasiguiente3 = Charizard
+| númeroza = 152
+| zaanterior = Charmander
+| zasiguiente = Charizard
+| pronunciación = /char.'mi.lion/<ref>Según la [[Pokédex 3D Pro]].</ref> {{ES}}<br>/char.'me.leon/ {{HA}}
+| categoría = Llama
+| tipo1 = Fuego
+| habilidad1 = [[Mar de Llamas/Mar Llamas]]
+| habilidad3 = [[Poder Solar]]
+| peso = 19,0
+| altura = 1,1
+| grupohuevo1 = Monstruo
+| grupohuevo2 = Dragón
+| macho = 87,5
+| hembra = 12,5
+| generación = Primera
+| forma corporal = 6
+| color = Rojo
+}}
+
+'''Charmeleon''' ('''{{ja|リザード|Rizādo}} ''Lizardo''''' en japonés) es un Pokémon de [[tipo Fuego]] introducido en la [[primera generación]]. Es la evolución de [[Charmander]], uno de los [[Pokémon inicial]]es de los entrenadores que comienzan su aventura en la región de [[Kanto]].
+
+== Etimología ==
+* Su nombre es una contracción de las palabras inglesas ''char'' (carbonizar, quemar) y ''chameleon'' (camaleón). 
+* Su nombre japonés, Lizardo, es simplemente la escritura en katakana de la palabra ''lizard'' (lagarto en inglés).
+* Su nombre francés, Reptincel, proviene de las palabras ''reptil'' (reptil) y ''étincelle'' (chispa).
+
+== Biología ==
+[[Archivo:Charmeleon usando sus garras.png|miniaturadeimagen|izquierda|Además de sus llamas, Charmeleon suele usar sus fuertes garras en combate.]]
+Charmeleon es un gran lagarto bípedo con escamas de color rojo oscuro y en la parte inferior de color crema (desde el pecho hasta abajo), posee como característica general una llama en la punta de su cola al igual que Charmander y Charizard. Esta refleja el estado físico y emocional del Pokémon y si la llama se extingue, también lo hace la vida del mismo. Tiene ojos azules estrechos. El color de su piel es más oscuro que el de [[Charmander]] y el de [[Charizard]], y también lo es su llama.
+
+Charmeleon es un Pokémon rebelde y orgulloso que ama las batallas; esgrime y agita su cola para elevar poco a poco la temperatura a su alrededor, buscando sofocar y derribar al oponente. Cuando lo hace, no tiene reparo en acabarlo con sus afiladas garras. De naturaleza bárbara, si se encuentra con un Pokémon fuerte en su camino, se torna agresivo para buscar un combate con él. En ese estado de excitación, la llama de la punta de su cola arde con más fervor y comenzará a lanzar llamaradas blanco-azuladas. Este Pokémon no se calmará hasta haber obtenido la victoria. El único momento en que su fervor combativo desaparece es cuando se encuentra durmiendo. Si en ese momento se encuentra totalmente relajado, dormirá plácidamente usando sus brazos a modo de almohada.
+
+El hábitat de este Pokémon es la montaña; vive, al igual que [[Charmander]], en zonas rocosas o incluso volcanes. En la noche se puede ver a lo lejos sus colas ardientes asemejándose a estrellas.
+{{-|left}}
+
+=== Diferencia de sexo ===
+{{Diferencia de sexo|Charmeleon|No}}
+
+== Evolución ==
+[[Charmander]] [[Evolución|evoluciona]] a Charmeleon al nivel 16. Charmeleon evoluciona a [[Charizard]] al nivel 36.
+
+{| class="evolucion"
+|-
+| [[Archivo:Charmander.png|75px|Charmander]]<br />[[Charmander]]
+| class="flecha" | Nivel 16
+| [[Archivo:Charmeleon.png|100px|Charmeleon]]<br />Charmeleon
+| class="flecha" | Nivel 36
+| [[Archivo:Charizard.png|170px|Charizard]]<br />[[Charizard]]
+|}
+
+== Otros datos ==
+
+{{Otros datos
+| generación = 1
+<!-- Videojuegos principales -->
+| exp = 1.059.860
+| valoración = parabólico
+| ratioC = 45
+| amistad = 50 (70 antes de la [[octava generación]])
+| eclosión = 5120
+| hábitat = Montaña
+| objeto = [[Bayamarga]] (intercambiado de la [[primera generación]] a {{OPC}})
+<!-- Pokéthlon -->
+| velocidad = 3
+| poder = 4
+| técnica = 4
+| resistencia = 2
+| salto = 3
+<!-- Pokémon Ranger -->
+| nfloresta = 141
+| nalmia = R-138
+| noblivia = R-207
+| mcfloresta = Quemar [[Archivo:Movimiento de campo quemar.svg]] [[Archivo:Movimiento de campo quemar.svg]]
+| mcalmia = [[Archivo:Movimiento de campo quemar de potencia 2.png|Movimiento de campo quemar de potencia 2]]
+| mcoblivia = [[Archivo:Movimiento de campo quemar de potencia 2.png|Movimiento de campo quemar de potencia 2]]
+| pokéayuda1 = Fuego
+| pokéayuda2 = Fuego
+| pokéayuda3 = Fuego
+| grupo1 = Fuego
+| grupo2 = Fuego
+| grupo3 = Fuego
+<!-- Pokémon Mundo Misterioso -->
+| masa = 1
+| ratioR1 = -19%
+| ratioR2 = -10%
+| gci = C
+<!-- Pokémon GO -->
+| pokémonGO = Sí
+| ataqueGO = 158
+| defensaGO = 126
+| PSGO = 151
+| pcmáx = 1.868
+| discompañero = 3
+| caramelos1 = 100/90<ref>Si ha sido purificado</ref>
+| ataquerápido = [[Brasas/Ascuas]], [[Colmillo Fuego/Colmillo Ígneo|{{N|Colmillo de Fuego|Colmillo Ígneo}}]], [[Arañazo]]{{élite}}
+| ataquecargado = [[Lanzallamas]], [[Golpe de Fuego/Pirotecnia]], [[Puño Fuego]]
+}}
+
+== Descripción Pokédex ==
+{{Pokédex
+| generación = 1
+| rojoyazul = Cuando balancea su ardiente cola, eleva la temperatura a niveles muy altos.
+| amarillo = Las duras luchas excitan a este Pokémon. Entonces, lanzará llamaradas blanco-azuladas.
+| oro = Por naturaleza, se acalora con facilidad: siempre está buscando enemigos. Solo se calma cuando gana.
+| plata = De naturaleza bárbara, en la batalla esgrime su fiera cola, y araña con sus afiladas garras.
+| cristal = Prefiere luchar usando las garras, si se encuentra en peligro, la llama crecerá.
+| rubí = Charmeleon no tiene reparo en acabar con su rival usando las afiladas garras que tiene. Si su enemigo es fuerte, se vuelve agresivo, y la llama que tiene en el extremo de la cola empieza a arder con mayor intensidad tornándose azulada.
+| zafiro = rubí
+| esmeralda = Acaba sin piedad con su enemigo usando sus afiladas garras. Ante rivales fuertes se vuelve agresivo y la llama que tiene en la cola arde con un tono azulado.
+| rojofuego = Suele usar la cola para derribar a su rival. Cuando lo tira, se vale de sus afiladas garras para acabar con él.
+| verdehoja = Cuando balancea la ardiente cola, eleva la temperatura a niveles muy altos.
+| diamante = En las montañas rocosas donde viven los Charmeleon, sus colas ardientes brillan como estrellas.
+| perla = diamante
+| platino = diamante
+| oro heartgold = oro
+| plata soulsilver = plata
+| negro = diamante
+| blanco = diamante
+| negro 2 = diamante
+| blanco 2 = diamante
+| x = rojofuego
+| y = verdehoja
+| rubí omega = rubí
+| zafiro alfa = rubí
+| lgpe = Librar combates intensos lo entusiasma tanto que en ocasiones lanza llamas de tono blanco azulado.
+| espada = Este Pokémon de naturaleza agresiva ataca en combate con su cola llameante y hace trizas al rival con sus afiladas garras.
+| escudo = Si se exalta en combate, expulsa intensas llamaradas que incineran todo a su alrededor.
+| diamante brillante = En las montañas rocosas donde viven los Charmeleon, sus colas ardientes brillan como estrellas en la noche.
+| perla reluciente = diamante brillante
+| escarlata = Al agitar su ardiente cola, eleva poco a poco la temperatura a su alrededor para sofocar a sus rivales.
+| púrpura = Por naturaleza, se acalora con facilidad: siempre está buscando adversarios. Solo se calma cuando gana.
+| leyendas ZA = {{N|Ataca a su rival con coletazos para derribarlo, tras lo cual aprovecha para hacerlo trizas con sus afiladas garras.|Propina coletazos al rival para derribarlo, momento que aprovecha para hacerlo trizas con sus afiladas garras.}}
+| stadium = Parece ser muy malvado. Ataca con sus afiladas garras y no se detiene hasta que ha derrotado al enemigo.
+| stadium 2 = '''Pokémon Oro insertado''': De naturaleza bárbara, en la batalla esgrime su fiera cola y araña con sus afiladas garras.
+'''Pokémon Plata insertado''': Por naturaleza, se acalora con facilidad: siempre está buscando enemigos. Sólo se calma cuando gana.
+| go = {{N|Charmeleon usa sus afiladas garras para acabar implacablemente con su rival. Si su enemigo es fuerte, se vuelve agresivo y la llama que tiene en el extremo de la cola empieza a arder con mayor intensidad y se torna azulada.|Charmeleon no tiene reparo en acabar con su rival usando las afiladas garras que tiene. Si su enemigo es fuerte, se vuelve agresivo, y la llama que tiene en el extremo de la cola empieza a arder con mayor intensidad tornándose azulada.}}
+| ranger = Charmeleon escupe grandes bolas de fuego capaces de derretir chatarra.
+| ranger2 = Ataca escupiendo brasas y bolas de fuego.
+| masters = rubí
+| sleep = Cuando se encuentra a gusto y relajado, duerme plácidamente usando las manos a modo de almohada. Al parecer, su fervor combativo desaparece por completo mientras reposa.
+| pokopia = púrpura
+}}
+
+=== En el anime ===
+{{DA/Encabezado}}
+{{DA/Descripción|Ash|043|ES = Charmeleon, Pokémon fuego. Tiene mandíbulas afiladas como cuchillas y su cola es extraordinariamente fuerte.|HA = Charmeleon, el Pokémon flamígero. Tiene garras con filo de navaja y su cola es excepcionalmente fuerte.}}
+{{DA/Descripción|Serena|889|ES = Charmeleon, el Pokémon llama y forma evolucionada de [[Charmander]]. Charmeleon bloquea a sus oponentes con la cola y luego los derrota usando unas garras muy afiladas.|HA = Charmeleon, el Pokémon llama y la forma evolucionada de [[Charmander]]. Charmeleon derriba a sus oponentes con su cola, luego los derrota usando sus afiladas garras.|Última=Sí}}
+{{DA/Fin}}
+
+== Localización ==
+{{Localización
+| generación = 1
+| rojo = * '''[[Evolución|Evolucionar]]:''' a [[Charmander]] (nivel 16)
+| azul = rojo
+| azulJP = rojo
+| amarillo = rojo
+| oro = * '''[[Intercambio de Pokémon|Intercambiar]]''': de [[Pokémon Rojo y Azul|Rojo, Azul]] o [[Pokémon Amarillo|Amarillo]].
+| plata = oro
+| cristal = oro
+| rubí = * '''[[Intercambio de Pokémon|Intercambiar]]''': de [[Pokémon Rojo Fuego y Pokémon Verde Hoja|Rojo Fuego o Verde Hoja]].
+| zafiro = rubí
+| esmeralda = rubí
+| rojofuego = rojo
+| verdehoja = rojo
+| diamante = * '''[[Intercambio de Pokémon|Intercambiar]]''': de [[Pokémon Oro HeartGold y Pokémon Plata SoulSilver|Oro HeartGold o Plata SoulSilver]].
+* '''[[Parque Compi]]''': [[Zona pradera]].
+| perla = diamante
+| platino = diamante
+| oro heartgold = * '''[[Evolución|Evolucionar]]:''' a [[Charmander]] (nivel 16)
+* '''[[Parque Compi]]''': [[Zona pradera]].
+| plata soulsilver = oro heartgold
+| negro = * '''[[Evolución|Evolucionar]]''': a [[Charmander]] (nivel 16).
+* '''[[Pokétransfer]]''': Transferir desde [[Pokémon Diamante y Perla|Diamante, Perla]], [[Pokémon Platino|Platino]], [[Pokémon Oro HeartGold y Plata SoulSilver|Oro HeartGold o Plata SoulSilver]].
+| blanco = negro
+| negro 2 = negro
+| blanco 2 = negro
+| x = * '''[[Evolución|Evolucionar]]:''' a [[Charmander]] (nivel 16)
+* '''Especial:''': [[Safari Amistad]], en algunos safaris de tipo fuego
+| y = x
+| rubí omega = * '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon X y Pokémon Y|Pokémon X o Pokémon Y]]
+| zafiro alfa = rubí omega
+| sol = * '''[[Banco de Pokémon]]:''' Transferir desde videojuegos anteriores
+* '''[[Intercambio de Pokémon|Intercambiar]]:''' de [[Pokémon Ultrasol y Pokémon Ultraluna|Pokémon Ultrasol o Pokémon Ultraluna]]
+| luna = sol
+| ultrasol = rojo
+| ultraluna = rojo
+| lgp = * '''[[Evolución|Evolucionar]]:''' a [[Charmander]] (nivel 16)
+* '''Especial''': '''[[GO Park]] Transferir desde [[Pokémon GO]]
+| lge = rojo
+| espada = * '''[[Incursión Dinamax|Incursiones Dinamax]]''': [[Cornisa de Artejo#Nido al sur|Cornisa de Artejo, nido al sur]] y [[Lago del Enfado#Nido al oeste|Lago del Enfado, nido al oeste]].
+* '''[[Aventura Dinamax]]''' {{NC}}
+*'''[[Evolución|Evolucionar]]:''' a [[Charmander]] (nivel 16)
+| escudo = espada
+| diamante brillante = rojo
+| perla reluciente = rojo
+| escarlata = rojo
+| púrpura = rojo
+| leyendas ZA = *'''[[Evolución|Evolucionar]]:''' a [[Charmander]] (nivel 16)
+* '''[[Pokémon salvaje|Salvaje]]:''' [[Zona salvaje dimensional (3 estrellas)]], [[Zona salvaje dimensional (4 estrellas)]] y [[Zona salvaje dimensional (5 estrellas)]]. {{MD}}
+}}
+
+=== Otros videojuegos ===
+{{Localización en otros videojuegos
+| generación = 1
+| mm1 = *'''[[Pokémon salvaje|Salvaje]]''': [[Campo de Fuego]] (P26-P29).
+* '''[[Evolución|Evolucionar]]''': a [[Charmander]] (nivel 16) en la [[Cueva Luminosa]].
+*'''[[Campamentos|Zona de recreo/campamento]]''': [[Campamentos#Monte Partido|Monte Partido]].
+| mm2 = * '''[[Pokémon salvaje|Salvaje]]''': [[Cráter Oscuro]] (P1-P15), [[Cráter Oscuro|Fosa Cráter Oscuro]] (P1-P5), [[Volcán Gigante]] (P1-P19) e [[Isla Cero]] (P31-40).
+* '''[[Evolución|Evolucionar]]''': a [[Charmander]] (nivel 16) en el [[Manantial Luminoso]].
+| mmm = * Se une automáticamente en [[Pueblo Areia]].
+| ranger = *[[Reliquia Selva]] (al completar el juego).
+| ranger2 = *[[Cueva Volcán]].
+| link = * Nivel eterno 1, Nivel eterno 4 y Nivel infinito 50.
+| linkbattle = * Senda Tizona (Fase 02).
+| shuffle = * [[Lista de fases de Pokémon Shuffle#Parque Iris|Parque Iris]] - fase 55, [[Lista de fases de Pokémon Shuffle#Salón Cerúleo|Salón Cerúleo]] - fase 413.
+| pinball = * Evolucionar a [[Charmander]].
+| snap = * [[Volcán (Snap)]].
+| conquest = * [[Evolución (Pokémon Conquest)#Guía de evolución|Evolución]]: Evolución de [[Charmander]], teniendo [[Características (Pokémon Conquest)#Ataque|ataque]] en 50 o superior.
+* [[Pokémon salvaje]]: En la [[Instalaciones#Cueva|cueva]] y [[Instalaciones#Roca flotante|roca flotante]] de [[Ignis]] ambos nivel 2.
+| rumble = * [[Fundición Llameante]] - (Modo Normal Rango C [Jefe] y Rango A).
+| rumble3ds = * [[Valle de la Primavera Eterna]] (4-2) Zona Caverna.
+| rumbleu = * [[Portal de los sueños]] - Bailando con fuego.
+| rumbleworld = * [[Cerro del Alto Horno]] (Entrada)(Centro)(Fondo).
+| rumblerush = * [[Tutorial de Pokémon Rumble Rush|Tutorial]], [[Mar de Charizard (Isla de Charizard)]], [[Mar de Jirachi]], [[Mar de Gengar]], [[Mar de Mewtwo]], [[Mar de Butterfree]], [[Mar de Charizard (La isla de Charizard y Lugia)]] y [[Mar de Bulbasaur]].
+| aventuraentreteclas = Pico de la H, Cañón de la B, Torreón de la Función, Museo Bloq Mayús.
+| quest = * '''Evolucionar''' a [[Charmander]] (alcanzando el nivel 16).
+| smile = * Volcán
+| sleep = * [[Isla Verdegal]].
+* [[Cueva Pardagrís]].
+* '''Evolucionar''' a {{Sleep|Charmander}}
+}}
+
+== Movimientos ==
+
+Charmeleon puede aprender los siguientes [[movimiento]]s:
+
+=== Subiendo de nivel ===
+
+<tabbertransclude>
+Anexo:Charmeleon/Movimientos por nivel/LPZA|Leyendas: Z-A
+Anexo:Charmeleon/Movimientos por nivel/EP|Escarlata y Púrpura
+Anexo:Charmeleon/Movimientos por nivel/DBPR|Diamante Brillante y Perla Reluciente
+Anexo:Charmeleon/Movimientos por nivel/G8|Espada y Escudo
+Anexo:Charmeleon/Movimientos por nivel/LGPE|Let's Go, Pikachu! y Let's Go, Eevee!
+Anexo:Charmeleon/Movimientos por nivel/G7|Sol, Luna, Ultrasol y Ultraluna
+Anexo:Charmeleon/Movimientos por nivel/G6|X, Y, Rubí Omega y Zafiro Alfa
+Anexo:Charmeleon/Movimientos por nivel/G5|Negro, Blanco, Negro 2 y Blanco 2
+Anexo:Charmeleon/Movimientos por nivel/G4|Diamante, Perla, Platino, Oro HeartGold y Plata SoulSilver
+Anexo:Charmeleon/Movimientos por nivel/RFVH|Rojo Fuego y Verde Hoja
+Anexo:Charmeleon/Movimientos por nivel/RZE|Rubí, Zafiro y Esmeralda
+Anexo:Charmeleon/Movimientos por nivel/G2|Oro, Plata y Cristal
+Anexo:Charmeleon/Movimientos por nivel/G1|Rojo, Verde, Azul y Amarillo
+</tabbertransclude>
+
+=== MT, DT y MO ===
+
+{{Pokémon aprendizaje MT
+| gen1 = MT01, MT03, MT05, MT06, MT08, MT09, MT10, MT17, MT18, MT19, MT20, MT23, MT28, MT31, MT32, MT33, MT34, MT38, MT39, MT40, MT44, MT50, MO01, MO04
+| gen2 = MT01, MT02, MT03, MT06, MT08, MT10, MT11, MT13, MT17, MT20, MT21, MT23, MT24, MT27, MT28, MT31, MT32, MT34, MT35, MT38, MT39, MT40, MT44, MT45, MT48, MT49, MO01, MO04
+| gen3 = MT01, MT02, MT06, MT10, MT11, MT17, MT21, MT23, MT27, MT28, MT31, MT32, MT35, MT38, MT40, MT42, MT43, MT44, MT45, MT50, MO01, MO04, MO06
+| gen4 = MT01, MT02, MT06, MT10, MT11, MT17, MT21, MT23, MT27, MT28, MT31, MT32, MT35, MT38, MT39, MT40, MT42, MT43, MT44, MT45, MT50, MT56, MT58, MT61, MT65, MT75, MT78, MT80, MT82, MT83, MT87, MT90, MO01, MO04, MO06
+| gen5 = MT01, MT02, MT06, MT10, MT11, MT17, MT21, MT27, MT28, MT31, MT32, MT35, MT38, MT39, MT40, MT42, MT43, MT44, MT45, MT48, MT49, MT50, MT56, MT59, MT61, MT65, MT75, MT80, MT87, MT90, MT94, MO01, MO04
+| gen6 = MT01, MT02, MT06, MT10, MT11, MT17, MT21, MT27, MT28, MT31, MT32, MT35, MT38, MT39, MT40, MT42, MT43, MT44, MT45, MT48, MT49, MT50, MT56, MT59, MT61, MT65, MT75, MT80, MT87, MT88, MT90, MT94XY, MT94ROZA, MT98, MT100, MO01, MO04, MO06
+| gen7 = MT01, MT02, MT06, MT10, MT11, MT17, MT21, MT27, MT31, MT32, MT35, MT38, MT39, MT40, MT42, MT43, MT44, MT45, MT48, MT49, MT50, MT56, MT61, MT65, MT75, MT80, MT87, MT88, MT90, MT100
+| lgpe = MT01, MT05, MT07, MT08, MT09, MT10, MT11, MT12, MT13, MT15, MT19, MT22, MT23, MT27, MT31, MT34, MT37, MT39, MT46
+| gen8 = MT00, MT01, MT03, MT05, MT13, MT15, MT21, MT22, MT24, MT25, MT26, MT31, MT34, MT37, MT38, MT39, MT40, MT41, MT43, MT46, MT48, MT59, MT65, MT68, MT76, MT78, MT94, DT00, DT01, DT02, DT15, DT20, DT24, DT26, DT27, DT31, DT32, DT36, DT43, DT47, DT51, DT55, DT62, DT85
+| dbpr = MT01, MT02, MT10, MT11, MT17, MT23, MT28, MT31, MT32, MT35, MT38, MT39, MT40, MT42, MT44, MT45, MT50, MT54, MT56, MT58, MT59, MT61, MT65, MT75, MT80, MT82, MT87, MT90, MT93, MT96, MT98
+| gen9 = MT001, MT006, MT007, MT008, MT024, MT025, MT032, MT036, MT038, MT043, MT044, MT047, MT049, MT055, MT057, MT058, MT061, MT066, MT067, MT068, MT070, MT078, MT085, MT086, MT088, MT100, MT103, MT107, MT108, MT115, MT118, MT125, MT130, MT141, MT144, MT156, MT157, MT158, MT165, MT171, MT172, MT192, MT193, MT207, MT222
+| lpza = MT002, MT005, MT010, MT012, MT014, MT017, MT023, MT025, MT027, MT028, MT029, MT030, MT033, MT035, MT036, MT038, MT050, MT057, MT061, MT062, MT068, MT072, MT075, MT085, MT087, MT093, MT102, MT104, MT109, MT114, MT120, MT122
+}}
+
+=== Tutor ===
+Con la ayuda de un [[tutor de movimientos]] Charmeleon es capaz de aprender:
+
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | {{gen|2}}
+! class="edicion unsortable" | {{gen|3}}
+! class="edicion unsortable" | {{gen|4}}
+! class="edicion unsortable" | {{gen|5}}
+! class="edicion unsortable" | {{gen|6}}
+! class="edicion unsortable" | {{gen|7}}
+! class="edicion unsortable" | {{gen|8}}
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| {{C}} || || || || || ||
+| [[Lanzallamas]]
+| {{t|fuego}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| ||{{RFVH}}/{{E}}/{{XD}}|| || || || ||
+| [[Movimiento sísmico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| ||{{RFVH}}/{{E}}||  || || || ||
+| [[Mega puño]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| ||{{RFVH}}/{{E}}||  || || || ||
+| [[Mega patada]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| ||{{RFVH}}/{{E}}||  || || || ||
+| [[Avalancha]]
+| {{t|roca}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| ||{{RFVH}}/{{E}}||  || || || ||
+| [[Contraataque]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| ||{{RFVH}}/{{E}}/{{XD}}|| || || || ||
+| [[Mimético]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| ||{{RFVH}}/{{E}}/{{XD}}|| || || || ||
+| [[Sustituto]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}} 
+|-
+| ||{{RFVH}}/{{E}}/{{XD}}|| || || || ||
+| [[Doble filo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| ||{{RFVH}}/{{E}}/{{XD}}|| || || || ||
+| [[Golpe cuerpo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| ||{{RFVH}}/{{E}}||  || || || ||
+| [[Danza espada]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+|-
+| ||{{E}}/{{XD}}|| || || || ||
+| [[Contoneo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| ||{{E}}||{{Pt}}/{{HGSS}} || || || ||
+| [[Corte furia]]
+| {{t|bicho}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| ||{{E}}||  ||{{N2B2}}||  || ||
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| ||{{E}}||  || || || ||
+| [[Puño dinámico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| ||{{E}}||  || || || ||
+| [[Rizo defensa]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| ||{{E}}||{{Pt}}/{{HGSS}}||{{N2B2}}||{{ROZA}}||{{USUL}}||
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| ||{{E}}||{{Pt}}/{{HGSS}}||  || || ||
+| [[Bofetón lodo]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| ||{{E}}||{{Pt}}/{{HGSS}}||  || || ||
+| [[Rapidez]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| ||{{E}}||  || || || ||
+| [[Aguante]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| ||{{E}}||{{Pt}}/{{HGSS}}||{{N2B2}}||{{ROZA}}||{{USUL}}||
+| [[Puño fuego]]
+| {{t|fuego}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+|-
+| ||  ||{{Pt}}/{{HGSS}}||{{N2B2}}||{{ROZA}}||{{USUL}}||
+| [[Onda ígnea]]
+| {{t|fuego}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| ||  ||{{HGSS}}||  || || ||
+| [[Golpe Cabeza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| ||  || ||{{NB}}/{{N2B2}}||{{XY}}/{{ROZA}}||{{SL}}/{{USUL}}||{{EpEc}}
+| [[Voto fuego]]
+| {{t|fuego}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| ||  || ||{{N2B2}}||{{ROZA}}||{{USUL}}||
+| [[Cola férrea]]
+| {{t|acero}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| ||  || ||{{N2B2}}||  || ||
+| [[Enfado]]
+| {{t|dragón}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| ||  || ||{{N2B2}}||{{ROZA}}||{{USUL}}||
+| [[Puño trueno]]
+| {{t|eléctrico}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| ||  || || ||{{ROZA}}||{{USUL}}||
+| [[Pulso dragón]]
+| {{t|dragón}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| ||  || || ||{{ROZA}}||{{USUL}}||
+| [[Puño certero]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|}
+
+=== Movimientos de huevo ===
+Charmeleon es la forma evolucionada de Charmander. Consulta la información sobre [[Charmander#Movimientos de huevo|movimientos de huevo de Charmander]] para más información.
+
+== Características de combate ==
+Las [[características]] de Charmeleon son:
+
+{{Características
+| PS = 58
+| Ataque = 64
+| Defensa = 58
+| At. especial = 80
+| Def. especial = 65
+| Velocidad = 80
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 1
+| PEDe = 0
+| PEV = 1
+}}
+
+== Debilidades y resistencias ==
+Estas son las debilidades y resistencias de Charmeleon:
+
+{{Debilidades y resistencias
+| tipo1 = Fuego
+}}
+
+== Iconos ==
+Estos son los iconos de Charmeleon:
+
+{{Galería iconos
+| nombre = Charmeleon
+| generación = 1
+| G1 = 00
+| G2 = 23
+| LGPE = Sí
+| EpEc = Sí
+| DBPR = Sí
+| EP = Sí
+| LPZA = Sí
+}}
+
+== Sprites ==
+Estos son los sprites de Charmeleon:
+
+{{Galería sprites
+| nombre = Charmeleon
+| generación = 1
+}}
+
+== Capturas del modelo 3D ==
+Estas son las capturas del modelo 3D de Charmeleon:
+{{Galería modelos
+| nombre = Charmeleon
+| LGPE = Sí
+| EpEc = Sí
+| DBPR = Sí
+| EP = Sí
+| LPZA = Sí
+}}
+
+== Otras apariciones ==
+=== En el anime ===
+{{Pokémon OA|Charmeleon.png|043|040|Al final de este episodio, el [[Charizard de Ash|Charmander de Ash]] evoluciona a Charmeleon. Nunca obedeció a [[Ash Ketchum|Ash]], pero aun así en los próximos tres episodios evolucionaría a [[Charizard]].|AP=Charizard de Ash|Debut=Sí}}
+{{Pokémon OA|Charmeleon de Mateo.png|089|085|Es el Charmeleon de un entrenador llamado [[Mateo (Archipiélago Naranja)|Mateo]], quien lo usa para combatir contra el [[Onix de Cristal]].}}
+{{Pokémon OA|Demonstración Lección Pokémon.png|140|extra|Es el protagonista de la sección [[Lección Pokémon del Profesor Oak]], exclusiva de Japón. En la escena extra el [[Profesor Oak (anime)|profesor Oak]] dice que si evolucionas tu Charmander a Charmeleon, su personalidad será influenciada por su entrenador, y al preguntarle a Charmeleon si esto era así, Charmeleon le lanza un [[lanzallamas]].}}
+{{Pokémon OA|Zippo.png|223|220|[[Richie]], el rival de [[Ash Ketchum|Ash]], tiene un Charmeleon en su equipo llamado [[Zippo]].|AP=Zippo}}
+{{Pokémon OA|Charmeleon de jimmy.png|368|364|[[Jimmy (Hoenn)|Jimmy]] tiene uno. También tiene un [[Ivysaur]] y un [[Wartortle]].|AP=Charmeleon de Jimmy}}
+{{Pokémon OA|Charmeleon usando giro fuego.png|468|464|En el [[Concurso Pokémon de Pueblo Terracota]], en el que participan [[May/Aura (anime)]] y [[Ash Ketchum|Ash]], hay un chico que hace su presentación con su Charmeleon.}}
+{{Pokémon OA|Quilava y Charmeleon.jpg|479|473|Es uno de los Pokémon que son hipnotizados por el ataque [[Hipnosis]] de [[Psyduck]] a través de los [[Poké-reloj|{{n|Poké-watchos|Poké-relojes}}]] falsos que fabrica y regala el [[Equipo Rocket/Team Rocket (anime)]].}}
+{{Pokémon OA|Charmeleon de Alain.png|SME02|SME02|[[Alain]] recuerda sus aventuras con su Pokémon cuando solo era un Charmeleon y cómo conoció a [[Lysandre/Lysson (anime)]] por aquel entonces.|EE=SME|AP=Charizard de Alain}}
+{{Pokémon OA|Charmeleon de Trovato (2).png|889|879|Le pertenece a [[Trevor/Trovato (anime)]], quien evolucionó antes de su aparición en este episodio. Es un Pokémon algo violento.|AP=Charizard de Trevor/Trovato}}
+{{Pokémon OA|Lionel y Sonia jovenes.png|1132|1120|Aparece junto a su entrenador [[Leon/Lionel (anime)]] y [[Sonia (anime)|Sonia]] en un recuerdo de cuando eran preadolescentes.|AP=Charizard de Leon/Lionel}}
+{{Pokémon OA|Beautifly volando sobre el río.png|1225|1213|Un entrenador y su Charmeleon aparecen en la ciudad que visitan [[Ash Ketchum|Ash]], [[Goh]] y [[Chloe Cerise/Cerezo|Chloe]] al final del episodio.}}
+{{Pokémon OA|Lima y Rod a punto de combatir.png|1297|1282|Aparece un Charmeleon entre el público y le pertenece a un entrenador. Presencia como espectador el concierto de [[Lima (anime)|Lima]], también los combates entre [[MC Bull-A]], [[Rod]] y Lima realizados en el [[Pueblo Hozkailu]].}}
+{{Pokémon OA|Charmeleon.png|1366|1351|Uno de los entrenadores que compran [[Esfera Fuerte/Esfera Fuerza|{{N|Esferas Fuertes|Esferas Fuerza}}]] al inicio del episodio tiene un Charmeleon, que usa para combatir contra el [[Luxio]] de otro entrenador usando Esferas Fuertes.}}
+{{Pokémon OA|Pokémon frente al Edificio Progreso (1).png|1372|1357|Un Charmeleon aparece viendo las noticias sobre los acontecimientos de [[Laqua]] que revelan la verdad sobre {{n|la|los}} [[Tacleada de Voltionautas/Aeronautas del Placaje Eléctrico]].}}
+{{Pokémon OA|Charmeleon.png|1383|1368|Charmeleon es uno de los Pokémon que van a ver el Concurso Pokémon en persona.}}
+{{Pokémon OA|Friede y Charmeleon volando.png|1386|1371|En un recuerdo sobre cómo se conocieron [[Friede]] y [[Charizard de Friede|Charizard]], se ve cómo practicaron volando juntos en parapente cuando todavía era un Charmeleon.|AP=Charizard de Friede}}
+
+=== En las películas ===
+{{Pokémon OAP|Charmeleon de Oak.jpg|04|Pertenece a [[Profesor Oak (anime)|Samuel Oak]] en su juventud. Lo utilizó para evitar que [[Celebi (cuarta película)|Celebi]] fuera atrapado por un poderoso miembro del [[Equipo Rocket/Team Rocket (anime)]]. Se desconoce si aún se encuentra entre sus Pokémon.}}
+
+=== En los cortos ===
+{{Pokémon OA|Electrode usando explosión.png|PK01|PK01|Es uno de los Pokémon que aparecen en el [[Paraíso Pokémon (anime)|Paraíso Pokémon]].|EE=PK}}
+
+=== En otras animaciones ===
+{{Pokémon OAOA|AP|01|Pokémon del Chef.png|Pertenece a un chef que come su comida.}}
+
+=== En el manga ===
+{{Pokémon OAM|PMS005 Charmeleon usando lanzallamas.jpg|005|El Charmander de [[Blue/Azul]] evoluciona a Charmeleon, poco antes de la batalla contra {{PMS|Brock}} por la [[Medalla Roca (Kanto)|medalla Roca]].|AP = Charizard de Blue/Azul}}
+{{Pokémon OAM|PMS306 Reglas (1).png|306|Aparece cuando {{PMS|Fortunia}} explica las reglas del [[Sierpe Batalla]].}}
+{{Pokémon OAM|PMS425.jpg|425|Pertenece a los [[Recluta Galaxia|reclutas]] del {{PMS|Equipo Galaxia}}.}}
+{{Pokémon OAM|PMS577 Charmeleon y Quilladin.png|577|El [[Charmander]] de [[X]] evoluciona a Charmeleon durante su entrenamiento.|AP = Salame/Salamé}}
+{{Pokémon OAM2|MPR20 Charmeleon.png|MP20 Remix|Pertenece a [[Ash Kethum|Ash]], el cual utiliza para combatir contra el [[Incineroar de Cross/Cruz]].|AP = Charizard de Ash}}
+{{Pokémon OAM2|PMZ04 Charmeleon.png|PMZ04|El Charmander de [[Satoshi (Zensho)|Satoshi]] evoluciona a Charmeleon cuando vence al [[Squirtle]] de [[Shigeru (Zensho)|Shigeru]].|AP = Charizard de Satoshi}}
+{{Pokémon OAM2|GB04 Pokémon de comefuego.png|GB04|Pertenece a un [[comefuego]], el cual participa en el torneo de baloncesto.}}
+
+=== En los juegos de mesa ===
+{{OAJM|PME|1997|Charmeleon ficha (PME).png|Aparece en una de las [[Pokémon Maestro Entrenador#Fichas de Pokémon|fichas de Pokémon]].}}
+
+=== En los videojuegos ===
+<gallery widths="200px">
+Archivo:Charmeleon en Rojo y Verde.png|Charmeleon en [[Pokémon Rojo, Pokémon Verde y Pokémon Azul|Pokémon Rojo y Verde]].
+</gallery>
+
+=== En productos ===
+{{Navegación a productos}} 
+
+=== En el JCC ===
+{{AP|Charmeleon (TCG)}}
+{{AP|Charmeleon (TCG Pocket)}}
+
+== Curiosidades ==
+* Charmeleon fue diseñado por [[Atsuko Nishida]].
+* En la [[quinta generación]], el sprite frontal tiene los brazos dirigidos hacia abajo, a diferencia del sprite de espalda, que los tiene hacia arriba.
+* A pesar de que tanto [[Charmander]] como [[Charizard]] pueden aprender [[onda certera]] mediante la [[MT158]] en la [[novena generación]], Charmeleon no puede aprender el [[movimiento]] de esta forma, aunque sí puede conocerlo si se evoluciona a un Charmander que conozca el movimiento.
+
+== En otros idiomas ==
+*'''Alemán:''' Glutexo
+*'''Chino simplificado:''' {{idioma|zh|火恐龙|Huǒkǒnglóng}}
+*'''Chino tradicional:''' {{idioma|zh|火恐龍|Fóhúnglùhng}}
+*'''Coreano:''' {{idioma|ko|리자드|Rizard}}
+*'''Francés:''' Reptincel
+*'''Italiano:''' Charmeleon
+
+== Anotaciones ==
+<references />
+
+[[de:Glutexo]]
+[[en:Charmeleon (Pokémon)]]
+[[fr:Reptincel]]
+[[it:Charmeleon]]
+[[ja:リザード]]
+[[zh:火恐龙]]

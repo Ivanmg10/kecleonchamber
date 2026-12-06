@@ -1,0 +1,707 @@
+{{Cuadro Pokémon
+| nombre = Medicham
+| nombrejaponés = {{ja|チャーレム|Chāremu}} (Charem)
+| númeronacional = 308
+| nacionalanterior = Meditite
+| nacionalsiguiente = Electrike
+| númerohoenn = 077
+| hoennanterior = Meditite
+| hoennsiguiente = Electrike
+| númerohoenn2 = 079
+| hoennanterior2 = Meditite
+| hoennsiguiente2 = Electrike
+| númerosinnoh = 087
+| sinnohanterior = Meditite
+| sinnohsiguiente = Bronzor
+| númerokalos = 144
+| zonakalos = Centro
+| kalosanterior = Meditite
+| kalossiguiente = Zubat
+| númeropaldea = 162
+| paldeaanterior = Meditite
+| paldeasiguiente = Riolu
+| númeroza = 084
+| zaanterior = Meditite
+| zasiguiente = Electrike
+| pronunciación = /'me.di.cham/
+| categoría = Meditador
+| tipo1 = Lucha
+| tipo2 = Psíquico
+| habilidad1 = [[Energía Pura]]
+| habilidad3 = [[Telepatía]]
+| peso = 31,5
+| altura = 1,3
+| grupohuevo1 = Humanoide
+| macho = 50
+| hembra = 50
+| generación = Tercera
+| forma corporal = 12
+| color = Rojo
+}}
+'''Medicham''' ('''{{ja|チャーレム|Chāremu}} ''Charem''''' en japonés) es un Pokémon de [[Tipo Pelea/Tipo Lucha|{{n|tipo Pelea|tipo Lucha}}]] y [[tipo Psíquico]] introducido en la [[tercera generación]]. Es la evolución de [[Meditite]].
+
+== Etimología ==
+*Su nombre en inglés proviene de la unión de las palabras inglesas ''meditate'' (meditar) y ''champion'' (campeón).
+*Su nombre en japonés, Charem, puede provenir de ''charm'' (encanto), ''harem'' (harén), ''challenge'' (desafío) y ''champ''.
+*Su nombre en alemán, Meditalis, proviene de las palabras ''meditate'' (meditar) y Talismán.
+
+== Biología ==
+[[Archivo:EP326 Medicham meditando.png|miniaturadeimagen|izquierda|Mientras medita puede llegar a acceder a sus poderes psíquicos.]]
+Al igual que [[Meditite]] usa la meditación como forma de entrenamiento. A través de ella Medicham es capaz de aumentar su energía interior, además de agudizar el sexto sentido que posee. También ha aprendido a usar poderes psicoquinéticos. Este Pokémon puede llegar a pasarse todo un mes meditando sin importar que no haya comido durante todo este tiempo. Gracias a sus agotadoras sesiones de yoga ha aprendido a prever y leer los movimientos de sus oponentes, evitando así ser sorprendido por los ataques enemigos. Su forma de lucha consiste en realizar movimientos elegantes y rítmicos, pareciese como si bailara. Es capaz de sentir lo que piensan los demás y cuando ayuna adquiere la habilidad de ver el aura de sus oponentes.
+
+Habita en los campos y montañas donde suele esconderse mezclándose con el lugar, ya que mientras medita puede llegar a ser uno mismo con la naturaleza, lo que le permite desparecer por completo.
+{{-|left}}
+
+=== Diferencia de sexo ===
+{{Diferencia de sexo|Medicham|Sí|El pompón que le crece sobre su cabeza es más grande en un macho.}}
+
+=== Mega-Medicham ===
+En la [[Sexta generación|sexta]] y [[séptima generación]] (solo durante los [[Combate Pokémon|combates]]) y en [[Leyendas Pokémon: Z-A]] (tanto durante como fuera de los combates), Medicham puede [[Megaevolución|megaevolucionar]] a '''Mega-Medicham''' ('''''Mega Medicham''''' en inglés; '''{{ja|メガチャーレム|Mega Chāremu}} ''Mega Charem''''' en japonés) con la [[Medichamita]] equipada. En este estado todas sus [[características]] aumentan, sobre todo su [[Ataque (característica)|ataque]] y [[velocidad]]. En cuanto al físico, de su cintura caen los adornos de telas, que parecen caer de su cinto, característico de los profesionales de ciertas disciplinas de baile. Sus ojos se vuelven azules, aparecen dos muñequeras doradas y el accesorio que cubre su cabeza se torna en su mayoría de un color blanquecino, similar a un turbante. Rodeando su cabeza destacan cuatro brazos producto de sus poderes psíquicos, simbolizando la fuerza mental de este Pokémon. Con su fuerza de voluntad potenciada, es capaz de materializar energía y crear brazos adicionales. Estos brazos, al igual que los reales, pueden usarse con gran precisión y potencia en combate.
+
+
+{| class="evolucion"
+| [[Archivo:Medicham.png|120px|Medicham]]<br />'''Medicham'''<br />{{t|lucha}}<br />{{t|psíquico}}<br />Habilidad: [[Energía Pura]]/[[Telepatía]]<br />Peso: 31,5&nbsp;kg<br />Altura: 1,3 m <br> [[Archivo:Grito de Medicham.ogg]]
+| class="flecha" | {{O|Medichamita|Ed=LPZA}} [[Medichamita]] equipada en combate
+| [[Archivo:Mega-Medicham.png|144px|Mega-Medicham]]<br />'''Mega-Medicham'''<br />{{t|lucha}}<br />{{t|psíquico}}<br />Habilidad: [[Energía Pura]]<br />Peso: 31,5&nbsp;kg<br />Altura: 1,3 m <br> [[Archivo:Grito de Mega-Medicham.ogg]]
+|}
+
+== Evolución ==
+Meditite [[Evolución|evoluciona]] a Medicham en el nivel 37. Medicham no [[Evolución|evoluciona]].
+
+{| class="evolucion"
+|-
+| [[Archivo:Meditite.png|85px|Meditite]]<br />[[Meditite]]
+| class="flecha" | Nivel 37
+| [[Archivo:Medicham.png|110px|Medicham]]<br />Medicham
+|}
+
+== Otros datos ==
+
+{{Otros datos
+| generación = 3
+<!-- Videojuegos principales -->
+| iconos = {{S|Medicham|Ed = Icono|link=No}} {{S|Mega-Medicham|Ed = Icono|link=No}}
+| exp = 1.000.000
+| valoración = medio
+| ratioC = 90
+| amistad = 50 (70 antes de la [[octava generación]])
+| eclosión = 5.355
+| hábitat = Montaña
+| objeto = 
+| objeto2 = 
+<!-- Pokéthlon -->
+| velocidad = 5
+| poder = 5
+| técnica = 5
+| resistencia = 3
+| salto = 4
+<!-- Pokémon Ranger -->
+| nfloresta = 086
+| nalmia = 
+| mcfloresta = Destruir [[Archivo:Movimiento de campo destruir.svg]] [[Archivo:Movimiento de campo destruir.svg]]
+| mcalmia = 
+| pokéayuda1 = Lucha
+| pokéayuda2 = 
+| grupo1 = Psíquico
+| grupo2 = 
+<!-- Pokémon Mundo Misterioso -->
+| masa = 1
+| ratioR1 = No se puede reclutar
+| ratioR2 = -12%
+| gci = C
+| difgen = Sí
+<!-- Pokémon GO -->
+| pokémonGO = Sí
+| tablagoespecial = {{Otros datos/Pokémon GO/Medicham}}
+}}
+
+== Descripción Pokédex ==
+{{Pokédex
+| generación = 3
+| rubí = Dicen que, a través de la meditación, Medicham aumenta su energía interior y agudiza el sexto sentido que tiene. Este Pokémon suele esconderse mezclándose con el campo y las montañas.
+| zafiro = A través de la meditación, Medicham desarrolló su sexto sentido y aprendió a usar poderes psicoquinéticos. Se sabe que este Pokémon puede pasarse un mes meditando y sin comer.
+| esmeralda = Gracias a agotadoras sesiones de yoga, ha adquirido la capacidad de prever las acciones del enemigo. Lucha realizando movimientos elegantes y rítmicos.
+| rojofuego = Evita los ataques moviéndose de forma elegante, como si bailara. Ataca dando un golpe devastador y moviéndose igual.
+| verdehoja = rojofuego
+| diamante = El yoga ha perfeccionado su sexto sentido. Sus movimientos son extremadamente elegantes.
+| perla = Perfecciona su poder espiritual con una meditación diaria. Puede sentir lo que piensan los demás.
+| platino = Cuando ayuna adquiere la habilidad de ver el aura de sus adversarios.
+| oro heartgold = Puede prever los movimientos de su rival usando sus poderes psíquicos, fortalecidos por el yoga.
+| plata soulsilver = oro heartgold
+| negro = platino
+| blanco = platino
+| negro 2 = platino
+| blanco 2 = platino
+| x = rojofuego
+| y = oro heartgold
+| rubí omega = Dicen que, a través de la meditación, Medicham aumenta su energía interior y agudiza su sexto sentido. Este Pokémon suele pasar desapercibido mimetizándose con el campo y las montañas.
+| zafiro alfa = zafiro
+| diamante brillante = El yoga le ha permitido desarrollar su sexto sentido. Sus movimientos son tan gráciles como una elegante danza.
+| perla reluciente = Meditar a diario le ha permitido desarrollar su poder espiritual y adquirir la capacidad de leer los pensamientos de sus adversarios.
+| escarlata = oro heartgold
+| púrpura = Evita los ataques moviéndose de forma elegante, como si bailara. Ataca dando un golpe devastador mientras se mueve así.
+| leyendas ZA = * '''Medicham:''' {{NombreHaEs|Gracias a su entrenamiento de yoga, desarrolló poderes psíquicos capaces de prever los movimientos de su rival.|Puede prever los movimientos de su rival usando sus poderes psíquicos, fortalecidos por el yoga.}}
+* '''Mega-Medicham:''' {{NombreHaEs|Le megaevolución le otorgó una fuerza espiritual ilimitada. Materializa con su mente unos brazos maléficos para derrotar a sus enemigos.|La megaevolución le ha otorgado una fuerza espiritual ilimitada. Materializa con la mente unos brazos maléficos para abatir a sus enemigos.}}
+| go = * '''Medicham:''' {{N|Dicen que, a través de la meditación, Medicham aumenta su energía interior y agudiza su sexto sentido. Este Pokémon oculta su presencia al mimetizarse con el campo y las montañas.|Dicen que, a través de la meditación, Medicham aumenta su energía interior y agudiza su sexto sentido. Este Pokémon suele pasar desapercibido mimetizándose con el campo y las montañas.}}
+* '''Mega-Medicham:''' {{N|Dicen que, a través de la meditación, Medicham aumenta su energía interior y agudiza su sexto sentido. Este Pokémon oculta su presencia al mimetizarse con el campo y las montañas.|Dicen que, a través de la meditación, Medicham aumenta su energía interior y agudiza su sexto sentido. Este Pokémon suele pasar desapercibido mimetizándose con el campo y las montañas.}}
+| ranger = Medicham se mueve como si bailara. Sus patadas son demoledoras.
+| pinballrz = zafiro
+| masters = rubí omega
+}}
+
+=== En el anime ===
+{{DA/Encabezado}}
+{{DA/Descripción|May/Aura|326|ES = Medicham, el Pokémon meditación. Medicham es capaz de desarrollar poderes psíquicos a través del yoga, siendo uno con la naturaleza, puede conseguir desaparecer por completo.|HA = Medicham, el Pokémon meditación. Medicham puede utilizar poderes psíquicos a través del yoga, al ser uno con la naturaleza, puede desaparecer completamente.}}
+{{DA/Descripción|Dawn/Maya|596|ES = Medicham, el Pokémon meditador. Con la abstención de comida y bebida, Medicham desarrolla la habilidad de ver el aura de sus oponentes.|HA = Medicham, el Pokémon meditador. Con una combinación de privación de comida y meditación gana la habilidad de ver el aura de su oponente.|Última = Sí}}
+{{DA/Fin}}
+
+== Localización ==
+
+{{Localización
+| generación = 3
+| rubí = * '''[[Pokémon salvaje|Salvaje]]''': [[Calle Victoria (Hoenn)|Calle Victoria]] (sótanos 1 y 2).
+* '''[[Evolución|Evolucionar]]''': de [[Meditite]] (nivel 37).
+| zafiro = rubí
+| esmeralda = * '''[[Intercambio de Pokémon|Intercambiar]]''': de [[Pokémon Rubí]], [[Pokémon Zafiro]], [[Pokémon Colosseum]] o [[Pokémon XD]].
+* '''[[Evolución|Evolucionar]]''': de [[Meditite]] (nivel 37).
+| rojofuego = esmeralda
+| verdehoja = esmeralda
+| diamante = * '''[[Pokémon salvaje|Salvaje]]''': [[ruta 217]], [[Orilla Agudeza]], [[Monte Corona]] (cima), [[Calle Victoria (Sinnoh)|Calle Victoria]].
+* '''[[Evolución|Evolucionar]]''': de [[Meditite]] (nivel 37).
+* '''[[Parque Compi]]''': [[Zona rocosa]].
+| perla = diamante
+| platino = * '''[[Pokémon salvaje|Salvaje]]''': [[Monte Corona]].
+* '''[[Evolución|Evolucionar]]''': de [[Meditite]] (nivel 37).
+* '''[[Parque Compi]]''': [[Zona rocosa]].
+| oro heartgold = * '''[[Pokémon salvaje|Salvaje]]''': [[Zona Safari (Johto)|Zona Safari]].
+* '''[[Evolución|Evolucionar]]''': de [[Meditite]] (nivel 37).
+* '''[[Parque Compi]]''': [[Zona rocosa]].
+| plata soulsilver = oro heartgold
+| negro = *'''[[Pokétransfer]]''': de [[Pokémon Diamante y Perla]], [[Pokémon Platino|Platino]] u [[Pokémon Oro HeartGold y Plata SoulSilver|Oro HeartGold y Plata SoulSilver]].
+* '''[[Evolución|Evolucionar]]''': de [[Meditite]] (nivel 37).
+* '''[[Dream World]]''': con la habilidad [[Telepatía]].
+| blanco = negro
+| negro 2 = * '''[[Claro oculto]]''': [[Bosque Azulejo]].
+| blanco 2 = negro 2
+| x = * '''[[Evolución|Evolucionar]]''': de [[Meditite]] (nivel 37).
+| y = x
+| rubí omega = * '''[[Pokémon salvaje|Salvaje]]''': [[Calle Victoria (Hoenn)|Calle Victoria]] (entrada, primera planta y sótano).
+* '''[[Evolución|Evolucionar]]''': de [[Meditite]] (nivel 37).
+| zafiro alfa = rubí omega
+| sol = * '''[[Banco de Pokémon]]''': Transferir desde videojuegos anteriores.
+| luna = sol
+| ultrasol = *'''Especial''': [[Ultraespacio Cero]]. Se debe acceder desde un [[ultraumbral]] amarillo.
+| ultraluna = ultrasol
+| diamante brillante = * '''[[Pokémon salvaje|Salvaje]]''': [[ruta 217]], [[Orilla Agudeza]], [[Monte Corona]] y [[Calle Victoria (Sinnoh)|Calle Victoria]].
+* '''[[Evolución|Evolucionar]]''': de [[Meditite]] (nivel 37).
+| perla reluciente = diamante brillante
+| escarlata = * '''[[Pokémon salvaje|Salvaje]]:''' En montañas y cuevas de [[Área 4 del sur]], [[Área 6 del sur]] y [[Área 2 del oeste]]. En campos de [[Área Cero]].
+* '''[[Aparición masiva de Pokémon#Pokémon Escarlata y Pokémon Púrpura|Aparición masiva de Pokémon]]:''' campo.
+* '''[[Teraincursión]]:''' de [[Teraincursiones de 4 estrellas|4 estrellas]].
+* '''[[Evolución|Evolucionar]]:''' a [[Meditite]] (nivel 37).
+| púrpura = escarlata
+| leyendas ZA = * '''[[Pokémon salvaje|Salvaje]]:''' [[zona salvaje 16]]. [[Zona salvaje dimensional (3 estrellas)]], [[Zona salvaje dimensional (4 estrellas)]] y [[Zona salvaje dimensional (5 estrellas)]]. {{MD}}
+* '''[[Evolución|Evolucionar]]:''' a [[Meditite]] (nivel 37).
+*'''[[Pokémon alfa|Alfa]]:''' [[zona salvaje 20]].
+}}
+
+=== Otros videojuegos ===
+{{Localización en otros videojuegos
+| generación = 3
+| mm1 = * '''[[Evolución|Evolucionar]]''': a [[Meditite]] (nivel 37) en la [[Cueva Luminosa]].
+* '''Historia''': [[Equipo Bellaco]] en el [[Bosque Tétrico]] (solo la primera vez que vas y no es reclutable).
+*'''[[Salvaje]]''': [[Cueva Solar]] (P15-P20).
+* '''[[Zona de Recreo]]''': [[Monte Disciplina]].
+| mm2 = * '''[[Evolución|Evolucionar]]''': a [[Meditite]] (nivel 37) en el [[Manantial Luminoso]].
+* '''[[Salvaje]]:''' [[Espesura Perdida]] (P1-17), [[Monte Tribulaciones]] (P1-19) e [[Isla Cero]] (P16-20).
+| mm3 = * '''[[Evolución|Evolucionar]]''': de [[Meditite]] (nivel 37).
+* '''[[Salvaje]]''': [[Monte Tribulaciones]] (P1-P19)
+| mmm = * Se une al completar una misión.
+| ranger = [[Cueva Helada]]
+| ranger2 = 
+| link = 
+| linkbattle = 
+| shuffle = * [[Lista de fases de Pokémon Shuffle#Aldea Alba|Aldea Alba]]: Fase 230
+| colosseum = Evolucionar de [[Meditite]] (nivel 37).
+| xd = Evolucionar de [[Meditite]] (nivel 37).
+| pinball2 = 
+| rumble = 
+| rumble3ds = 
+| rumbleu = 
+| rumbleworld = 
+| rumblerush = * [[Mar de Gengar]], [[Mar de Aegislash]] y [[Mar de Rayquaza]].
+| picross = * '''Medicham''': [[Lista de niveles de Pokémon Picross#Zona 23|Zona 23]]: Nivel 23-04
+* '''Mega-Medicham''': [[Lista de niveles de Pokémon Picross#Zona 23|Zona 23]]: Nivel 23-05, después de comprar el megalápiz
+| aventuraentreteclas = Cascadas de la cedilla, Dimensión de la izquierda, Museo Bloq Mayús.
+}}
+
+== Movimientos ==
+Medicham puede aprender los siguientes [[movimiento]]s:
+
+=== Subiendo de nivel ===
+
+<tabbertransclude>
+Anexo:Medicham/Movimientos por nivel/LPZA|Leyendas: Z-A
+Anexo:Medicham/Movimientos por nivel/EP|Escarlata y Púrpura
+Anexo:Medicham/Movimientos por nivel/DBPR|Diamante Brillante y Perla Reluciente
+Anexo:Medicham/Movimientos por nivel/G7|Sol, Luna, Ultrasol y Ultraluna
+Anexo:Medicham/Movimientos por nivel/ROZA|Rubí Omega y Zafiro Alfa
+Anexo:Medicham/Movimientos por nivel/XY|X e Y
+Anexo:Medicham/Movimientos por nivel/G5|Negro, Blanco, Negro 2 y Blanco 2
+Anexo:Medicham/Movimientos por nivel/G4|Diamante, Perla, Platino, Oro HeartGold y Plata SoulSilver
+Anexo:Medicham/Movimientos por nivel/RFVH|Rojo Fuego y Verde Hoja
+Anexo:Medicham/Movimientos por nivel/RZE|Rubí, Zafiro y Esmeralda
+</tabbertransclude>
+
+=== MT y MO ===
+
+{{Pokémon aprendizaje MT
+| gen3 = MT01, MT04, MT06, MT08, MT10, MT11, MT15, MT16, MT17, MT18, MT21, MT27, MT29, MT30, MT31, MT32, MT33, MT39, MT42, MT43, MT44, MT45, MO04, MO05, MO06
+| gen4 = MT01, MT04, MT06, MT08, MT10, MT11, MT15, MT16, MT17, MT18, MT21, MT27, MT29, MT30, MT31, MT32, MT33, MT39, MT42, MT43, MT44, MT45, MT52, MT53, MT56, MT58, MT60, MT67, MT68, MT70, MT77, MT78, MT80, MT82, MT83, MT84, MT85, MT86, MT87, MT90, MO04, MO06
+| gen5 = MT03, MT04, MT06, MT08, MT10, MT11, MT15, MT16, MT17, MT18, MT19, MT21, MT27, MT29, MT30, MT31, MT32, MT33, MT39, MT42, MT44, MT45, MT47, MT48, MT52, MT53, MT56, MT67, MT68, MT70, MT77, MT80, MT83, MT84, MT85, MT86, MT87, MT90, MT94, MO04
+| gen6 = MT03, MT04, MT06, MT08, MT10, MT11, MT15, MT16, MT17, MT18, MT21, MT27, MT29, MT30, MT31, MT32, MT33, MT39, MT42, MT44, MT45, MT47, MT48, MT52, MT53, MT56, MT67, MT68, MT70, MT77, MT80, MT84, MT85, MT86, MT87, MT88, MT90, MT94XY, MT94ROZA, MT98, MT100, MO04, MO06
+| gen7 = MT01, MT03, MT04, MT06, MT08, MT10, MT11, MT15, MT16, MT17, MT18, MT21, MT27, MT29, MT30, MT31, MT32, MT33, MT39, MT42, MT44, MT45, MT47, MT48, MT52, MT53, MT56, MT68, MT77, MT80, MT84, MT85, MT86, MT87, MT88, MT90, MT100
+| dbpr = MT01, MT04, MT08, MT10, MT11, MT15, MT16, MT17, MT18, MT27, MT29, MT30, MT31, MT32, MT33, MT39, MT42, MT44, MT45, MT52, MT53, MT56, MT58, MT60, MT67, MT68, MT70, MT77, MT80, MT82, MT84, MT85, MT86, MT87, MT90, MT96, MT98
+| gen9 = MT001, MT007, MT012, MT016, MT018, MT020, MT025, MT027, MT032, MT036, MT039, MT041, MT042, MT043, MT047, MT049, MT050, MT054, MT058, MT059, MT064, MT066, MT067, MT068, MT069, MT070, MT073, MT074, MT075, MT080, MT081, MT083, MT085, MT086, MT087, MT092, MT098, MT103, MT109, MT112, MT114, MT119, MT120, MT129, MT130, MT132, MT134, MT138, MT152, MT158, MT161, MT163, MT167, MT171, MT178, MT184, MT192, MT202, MT203, MT218, MT229
+| lpza = MT003, MT004, MT006, MT010, MT011, MT012, MT016, MT017, MT018, MT022, MT023, MT024, MT027, MT029, MT031, MT033, MT035, MT036, MT044, MT047, MT055, MT059, MT063, MT074, MT077, MT085, MT095, MT099, MT102, MT103, MT107, MT108, MT109, MT113, MT115, MT131, MT133, MT141, MT150
+}}
+
+=== Tutor ===
+Con la ayuda de un [[tutor de movimientos]] Medicham es capaz de aprender:
+
+{| class="movtutor sortable"
+|- class="enlacesblancos"
+! class="edicion unsortable" | Edición
+! class="movimiento" | [[Movimiento]]
+! class="tipo" | [[Tipo]]
+! class="clase" | [[Movimiento#Clases|Clase]]
+! class="concurso" | [[Cualidad de concurso|Concurso]]
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Comesueños]]
+| {{t|psíquico}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Movimiento sísmico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}
+| [[Mega puño]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}
+| [[Mega patada]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{RFVH}}/{{E}}
+| [[Avalancha]]
+| {{t|roca}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}
+| [[Contraataque]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Mimético]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Sustituto]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{RFVH}}/{{E}}
+| [[Metrónomo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Doble filo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{RFVH}}/{{E}}/{{XD}}
+| [[Golpe cuerpo]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{E}}/{{XD}}
+| [[Contoneo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}
+| [[Sonámbulo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}
+| [[Puño dinámico]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Ronquido]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}
+| [[Bofetón lodo]]
+| {{t|tierra}}
+| {{clase|especial}}
+| {{cualidad|dulzura}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}
+| [[Rapidez]]
+| {{t|normal}}
+| {{clase|especial}}
+| {{cualidad|carisma}}
+|-
+| {{E}}
+| [[Aguante]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|dureza}}
+|-
+| {{E}}
+| [[Más psique]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño hielo]]
+| {{t|hielo}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño trueno]]
+| {{t|eléctrico}}
+| {{clase|físico}}
+| {{cualidad|carisma}}
+|-
+| {{E}}/{{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño fuego]]
+| {{t|fuego}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Cabezazo zen]]
+| {{t|psíquico}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Doble rayo]]
+| {{t|bicho}}
+| {{clase|especial}}
+| {{cualidad|belleza}}
+|-
+| {{Pt}}/{{HGSS}}
+| [[Onda vacío]]
+| {{t|lucha}}
+| {{clase|especial}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Refuerzo]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{Pt}}/{{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Truco]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Patada baja]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Divide dolor]]
+| {{t|normal}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Gravedad]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+|-
+| {{HGSS}}/{{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Capa mágica]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|belleza}}
+|-
+| {{HGSS}}/{{N2B2}}
+| [[Imitación]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|dulzura}}
+|-
+| {{HGSS}}
+| [[Golpe cabeza]]
+| {{t|normal}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{N2B2}}/{{ROZA}}/{{USUL}}
+| [[Puño drenaje]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|belleza}}
+|-
+| {{ROZA}}/{{USUL}}
+| [[Puño certero]]
+| {{t|lucha}}
+| {{clase|físico}}
+| {{cualidad|dureza}}
+|-
+| {{USUL}}
+| [[Aguzar]]
+| {{t|normal}}
+| {{clase|estado}}
+| -
+|-
+| {{USUL}}
+| [[Telequinesis]]
+| {{t|psíquico}}
+| {{clase|estado}}
+| {{cualidad|ingenio}}
+|}
+
+=== Movimientos de huevo ===
+Medicham es la evolución de Meditite. Consulta los datos sobre los [[Meditite#Movimientos de huevo|movimientos de huevo de Meditite]] para más información.
+
+=== Pokémon Champions ===
+Esta es una lista de los movimientos que Medicham puede aprender en [[Pokémon Champions]]:
+
+{{:Anexo:Medicham/Movimientos Champions}}
+
+== Características de combate ==
+=== Características habituales ===
+==== Medicham ====
+Las [[características]] de Medicham son:
+
+{{Características
+| PS = 60
+| Ataque = 60
+| Defensa = 75
+| At. especial = 60
+| Def. especial = 75
+| Velocidad = 80
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 0
+| PEDe = 0
+| PEV = 2
+}}
+
+==== Mega-Medicham ====
+Las [[características]] de Mega-Medicham son:
+
+{{Características
+| PS = 60
+| Ataque = 100
+| Defensa = 85
+| At. especial = 80
+| Def. especial = 85
+| Velocidad = 100
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 0
+| PEDe = 0
+| PEV = 2
+}}
+
+=== En Leyendas Pokémon: Z-A ===
+Debido a la ausencia de habilidades, en [[Leyendas Pokémon: Z-A]] las [[características]] de [[Meditite]], Medicham y Mega-Medicham poseen unos valores superiores en ataque a lo habitual para compensar: Meditite posee 16 puntos más en ataque, Medicham posee 24 puntos más y Mega-Medicham 40 puntos más.
+
+==== Medicham ====
+Las [[características]] de Medicham en Leyendas Pokémon: Z-A son:
+
+{{Características
+| PS = 60
+| Ataque = 84
+| Defensa = 75
+| At. especial = 60
+| Def. especial = 75
+| Velocidad = 80
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 0
+| PEDe = 0
+| PEV = 2
+}}
+
+==== Mega-Medicham ====
+Las [[características]] de Mega-Medicham en Leyendas Pokémon: Z-A son:
+
+{{Características
+| PS = 60
+| Ataque = 140
+| Defensa = 85
+| At. especial = 80
+| Def. especial = 85
+| Velocidad = 100
+| PEP = 0
+| PEA = 0
+| PED = 0
+| PEAe = 0
+| PEDe = 0
+| PEV = 2
+}}
+
+== Debilidades y resistencias ==
+Estas son las debilidades y resistencias de Medicham:
+
+{{Debilidades y resistencias
+| tipo1 = Lucha
+| tipo2 = Psíquico
+}}
+
+== Iconos ==
+Estos son los iconos de Medicham:
+
+{{Galería iconos
+| nombre = Medicham
+| generación = 3
+| DBPR = Sí
+| EP = Sí
+| megaevolución = 1
+| megacolor = #F870A0
+| megatexto = black
+| LPZA = Sí
+}}
+
+== Sprites ==
+Estos son los sprites de Medicham:
+
+{{Galería sprites
+| nombre = Medicham
+| generación = 3
+| sexo = 1
+}}
+
+== Capturas del modelo 3D ==
+Estas son las capturas del modelo 3D de Medicham:
+
+{{Galería modelos
+| nombre = Medicham
+| generación = 6
+| sexo = 1
+| megaevolución = 1
+| megacolor = #F870A0
+| megatexto = black
+| DBPR = Sí
+| EP = Sí
+| LPZA = Sí
+}}
+
+== Otras apariciones ==
+=== En el anime ===
+{{Pokémon OA|Medicham meditando.png|326|322|[[Grace/Greta]] utiliza a su Medicham para los concursos Pokémon.|AP=Medicham de Grace/Greta|Debut=Sí}}
+{{Pokémon OA|Hariyama y Medicham de Coro.png|426|420|Medicham es uno de los Pokémon de [[Greta/Coro (anime)]]. Lo usa en el combate contra [[Ash Ketchum|Ash]] en el [[Dojo Batalla]].}}
+{{Pokémon OA|Loudred y Medicham derrotados.png|458|452|Un Medicham aparece brevemente en el [[Gran Festival de Kanto]] junto a [[Loudred]], donde se ve que han sido derrotados.}}
+{{Pokémon OA|Medicham.jpg|EE05|EE04/02|En este episodio especial de [[Saga Pokémon Mundo misterioso|Pokémon Mundo misterioso]], Medicham es uno de los Pokémon que pertenece al [[Equipo Maloso/Bellaco]], los villanos principales.|EE=Sí}}
+{{Pokémon OA|Medicham de Inverna.png|596|589|Medicham es el segundo Pokémon que usa [[Candice/Inverna (anime)]], la [[Líder de Gimnasio (anime)|Líder de Gimnasio]] de [[Ciudad Puntaneva|{{n|Ciudad Snowpoint|Ciudad Puntaneva}}]], en su combate contra [[Ash Ketchum|Ash]] por la [[Medalla Carámbano|{{n|medalla Escarcha|medalla Carámbano}}]].|AP = Medicham de Candice/Inverna}}
+{{Pokémon OA|Medicham y Nuzleaf.png|629|622|Un Medicham aparece junto a un [[Nuzleaf]] en las pruebas del [[Pokéathlon]], en la categoría de saltos.}}
+{{Pokémon OA|Tyrogue Makuhita Medicham.jpg|644|636|Este Medicham es el Pokémon de un [[Coordinador Pokémon|coordinador]] que aparece en el [[Gran Festival de Sinnoh]].}}
+{{Pokémon OA|Ciudad (5).jpg|805|795|Se ve un Medicham en [[Ciudad Luminalia|{{n|Ciudad Lumiose|Ciudad Luminalia}}]] junto a su entrenador.|tamaño=146px}}
+{{Pokémon OA|Slaking y Medicham.png|929|920|Uno de los rivales de [[Sawyer/Sabino]] en la [[Liga de Kalos]] tiene un Medicham, pero pierde ante su [[Slaking]].}}
+{{Pokémon OA|Medicham.png|941|931|Un Medicham aparece con su entrenadora viendo la presentación de [[Serena (anime)|Serena]], [[Shauna/Xana (anime)]] y [[Jessilee]].}}
+{{Pokémon OA|Medicham de Calci.png|1263|1248|Este Medicham le pertenece a [[Calci/Calce]], una de los comandantes de los [[Exploradores]].|AP=Medicham de Calci/Calce{{!}}{{N|Medicham de Calci|Medicham de Calce}}}}
+
+;Mega-Medicham
+{{Pokémon OA|Mega-Medicham.png|SME03|<small>SME03/NE</small>|Un Mega-Medicham aparece en la promoción de este especial. [[Mega-Latios]], con su poder, destruye la roca sobre la que se situaba.|EE=SME|Debut=Sí}}
+{{Pokémon OA|Mega-Medicham.png|1346|extra|Aparece un Mega-Medicham en la escena extra de la sección de [[la ¡Mega-Mega! Megaevolución de Mega-Nidotina]], donde [[Doti|Mega-Nidotina]] ve a un Mega-Medicham meditando, e intenta golpearlo con un martillo de juguete, pero este esquiva el ataque y agarra a Mega-Nidotina con sus muchos brazos.|DE=en el anime principal (solo en Japón)}}
+{{Pokémon OA|Mega-Medicham.png|1366|1351|[[Calci/Calce]] revela su [[megaaro]] y [[medichamita]] para megaevolucionar a su Medicham y derrotar al [[Ursaluna de Hámber/Ambros|Urslauna luna carmesí de {{n|Hámber|Ambros}}]].|AP=Medicham de Calci/Calce{{!}}{{N|Medicham de Calci|Medicham de Calce}}|DE=en el anime principal (en occidente)}}
+
+=== En las películas ===
+{{Pokémon OAP|Medicham y Meditite.png|09|Medicham es uno de los Pokémon que manipulan el agua junto con [[Meditite]] con su ataque [[psíquico]] para así realizar un espectáculo de agua.}}
+
+=== En otras animaciones ===
+{{Pokémon OAOA|VP|03|Team Star.png|Este Medicham le pertenece al [[Team Star]] y realiza hace la pose del equipo.}}
+{{Pokémon OAOA|VP|04|Kendra.png|Este Medicham le pertenece a [[Kendra]]. Entrena en la [[Academia Naranja]].}}
+
+=== En el manga ===
+{{Pokémon OAM|PMS217 Menciones.png|217|Medicham es mencionado cuando el juez explica las reglas de los [[Concurso Pokémon|Concursos Pokémon]].}}
+{{Pokémon OAM|PMS217 Concurso Pokémon.png|217|Medicham es uno de los Pokémon que participan en la categoría de belleza del [[Concurso Pokémon]].}}
+{{Pokémon OAM|PMS350 Pokémon.png|350|Un Medicham aparece como uno de los Pokémon que visitan el auditorio.}}
+{{Pokémon OAM|PMS422 Delila.png|422|Este Medicham le pertenece a la Astro Ruleta {{PMS|Delila}}, uno de los {{PMS|As del Frente Batalla|ases del Frente Batalla}} de [[Sinnoh]].}}
+{{Pokémon OAM|PMS553 Entrada.png|553|Un Medicham aparece en la entrada del [[Poké Recreo]].}}
+{{Pokémon OAM|PMS568 Cornelio con sus estudiantes.png|568|Este Medicham le pertenece a [[Estudiantes de Gurkinn/Cornelio|Peche]], el cual se enfrenta a {{PMSHaEs|Korrina|Corelia}} en su examen final.}}
+{{Pokémon OAM|PMSSV17 Estudiantes.png|SV17|Se trata de uno de los Pokémon que tienen los estudiantes de la [[Academia Naranja/Uva|Academia Uva]].}}
+{{Pokémon OAM|PMSSV19 Medicham.png|SV19|Pertenece a {{PMS|Kendra}}, la cual aparece cerca de su entrenadora.}}
+{{Pokémon OAM|PMSSV34 Estudiantes.png|SV34|Pertenece a un estudiante que aparece en un recuerdo.}}
+{{Pokémon OAM2|MP09 Meditite.png|MP09-01|Este Medicham le pertenece a [[Meredith]] y lo utiliza para el espectáculo.}}
+{{Pokémon OAM2|DPA27 Varios Pokémon usando pantalla de luz.png|DPA27|Este Medicham le pertenece a un entrenador, el cual lo utiliza para encerrar la bomba del [[Equipo Galaxia (Sinnoh)|Equipo Galaxia]].}}
+
+;Mega-Medicham
+{{Pokémon OAM|PMS561 Megaevolución 2.png|561|Aparece como Pokémon de fantasía sobre la megaevolución.}}
+{{Pokémon OAM|PMS568 Mega Scizor, Mega Alakazam, Mega Medicham y Mega Heracross.png|568|Este Medicham le pertenece [[Estudiantes de Gurkinn/Cornelio|Peche]], el cual se enfrenta a {{PMSHaEs|Korrina|Corelia}} en su examen final.}}
+{{Pokémon OAM|PMS600 Silueta de Mega-Medicham.jpg|600|Un Medicham aparece como silueta cuando {{PMSHaEs|Steven Stone|Máximo Peñas}} habla sobre las [[Megaevolución|megaevoluciones]].}}
+
+=== En los videojuegos ===
+* '''[[Pokémon Mundo misterioso: Equipo de rescate rojo y Equipo de rescate azul]]:''' Forma parte del equipo de rescate de [[Gengar]], [[Equipo Bellaco]].
+* '''[[Pokémon Mundo misterioso: Exploradores del tiempo y Exploradores de la oscuridad|Exploradores del tiempo, de la oscuridad]] y [[Pokémon Mundo misterioso: Exploradores del cielo|del cielo]]:''' Forma parte del [[Equipo Carisma]], unas famosas buscadoras de tesoros.
+* En '''[[Pokémon Masters EX]]''', Medicham forma una [[Pareja de compis]] con [[Brega (Masters EX)|Brega]].
+
+<gallery widths="200px">
+Archivo:Medicham Masters.png|Medicham en [[Pokémon Masters EX]].
+</gallery>
+
+=== En el JCC ===
+{{AP|Medicham (TCG)}}
+{{AP|Medicham (TCG Pocket)}}
+
+== En otros idiomas ==
+*'''Alemán:''' Meditalis
+*'''Chino simplificado:''' {{idioma|zh|恰雷姆|Qiàléimǔ}}
+*'''Chino tradicional:''' {{idioma|zh|恰雷姆|Hāplèuihmóuh}}
+*'''Coreano:''' {{idioma|ko|요가램|Yogaram}}
+*'''Francés:''' Charmina
+*'''Italiano:''' Medicham
+
+[[Categoría:Megaevoluciones de Pokémon X y Pokémon Y]]
+[[Categoría:Pokémon con diferentes formas]]
+
+[[de:Meditalis]]
+[[en:Medicham (Pokémon)]]
+[[fr:Charmina]]
+[[it:Medicham]]
+[[ja:チャーレム]]
+[[zh:恰雷姆]]

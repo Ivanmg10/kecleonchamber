@@ -1,5 +1,9 @@
 import { ABREVIATURAS, JUEGOS } from "../../data/juegos"
+import { registrarEventos } from "./eventos/gate-eventos"
 import { registrar } from "./gate"
+import { registrarLugares } from "./lugares/gate-lugares"
+import { registrarObjetos } from "./objetos/gate-objetos"
+import { registrarPokemon } from "./pokemon/gate-pokemon"
 
 function duplicados(valores: string[]): string[] {
   return valores.filter((v, i) => valores.indexOf(v) !== i)
@@ -25,6 +29,10 @@ function comprobarCatalogoJuegos(): string[] {
   return errores
 }
 
-export function registrarComprobaciones(): void {
+export function registrarComprobaciones(dirData?: string): void {
   registrar("catálogo de juegos", comprobarCatalogoJuegos)
+  registrarPokemon(dirData)
+  registrarLugares(dirData)
+  registrarEventos(dirData)
+  registrarObjetos(dirData)
 }
