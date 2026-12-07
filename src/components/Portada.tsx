@@ -1,4 +1,5 @@
 import Link from "next/link"
+import Buscador from "./Buscador"
 import Logo from "./Logo"
 import Recientes from "./Recientes"
 import { SECCIONES } from "@/lib/secciones"
@@ -12,6 +13,7 @@ export default function Portada({ juego }: { juego: ClaveJuego }) {
       <div className={s.door}>
         <Logo className={s.mark} />
         <h1>The Kecleon Chamber</h1>
+        <Buscador juego={juego} variante="portada" />
         <Recientes juego={juego} />
         <nav aria-label="Secciones">
           {secciones.map(({ ruta, etiqueta }) => (

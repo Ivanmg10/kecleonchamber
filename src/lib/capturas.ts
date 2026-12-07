@@ -1,6 +1,7 @@
 import type { PokemonIndice } from "@data/tipos"
 import type { ClaveJuego } from "./juegos"
 import { pokedexDe } from "./pokemon"
+import { normalizar } from "./texto"
 
 export type FilaCaptura = { nacional: number; numero: number; nombre: string; sprite: string }
 
@@ -18,8 +19,6 @@ export function listaRegional(indice: PokemonIndice[], k: ClaveJuego): FilaCaptu
   })
   return filas.length ? filas.sort((a, b) => a.numero - b.numero) : null
 }
-
-const normalizar = (texto: string) => texto.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "")
 
 export function filtrar(filas: FilaCaptura[], q: string): FilaCaptura[] {
   const consulta = normalizar(q.trim())

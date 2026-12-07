@@ -592,7 +592,7 @@ Para la AYN Thor (832×412 y 537×412) y el móvil en horizontal. Lo útil en pa
 ### Accesibilidad
 
 - **Contraste:** AA en los dos temas y en las 23 ediciones (tabla de Colors).
-- **Foco:** `:focus-visible` con contorno 2px `--ink` y separación 2px en todo. Casillas: el contorno va en la caja dibujada. Buscadores: el zigzag dibujado en `--ink` y la lupa en `--ink`.
+- **Foco:** botones, enlaces y casillas usan `:focus-visible` con contorno de 2px en `--ink` y separación de 2px. En las casillas, el contorno va en la caja dibujada. Los campos de texto no llevan contorno. Los buscadores indican el foco con el zigzag dibujado y la lupa en `--ink`. El campo de la clave lo indica con el borde en `--ed`.
 - **Teclado:** todo es botón o enlace nativo. Esc cierra el panel de juegos, los popovers y la búsqueda en pantalla baja. «/» enfoca el buscador. Las pestañas de compañero usan `role="tablist"`/`tab` con `aria-selected` y `aria-controls`, y cada bloque es `role="tabpanel"`. El foco nunca se pierde al repintar: el botón de tema se actualiza en su sitio, los filtros devuelven el foco al botón pulsado y el panel de juegos lo devuelve a su botón. Las facetas que son enlaces marcan la actual con `aria-current`, no con `aria-pressed`.
 - **Táctil:** objetivos de 44×44 como mínimo (botones de icono, control de juego, facetas, recientes, filas de lista y nombres de la Pokédex, casillas, Poké Ball de la Pokédex, pestañas); los Pokémon del equipo, 72×84.
 - **El color nunca va solo:** los tipos llevan su nombre; las ediciones, su nombre; los métodos, icono con título; los estados, su título.
