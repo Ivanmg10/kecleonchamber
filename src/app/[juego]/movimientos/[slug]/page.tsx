@@ -1,3 +1,5 @@
+import type { ReactNode } from "react"
+import Link from "next/link"
 import { esMarca } from "@data/enJuego"
 import type { Gen, Movimiento } from "@data/tipos"
 import AnotarReciente from "@/components/AnotarReciente"
@@ -7,10 +9,11 @@ import CabeceraRegistro from "@/components/CabeceraRegistro"
 import ChipTipo from "@/components/ChipTipo"
 import { Disponible } from "@/components/Disponible"
 import EstadoDato from "@/components/EstadoDato"
+import ObtencionObjeto from "@/components/ObtencionObjeto"
 import RejillaPokemon from "@/components/RejillaPokemon"
 import Sprite from "@/components/Sprite"
 import TextoOriginal from "@/components/TextoOriginal"
-import { fichaMovimiento, indicePorSlug, tablaMt } from "@/lib/datos"
+import { fichaMovimiento, fichaObjeto, indicePorSlug, tablaMt } from "@/lib/datos"
 import { esClaveJuego, juego, nombreJuego, type ClaveJuego } from "@/lib/juegos"
 import { aprendenEn, efectoEn, numeroMt, ppMax } from "@/lib/movimiento"
 import { CLASES, ORDINALES, TIPOS } from "@/lib/nombres"
@@ -71,14 +74,21 @@ export default async function PaginaMovimiento({ params }: Props) {
   const porGen = mov.porGen[gen]
   const datos = esMarca(porGen) ? undefined : porGen
   const codigo = numeroMt(slug, clave, tablaMt())
+  const slugMt = codigo?.toLowerCase()
+  const objeto = slugMt ? fichaObjeto(slugMt) : null
   const icono = datos && iconoMt(datos.tipo)
-  const atributos = datos ? [
+  const atributos: { dt: string; dd: ReactNode }[] = datos ? [
     { dt: "Clase", dd: CLASES[datos.clase] },
     { dt: "Potencia", dd: datos.potencia ?? "—" },
     { dt: "Precisión", dd: datos.precision ?? "—" },
     { dt: "PP", dd: datos.pp == null ? "—" : `${datos.pp} (máx. ${ppMax(datos.pp, gen)})` },
   ] : []
-  if (codigo) atributos.push({ dt: codigo.startsWith("MO") ? "MO" : "MT", dd: codigo })
+  if (codigo && slugMt) {
+    atributos.push({
+      dt: codigo.startsWith("MO") ? "MO" : "MT",
+      dd: <Link className={s.enlaceMt} href={`/${clave}/mt/${slugMt}`}>{codigo}</Link>,
+    })
+  }
 
   return (
     <main className={s.page}>
@@ -90,6 +100,11 @@ export default async function PaginaMovimiento({ params }: Props) {
         tipo={datos?.tipo} titulo={nombre} secundaria={`Movimiento · ${ORDINALES[mov.generacion]} generación`}
         chips={datos && <ChipTipo tipo={datos.tipo} />} descripcion={efectoEn(mov.efecto, gen) ?? undefined} datos={atributos}
       />
+      {objeto && (
+        <Bloque titulo={`${codigo} en ${nombreJuego(clave)}`}>
+          <ObtencionObjeto objeto={objeto} juego={clave} />
+        </Bloque>
+      )}
       <Aprenden mov={mov} nombre={nombre} clave={clave} codigo={codigo} />
       <p className="foot">Datos: WikiDex (CC BY-SA 3.0). Sprites: PokeAPI.</p>
     </main>

@@ -1,0 +1,31 @@
+.page { padding:28px 36px 48px; max-width:1360px; margin:0 auto }
+.page > h1 { margin:0; font:800 44px/1 var(--head); letter-spacing:-.025em }
+.mtl { list-style:none; margin:0; padding:0; display:grid; gap:6px }
+.mtl > li {
+  display:grid; grid-template-columns:72px minmax(0,1fr) minmax(0,1.6fr);
+  align-items:center; gap:16px; min-height:60px; padding:8px 16px 8px 12px;
+  border:1px solid var(--rule); border-radius:var(--r); background:var(--panel);
+}
+.no { font:400 22px/1 var(--mono); letter-spacing:-.04em; color:var(--ed-text) }
+.mv { display:flex; align-items:center; gap:10px; flex-wrap:wrap }
+.mtl a, .datoEnlace { display:inline-flex; align-items:center; min-height:44px; min-width:44px }
+.mv a, .mv b { font-weight:600 }
+.dn { margin:0; padding:0; list-style:none; font-size:13px; color:var(--mut) }
+.dn li + li { margin-top:2px }
+.sinDatos { color:var(--mut) }
+.hueco { width:120px; height:120px }
+@media (max-width:900px) {
+  .mtl > li { grid-template-columns:56px minmax(0,1fr) }
+  .dn { grid-column:2 }
+}
+@media (max-width:760px) {
+  .page { padding:16px 12px 40px }
+  .page > h1 { font-size:32px }
+}
+@media (max-height:480px) {
+  .page { padding:8px 12px }
+  .page > h1 { font-size:24px }
+  .mtl > li { grid-template-columns:52px minmax(0,1fr); min-height:48px; padding:6px 10px }
+  .no { font-size:18px }
+  .dn { display:none }
+}
