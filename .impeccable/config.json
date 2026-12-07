@@ -1,0 +1,215 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "design/propuestas/c2/ruta-104.html"
+        ],
+        "createdAt": "2026-11-30T10:20:20.351Z",
+        "reason": "Líder: pestañas de compañero medidas con fórmula WCAG; elegida --ed-ink/--ed 4,73–7,08:1, resto --mut/--ground 5,70–8,13:1 en todas las ediciones y temas; el detector no resuelve las variables CSS"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "design/propuestas/c2/charmander.html"
+        ],
+        "createdAt": "2026-11-30T10:20:20.436Z",
+        "reason": "Líder: pestañas de compañero medidas con fórmula WCAG; elegida --ed-ink/--ed 4,73–7,08:1, resto --mut/--ground 5,70–8,13:1 en todas las ediciones y temas; el detector no resuelve las variables CSS"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "design/propuestas/c2/pikachu.html"
+        ],
+        "createdAt": "2026-11-30T10:20:20.542Z",
+        "reason": "Líder: pestañas de compañero medidas con fórmula WCAG; elegida --ed-ink/--ed 4,73–7,08:1, resto --mut/--ground 5,70–8,13:1 en todas las ediciones y temas; el detector no resuelve las variables CSS"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "design/propuestas/index.html"
+        ],
+        "createdAt": "2026-11-30T11:06:41.810Z",
+        "reason": "Líder: prototipo archivado de rondas anteriores (historial de la #4); DESIGN.md describe solo c2/"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "design/prototipos/ruta-104.html"
+        ],
+        "createdAt": "2026-11-30T11:06:41.903Z",
+        "reason": "Líder: prototipo archivado de rondas anteriores (historial de la #4); DESIGN.md describe solo c2/"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "design/propuestas/c/charmander.html"
+        ],
+        "createdAt": "2026-11-30T11:06:42.017Z",
+        "reason": "Líder: propuesta descartada de la #4, archivada como historial; no se porta a la app (DESIGN.md describe solo c2/)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "design/propuestas/a/charmander.html"
+        ],
+        "createdAt": "2026-11-30T11:07:18.140Z",
+        "reason": "Líder: propuesta descartada de la #4, archivada como historial; no se porta a la app (DESIGN.md describe solo c2/)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "design/propuestas/a/charmander.html"
+        ],
+        "createdAt": "2026-11-30T11:07:18.224Z",
+        "reason": "Líder: propuesta descartada de la #4, archivada como historial; no se porta a la app (DESIGN.md describe solo c2/)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "design/propuestas/a/index.html"
+        ],
+        "createdAt": "2026-11-30T11:07:18.320Z",
+        "reason": "Líder: propuesta descartada de la #4, archivada como historial; no se porta a la app (DESIGN.md describe solo c2/)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "design/propuestas/a/index.html"
+        ],
+        "createdAt": "2026-11-30T11:07:18.404Z",
+        "reason": "Líder: propuesta descartada de la #4, archivada como historial; no se porta a la app (DESIGN.md describe solo c2/)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "design/propuestas/a/ruta-104.html"
+        ],
+        "createdAt": "2026-11-30T11:07:18.492Z",
+        "reason": "Líder: propuesta descartada de la #4, archivada como historial; no se porta a la app (DESIGN.md describe solo c2/)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "design/propuestas/a/ruta-104.html"
+        ],
+        "createdAt": "2026-11-30T11:07:18.576Z",
+        "reason": "Líder: propuesta descartada de la #4, archivada como historial; no se porta a la app (DESIGN.md describe solo c2/)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "design/propuestas/b/charmander.html"
+        ],
+        "createdAt": "2026-11-30T11:07:18.675Z",
+        "reason": "Líder: propuesta descartada de la #4, archivada como historial; no se porta a la app (DESIGN.md describe solo c2/)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "design/propuestas/b/charmander.html"
+        ],
+        "createdAt": "2026-11-30T11:07:18.760Z",
+        "reason": "Líder: propuesta descartada de la #4, archivada como historial; no se porta a la app (DESIGN.md describe solo c2/)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "design/propuestas/b/index.html"
+        ],
+        "createdAt": "2026-11-30T11:07:18.850Z",
+        "reason": "Líder: propuesta descartada de la #4, archivada como historial; no se porta a la app (DESIGN.md describe solo c2/)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "design/propuestas/b/index.html"
+        ],
+        "createdAt": "2026-11-30T11:07:18.934Z",
+        "reason": "Líder: propuesta descartada de la #4, archivada como historial; no se porta a la app (DESIGN.md describe solo c2/)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "design/propuestas/b/ruta-104.html"
+        ],
+        "createdAt": "2026-11-30T11:07:19.016Z",
+        "reason": "Líder: propuesta descartada de la #4, archivada como historial; no se porta a la app (DESIGN.md describe solo c2/)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "design/propuestas/b/ruta-104.html"
+        ],
+        "createdAt": "2026-11-30T11:07:19.104Z",
+        "reason": "Líder: propuesta descartada de la #4, archivada como historial; no se porta a la app (DESIGN.md describe solo c2/)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "design/propuestas/c/charmander.html"
+        ],
+        "createdAt": "2026-11-30T11:07:19.279Z",
+        "reason": "Líder: propuesta descartada de la #4, archivada como historial; no se porta a la app (DESIGN.md describe solo c2/)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "design/propuestas/c/index.html"
+        ],
+        "createdAt": "2026-11-30T11:07:19.370Z",
+        "reason": "Líder: propuesta descartada de la #4, archivada como historial; no se porta a la app (DESIGN.md describe solo c2/)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "design/propuestas/c/index.html"
+        ],
+        "createdAt": "2026-11-30T11:07:19.455Z",
+        "reason": "Líder: propuesta descartada de la #4, archivada como historial; no se porta a la app (DESIGN.md describe solo c2/)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "design/propuestas/c/ruta-104.html"
+        ],
+        "createdAt": "2026-11-30T11:07:19.541Z",
+        "reason": "Líder: propuesta descartada de la #4, archivada como historial; no se porta a la app (DESIGN.md describe solo c2/)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "design/propuestas/c/ruta-104.html"
+        ],
+        "createdAt": "2026-11-30T11:07:19.626Z",
+        "reason": "Líder: propuesta descartada de la #4, archivada como historial; no se porta a la app (DESIGN.md describe solo c2/)"
+      }
+    ]
+  }
+}

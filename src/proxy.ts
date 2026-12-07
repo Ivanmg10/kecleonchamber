@@ -1,30 +1,16 @@
-import createMiddleware from "next-intl/middleware"
-import type { NextRequest } from "next/server"
-import { NextResponse } from "next/server"
-import { routing } from "@/i18n/routing"
+import { NextResponse, type NextRequest } from "next/server"
+import { esClaveJuego } from "@/lib/juegos"
 
-const intlMiddleware = createMiddleware(routing)
-
-// P1: remember the last generation the user browsed so "/" and locale roots
-// redirect to it. Cookies can only be written from proxy/route handlers, so
-// this lives here instead of the [gen] layout.
-export default function proxy(request: NextRequest) {
-  const response: NextResponse = intlMiddleware(request)
-
-  const segments = request.nextUrl.pathname.split("/")
-  // Expected shapes: /:locale/:gen/... (gen is 1-6: wiki scope)
-  const gen = /^\d$/.test(segments[2] ?? "") ? segments[2] : null
-  if (gen) {
-    response.cookies.set("pokewiki-last-gen", gen, {
-      path: "/",
-      maxAge: 60 * 60 * 24 * 365,
-      sameSite: "lax",
-    })
+/** Recuerda en la cookie `kc-juego` el último juego visitado. */
+export function proxy(request: NextRequest) {
+  const respuesta = NextResponse.next()
+  // Una precarga no es una visita: no debe cambiar el juego recordado.
+  if (request.headers.has("next-router-prefetch")) return respuesta
+  const juego = request.nextUrl.pathname.split("/")[1]
+  if (esClaveJuego(juego) && request.cookies.get("kc-juego")?.value !== juego) {
+    respuesta.cookies.set("kc-juego", juego, { path: "/", maxAge: 60 * 60 * 24 * 365, sameSite: "lax" })
   }
-
-  return response
+  return respuesta
 }
 
-export const config = {
-  matcher: ["/((?!api|_next|_vercel|.*\\..*).*)"],
-}
+export const config = { matcher: ["/((?!api|_next|.*\\..*).*)"] }

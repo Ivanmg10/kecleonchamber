@@ -1,0 +1,4 @@
+.page { padding:28px 36px 48px; max-width:1360px; margin:0 auto }
+.enlaceMt { display:inline-flex; align-items:center; min-width:44px; min-height:44px }
+@media (max-width:760px) { .page { padding:16px 12px 40px } }
+@media (max-height:480px) { .page { padding:8px 12px } }

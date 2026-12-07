@@ -1,0 +1,47 @@
+.evo { min-width:0; overflow-x:auto; padding:10px 8px 16px; margin:-10px -8px 0 }
+.fila { display:flex; align-items:center; justify-content:center; min-width:max-content; margin:0 auto }
+.columna { display:flex; flex-direction:column; gap:20px; flex:none }
+.tarjeta {
+  display:flex; flex-direction:column; align-items:center; gap:2px; padding:8px 10px 12px;
+  border:2px solid var(--rule); border-radius:12px; background:var(--panel); color:var(--ink);
+  text-decoration:none; transition:border-color .15s,transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s;
+}
+.columna .tarjeta, .flecha { height:216px }
+.tarjeta[aria-current="page"] { border-color:var(--ed); background:var(--ed-wash) }
+.tarjeta:hover { border-color:var(--mut); box-shadow:0 8px 20px rgb(0 0 0 / .25) }
+.tarjeta .sprite { transition:transform .25s cubic-bezier(.2,.8,.2,1) }
+.nombre { display:flex; flex-direction:column; align-items:center; margin-top:2px; text-align:center }
+.nombre b { font-size:14px }
+.nombre small { font:11px var(--mono); color:var(--mut) }
+.tipos { display:flex; gap:4px; margin-top:6px }
+.flecha { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px; padding:0 30px; color:var(--mut) }
+.flecha > :global(.ic) { width:22px; height:22px }
+.enlaceObjeto { display:inline-flex; align-items:center; min-width:44px; min-height:44px }
+.condicion {
+  display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:2px;
+  width:max-content; max-width:150px; color:var(--ink); font-size:12px; font-weight:600; text-align:center;
+}
+.momento > :global(.ic) { width:16px; height:16px; margin-right:2px; color:var(--mut) }
+.estrella { position:relative; width:620px; height:600px; margin:0 auto }
+.rayos {
+  position:absolute; left:50%; top:50%; width:520px; height:520px; transform:translate(-50%,-50%);
+  stroke:var(--rule); stroke-width:2; stroke-dasharray:2 6; stroke-linecap:round;
+}
+.centro, .satelite {
+  position:absolute; left:50%; top:50%; display:flex; flex-direction:column; align-items:center; gap:4px;
+}
+.centro { transform:translate(-50%,-50%) }
+.satelite { transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) }
+.estrella .tarjeta { padding:6px 10px 10px }
+.estrella .sprite { width:64px; height:64px }
+@media (max-width:760px), (max-height:480px) and (max-width:900px) {
+  .columna .tarjeta, .flecha { height:150px }
+  .columna .sprite { width:64px; height:64px }
+  .flecha { padding:0 10px }
+  .flecha .condicion { max-width:90px; font-size:11px }
+  .estrella { zoom:.58 }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .tarjeta:hover { transform:translateY(-3px) }
+  .tarjeta:hover .sprite { transform:translateY(-4px) }
+}

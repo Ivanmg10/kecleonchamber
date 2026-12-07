@@ -97,6 +97,8 @@ export interface Lugar {
 export interface LugarIndice {
   slug: string
   nombre: string
+  titulo: string
+  nombreHispano: string | null
   tipo: TipoLugar
   regiones: Region[]
   juegos: ClaveJuego[]

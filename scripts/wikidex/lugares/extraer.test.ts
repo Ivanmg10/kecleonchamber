@@ -10,6 +10,17 @@ import { ejecutarGate, limpiarRegistro } from "../gate"
 import { cargarResolutores, extraerLugares } from "./extraer"
 import { registrarLugares } from "./gate-lugares"
 
+test("el índice de lugares conserva el título y el nombre hispano de cada ficha", async () => {
+  const data = path.join(process.cwd(), "data")
+  const indice: LugarIndice[] = JSON.parse(await readFile(path.join(data, "lugares.json"), "utf8"))
+  assert.ok(indice.length > 0)
+  for (const { slug, titulo, nombreHispano } of indice) {
+    const ficha: Lugar = JSON.parse(await readFile(path.join(data, "lugares", `${slug}.json`), "utf8"))
+    assert.equal(titulo, ficha.titulo, slug)
+    assert.equal(nombreHispano, ficha.nombreHispano, slug)
+  }
+})
+
 test("los resolutores prefieren la forma base y los nombres principales de movimientos", async (t) => {
   const dir = await mkdtemp(path.join(tmpdir(), "wikidex-resolutores-"))
   t.after(() => rm(dir, { recursive: true, force: true }))

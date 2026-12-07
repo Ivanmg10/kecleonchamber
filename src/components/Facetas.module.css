@@ -1,0 +1,18 @@
+.facetas { display:flex; flex-wrap:wrap; gap:6px; padding:12px 24px }
+.facetas > :is(a, button) {
+  display:inline-flex; align-items:center; justify-content:center; gap:8px; min-width:44px; min-height:44px;
+  border:1px solid var(--rule); border-radius:999px; padding:0 14px;
+  font-size:14px; color:var(--ink); text-decoration:none; transition:background-color .15s,border-color .15s;
+}
+.facetas > button { background:transparent }
+.facetas > :is(a, button):hover { background:var(--panel2); border-color:var(--mut) }
+.facetas b { font:600 12px var(--mono); color:var(--mut) }
+.facetas > :is([aria-pressed="true"], [aria-current]:not([aria-current="false"])) {
+  border-color:var(--ed); color:var(--ed-text);
+}
+.facetas > button[aria-pressed="true"] { background:var(--ed-wash) }
+@media (max-width:760px) {
+  .facetas { padding:10px 12px; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none }
+  .facetas > :is(a, button) { flex:none }
+}
+@media (max-height:480px) { .facetas { display:none } }

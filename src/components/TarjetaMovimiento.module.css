@@ -1,0 +1,42 @@
+.lista {
+  list-style:none; margin:0; padding:0; display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr)); gap:8px;
+}
+.tarjeta {
+  position:relative; isolation:isolate; min-width:0; border-radius:var(--r);
+  background:color-mix(in srgb,var(--t) 17%,var(--panel));
+  border:1px solid color-mix(in srgb,var(--t) 32%,transparent);
+  transition:transform .2s cubic-bezier(.22,1,.36,1),border-color .2s;
+}
+.tarjeta::after {
+  content:""; position:absolute; z-index:-1; right:-10px; top:-12px; width:104px; height:80px;
+  clip-path:inset(12px 10px 0 0 round var(--r)); image-rendering:pixelated;
+  background:color-mix(in srgb,var(--t) 55%,var(--ink)); opacity:.3;
+  mask:var(--sym) right top/contain no-repeat;
+  transition:opacity .25s,transform .35s cubic-bezier(.22,1,.36,1);
+}
+.tarjeta:not(.sinEnlace):hover { border-color:color-mix(in srgb,var(--t) 65%,transparent) }
+.tarjeta:not(.sinEnlace):hover::after { opacity:.55 }
+.sinEnlace { --t:var(--ed) }
+.sinEnlace::after { content:none }
+.enlace {
+  display:grid; grid-template-columns:auto minmax(0,1fr); align-items:center;
+  gap:2px 14px; padding:10px clamp(36px,10vw,92px) 10px 14px; min-height:70px;
+  color:var(--ink); text-decoration:none; border-radius:inherit; overflow-wrap:anywhere;
+}
+.pre {
+  grid-row:1/3; display:flex; flex-direction:column; align-items:center; min-width:34px;
+  font:400 22px/1 var(--mono); letter-spacing:-.04em;
+}
+.pre small { margin-bottom:3px; color:var(--mut); font:600 10px var(--text); letter-spacing:0 }
+.nombre, .numeros, .nota { grid-column:2 }
+.nombre b { display:block; font-size:15px }
+.nombre small { display:block; font-size:12px; color:color-mix(in srgb,var(--ink) 70%,transparent) }
+.numeros { margin-top:2px; font:600 13px/1.5 var(--mono) }
+.numeros span { display:inline-block; white-space:nowrap }
+.numeros small { font:500 10px var(--text); color:color-mix(in srgb,var(--ink) 65%,transparent) }
+.nota { display:block; font-size:12px; color:var(--mut) }
+@media (prefers-reduced-motion:no-preference) {
+  .tarjeta:not(.sinEnlace):hover { transform:translateY(-2px) }
+  .tarjeta:not(.sinEnlace):hover::after { transform:scale(1.06); transform-origin:top right }
+}

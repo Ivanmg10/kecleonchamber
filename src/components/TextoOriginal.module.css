@@ -1,0 +1,8 @@
+.raw {
+  margin:0; border:1px solid var(--rule); border-radius:var(--r); background:var(--panel);
+  padding:12px 16px; overflow-wrap:anywhere;
+}
+.raw b { display:block; font-weight:700 }
+.raw blockquote { margin:6px 0 8px; padding:0; max-width:70ch; color:var(--ink) }
+.raw blockquote p { margin:0 0 4px }
+.fuente { margin:0; font-size:13px; color:var(--mut) }

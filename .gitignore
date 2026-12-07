@@ -39,18 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
-scripts/.move-cache.json
-scripts/.egg-group-cache.json
-scripts/.move-learners-cache.json
 
 # playwright-cli artifacts
 .playwright-cli/
-# caches de generacion de datos (regenerables)
-.obtainable-cache.json
-.scratch-*.cjs
-scripts/.item-cache.json
-scripts/.item-holders-cache.json
-scripts/.item-evolves-cache.json
+.playwright-mcp/
 
 # cache local del extractor de WikiDex
 /.wikidex-cache/

@@ -1,143 +1,90 @@
-@import "tailwindcss";
-@import "tw-animate-css";
-@import "shadcn/tailwind.css";
-
-@custom-variant dark (&:is(.dark *));
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-sans);
-  --font-mono: var(--font-geist-mono);
-  --font-heading: var(--font-sans);
-  --color-sidebar-ring: var(--sidebar-ring);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar: var(--sidebar);
-  --color-chart-5: var(--chart-5);
-  --color-chart-4: var(--chart-4);
-  --color-chart-3: var(--chart-3);
-  --color-chart-2: var(--chart-2);
-  --color-chart-1: var(--chart-1);
-  --color-ring: var(--ring);
-  --color-input: var(--input);
-  --color-border: var(--border);
-  --color-destructive: var(--destructive);
-  --color-accent-foreground: var(--accent-foreground);
-  --color-accent: var(--accent);
-  --color-muted-foreground: var(--muted-foreground);
-  --color-muted: var(--muted);
-  --color-secondary-foreground: var(--secondary-foreground);
-  --color-secondary: var(--secondary);
-  --color-primary-foreground: var(--primary-foreground);
-  --color-primary: var(--primary);
-  --color-popover-foreground: var(--popover-foreground);
-  --color-popover: var(--popover);
-  --color-card-foreground: var(--card-foreground);
-  --color-card: var(--card);
-  --radius-sm: calc(var(--radius) * 0.6);
-  --radius-md: calc(var(--radius) * 0.8);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) * 1.4);
-  --radius-2xl: calc(var(--radius) * 1.8);
-  --radius-3xl: calc(var(--radius) * 2.2);
-  --radius-4xl: calc(var(--radius) * 2.6);
+/* The Kecleon Chamber · tokens y base.
+   Kecleon cambia de color con el entorno: el cuerpo (--ed*) cambia con el juego y su zigzag rojo (--kz) no cambia nunca.
+   Epilogue para títulos, Albert Sans para texto, Fragment Mono solo para números de catálogo y cifras. */
+:root{
+  --ground:#0f1311;--panel:#161b18;--panel2:#1c221f;--ink:#eef1ee;--mut:#a4ada7;--rule:#2a322d;
+  --ed:#2a9d68;--ed-ink:#04140c;--ed-text:#6fd3a4;--ed-wash:#16291f;
+  --diff:#e3b04b;--diff-wash:#2e2512;
+  --kz:#e0524a;--r-sm:6px;--r:10px;--r-lg:14px;
+  --head:var(--font-epilogue),system-ui,sans-serif;--text:var(--font-albert),system-ui,sans-serif;--mono:var(--font-fragment),ui-monospace,monospace;
+  --zz:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='8' viewBox='0 0 16 8'%3E%3Cpath d='M0 6 8 2 16 6' fill='none' stroke='%23000' stroke-width='2.5'/%3E%3C/svg%3E");
+  --teeth:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='10'%3E%3Cpath d='M0 0h20L10 10z'/%3E%3C/svg%3E");
+  color-scheme:dark;
 }
+:root{--m-hierba:color-mix(in oklab,#86a23e 14%,var(--panel));--m-surf:color-mix(in oklab,#2f80d6 22%,var(--panel));--m-buceo:color-mix(in oklab,#1c3f8f 38%,var(--panel));--m-pesca:color-mix(in oklab,#57b2ec 13%,var(--panel))}
+:root[data-theme="light"]{--ground:#eef0ee;--panel:#ffffff;--panel2:#f6f7f5;--ink:#141a16;--mut:#56605a;--rule:#d9ddd9;
+  --ed:#177a4f;--ed-ink:#ffffff;--ed-text:#11663f;--ed-wash:#e3f0e8;--diff:#8a5a00;--diff-wash:#fbedcd;--kz:#c0352d;color-scheme:light}
+:root[data-theme="light"]{--m-buceo:color-mix(in oklab,#1c3f8f 18%,var(--panel))}
 
-:root {
-  --background: oklch(0.985 0.012 100);
-  --foreground: oklch(0.22 0.02 100);
-  --card: oklch(0.995 0.005 100);
-  --card-foreground: oklch(0.22 0.02 100);
-  --popover: oklch(0.995 0.005 100);
-  --popover-foreground: oklch(0.22 0.02 100);
-  --primary: oklch(0.25 0.03 100);
-  --primary-foreground: oklch(0.985 0.012 100);
-  --secondary: oklch(0.935 0.035 85);
-  --secondary-foreground: oklch(0.25 0.03 100);
-  --muted: oklch(0.94 0.03 90);
-  --muted-foreground: oklch(0.52 0.04 90);
-  --accent: oklch(0.94 0.03 90);
-  --accent-foreground: oklch(0.25 0.03 100);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.88 0.035 95);
-  --input: oklch(0.88 0.035 95);
-  --ring: oklch(0.72 0.04 95);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.975 0.015 100);
-  --sidebar-foreground: oklch(0.22 0.02 100);
-  --sidebar-primary: oklch(0.25 0.03 100);
-  --sidebar-primary-foreground: oklch(0.985 0.012 100);
-  --sidebar-accent: oklch(0.94 0.03 90);
-  --sidebar-accent-foreground: oklch(0.25 0.03 100);
-  --sidebar-border: oklch(0.88 0.035 95);
-  --sidebar-ring: oklch(0.72 0.04 95);
-}
+/* Colores de las 23 ediciones. Esmeralda es el valor por defecto de :root y no necesita bloque. */
+[data-ed="rubi"]{--ed:#dc555b;--ed-ink:#1c0405;--ed-text:#ff9196;--ed-wash:#2c1416}
+[data-ed="zafiro"]{--ed:#4a7fd6;--ed-ink:#040a18;--ed-text:#93b6ff;--ed-wash:#121e33}
+[data-ed="rojofuego"]{--ed:#e0653f;--ed-ink:#1a0803;--ed-text:#ff9e7e;--ed-wash:#2c1810}
+[data-ed="verdehoja"]{--ed:#5fa83a;--ed-ink:#081204;--ed-text:#a6dc83;--ed-wash:#18260f}
+[data-ed="colosseum"]{--ed:#c08a3e;--ed-ink:#1a1004;--ed-text:#e8b86a;--ed-wash:#2a2014}
+[data-ed="xd"]{--ed:#4f7fb8;--ed-ink:#050c16;--ed-text:#8fb6e6;--ed-wash:#152031}
+[data-ed="rojo"]{--ed:#d95446;--ed-ink:#210503;--ed-text:#feb5aa;--ed-wash:#341915}
+[data-ed="azul"]{--ed:#288dd4;--ed-ink:#001120;--ed-text:#9cd1fe;--ed-wash:#0d2436}
+[data-ed="amarillo"]{--ed:#e5c226;--ed-ink:#140f00;--ed-text:#e1ca72;--ed-wash:#282105}
+[data-ed="oro"]{--ed:#dea645;--ed-ink:#170d00;--ed-text:#ebc486;--ed-wash:#2d1f05}
+[data-ed="plata"]{--ed:#7b8895;--ed-ink:#0b1015;--ed-text:#c2ccd6;--ed-wash:#1f2226}
+[data-ed="cristal"]{--ed:#0a999f;--ed-ink:#001314;--ed-text:#8cdade;--ed-wash:#052729}
+[data-ed="diamante"]{--ed:#4790b3;--ed-ink:#01121b;--ed-text:#a2d3ed;--ed-wash:#11242e}
+[data-ed="perla"]{--ed:#bd687d;--ed-ink:#20050c;--ed-text:#f7b6c4;--ed-wash:#31191f}
+[data-ed="platino"]{--ed:#91856b;--ed-ink:#130f06;--ed-text:#d3cab6;--ed-wash:#25211a}
+[data-ed="heartgold"]{--ed:#e09036;--ed-ink:#1a0b00;--ed-text:#f7be86;--ed-wash:#301d08}
+[data-ed="soulsilver"]{--ed:#698c9b;--ed-ink:#051117;--ed-text:#b6cfda;--ed-wash:#1a2327}
+[data-ed="negro"]{--ed:#81878d;--ed-ink:#0e1012;--ed-text:#c7cbd0;--ed-wash:#202224}
+[data-ed="blanco"]{--ed:#8c857f;--ed-ink:#110f0d;--ed-text:#cfc9c5;--ed-wash:#232120}
+[data-ed="negro2"]{--ed:#5d8ea2;--ed-ink:#011219;--ed-text:#aed1df;--ed-wash:#172429}
+[data-ed="blanco2"]{--ed:#ae785a;--ed-ink:#1d0901;--ed-text:#eac1ab;--ed-wash:#2d1e15}
+[data-ed="battle-revolution"]{--ed:#6a88b0;--ed-ink:#05101e;--ed-text:#b6cdeb;--ed-wash:#1a222d}
+[data-theme="light"] [data-ed="rubi"]{--ed-ink:#ffffff;--ed:#b8282f;--ed-text:#a3222a;--ed-wash:#f8e3e4}
+[data-theme="light"] [data-ed="zafiro"]{--ed-ink:#ffffff;--ed:#2756a6;--ed-text:#2756a6;--ed-wash:#e2e9f6}
+[data-theme="light"] [data-ed="rojofuego"]{--ed-ink:#ffffff;--ed:#c2401f;--ed-text:#a8361a;--ed-wash:#fae6df}
+[data-theme="light"] [data-ed="verdehoja"]{--ed-ink:#ffffff;--ed:#3f7f22;--ed-text:#356b1c;--ed-wash:#e6f1df}
+[data-theme="light"] [data-ed="colosseum"]{--ed:#8f5f17;--ed-ink:#fff;--ed-text:#7a4f10;--ed-wash:#f6ecdc}
+[data-theme="light"] [data-ed="xd"]{--ed:#2f5f99;--ed-ink:#fff;--ed-text:#2a5489;--ed-wash:#e3ebf5}
+[data-theme="light"] [data-ed="rojo"]{--ed:#b63328;--ed-ink:#ffffff;--ed-text:#a52018;--ed-wash:#ffebe8}
+[data-theme="light"] [data-ed="azul"]{--ed:#036eae;--ed-ink:#ffffff;--ed-text:#015f98;--ed-wash:#e4f2fe}
+[data-theme="light"] [data-ed="amarillo"]{--ed:#7c6702;--ed-ink:#ffffff;--ed-text:#6c5901;--ed-wash:#f6f0da}
+[data-theme="light"] [data-ed="oro"]{--ed:#8b6001;--ed-ink:#ffffff;--ed-text:#785305;--ed-wash:#fceeda}
+[data-theme="light"] [data-ed="plata"]{--ed:#5e6a77;--ed-ink:#ffffff;--ed-text:#505c69;--ed-wash:#edf0f4}
+[data-theme="light"] [data-ed="cristal"]{--ed:#02787d;--ed-ink:#ffffff;--ed-text:#08686c;--ed-wash:#dcf6f7}
+[data-theme="light"] [data-ed="diamante"]{--ed:#267194;--ed-ink:#ffffff;--ed-text:#116384;--ed-wash:#e2f3fd}
+[data-theme="light"] [data-ed="perla"]{--ed:#9c4b60;--ed-ink:#ffffff;--ed-text:#8c3d52;--ed-wash:#feebee}
+[data-theme="light"] [data-ed="platino"]{--ed:#74674f;--ed-ink:#ffffff;--ed-text:#655941;--ed-wash:#f3f0e9}
+[data-theme="light"] [data-ed="heartgold"]{--ed:#965802;--ed-ink:#ffffff;--ed-text:#824c03;--ed-wash:#ffeddc}
+[data-theme="light"] [data-ed="soulsilver"]{--ed:#4c6f7d;--ed-ink:#ffffff;--ed-text:#3e606e;--ed-wash:#e9f2f6}
+[data-theme="light"] [data-ed="negro"]{--ed:#646970;--ed-ink:#ffffff;--ed-text:#565b62;--ed-wash:#eff0f2}
+[data-theme="light"] [data-ed="blanco"]{--ed:#6e6762;--ed-ink:#ffffff;--ed-text:#605954;--ed-wash:#f2f0ee}
+[data-theme="light"] [data-ed="negro2"]{--ed:#407083;--ed-ink:#ffffff;--ed-text:#326274;--ed-wash:#e6f3f8}
+[data-theme="light"] [data-ed="blanco2"]{--ed:#8e5b3d;--ed-ink:#ffffff;--ed-text:#7f4d30;--ed-wash:#fcede5}
+[data-theme="light"] [data-ed="battle-revolution"]{--ed:#4e6b91;--ed-ink:#ffffff;--ed-text:#405c82;--ed-wash:#e9f1fc}
 
-.dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
-}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:linear-gradient(var(--panel) 0,var(--panel) 32px,var(--ground) 200px) no-repeat,var(--ground);color:var(--ink);font:15px/1.5 var(--text);caret-color:var(--ink);accent-color:var(--ed);scrollbar-color:var(--rule) var(--ground)}
+::selection{background:var(--ed-wash);color:var(--ink)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+a{color:var(--ed-text);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.px{image-rendering:pixelated;display:block;flex:none}
+.px-miss{display:inline-block;flex:none;border:1.5px dashed var(--rule);border-radius:var(--r-sm)}
 
-@layer base {
-  * {
-    @apply border-border outline-ring/50;
-  }
-  body {
-    @apply bg-background text-foreground;
-  }
-  html {
-    @apply font-sans;
-    scroll-behavior: smooth;
-  }
-}
-/* T6.E: reducir movimiento para quien lo pide (CSS transitions/animations;
-   framer lo cubre MotionConfig reducedMotion="user" en el layout raiz) */
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
-  }
-}
+/* Zigzag de Kecleon */
+.zz{height:8px;background:var(--kz);-webkit-mask:var(--zz) repeat-x 0 0/16px 8px;mask:var(--zz) repeat-x 0 0/16px 8px}
+
+/* Estados: carga vacía, error de carga */
+.state{margin:0;border:1.5px dashed var(--rule);border-radius:var(--r);padding:12px 16px;color:var(--mut)}
+.state b{display:block;color:var(--ink);font-weight:700}
+.state.err{border-style:solid}
+.state .retry{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;padding:0 14px;border:1px solid var(--rule);border-radius:var(--r-sm);background:transparent;font:600 14px var(--text);color:var(--ink)}
+.state .retry:hover{background:var(--panel2);border-color:var(--mut)}
+.foot{margin:40px 0 0;font-size:13px;color:var(--mut)}
+
+@media (prefers-reduced-motion:reduce){*,::before,::after{transition:none!important;animation:none!important}}

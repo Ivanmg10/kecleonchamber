@@ -1,0 +1,144 @@
+"use client"
+
+import { useEffect, useId, useRef, useState } from "react"
+import Link from "next/link"
+import type { Entrenador, PokemonDeEntrenador } from "@data/tipos"
+import Sprite from "@/components/Sprite"
+import Casilla from "@/components/marcas/Casilla"
+import { useMarcas } from "@/components/marcas/MarcasProvider"
+import type { ClaveJuego } from "@/lib/juegos"
+import { cifra } from "@/lib/nombres"
+import s from "./FichaEntrenador.module.css"
+
+type Imagen = { src: string; respaldo?: string }
+type Miembro = PokemonDeEntrenador & { sprite: Imagen | null; spriteObjeto: string | null }
+const ABRIR_POPOVER = "kc:entrenador-popover"
+
+function SpriteFicha({ imagen, tam }: { imagen: Imagen | null; tam: number }) {
+  return imagen ? <Sprite {...imagen} alt="" tam={tam} /> :
+    <span className="px-miss" style={{ width: tam, height: tam }} title="Sin sprite" aria-hidden="true" />
+}
+
+export default function FichaEntrenadorInteractiva({ entrenador, equipo, clave, juego, nota, sprite }: {
+  entrenador: Entrenador; equipo: Miembro[]; clave: string; juego: ClaveJuego; nota?: string; sprite: Imagen | null
+}) {
+  const id = useId()
+  const { clase, nombre, lider, dinero } = entrenador
+  const vencido = useMarcas().tiene("vencido", clave)
+  const [abierto, setAbierto] = useState<{ indice: number; fijo: boolean } | null>(null)
+  const activo = useRef<HTMLDivElement>(null)
+  const espera = useRef<ReturnType<typeof setTimeout> | undefined>(undefined)
+  const pulsadoConRaton = useRef(false)
+
+  function abrir(indice: number, modo: "hover" | "normal" | "fijo" = "normal") {
+    if (modo === "hover" && abierto?.fijo) return
+    clearTimeout(espera.current)
+    const evento = new CustomEvent(ABRIR_POPOVER, { detail: id, cancelable: modo === "hover" })
+    if (!window.dispatchEvent(evento)) return
+    setAbierto((actual) => actual?.indice === indice && actual.fijo ? actual : { indice, fijo: modo === "fijo" })
+  }
+
+  useEffect(() => {
+    if (!abierto) return
+    const { fijo } = abierto
+    function cerrarOtro(evento: Event) {
+      if ((evento as CustomEvent<string>).detail === id) return
+      if (fijo && evento.cancelable) evento.preventDefault()
+      else setAbierto(null)
+    }
+    function cerrarFuera(evento: PointerEvent) {
+      if (!activo.current?.contains(evento.target as Node)) setAbierto(null)
+    }
+    function cerrarConEscape(evento: KeyboardEvent) {
+      if (evento.key !== "Escape") return
+      if (activo.current?.contains(document.activeElement)) {
+        activo.current.querySelector("button")?.focus()
+        evento.preventDefault()
+      }
+      setAbierto(null)
+    }
+    window.addEventListener(ABRIR_POPOVER, cerrarOtro)
+    document.addEventListener("pointerdown", cerrarFuera)
+    document.addEventListener("keydown", cerrarConEscape)
+    return () => {
+      window.removeEventListener(ABRIR_POPOVER, cerrarOtro)
+      document.removeEventListener("pointerdown", cerrarFuera)
+      document.removeEventListener("keydown", cerrarConEscape)
+      clearTimeout(espera.current)
+    }
+  }, [abierto, id])
+
+  return (
+    <article className={`${s.tr} ${abierto ? s.abierta : ""} ${vencido ? s.done : ""}`}>
+      <span className={s.who}><SpriteFicha imagen={sprite} tam={80} /></span>
+      <div className={s["tr-top"]}>
+        <div>
+          <span className={nombre ? s.cls : s.t}>{clase}</span>
+          {nombre && <span className={s.t}>{nombre}</span>}
+          {lider && <span className={s.pill}>Líder</span>}
+        </div>
+        <span className={s.money}>{dinero !== null && `${cifra(dinero)} ₽`}</span>
+        <Casilla tipo="vencido" clave={clave} etiqueta={`Vencido: ${nombre ? `${clase} ${nombre}` : clase}`} />
+      </div>
+      <div className={s.team}>
+        {equipo.map((miembro, i) => {
+          const visible = abierto?.indice === i
+          const pop = `${id}-${i}`
+          const sexo = miembro.sexo === "macho" ? "♂" : miembro.sexo === "hembra" ? "♀" : null
+          const nivel = miembro.nivel !== null ? `Nv. ${miembro.nivel}` : null
+          return (
+            <div key={i} ref={visible ? activo : undefined}
+              onPointerEnter={(evento) => {
+                if (evento.pointerType === "mouse") abrir(i, "hover")
+              }}
+              onPointerLeave={(evento) => {
+                if (!visible || abierto.fijo || evento.pointerType !== "mouse") return
+                espera.current = setTimeout(() => {
+                  if (!activo.current?.contains(document.activeElement)) setAbierto(null)
+                }, 120)
+              }}
+              onBlur={(evento) => {
+                if (visible && !abierto.fijo && !evento.currentTarget.contains(evento.relatedTarget)
+                  && !evento.currentTarget.matches(":hover")) setAbierto(null)
+              }}>
+              <button type="button" className={s.mon} aria-expanded={visible} aria-controls={pop}
+                aria-label={`${miembro.nombre}${miembro.nivel === null ? "" : `, nivel ${miembro.nivel}`}: ver movimientos`}
+                onFocus={(evento) => {
+                  if (evento.currentTarget.matches(":focus-visible")) abrir(i)
+                }}
+                onPointerDown={(evento) => {
+                  pulsadoConRaton.current = evento.pointerType === "mouse"
+                }}
+                onClick={(evento) => {
+                  const raton = evento.detail > 0 && pulsadoConRaton.current
+                  if (visible && (!raton || abierto.fijo)) setAbierto(null)
+                  else abrir(i, raton ? "fijo" : "normal")
+                }}>
+                <SpriteFicha imagen={miembro.sprite} tam={64} />
+                <span>{nivel}{sexo && <em>{sexo}</em>}</span>
+              </button>
+              <div id={pop} className={s.pop} hidden={!visible}>
+                <b>{miembro.nombre}{sexo && ` ${sexo}`}{nivel && ` · ${nivel}`}</b>
+                {miembro.oscuro && <span className={s["tag-shadow"]}>Oscuro</span>}
+                {miembro.movimientos.length > 0 && (
+                  <ul role="list">
+                    {miembro.movimientos.map(({ slug, nombre }, j) => (
+                      <li key={j}>{slug ? <Link href={`/${juego}/movimientos/${slug}`}>{nombre}</Link> : nombre}</li>
+                    ))}
+                  </ul>
+                )}
+                {miembro.habilidad && <p>Habilidad: {miembro.habilidad}</p>}
+                {miembro.objeto && (
+                  <p>Lleva: {miembro.objeto}
+                    {miembro.spriteObjeto && <Sprite src={miembro.spriteObjeto} alt="" tam={30} />}
+                  </p>
+                )}
+              </div>
+            </div>
+          )
+        })}
+      </div>
+      {nota && <p className={s.nota}>{nota}</p>}
+    </article>
+  )
+}

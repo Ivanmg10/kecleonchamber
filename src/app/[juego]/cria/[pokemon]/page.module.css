@@ -1,0 +1,8 @@
+.pick {
+  display:flex; flex-wrap:wrap; align-items:center; gap:14px; padding:10px 16px 10px 10px;
+  border:1px solid var(--ed); border-radius:var(--r-lg); background:var(--ed-wash);
+}
+.nombre b { display:block; font:800 22px/1.1 var(--head) }
+.nombre small { color:var(--mut) }
+.cambiar { flex:1 1 124px; min-width:0; max-width:220px; margin-left:auto }
+.movimientos { display:grid; gap:10px }

@@ -1,59 +1,30 @@
 import type { Metadata } from "next"
-import { Geist, Geist_Mono } from "next/font/google"
-import { NextIntlClientProvider } from "next-intl"
-import { getLocale } from "next-intl/server"
-import { MotionConfig } from "framer-motion"
-import { ThemeScript } from "@/components/theme/theme-script"
-import { ThemeProvider } from "@/components/theme/ThemeProvider"
+import { Albert_Sans, Epilogue, Fragment_Mono } from "next/font/google"
 import "./globals.css"
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-})
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-})
+const epilogue = Epilogue({ subsets: ["latin"], weight: ["600", "700", "800"], variable: "--font-epilogue", display: "swap" })
+const albert = Albert_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-albert", display: "swap" })
+const fragment = Fragment_Mono({ subsets: ["latin"], weight: "400", variable: "--font-fragment", display: "swap" })
 
 export const metadata: Metadata = {
-  title: {
-    template: "%s — PokéWiki",
-    default: "PokéWiki",
-  },
-  description: "Complete Pokémon wiki",
+  title: { default: "The Kecleon Chamber", template: "%s · The Kecleon Chamber" },
 }
 
-export default async function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode
-}>) {
-  // Provider at the root so error/not-found boundaries (which render outside
-  // [locale]/layout) still have intl context. Omitting `messages` inherits
-  // them from the request config (same pattern as [locale]/layout).
-  const locale = await getLocale()
+/** Aplica el tema guardado antes de pintar, para que no parpadee. */
+const SCRIPT_TEMA = `try{var t=localStorage.getItem("kc:tema");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}`
 
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    // T6.D: lang se renderiza en el servidor (antes un cliente
-    // HtmlLangSetter lo tocaba tras hidratar, con flash).
     <html
-      lang={locale}
-      className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+      lang="es"
+      data-theme="dark"
+      className={`${epilogue.variable} ${albert.variable} ${fragment.variable}`}
       suppressHydrationWarning
     >
       <head>
-        <ThemeScript />
+        <script dangerouslySetInnerHTML={{ __html: SCRIPT_TEMA }} />
       </head>
-      <body className="min-h-dvh bg-background text-foreground">
-        {/* T6.E: respeta prefers-reduced-motion en toda la app (framer) */}
-        <ThemeProvider>
-          <NextIntlClientProvider locale={locale}>
-            <MotionConfig reducedMotion="user">{children}</MotionConfig>
-          </NextIntlClientProvider>
-        </ThemeProvider>
-      </body>
+      <body>{children}</body>
     </html>
   )
 }
