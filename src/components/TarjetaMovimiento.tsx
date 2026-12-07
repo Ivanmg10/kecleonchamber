@@ -4,6 +4,7 @@ import type { ClaveJuego } from "@/lib/juegos"
 import type { MovFila } from "@/lib/pokemon"
 import { CLASES, TIPOS } from "@/lib/nombres"
 import { SIMBOLO_CLASE } from "@/lib/catsym"
+import orre from "./lugar/OscurosLugar.module.css"
 import s from "./TarjetaMovimiento.module.css"
 
 type Props = { mov: MovFila; juego: ClaveJuego; izquierda?: { rotulo: string; valor: string }; nota?: string; href?: string }
@@ -28,12 +29,12 @@ export default function TarjetaMovimiento({ mov, juego, izquierda, nota, href }:
   )
 }
 
-export function TarjetaMovimientoSinEnlace({ nombre, nota }: { nombre: string; nota: string }) {
+export function TarjetaMovimientoSinEnlace({ nombre, nota, oscuro }: { nombre: string; nota: string; oscuro?: boolean }) {
   return (
     <li className={`${s.tarjeta} ${s.sinEnlace}`}>
       <div className={s.enlace}>
         <span className={s.nombre}><b>{nombre}</b></span>
-        {nota && <small className={s.nota}>{nota}</small>}
+        {nota && <small className={oscuro ? `${s.nota} ${orre["mv-shadow"]}` : s.nota}>{nota}</small>}
       </div>
     </li>
   )
