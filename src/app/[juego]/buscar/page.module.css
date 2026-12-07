@@ -1,0 +1,33 @@
+.pagina{max-width:908px;margin:0 auto;padding:24px}
+.subtitulo{margin:6px 0 24px;color:var(--mut);font-size:13px}
+.grupo{margin:0 0 28px}
+.grupo h2{display:flex;align-items:baseline;gap:10px;margin:0 0 10px;font:800 22px/1.1 var(--head)}
+.grupo h2 small,.nombre small{font:13px var(--mono);color:var(--mut)}
+.filas{display:grid;gap:6px;list-style:none;margin:0;padding:0}
+.fila{
+  display:grid;grid-template-columns:40px minmax(0,1fr) auto;align-items:center;gap:14px;
+  min-height:56px;padding:8px 16px 8px 8px;border:1px solid var(--rule);border-radius:var(--r);
+  background:var(--panel);color:var(--ink);text-decoration:none;
+}
+.fila:hover{border-color:var(--mut)}
+.nombre{overflow-wrap:anywhere}
+.fila b{font-weight:700}
+.miniatura{width:40px;height:40px;display:grid;place-items:center;color:var(--mut)}
+.resumen{display:block;font-size:13px;color:var(--mut)}
+.etiqueta{font:12px var(--mono);color:var(--mut)}
+.pokemon{grid-template-columns:64px minmax(0,1fr) auto;border-radius:var(--r-lg)}
+.pokemon .miniatura{width:64px;height:64px}
+.pokemon b{font:800 22px/1.1 var(--head)}
+.vias{display:grid;gap:2px;margin-top:6px;font-size:13px;color:var(--mut)}
+.vias span::before{content:"";display:inline-block;width:6px;height:6px;margin:0 8px 2px 0;border-radius:2px;background:var(--ed)}
+.tipos{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+
+@media (max-height:480px){
+  .pagina{padding:16px 12px}
+  .fila{grid-template-columns:40px minmax(0,1fr)}
+  .pokemon{grid-template-columns:48px minmax(0,1fr)}
+  .pokemon .miniatura{width:48px;height:48px}
+  .pokemon .miniatura > *{width:48px;height:48px}
+  .tipos{grid-column:2;justify-content:flex-start}
+  .etiqueta{display:none}
+}

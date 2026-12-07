@@ -53,8 +53,9 @@ export default function PanelJuegos({ juego, abierto, onElegir }: Props) {
                     if (e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || href === portada) return
 
                     e.preventDefault()
-                    const respuesta = await fetch(href, { method: "HEAD" }).catch(() => undefined)
-                    router.push(respuesta?.status === 404 ? portada : href)
+                    const destino = pathname.endsWith("/buscar") ? href + window.location.search : href
+                    const respuesta = await fetch(destino, { method: "HEAD" }).catch(() => undefined)
+                    router.push(respuesta?.status === 404 ? portada : destino)
                   }}
                 >
                   {contenido}

@@ -3,6 +3,7 @@
 import { useId, useState } from "react"
 import { useRouter } from "next/navigation"
 import { nombreJuego, type ClaveJuego } from "@/lib/juegos"
+import { normalizar } from "@/lib/texto"
 import s from "./cria.module.css"
 
 type Props = {
@@ -18,8 +19,8 @@ export default function ElegirPokemon({ juego, opciones, placeholder = "Busca un
   const [error, mostrarError] = useState(false)
 
   function navegar(valor: string) {
-    const nombre = valor.trim().toLocaleLowerCase("es")
-    const opcion = opciones.find((p) => p.nombre.toLocaleLowerCase("es") === nombre)
+    const nombre = normalizar(valor.trim())
+    const opcion = opciones.find((p) => normalizar(p.nombre) === nombre)
     if (!opcion) return false
     escribir("")
     router.push(`/${juego}/cria/${opcion.slug}`)

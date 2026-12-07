@@ -34,6 +34,7 @@
 }
 .q:hover :global(.zz), .q:focus-within :global(.zz) { clip-path:inset(0) }
 .q:focus-within :global(.zz) { background:var(--ink) }
+.q:focus-within { color:var(--ink) }
 .saved { display:inline-flex; align-items:center; gap:6px; font-size:13px; color:var(--mut) }
 .saved i { width:8px; height:8px; border-radius:50%; background:var(--ed) }
 .cells { display:grid; grid-template-columns:repeat(auto-fill,minmax(76px,1fr)); gap:4px; user-select:none; touch-action:pan-y pinch-zoom }

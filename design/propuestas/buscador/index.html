@@ -1,0 +1,256 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Buscador por juego</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Epilogue:wght@600;700;800&family=Fragment+Mono&display=swap">
+<style>
+/* VOICE  work: prototipo de la #3 sobre el sistema real de The Kecleon Chamber (DESIGN.md + globals.css)
+   IDEA   el buscador sin caja de la barra y de la portada, con su desplegable y la página de resultados
+   PICTURE la propia app, viva: barra, portada o página, en la edición elegida
+   COLOUR tokens reales: --ground/--panel/--ink/--mut/--rule y --ed* de cada edición
+   TYPE   Epilogue (títulos) + Albert Sans (texto) + Fragment Mono (cifras)
+   LAYOUT controles del prototipo arriba; debajo la app a ancho de escritorio o de compañero (390 px) */
+.app{--ground:#0f1311;--panel:#161b18;--panel2:#1c221f;--ink:#eef1ee;--mut:#a4ada7;--rule:#2a322d;--ed:#2a9d68;--ed-ink:#04140c;--ed-text:#6fd3a4;--ed-wash:#16291f;--r-sm:6px;--r:10px;--r-lg:14px;--head:Epilogue,system-ui,sans-serif;--text:"Albert Sans",system-ui,sans-serif;--mono:"Fragment Mono",ui-monospace,monospace;--zz:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='8' viewBox='0 0 16 8'%3E%3Cpath d='M0 6 8 2 16 6' fill='none' stroke='%23000' stroke-width='2.5'/%3E%3C/svg%3E");color-scheme:dark}
+.app.light{--ground:#eef0ee;--panel:#fff;--panel2:#f6f7f5;--ink:#141a16;--mut:#56605a;--rule:#d9ddd9;--ed:#177a4f;--ed-ink:#fff;--ed-text:#11663f;--ed-wash:#e3f0e8;color-scheme:light}
+.app[data-ed=rojofuego]{--ed:#e0653f;--ed-text:#ff9e7e;--ed-wash:#2c1810}
+.app[data-ed=rubi]{--ed:#dc555b;--ed-text:#ff9196;--ed-wash:#2c1416}
+.app[data-ed=platino]{--ed:#91856b;--ed-text:#d3cab6;--ed-wash:#25211a}
+.app[data-ed=oro]{--ed:#dea645;--ed-text:#ebc486;--ed-wash:#2d1f05}
+.app[data-ed=colosseum]{--ed:#c08a3e;--ed-text:#e8b86a;--ed-wash:#2a2014}
+.app.light[data-ed=rojofuego]{--ed:#c2401f;--ed-text:#a8361a;--ed-wash:#fae6df}
+.app.light[data-ed=rubi]{--ed:#b8282f;--ed-text:#a3222a;--ed-wash:#f8e3e4}
+.app.light[data-ed=platino]{--ed:#74674f;--ed-text:#655941;--ed-wash:#f3f0e9}
+.app.light[data-ed=oro]{--ed:#8b6001;--ed-text:#785305;--ed-wash:#fceeda}
+.app.light[data-ed=colosseum]{--ed:#8f5f17;--ed-text:#7a4f10;--ed-wash:#f6ecdc}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#0b0e0c;color:#eef1ee;font:15px/1.5 "Albert Sans",system-ui,sans-serif;padding:16px max(4vw,16px,env(safe-area-inset-left,0px)) 40px max(4vw,16px,env(safe-area-inset-right,0px))}
+:root[data-theme=light] body{background:#dfe3df;color:#141a16}
+button,input,select{font:inherit;color:inherit}
+.proto{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin:0 0 14px;font-size:14px}
+.proto h1{flex-basis:100%;margin:0;font:800 26px/1.1 Epilogue,sans-serif;letter-spacing:-.02em}
+.proto p{flex-basis:100%;margin:0;opacity:.75}
+.seg{display:inline-flex;gap:2px;align-items:center}
+.seg>span{margin-right:6px;opacity:.7}
+.seg button{min-height:36px;padding:0 12px;border:1px solid #3a443e;background:transparent;border-radius:6px}
+.seg button[aria-pressed=true]{background:#eef1ee;color:#0f1311;border-color:#eef1ee}
+:root[data-theme=light] .seg button[aria-pressed=true]{background:#141a16;color:#fff}
+.seg select{min-height:36px;border-radius:6px;border:1px solid #3a443e;background:transparent;padding:0 8px}
+.seg select option{color:#000}
+.chips button{font-family:"Fragment Mono",monospace;font-size:13px}
+.frame{margin:0 auto;transition:max-width .25s}
+.frame.mob{max-width:390px}
+.app{position:relative;min-height:560px;border-radius:14px;overflow:hidden;background:linear-gradient(var(--panel) 0,var(--panel) 32px,var(--ground) 200px) no-repeat,var(--ground);color:var(--ink);font:15px/1.5 var(--text);accent-color:var(--ed)}
+.app :focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+/* Campos de texto: sin contorno al enfocar; su foco es el zigzag en --ink y la lupa en --ink. */
+input:is([type=search],[type=text],[type=password],:not([type])):focus,input:is([type=search],[type=text],[type=password],:not([type])):focus-visible{outline:none}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.top{position:relative;z-index:20;display:flex;align-items:center;gap:16px;padding:0 24px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;min-height:44px;font:800 18px/1 var(--head);letter-spacing:-.01em;white-space:nowrap}
+.brand i{width:26px;height:26px;border-radius:50% 50% 50% 8px;background:var(--ed);display:block}
+.right{display:flex;align-items:center;gap:6px;margin-left:auto}
+.gen{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 8px;border:0;background:transparent;font:800 16px/1 var(--head)}
+.gen b{width:12px;height:12px;border-radius:3px;background:var(--ed)}
+.ib{display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:var(--r-sm);background:transparent;color:var(--ink)}
+.ib:hover{background:var(--panel2)}
+.sw{position:relative;flex:1;max-width:520px}
+.q{position:relative;display:flex;align-items:center;gap:10px;min-height:44px;padding:0 4px 6px}
+.q>.ic{color:var(--mut)}
+.q input,.bigq input{flex:1;border:0;background:transparent;outline:none}
+.q input{font-size:16px}
+.q input::placeholder,.bigq input::placeholder{color:var(--mut)}
+.q input::-webkit-search-cancel-button,.bigq input::-webkit-search-cancel-button{display:none}
+kbd{font:12px var(--mono);color:var(--mut);border:1px solid var(--rule);border-radius:4px;padding:1px 6px}
+.zz{position:absolute;left:0;right:0;bottom:0;height:6px;background:var(--mut);-webkit-mask:var(--zz) repeat-x 0 0/12px 6px;mask:var(--zz) repeat-x 0 0/12px 6px;clip-path:inset(0 100% 0 0);transition:clip-path 1.1s cubic-bezier(.22,1,.36,1),background-color .4s}
+.q:hover .zz,.bigq:hover .zz,.q:focus-within .zz,.bigq:focus-within .zz{clip-path:inset(0)}
+.q:focus-within .zz,.bigq:focus-within .zz{background:var(--ink)}
+.q:focus-within>.ic,.bigq:focus-within>.ic{color:var(--ink)}
+.bigq{position:relative;display:flex;align-items:center;gap:14px;padding:0 4px 14px}
+.bigq>.ic{width:28px;height:28px;color:var(--mut)}
+.bigq input{font:700 34px/1.2 var(--head);letter-spacing:-.015em}
+.bigq .zz{height:10px;-webkit-mask-size:20px 10px;mask-size:20px 10px}
+.close{display:none}
+/* Desplegable */
+.dd{position:absolute;left:0;right:0;top:calc(100% + 8px);z-index:30;border:1px solid var(--rule);border-radius:var(--r);background:var(--panel);padding:6px;text-align:left}
+.dd[hidden]{display:none}
+.dd ul{list-style:none;margin:0;padding:0}
+.opt{display:grid;grid-template-columns:40px minmax(0,1fr) auto;align-items:center;gap:12px;min-height:56px;padding:6px 10px 6px 6px;border-radius:var(--r-sm);cursor:pointer}
+.opt:hover{background:var(--panel2)}
+.opt[aria-selected=true]{background:var(--ed-wash);box-shadow:inset 3px 0 0 var(--ed)}
+.opt .nm{display:flex;align-items:baseline;gap:8px;font-weight:600}
+.opt .nm mark{background:none;color:inherit;font-weight:800}
+.opt small{font:12px var(--mono);color:var(--mut)}
+.opt .su{display:block;font-size:13px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.opt .tag{font:12px var(--mono);color:var(--mut);white-space:nowrap}
+.opt[aria-selected=true] .tag{color:var(--ed-text)}
+.dd.b .opt{grid-template-columns:32px max-content minmax(0,1fr);min-height:44px;gap:10px}
+.dd.b .opt .su{text-align:right}
+.dd.b .opt .su b{font:12px var(--mono);color:var(--mut);margin-right:8px;font-weight:400}
+.dd.b .opt[aria-selected=true] .su b{color:var(--ed-text)}
+.dd.b .thumb{width:32px;height:32px}
+.thumb{width:40px;height:40px;display:grid;place-items:center;color:var(--mut);border-radius:var(--r-sm)}
+.thumb.px{border:1.5px dashed var(--rule);font:11px var(--mono)}
+.more{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;margin-top:4px;padding:0 10px;border-top:1px solid var(--rule);color:var(--ed-text);font-weight:600;cursor:pointer;border-radius:0 0 var(--r-sm) var(--r-sm)}
+.more[aria-selected=true]{background:var(--ed-wash)}
+.more span{display:flex;gap:4px}
+.state{margin:4px;border:1.5px dashed var(--rule);border-radius:var(--r);padding:12px 16px;color:var(--mut)}
+.state b{display:block;color:var(--ink);font-weight:700}
+.state.err{border-style:solid}
+.busy{position:absolute;left:12px;right:12px;top:0;height:2px;background:linear-gradient(90deg,transparent,var(--ed),transparent);background-size:40% 100%;background-repeat:no-repeat;animation:sl 1s linear infinite}
+@keyframes sl{from{background-position:-40% 0}to{background-position:140% 0}}
+.type{display:inline-flex;align-items:center;height:20px;padding:0 7px;border-radius:var(--r-sm);font:600 11px/1 var(--text);background:var(--t);color:var(--ti);white-space:nowrap}
+/* Vistas */
+.body{padding:24px}
+.ghost{display:grid;gap:12px;max-width:760px;opacity:.35}
+.ghost i{display:block;height:14px;border-radius:4px;background:var(--rule)}
+.ghost i:first-child{height:120px;border-radius:14px}
+.door{display:flex;flex-direction:column;align-items:center;text-align:center;padding:56px 20px}
+.door .mk{width:96px;height:96px;border-radius:50% 50% 50% 18px;background:var(--ed)}
+.door h2{margin:14px 0 28px;font:800 clamp(34px,5vw,52px)/1 var(--head);letter-spacing:-.03em}
+.door .sw{width:min(680px,100%);max-width:none}
+.door .rot{margin:28px 0 8px;font-size:13px;color:var(--mut)}
+.pills{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.pills span{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:999px;font-size:14px;font-weight:600}
+.pg{max-width:860px;margin:0 auto}
+.pg .sw{max-width:none}
+.sub{margin:6px 0 24px;color:var(--mut)}
+.grp{margin:0 0 28px}
+.grp h2{display:flex;align-items:baseline;gap:10px;margin:0 0 10px;font:800 22px/1.1 var(--head)}
+.grp h2 small{font:13px var(--mono);color:var(--mut)}
+.rows{display:grid;gap:6px;list-style:none;margin:0;padding:0}
+.row{display:grid;grid-template-columns:40px minmax(0,1fr) auto;align-items:center;gap:14px;min-height:56px;padding:8px 16px 8px 8px;border:1px solid var(--rule);border-radius:var(--r);background:var(--panel);color:var(--ink);text-decoration:none}
+.row:hover{border-color:var(--mut)}
+.row b{font-weight:700}
+.row .su{display:block;font-size:13px;color:var(--mut)}
+.row.pk{grid-template-columns:64px minmax(0,1fr) auto;border-radius:var(--r-lg)}
+.row.pk .thumb{width:64px;height:64px}
+.row.pk b{font:800 22px/1.1 var(--head)}
+.row .vs{display:grid;gap:2px;margin-top:6px;font-size:13px;color:var(--mut)}
+.row .vs span::before{content:"";display:inline-block;width:6px;height:6px;margin:0 8px 2px 0;border-radius:2px;background:var(--ed)}
+.chs{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.toast{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);padding:8px 14px;border-radius:var(--r);background:var(--ink);color:var(--ground);font:13px var(--mono);white-space:nowrap}
+.foot{margin:12px 0 0;font-size:13px;opacity:.7}
+/* Compañero */
+.mob .top{min-height:48px;padding:2px 10px;gap:6px}
+.mob .brand span,.mob .gen span,.mob .top .q kbd{display:none}
+.mob .top .sw{display:none}
+.mob .top.open .sw{display:block;position:absolute;inset:0;max-width:none;background:var(--panel);padding:2px 6px;z-index:40}
+.mob .top.open .q{padding-right:52px}
+.mob .top.open .close{display:grid;position:absolute;right:6px;top:2px}
+.mob .lupa{display:grid}
+.lupa{display:none}
+.mob .dd{position:fixed;position:absolute;left:-6px;right:-6px}
+.mob .door{padding:24px 12px}
+.mob .door .mk,.mob .door h2{display:none}
+.mob .bigq>.ic{width:22px;height:22px}
+.mob .bigq input{font-size:20px}
+.mob .bigq .zz{height:6px;-webkit-mask-size:12px 6px;mask-size:12px 6px}
+.mob .body{padding:16px 12px}
+.mob .row.pk{grid-template-columns:48px minmax(0,1fr)}
+.mob .row.pk .thumb{width:48px;height:48px}
+.mob .row.pk .chs{grid-column:2;justify-content:flex-start}
+.mob .row .tag{display:none}
+.mob .dd.b .opt{grid-template-columns:32px minmax(0,1fr)}
+.mob .dd.b .opt .su{grid-column:2;text-align:left}
+@media (prefers-reduced-motion:reduce){.app *{transition:none!important;animation:none!important}}
+</style>
+
+<div class="proto">
+  <h1>Buscador por juego (#3)</h1>
+  <p>Prototipo clicable sobre los tokens reales. Pulsa una consulta de muestra o escribe; ↑ ↓ Intro Esc y «/» funcionan. Los resúmenes son datos reales de data/, salvo Lucario (ejemplo del estado «No está»). Los sprites no cargan aquí: sale el hueco de respaldo de la app.</p>
+  <div class="seg" id="vista"><span>Vista</span><button data-v="barra">Barra</button><button data-v="portada">Portada</button><button data-v="pagina">Página</button></div>
+  <div class="seg" id="ancho"><span>Ancho</span><button data-v="esc">Escritorio</button><button data-v="mob">Compañero</button></div>
+  <div class="seg"><span>Edición</span><select id="ed"></select></div>
+  <div class="seg chips" id="muestras"><span>Muestras</span></div>
+  <div class="seg"><label><input type="checkbox" id="err"> Simular error de red</label></div>
+</div>
+
+<div class="frame" id="frame"><div class="app" id="app"></div></div>
+<p class="foot">Lo que no cambia: el campo, la lupa con pupila, el zigzag que se dibuja y «/» son los de DESIGN.md. Desplegable elegido: A. Ningún campo de texto lleva contorno al enfocarse.</p>
+
+<script>
+{
+const ED={rojofuego:"Rojo Fuego",rubi:"Rubí",esmeralda:"Esmeralda",platino:"Platino",oro:"Oro",colosseum:"Colosseum"};
+const T={fuego:["Fuego","#F08030","#111511"],normal:["Normal","#A8A878","#111511"],volador:["Volador","#A890F0","#111511"],bicho:["Bicho","#A8B820","#111511"],electrico:["Eléctrico","#F8D030","#111511"],psiquico:["Psíquico","#F85888","#111511"],lucha:["Lucha","#C03028","#fff"],acero:["Acero","#B8B8D0","#111511"],veneno:["Veneno","#A040A0","#fff"]};
+const TAG={pk:"Pokémon",lu:"Lugar",ob:"Objeto",mt:"MT",mo:"Movimiento",ev:"Evento",os:"Oscuro"};
+const GRP={pk:"Pokémon",lu:"Lugares",ob:"Objetos y MT/MO",mt:"Objetos y MT/MO",mo:"Movimientos",ev:"Eventos",os:"Oscuros"};
+const ORD=["pk","lu","ob","mt","mo","ev","os"];
+const pk=(n,num,tipos,v)=>({t:"pk",n,num,tipos,v});
+const it=(t,n,s,num)=>({t,n,s,num});
+const PIEDRAS=[["Piedra Agua","Piedras evolutivas"],["Piedra Dura","Objetos potenciadores"],["Piedra Eterna","Objeto"],["Piedra Fuego","Piedras evolutivas"],["Piedra Hoja","Piedras evolutivas"],["Piedra Lunar","Piedras evolutivas"],["Piedra Solar","Piedras evolutivas"],["Piedra Trueno","Piedras evolutivas"]];
+const D={
+ rojofuego:[pk("Charmander",4,["fuego"],["Inicial · Pueblo Paleta · nv. 5"]),...PIEDRAS.map(([n,s])=>it("ob",n,s))],
+ rubi:[pk("Charmander",4,["fuego"],["Intercambio · de Rojo Fuego o Verde Hoja"]),pk("Lucario",448,["lucha","acero"],null)],
+ esmeralda:[pk("Caterpie",10,["bicho"],["Intercambio"]),pk("Pidgey",16,["normal","volador"],["Intercambio"]),pk("Pidgeotto",17,["normal","volador"],["Intercambio"]),pk("Pidgeot",18,["normal","volador"],["Intercambio"]),pk("Pikachu",25,["electrico"],["Salvaje · Zona Safari","Evento"]),pk("Vulpix",37,["fuego"],["Salvaje · Monte Pírico"]),pk("Mew",151,["psiquico"],["Salvaje · Isla Suprema","Evento"]),it("ev","Mew de PokéPark","2006 · Japón"),it("ev","Mew del aura (Película 8)","2005 · Japón · Europa · América")],
+ platino:[it("mt","MT06","MT06 · Tóxico"),it("mo","Tóxico","Veneno · Estado")],
+ oro:[1,10,11,12].map(n=>it("lu",`Ruta ${n} (Kanto)`,"Ruta · Kanto")),
+ colosseum:[it("os","Makuhita","Oscuro · Ciudad Oasis",296)]
+};
+const MUE=[["charmander","rojofuego"],["charmander","rubi"],["lucario","rubi"],["pi","esmeralda"],["mew","esmeralda"],["piedra","rojofuego"],["mt06","platino"],["toxico","platino"],["ruta 1","oro"],["makuhita","colosseum"],["#025","esmeralda"],["zzz","esmeralda"]];
+const st={v:"barra",p:"a",w:"esc",ed:"rojofuego",q:"",open:false,act:-1,res:[],busy:false,err:false,top:false,toast:""};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/\p{M}/gu,"");
+function score(e,q){const n=norm(e.n);if(n===q)return 0;if(n.startsWith(q))return 1;if(n.split(/[\s(]+/).some(w=>w.startsWith(q)))return 2;return n.includes(q)?3:-1}
+function buscar(q,ed){q=norm(q.trim());const num=q.match(/^#?0*(\d+)$/);
+ return (D[ed]||[]).map(e=>({e,s:num&&e.num===+num[1]?0:score(e,q)})).filter(x=>x.s>=0)
+  .sort((a,b)=>a.s-b.s||ORD.indexOf(a.e.t)-ORD.indexOf(b.e.t)||a.e.n.localeCompare(b.e.n,"es")).map(x=>x.e)}
+const minimo=q=>q.trim().length>=2||/^#?\d$/.test(q.trim());
+const hi=(n,q)=>{const i=norm(n).indexOf(norm(q.trim()));return i<0||!q.trim()?esc(n):esc(n.slice(0,i))+"<mark>"+esc(n.slice(i,i+q.trim().length))+"</mark>"+esc(n.slice(i+q.trim().length))};
+const chip=t=>`<span class="type" style="--t:${T[t][1]};--ti:${T[t][2]}">${T[t][0]}</span>`;
+const I={lu:'<path d="M12 21s-6-5.6-6-10.5a6 6 0 0 1 12 0C18 15.4 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.2"/>',ob:'<path d="M6 8h12l-1 12H7z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',mt:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/>',mo:'<path d="M13 3 5 14h6l-1 7 8-11h-6z"/>',ev:'<rect x="4" y="9" width="16" height="11" rx="1.5"/><path d="M12 9v11M4 13h16M12 9c-2-4-6-4-6-1s6 1 6 1 6 2 6-1-4-3-6 1"/>'};
+const thumb=e=>e.t==="pk"||e.t==="os"?`<span class="thumb px" aria-hidden="true">${String(e.num).padStart(3,"0")}</span>`:`<span class="thumb" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24">${I[e.t]}</svg></span>`;
+const resumen=e=>e.t!=="pk"?e.s:!e.v?`No está en ${ED[st.ed]}`:e.v.slice(0,2).join(" / ")+(e.v.length>2?` · + ${e.v.length-2} más`:"");
+const href=e=>`/${st.ed}/${{pk:"pokemon",lu:"lugares",ob:"objetos",mt:"mt",mo:"movimientos",ev:"eventos",os:"oscuros"}[e.t]}/${norm(e.n).replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}`;
+const LUPA='<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/><circle cx="11.6" cy="9.4" r="2" fill="currentColor" stroke="none"/></svg>';
+function opciones(){const r=st.res.slice(0,8);
+ if(st.err)return `<p class="state err" role="alert"><b>No se pudo buscar.</b>Pulsa Intro para abrir la página.</p>`;
+ if(!r.length)return `<p class="state"><b>Sin resultados</b>Prueba con otro nombre.</p>`;
+ const li=r.map((e,i)=>st.p==="a"
+  ?`<li class="opt" role="option" id="op${i}" aria-selected="${i===st.act}" data-i="${i}">${thumb(e)}<span><span class="nm">${hi(e.n,st.q)}${e.t==="pk"?`<small>#${String(e.num).padStart(3,"0")}</small>`:""}</span><span class="su">${esc(resumen(e))}</span></span><span class="tag">${TAG[e.t]}</span></li>`
+  :`<li class="opt" role="option" id="op${i}" aria-selected="${i===st.act}" data-i="${i}">${thumb(e)}<span class="nm">${hi(e.n,st.q)}</span><span class="su"><b>${TAG[e.t]}</b>${esc(resumen(e))}</span></li>`).join("");
+ return `<ul role="listbox" id="lb" aria-label="Resultados">${li}<li class="more" role="option" id="op${r.length}" aria-selected="${st.act===r.length}" data-i="${r.length}">Ver ${st.res.length===1?"el resultado":`los ${st.res.length} resultados`}<span><kbd>↑</kbd><kbd>↓</kbd><kbd>Intro</kbd></span></li></ul>`}
+function campo(big){const open=st.open&&minimo(st.q);const ad=open&&st.act>=0&&!st.err&&st.res.length?`op${st.act}`:"";
+ return `<div class="sw"><label class="${big?"bigq":"q"}">${LUPA}<input type="search" id="in" role="combobox" aria-expanded="${open}" aria-controls="lb" aria-autocomplete="list" ${ad?`aria-activedescendant="${ad}"`:""} aria-label="Buscar en ${ED[st.ed]}" placeholder="${big?"Charmander, Ruta 104, Piedra Trueno…":"Busca Pokémon, lugares u objetos"}" value="${esc(st.q)}" autocomplete="off">${big?"":"<kbd>/</kbd>"}<span class="zz" aria-hidden="true"></span></label>${big?"":`<button class="ib close" id="cerrar" aria-label="Cerrar búsqueda"><svg class="ic" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>`}<div class="dd ${st.p}" ${open?"":"hidden"} ${st.busy?'aria-busy="true"':""}>${st.busy?'<span class="busy"></span>':""}${opciones()}</div><p class="vh" aria-live="polite">${open&&!st.err?(st.res.length?`${st.res.length} resultados`:"Sin resultados"):""}</p></div>`}
+function barra(conCampo){return `<header class="top ${st.top?"open":""}"><span class="brand"><i></i><span>The Kecleon Chamber</span></span>${conCampo?campo(false):""}<div class="right">${conCampo?`<button class="ib lupa" id="lupa" aria-label="Buscar">${LUPA}</button>`:""}<button class="gen"><b></b><span>${ED[st.ed]}</span></button><button class="ib" id="tema" aria-label="Cambiar tema"><svg class="ic" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></button></div></header>`}
+function pagina(){const q=st.pq,r=minimo(q)?buscar(q,st.ed):[];const g=[];
+ r.forEach(e=>{const k=GRP[e.t];let x=g.find(y=>y.k===k);if(!x)g.push(x={k,l:[]});x.l.push(e)});
+ const row=e=>e.t==="pk"?`<li><a class="row pk" href="#" data-h="${href(e)}">${thumb(e)}<span><b>${esc(e.n)}</b> <small style="font:13px var(--mono);color:var(--mut)">#${String(e.num).padStart(3,"0")}</small><span class="vs">${(e.v||[`No está en ${ED[st.ed]}`]).map(v=>`<span>${esc(v)}</span>`).join("")}</span></span><span class="chs">${e.tipos.map(chip).join("")}</span></a></li>`
+  :`<li><a class="row" href="#" data-h="${href(e)}">${thumb(e)}<span><b>${esc(e.n)}</b><span class="su">${esc(resumen(e))}</span></span><span class="tag" style="font:12px var(--mono);color:var(--mut)">${TAG[e.t]}</span></a></li>`;
+ return `<div class="pg"><h1 class="vh">Resultados de búsqueda</h1>${campo(true)}<p class="sub" aria-live="polite">${!minimo(q)?"":r.length?`${r.length} ${r.length===1?"resultado":"resultados"} para «${esc(q.trim())}» en ${ED[st.ed]}`:""}</p>${minimo(q)&&!r.length?`<p class="state"><b>Sin resultados</b>Prueba con otro nombre.</p>`:""}${g.map(x=>`<section class="grp" aria-labelledby="g-${x.l[0].t}"><h2 id="g-${x.l[0].t}">${x.k}<small>${x.l.length}</small></h2><ul class="rows">${x.l.map(row).join("")}</ul></section>`).join("")}</div>`}
+function pintar(foco){const app=$("#app");app.dataset.ed=st.ed;$("#frame").classList.toggle("mob",st.w==="mob");
+ const cuerpo=st.v==="portada"?`<div class="door"><span class="mk"></span><h2>The Kecleon Chamber</h2>${campo(true)}<p class="rot">Abiertos hace poco</p><div class="pills"><span>Charmander</span><span>Ruta 3</span><span>Piedra Trueno</span></div></div>`
+  :st.v==="pagina"?`<div class="body">${pagina()}</div>`:`<div class="body"><div class="ghost"><i></i><i></i><i style="width:70%"></i><i style="width:85%"></i></div></div>`;
+ app.innerHTML=barra(st.v!=="portada")+cuerpo+(st.toast?`<div class="toast">${esc(st.toast)}</div>`:"");
+ document.querySelectorAll(".seg button[data-v]").forEach(b=>{const g=b.parentNode.id;b.setAttribute("aria-pressed",{vista:st.v,prop:st.p,ancho:st.w}[g]===b.dataset.v)});
+ const i=$("#in");if(i&&foco){i.focus();i.setSelectionRange(i.value.length,i.value.length)}}
+let t1,t2,n=0;
+function teclear(q){st.q=q;st.open=true;st.act=-1;clearTimeout(t1);clearTimeout(t2);
+ if(!minimo(q)){st.res=[];st.busy=false;return pintar(true)}
+ st.busy=true;pintar(true);const id=++n;
+ t1=setTimeout(()=>{t2=setTimeout(()=>{if(id!==n)return;st.busy=false;st.err=$("#err").checked;st.res=st.err?[]:buscar(q,st.ed);pintar(true)},250)},150)}
+function ir(e){st.toast=e?`Iría a ${href(e)}`:"";st.open=false;st.top=false;if(!e){st.v="pagina";st.pq=st.q}pintar(!e);clearTimeout(ir.t);ir.t=setTimeout(()=>{st.toast="";pintar(false)},2200)}
+const app=$("#app");
+app.addEventListener("input",e=>{if(e.target.id==="in")teclear(e.target.value)});
+app.addEventListener("keydown",e=>{if(e.target.id!=="in")return;const max=Math.min(st.res.length,8);
+ if(e.key==="ArrowDown"||e.key==="ArrowUp"){if(!st.open||!max||st.err)return;e.preventDefault();st.act=e.key==="ArrowDown"?(st.act+1)%(max+1):(st.act<=0?max:st.act-1);pintar(true)}
+ else if(e.key==="Enter"){e.preventDefault();if(minimo(st.q)){if(st.open&&st.act>=0&&st.act<max&&!st.err)ir(st.res[st.act]);else ir(null)}}
+ else if(e.key==="Escape"){if(st.open&&minimo(st.q)){st.open=false;st.act=-1;pintar(true)}else if(st.top){st.top=false;pintar(false);$("#lupa")?.focus()}}});
+app.addEventListener("click",e=>{const o=e.target.closest(".opt,.more");if(o){const i=+o.dataset.i;return ir(i<Math.min(st.res.length,8)?st.res[i]:null)}
+ const a=e.target.closest("a[data-h]");if(a){e.preventDefault();st.toast=`Iría a ${a.dataset.h}`;pintar(false);return setTimeout(()=>{st.toast="";pintar(false)},2200)}
+ if(e.target.closest("#lupa")){st.top=true;pintar(true);return}
+ if(e.target.closest("#cerrar")){st.top=false;st.open=false;pintar(false);$("#lupa")?.focus();return}
+ if(e.target.closest("#tema")){app.classList.toggle("light");return}
+ if(!e.target.closest(".sw")&&st.open){st.open=false;pintar(false)}});
+app.addEventListener("focusin",e=>{if(e.target.id==="in"&&!st.open&&minimo(st.q)&&st.res.length){st.open=true;pintar(true)}});
+document.addEventListener("keydown",e=>{if(e.key==="/"&&!/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();if(st.w==="mob"&&st.v!=="portada"&&st.v!=="pagina")st.top=true;pintar(true)}});
+document.querySelectorAll(".seg button[data-v]").forEach(b=>b.onclick=()=>{const g=b.parentNode.id;st[{vista:"v",prop:"p",ancho:"w"}[g]]=b.dataset.v;if(g==="vista"&&b.dataset.v==="pagina"&&!st.pq)st.pq=st.q;st.open=false;st.top=false;pintar(false)});
+const sel=$("#ed");sel.innerHTML=Object.entries(ED).map(([k,v])=>`<option value="${k}">${v}</option>`).join("");sel.value=st.ed;
+sel.onchange=()=>{st.ed=sel.value;st.res=buscar(st.q,st.ed);pintar(false)};
+$("#muestras").insertAdjacentHTML("beforeend",MUE.map(([q,e])=>`<button data-q="${q}" data-e="${e}">${q} · ${ED[e]}</button>`).join(""));
+$("#muestras").onclick=e=>{const b=e.target.closest("button[data-q]");if(!b)return;st.ed=b.dataset.e;sel.value=st.ed;st.pq=b.dataset.q;if(st.w==="mob"&&st.v==="barra")st.top=true;teclear(b.dataset.q)};
+st.q="charmander";st.pq="pi";st.res=buscar(st.q,st.ed);pintar(false);
+}
+</script>
+
+</body></html>

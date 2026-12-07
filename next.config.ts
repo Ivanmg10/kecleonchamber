@@ -4,6 +4,8 @@ const nextConfig: NextConfig = {
   agentRules: false,
   allowedDevOrigins: ["192.168.1.43", "localhost"],
   outputFileTracingIncludes: {
+    "/api/buscar": ["./data/pokemon/**/*", "./data/lugares/**/*", "./data/*.json"],
+    "/[juego]/buscar": ["./data/pokemon/**/*", "./data/lugares/**/*", "./data/*.json"],
     "/[juego]/pokemon/[slug]": ["./data/pokemon/**/*", "./data/*.json"],
     "/[juego]/movimientos/[slug]": ["./data/movimientos/**/*", "./data/objetos/**/*", "./data/*.json"],
     "/[juego]/lugares/[slug]": ["./data/lugares/**/*", "./data/*.json"],

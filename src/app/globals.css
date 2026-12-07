@@ -67,6 +67,8 @@ html,body{margin:0}
 body{background:linear-gradient(var(--panel) 0,var(--panel) 32px,var(--ground) 200px) no-repeat,var(--ground);color:var(--ink);font:15px/1.5 var(--text);caret-color:var(--ink);accent-color:var(--ed);scrollbar-color:var(--rule) var(--ground)}
 ::selection{background:var(--ed-wash);color:var(--ink)}
 :focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+input:is([type="search"],[type="text"],[type="password"]):focus-visible{outline:none}
+kbd{font:12px var(--mono);border:1px solid var(--rule);border-radius:var(--r-sm);padding:1px 6px;color:var(--mut)}
 a{color:var(--ed-text);text-underline-offset:3px}
 a:hover{text-decoration-thickness:2px}
 button,input{font:inherit;color:inherit}

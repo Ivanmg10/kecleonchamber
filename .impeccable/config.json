@@ -209,6 +209,24 @@
         ],
         "createdAt": "2026-11-30T11:07:19.626Z",
         "reason": "Líder: propuesta descartada de la #4, archivada como historial; no se porta a la app (DESIGN.md describe solo c2/)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "sans\",system-ui,sans-serif",
+        "files": [
+          "design/propuestas/buscador/index.html"
+        ],
+        "createdAt": "2026-12-07T12:31:09.705Z",
+        "reason": "Prototipo aprobado copiado tal cual (#3 Design v2); es la pila de respaldo del prototipo, no de la app"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "design/propuestas/buscador/index.html"
+        ],
+        "createdAt": "2026-12-07T12:31:09.795Z",
+        "reason": "Filete de 3px --ed de la opción marcada: aprobado por el propietario en el ## Design de la #3"
       }
     ]
   }

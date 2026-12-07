@@ -3,8 +3,8 @@
 .keyp p{margin:4px 0 12px;font-size:13px;color:var(--mut)}
 .keyp form{display:flex;gap:8px}
 .keyp input{flex:1;min-width:0;min-height:44px;padding:0 12px;border:1px solid var(--mut);border-radius:var(--r-sm);background:var(--ground);font:400 16px var(--mono);letter-spacing:.08em}
-.keyp input:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
 .keyp input[aria-invalid="true"]{border-color:var(--diff)}
+.keyp input:focus-visible{outline:none;border-color:var(--ed)}
 .keyp button[type=submit]{min-height:44px;padding:0 16px;border:0;border-radius:var(--r-sm);background:var(--ed);color:var(--ed-ink);font:700 14px var(--head)}
 .keyp button[type=submit]:hover{filter:brightness(1.08)}
 .keyp .err{margin:8px 0 0;color:var(--ink);font-size:13px;display:flex;align-items:center;gap:6px}

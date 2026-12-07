@@ -1,4 +1,4 @@
-import type { Cana, Clase, Gen, Metodo, MetodoEncuentro, MetodoObjeto, Momento, Moneda, Tipo, TipoLugar } from "@data/tipos"
+import type { Cana, Clase, Gen, Metodo, MetodoEncuentro, MetodoObjeto, Momento, Moneda, Region, Tipo, TipoLugar } from "@data/tipos"
 import type { NombreIcono } from "@/components/Icono"
 
 export const TIPOS: Record<Tipo, { nombre: string; color: string; tinta: string }> = {
@@ -120,6 +120,10 @@ export const CANAS: Record<Cana, { texto: string; sprite: string }> = {
 }
 
 export const MOMENTOS: Record<Momento, string> = { manana: "Mañana", dia: "Día", noche: "Noche" }
+
+export const REGIONES_LUGAR: Record<Region, string> = {
+  kanto: "Kanto", johto: "Johto", hoenn: "Hoenn", sinnoh: "Sinnoh", teselia: "Teselia", aura: "Aura",
+}
 
 export const TIPOS_LUGAR: Record<TipoLugar, { singular: string; plural: string }> = {
   ruta: { singular: "Ruta", plural: "Rutas" },
