@@ -1,0 +1,27 @@
+.volver > a { display:inline-flex }
+.lugar:global(.ic) { width:72px; height:72px; stroke-width:1.4; color:var(--ed-text) }
+.prose { max-width:70ch }
+.prose p { margin:0 }
+.prose p + p { margin-top:1em }
+.regions { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px }
+.regions > div {
+  padding:12px 16px; border:1px solid var(--rule); border-radius:var(--r);
+  background:var(--panel); overflow-wrap:anywhere;
+}
+.regions b { display:block; font:600 12px var(--mono); color:var(--mut); margin-bottom:4px }
+.fichas { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr)); gap:12px }
+.fi { border:1px solid var(--rule); border-radius:var(--r-lg); background:var(--panel); padding:14px 16px }
+.fi.me, .regions > div.me { border-color:var(--ed); background:var(--ed-wash) }
+.fi h3 { margin:0 0 10px; font:700 16px var(--head); display:flex; align-items:center; gap:8px }
+.fi dl { display:grid; grid-template-columns:auto minmax(0,1fr); gap:4px 14px; margin:0; font-size:14px }
+.fi dt { color:var(--mut) }
+.fi dd { margin:0; font-weight:600 }
+.fi h3, .fi dd { overflow-wrap:anywhere }
+.fi a { display:inline-flex; align-items:center; min-width:44px; min-height:44px; max-width:100% }
+.mono { font-family:var(--mono); font-size:.92em }
+@media (max-width:760px) {
+  .regions { grid-template-columns:minmax(0,1fr) }
+}
+@media (max-height:480px) {
+  .lugar:global(.ic) { width:48px; height:48px }
+}
