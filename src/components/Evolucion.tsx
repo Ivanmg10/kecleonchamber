@@ -1,9 +1,11 @@
 import { Fragment, type CSSProperties } from "react"
 import Link from "next/link"
 import type { Condicion } from "@data/tipos"
+import { indiceObjetos } from "@/lib/datos"
 import type { ClaveJuego } from "@/lib/juegos"
 import type { TarjetaEvo, VistaEvo } from "@/lib/pokemon"
 import { numero3 } from "@/lib/nombres"
+import { slugObjetoPorSprite } from "@/lib/objeto"
 import { iconoObjeto, spriteGenerico, spriteJuego } from "@/lib/sprites"
 import ChipTipo from "./ChipTipo"
 import Icono from "./Icono"
@@ -26,9 +28,10 @@ function Tarjeta({ tarjeta, juego, actual }: Omit<Props, "vista"> & { tarjeta: T
   )
 }
 
-function Requisito({ condicion }: { condicion: Condicion }) {
+function Requisito({ condicion, juego }: { condicion: Condicion; juego: ClaveJuego }) {
   const { objeto, momento, texto } = condicion
-  return (
+  const slug = objeto?.sprite ? slugObjetoPorSprite(objeto.sprite, juego, indiceObjetos()) : null
+  const contenido = (
     <small className={s.condicion}>
       {objeto?.sprite && <Sprite src={iconoObjeto(objeto.sprite)} alt="" tam={30} />}
       {momento && (
@@ -39,6 +42,11 @@ function Requisito({ condicion }: { condicion: Condicion }) {
       {texto}
     </small>
   )
+  return slug ? (
+    <Link className={s.enlaceObjeto} href={`/${juego}/objetos/${slug}`}>
+      {contenido}
+    </Link>
+  ) : contenido
 }
 
 export default function Evolucion({ vista, juego, actual }: Props) {
@@ -66,7 +74,7 @@ export default function Evolucion({ vista, juego, actual }: Props) {
             <div className={s.satelite} key={rama.slug}
               style={{ "--x": `${direcciones[i].x * radio}px`, "--y": `${direcciones[i].y * radio}px` } as CSSProperties}>
               {tarjeta(rama)}
-              {rama.condicion && <Requisito condicion={rama.condicion} />}
+              {rama.condicion && <Requisito condicion={rama.condicion} juego={juego} />}
             </div>
           ))}
         </div>
@@ -84,7 +92,7 @@ export default function Evolucion({ vista, juego, actual }: Props) {
                 {etapa.map(({ slug, condicion }) => (
                   <div className={s.flecha} key={slug}>
                     <Icono nombre="flecha" />
-                    {condicion && <Requisito condicion={condicion} />}
+                    {condicion && <Requisito condicion={condicion} juego={juego} />}
                   </div>
                 ))}
               </div>
