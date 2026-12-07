@@ -1,0 +1,69 @@
+import { grupoMt } from "@data/enJuego"
+import type { Encuentro, Gen, LugarIndice, MetodoEncuentro, MovimientoIndice, TipoLugar } from "@data/tipos"
+import type { ClaveJuego } from "./juegos"
+
+export const ORDEN_TIPOS: TipoLugar[] = ["ruta", "ciudad", "pueblo", "bosque", "cueva", "isla", "edificio", "gimnasio", "otro"]
+
+export function numeroRuta(nombre: string): string | null {
+  return /^Ruta (\d+)$/.exec(nombre)?.[1] ?? null
+}
+
+export function lugaresDe(indice: LugarIndice[], k: ClaveJuego) {
+  const lugares = indice.filter((lugar) => lugar.juegos.includes(k))
+  return ORDEN_TIPOS.map((tipo) => ({
+    tipo,
+    lugares: lugares.filter((lugar) => lugar.tipo === tipo).sort((a, b) => {
+      if (tipo === "ruta") {
+        const primero = numeroRuta(a.nombre)
+        const segundo = numeroRuta(b.nombre)
+        if (primero !== null && segundo !== null) return Number(primero) - Number(segundo)
+        if (primero !== null) return -1
+        if (segundo !== null) return 1
+      }
+      return a.nombre.localeCompare(b.nombre, "es")
+    }),
+  })).filter((grupo) => grupo.lugares.length > 0)
+}
+
+export const claveMarca = (slug: string, n: number): string => `${slug}-${n}`
+
+export function bandaMetodo(m: MetodoEncuentro): "m-hierba" | "m-surf" | "m-pesca" | "m-buceo" | null {
+  if (m === "hierba" || m === "hierba-oscura" || m === "hierba-movimiento") return "m-hierba"
+  if (m.startsWith("surfeando")) return "m-surf"
+  if (m.startsWith("pescando")) return "m-pesca"
+  if (m === "buceando") return "m-buceo"
+  return null
+}
+
+export function gruposEncuentro(encuentros: Encuentro[]): { metodo: MetodoEncuentro; filas: Encuentro[] }[] {
+  const grupos = new Map<MetodoEncuentro, Encuentro[]>()
+  for (const encuentro of encuentros) {
+    const filas = grupos.get(encuentro.metodo)
+    if (filas) filas.push(encuentro)
+    else grupos.set(encuentro.metodo, [encuentro])
+  }
+  return Array.from(grupos, ([metodo, filas]) => ({ metodo, filas }))
+}
+
+export function enlaceObjeto(slug: string | null, k: ClaveJuego): string | null {
+  if (!slug) return null
+  const seccion = /^m[to]\d+$/.test(slug) && grupoMt(k) ? "mt" : "objetos"
+  return `/${k}/${seccion}/${slug}`
+}
+
+export function lugarDeObtencion(
+  nombre: string, k: ClaveJuego,
+  slugDeLugar: (nombre: string, k: ClaveJuego) => string | null,
+  lugares: ReadonlyMap<string, LugarIndice>,
+): { href: string | null; nombre: string } {
+  const slug = slugDeLugar(nombre, k)
+  const lugar = slug && lugares.get(slug)
+  return lugar ? { href: `/${k}/lugares/${slug}`, nombre: lugar.nombre } : { href: null, nombre }
+}
+
+export function nombreMovimientoLugar(nombre: string, gen: Gen, indice: ReadonlyMap<string, MovimientoIndice>): string {
+  const movimiento = indice.get(nombre) ?? Array.from(indice.values())
+    .find((movimiento) => movimiento.nombre === nombre || Object.values(movimiento.nombrePorGen).includes(nombre))
+  const nombreEnGen = movimiento?.nombrePorGen[gen]
+  return typeof nombreEnGen === "string" ? nombreEnGen : nombre
+}

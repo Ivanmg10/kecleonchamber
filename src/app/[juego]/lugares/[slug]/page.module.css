@@ -1,0 +1,18 @@
+.carga { grid-column: 2 }
+.mapaVacio { min-height: 160px; display: grid; place-items: center; color: var(--mut) }
+.mapaVacio :global(.ic) { width: 48px; height: 48px }
+.imagen { min-height: 44px }
+.paneles > [role="tabpanel"] > section { margin-top: 0 }
+
+@media (max-width: 1100px) {
+  .carga { grid-column: 1 }
+}
+@media (max-height: 480px) and (min-width: 700px) {
+  .carga { grid-column: 2 }
+}
+@media (max-height: 480px) {
+  .paneles > [role="tabpanel"] > section > h2 {
+    position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden;
+    clip-path: inset(50%); white-space: nowrap;
+  }
+}

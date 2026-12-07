@@ -1,0 +1,30 @@
+.sub { margin: 8px 0 0; color: var(--mut) }
+.placegroup { margin-top: 28px }
+.placegroup h2 { display: flex; align-items: baseline; gap: 10px; margin: 0 0 10px; font: 800 22px/1.1 var(--head) }
+.placegroup h2 span { font: 13px var(--mono); color: var(--mut) }
+.places { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(190px, 100%), 1fr)); gap: 6px }
+.places a {
+  display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 12px;
+  border: 1px solid var(--rule); border-radius: var(--r); background: var(--panel);
+  color: var(--ink); text-decoration: none; font-weight: 600; overflow-wrap: anywhere;
+}
+.places a:hover { border-color: var(--mut); background: var(--panel2) }
+.places a :global(.ic) { flex-shrink: 0 }
+.routes { grid-template-columns: repeat(auto-fill, minmax(min(96px, 100%), 1fr)) }
+.routes a { justify-content: center }
+.rno { font: 400 22px/1 var(--mono); color: var(--ed-text); letter-spacing: -.04em }
+
+@media (prefers-reduced-motion: no-preference) {
+  .places a { transition: border-color .15s, background-color .15s, transform .2s }
+  .places a:hover { transform: translateY(-2px) }
+}
+.page { padding: 28px 36px 48px; max-width: 1360px; margin: 0 auto }
+.page > h1 { margin: 0; font: 800 44px/1 var(--head); letter-spacing: -.025em }
+@media (max-width: 760px) {
+  .page { padding: 16px 12px 40px }
+  .page > h1 { font-size: 32px }
+}
+@media (max-height: 480px) {
+  .page { padding: 8px 12px }
+  .page > h1 { font-size: 24px }
+}

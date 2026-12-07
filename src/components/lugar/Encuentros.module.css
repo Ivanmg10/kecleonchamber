@@ -1,0 +1,33 @@
+.mx-wrap { overflow-x: auto; border: 1px solid var(--rule); border-radius: var(--r); background: var(--panel) }
+.mx { width: 100%; min-width: 560px; border-collapse: separate; border-spacing: 0; font-size: 14px }
+.mx th, .mx td { padding: 8px 12px; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: middle }
+.mx tbody:last-child tr:last-child > * { border-bottom: 0 }
+.mx thead th { background: var(--panel2); font: 600 12px var(--mono); color: var(--mut) }
+.mx tbody tr:hover > * { box-shadow: inset 0 0 0 100vmax color-mix(in srgb, var(--ink) 6%, transparent) }
+.mx tbody[class] > tr:first-child > * { border-top: 2px solid var(--ground) }
+.mx tbody > tr > * { background: var(--banda, var(--panel)) }
+.mx small { display: block; font-size: 12px; color: var(--mut); font-weight: 400 }
+.m-hierba { --banda: var(--m-hierba) }
+.m-surf { --banda: var(--m-surf) }
+.m-pesca { --banda: var(--m-pesca) }
+.m-buceo { --banda: var(--m-buceo) }
+.mx th.meth { width: 56px; padding: 10px 8px; text-align: center; vertical-align: top; border-right: 1px solid var(--rule) }
+.meth :global(.ic), .meth :global(.px), .meth :global(.px-miss) { display: block; margin: 0 auto 2px }
+.sp { display: flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 600 }
+.lv { font: 13px var(--mono); color: var(--mut) }
+.enc1 .pr { width: 40% }
+.rate { display: inline-flex; align-items: center; gap: 12px; white-space: nowrap }
+.rate b { font-weight: 600 }
+.rate i { width: 160px; height: 4px; border-radius: 2px; overflow: hidden; background: color-mix(in srgb, var(--ink) 14%, transparent) }
+.rate i::after { content: ""; display: block; width: var(--w); height: 100%; border-radius: inherit; background: var(--ed) }
+.quick { display: none }
+.qc {
+  display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 4px 8px;
+  border: 1px solid var(--rule); border-radius: var(--r-sm); background: var(--banda, var(--panel));
+}
+.qc b { display: block; font-size: 12px; line-height: 1.2 }
+.qc small { display: block; font: 11px/1.2 var(--mono); color: var(--mut) }
+@media (max-height: 480px) {
+  .quick { display: flex; flex-wrap: wrap; gap: 6px }
+  .mx-wrap { display: none }
+}
