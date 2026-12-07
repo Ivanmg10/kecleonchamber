@@ -391,10 +391,10 @@ Plano por defecto. La profundidad la dan el tono (`--ground` → `--panel` → `
 
 Sobria y baja; el único color es el del juego elegido.
 
-- **Escritorio:** una fila de 64px de alto como mínimo, `padding: 0 24px`, `gap: 16px`, sin fondo propio (el degradado del `body` hace de fondo). En orden: marca, buscador (flexible, máx. 520px), y a la derecha el control de juego y el botón de tema.
+- **Escritorio:** una fila de 64px de alto como mínimo, `padding: 0 24px`, `gap: 16px`, sin fondo propio (el degradado del `body` hace de fondo). En orden: marca, Recientes, buscador (flexible, máx. 520px), y a la derecha el control de juego y el botón de tema.
 - **Marca:** la cola de Kecleon (`logo.svg`, `fill="currentColor"`) a 28px en `--ed` + «The Kecleon Chamber» en Epilogue 800 18px. Al pasar el ratón la cola gira −14° y crece 1,08. Enlace a la portada, ≥ 44×44, `aria-label="The Kecleon Chamber, portada"`. El logotipo se oculta a ≤ 760px de ancho y en compañero.
 - **Tema:** botón 44×44 sin borde; en oscuro, el sol con `aria-label="Cambiar a tema claro"`; en claro, la luna con «Cambiar a tema oscuro».
-- **≤ 760px:** dos filas; el buscador baja a la segunda a todo el ancho y pierde el `kbd`.
+- **≤ 760px:** dos filas; el buscador baja a la segunda a todo el ancho y pierde el `kbd`. «Recientes» se queda en la primera fila, junto al logo, solo con el icono.
 - **Compañero:** una fila de 48px. Con menos de 621px de ancho, el buscador es un botón (lupa, `aria-label="Buscar"`) que abre un campo sobre la barra con botón «Cerrar búsqueda»; Esc lo cierra y devuelve el foco al botón.
 - **Portada:** sin buscador en la barra en ningún tamaño; lo sustituye el grande, que en compañero baja a 20px.
 
@@ -406,6 +406,14 @@ Un solo control: **el juego que estás jugando**. Orre agrupa Colosseum, XD y Ba
 - **Panel** (`.menu.games`, `#games-panel`, una lista sin `role` de menú): flota bajo el botón alineado a la derecha, `width: min(620px, 100vw − 24px)`, radio 14px, fondo `--panel2` al 92 % con desenfoque de 10px y la sombra de panel flotante. Agrupa los juegos por generación: una fila por grupo con el numeral (I, II, III, IV, V en Fragment Mono 20px; «Orre») y los juegos en línea. Cada grupo es `role="group"` con `aria-label="Generación III"` (el numeral lleva `aria-hidden`). Cada juego es un botón con `aria-pressed` de 44px de alto con el icono de Gen VII de su Pokémon de portada (40×30) y el nombre en 600 14px. El elegido: fondo `--ed-wash` y borde interior 1px `--ed`. Los que no existen en el prototipo o no aplican en la página: `aria-disabled="true"`, gris y con el sprite desaturado al 35 %, con `title` explicativo. El numeral de un grupo con juegos activos va en `--ink`; el de uno sin ninguno, en `--mut`.
 - **≤ 760px y compañero:** el panel pasa a `position: fixed` a todo el ancho (12px de margen) desde `top: 54px`, con scroll propio.
 - Se cierra con Esc, con clic fuera y al elegir; si el foco estaba dentro, vuelve al botón. Elegir un juego cambia `data-ed` en `<html>` y vuelve a pintar todo lo que depende de la edición (`C.onEd`).
+
+### Recientes
+
+- Botón de divulgación sin caja, como el del control de juego, con el icono `reloj` de 20px en `--mut` (pasa a `--ed-text` al pasar el ratón), «Recientes» en 700 14px y un chevron de 16px que gira 180° al abrir. Lleva `aria-expanded`, `aria-controls="recent-panel"` y `aria-label="Recientes: abiertos hace poco en {juego}"`. A ≤ 760px y en compañero se muestra solo el icono en un botón de 44 × 44.
+- El panel (`#recent-panel`) flota bajo el botón, alineado a la izquierda, con 300px de ancho, 6px de relleno y la misma superficie que el panel de juegos. Contiene una lista con `aria-label="Abiertos hace poco"` de los recientes del juego elegido (hasta 5, del más nuevo al más viejo). Cada fila es un enlace de 44px de alto mínimo, con el sprite de 32px (o el icono de lugar de 24px en `--mut`) y el nombre en 600 14px. Al pasar el ratón, el fondo es `--panel`. La ficha en la que estás lleva `aria-current="page"`, fondo `--ed-wash` y borde interior de 1px en `--ed`.
+- Sin recientes se muestra «Aún no has abierto nada en {juego}» en 14px `--mut`.
+- A ≤ 760px y en compañero, el panel usa `position: fixed` a todo el ancho (12px de margen) desde `top: 54px`, igual que el panel de juegos.
+- Se cierra con Esc, con clic fuera y al elegir. Si el foco estaba dentro, vuelve al botón. En la 404 sin juego no aparece; en la 404 de una ficha dentro de un juego sí, como el control de juego.
 
 ### Buscador sin caja
 
@@ -517,9 +525,9 @@ La cámara de Kecleon: los Pokémon de la generación están escondidos en la pa
   - silueta (`ghost`): `brightness(0) invert(1)` al 5,5 % en oscuro, `brightness(0)` al 8 % en claro;
   - color (`seen`): enmascarada con un círculo de 150px que sigue al puntero (`--x`, `--y`).
   - Una máscara elíptica deja el centro limpio para el contenido.
-- **Puerta** (centrada, máx. 760px): la cola del logo a 96px en `--ed` (gira −12° al pasar el ratón), h1 «The Kecleon Chamber», el buscador grande, «Abiertos hace poco» (13px `--mut`) con píldoras de recientes (icono o sprite + nombre; se oculta si no hay ninguno) y la navegación: Pokédex, Lugares, Objetos, Movimientos, Eventos, Orre, Capturas, Cría, en 500 `--mut`; al pasar el ratón o con foco pasan a 800 `--ink` sin mover el resto (el ancho en negrita se reserva con un `::after` invisible).
-- La capa de color se apaga con el panel de juegos abierto (`body:has(.menu:not([hidden])) .camo .seen`) y con `prefers-reduced-motion`.
-- **Compañero:** sin pared, sin logo, sin h1 ni navegación: el buscador a 20px y los recientes.
+- **Puerta** (centrada, máx. 760px): la cola del logo a 96px en `--ed` (gira −12° al pasar el ratón), h1 «The Kecleon Chamber», el buscador grande y la navegación: Pokédex, Lugares, Objetos, Movimientos, Eventos, Orre, Capturas, Cría, en 500 `--mut`; al pasar el ratón o con foco pasan a 800 `--ink` sin mover el resto (el ancho en negrita se reserva con un `::after` invisible).
+- La capa de color se apaga con el panel de juegos o el de Recientes abierto (`#games-panel`, `#recent-panel`) y con `prefers-reduced-motion`.
+- **Compañero:** sin pared, sin logo, sin h1 ni navegación: el buscador a 20px.
 - **Fallo conocido para la #2:** comprobar en la app que el panel de juegos abierto también apaga la capa de color de la pared.
 
 ### Estados

@@ -4,6 +4,7 @@ import Buscador from "./Buscador"
 import ControlJuego from "./ControlJuego"
 import Logo from "./Logo"
 import Pendiente from "./marcas/Pendiente"
+import Recientes from "./Recientes"
 import type { ClaveJuego } from "@/lib/juegos"
 import s from "./Barra.module.css"
 
@@ -15,6 +16,7 @@ export default function Barra({ juego }: { juego?: ClaveJuego }) {
         <Logo />
         <span>The Kecleon Chamber</span>
       </Link>
+      {juego && <Recientes juego={juego} />}
       {juego && <Buscador juego={juego} variante="barra" />}
       <div className={s.right}>
         {juego && <ControlJuego juego={juego} />}
