@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { usePathname } from "next/navigation"
+import { usePathname, useRouter } from "next/navigation"
 import { useDisponibles } from "./Disponible"
 import { gruposPanel, nombreJuego, PORTADA, type ClaveJuego } from "@/lib/juegos"
 import { rutaEnJuego } from "@/lib/rutas"
@@ -10,6 +10,7 @@ type Props = { juego: ClaveJuego; abierto: boolean; onElegir: () => void }
 
 export default function PanelJuegos({ juego, abierto, onElegir }: Props) {
   const pathname = usePathname()
+  const router = useRouter()
   const disponibles = useDisponibles()
   return (
     <ul id="games-panel" className={s.menu} aria-label="Juegos" hidden={!abierto}>
@@ -38,14 +39,23 @@ export default function PanelJuegos({ juego, abierto, onElegir }: Props) {
                   </span>
                 )
               }
+              const href = rutaEnJuego(pathname, k)
+              const portada = `/${k}`
               return (
                 <Link
                   key={k}
                   className={`${s.juego} ${s.enlace}`}
-                  href={rutaEnJuego(pathname, k)}
+                  href={href}
                   prefetch={false}
                   aria-current={k === juego ? "true" : undefined}
-                  onClick={onElegir}
+                  onClick={async (e) => {
+                    onElegir()
+                    if (e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || href === portada) return
+
+                    e.preventDefault()
+                    const respuesta = await fetch(href, { method: "HEAD" }).catch(() => undefined)
+                    router.push(respuesta?.status === 404 ? portada : href)
+                  }}
                 >
                   {contenido}
                 </Link>
