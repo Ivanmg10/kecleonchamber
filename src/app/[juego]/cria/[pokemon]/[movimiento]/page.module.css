@@ -1,0 +1,39 @@
+.resultado { margin-top:28px }
+.cadena { display:flex; flex-wrap:wrap; align-items:center; gap:0 6px; margin:8px 0 0; color:var(--mut) }
+.cadena a { display:inline-flex; min-height:44px; align-items:center }
+.cross {
+  display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr);
+  align-items:center; gap:12px; padding:20px; border-radius:var(--r-lg); background:var(--panel); border:1px solid var(--rule);
+}
+.who { display:flex; flex-direction:column; align-items:center; gap:4px; text-align:center }
+.who b { font-size:15px }
+.who small { font-size:12px; color:var(--mut) }
+.op { font:400 28px/1 var(--mono); color:var(--mut) }
+.slot {
+  display:grid; place-items:center; width:96px; height:96px; border:1.5px dashed var(--rule);
+  border-radius:var(--r); color:var(--mut); font-size:12px; padding:8px;
+}
+.egg-out :global(.px) { filter:drop-shadow(0 0 10px color-mix(in srgb,var(--t) 60%,transparent)) }
+.parents {
+  display:grid; grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr)); gap:8px;
+  list-style:none; margin:0; padding:0;
+}
+.par {
+  display:grid; grid-template-columns:64px minmax(0,1fr) auto; align-items:center; gap:12px;
+  width:100%; padding:8px 14px 8px 8px; border:1px solid var(--rule); border-radius:var(--r-lg);
+  background:var(--panel); text-align:left; font:inherit; color:inherit;
+  transition:border-color .15s,transform .2s cubic-bezier(.22,1,.36,1);
+}
+.par:hover { border-color:var(--mut); transform:translateY(-2px) }
+.par[aria-pressed="true"] { border-color:var(--ed); background:var(--ed-wash) }
+.par b { display:block }
+.par small { display:block; font-size:13px; color:var(--mut) }
+.lv { font:400 22px/1 var(--mono); color:var(--ed-text); letter-spacing:-.04em; text-align:right }
+.lv small { font:600 10px var(--text); letter-spacing:0 }
+.antes { display:inline-flex; align-items:center; min-height:44px; padding:0 12px }
+@media (max-width:620px) {
+  .cross { grid-template-columns:1fr; justify-items:center }
+  .op { transform:rotate(90deg) }
+}
+@media (max-height:480px) { .cross { display:none } }
+@media (prefers-reduced-motion:reduce) { .par:hover { transform:none } }
