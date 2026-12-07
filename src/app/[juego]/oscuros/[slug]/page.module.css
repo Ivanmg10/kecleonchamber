@@ -1,0 +1,31 @@
+.page { padding: 28px 36px 48px; max-width: 1360px; margin: 0 auto }
+.page > h1 { margin: 0; font: 800 44px/1 var(--head); letter-spacing: -.025em }
+.sub { margin: 8px 0 0; color: var(--mut) }
+.volver > a { display: inline-flex }
+.rejilla > section > div:first-child { margin: 0 }
+.rejilla > section > div:first-child > h2 {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
+.rejilla > section > div:first-child > span { display: none }
+.apariciones {
+  margin: 0; padding: 0; list-style: none; overflow: hidden;
+  border: 1px solid var(--rule); border-radius: var(--r); background: var(--panel);
+}
+.apariciones li {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px;
+  min-height: 44px; padding: 0 12px;
+}
+.apariciones li + li { border-top: 1px solid var(--rule) }
+.apariciones a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600 }
+.apariciones small { color: var(--mut) }
+.nivel { font: 13px var(--mono); color: var(--mut) }
+.revancha {
+  padding: 3px 8px; border-radius: 999px;
+  background: var(--ed-wash); color: var(--ed-text); font-size: 12px; font-weight: 600;
+}
+.movimientos + .movimientos { margin-top: 20px }
+.movimientos h3 { margin: 0 0 8px }
+@media (max-width: 760px) {
+  .page { padding: 16px 12px 40px }
+  .page > h1 { font-size: 32px }
+}

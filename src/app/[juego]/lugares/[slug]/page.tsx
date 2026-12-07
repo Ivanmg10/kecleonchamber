@@ -17,11 +17,13 @@ import TextoOriginal from "@/components/TextoOriginal"
 import Encuentros from "@/components/lugar/Encuentros"
 import Entrenadores from "@/components/lugar/Entrenadores"
 import ObjetosLugar from "@/components/lugar/ObjetosLugar"
+import OscurosLugar from "@/components/lugar/OscurosLugar"
 import Tiendas from "@/components/lugar/Tiendas"
 import { fichaLugar, indiceLugares, indiceMovimientos, lugaresPorSlug, objetosPorSlug } from "@/lib/datos"
 import { esClaveJuego, juego, nombreJuego, type ClaveJuego } from "@/lib/juegos"
 import { lugaresDe, nombreMovimientoLugar, numeroRuta } from "@/lib/lugar"
 import { TIPOS_LUGAR } from "@/lib/nombres"
+import { catalogoOscuros, esJuegoOscuros } from "@/lib/oscuros"
 import { iconoObjeto } from "@/lib/sprites"
 import s from "./page.module.css"
 
@@ -118,6 +120,12 @@ export default async function PaginaLugar({ params }: Props) {
       numero, icono: numero ? undefined : "lugar" }
   }))
   const props = { ficha, clave }
+  const orre = esJuegoOscuros(clave) ? clave : null
+  const oscuros = orre ? catalogoOscuros(orre).flatMap(({ slug: pokemon, nombre, nacional, apariciones }) =>
+    apariciones.filter(({ lugar }) => lugar === slug)
+      .map((aparicion) => ({ slug: pokemon, nombre, nacional, aparicion }))) : []
+  const encuentros = enJuego(ficha.encuentros, clave)
+  const mostrarEncuentros = !orre || !esMarca(encuentros) || encuentros.estado !== "sin_datos_en_origen"
 
   return (
     <main className={explorador.explorer}>
@@ -128,9 +136,13 @@ export default async function PaginaLugar({ params }: Props) {
         <EnlaceVolver href={ruta} texto={etiqueta} />
         <CabeceraLugar {...props} />
         <div className={s.paneles}>
-          <Pestanas inicial="enc" orden={["enc", "ent", "obj", "tie"]} paneles={[
-            { id: "enc", etiqueta: "Encuentros", contenido: panel(props, "Encuentros", ficha.encuentros,
-              (filas) => <Encuentros encuentros={filas} juego={clave} />) },
+          <Pestanas inicial={oscuros.length ? "osc" : "enc"}
+            orden={oscuros.length ? ["osc", "enc", "ent", "obj", "tie"] : ["enc", "ent", "obj", "tie"]} paneles={[
+            ...(orre && oscuros.length ? [{ id: "osc", etiqueta: "Pokémon oscuros",
+              contenido: <OscurosLugar filas={oscuros} juego={orre} /> }] : []),
+            ...(mostrarEncuentros ? [{ id: "enc", etiqueta: "Encuentros",
+              contenido: panel(props, "Encuentros", ficha.encuentros,
+                (filas) => <Encuentros encuentros={filas} juego={clave} />) }] : []),
             { id: "ent", etiqueta: "Entrenadores", contenido: panel(props, "Entrenadores", ficha.entrenadores,
               (filas) => <Entrenadores entrenadores={filas} slug={slug} juego={clave} />) },
             { id: "obj", etiqueta: "Objetos", contenido: panel(props, "Objetos", ficha.objetos,
