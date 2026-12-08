@@ -591,7 +591,7 @@ Sin buscador hasta la #3 y con la navegación limitada a las secciones construid
 
 | Qué | Duración y curva |
 |---|---|
-| Fondo, superficies y acento al cambiar de edición (el cambio de tema es instantáneo para que el texto no pierda contraste) | 400ms `ease` (tokens registrados con `@property`) |
+| Cambio de edición: la página entera (barra, contenido y fondo) se funde en la nueva | 400ms `ease` (View Transitions; sin soporte, cambio instantáneo) |
 | Hover de color y borde (filas, botones, tarjetas) | 150ms |
 | Elevación al pasar el ratón (2–4px) | 200–250ms `cubic-bezier(.2,.8,.2,1)` o `(.22,1,.36,1)` |
 | Zigzag del buscador que se dibuja | 1,1s `cubic-bezier(.22,1,.36,1)` |
@@ -599,7 +599,9 @@ Sin buscador hasta la #3 y con la navegación limitada a las secciones construid
 | Barra de progreso de Capturas | 500ms, misma curva |
 | Cola del logo al pasar el ratón | 300ms (barra), 600ms (portada) |
 
-Nada se mueve solo: todo responde al ratón, al foco o a un cambio de edición. Con `prefers-reduced-motion: reduce`, `c.css` anula todas las transiciones y animaciones (también en `::before` y `::after`), y la portada apaga la capa de color de la pared. Los `transform` no se anulan: los estados de hover saltan sin animar y la estrella de evolución, que se coloca con `transform`, sigue en su sitio. El fundido de los tokens también se anula.
+El cambio de tema es instantáneo.
+
+Nada se mueve solo: todo responde al ratón, al foco o a un cambio de edición. Con `prefers-reduced-motion: reduce`, `c.css` anula todas las transiciones y animaciones (también en `::before` y `::after`), y la portada apaga la capa de color de la pared. Los `transform` no se anulan: los estados de hover saltan sin animar y la estrella de evolución, que se coloca con `transform`, sigue en su sitio. El fundido de página al cambiar de edición también se anula.
 
 ### Modo compañero (alto ≤ 480px)
 

@@ -1,14 +1,6 @@
 /* The Kecleon Chamber · tokens y base.
    Kecleon cambia de color con el entorno: el cuerpo (--ed*) cambia con el juego y su zigzag rojo (--kz) no cambia nunca.
    Epilogue para títulos, Albert Sans para texto, Fragment Mono solo para números de catálogo y cifras. */
-@property --ground{syntax:"<color>";inherits:true;initial-value:#0f1311}
-@property --panel{syntax:"<color>";inherits:true;initial-value:#161b18}
-@property --panel2{syntax:"<color>";inherits:true;initial-value:#1c221f}
-@property --rule{syntax:"<color>";inherits:true;initial-value:#2a322d}
-@property --ed{syntax:"<color>";inherits:true;initial-value:#2a9d68}
-@property --ed-ink{syntax:"<color>";inherits:true;initial-value:#04140c}
-@property --ed-text{syntax:"<color>";inherits:true;initial-value:#6fd3a4}
-@property --ed-wash{syntax:"<color>";inherits:true;initial-value:#1a2d23}
 
 :root{
   --ground:#0f1311;--panel:#161b18;--panel2:#1c221f;--ink:#eef1ee;--mut:#a4ada7;--rule:#2a322d;
@@ -88,11 +80,6 @@
   }
 }
 
-/* Al cambiar de edición, fondo, superficies y acento funden en 400 ms (anulado con prefers-reduced-motion, abajo). */
-:root{transition:--ground .4s ease,--panel .4s ease,--panel2 .4s ease,--rule .4s ease,--ed .4s ease,--ed-ink .4s ease,--ed-text .4s ease,--ed-wash .4s ease}
-/* El cambio de tema es instantáneo. */
-:root[data-sin-fundido]{transition:none}
-
 *{box-sizing:border-box}
 html,body{margin:0}
 body{background:linear-gradient(var(--panel) 0,var(--panel) 32px,var(--ground) 200px) no-repeat,var(--ground);color:var(--ink);font:15px/1.5 var(--text);caret-color:var(--ink);accent-color:var(--ed);scrollbar-color:var(--rule) var(--ground)}
@@ -120,4 +107,11 @@ button{cursor:pointer}
 .state .retry:hover{background:var(--panel2);border-color:var(--mut)}
 .foot{margin:40px 0 0;font-size:13px;color:var(--mut)}
 
-@media (prefers-reduced-motion:reduce){*,::before,::after{transition:none!important;animation:none!important}}
+/* Fundido de página al cambiar de edición. */
+::view-transition-group(pagina-juego),::view-transition-old(pagina-juego),::view-transition-new(pagina-juego){animation-duration:.4s;animation-timing-function:ease}
+::view-transition{pointer-events:none}
+
+@media (prefers-reduced-motion:reduce){
+  *,::before,::after{transition:none!important;animation:none!important}
+  ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
+}

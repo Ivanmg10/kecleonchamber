@@ -22,6 +22,5 @@ function p(){
   m.setAttribute("content",g);
 }
 new MutationObserver(p).observe(r,{attributes:true,attributeFilter:["data-theme","data-ed"]});
-r.addEventListener("transitionend",function(e){if(e.propertyName==="--ground")p()});
 document.addEventListener("DOMContentLoaded",p);addEventListener("load",p);
 if(document.readyState!=="loading")p()})()`

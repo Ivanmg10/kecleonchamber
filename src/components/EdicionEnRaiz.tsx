@@ -1,11 +1,11 @@
 "use client"
 
-import { useEffect } from "react"
+import { useLayoutEffect } from "react"
 import type { ClaveJuego } from "@/lib/juegos"
 
-/** Lleva la edición a `<html data-ed>` al navegar entre juegos; la primera carga la pone el script de inicio. */
+/** Actualiza `<html data-ed>` antes de capturar la nueva vista. El script de inicio cubre la primera carga. */
 export default function EdicionEnRaiz({ juego }: { juego: ClaveJuego }) {
-  useEffect(() => {
+  useLayoutEffect(() => {
     document.documentElement.dataset.ed = juego
   }, [juego])
   return null
