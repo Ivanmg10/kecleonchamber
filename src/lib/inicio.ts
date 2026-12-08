@@ -8,7 +8,7 @@ if(J.indexOf(k)<0){var c=document.cookie.match(/(?:^|; )kc-juego=([^;]*)/);k=c&&
 r.dataset.ed=k;
 var canvas=document.createElement("canvas");
 canvas.width=canvas.height=1;
-var ctx=canvas.getContext("2d");
+var ctx=canvas.getContext("2d",{willReadFrequently:true});
 function hex(n){return ("0"+n.toString(16)).slice(-2)}
 function p(){
   var m=document.querySelector('meta[name="theme-color"]'),g=getComputedStyle(r).getPropertyValue("--ground").trim();

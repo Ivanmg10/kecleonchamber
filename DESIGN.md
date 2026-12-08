@@ -560,7 +560,7 @@ Caja `.state`: borde discontinuo 1,5px `--rule`, radio 10px, `padding: 12px 16px
 Dentro de tablas y tarjetas, «Sin datos en origen» va en línea: píldora discontinua `.nd` (12px `--mut`) o texto centrado `.nd-row`.
 
 Las dos cajas comparten forma y se distinguen por el título. - **Texto original (sin estructurar)** (`.raw`): caja de borde **continuo** (hay dato, en bruto), fondo `--panel`, título «Texto original (sin estructurar)», el texto limpio en párrafos (máx. 70ch) y «{entidad} en {juego}, de WikiDex» con enlace. Prototipo: `c2/estados.html`.
-- **Cargando**: la cabecera de registro vacía, con bloques `.skel` (tinta al 10 %) que laten de 0,55 a 1 de opacidad en 1,6 s; quietos con movimiento reducido. `role="status"` con «Cargando ficha» oculto.
+- **Cargando**: la cabecera, filas y tarjetas conservan la forma de la página, con bloques `--panel2` y un brillo de izquierda a derecha cada 1,2 s. `role="status"`, `aria-busy="true"` y «Cargando…» para lectores de pantalla.
 - **Error al cargar**: `.state` con borde continuo, «No se ha podido cargar esta página», «Comprueba la conexión y vuelve a intentarlo.» y el botón «Reintentar» (44 px).
 
 En la lista de eventos, cada evento enlaza a su ficha, que enseña las fechas de reparto enteras (en el prototipo solo existe la de Mew del aura).
@@ -598,10 +598,12 @@ Sin buscador hasta la #3 y con la navegación limitada a las secciones construid
 | Barra de características | 600ms, misma curva |
 | Barra de progreso de Capturas | 500ms, misma curva |
 | Cola del logo al pasar el ratón | 300ms (barra), 600ms (portada) |
+| Entrada de listas y rejillas | 220ms `cubic-bezier(.22,1,.36,1)`, escalonado 20ms, solo los 30 primeros (Motion) |
+| Brillo de los esqueletos de carga | 1,2s lineal, en bucle mientras carga |
 
 El cambio de tema es instantáneo.
 
-Nada se mueve solo: todo responde al ratón, al foco o a un cambio de edición. Con `prefers-reduced-motion: reduce`, `c.css` anula todas las transiciones y animaciones (también en `::before` y `::after`), y la portada apaga la capa de color de la pared. Los `transform` no se anulan: los estados de hover saltan sin animar y la estrella de evolución, que se coloca con `transform`, sigue en su sitio. El fundido de página al cambiar de edición también se anula.
+Casi nada se mueve solo: todo responde al ratón, al foco o a un cambio de edición, salvo la entrada de las listas y el brillo de los esqueletos de carga (decisión del propietario, 2026-12-08). Con `prefers-reduced-motion: reduce`, `c.css` anula todas las transiciones y animaciones (también en `::before` y `::after`), y la portada apaga la capa de color de la pared. Los `transform` no se anulan: los estados de hover saltan sin animar y la estrella de evolución, que se coloca con `transform`, sigue en su sitio. El fundido de página al cambiar de edición, la entrada de listas y el brillo de los esqueletos también se anulan.
 
 ### Modo compañero (alto ≤ 480px)
 
@@ -652,4 +654,4 @@ Para la AYN Thor (832×412 y 537×412) y el móvil en horizontal. Lo útil en pa
 - **Don't** poner antetítulos sobre los títulos ni barras laterales de color en las cajas.
 - **Don't** usar glifos Unicode como iconos (flechas incluidas): iconos SVG de 24×24 con trazo 2 y extremos redondeados.
 - **Don't** enseñar la imagen de un lugar fuera del juego al que pertenece.
-- **Don't** añadir movimiento que no responda a algo que hace la persona.
+- **Don't** añadir movimiento automático fuera de las excepciones de la sección de movimiento.

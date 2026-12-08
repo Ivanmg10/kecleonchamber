@@ -1,3 +1,4 @@
+import Entrada from "@/components/Entrada"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import AnotarReciente from "@/components/AnotarReciente"
@@ -47,16 +48,16 @@ export default async function PaginaGrupo({ params }: Props) {
       <h1>{titulo}</h1>
       <p className={comun.sub}>{miembros.length} Pokémon hasta la {ORDINALES[gen]} generación. A la derecha, su otro grupo si tiene dos.</p>
       <ul className={s.egm} role="list">
-        {miembros.map((p) => {
+        {miembros.map((p, indice) => {
           const otro = gruposHuevo(p, gen).find((g) => g !== grupo)
           return (
-            <li key={p.slug}>
+            <Entrada como="li" indice={indice} key={p.slug}>
               <Link className={s.pokemon} href={`/${clave}/pokemon/${p.slug}`}>
                 <Sprite src={iconoMenu(p.nacional, clave)} alt="" tam={32} />
                 <span>{p.nombre}</span>
               </Link>
               {otro && <small className={s.ego}><Link href={`${ruta}/${otro}`}>{nombreGrupoHuevo(otro)}</Link></small>}
-            </li>
+            </Entrada>
           )
         })}
       </ul>

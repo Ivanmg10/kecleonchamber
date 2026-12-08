@@ -44,9 +44,9 @@ function MovimientosCaptura({ movimientos, juego, indice }: {
         const datos = mov?.porGen[3]
         const nombreGen = mov?.nombrePorGen[3]
         return mov && datos && !esMarca(datos)
-          ? <TarjetaMovimiento key={i} juego={juego}
+          ? <TarjetaMovimiento indice={i} key={i} juego={juego}
             mov={{ ...datos, slug: mov.slug, nombre: typeof nombreGen === "string" ? nombreGen : nombre }} />
-          : <TarjetaMovimientoSinEnlace key={i} nombre={nombre} oscuro={!slug}
+          : <TarjetaMovimientoSinEnlace indice={i} key={i} nombre={nombre} oscuro={!slug}
             nota={slug ? "Sin datos en origen" : "Movimiento oscuro · Sin datos en origen"} />
       })}
     </ol>
@@ -113,8 +113,8 @@ export default async function PaginaOscuro({ params }: Props) {
         <Bloque titulo="Al purificarlo">
           <ol className={tarjetas.lista} role="list">
             {especiales.map(({ mov, nombre, texto }, i) => mov
-              ? <TarjetaMovimiento key={i} mov={mov} juego={juego} nota={texto} />
-              : <TarjetaMovimientoSinEnlace key={i} nombre={nombre} nota={texto} />)}
+              ? <TarjetaMovimiento indice={i} key={i} mov={mov} juego={juego} nota={texto} />
+              : <TarjetaMovimientoSinEnlace indice={i} key={i} nombre={nombre} nota={texto} />)}
           </ol>
         </Bloque>
       )}

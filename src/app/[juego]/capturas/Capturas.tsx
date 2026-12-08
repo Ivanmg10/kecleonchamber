@@ -1,5 +1,6 @@
 "use client"
 
+import Entrada from "@/components/Entrada"
 import { memo, useEffect, useMemo, useRef, useState, useSyncExternalStore, type MouseEvent, type PointerEvent } from "react"
 import Sprite from "@/components/Sprite"
 import { useMarcas } from "@/components/marcas/MarcasProvider"
@@ -17,15 +18,15 @@ const sinClave = () => false
 // El proveedor actualiza su contexto al aceptar la clave y encolar la primera marca.
 const sinSuscripcion = () => () => {}
 
-const CasillaCaptura = memo(function CasillaCaptura({ fila, juego, capturado }: {
-  fila: FilaCaptura; juego: ClaveJuego; capturado: boolean
+const CasillaCaptura = memo(function CasillaCaptura({ fila, juego, capturado, indice, ciclo }: {
+  fila: FilaCaptura; juego: ClaveJuego; capturado: boolean; indice: number; ciclo: string
 }) {
   return (
-    <button type="button" className={s.cell} data-captura={fila.nacional} aria-pressed={capturado}
+    <Entrada como="button" indice={indice} ciclo={ciclo} type="button" className={s.cell} data-captura={fila.nacional} aria-pressed={capturado}
       aria-label={`${fila.nombre}, número ${fila.numero}`} title={fila.nombre}>
       <Sprite src={spriteJuego(fila.sprite, juego)} respaldo={spriteGenerico(fila.sprite)} alt="" tam={64} className={s.sprite} />
       <span>{numero3(fila.numero)}</span>
-    </button>
+    </Entrada>
   )
 })
 
@@ -139,8 +140,9 @@ export default function Capturas({ juego, region, nacional, regional }: Props) {
         </label>
       </div>
       <div className={s.cells} ref={rejilla} onPointerDown={iniciar} onClick={pulsar} onDragStart={(e) => e.preventDefault()}>
-        {visibles.map((fila) => (
-          <CasillaCaptura key={fila.nacional} fila={fila} juego={juego} capturado={capturas.has(fila.nacional)} />
+        {visibles.map((fila, indice) => (
+          <CasillaCaptura key={fila.nacional} fila={fila} juego={juego} capturado={capturas.has(fila.nacional)}
+            indice={indice} ciclo={`${dex}:${mostrar}:${consulta.trim()}`} />
         ))}
       </div>
       <p className={s.hint}>Pulsa para marcar o desmarcar. Arrastra para marcar varios seguidos.</p>

@@ -1,3 +1,4 @@
+import Entrada from "@/components/Entrada"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import Buscador from "@/components/Buscador"
@@ -76,7 +77,9 @@ export default async function PaginaBuscar({ params, searchParams }: Props) {
               <section key={id} className={s.grupo} aria-labelledby={id}>
                 <h2 id={id}>{titulo}<small>{filas.length}</small></h2>
                 <ul className={s.filas}>
-                  {filas.map((resultado) => <li key={resultado.href}><Fila resultado={resultado} /></li>)}
+                  {filas.map((resultado, indice) => (
+                    <Entrada como="li" indice={indice} ciclo={q} key={resultado.href}><Fila resultado={resultado} /></Entrada>
+                  ))}
                 </ul>
               </section>
             )

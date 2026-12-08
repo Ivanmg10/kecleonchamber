@@ -1,17 +1,19 @@
 import cabecera from "./CabeceraRegistro.module.css"
-import s from "./CargandoRegistro.module.css"
+import { Hueso } from "./Esqueleto"
+import s from "./Esqueleto.module.css"
 
-export default function CargandoRegistro({ texto }: { texto: string }) {
+export default function CargandoRegistro({ mapa = false, numero = true }: { mapa?: boolean; numero?: boolean }) {
   return (
-    <section className={`${cabecera.head} ${s.loading}`} role="status" aria-busy="true">
-      <span className="vh">{texto}</span>
-      <div className={`${cabecera.stage} ${s.stage}`} aria-hidden="true" />
-      <div className={cabecera.main} aria-hidden="true">
-        <span className={`${s.skel} ${s.titulo}`} />
-        <span className={`${s.skel} ${s.sub}`} />
-        <span className={`${s.skel} ${s.chip}`} />
+    <div className={mapa ? `${cabecera.head} ${cabecera.place}` : cabecera.head} aria-hidden="true">
+      <div className={mapa ? `${cabecera.stage} ${cabecera.map}` : cabecera.stage}>
+        <Hueso className={mapa ? s.mapaRegistro : s.escenario} />
       </div>
-      <span className={`${s.skel} ${cabecera.catno} ${s.numero}`} aria-hidden="true" />
-    </section>
+      <div className={cabecera.main}>
+        <Hueso className={s.tituloRegistro} />
+        <Hueso className={s.subRegistro} />
+        <Hueso className={s.chipRegistro} />
+      </div>
+      {numero && <Hueso className={`${cabecera.catno} ${s.numeroRegistro}`} />}
+    </div>
   )
 }

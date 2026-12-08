@@ -1,3 +1,4 @@
+import Entrada from "@/components/Entrada"
 import Link from "next/link"
 import { genDe } from "@data/enJuego"
 import type { Tienda } from "@data/tipos"
@@ -25,11 +26,11 @@ export default function Tiendas({ tiendas, juego }: { tiendas: Tienda[]; juego: 
               const href = enlaceObjeto(slug, juego)
               const titulo = movimientoMt ? `${nombre} · ${nombreMovimientoLugar(movimientoMt, gen, movimientos)}` : nombre
               return (
-                <li key={j}>
+                <Entrada como="li" indice={j} key={j}>
                   <span><Sprite src={img?.src ?? null} respaldo={img?.respaldo} silueta="objeto" alt="" tam={30} /></span>
                   {href ? <Link href={href}>{titulo}</Link> : <span>{titulo}</span>}
                   <span className={s.precio}>{precio !== null && moneda ? formatoPrecio(precio, moneda) : precioTexto}</span>
-                </li>
+                </Entrada>
               )
             })}
           </ul>

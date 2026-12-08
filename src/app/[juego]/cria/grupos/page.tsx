@@ -1,3 +1,4 @@
+import Entrada from "@/components/Entrada"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import { Disponible } from "@/components/Disponible"
@@ -24,8 +25,8 @@ export default async function PaginaGrupos({ params }: Props) {
       <h1>Grupos huevo</h1>
       <p className={comun.sub}>Dos Pokémon pueden criar si comparten grupo. Ditto cría con cualquiera que pueda criar, salvo con otro Ditto.</p>
       <ul className={s.egl} role="list">
-        {[...grupos].map(([grupo, miembros]) => (
-          <li key={grupo}>
+        {[...grupos].map(([grupo, miembros], indice) => (
+          <Entrada como="li" indice={indice} key={grupo}>
             <Link href={`/${clave}/cria/grupos/${grupo}`}>
               <span className={s.egn}>{grupo === "desconocido" ? "No pueden criar" : nombreGrupoHuevo(grupo)}</span>
               <span className={s.egc}>{miembros.length}<span className="vh"> Pokémon</span></span>
@@ -35,7 +36,7 @@ export default async function PaginaGrupos({ params }: Props) {
                 )}
               </span>
             </Link>
-          </li>
+          </Entrada>
         ))}
       </ul>
     </main>
