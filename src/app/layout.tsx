@@ -1,5 +1,7 @@
-import type { Metadata } from "next"
+import type { Metadata, Viewport } from "next"
 import { Albert_Sans, Epilogue, Fragment_Mono } from "next/font/google"
+import InicioCliente from "@/components/InicioCliente"
+import { SCRIPT_INICIO } from "@/lib/inicio"
 import "./globals.css"
 
 const epilogue = Epilogue({ subsets: ["latin"], weight: ["600", "700", "800"], variable: "--font-epilogue", display: "swap" })
@@ -10,8 +12,7 @@ export const metadata: Metadata = {
   title: { default: "The Kecleon Chamber", template: "%s · The Kecleon Chamber" },
 }
 
-/** Aplica el tema guardado antes de pintar, para que no parpadee. */
-const SCRIPT_TEMA = `try{var t=localStorage.getItem("kc:tema");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}`
+export const viewport: Viewport = { themeColor: "#0f1311" }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -22,9 +23,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       suppressHydrationWarning
     >
       <head>
-        <script dangerouslySetInnerHTML={{ __html: SCRIPT_TEMA }} />
+        <script dangerouslySetInnerHTML={{ __html: SCRIPT_INICIO }} />
       </head>
-      <body>{children}</body>
+      <body><InicioCliente />{children}</body>
     </html>
   )
 }

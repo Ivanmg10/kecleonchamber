@@ -20,7 +20,11 @@ export default function BotonTema() {
   )
   function alternar() {
     const tema = claro ? "dark" : "light"
+    // Aplica los fondos al instante para mantener el texto legible al cambiar de tema.
+    raiz().dataset.sinFundido = ""
     raiz().dataset.theme = tema
+    getComputedStyle(raiz()).getPropertyValue("--ground")
+    delete raiz().dataset.sinFundido
     try {
       localStorage.setItem("kc:tema", tema)
     } catch {}
