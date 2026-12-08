@@ -22,6 +22,7 @@ Game Freak, Creatures Inc. ni The Pokémon Company.
 - Repositorio **PokeAPI/sprites** (github.com/PokeAPI/sprites), servido vía
   raw.githubusercontent.com: sprites por juego. Arte de Pokémon: © Nintendo/Creatures
   Inc./GAME FREAK.
+- Los iconos de la pared de la portada (`public/pared/`) son láminas compuestas con `npm run pared:laminas` a partir de los iconos de PokeAPI/sprites (`generation-iii`, `-iv` y `-v/icons`) y se sirven desde la propia web. © Nintendo/Creatures Inc./GAME FREAK.
 - **Pokémon Showdown** (github.com/smogon/pokemon-showdown-client): los símbolos de clase de movimiento (Físico, Especial, Estado), sacados de las insignias de Diamante y Perla. © Nintendo/Creatures Inc./GAME FREAK.
 - Sprites de entrenador: **Pokémon Showdown** (play.pokemonshowdown.com/sprites/trainers),
   propiedad de sus autores y de The Pokémon Company.

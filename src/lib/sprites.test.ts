@@ -1,6 +1,14 @@
 import assert from "node:assert/strict"
 import { test } from "node:test"
-import { iconoMt, iconoObjeto, spriteGenerico, spriteJuego } from "./sprites"
+import { iconoDeGen, iconoMenu, iconoMt, iconoObjeto, spriteGenerico, spriteJuego } from "./sprites"
+
+test("iconoDeGen elige el juego de iconos por generación", () => {
+  assert.match(iconoDeGen(25, 1), /\/generation-iii\/icons\/25\.png$/)
+  assert.match(iconoDeGen(384, 3), /\/generation-iii\/icons\/384\.png$/)
+  assert.match(iconoDeGen(483, 4), /\/generation-iv\/icons\/483\.png$/)
+  assert.match(iconoDeGen(643, 5), /\/generation-v\/icons\/643\.png$/)
+  assert.equal(iconoDeGen(25, 1), iconoMenu(25, "amarillo"))
+})
 
 test("las rutas de sprites respetan el juego y las variantes", () => {
   assert.match(spriteJuego("4", "rojo"), /\/generation-i\/red-blue\/transparent\/4\.png$/)
