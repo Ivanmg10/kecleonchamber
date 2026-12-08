@@ -8,8 +8,7 @@ import ObtencionObjeto from "@/components/ObtencionObjeto"
 import Sprite from "@/components/Sprite"
 import { fichaObjeto, fichaPokemon, indicePokemon, indicePorSlug, objetosPorSlug, tablaMt } from "@/lib/datos"
 import { esClaveJuego, JUEGOS, nombreJuego } from "@/lib/juegos"
-import { codigoEnJuego, esCodigoMaquina, evolucionesDeObjeto } from "@/lib/objeto"
-import { iconoObjeto } from "@/lib/sprites"
+import { codigoEnJuego, esCodigoMaquina, evolucionesDeObjeto, imagenObjeto } from "@/lib/objeto"
 import s from "./page.module.css"
 
 type Props = { params: Promise<{ juego: string; slug: string }> }
@@ -40,7 +39,7 @@ export default async function PaginaObjeto({ params }: Props) {
 
   const edicion = nombreJuego(juego)
   const { nombre, sprite, categoria, descripcion, notas } = objeto
-  const icono = sprite ? iconoObjeto(sprite) : null
+  const img = imagenObjeto({ sprite, mt: objeto.mt?.codigo }, juego)
   const evoluciones = sprite
     ? evolucionesDeObjeto(sprite, juego, () => indicePokemon().map((p) => fichaPokemon(p.slug)), indicePorSlug())
     : []
@@ -49,10 +48,10 @@ export default async function PaginaObjeto({ params }: Props) {
     <main className={s.page}>
       <Disponible juegos={indice.juegos} />
       <AnotarReciente reciente={{
-        juego, href: `/${juego}/objetos/${slug}`, nombre, icono: icono ?? "lugar",
+        juego, href: `/${juego}/objetos/${slug}`, nombre, icono: img?.src ?? "lugar",
       }} />
       <CabeceraRegistro variante="item" titulo={nombre} secundaria={categoria ?? "Objeto"} datos={[]}
-        escenario={icono ? <Sprite src={icono} alt="" tam={120} /> : <span className={`px-miss ${s.hueco}`} aria-hidden="true" />} />
+        escenario={<Sprite src={img?.src ?? null} respaldo={img?.respaldo} silueta="objeto" alt="" tam={120} />} />
       <Bloque titulo={`Dónde se consigue en ${edicion}`}>
         <ObtencionObjeto objeto={objeto} juego={juego} />
       </Bloque>
@@ -69,7 +68,7 @@ export default async function PaginaObjeto({ params }: Props) {
           </div>
         </Bloque>
       )}
-      <p className="foot">Datos: WikiDex (CC BY-SA 3.0). Sprites: PokeAPI (los de objetos, de la quinta generación).</p>
+      <p className="foot">Datos: WikiDex (CC BY-SA 3.0). Sprites: PokeAPI.</p>
     </main>
   )
 }

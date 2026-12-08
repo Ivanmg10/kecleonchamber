@@ -32,6 +32,7 @@ export interface Encuentro {
 export interface ObjetoEnLugar {
   slug: string | null
   nombre: string
+  sprite: string | null
   descripcion: string
   oculto: boolean
   cantidad: number | null
@@ -44,6 +45,7 @@ export type Moneda = "pm" | "pb" | "pv" | "fichas"
 export interface ArticuloTienda {
   slug: string | null
   nombre: string
+  sprite: string | null
   precio: number | null
   moneda: Moneda | null
   precioTexto: string

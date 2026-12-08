@@ -4,6 +4,7 @@ import { registrar } from "./gate"
 import { registrarLugares } from "./lugares/gate-lugares"
 import { registrarObjetos } from "./objetos/gate-objetos"
 import { registrarPokemon } from "./pokemon/gate-pokemon"
+import { registrarSprites } from "./sprites/gate-sprites"
 
 function duplicados(valores: string[]): string[] {
   return valores.filter((v, i) => valores.indexOf(v) !== i)
@@ -35,4 +36,5 @@ export function registrarComprobaciones(dirData?: string): void {
   registrarLugares(dirData)
   registrarEventos(dirData)
   registrarObjetos(dirData)
+  registrarSprites(dirData)
 }

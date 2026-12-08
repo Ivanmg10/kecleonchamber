@@ -154,7 +154,7 @@ Lugares: 592
 ## Entrenadores descartados por Pokémon fuera de Gen I–V (7)
 
 - Ciudad Carmín: entrenador «Rika (revancha)» descartado por un Pokémon fuera de Gen I–V: «Ninetales de Alola»
-- Cueva Celeste: entrenador «Verde (personaje)Verde» descartado por un Pokémon fuera de Gen I–V: «Mega-Blastoise»
+- Cueva Celeste: entrenador «Verde (personaje)» descartado por un Pokémon fuera de Gen I–V: «Mega-Blastoise»
 - Malvalona Gourmet: entrenador «Señorita aroma Margarita» descartado por un Pokémon fuera de Gen I–V: «Gogoat»
 - Mansión Batalla: entrenador «Dama del Combate Meridia» descartado por un Pokémon fuera de Gen I–V: «Dragalge»
 - Mansión Batalla: entrenador «Dama del Combate Aurora» descartado por un Pokémon fuera de Gen I–V: «Klefki»

@@ -6,6 +6,10 @@ import type { Plantilla, Seccion } from "../wikitext"
 import { CABECERAS_OBJETO, CABECERAS_TIENDA, juegosDeTitulo, nombreYEnlace, precioDe } from "./comun"
 import type { ContextoLugar } from "./comun"
 
+type FilaObjeto = Omit<ObjetoEnLugar, "sprite">
+type FilaArticulo = Omit<ArticuloTienda, "sprite">
+type TiendaLeida = Omit<Tienda, "articulos"> & { articulos: FilaArticulo[] }
+
 export function* seccionesConJuegos(wikitexto: string, ctx: ContextoLugar) {
   const seccionesPagina = secciones(wikitexto)
   const ruta: { seccion: Seccion; juegos: ClaveJuego[] | null }[] = []
@@ -101,8 +105,8 @@ function agregar<T>(mapa: Map<ClaveJuego, T[]>, juego: ClaveJuego, fila: T): voi
   else mapa.set(juego, [fila])
 }
 
-export function leerObjetos(wikitexto: string, ctx: ContextoLugar): Map<ClaveJuego, ObjetoEnLugar[]> {
-  const resultado = new Map<ClaveJuego, ObjetoEnLugar[]>()
+export function leerObjetos(wikitexto: string, ctx: ContextoLugar): Map<ClaveJuego, FilaObjeto[]> {
+  const resultado = new Map<ClaveJuego, FilaObjeto[]>()
   for (const { cuerpo, titulo, juegos } of seccionesConJuegos(wikitexto, ctx)) {
     if (juegos?.length === 0) continue
     for (const { filas } of bloques(cuerpo, CABECERAS_OBJETO)) {
@@ -116,7 +120,7 @@ export function leerObjetos(wikitexto: string, ctx: ContextoLugar): Map<ClaveJue
         if (!ediciones.length) continue
         const extraLimpio = normalizar(limpiar(extra))
         const cantidad = /[x×]\s*(\d+)/.exec(extraLimpio)?.[1]
-        const objeto: ObjetoEnLugar = {
+        const objeto: FilaObjeto = {
           ...identificarObjeto(crudo, extra),
           descripcion,
           oculto: /ocult[oa]/.test(normalizar(descripcion)),
@@ -130,11 +134,11 @@ export function leerObjetos(wikitexto: string, ctx: ContextoLugar): Map<ClaveJue
   return resultado
 }
 
-export function leerTiendas(wikitexto: string, ctx: ContextoLugar): Map<ClaveJuego, Tienda[]> {
-  const resultado = new Map<ClaveJuego, Tienda[]>()
+export function leerTiendas(wikitexto: string, ctx: ContextoLugar): Map<ClaveJuego, TiendaLeida[]> {
+  const resultado = new Map<ClaveJuego, TiendaLeida[]>()
   for (const { cuerpo, titulo, juegos } of seccionesConJuegos(wikitexto, ctx)) {
     if (juegos?.length === 0) continue
-    const tiendasEtiqueta = new Map<ClaveJuego, Tienda>()
+    const tiendasEtiqueta = new Map<ClaveJuego, TiendaLeida>()
     const etiquetas = cuerpo.matchAll(/^;([^\r\n]+)/gm)
     let etiqueta = etiquetas.next().value
     let nombreTienda = limpiar(titulo)
@@ -152,7 +156,7 @@ export function leerTiendas(wikitexto: string, ctx: ContextoLugar): Map<ClaveJue
         if (!ediciones.length) continue
         const [crudo = "", precioCrudo = "", extra = ""] = fila.posicionales
         const { precio, moneda, texto: precioTexto } = precioDe(precioCrudo)
-        const articulo: ArticuloTienda = {
+        const articulo: FilaArticulo = {
           ...identificarObjeto(crudo, extra), precio, moneda, precioTexto, categoria,
         }
         for (const juego of ediciones) {

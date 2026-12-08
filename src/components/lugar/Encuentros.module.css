@@ -12,7 +12,7 @@
 .m-pesca { --banda: var(--m-pesca) }
 .m-buceo { --banda: var(--m-buceo) }
 .mx th.meth { width: 56px; padding: 10px 8px; text-align: center; vertical-align: top; border-right: 1px solid var(--rule) }
-.meth :global(.ic), .meth :global(.px), .meth :global(.px-miss) { display: block; margin: 0 auto 2px }
+.meth :global(.ic), .meth :global(.px), .meth :global(.px-miss), .meth :global(.sil) { display: block; margin: 0 auto 2px }
 .sp { display: flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 600 }
 .lv { font: 13px var(--mono); color: var(--mut) }
 .enc1 .pr { width: 40% }

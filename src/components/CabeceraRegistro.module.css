@@ -8,7 +8,7 @@
   position:relative; display:grid; place-items:center; width:160px; height:160px;
   border-radius:var(--r-lg);
 }
-.stage > :global(.px), .stage > :global(.px-miss) { max-width:100%; max-height:100% }
+.stage > :global(.px), .stage > :global(.px-miss), .stage > :global(.sil) { max-width:100%; max-height:100% }
 .dex {
   border:1px solid color-mix(in srgb,var(--ed) 40%,transparent);
   background:radial-gradient(circle at 50% 42%,color-mix(in srgb,var(--ed) 26%,transparent),transparent 68%),

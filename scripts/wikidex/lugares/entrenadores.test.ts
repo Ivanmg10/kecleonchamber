@@ -13,6 +13,21 @@ const contexto = (titulo: string, region: keyof typeof REGION_JUEGOS): ContextoL
   titulo, juegosDelLugar: REGION_JUEGOS[region], resolverPokemon: slug, resolverMovimiento: slug, avisos: [],
 })
 
+test("Entrenador con {{!}} conserva la clase a la izquierda y el nombre de su parámetro", () => {
+  const casos = [
+    ["Escolar{{!}}Rey Gourmet", "Gastro", "Escolar", "Gastro"],
+    ["Investigador{{!}}Doctor Cífer", "Klots", "Investigador", "Klots"],
+    ["Juaco{{!}}Miembro Cepo Juaco", "", "Juaco", null],
+    ["Golka{{!}}Jefe Cepo Golka", "", "Golka", null],
+  ] as const
+  for (const [crudo, nombreCrudo, clase, nombre] of casos) {
+    const plantilla = `{{TE/Entrenador|Entrenador=${crudo}|Nombre=${nombreCrudo}|P1=Pikachu}}`
+    const entrenador = leerEntrenadores(plantilla, contexto("Ruta 1", "kanto")).get("rojo")?.[0]
+    assert.equal(entrenador?.clase, clase)
+    assert.equal(entrenador?.nombre, nombre)
+  }
+})
+
 test("Brock es líder en Rojo y Azul y conserva equipo y ganancias", () => {
   const entrenadores = leerEntrenadores(
     fixture("Gimnasio_de_Ciudad_Plateada"), contexto("Gimnasio de Ciudad Plateada", "kanto"),

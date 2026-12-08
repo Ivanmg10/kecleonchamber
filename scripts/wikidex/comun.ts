@@ -196,6 +196,24 @@ export function tablas(wikitexto: string, clase: string): { inicio: number; cabe
 
 export type Resolver = (nombre: string) => string | null
 
+const ESPERAS_REINTENTO = [5000, 10000, 20000]
+
+export async function descargarTexto(
+  url: string, agente: string, peticion: typeof fetch = fetch,
+  dormir = (ms: number) => new Promise<void>((r) => setTimeout(r, ms)),
+): Promise<string> {
+  for (let intento = 0; ; intento++) {
+    try {
+      const respuesta = await peticion(url, { headers: { "User-Agent": agente } })
+      if (!respuesta.ok) throw new Error(`HTTP ${respuesta.status}`)
+      return await respuesta.text()
+    } catch (e) {
+      if (intento >= ESPERAS_REINTENTO.length) throw e
+      await dormir(ESPERAS_REINTENTO[intento])
+    }
+  }
+}
+
 export async function escribirAtomico(archivo: string, texto: string): Promise<void> {
   await mkdir(path.dirname(archivo), { recursive: true })
   const temporal = `${archivo}.tmp`

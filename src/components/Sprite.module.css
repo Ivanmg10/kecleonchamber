@@ -1,1 +1,4 @@
 .sprite { width:var(--tam); height:var(--tam); object-fit:contain; vertical-align:middle }
+.sil { display:inline-grid; place-items:center; flex:none; width:var(--tam); height:var(--tam); background:color-mix(in srgb, var(--ink) 7%, transparent); border-radius:var(--r-sm); color:var(--mut) }
+.sil :global(.ic) { width:var(--ic); height:var(--ic) }
+.sil :global(.ic) * { vector-effect:non-scaling-stroke }

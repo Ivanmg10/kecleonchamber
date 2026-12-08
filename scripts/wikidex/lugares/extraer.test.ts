@@ -149,8 +149,12 @@ test("extrae las fixtures sin peticiones, compacta bloques y borra los JSON sobr
   }
 
   const aliasObjetos = new Map([["pokeball", "poke-ball"]])
+  const sprites = new Map([["Poción", "potion"]])
   await writeFile(path.join(dirData, "objetos.json"), '[{"slug":"poke-ball"}]')
-  await extraerLugares({ dirData, dirInforme, dirPublic, sinImagenes: true, cliente, paginas, listas, categorias, aliasObjetos })
+  await extraerLugares({
+    dirData, dirInforme, dirPublic, sinImagenes: true, cliente, paginas, listas, categorias, aliasObjetos,
+    spriteObjeto: (nombre) => sprites.get(nombre) ?? null,
+  })
 
   async function leer<T>(archivo: string): Promise<T> {
     return JSON.parse(await readFile(path.join(dirData, archivo), "utf8")) as T
@@ -185,6 +189,7 @@ test("extrae las fixtures sin peticiones, compacta bloques y borra los JSON sobr
   assert(Array.isArray(objetosRuta))
   assert.equal(objetosRuta.find(({ nombre }) => nombre === "Poké Ball")?.slug, "poke-ball")
   assert.equal(objetosRuta.find(({ nombre }) => nombre === "Poción")?.slug, null)
+  assert.equal(objetosRuta.find(({ nombre }) => nombre === "Poción")?.sprite, "potion")
   const ciudad = await leer<Lugar>("lugares/ciudad-plateada.json")
   const tiendas = enJuego(ciudad.tiendas, "rojo")
   assert(Array.isArray(tiendas))
@@ -276,7 +281,7 @@ test("una página ausente conserva los JSON y el índice de la extracción anter
   for (const [archivo, contenido] of anteriores) await writeFile(path.join(dirData, archivo), contenido)
 
   await assert.rejects(
-    extraerLugares({ dirData, dirInforme, dirPublic, sinImagenes: true, cliente, paginas, listas, categorias }),
+    extraerLugares({ dirData, dirInforme, dirPublic, sinImagenes: true, cliente, paginas, listas, categorias, spriteObjeto: () => null }),
     /Faltan 1 .*Ruta 29/,
   )
   for (const [archivo, contenido] of anteriores) {

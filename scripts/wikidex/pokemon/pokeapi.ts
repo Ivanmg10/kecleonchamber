@@ -3,7 +3,7 @@ import path from "node:path"
 import type { ClaveJuego } from "../../../data/juegos"
 import type { Tipo } from "../../../data/tipos"
 import { DIR_CACHE, USER_AGENT } from "../client"
-import { normalizar } from "../comun"
+import { descargarTexto, normalizar } from "../comun"
 
 export const ARCHIVOS = [
   "version_groups", "pokemon", "pokemon_forms", "pokemon_form_names", "pokemon_species", "pokemon_stats",
@@ -14,7 +14,6 @@ export type Archivo = (typeof ARCHIVOS)[number]
 
 const URL_BASE = "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv"
 const MS_ENTRE_DESCARGAS = 2000
-const ESPERAS_REINTENTO = [5000, 10000, 20000]
 const DIR_POKEAPI = path.join(DIR_CACHE, "pokeapi")
 
 export async function descargarCsv(
@@ -29,17 +28,8 @@ export async function descargarCsv(
     const destino = path.join(dir, `${nombre}.csv`)
     if (await existe(destino)) continue
     if (bajados > 0) await dormir(MS_ENTRE_DESCARGAS)
-    let texto: string | null = null
-    for (let intento = 0; texto === null; intento++) {
-      try {
-        const r = await peticion(`${URL_BASE}/${nombre}.csv`, { headers: { "User-Agent": USER_AGENT } })
-        if (!r.ok) throw new Error(`HTTP ${r.status}`)
-        texto = await r.text()
-      } catch (e) {
-        if (intento >= ESPERAS_REINTENTO.length) throw new Error(`No se pudo bajar ${nombre}.csv: ${(e as Error).message}`)
-        await dormir(ESPERAS_REINTENTO[intento])
-      }
-    }
+    const texto = await descargarTexto(`${URL_BASE}/${nombre}.csv`, USER_AGENT, peticion, dormir)
+      .catch((e: Error) => { throw new Error(`No se pudo bajar ${nombre}.csv: ${e.message}`) })
     await writeFile(destino + ".tmp", texto, "utf8")
     await rename(destino + ".tmp", destino)
     bajados++
@@ -112,14 +102,34 @@ export interface PokeApi {
   formaPorIdentificador: Map<string, Fila>
   /** pokemon_form_names: id de forma → idioma → form_name. */
   nombresForma: Map<number, Map<number, string>>
-  /** Nombres de item_names en idioma 7 y alias de WikiDex, normalizados → items.identifier. */
+  /** Nombres de item_names en idioma 7, normalizados → items.identifier. */
   objetoPorNombre: Map<string, string>
+  /** Nombres de item_names en idioma 9, normalizados → items.identifier. */
+  objetoPorNombreIngles: Map<string, string>
   /** pokemon_dex_numbers: "especie:pokedex" → número. */
   numerosRegionales: Map<string, number>
 }
 
-const ALIAS_OBJETOS_WIKIDEX = {
-  "revestimiento metalico": "metal-coat",
+const ALIAS_OBJETOS_WIKIDEX = new Map([
+  ["revestimiento metalico", "metal-coat"],
+  ["squirgadera", "squirt-bottle"],
+  ["gran griseosfera", "griseous-orb"],
+])
+
+function nombresDeObjetos(nombres: Fila[], identificadores: Map<string, string>, idioma: string): Map<string, string> {
+  const ids = new Map<string, number>()
+  const sprites = new Map<string, string>()
+  for (const fila of nombres) {
+    if (fila.local_language_id !== idioma) continue
+    const sprite = identificadores.get(fila.item_id)
+    if (!sprite) continue
+    const nombre = normalizar(fila.name)
+    const id = Number(fila.item_id)
+    if (id >= (ids.get(nombre) ?? Infinity)) continue
+    ids.set(nombre, id)
+    sprites.set(nombre, sprite)
+  }
+  return sprites
 }
 
 export async function cargarPokeApi(dir: string = DIR_POKEAPI): Promise<PokeApi> {
@@ -134,11 +144,6 @@ export async function cargarPokeApi(dir: string = DIR_POKEAPI): Promise<PokeApi>
     nombresForma.get(id)!.set(Number(f.local_language_id), f.form_name)
   }
   const identificadorObjeto = new Map(tablas.items.map((f) => [f.id, f.identifier]))
-  const objetoPorNombre = new Map(Object.entries(ALIAS_OBJETOS_WIKIDEX))
-  for (const f of tablas.item_names) {
-    const identificador = identificadorObjeto.get(f.item_id)
-    if (f.local_language_id === "7" && identificador) objetoPorNombre.set(normalizar(f.name), identificador)
-  }
   const numerosRegionales = new Map(tablas.pokemon_dex_numbers.map((f) => [f.species_id + ":" + f.pokedex_id, Number(f.pokedex_number)]))
   return {
     tablas,
@@ -147,7 +152,8 @@ export async function cargarPokeApi(dir: string = DIR_POKEAPI): Promise<PokeApi>
     pokemonPorIdentificador: new Map(tablas.pokemon.map((f) => [f.identifier, f])),
     formaPorIdentificador: new Map(tablas.pokemon_forms.map((f) => [f.identifier, f])),
     nombresForma,
-    objetoPorNombre,
+    objetoPorNombre: nombresDeObjetos(tablas.item_names, identificadorObjeto, "7"),
+    objetoPorNombreIngles: nombresDeObjetos(tablas.item_names, identificadorObjeto, "9"),
     numerosRegionales,
   }
 }
@@ -209,7 +215,15 @@ export function variantes(api: PokeApi, nacional: number): { nombre: string; spr
 }
 
 export function spriteObjeto(api: PokeApi, nombreEs: string): string | null {
-  return api.objetoPorNombre.get(normalizar(nombreEs)) ?? null
+  const nombre = normalizar(nombreEs)
+  return ALIAS_OBJETOS_WIKIDEX.get(nombre)
+    ?? api.objetoPorNombre.get(nombre)
+    ?? api.objetoPorNombre.get(`baya ${nombre}`)
+    ?? null
+}
+
+export function spriteObjetoIngles(api: PokeApi, nombreIngles: string): string | null {
+  return api.objetoPorNombreIngles.get(normalizar(nombreIngles)) ?? null
 }
 
 /** pokedex_id de PokeAPI que corresponde a la pokédex regional de cada juego. */

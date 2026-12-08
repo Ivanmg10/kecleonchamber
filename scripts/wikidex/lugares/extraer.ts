@@ -2,7 +2,7 @@ import { mkdir, readdir, readFile, stat, unlink } from "node:fs/promises"
 import path from "node:path"
 import { JUEGOS_PRINCIPALES, esMarca, genDe } from "../../../data/enJuego"
 import type { ClaveJuego } from "../../../data/juegos"
-import type { Lugar, LugarIndice, Movimiento, PokemonIndice, PorJuego, Region, TipoLugar } from "../../../data/tipos"
+import type { Lugar, LugarIndice, Movimiento, ObjetoEnLugar, PokemonIndice, PorJuego, Region, Tienda, TipoLugar } from "../../../data/tipos"
 import { crearCliente, normalizarTitulo } from "../client"
 import type { Cliente, PaginaCache } from "../client"
 import { escribirAtomico, json, limpiar, nombres, normalizar, slug } from "../comun"
@@ -12,6 +12,7 @@ import type { Entidad } from "../listas"
 import { renderMuestra } from "../muestra"
 import { resolverObjeto } from "../objetos/alias"
 import { cargarAliasObjetos } from "../objetos/catalogo"
+import { cargarPokeApi, spriteObjeto } from "../pokemon/pokeapi"
 import { enlaces, plantillas, plantillasLlamadas, secciones } from "../wikitext"
 import { CATEGORIAS_LUGAR, JUEGOS_AURA, REGION_JUEGOS, juegosDeRegiones, juegosDeTitulo, juegosMasAntiguos, regionDeCategoria, tipoDeCategoria } from "./comun"
 import type { ContextoLugar } from "./comun"
@@ -32,6 +33,7 @@ export interface OpcionesExtraccionLugares {
   categorias?: Record<string, string[]>
   paginas?: Map<string, PaginaCache>
   aliasObjetos?: Map<string, string>
+  spriteObjeto?: (nombre: string) => string | null
 }
 
 const REGIONES = Object.keys(REGION_JUEGOS) as Region[]
@@ -371,8 +373,12 @@ export async function extraerLugares(op: OpcionesExtraccionLugares = {}): Promis
     const ctx: ContextoLugar = { titulo, ...resolutores, juegosDelLugar, avisos }
     const textoBloques = juegosDelLugar.length ? wikitext : ""
     const encuentros = leerEncuentros(textoBloques, ctx)
-    const objetos = leerObjetos(textoBloques, ctx)
-    const tiendas = leerTiendas(textoBloques, ctx)
+    const objetos = new Map<ClaveJuego, ObjetoEnLugar[]>([...leerObjetos(textoBloques, ctx)].map(([juego, filas]) =>
+      [juego, filas.map((fila) => ({ ...fila, sprite: null }))]))
+    const tiendas = new Map<ClaveJuego, Tienda[]>([...leerTiendas(textoBloques, ctx)].map(([juego, filas]) =>
+      [juego, filas.map((tienda) => ({
+        ...tienda, articulos: tienda.articulos.map((fila) => ({ ...fila, sprite: null })),
+      }))]))
     const entrenadores = leerEntrenadores(textoBloques, {
       ...ctx,
       resolverMovimiento: (nombre) => {
@@ -428,7 +434,16 @@ export async function extraerLugares(op: OpcionesExtraccionLugares = {}): Promis
     ...Object.values(tiendas).flatMap((bloque) => Array.isArray(bloque) ? bloque.flatMap(({ articulos }) => articulos) : []),
   ])
   const alias = op.aliasObjetos ?? (await cargarAliasObjetos(cliente, filasObjeto.map(({ nombre }) => nombre))).alias
-  for (const fila of new Set(filasObjeto)) fila.slug = resolverObjeto(alias, fila)
+  let buscarSprite = op.spriteObjeto
+  for (const fila of new Set(filasObjeto)) {
+    fila.slug = resolverObjeto(alias, fila)
+    if (fila.slug !== null) continue
+    if (buscarSprite === undefined) {
+      const api = await cargarPokeApi()
+      buscarSprite = (nombre) => spriteObjeto(api, nombre)
+    }
+    fila.sprite = buscarSprite(fila.nombre)
+  }
   for (const fila of filasObjeto) {
     if (fila.slug !== null) objetosResueltos++
     else objetosSinResolver.set(fila.nombre, (objetosSinResolver.get(fila.nombre) ?? 0) + 1)

@@ -11,10 +11,10 @@ import { nombreJuego, type ClaveJuego } from "@/lib/juegos"
 import { claveMarca, enlaceObjeto } from "@/lib/lugar"
 import s from "./ObjetosLugar.module.css"
 
-type Objeto = ObjetoEnLugar & { sprite: string | null }
+type Objeto = Omit<ObjetoEnLugar, "sprite"> & { sprite: { src: string; respaldo: string } | null }
 
 function Tarjeta({ objeto, marca, juego }: { objeto: Objeto; marca: string; juego: ClaveJuego }) {
-  const { nombre, cantidad, descripcion, slug, sprite, oculto, recurrente, movimientoMt } = objeto
+  const { nombre, cantidad, descripcion, slug, sprite: img, oculto, recurrente, movimientoMt } = objeto
   const id = useId()
   const titulo = cantidad !== null && cantidad !== 1 ? `${nombre} ×${cantidad}` : nombre
   const href = enlaceObjeto(slug, juego)
@@ -46,7 +46,9 @@ function Tarjeta({ objeto, marca, juego }: { objeto: Objeto; marca: string; jueg
   return (
     <div ref={tarjeta} className={`${s.it} ${recortado ? s.clamped : ""} ${recogido ? s.done : ""}`}
       tabIndex={recortado ? 0 : undefined} aria-describedby={recortado ? id : undefined}>
-      <span className={s.sprite}>{sprite && <Sprite src={sprite} alt="" tam={30} />}</span>
+      <span className={s.sprite}>
+        <Sprite src={img?.src ?? null} respaldo={img?.respaldo} silueta="objeto" alt="" tam={30} />
+      </span>
       <div className={s.texto}>
         <span className={s.t} ref={textoTitulo}>{href ? <Link href={href}>{titulo}</Link> : titulo}</span>
         <span className={s.w} ref={textoDescripcion}>{descripcion}</span>

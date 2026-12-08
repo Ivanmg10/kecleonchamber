@@ -15,6 +15,7 @@ const TRAZADOS = {
   ),
   lugar: <path d="M12 3v18M12 5h7l2 2.5-2 2.5h-7M12 12H5l-2 2.5L5 17h7" />,
   objeto: <><path d="M6 8h12l-1 12H7z" /><path d="M9 8V6a3 3 0 0 1 6 0v2" /></>,
+  entrenador: <><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8" /></>,
   mt: <><circle cx="12" cy="12" r="8" /><circle cx="12" cy="12" r="2.5" /></>,
   movimiento: <path d="M13 3 5 14h6l-1 7 8-11h-6z" />,
   hierbaOscura: <path d="M2 20h20M4.5 20c0-5-1-9-2.5-12M8 20c0-6 0-11 2-15M11.5 20c0-5 1-9 3-12M15 20c0-6 1-11 4-14M18.5 20c0-4 1-7 3-9M6.5 20c.5-3 1.5-5 3-6.5M13.5 20c.3-3 1.3-5.5 3-7" />,

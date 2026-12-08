@@ -57,5 +57,6 @@ export const spriteJuego = (sprite: string, k: ClaveJuego): string =>
 export const spriteGenerico = (sprite: string): string => `${SPR}/pokemon/${sprite}.png`
 
 export const iconoObjeto = (sprite: string): string => `${SPR}/items/gen5/${sprite}.png`
+export const respaldoObjeto = (sprite: string): string => `${SPR}/items/${sprite}.png`
 
 export const iconoMt = (tipo: Tipo): string => iconoObjeto(`tm-${TIPOS_MT[tipo]}`)

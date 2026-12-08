@@ -104,7 +104,7 @@ export function leerEntrenadores(wikitexto: string, ctx: ContextoLugar): Map<Cla
       const ediciones = candidatos.filter((edicion) => ctx.juegosDelLugar.includes(edicion)
         && (juego !== null || marca === null || marca.includes(edicion)))
       if (!ediciones.length) continue
-      const clase = limpiar(nombrados.Entrenador ?? "")
+      const clase = limpiar((nombrados.Entrenador ?? "").split("{{!}}", 1)[0])
       const nombre = limpiar(nombrados.Nombre ?? "") || null
       const equipo = leerEquipo(nombrados, ctx, [clase, nombre].filter(Boolean).join(" "))
       if (equipo === null) continue

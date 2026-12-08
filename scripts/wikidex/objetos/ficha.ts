@@ -1,7 +1,7 @@
 import { JUEGOS_PRINCIPALES, genDe } from "../../../data/enJuego"
 import type { ClaveGen, Gen, GrupoMt, MtJson, MtObjeto, Objeto } from "../../../data/tipos"
 import { juegosDeMarca, limpiar, nombres, numero, slug } from "../comun"
-import { spriteObjeto } from "../pokemon/pokeapi"
+import { spriteObjeto, spriteObjetoIngles } from "../pokemon/pokeapi"
 import type { PokeApi } from "../pokemon/pokeapi"
 import { enlaces, normalizarNombrePlantilla, plantillas, secciones } from "../wikitext"
 
@@ -54,15 +54,18 @@ export function leerFicha(
         }
   const nombre = nombresFicha.nombre.replace(sufijoObjeto, "")
   const hispano = nombresFicha.hispano?.replace(sufijoObjeto, "") ?? null
+  const nombreIngles = limpiar(campos["nombreinglés"] ?? "") || null
   const introduccion = wikitexto.slice(fin, secciones(wikitexto).find((seccion) => seccion.nivel >= 2)?.inicio)
   const descripcion = introduccion
     .split(/\r?\n(?:[ \t]*\r?\n)+/).map(limpiar).find(Boolean) ?? ""
   return {
     titulo, nombre, nombreHispano: hispano, generacion, descripcion,
     slugBase: slugObjeto(titulo, nombre),
-    nombreIngles: limpiar(campos["nombreinglés"] ?? "") || null,
+    nombreIngles,
     categoria: codigo ? tipo.toUpperCase() : limpiar(campos.grupo ?? "") || limpiar(campos.grupoA ?? "") || null,
-    sprite: spriteObjeto(api, nombre) ?? (hispano ? spriteObjeto(api, hispano) : null),
+    sprite: spriteObjeto(api, nombre)
+      ?? (hispano ? spriteObjeto(api, hispano) : null)
+      ?? (nombreIngles ? spriteObjetoIngles(api, nombreIngles) : null),
   }
 }
 

@@ -23,8 +23,8 @@ import { fichaLugar, indiceLugares, indiceMovimientos, lugaresPorSlug, objetosPo
 import { esClaveJuego, juego, nombreJuego, type ClaveJuego } from "@/lib/juegos"
 import { lugaresDe, nombreMovimientoLugar, numeroRuta } from "@/lib/lugar"
 import { TIPOS_LUGAR } from "@/lib/nombres"
+import { imagenObjeto } from "@/lib/objeto"
 import { catalogoOscuros, esJuegoOscuros } from "@/lib/oscuros"
-import { iconoObjeto } from "@/lib/sprites"
 import s from "./page.module.css"
 
 type Props = { params: Promise<{ juego: string; slug: string }> }
@@ -97,10 +97,10 @@ function objetosConSprite(filas: ObjetoEnLugar[], clave: ClaveJuego) {
   const movimientos = indiceMovimientos()
   const gen = genDe(clave)
   return filas.map((fila) => {
-    const sprite = fila.slug && objetos.get(fila.slug)?.sprite
+    const objeto = fila.slug ? objetos.get(fila.slug) : { sprite: fila.sprite }
     return {
       ...fila,
-      sprite: sprite ? iconoObjeto(sprite) : null,
+      sprite: imagenObjeto(objeto, clave),
       movimientoMt: fila.movimientoMt && nombreMovimientoLugar(fila.movimientoMt, gen, movimientos),
     }
   })
@@ -151,7 +151,7 @@ export default async function PaginaLugar({ params }: Props) {
               (filas) => <Tiendas tiendas={filas} juego={clave} />) },
           ]} />
         </div>
-        <p className="foot">Datos: WikiDex (CC BY-SA 3.0). Sprites: PokeAPI (los de objetos, de la quinta generación).
+        <p className="foot">Datos: WikiDex (CC BY-SA 3.0). Sprites: PokeAPI.
           {" "}Entrenadores: Pokémon Showdown.</p>
       </article>
     </main>

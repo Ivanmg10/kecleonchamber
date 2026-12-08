@@ -5,8 +5,8 @@ import { indiceObjetos } from "@/lib/datos"
 import type { ClaveJuego } from "@/lib/juegos"
 import type { TarjetaEvo, VistaEvo } from "@/lib/pokemon"
 import { numero3 } from "@/lib/nombres"
-import { slugObjetoPorSprite } from "@/lib/objeto"
-import { iconoObjeto, spriteGenerico, spriteJuego } from "@/lib/sprites"
+import { imagenObjeto, slugObjetoPorSprite } from "@/lib/objeto"
+import { spriteGenerico, spriteJuego } from "@/lib/sprites"
 import ChipTipo from "./ChipTipo"
 import Icono from "./Icono"
 import Sprite from "./Sprite"
@@ -30,10 +30,11 @@ function Tarjeta({ tarjeta, juego, actual }: Omit<Props, "vista"> & { tarjeta: T
 
 function Requisito({ condicion, juego }: { condicion: Condicion; juego: ClaveJuego }) {
   const { objeto, momento, texto } = condicion
+  const img = imagenObjeto(objeto, juego)
   const slug = objeto?.sprite ? slugObjetoPorSprite(objeto.sprite, juego, indiceObjetos()) : null
   const contenido = (
     <small className={s.condicion}>
-      {objeto?.sprite && <Sprite src={iconoObjeto(objeto.sprite)} alt="" tam={30} />}
+      {objeto && <Sprite src={img?.src ?? null} respaldo={img?.respaldo} silueta="objeto" alt="" tam={30} />}
       {momento && (
         <span className={s.momento} role="img" aria-label={momento === "dia" ? "Día" : "Noche"}>
           <Icono nombre={momento === "dia" ? "sol" : "luna"} />
