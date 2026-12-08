@@ -3,6 +3,10 @@ import type { NextConfig } from "next"
 const nextConfig: NextConfig = {
   agentRules: false,
   allowedDevOrigins: ["192.168.1.43", "localhost"],
+  // Las láminas llevan la versión en la ruta y por eso pueden ser immutable.
+  async headers() {
+    return [{ source: "/pared/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] }]
+  },
   outputFileTracingIncludes: {
     "/api/buscar": ["./data/pokemon/**/*", "./data/lugares/**/*", "./data/*.json"],
     "/[juego]/buscar": ["./data/pokemon/**/*", "./data/lugares/**/*", "./data/*.json"],

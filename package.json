@@ -10,7 +10,8 @@
     "test": "node --import tsx --test \"src/**/*.test.ts\" \"scripts/wikidex/**/*.test.ts\"",
     "test:data": "node --import tsx --test \"scripts/wikidex/**/*.test.ts\"",
     "data:wikidex": "tsx scripts/wikidex/cli.ts",
-    "db:migrar": "tsx --env-file=.env.local scripts/db.ts"
+    "db:migrar": "tsx --env-file=.env.local scripts/db.ts",
+    "pared:laminas": "tsx scripts/pared.ts"
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.2.2",
@@ -24,6 +25,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
+    "sharp": "0.35.6",
     "tsx": "^4.22.4",
     "typescript": "^5"
   }

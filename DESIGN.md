@@ -525,6 +525,7 @@ La cámara de Kecleon: los Pokémon de la generación están escondidos en la pa
   - silueta (`ghost`): `brightness(0) invert(1)` al 5,5 % en oscuro, `brightness(0)` al 8 % en claro;
   - color (`seen`): enmascarada con un círculo de 150px que sigue al puntero (`--x`, `--y`).
   - Una máscara elíptica deja el centro limpio para el contenido.
+- **Carga:** los iconos salen de una lámina por generación (`public/pared/v1/gen-N.png`, `npm run pared:laminas`) con caché de un año. La pared está oculta hasta que su lámina ha cargado y entonces entra entera con un fundido de 400 ms; sin fundido con `prefers-reduced-motion` y, sin JavaScript, sin pared.
 - **Puerta** (centrada, máx. 760px): la cola del logo a 96px en `--ed` (gira −12° al pasar el ratón), h1 «The Kecleon Chamber», el buscador grande y la navegación: Pokédex, Lugares, Objetos, Movimientos, Eventos, Orre, Capturas, Cría, en 500 `--mut`; al pasar el ratón o con foco pasan a 800 `--ink` sin mover el resto (el ancho en negrita se reserva con un `::after` invisible).
 - La capa de color se apaga con el panel de juegos o el de Recientes abierto (`#games-panel`, `#recent-panel`) y con `prefers-reduced-motion`.
 - **Compañero:** sin pared, sin logo, sin h1 ni navegación: el buscador a 20px.

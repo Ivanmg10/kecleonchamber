@@ -19,6 +19,7 @@ Una referencia de Gen I–V organizada por juego (rutas, Pokémon, objetos, MT, 
 | `npm test` | Tests de `src/` y de `scripts/wikidex/` |
 | `npm run db:migrar` | Crea la tabla `marcas` en Neon (lee `.env.local`) |
 | `npm run data:wikidex` | Extractor de WikiDex (`scripts/wikidex/`) |
+| `npm run pared:laminas` | Genera las láminas de iconos de la pared de la portada en `public/pared/` (si cambian, sube `VERSION_LAMINAS` en `src/lib/pared.ts`) |
 
 La comprobación de tipos es `npx tsc --noEmit`.
 

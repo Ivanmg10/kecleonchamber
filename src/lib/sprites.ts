@@ -1,16 +1,19 @@
-import type { Tipo } from "@data/tipos"
+import type { Gen, Tipo } from "@data/tipos"
 import { juego, type ClaveJuego } from "./juegos"
 
 const SPR = "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites"
 
-/** Generación del icono de menú: IV para los juegos de gen 4 (Battle Revolution incluido), V para los de gen 5 y III para el resto. */
-function generacionIcono(k: ClaveJuego): "iii" | "iv" | "v" {
-  const { gen } = juego(k)
+/** Juego de iconos de menú: IV para la gen 4, V para la gen 5 y III para las gen 1 a 3. */
+function generacionIcono(gen: Gen): "iii" | "iv" | "v" {
   return gen === 4 ? "iv" : gen === 5 ? "v" : "iii"
 }
 
+/** Icono de menú del Pokémon `n` con los iconos de la generación `gen`. */
+export const iconoDeGen = (n: number, gen: Gen): string =>
+  `${SPR}/pokemon/versions/generation-${generacionIcono(gen)}/icons/${n}.png`
+
 export const iconoMenu = (n: number, k: ClaveJuego): string =>
-  `${SPR}/pokemon/versions/generation-${generacionIcono(k)}/icons/${n}.png`
+  iconoDeGen(n, juego(k).gen)
 
 /** Icono del panel de juegos (se pinta a 40×30). */
 export const iconoPanel = (n: number): string => `${SPR}/pokemon/versions/generation-vii/icons/${n}.png`
