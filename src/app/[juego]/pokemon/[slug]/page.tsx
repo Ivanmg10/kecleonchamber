@@ -224,7 +224,7 @@ export default async function PaginaPokemon({ params }: Props) {
           { id: "mov", etiqueta: "Movimientos", contenido: <MovimientosPokemon ficha={ficha} clave={clave} /> },
         ]} />
         <p className="foot">
-          Datos: WikiDex (CC BY-SA 3.0). Sprites: PokeAPI (los de objetos, de la quinta generación).
+          Datos: WikiDex (CC BY-SA 3.0). Sprites: PokeAPI.
           {" "}Insignias de clase: las de Diamante y Perla, vía Pokémon Showdown.
           {gen <= 3 && " En las tres primeras generaciones la clase física o especial depende del tipo."}
           {(clave === "colosseum" || clave === "xd") && " Sprites de Esmeralda: PokeAPI no tiene los de este juego."}

@@ -1,7 +1,9 @@
 import { enJuego, esMarca, genDe, grupoMt } from "@data/enJuego"
 import type { Marca, MtJson, Objeto, ObjetoIndice, Pokemon, PokemonIndice, ViaObjeto } from "@data/tipos"
+import { indiceMovimientos, tablaMt } from "./datos"
 import type { ClaveJuego } from "./juegos"
 import { evolucionEn, existeEn, type VistaEvo } from "./pokemon"
+import { iconoMt, iconoObjeto, respaldoObjeto } from "./sprites"
 
 export const esCodigoMaquina = (slug: string) => /^m[to]\d+$/.test(slug)
 
@@ -39,6 +41,20 @@ export function codigoEnJuego(slug: string, k: ClaveJuego, mt: MtJson): { codigo
   const grupo = grupoMt(k)
   const par = grupo && mt[grupo].find(([codigo]) => codigo.toLowerCase() === slug)
   return par ? { codigo: par[0], movimiento: par[1] } : null
+}
+
+export function imagenObjeto(
+  o: { sprite: string | null; mt?: string | null } | null | undefined, k: ClaveJuego,
+): { src: string; respaldo: string } | null {
+  if (o?.mt) {
+    const maquina = codigoEnJuego(o.mt.toLowerCase(), k, tablaMt())
+    const datos = maquina && indiceMovimientos().get(maquina.movimiento)?.porGen[genDe(k)]
+    if (datos && !esMarca(datos)) {
+      const icono = iconoMt(datos.tipo)
+      return { src: icono, respaldo: icono }
+    }
+  }
+  return o?.sprite ? { src: iconoObjeto(o.sprite), respaldo: respaldoObjeto(o.sprite) } : null
 }
 
 export function slugObjetoPorSprite(sprite: string, k: ClaveJuego, indice: ObjetoIndice[]): string | null {

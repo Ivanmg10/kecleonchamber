@@ -19,6 +19,14 @@ test("Misty usa el sprite base en Rojo y una clase desconocida no tiene sprite",
   assert.equal(spriteEntrenador("Clase desconocida", "rojo"), null)
 })
 
+test("Pokéabu (hombre) usa el sprite de tercera generación en Esmeralda", () => {
+  assert.match(spriteEntrenador("Pokéabu (hombre)", "esmeralda")?.src ?? "", /\/expert-gen3\.png$/)
+})
+
+test("Adte. Cífer (hombre) no tiene sprite en XD", () => {
+  assert.equal(spriteEntrenador("Adte. Cífer (hombre)", "xd"), null)
+})
+
 const DIR_LUGARES = path.join(__dirname, "../../data/lugares")
 const lugares = readdirSync(DIR_LUGARES).filter((archivo) => archivo.endsWith(".json"))
   .map((archivo) => JSON.parse(readFileSync(path.join(DIR_LUGARES, archivo), "utf8")) as Lugar)

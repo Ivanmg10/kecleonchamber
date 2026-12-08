@@ -96,7 +96,7 @@ export default async function PaginaMaquina({ params }: Props) {
       {icono && <AnotarReciente reciente={{ juego, href: `/${juego}/mt/${slug}`, nombre: codigo, icono }} />}
       <CabeceraRegistro variante="item" tipo={tipo} titulo={codigo}
         secundaria={`Máquina ${rotulo === "MT" ? "técnica" : "oculta"} · enseña ${nombre}`}
-        escenario={icono ? <Sprite src={icono} alt="" tam={120} /> : <span className={`px-miss ${s.hueco}`} aria-hidden="true" />}
+        escenario={<Sprite src={icono ?? null} silueta="objeto" alt="" tam={120} />}
         chips={tipo && <ChipTipo tipo={tipo} />} datos={datos}
         numero={numero} rotuloNumero={rotulo} ariaNumero={`${rotulo} ${numero}`} />
       <Bloque titulo={`Dónde se consigue en ${edicion}`}>

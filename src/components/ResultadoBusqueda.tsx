@@ -29,7 +29,7 @@ export function MiniaturaResultado({ resultado, tam, className }: {
   return (
     <span className={className} aria-hidden="true">
       {imagen
-        ? <Sprite src={imagen} respaldo={respaldo} alt="" tam={tam} />
+        ? <Sprite src={imagen} respaldo={respaldo} silueta={tipo === "objeto" ? "objeto" : undefined} alt="" tam={tam} />
         : tipo !== "pokemon" && tipo !== "oscuro" && <Icono nombre={tipo} />}
     </span>
   )

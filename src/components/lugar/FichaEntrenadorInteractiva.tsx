@@ -11,12 +11,11 @@ import { cifra } from "@/lib/nombres"
 import s from "./FichaEntrenador.module.css"
 
 type Imagen = { src: string; respaldo?: string }
-type Miembro = PokemonDeEntrenador & { sprite: Imagen | null; spriteObjeto: string | null }
+type Miembro = PokemonDeEntrenador & { sprite: Imagen | null; spriteObjeto: Imagen | null }
 const ABRIR_POPOVER = "kc:entrenador-popover"
 
-function SpriteFicha({ imagen, tam }: { imagen: Imagen | null; tam: number }) {
-  return imagen ? <Sprite {...imagen} alt="" tam={tam} /> :
-    <span className="px-miss" style={{ width: tam, height: tam }} title="Sin sprite" aria-hidden="true" />
+function SpriteFicha({ sprite }: { sprite: Imagen | null }) {
+  return <Sprite src={sprite?.src ?? null} respaldo={sprite?.respaldo} silueta="entrenador" alt="" tam={80} />
 }
 
 export default function FichaEntrenadorInteractiva({ entrenador, equipo, clave, juego, nota, sprite }: {
@@ -70,7 +69,7 @@ export default function FichaEntrenadorInteractiva({ entrenador, equipo, clave, 
 
   return (
     <article className={`${s.tr} ${abierto ? s.abierta : ""} ${vencido ? s.done : ""}`}>
-      <span className={s.who}><SpriteFicha imagen={sprite} tam={80} /></span>
+      <span className={s.who}><SpriteFicha sprite={sprite} /></span>
       <div className={s["tr-top"]}>
         <div>
           <span className={nombre ? s.cls : s.t}>{clase}</span>
@@ -114,7 +113,7 @@ export default function FichaEntrenadorInteractiva({ entrenador, equipo, clave, 
                   if (visible && (!raton || abierto.fijo)) setAbierto(null)
                   else abrir(i, raton ? "fijo" : "normal")
                 }}>
-                <SpriteFicha imagen={miembro.sprite} tam={64} />
+                <Sprite src={miembro.sprite?.src ?? null} respaldo={miembro.sprite?.respaldo} alt="" tam={64} />
                 <span>{nivel}{sexo && <em>{sexo}</em>}</span>
               </button>
               <div id={pop} className={s.pop} hidden={!visible}>
@@ -130,7 +129,8 @@ export default function FichaEntrenadorInteractiva({ entrenador, equipo, clave, 
                 {miembro.habilidad && <p>Habilidad: {miembro.habilidad}</p>}
                 {miembro.objeto && (
                   <p>Lleva: {miembro.objeto}
-                    {miembro.spriteObjeto && <Sprite src={miembro.spriteObjeto} alt="" tam={30} />}
+                    <Sprite src={miembro.spriteObjeto?.src ?? null} respaldo={miembro.spriteObjeto?.respaldo}
+                      silueta="objeto" alt="" tam={30} />
                   </p>
                 )}
               </div>

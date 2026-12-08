@@ -2,7 +2,26 @@ import assert from "node:assert/strict"
 import { test } from "node:test"
 import { genDe } from "@data/enJuego"
 import { fichaObjeto, fichaPokemon, indiceMovimientos, indiceObjetos, indicePokemon, indicePorSlug, tablaMt } from "./datos"
-import { codigoEnJuego, evolucionaCon, maquinasDe, slugObjetoPorSprite, viasDeObjeto } from "./objeto"
+import { codigoEnJuego, evolucionaCon, imagenObjeto, maquinasDe, slugObjetoPorSprite, viasDeObjeto } from "./objeto"
+
+test("la MT44 de Esmeralda usa el disco psíquico", () => {
+  const imagen = imagenObjeto({ sprite: "tm44", mt: "MT44" }, "esmeralda")
+  assert.ok(imagen)
+  assert.match(imagen.src, /\/items\/gen5\/tm-psychic\.png$/)
+  assert.equal(imagen.respaldo, imagen.src)
+})
+
+test("la Poké Ball usa el sprite de gen5 con respaldo en items", () => {
+  const imagen = imagenObjeto({ sprite: "poke-ball" }, "esmeralda")
+  assert.ok(imagen)
+  assert.match(imagen.src, /\/items\/gen5\/poke-ball\.png$/)
+  assert.match(imagen.respaldo, /\/items\/poke-ball\.png$/)
+})
+
+test("un objeto sin sprite o ausente no tiene imagen", () => {
+  assert.equal(imagenObjeto({ sprite: null }, "esmeralda"), null)
+  assert.equal(imagenObjeto(null, "esmeralda"), null)
+})
 
 test("Esmeralda tiene 50 MT y 8 MO, y Colosseum no tiene grupo", () => {
   const mt = tablaMt()

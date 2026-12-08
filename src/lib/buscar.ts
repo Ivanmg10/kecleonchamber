@@ -9,9 +9,9 @@ import { existeEn, REGIONES, repartidoEn } from "./eventos"
 import { MAX_NACIONAL, nombreJuego, type ClaveJuego } from "./juegos"
 import { lugarDeObtencion } from "./lugar"
 import { CLASES, METODOS, REGIONES_LUGAR, TIPOS, TIPOS_LUGAR } from "./nombres"
-import { codigoEnJuego } from "./objeto"
+import { codigoEnJuego, imagenObjeto } from "./objeto"
 import { catalogoOscuros, esJuegoOscuros, nombreEntrenador } from "./oscuros"
-import { iconoObjeto, spriteGenerico, spriteJuego } from "./sprites"
+import { spriteGenerico, spriteJuego } from "./sprites"
 import { compactar, consultaValida, limpiarTexto, normalizar } from "./texto"
 
 export type TipoResultado = "pokemon" | "lugar" | "objeto" | "mt" | "movimiento" | "evento" | "oscuro"
@@ -215,7 +215,11 @@ export function aResultado(k: ClaveJuego, e: Entrada, maxVias?: number): Resulta
     case "objeto": {
       const objeto = objetosPorSlug().get(slug)
       resultado.resumen = [objeto?.categoria ?? "Objeto"]
-      if (objeto?.sprite) resultado.imagen = iconoObjeto(objeto.sprite)
+      const img = imagenObjeto(objeto, k)
+      if (img) {
+        resultado.imagen = img.src
+        resultado.respaldo = img.respaldo
+      }
       break
     }
     case "mt": {

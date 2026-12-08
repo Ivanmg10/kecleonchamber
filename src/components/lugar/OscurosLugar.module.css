@@ -6,7 +6,7 @@
 .mx tbody th { font-weight: 600; white-space: nowrap }
 .plain th, .plain td { text-align: left }
 .sp { display: flex; align-items: center; gap: 8px; min-height: 44px }
-.sp :global(.px), .sp :global(.px-miss) { flex-shrink: 0 }
+.sp :global(.px), .sp :global(.px-miss), .sp :global(.sil) { flex-shrink: 0 }
 .mono { font-family: var(--mono) }
 .mut { color: var(--mut) }
 .mv-shadow { color: #ef8a80 }
