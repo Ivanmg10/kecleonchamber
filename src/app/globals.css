@@ -1,9 +1,18 @@
 /* The Kecleon Chamber · tokens y base.
    Kecleon cambia de color con el entorno: el cuerpo (--ed*) cambia con el juego y su zigzag rojo (--kz) no cambia nunca.
    Epilogue para títulos, Albert Sans para texto, Fragment Mono solo para números de catálogo y cifras. */
+@property --ground{syntax:"<color>";inherits:true;initial-value:#0f1311}
+@property --panel{syntax:"<color>";inherits:true;initial-value:#161b18}
+@property --panel2{syntax:"<color>";inherits:true;initial-value:#1c221f}
+@property --rule{syntax:"<color>";inherits:true;initial-value:#2a322d}
+@property --ed{syntax:"<color>";inherits:true;initial-value:#2a9d68}
+@property --ed-ink{syntax:"<color>";inherits:true;initial-value:#04140c}
+@property --ed-text{syntax:"<color>";inherits:true;initial-value:#6fd3a4}
+@property --ed-wash{syntax:"<color>";inherits:true;initial-value:#1a2d23}
+
 :root{
   --ground:#0f1311;--panel:#161b18;--panel2:#1c221f;--ink:#eef1ee;--mut:#a4ada7;--rule:#2a322d;
-  --ed:#2a9d68;--ed-ink:#04140c;--ed-text:#6fd3a4;--ed-wash:#16291f;
+  --ed:#2a9d68;--ed-ink:#04140c;--ed-text:#6fd3a4;--ed-wash:#1a2d23;
   --diff:#e3b04b;--diff-wash:#2e2512;
   --kz:#e0524a;--r-sm:6px;--r:10px;--r-lg:14px;
   --head:var(--font-epilogue),system-ui,sans-serif;--text:var(--font-albert),system-ui,sans-serif;--mono:var(--font-fragment),ui-monospace,monospace;
@@ -17,50 +26,72 @@
 :root[data-theme="light"]{--m-buceo:color-mix(in oklab,#1c3f8f 18%,var(--panel))}
 
 /* Colores de las 23 ediciones. Esmeralda es el valor por defecto de :root y no necesita bloque. */
-[data-ed="rubi"]{--ed:#dc555b;--ed-ink:#1c0405;--ed-text:#ff9196;--ed-wash:#2c1416}
-[data-ed="zafiro"]{--ed:#4a7fd6;--ed-ink:#040a18;--ed-text:#93b6ff;--ed-wash:#121e33}
-[data-ed="rojofuego"]{--ed:#e0653f;--ed-ink:#1a0803;--ed-text:#ff9e7e;--ed-wash:#2c1810}
-[data-ed="verdehoja"]{--ed:#5fa83a;--ed-ink:#081204;--ed-text:#a6dc83;--ed-wash:#18260f}
-[data-ed="colosseum"]{--ed:#c08a3e;--ed-ink:#1a1004;--ed-text:#e8b86a;--ed-wash:#2a2014}
-[data-ed="xd"]{--ed:#4f7fb8;--ed-ink:#050c16;--ed-text:#8fb6e6;--ed-wash:#152031}
-[data-ed="rojo"]{--ed:#d95446;--ed-ink:#210503;--ed-text:#feb5aa;--ed-wash:#341915}
-[data-ed="azul"]{--ed:#288dd4;--ed-ink:#001120;--ed-text:#9cd1fe;--ed-wash:#0d2436}
-[data-ed="amarillo"]{--ed:#e5c226;--ed-ink:#140f00;--ed-text:#e1ca72;--ed-wash:#282105}
-[data-ed="oro"]{--ed:#dea645;--ed-ink:#170d00;--ed-text:#ebc486;--ed-wash:#2d1f05}
-[data-ed="plata"]{--ed:#7b8895;--ed-ink:#0b1015;--ed-text:#c2ccd6;--ed-wash:#1f2226}
-[data-ed="cristal"]{--ed:#0a999f;--ed-ink:#001314;--ed-text:#8cdade;--ed-wash:#052729}
-[data-ed="diamante"]{--ed:#4790b3;--ed-ink:#01121b;--ed-text:#a2d3ed;--ed-wash:#11242e}
-[data-ed="perla"]{--ed:#bd687d;--ed-ink:#20050c;--ed-text:#f7b6c4;--ed-wash:#31191f}
-[data-ed="platino"]{--ed:#91856b;--ed-ink:#130f06;--ed-text:#d3cab6;--ed-wash:#25211a}
-[data-ed="heartgold"]{--ed:#e09036;--ed-ink:#1a0b00;--ed-text:#f7be86;--ed-wash:#301d08}
-[data-ed="soulsilver"]{--ed:#698c9b;--ed-ink:#051117;--ed-text:#b6cfda;--ed-wash:#1a2327}
-[data-ed="negro"]{--ed:#81878d;--ed-ink:#0e1012;--ed-text:#c7cbd0;--ed-wash:#202224}
-[data-ed="blanco"]{--ed:#8c857f;--ed-ink:#110f0d;--ed-text:#cfc9c5;--ed-wash:#232120}
-[data-ed="negro2"]{--ed:#5d8ea2;--ed-ink:#011219;--ed-text:#aed1df;--ed-wash:#172429}
-[data-ed="blanco2"]{--ed:#ae785a;--ed-ink:#1d0901;--ed-text:#eac1ab;--ed-wash:#2d1e15}
-[data-ed="battle-revolution"]{--ed:#6a88b0;--ed-ink:#05101e;--ed-text:#b6cdeb;--ed-wash:#1a222d}
-[data-theme="light"] [data-ed="rubi"]{--ed-ink:#ffffff;--ed:#b8282f;--ed-text:#a3222a;--ed-wash:#f8e3e4}
-[data-theme="light"] [data-ed="zafiro"]{--ed-ink:#ffffff;--ed:#2756a6;--ed-text:#2756a6;--ed-wash:#e2e9f6}
-[data-theme="light"] [data-ed="rojofuego"]{--ed-ink:#ffffff;--ed:#c2401f;--ed-text:#a8361a;--ed-wash:#fae6df}
-[data-theme="light"] [data-ed="verdehoja"]{--ed-ink:#ffffff;--ed:#3f7f22;--ed-text:#356b1c;--ed-wash:#e6f1df}
-[data-theme="light"] [data-ed="colosseum"]{--ed:#8f5f17;--ed-ink:#fff;--ed-text:#7a4f10;--ed-wash:#f6ecdc}
-[data-theme="light"] [data-ed="xd"]{--ed:#2f5f99;--ed-ink:#fff;--ed-text:#2a5489;--ed-wash:#e3ebf5}
-[data-theme="light"] [data-ed="rojo"]{--ed:#b63328;--ed-ink:#ffffff;--ed-text:#a52018;--ed-wash:#ffebe8}
-[data-theme="light"] [data-ed="azul"]{--ed:#036eae;--ed-ink:#ffffff;--ed-text:#015f98;--ed-wash:#e4f2fe}
-[data-theme="light"] [data-ed="amarillo"]{--ed:#7c6702;--ed-ink:#ffffff;--ed-text:#6c5901;--ed-wash:#f6f0da}
-[data-theme="light"] [data-ed="oro"]{--ed:#8b6001;--ed-ink:#ffffff;--ed-text:#785305;--ed-wash:#fceeda}
-[data-theme="light"] [data-ed="plata"]{--ed:#5e6a77;--ed-ink:#ffffff;--ed-text:#505c69;--ed-wash:#edf0f4}
-[data-theme="light"] [data-ed="cristal"]{--ed:#02787d;--ed-ink:#ffffff;--ed-text:#08686c;--ed-wash:#dcf6f7}
-[data-theme="light"] [data-ed="diamante"]{--ed:#267194;--ed-ink:#ffffff;--ed-text:#116384;--ed-wash:#e2f3fd}
-[data-theme="light"] [data-ed="perla"]{--ed:#9c4b60;--ed-ink:#ffffff;--ed-text:#8c3d52;--ed-wash:#feebee}
-[data-theme="light"] [data-ed="platino"]{--ed:#74674f;--ed-ink:#ffffff;--ed-text:#655941;--ed-wash:#f3f0e9}
-[data-theme="light"] [data-ed="heartgold"]{--ed:#965802;--ed-ink:#ffffff;--ed-text:#824c03;--ed-wash:#ffeddc}
-[data-theme="light"] [data-ed="soulsilver"]{--ed:#4c6f7d;--ed-ink:#ffffff;--ed-text:#3e606e;--ed-wash:#e9f2f6}
-[data-theme="light"] [data-ed="negro"]{--ed:#646970;--ed-ink:#ffffff;--ed-text:#565b62;--ed-wash:#eff0f2}
-[data-theme="light"] [data-ed="blanco"]{--ed:#6e6762;--ed-ink:#ffffff;--ed-text:#605954;--ed-wash:#f2f0ee}
-[data-theme="light"] [data-ed="negro2"]{--ed:#407083;--ed-ink:#ffffff;--ed-text:#326274;--ed-wash:#e6f3f8}
-[data-theme="light"] [data-ed="blanco2"]{--ed:#8e5b3d;--ed-ink:#ffffff;--ed-text:#7f4d30;--ed-wash:#fcede5}
-[data-theme="light"] [data-ed="battle-revolution"]{--ed:#4e6b91;--ed-ink:#ffffff;--ed-text:#405c82;--ed-wash:#e9f1fc}
+:root[data-ed="rubi"]{--ed:#dc555b;--ed-ink:#1c0405;--ed-text:#ff9196;--ed-wash:#301819}
+:root[data-ed="zafiro"]{--ed:#4a7fd6;--ed-ink:#040a18;--ed-text:#93b6ff;--ed-wash:#152237}
+:root[data-ed="rojofuego"]{--ed:#e0653f;--ed-ink:#1a0803;--ed-text:#ff9e7e;--ed-wash:#301c13}
+:root[data-ed="verdehoja"]{--ed:#5fa83a;--ed-ink:#081204;--ed-text:#a6dc83;--ed-wash:#1c2a13}
+:root[data-ed="colosseum"]{--ed:#c08a3e;--ed-ink:#1a1004;--ed-text:#e8b86a;--ed-wash:#2e2417}
+:root[data-ed="xd"]{--ed:#9a76d4;--ed-ink:#120b1e;--ed-text:#cdb7f6;--ed-wash:#292038}
+:root[data-ed="rojo"]{--ed:#d95446;--ed-ink:#210503;--ed-text:#feb5aa;--ed-wash:#381d18}
+:root[data-ed="azul"]{--ed:#288dd4;--ed-ink:#001120;--ed-text:#9cd1fe;--ed-wash:#11283a}
+:root[data-ed="amarillo"]{--ed:#e5c226;--ed-ink:#140f00;--ed-text:#e1ca72;--ed-wash:#2c2508}
+:root[data-ed="oro"]{--ed:#dea645;--ed-ink:#170d00;--ed-text:#ebc486;--ed-wash:#312308}
+:root[data-ed="plata"]{--ed:#7b8895;--ed-ink:#0b1015;--ed-text:#c2ccd6;--ed-wash:#23262a}
+:root[data-ed="cristal"]{--ed:#0a999f;--ed-ink:#001314;--ed-text:#8cdade;--ed-wash:#092b2d}
+:root[data-ed="diamante"]{--ed:#4790b3;--ed-ink:#01121b;--ed-text:#a2d3ed;--ed-wash:#152832}
+:root[data-ed="perla"]{--ed:#bd687d;--ed-ink:#20050c;--ed-text:#f7b6c4;--ed-wash:#351d23}
+:root[data-ed="platino"]{--ed:#91856b;--ed-ink:#130f06;--ed-text:#d3cab6;--ed-wash:#29251e}
+:root[data-ed="heartgold"]{--ed:#e09036;--ed-ink:#1a0b00;--ed-text:#f7be86;--ed-wash:#34210c}
+:root[data-ed="soulsilver"]{--ed:#698c9b;--ed-ink:#051117;--ed-text:#b6cfda;--ed-wash:#1e272b}
+:root[data-ed="negro"]{--ed:#81878d;--ed-ink:#0e1012;--ed-text:#c7cbd0;--ed-wash:#242628}
+:root[data-ed="blanco"]{--ed:#8c857f;--ed-ink:#110f0d;--ed-text:#cfc9c5;--ed-wash:#272524}
+:root[data-ed="negro2"]{--ed:#5d8ea2;--ed-ink:#011219;--ed-text:#aed1df;--ed-wash:#1b282d}
+:root[data-ed="blanco2"]{--ed:#ae785a;--ed-ink:#1d0901;--ed-text:#eac1ab;--ed-wash:#312218}
+:root[data-ed="battle-revolution"]{--ed:#6a88b0;--ed-ink:#05101e;--ed-text:#b6cdeb;--ed-wash:#1e2631}
+:root[data-theme="light"][data-ed="rubi"]{--ed-ink:#ffffff;--ed:#b8282f;--ed-text:#a3222a;--ed-wash:#f8e3e4}
+:root[data-theme="light"][data-ed="zafiro"]{--ed-ink:#ffffff;--ed:#2756a6;--ed-text:#2756a6;--ed-wash:#e2e9f6}
+:root[data-theme="light"][data-ed="rojofuego"]{--ed-ink:#ffffff;--ed:#c2401f;--ed-text:#a8361a;--ed-wash:#fae6df}
+:root[data-theme="light"][data-ed="verdehoja"]{--ed-ink:#ffffff;--ed:#3f7f22;--ed-text:#356b1c;--ed-wash:#e6f1df}
+:root[data-theme="light"][data-ed="colosseum"]{--ed:#8f5f17;--ed-ink:#fff;--ed-text:#7a4f10;--ed-wash:#f6ecdc}
+:root[data-theme="light"][data-ed="xd"]{--ed:#7b50b9;--ed-ink:#fff;--ed-text:#6941a1;--ed-wash:#f1ebfd}
+:root[data-theme="light"][data-ed="rojo"]{--ed:#b63328;--ed-ink:#ffffff;--ed-text:#a52018;--ed-wash:#ffebe8}
+:root[data-theme="light"][data-ed="azul"]{--ed:#036eae;--ed-ink:#ffffff;--ed-text:#015f98;--ed-wash:#e4f2fe}
+:root[data-theme="light"][data-ed="amarillo"]{--ed:#7c6702;--ed-ink:#ffffff;--ed-text:#6c5901;--ed-wash:#f6f0da}
+:root[data-theme="light"][data-ed="oro"]{--ed:#8b6001;--ed-ink:#ffffff;--ed-text:#785305;--ed-wash:#fceeda}
+:root[data-theme="light"][data-ed="plata"]{--ed:#5e6a77;--ed-ink:#ffffff;--ed-text:#505c69;--ed-wash:#edf0f4}
+:root[data-theme="light"][data-ed="cristal"]{--ed:#02787d;--ed-ink:#ffffff;--ed-text:#08686c;--ed-wash:#dcf6f7}
+:root[data-theme="light"][data-ed="diamante"]{--ed:#267194;--ed-ink:#ffffff;--ed-text:#116384;--ed-wash:#e2f3fd}
+:root[data-theme="light"][data-ed="perla"]{--ed:#9c4b60;--ed-ink:#ffffff;--ed-text:#8c3d52;--ed-wash:#feebee}
+:root[data-theme="light"][data-ed="platino"]{--ed:#74674f;--ed-ink:#ffffff;--ed-text:#655941;--ed-wash:#f3f0e9}
+:root[data-theme="light"][data-ed="heartgold"]{--ed:#965802;--ed-ink:#ffffff;--ed-text:#824c03;--ed-wash:#ffeddc}
+:root[data-theme="light"][data-ed="soulsilver"]{--ed:#4c6f7d;--ed-ink:#ffffff;--ed-text:#3e606e;--ed-wash:#e9f2f6}
+:root[data-theme="light"][data-ed="negro"]{--ed:#646970;--ed-ink:#ffffff;--ed-text:#565b62;--ed-wash:#eff0f2}
+:root[data-theme="light"][data-ed="blanco"]{--ed:#6e6762;--ed-ink:#ffffff;--ed-text:#605954;--ed-wash:#f2f0ee}
+:root[data-theme="light"][data-ed="negro2"]{--ed:#407083;--ed-ink:#ffffff;--ed-text:#326274;--ed-wash:#e6f3f8}
+:root[data-theme="light"][data-ed="blanco2"]{--ed:#8e5b3d;--ed-ink:#ffffff;--ed-text:#7f4d30;--ed-wash:#fcede5}
+:root[data-theme="light"][data-ed="battle-revolution"]{--ed:#4e6b91;--ed-ink:#ffffff;--ed-text:#405c82;--ed-wash:#e9f1fc}
+
+/* Superficies teñidas con la edición (#17): la luminosidad del neutro y el croma de --ed por un factor.
+   Sin sintaxis de color relativo se quedan los neutros de arriba. */
+@supports (color: oklab(from red l a b)){
+  :root{
+    --ground:oklab(from var(--ed) 0.1816 calc(a * 0.12) calc(b * 0.12));
+    --panel:oklab(from var(--ed) 0.2157 calc(a * 0.13) calc(b * 0.13));
+    --panel2:oklab(from var(--ed) 0.2448 calc(a * 0.14) calc(b * 0.14));
+    --rule:oklab(from var(--ed) 0.3077 calc(a * 0.2) calc(b * 0.2));
+  }
+  :root[data-theme="light"]{
+    --ground:oklab(from var(--ed) 0.9531 calc(a * 0.12) calc(b * 0.12));
+    --panel:oklab(from var(--ed) 1 calc(a * 0.04) calc(b * 0.04));
+    --panel2:oklab(from var(--ed) 0.9748 calc(a * 0.08) calc(b * 0.08));
+    --rule:oklab(from var(--ed) 0.8933 calc(a * 0.2) calc(b * 0.2));
+  }
+}
+
+/* Al cambiar de edición, fondo, superficies y acento funden en 400 ms (anulado con prefers-reduced-motion, abajo). */
+:root{transition:--ground .4s ease,--panel .4s ease,--panel2 .4s ease,--rule .4s ease,--ed .4s ease,--ed-ink .4s ease,--ed-text .4s ease,--ed-wash .4s ease}
+/* El cambio de tema es instantáneo. */
+:root[data-sin-fundido]{transition:none}
 
 *{box-sizing:border-box}
 html,body{margin:0}
