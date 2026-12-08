@@ -1,3 +1,4 @@
+import Entrada from "@/components/Entrada"
 import type { CSSProperties } from "react"
 import Link from "next/link"
 import type { ClaveJuego } from "@/lib/juegos"
@@ -7,14 +8,14 @@ import { SIMBOLO_CLASE } from "@/lib/catsym"
 import orre from "./lugar/OscurosLugar.module.css"
 import s from "./TarjetaMovimiento.module.css"
 
-type Props = { mov: MovFila; juego: ClaveJuego; izquierda?: { rotulo: string; valor: string }; nota?: string; href?: string }
+type Props = { indice: number; mov: MovFila; juego: ClaveJuego; izquierda?: { rotulo: string; valor: string }; nota?: string; href?: string }
 
-export default function TarjetaMovimiento({ mov, juego, izquierda, nota, href }: Props) {
+export default function TarjetaMovimiento({ indice, mov, juego, izquierda, nota, href }: Props) {
   const tipo = TIPOS[mov.tipo]
   const style = { "--t": tipo.color, "--sym": `url("${SIMBOLO_CLASE[mov.clase]}")` } as CSSProperties
 
   return (
-    <li className={s.tarjeta} style={style}>
+    <Entrada como="li" indice={indice} className={s.tarjeta} style={style}>
       <Link href={href ?? `/${juego}/movimientos/${mov.slug}`} className={s.enlace}>
         {izquierda && <span className={s.pre}><small>{izquierda.rotulo}</small>{izquierda.valor}</span>}
         <span className={s.nombre}><b>{mov.nombre}</b><small>{tipo.nombre} · {CLASES[mov.clase]}</small></span>
@@ -25,17 +26,17 @@ export default function TarjetaMovimiento({ mov, juego, izquierda, nota, href }:
         </span>
         {nota && <small className={s.nota}>{nota}</small>}
       </Link>
-    </li>
+    </Entrada>
   )
 }
 
-export function TarjetaMovimientoSinEnlace({ nombre, nota, oscuro }: { nombre: string; nota: string; oscuro?: boolean }) {
+export function TarjetaMovimientoSinEnlace({ indice, nombre, nota, oscuro }: { indice: number; nombre: string; nota: string; oscuro?: boolean }) {
   return (
-    <li className={`${s.tarjeta} ${s.sinEnlace}`}>
+    <Entrada como="li" indice={indice} className={`${s.tarjeta} ${s.sinEnlace}`}>
       <div className={s.enlace}>
         <span className={s.nombre}><b>{nombre}</b></span>
         {nota && <small className={oscuro ? `${s.nota} ${orre["mv-shadow"]}` : s.nota}>{nota}</small>}
       </div>
-    </li>
+    </Entrada>
   )
 }

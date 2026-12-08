@@ -1,6 +1,8 @@
+import { ViewTransition } from "react"
 import { notFound } from "next/navigation"
 import Barra from "@/components/Barra"
 import { DisponibleProvider } from "@/components/Disponible"
+import EdicionEnRaiz from "@/components/EdicionEnRaiz"
 import { MarcasProvider } from "@/components/marcas/MarcasProvider"
 import { esClaveJuego, JUEGOS } from "@/lib/juegos"
 import s from "./layout.module.css"
@@ -19,13 +21,16 @@ export default async function LayoutJuego({
   const { juego } = await params
   if (!esClaveJuego(juego)) notFound()
   return (
-    <div className={s.app} data-ed={juego}>
-      <DisponibleProvider>
-        <MarcasProvider key={juego} juego={juego}>
-          <Barra juego={juego} />
-          {children}
-        </MarcasProvider>
-      </DisponibleProvider>
-    </div>
+    <ViewTransition key={juego} name="pagina-juego" share="auto" enter="auto" exit="auto" default="none">
+      <div className={s.app}>
+        <EdicionEnRaiz juego={juego} />
+        <DisponibleProvider>
+          <MarcasProvider key={juego} juego={juego}>
+            <Barra juego={juego} />
+            {children}
+          </MarcasProvider>
+        </DisponibleProvider>
+      </div>
+    </ViewTransition>
   )
 }

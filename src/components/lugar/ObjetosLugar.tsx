@@ -1,5 +1,6 @@
 "use client"
 
+import Entrada from "@/components/Entrada"
 import { useEffect, useId, useRef, useState } from "react"
 import Link from "next/link"
 import type { ObjetoEnLugar } from "@data/tipos"
@@ -13,7 +14,7 @@ import s from "./ObjetosLugar.module.css"
 
 type Objeto = Omit<ObjetoEnLugar, "sprite"> & { sprite: { src: string; respaldo: string } | null }
 
-function Tarjeta({ objeto, marca, juego }: { objeto: Objeto; marca: string; juego: ClaveJuego }) {
+function Tarjeta({ objeto, marca, juego, indice }: { objeto: Objeto; marca: string; juego: ClaveJuego; indice: number }) {
   const { nombre, cantidad, descripcion, slug, sprite: img, oculto, recurrente, movimientoMt } = objeto
   const id = useId()
   const titulo = cantidad !== null && cantidad !== 1 ? `${nombre} ×${cantidad}` : nombre
@@ -44,7 +45,7 @@ function Tarjeta({ objeto, marca, juego }: { objeto: Objeto; marca: string; jueg
   }, [titulo, descripcion])
 
   return (
-    <div ref={tarjeta} className={`${s.it} ${recortado ? s.clamped : ""} ${recogido ? s.done : ""}`}
+    <Entrada indice={indice} ref={tarjeta} className={`${s.it} ${recortado ? s.clamped : ""} ${recogido ? s.done : ""}`}
       tabIndex={recortado ? 0 : undefined} aria-describedby={recortado ? id : undefined}>
       <span className={s.sprite}>
         <Sprite src={img?.src ?? null} respaldo={img?.respaldo} silueta="objeto" alt="" tam={30} />
@@ -62,7 +63,7 @@ function Tarjeta({ objeto, marca, juego }: { objeto: Objeto; marca: string; jueg
       </div>
       <Casilla tipo="recogido" clave={marca} etiqueta={`Recogido: ${nombre}`} />
       {recortado && <span className={s.tip} role="tooltip" id={id}><b>{titulo}</b><br />{descripcion}</span>}
-    </div>
+    </Entrada>
   )
 }
 
@@ -72,7 +73,7 @@ export default function ObjetosLugar({ objetos, slug, juego }: { objetos: Objeto
       <div className={s.items}>
         {objetos.map((objeto, i) => {
           const marca = claveMarca(slug, i + 1)
-          return <Tarjeta key={marca} objeto={objeto} marca={marca} juego={juego} />
+          return <Tarjeta key={marca} objeto={objeto} marca={marca} juego={juego} indice={i} />
         })}
       </div>
     </Bloque>

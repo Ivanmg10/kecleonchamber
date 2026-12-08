@@ -161,6 +161,15 @@ Neutros verdosos muy apagados en los dos temas; un solo acento, el de la edició
 | `--diff` | `#e3b04b` | `#8a5a00` | Ocre de «distinto»: hoy solo lo usan restos de comparación y la nota «Movimiento oscuro» |
 | `--diff-wash` | `#2e2512` | `#fbedcd` | Fondo del ocre |
 
+Con sintaxis de color relativo, `--ground`, `--panel`, `--panel2` y `--rule` se tiñen con la edición (#17): conservan la luminosidad (L en oklab) de estos valores y toman el croma de `--ed` multiplicado por un factor. Los valores de la tabla son la base y lo que ve un navegador sin esa sintaxis.
+
+| Token | Oscuro: L · factor | Claro: L · factor |
+|---|---|---|
+| `--ground` | 0,1816 · 0,12 | 0,9531 · 0,12 |
+| `--panel` | 0,2157 · 0,13 | 1 · 0,04 |
+| `--panel2` | 0,2448 · 0,14 | 0,9748 · 0,08 |
+| `--rule` | 0,3077 · 0,2 | 0,8933 · 0,2 |
+
 `body` lleva un degradado: `--panel` en los primeros 32 px que se funde con `--ground` a los 200 px. Es el «paso suave» de la barra a la página que pidió el propietario en lugar de una franja.
 
 ### Color de la edición
@@ -169,56 +178,56 @@ Cada edición define cuatro tokens. `--ed` es el color de la edición (relleno d
 
 | Edición | Tema | `--ed` | `--ed-ink` | `--ed-text` | `--ed-wash` |
 |---|---|---|---|---|---|
-| **Esmeralda** (por defecto) | oscuro | `#2a9d68` | `#04140c` | `#6fd3a4` | `#16291f` |
+| **Esmeralda** (por defecto) | oscuro | `#2a9d68` | `#04140c` | `#6fd3a4` | `#1a2d23` |
 | | claro | `#177a4f` | `#ffffff` | `#11663f` | `#e3f0e8` |
-| **Rubí** | oscuro | `#dc555b` | `#1c0405` | `#ff9196` | `#2c1416` |
+| **Rubí** | oscuro | `#dc555b` | `#1c0405` | `#ff9196` | `#301819` |
 | | claro | `#b8282f` | `#ffffff` | `#a3222a` | `#f8e3e4` |
-| **Zafiro** | oscuro | `#4a7fd6` | `#040a18` | `#93b6ff` | `#121e33` |
+| **Zafiro** | oscuro | `#4a7fd6` | `#040a18` | `#93b6ff` | `#152237` |
 | | claro | `#2756a6` | `#ffffff` | `#2756a6` | `#e2e9f6` |
-| **Rojo Fuego** | oscuro | `#e0653f` | `#1a0803` | `#ff9e7e` | `#2c1810` |
+| **Rojo Fuego** | oscuro | `#e0653f` | `#1a0803` | `#ff9e7e` | `#301c13` |
 | | claro | `#c2401f` | `#ffffff` | `#a8361a` | `#fae6df` |
-| **Verde Hoja** | oscuro | `#5fa83a` | `#081204` | `#a6dc83` | `#18260f` |
+| **Verde Hoja** | oscuro | `#5fa83a` | `#081204` | `#a6dc83` | `#1c2a13` |
 | | claro | `#3f7f22` | `#ffffff` | `#356b1c` | `#e6f1df` |
-| **Colosseum** (Orre) | oscuro | `#c08a3e` | `#1a1004` | `#e8b86a` | `#2a2014` |
+| **Colosseum** (Orre) | oscuro | `#c08a3e` | `#1a1004` | `#e8b86a` | `#2e2417` |
 | | claro | `#8f5f17` | `#ffffff` | `#7a4f10` | `#f6ecdc` |
-| **XD** (Orre) | oscuro | `#4f7fb8` | `#050c16` | `#8fb6e6` | `#152031` |
-| | claro | `#2f5f99` | `#ffffff` | `#2a5489` | `#e3ebf5` |
-| **Rojo** | oscuro | `#d95446` | `#210503` | `#feb5aa` | `#341915` |
+| **XD** (Orre) | oscuro | `#9a76d4` | `#120b1e` | `#cdb7f6` | `#292038` |
+| | claro | `#7b50b9` | `#ffffff` | `#6941a1` | `#f1ebfd` |
+| **Rojo** | oscuro | `#d95446` | `#210503` | `#feb5aa` | `#381d18` |
 | | claro | `#b63328` | `#ffffff` | `#a52018` | `#ffebe8` |
-| **Azul** | oscuro | `#288dd4` | `#001120` | `#9cd1fe` | `#0d2436` |
+| **Azul** | oscuro | `#288dd4` | `#001120` | `#9cd1fe` | `#11283a` |
 | | claro | `#036eae` | `#ffffff` | `#015f98` | `#e4f2fe` |
-| **Amarillo** | oscuro | `#e5c226` | `#140f00` | `#e1ca72` | `#282105` |
+| **Amarillo** | oscuro | `#e5c226` | `#140f00` | `#e1ca72` | `#2c2508` |
 | | claro | `#7c6702` | `#ffffff` | `#6c5901` | `#f6f0da` |
-| **Oro** | oscuro | `#dea645` | `#170d00` | `#ebc486` | `#2d1f05` |
+| **Oro** | oscuro | `#dea645` | `#170d00` | `#ebc486` | `#312308` |
 | | claro | `#8b6001` | `#ffffff` | `#785305` | `#fceeda` |
-| **Plata** | oscuro | `#7b8895` | `#0b1015` | `#c2ccd6` | `#1f2226` |
+| **Plata** | oscuro | `#7b8895` | `#0b1015` | `#c2ccd6` | `#23262a` |
 | | claro | `#5e6a77` | `#ffffff` | `#505c69` | `#edf0f4` |
-| **Cristal** | oscuro | `#0a999f` | `#001314` | `#8cdade` | `#052729` |
+| **Cristal** | oscuro | `#0a999f` | `#001314` | `#8cdade` | `#092b2d` |
 | | claro | `#02787d` | `#ffffff` | `#08686c` | `#dcf6f7` |
-| **Diamante** | oscuro | `#4790b3` | `#01121b` | `#a2d3ed` | `#11242e` |
+| **Diamante** | oscuro | `#4790b3` | `#01121b` | `#a2d3ed` | `#152832` |
 | | claro | `#267194` | `#ffffff` | `#116384` | `#e2f3fd` |
-| **Perla** | oscuro | `#bd687d` | `#20050c` | `#f7b6c4` | `#31191f` |
+| **Perla** | oscuro | `#bd687d` | `#20050c` | `#f7b6c4` | `#351d23` |
 | | claro | `#9c4b60` | `#ffffff` | `#8c3d52` | `#feebee` |
-| **Platino** | oscuro | `#91856b` | `#130f06` | `#d3cab6` | `#25211a` |
+| **Platino** | oscuro | `#91856b` | `#130f06` | `#d3cab6` | `#29251e` |
 | | claro | `#74674f` | `#ffffff` | `#655941` | `#f3f0e9` |
-| **Oro HeartGold** | oscuro | `#e09036` | `#1a0b00` | `#f7be86` | `#301d08` |
+| **Oro HeartGold** | oscuro | `#e09036` | `#1a0b00` | `#f7be86` | `#34210c` |
 | | claro | `#965802` | `#ffffff` | `#824c03` | `#ffeddc` |
-| **Plata SoulSilver** | oscuro | `#698c9b` | `#051117` | `#b6cfda` | `#1a2327` |
+| **Plata SoulSilver** | oscuro | `#698c9b` | `#051117` | `#b6cfda` | `#1e272b` |
 | | claro | `#4c6f7d` | `#ffffff` | `#3e606e` | `#e9f2f6` |
-| **Negro** | oscuro | `#81878d` | `#0e1012` | `#c7cbd0` | `#202224` |
+| **Negro** | oscuro | `#81878d` | `#0e1012` | `#c7cbd0` | `#242628` |
 | | claro | `#646970` | `#ffffff` | `#565b62` | `#eff0f2` |
-| **Blanco** | oscuro | `#8c857f` | `#110f0d` | `#cfc9c5` | `#232120` |
+| **Blanco** | oscuro | `#8c857f` | `#110f0d` | `#cfc9c5` | `#272524` |
 | | claro | `#6e6762` | `#ffffff` | `#605954` | `#f2f0ee` |
-| **Negro 2** | oscuro | `#5d8ea2` | `#011219` | `#aed1df` | `#172429` |
+| **Negro 2** | oscuro | `#5d8ea2` | `#011219` | `#aed1df` | `#1b282d` |
 | | claro | `#407083` | `#ffffff` | `#326274` | `#e6f3f8` |
-| **Blanco 2** | oscuro | `#ae785a` | `#1d0901` | `#eac1ab` | `#2d1e15` |
+| **Blanco 2** | oscuro | `#ae785a` | `#1d0901` | `#eac1ab` | `#312218` |
 | | claro | `#8e5b3d` | `#ffffff` | `#7f4d30` | `#fcede5` |
-| **Battle Revolution (Orre)** | oscuro | `#6a88b0` | `#05101e` | `#b6cdeb` | `#1a222d` |
+| **Battle Revolution (Orre)** | oscuro | `#6a88b0` | `#05101e` | `#b6cdeb` | `#1e2631` |
 | | claro | `#4e6b91` | `#ffffff` | `#405c82` | `#e9f1fc` |
 
-Se aplican con `:root[data-ed="…"]` y `:root[data-theme="light"][data-ed="…"]`. Esmeralda vive en `:root` sin selector. En la app (#2) el color va en un contenedor `[data-ed]` dentro del layout del juego, y los selectores pasan a `[data-ed="…"]` y `[data-theme="light"] [data-ed="…"]`.
+Se aplican en `<html>` con `:root[data-ed="…"]` y `:root[data-theme="light"][data-ed="…"]`; Esmeralda vive en `:root` sin selector. El script de inicio del layout raíz pone `data-ed` antes de pintar (con el juego de la ruta, si no el de la cookie `kc-juego`, si no Esmeralda), y `EdicionEnRaiz` lo actualiza al navegar.
 
-Las 16 ediciones de Gen I, II, IV, V y Battle Revolution se aprobaron en la #2 (`c2/ediciones.html`): salen de un tono por juego y cumplen los mismos mínimos que las siete primeras (tinta sobre `--ed` ≥ 4,7; `--ed` sobre `--panel` ≥ 4,2; `--ed-text` sobre `--ed-wash` ≥ 5,4). Negro y Blanco son grises, como sus carátulas.
+Las 16 ediciones de Gen I, II, IV, V y Battle Revolution se aprobaron en la #2 (`c2/ediciones.html`): salen de un tono por juego y cumplen los mismos mínimos que las siete primeras (tinta sobre `--ed` ≥ 4,7; `--ed` sobre `--panel` ≥ 4,2; `--ed-text` sobre `--ed-wash` ≥ 5,4). Negro y Blanco son grises, como sus carátulas. XD es morado desde la #17, por decisión del propietario.
 
 ### Bandas por método de encuentro
 
@@ -251,16 +260,23 @@ El helper `C.type(nombre)` (en `c.js`) acepta el nombre en cualquier caja y pint
 
 ### Contraste comprobado
 
-Medido con la fórmula WCAG sobre los valores de arriba (las mezclas `color-mix` calculadas en oklab).
+Peores casos entre las 23 ediciones, sobre las superficies teñidas. Lo comprueba `src/lib/contraste.test.ts` en `npm test`.
 
 | Par | Oscuro | Claro |
 |---|---|---|
-| `--ink` sobre `--ground` / `--panel` | 16,45 / 15,32 | 15,42 / 17,66 |
-| `--mut` sobre `--ground` / `--panel` / `--panel2` | 8,13 / 7,57 / 7,02 | 5,70 / 6,53 / 6,08 |
-| `--ed-text` sobre `--ed-wash` (peor edición) | 7,80 (XD) | 5,44 (Rojo Fuego) |
-| `--mut` sobre `--ed-wash` (peor edición) | 6,65 (Esmeralda) | 5,32 (Rubí) |
-| `--ed-ink` sobre `--ed` (peor edición) | 4,73 (XD) | 4,92 (Verde Hoja) |
-| `--ed` sobre `--panel`, como gráfico (peor edición) | 4,20 (XD) | 4,92 (Verde Hoja) |
+| `--ink` sobre `--ground` | 16,41 (Cristal) | 15,26 (Rubí) |
+| `--ink` sobre `--panel` | 15,27 (Cristal) | 17,41 (Rojo) |
+| `--ink` sobre `--panel2` | 14,16 (Cristal) | 16,28 (Rubí) |
+| `--ink` sobre `--ed-wash` | 12,78 (Esmeralda) | 14,38 (Rubí) |
+| `--mut` sobre `--ground` | 8,11 (Cristal) | 5,64 (Rubí) |
+| `--mut` sobre `--panel` | 7,54 (Cristal) | 6,44 (Rojo) |
+| `--mut` sobre `--panel2` | 6,99 (Cristal) | 6,02 (Rubí) |
+| `--mut` sobre `--ed-wash` | 6,31 (Esmeralda) | 5,32 (Rubí) |
+| `--ed-text` sobre `--ground` | 8,75 (Rubí) | 5,61 (Verde Hoja) |
+| `--ed-text` sobre `--panel` | 8,14 (Rubí) | 6,38 (Verde Hoja) |
+| `--ed-text` sobre `--ed-wash` | 7,67 (Rubí) | 5,44 (Rojo Fuego) |
+| `--ed-ink` sobre `--ed` | 4,88 (Rojo) | 4,92 (Verde Hoja) |
+| `--ed` sobre `--panel`, como gráfico | 4,40 (Zafiro) | 4,89 (Verde Hoja) |
 | `--mut` sobre las bandas hierba / surf / pesca | ≥ 5,91 | ≥ 5,02 |
 | `--mut` sobre la banda de buceo | 6,27 | 4,71 |
 | `--ink` sobre tarjeta de movimiento (peor tipo) | 10,83 | 13,57 |
@@ -271,7 +287,7 @@ Todo cumple AA. Los puntos de tipo de 10px de la Pokédex llevan un borde interi
 
 **La regla de la piel.** El único acento es el de la edición. Ningún componente tiene un color propio fuera de `--ed*`, los tipos, las bandas de método y las marcas de Orre.
 
-**La regla del morado.** Nada de morado en la interfaz. Solo aparece en los chips y tarjetas de tipo, porque es el color canónico del dato.
+**La regla del morado.** Nada de morado en la interfaz. Solo aparece en los chips y tarjetas de tipo, porque es el color canónico del dato. La otra excepción es el color de edición de XD (#17, decisión del propietario).
 
 **La regla del rojo retirado.** El rojo del zigzag (`--kz`: `#e0524a` en oscuro, `#c0352d` en claro) sigue en `c.css`, pero ya no se ve en la interfaz: el propietario lo quitó de la franja bajo la barra, del buscador y de todos los hovers. Toda regla que lo usaba la pisa la iteración 4 (`--ink` o `--ed`). En la #2 no se porta. El único rojo que queda es el de Orre (Pokémon oscuro y «Movimiento oscuro»), y es un dato.
 
@@ -544,7 +560,7 @@ Caja `.state`: borde discontinuo 1,5px `--rule`, radio 10px, `padding: 12px 16px
 Dentro de tablas y tarjetas, «Sin datos en origen» va en línea: píldora discontinua `.nd` (12px `--mut`) o texto centrado `.nd-row`.
 
 Las dos cajas comparten forma y se distinguen por el título. - **Texto original (sin estructurar)** (`.raw`): caja de borde **continuo** (hay dato, en bruto), fondo `--panel`, título «Texto original (sin estructurar)», el texto limpio en párrafos (máx. 70ch) y «{entidad} en {juego}, de WikiDex» con enlace. Prototipo: `c2/estados.html`.
-- **Cargando**: la cabecera de registro vacía, con bloques `.skel` (tinta al 10 %) que laten de 0,55 a 1 de opacidad en 1,6 s; quietos con movimiento reducido. `role="status"` con «Cargando ficha» oculto.
+- **Cargando**: la cabecera, filas y tarjetas conservan la forma de la página, con bloques `--panel2` y un brillo de izquierda a derecha cada 1,2 s. `role="status"`, `aria-busy="true"` y «Cargando…» para lectores de pantalla.
 - **Error al cargar**: `.state` con borde continuo, «No se ha podido cargar esta página», «Comprueba la conexión y vuelve a intentarlo.» y el botón «Reintentar» (44 px).
 
 En la lista de eventos, cada evento enlaza a su ficha, que enseña las fechas de reparto enteras (en el prototipo solo existe la de Mew del aura).
@@ -575,15 +591,19 @@ Sin buscador hasta la #3 y con la navegación limitada a las secciones construid
 
 | Qué | Duración y curva |
 |---|---|
-| Color de cabecera y logo al cambiar de edición | 250ms `ease-out` |
+| Cambio de edición: la página entera (barra, contenido y fondo) se funde en la nueva | 400ms `ease` (View Transitions; sin soporte, cambio instantáneo) |
 | Hover de color y borde (filas, botones, tarjetas) | 150ms |
 | Elevación al pasar el ratón (2–4px) | 200–250ms `cubic-bezier(.2,.8,.2,1)` o `(.22,1,.36,1)` |
 | Zigzag del buscador que se dibuja | 1,1s `cubic-bezier(.22,1,.36,1)` |
 | Barra de características | 600ms, misma curva |
 | Barra de progreso de Capturas | 500ms, misma curva |
 | Cola del logo al pasar el ratón | 300ms (barra), 600ms (portada) |
+| Entrada de listas y rejillas | 220ms `cubic-bezier(.22,1,.36,1)`, escalonado 20ms, solo los 30 primeros (Motion) |
+| Brillo de los esqueletos de carga | 1,2s lineal, en bucle mientras carga |
 
-Nada se mueve solo: todo responde al ratón, al foco o a un cambio de edición. Con `prefers-reduced-motion: reduce`, `c.css` anula todas las transiciones y animaciones (también en `::before` y `::after`), y la portada apaga la capa de color de la pared. Los `transform` no se anulan: los estados de hover saltan sin animar y la estrella de evolución, que se coloca con `transform`, sigue en su sitio.
+El cambio de tema es instantáneo.
+
+Casi nada se mueve solo: todo responde al ratón, al foco o a un cambio de edición, salvo la entrada de las listas y el brillo de los esqueletos de carga (decisión del propietario, 2026-12-08). Con `prefers-reduced-motion: reduce`, `c.css` anula todas las transiciones y animaciones (también en `::before` y `::after`), y la portada apaga la capa de color de la pared. Los `transform` no se anulan: los estados de hover saltan sin animar y la estrella de evolución, que se coloca con `transform`, sigue en su sitio. El fundido de página al cambiar de edición, la entrada de listas y el brillo de los esqueletos también se anulan.
 
 ### Modo compañero (alto ≤ 480px)
 
@@ -624,7 +644,7 @@ Para la AYN Thor (832×412 y 537×412) y el móvil en horizontal. Lo útil en pa
 
 ### Don't:
 
-- **Don't** usar morado en la interfaz (sí en los chips y tarjetas de tipo).
+- **Don't** usar morado en la interfaz (sí en los chips y tarjetas de tipo y en el color de edición de XD).
 - **Don't** usar el rojo del zigzag (`--kz`) en ningún elemento de interfaz ni en hovers.
 - **Don't** poner una franja en zigzag bajo la barra superior.
 - **Don't** hacer tablas o matrices que comparen ediciones; tampoco botones «Comparar». (En `c.js` y `c.css` quedan restos de las rondas anteriores, como `.mx-all`, `C.cells`, `.eds` y las variantes de movimientos A, B y C: no se portan.)
@@ -634,4 +654,4 @@ Para la AYN Thor (832×412 y 537×412) y el móvil en horizontal. Lo útil en pa
 - **Don't** poner antetítulos sobre los títulos ni barras laterales de color en las cajas.
 - **Don't** usar glifos Unicode como iconos (flechas incluidas): iconos SVG de 24×24 con trazo 2 y extremos redondeados.
 - **Don't** enseñar la imagen de un lugar fuera del juego al que pertenece.
-- **Don't** añadir movimiento que no responda a algo que hace la persona.
+- **Don't** añadir movimiento automático fuera de las excepciones de la sección de movimiento.

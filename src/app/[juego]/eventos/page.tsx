@@ -1,4 +1,3 @@
-import Link from "next/link"
 import { notFound } from "next/navigation"
 import type { Evento } from "@data/tipos"
 import { Disponible } from "@/components/Disponible"
@@ -26,8 +25,9 @@ function fila(evento: Evento, juego: ClaveJuego) {
 
   return {
     regiones: REGIONES.filter(({ clave }) => repartidoEn(evento, clave)).map(({ clave }) => clave),
-    enlace: (
-      <Link key={evento.id} className={s.ev} href={`/${juego}/eventos/${evento.id}`}>
+    href: `/${juego}/eventos/${evento.id}`,
+    contenido: (
+      <>
         <span>
           <b>{evento.nombre}</b>
           {evento.año !== null && <span className={s.games}><span className={s.gtag}>{evento.año}</span></span>}
@@ -54,7 +54,7 @@ function fila(evento: Evento, juego: ClaveJuego) {
             )
           })}
         </dl>
-      </Link>
+      </>
     ),
   }
 }

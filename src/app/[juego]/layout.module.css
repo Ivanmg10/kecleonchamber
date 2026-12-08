@@ -1,1 +1,1 @@
-.app{min-height:100vh}
+.app{min-height:100vh;background:linear-gradient(var(--panel) 0,var(--panel) 32px,var(--ground) 200px) no-repeat,var(--ground)}

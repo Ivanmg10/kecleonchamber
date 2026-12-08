@@ -52,7 +52,7 @@ export default async function PaginaCriaPokemon({ params }: Props) {
   } else {
     movimientos = (
       <ul className={tarjetas.lista} role="list">
-        {huevo.map((mov) => <TarjetaMovimiento key={mov.slug} mov={mov} juego={clave} href={`${ruta}/${mov.slug}`} />)}
+        {huevo.map((mov, indice) => <TarjetaMovimiento indice={indice} key={mov.slug} mov={mov} juego={clave} href={`${ruta}/${mov.slug}`} />)}
       </ul>
     )
   }

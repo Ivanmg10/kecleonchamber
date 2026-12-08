@@ -1,5 +1,6 @@
 "use client"
 
+import Entrada from "@/components/Entrada"
 import { useState } from "react"
 import Link from "next/link"
 import type { Gen, Tipo } from "@data/tipos"
@@ -42,14 +43,14 @@ export default function Pokedex({ juego, filas, tipos, maximo, gen }: Props) {
         </Facetas>
       </div>
       <div className={s.dexgrid}>
-        {visibles.map(({ slug, nacional, nombre, tipos, capturado }) => (
-          <div className={capturado ? `${s.dexrow} ${s.done}` : s.dexrow} key={slug}>
+        {visibles.map(({ slug, nacional, nombre, tipos, capturado }, indice) => (
+          <Entrada indice={indice} ciclo={filtro ?? "todos"} className={capturado ? `${s.dexrow} ${s.done}` : s.dexrow} key={slug}>
             <Casilla tipo="captura" clave={String(nacional)} etiqueta={`Capturado: ${nombre}`} bola />
             <Sprite src={iconoMenu(nacional, juego)} tam={32} alt="" />
             <span className={s.numero}>{numero3(nacional)}</span>
             <Link href={`/${juego}/pokemon/${slug}`} title={nombre} prefetch={false}>{nombre}</Link>
             <PuntosTipo tipos={tipos} />
-          </div>
+          </Entrada>
         ))}
       </div>
       {filtro && !visibles.length && (
