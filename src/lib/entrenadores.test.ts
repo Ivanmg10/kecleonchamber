@@ -19,11 +19,6 @@ test("Misty usa el sprite base en Rojo y una clase desconocida no tiene sprite",
   assert.equal(spriteEntrenador("Clase desconocida", "rojo"), null)
 })
 
-// Vaciar esta lista tras regenerar los lugares con el corte en {{!}}.
-const PENDIENTES_REGENERAR = new Set([
-  "EscolarRey Gourmet", "InvestigadorDoctor Cífer", "JuacoMiembro Cepo Juaco", "GolkaJefe Cepo Golka",
-])
-
 const DIR_LUGARES = path.join(__dirname, "../../data/lugares")
 const lugares = readdirSync(DIR_LUGARES).filter((archivo) => archivo.endsWith(".json"))
   .map((archivo) => JSON.parse(readFileSync(path.join(DIR_LUGARES, archivo), "utf8")) as Lugar)
@@ -33,7 +28,7 @@ test("toda clase de entrenador de los lugares tiene entrada en la tabla", () => 
     for (const bloque of Object.values(entrenadores)) {
       if (!Array.isArray(bloque)) continue
       for (const { clase } of bloque) {
-        assert.ok(Object.hasOwn(SPRITES_ENTRENADORES, clase) || PENDIENTES_REGENERAR.has(clase), `${titulo}: ${clase}`)
+        assert.ok(Object.hasOwn(SPRITES_ENTRENADORES, clase), `${titulo}: ${clase}`)
       }
     }
   }
