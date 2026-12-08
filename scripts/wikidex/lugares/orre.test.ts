@@ -74,6 +74,7 @@ test("extrae Aura, separa las tiendas y reconoce XD en el enlace introductorio d
   await extraerLugares({
     dirData: dir, dirInforme: dir, dirPublic: dir, sinImagenes: true, cliente, paginas,
     aliasObjetos: new Map(),
+    spriteObjeto: () => null,
     listas: { lugares: [], pokemon: [], movimientos: [], objetos: [], eventos: [] },
     categorias: { "Lugares de Aura": titulos },
   })

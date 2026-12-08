@@ -1,10 +1,11 @@
 import assert from "node:assert/strict"
-import { mkdtemp, readFile } from "node:fs/promises"
+import { cp, mkdtemp, readFile, rm, writeFile } from "node:fs/promises"
 import os from "node:os"
 import path from "node:path"
 import { test } from "node:test"
 import {
-  ARCHIVOS, cargarPokeApi, descargarCsv, generacionForma, idPokemon, leerCsv, numeroRegional, ordenVersionForma, POKEDEX_JUEGO, spriteObjeto, variantes,
+  ARCHIVOS, cargarPokeApi, descargarCsv, generacionForma, idPokemon, leerCsv, numeroRegional, ordenVersionForma, POKEDEX_JUEGO,
+  spriteObjeto, spriteObjetoIngles, variantes,
 } from "./pokeapi"
 
 const DIR = path.join(__dirname, "fixtures", "pokeapi")
@@ -41,6 +42,27 @@ test("spriteObjeto: alias de Revestimiento Metálico", async () => {
   const api = await cargarPokeApi(DIR)
   assert.equal(spriteObjeto(api, "Revestimiento Metálico"), "metal-coat")
   assert.equal(spriteObjeto(api, "revestimiento metálico"), "metal-coat")
+})
+
+test("sprites de objetos: menor id, prefijo de baya, inglés y alias prioritarios", async (t) => {
+  const dir = await mkdtemp(path.join(os.tmpdir(), "wikidex-nombres-objetos-"))
+  t.after(() => rm(dir, { recursive: true, force: true }))
+  await cp(DIR, dir, { recursive: true })
+  await writeFile(path.join(dir, "items.csv"), [
+    "id,identifier", "4,poke-ball", "2220,lapoke-ball", "126,oran-berry", "92,nugget",
+    "2000,nugget-nuevo", "1000,griseous-core",
+  ].join("\n"))
+  await writeFile(path.join(dir, "item_names.csv"), [
+    "item_id,local_language_id,name", "4,7,Poké Ball", "2220,7,Poké Ball", "126,7,Baya Aranja",
+    "2000,9,Nugget", "92,9,Nugget", "1000,7,Gran griseosfera",
+  ].join("\n"))
+  const api = await cargarPokeApi(dir)
+  assert.equal(spriteObjeto(api, "Poké Ball"), "poke-ball")
+  assert.equal(spriteObjeto(api, "Aranja"), "oran-berry")
+  assert.equal(spriteObjetoIngles(api, "Nugget"), "nugget")
+  assert.equal(spriteObjeto(api, "Squirgadera"), "squirt-bottle")
+  assert.equal(spriteObjeto(api, "Gran griseosfera"), "griseous-orb")
+  assert.equal(spriteObjeto(api, "Parte de Cío 1"), null)
 })
 
 test("id, generación y orden de las formas", async () => {

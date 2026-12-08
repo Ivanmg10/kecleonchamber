@@ -11,9 +11,10 @@ import { construirListas, ENTIDADES, leerListas } from "./listas"
 import type { Entidad } from "./listas"
 import { extraerObjetos } from "./objetos/extraer"
 import { extraerPokemon } from "./pokemon/extraer"
+import { descargarListado } from "./sprites/listado"
 
 const USO =
-  'Uso: npm run data:wikidex -- <listas|descargar|censo|gate|pokemon|lugares|objetos|eventos> [--entidad <pokemon|movimientos|objetos|lugares|eventos>] [--refrescar "Título"]... [--sin-modelos] [--sin-imagenes]'
+  'Uso: npm run data:wikidex -- <listas|descargar|censo|gate|pokemon|lugares|objetos|eventos|sprites> [--entidad <pokemon|movimientos|objetos|lugares|eventos>] [--refrescar "Título"]... [--sin-modelos] [--sin-imagenes]'
 
 async function ordenListas(): Promise<void> {
   const cliente = crearCliente()
@@ -95,7 +96,7 @@ async function main(): Promise<void> {
     },
   })
   const orden = positionals[0]
-  if (orden !== "listas" && orden !== "descargar" && orden !== "censo" && orden !== "gate" && orden !== "pokemon" && orden !== "lugares" && orden !== "objetos" && orden !== "eventos") {
+  if (orden !== "listas" && orden !== "descargar" && orden !== "censo" && orden !== "gate" && orden !== "pokemon" && orden !== "lugares" && orden !== "objetos" && orden !== "eventos" && orden !== "sprites") {
     console.log(USO)
     process.exitCode = 1
     return
@@ -125,6 +126,9 @@ async function main(): Promise<void> {
     await ordenEventos(values["sin-modelos"] ?? false, values.refrescar ?? [])
   } else if (orden === "objetos") {
     await ordenObjetos(values["sin-modelos"] ?? false, values.refrescar ?? [])
+  } else if (orden === "sprites") {
+    const { pokeapi, showdown } = await descargarListado()
+    console.log(`PokeAPI: ${pokeapi.items.length} en items y ${pokeapi.gen5.length} en gen5 · Showdown: ${showdown.length} entrenadores`)
   } else {
     await ordenGate()
   }
