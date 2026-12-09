@@ -47,9 +47,14 @@ export default function CargaNavegacion() {
     function alPulsar(e: MouseEvent) {
       const enlace = e.target instanceof Element ? e.target.closest<HTMLAnchorElement>("a[href]") : null
       if (e.defaultPrevented || !enlace) return
-      const destino = URL.parse(enlace.href)
+      let destino: URL
+      try {
+        destino = new URL(enlace.href)
+      } catch {
+        return
+      }
       const actual = new URL(window.location.href)
-      if (destino && esNavegacionInterna(destino, actual, {
+      if (esNavegacionInterna(destino, actual, {
         boton: e.button,
         modificadores: e.ctrlKey || e.metaKey || e.shiftKey || e.altKey,
         target: enlace.getAttribute("target"),
