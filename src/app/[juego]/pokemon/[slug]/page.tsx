@@ -158,7 +158,7 @@ function MovimientosPokemon({ ficha, clave }: FichaProps) {
         return (
           <section key={titulo}>
             <h3>{titulo}</h3>
-            <ol className={`${mvd.lista} entra`} role="list">
+            <ol className={`${mvd.lista} ${mvd.alVer} entra`} role="list">
               {filas.map((mov, i) => <TarjetaMovimiento key={`${mov.slug}-${i}`} mov={mov} juego={clave}
                 izquierda={mov.nivel != null ? { rotulo: "Nv.", valor: String(mov.nivel) }
                   : mov.codigo ? { rotulo: "MT", valor: mov.codigo } : undefined} />)}
@@ -169,7 +169,7 @@ function MovimientosPokemon({ ficha, clave }: FichaProps) {
       {especiales.length > 0 && (
         <section>
           <h3>Especiales</h3>
-          <ol className={`${mvd.lista} entra`} role="list">
+          <ol className={`${mvd.lista} ${mvd.alVer} entra`} role="list">
             {especiales.map(({ mov, nombre, texto }, i) => mov
               ? <TarjetaMovimiento key={i} mov={mov} juego={clave} nota={texto} />
               : <TarjetaMovimientoSinEnlace key={i} nombre={nombre} nota={texto} />)}

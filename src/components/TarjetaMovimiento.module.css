@@ -41,3 +41,9 @@
   .tarjeta:not(.sinEnlace):hover { transform:translateY(-2px) }
   .tarjeta:not(.sinEnlace):hover::after { transform:scale(1.06); transform-origin:top right }
 }
+
+/* Movimientos de la ficha de Pokémon (#27): quedan bajo el pliegue, así que cada tarjeta entra al aparecer en pantalla
+   al hacer scroll, en vez de en la cascada de la carga. Sin animation-timeline se queda la cascada normal. */
+@supports (animation-timeline:view()) {
+  .lista.alVer > * { animation-delay:0s; animation-timeline:view(); animation-range:entry 0% entry 70% }
+}

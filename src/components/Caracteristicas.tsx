@@ -16,13 +16,13 @@ export default function Caracteristicas({ stats }: { stats: Stats }) {
 
   return (
     <dl className={s.statbox}>
-      {barras.map(({ clave, nombre, valor }, i) => (
+      {barras.map(({ clave, nombre, valor }) => (
         <div className={s.fila} key={clave}>
           <dt>{nombre}</dt>
           <dd>
             <span>{valor}</span>
             <span className={s.zb} aria-hidden="true">
-              <i style={{ "--w": `${valor / 160 * 100}%`, "--n": i } as CSSProperties} />
+              <i style={{ "--w": `${valor / 160 * 100}%` } as CSSProperties} />
             </span>
           </dd>
         </div>

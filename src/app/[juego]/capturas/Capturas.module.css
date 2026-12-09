@@ -55,7 +55,7 @@
 .cell[aria-pressed="true"] .sprite { filter:none; opacity:1 }
 .cell[aria-pressed="true"]:hover .sprite { transform:translateY(-3px) }
 .cell[aria-pressed="true"]::after { content:""; position:absolute; top:6px; right:6px; width:8px; height:8px; border-radius:50%; background:var(--ed) }
-.cell .sprite[data-cargando] { filter:none; opacity:1 }
+.cell .sprite[data-cargando] { background:none }
 .cell[data-recien] .sprite { animation:var(--animacion-pop) 380ms cubic-bezier(.34,1.56,.64,1) }
 .cell[data-recien] .sprite[data-aparece] {
   animation:var(--animacion-aparece) 240ms var(--entrada-curva),var(--animacion-pop) 380ms cubic-bezier(.34,1.56,.64,1);
