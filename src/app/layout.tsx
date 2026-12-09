@@ -24,6 +24,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: SCRIPT_INICIO }} />
+        <link rel="preconnect" href="https://raw.githubusercontent.com" />
       </head>
       <body><InicioCliente />{children}</body>
     </html>

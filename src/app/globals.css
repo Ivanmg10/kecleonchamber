@@ -128,6 +128,11 @@ button{cursor:pointer}
 .entra[data-filtrado]>*{animation-duration:180ms;--entrada-fila:8ms;--entrada-col:4ms;--entrada-tope:180ms}
 .entra-bloques>*{animation:entra var(--entrada-dur) var(--entrada-curva) backwards;animation-delay:min(calc((sibling-index() - 1) * 60ms),360ms)}
 .entra-uno{display:inline-block;animation:entra var(--entrada-dur) var(--entrada-curva)}
+/* La página espera a sus imágenes antes de salir (src/lib/esperaImagenes.ts): oculta y con la entrada en pausa.
+   Si el script se quedara colgado, sale sola a los 4 s. */
+:root[data-esperando] main{visibility:hidden;animation:revelar 0s 4s forwards}
+:root[data-esperando] main *{animation-play-state:paused!important}
+@keyframes revelar{to{visibility:visible}}
 
 /* Fundido de página al cambiar de edición. */
 ::view-transition-group(pagina-juego),::view-transition-old(pagina-juego),::view-transition-new(pagina-juego){animation-duration:.4s;animation-timing-function:ease}

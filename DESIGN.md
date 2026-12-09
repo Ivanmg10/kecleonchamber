@@ -606,12 +606,13 @@ Sin buscador hasta la #3 y con la navegación limitada a las secciones construid
 | Pestañas (pantallas bajas) | indicador que se desliza en 260ms; panel nuevo en 180ms |
 | Desplegables (juego, Recientes, buscador) | abrir 180ms, cerrar 130ms (`@starting-style`); generaciones del selector escalonadas 28ms |
 | Marcar captura | rebote del sprite o de la pokéball 380ms `cubic-bezier(.34,1.56,.64,1)`; punto 260ms |
-| Sprite que llega tarde | hueco quieto (círculo de `--ed` al 15%) y fundido de 240ms al cargar. En Capturas, sin hueco: la silueta se mantiene mientras carga |
+| Imágenes al cargar una página | la página (`<main>`) no sale hasta que han llegado las imágenes que se ven, con un tope de 3 s; la entrada empieza entonces, con todo pintado. En una navegación, la barra de carga sigue hasta que sale (`src/lib/esperaImagenes.ts`) |
+| Sprite que llega tarde (tras el tope o al hacer scroll) | hueco quieto (círculo de `--ed` al 15%) y fundido de 240ms al cargar. En Capturas, sin hueco: la silueta se mantiene mientras carga |
 | Navegación lenta | barra en zigzag de 5px arriba, solo si tarda más de 150ms; avanza al 82% en 2,4s y termina en 180ms |
 
 El cambio de tema es instantáneo.
 
-Casi nada se mueve solo: se mueve lo que entra en pantalla y lo que responde al ratón, al foco o a una acción; nada se repite en bucle. Todo el movimiento es CSS (sin librerías) y solo toca `opacity`, `translate` y `scale`. Dentro de un bloque no se anima nada por separado: las características entran con su bloque, sin rellenar las barras. No hay esqueletos de carga: las páginas están precargadas, y las esperas reales (sprites y navegaciones lentas) tienen su propia señal. Con `prefers-reduced-motion: reduce`, `globals.css` anula todas las transiciones y animaciones (también en `::before` y `::after`) y el fundido de página, y la portada apaga la capa de color de la pared. Los `transform` no se anulan: los estados de hover saltan sin animar y la estrella de evolución, que se coloca con `transform`, sigue en su sitio.
+Casi nada se mueve solo: se mueve lo que entra en pantalla y lo que responde al ratón, al foco o a una acción; nada se repite en bucle. Todo el movimiento es CSS (sin librerías) y solo toca `opacity`, `translate` y `scale`. Dentro de un bloque no se anima nada por separado: las características entran con su bloque, sin rellenar las barras. No hay esqueletos de carga ni imágenes que aparecen después de la página: las páginas están precargadas, cada página espera a sus imágenes antes de salir y las navegaciones lentas tienen su barra. Con `prefers-reduced-motion: reduce`, `globals.css` anula todas las transiciones y animaciones (también en `::before` y `::after`) y el fundido de página, y la portada apaga la capa de color de la pared. Los `transform` no se anulan: los estados de hover saltan sin animar y la estrella de evolución, que se coloca con `transform`, sigue en su sitio.
 
 ### Modo compañero (alto ≤ 480px)
 

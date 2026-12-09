@@ -51,7 +51,8 @@ function Imagen({ src, respaldo, alt, tam, className, silueta }: Props) {
       onLoad={({ currentTarget: img }) => {
         if (img.dataset.cargando === undefined) return
         delete img.dataset.cargando
-        img.dataset.aparece = ""
+        // Si la página aún espera a sus imágenes, sale ya pintada: sin fundido propio.
+        if (document.documentElement.dataset.esperando === undefined) img.dataset.aparece = ""
       }}
       onError={() => setIntento(siguiente)} />
   )
