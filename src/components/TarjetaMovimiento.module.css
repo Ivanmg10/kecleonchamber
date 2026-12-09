@@ -1,4 +1,5 @@
 .lista {
+  container-type:inline-size; --celda:330px; --hueco:8px;
   list-style:none; margin:0; padding:0; display:grid;
   grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr)); gap:8px;
 }

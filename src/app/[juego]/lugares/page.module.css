@@ -2,7 +2,7 @@
 .placegroup { margin-top: 28px }
 .placegroup h2 { display: flex; align-items: baseline; gap: 10px; margin: 0 0 10px; font: 800 22px/1.1 var(--head) }
 .placegroup h2 span { font: 13px var(--mono); color: var(--mut) }
-.places { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(190px, 100%), 1fr)); gap: 6px }
+.places { container-type: inline-size; --celda: 190px; --hueco: 6px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(190px, 100%), 1fr)); gap: 6px }
 .places a {
   display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 12px;
   border: 1px solid var(--rule); border-radius: var(--r); background: var(--panel);
@@ -10,7 +10,7 @@
 }
 .places a:hover { border-color: var(--mut); background: var(--panel2) }
 .places a :global(.ic) { flex-shrink: 0 }
-.routes { grid-template-columns: repeat(auto-fill, minmax(min(96px, 100%), 1fr)) }
+.routes { --celda: 96px; grid-template-columns: repeat(auto-fill, minmax(min(96px, 100%), 1fr)) }
 .routes a { justify-content: center }
 .rno { font: 400 22px/1 var(--mono); color: var(--ed-text); letter-spacing: -.04em }
 

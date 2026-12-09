@@ -598,8 +598,8 @@ Sin buscador hasta la #3 y con la navegación limitada a las secciones construid
 | Barras de características: se rellenan al entrar | 700ms, misma curva; 260ms + 50ms por barra (`clip-path`, para no deformar el zigzag) |
 | Barra de progreso de Capturas | 500ms, misma curva |
 | Cola del logo al pasar el ratón | 300ms (barra), 600ms (portada) |
-| Entrada de listas y rejillas (todos los elementos) | 240ms, sube 6px, `cubic-bezier(.22,1,.36,1)`; 12ms por elemento con tope de 240ms (`sibling-index()`) |
-| Lista al filtrar | 180ms; 6ms por elemento, tope de 120ms |
+| Entrada de listas y rejillas (todos los elementos) | 240ms, sube 6px, `cubic-bezier(.22,1,.36,1)`; retraso de 18ms por fila + 8ms por columna, con tope de 360ms. En las rejillas, la columna sale de la anchura del contenedor (`container-type`, `--celda`, `--hueco`): todo lo visible entra en diagonal, sin bloques que salgan de golpe |
+| Lista al filtrar | 180ms; 8ms por fila + 4ms por columna, tope de 180ms |
 | Bloques de una ficha | 240ms; 60ms por bloque, tope de 360ms |
 | Sprite de la cabecera de una ficha | 320ms, desde escala .94 |
 | Cadena de evolución | 240ms desde 9px a la izquierda; 180ms + 90ms por paso |
