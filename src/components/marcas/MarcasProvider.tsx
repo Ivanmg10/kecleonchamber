@@ -1,6 +1,6 @@
 "use client"
 
-import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react"
+import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from "react"
 import PanelClave from "./PanelClave"
 import { aplicar, CLAVE_COLA, confirmar, encolar, leerCola } from "@/lib/cola"
 import type { ClaveJuego } from "@/lib/juegos"
@@ -101,6 +101,17 @@ export function MarcasProvider({ juego, children }: { juego: ClaveJuego; childre
     void flush()
   }, [flush])
 
+  // Con clave, la página espera a las capturas antes de salir (src/lib/esperaPagina.ts): `data-marcas` mientras se piden.
+  // En el commit, para que la espera de una navegación lo vea ya en su primer fotograma.
+  useLayoutEffect(() => {
+    if (!tieneClave()) return
+    const raiz = document.documentElement
+    raiz.dataset.marcas = ""
+    return () => {
+      delete raiz.dataset.marcas
+    }
+  }, [juego])
+
   // Al montar: limpieza de lo viejo y, con clave, lo que hay en el servidor.
   useEffect(() => {
     try {
@@ -114,7 +125,10 @@ export function MarcasProvider({ juego, children }: { juego: ClaveJuego; childre
         if (vivo && b) setBase(b)
       })
       .catch(() => {})
-      .finally(() => void flush())
+      .finally(() => {
+        if (vivo) delete document.documentElement.dataset.marcas
+        void flush()
+      })
     return () => {
       vivo = false
     }

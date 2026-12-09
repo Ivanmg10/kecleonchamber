@@ -2,7 +2,7 @@
 
 import { usePathname, useSearchParams } from "next/navigation"
 import { useEffect, useLayoutEffect, useRef } from "react"
-import { esperarImagenes, TOPE_ESPERA_IMAGENES } from "@/lib/esperaImagenes"
+import { esperarPagina, TOPE_ESPERA_PAGINA } from "@/lib/esperaPagina"
 import { esNavegacionInterna, EVENTO_NAVEGACION } from "@/lib/navegacion"
 import s from "./CargaNavegacion.module.css"
 
@@ -75,10 +75,10 @@ export default function CargaNavegacion() {
     }
   }, [])
 
-  // Antes de pintar la página nueva: se oculta hasta que llegan sus imágenes y la barra termina cuando sale.
+  // Antes de pintar la página nueva: se oculta hasta que tiene sus imágenes y capturas, y la barra termina cuando sale.
   useLayoutEffect(() => {
     if (rutaAnterior.current !== null && rutaAnterior.current !== ruta) {
-      esperarImagenes(TOPE_ESPERA_IMAGENES, () => terminarNavegacion.current?.())
+      esperarPagina(TOPE_ESPERA_PAGINA, () => terminarNavegacion.current?.())
     }
     rutaAnterior.current = ruta
   }, [ruta])

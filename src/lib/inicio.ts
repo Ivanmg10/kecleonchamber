@@ -1,9 +1,9 @@
-import { esperarImagenes, TOPE_ESPERA_IMAGENES } from "@/lib/esperaImagenes"
+import { esperarPagina, TOPE_ESPERA_PAGINA } from "@/lib/esperaPagina"
 import { JUEGOS, JUEGO_POR_DEFECTO } from "@/lib/juegos"
 
 /**
  * Antes de pintar: tema guardado, edición (de la ruta, si no de la cookie, si no la de por defecto), theme-color al día
- * y, en las páginas de un juego, la página oculta hasta que llegan sus imágenes (`esperarImagenes`).
+ * y, en las páginas de un juego, la página oculta hasta que llegan sus imágenes y, con clave, sus capturas (`esperarPagina`).
  */
 export const SCRIPT_INICIO = `(function(){var r=document.documentElement;
 try{var t=localStorage.getItem("kc:tema");if(t==="light"||t==="dark")r.dataset.theme=t}catch(e){}
@@ -28,5 +28,6 @@ function p(){
 new MutationObserver(p).observe(r,{attributes:true,attributeFilter:["data-theme","data-ed"]});
 document.addEventListener("DOMContentLoaded",p);addEventListener("load",p);
 if(document.readyState!=="loading")p();
-if(enJuego){r.dataset.esperando="";var esperar=${esperarImagenes.toString()},ir=function(){esperar(${TOPE_ESPERA_IMAGENES})};
+if(enJuego){r.dataset.esperando="";if(/(?:^|; )kc-con-clave=/.test(document.cookie))r.dataset.marcas="";
+var esperar=${esperarPagina.toString()},ir=function(){esperar(${TOPE_ESPERA_PAGINA})};
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",ir);else ir()}})()`

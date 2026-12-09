@@ -606,7 +606,7 @@ Sin buscador hasta la #3 y con la navegación limitada a las secciones construid
 | Pestañas (pantallas bajas) | indicador que se desliza en 260ms; panel nuevo en 180ms |
 | Desplegables (juego, Recientes, buscador) | abrir 180ms, cerrar 130ms (`@starting-style`); generaciones del selector escalonadas 28ms |
 | Marcar captura | rebote del sprite o de la pokéball 380ms `cubic-bezier(.34,1.56,.64,1)`; punto 260ms |
-| Imágenes al cargar una página | la página (`<main>`) no sale hasta que han llegado las imágenes que se ven, con un tope de 3 s; la entrada empieza entonces, con todo pintado. En una navegación, la barra de carga sigue hasta que sale (`src/lib/esperaImagenes.ts`) |
+| Al cargar una página | la página (`<main>`) no sale hasta que han llegado las imágenes que se ven y, con clave, las capturas del juego, con un tope de 3 s; la entrada empieza entonces, con todo pintado. En una navegación, la barra de carga sigue hasta que sale (`src/lib/esperaPagina.ts`) |
 | Sprite que llega tarde (tras el tope o al hacer scroll) | hueco quieto (círculo de `--ed` al 15%) y fundido de 240ms al cargar. En Capturas, sin hueco: la silueta se mantiene mientras carga |
 | Navegación lenta | barra en zigzag de 5px arriba, solo si tarda más de 150ms; avanza al 82% en 2,4s y termina en 180ms |
 
