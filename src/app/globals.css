@@ -110,7 +110,7 @@ button{cursor:pointer}
 /* Entrada de listas y fichas (#27). Solo CSS: sin JS el contenido se ve igual; sin sibling-index() entran todos a la vez. */
 :root{--entrada-curva:cubic-bezier(.22,1,.36,1);--entrada-dur:240ms;--entrada-dy:6px}
 /* Nombres compartidos con los módulos CSS, que renombran las animaciones locales. */
-:root{--animacion-entra:entra;--animacion-entra-x:entra-x;--animacion-aparece:aparece}
+:root{--animacion-entra:entra;--animacion-entra-x:entra-x;--animacion-aparece:aparece;--animacion-pop:pop}
 @keyframes entra{from{opacity:0;translate:0 var(--entrada-dy)}}
 @keyframes entra-x{from{opacity:0;translate:-9px 0}}
 @keyframes aparece{from{opacity:0;scale:.94}}

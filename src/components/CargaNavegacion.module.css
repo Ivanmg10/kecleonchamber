@@ -1,0 +1,7 @@
+.barra{
+  position:fixed;inset:0 0 auto;height:5px;z-index:100;pointer-events:none;background:var(--ed);
+  -webkit-mask:var(--zz) repeat-x 0 50%/10px 5px;mask:var(--zz) repeat-x 0 50%/10px 5px;
+  transform-origin:0 50%;scale:0 1;opacity:0;
+}
+.barra[data-fase=va]{opacity:1;scale:.82 1;transition:opacity 120ms,scale 2.4s cubic-bezier(.08,.6,.2,1)}
+.barra[data-fase=hecha]{opacity:0;scale:1 1;transition:scale 180ms var(--entrada-curva),opacity 260ms 160ms}

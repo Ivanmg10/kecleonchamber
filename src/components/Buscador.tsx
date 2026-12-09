@@ -5,6 +5,7 @@ import { usePathname, useRouter } from "next/navigation"
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from "react"
 import type { Resultado } from "@/lib/buscar"
 import { nombreJuego, type ClaveJuego } from "@/lib/juegos"
+import { empezarNavegacion } from "@/lib/navegacion"
 import { consultaValida, normalizar } from "@/lib/texto"
 import Icono from "./Icono"
 import { etiquetaResultado, MiniaturaResultado, numeroResultado } from "./ResultadoBusqueda"
@@ -137,6 +138,7 @@ function CampoBusqueda({ juego, variante, inicial = "" }: Props) {
   function ir(href: string) {
     cerrarLista()
     setSuperpuesto(false)
+    if (href !== window.location.pathname + window.location.search) empezarNavegacion()
     router.push(href)
   }
 

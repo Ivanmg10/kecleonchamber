@@ -26,7 +26,9 @@ function Imagen({ src, respaldo, alt, tam, className, silueta }: Props) {
 
   useEffect(() => {
     const img = imagen.current
-    if (img?.complete && img.naturalWidth === 0) setIntento(siguiente)
+    if (!img) return
+    if (!img.complete) img.dataset.cargando = ""
+    else if (img.naturalWidth === 0) setIntento(siguiente)
   }, [intento, siguiente])
 
   if (intento === "fallido") {
@@ -46,6 +48,11 @@ function Imagen({ src, respaldo, alt, tam, className, silueta }: Props) {
   return (
     <img key={intento} ref={imagen} className={`px ${clase}`} style={style}
       src={intento === "principal" ? src ?? undefined : respaldo} alt={alt} width={tam} height={tam} loading="lazy"
+      onLoad={({ currentTarget: img }) => {
+        if (img.dataset.cargando === undefined) return
+        delete img.dataset.cargando
+        img.dataset.aparece = ""
+      }}
       onError={() => setIntento(siguiente)} />
   )
 }

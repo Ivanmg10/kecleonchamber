@@ -12,6 +12,7 @@
   transition:transform .2s;
 }
 .ball:hover i { border-color:var(--ink) }
+.ball[data-recien] i { animation:var(--animacion-pop) 380ms cubic-bezier(.34,1.56,.64,1) }
 .chk:checked + .ball i {
   border-color:var(--ed); background:linear-gradient(var(--ed) 45%,var(--ink) 45% 55%,var(--panel) 55%);
 }

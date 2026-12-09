@@ -17,12 +17,12 @@ const sinClave = () => false
 // El proveedor actualiza su contexto al aceptar la clave y encolar la primera marca.
 const sinSuscripcion = () => () => {}
 
-const CasillaCaptura = memo(function CasillaCaptura({ fila, juego, capturado }: {
-  fila: FilaCaptura; juego: ClaveJuego; capturado: boolean
+const CasillaCaptura = memo(function CasillaCaptura({ fila, juego, capturado, recien }: {
+  fila: FilaCaptura; juego: ClaveJuego; capturado: boolean; recien: boolean
 }) {
   return (
     <button type="button" className={s.cell} data-captura={fila.nacional} aria-pressed={capturado}
-      aria-label={`${fila.nombre}, número ${fila.numero}`} title={fila.nombre}>
+      data-recien={(recien && capturado) || undefined} aria-label={`${fila.nombre}, número ${fila.numero}`} title={fila.nombre}>
       <Sprite src={spriteJuego(fila.sprite, juego)} respaldo={spriteGenerico(fila.sprite)} alt="" tam={64} className={s.sprite} />
       <span>{numero3(fila.numero)}</span>
     </button>
@@ -42,6 +42,7 @@ export default function Capturas({ juego, region, nacional, regional }: Props) {
   const [consulta, buscar] = useState("")
   const [filtrado, setFiltrado] = useState(false)
   const [editado, editar] = useState(false)
+  const [recien, setRecien] = useState<string | null>(null)
   const rejilla = useRef<HTMLDivElement>(null)
   const arrastre = useRef<Arrastre | null>(null)
   const omitirClic = useRef(false)
@@ -49,6 +50,7 @@ export default function Capturas({ juego, region, nacional, regional }: Props) {
   const capturas = useMemo(() => new Set(conClave
     ? filas.filter(({ nacional }) => tiene("captura", String(nacional))).map(({ nacional }) => nacional)
     : []), [conClave, filas, tiene])
+  const total = capturas.size
   const filtradas = useMemo(() => filtrar(filas, consulta), [filas, consulta])
   const visibles = useMemo(() => mostrar === "todos" ? filtradas : filtradas.filter(
     ({ nacional }) => capturas.has(nacional) === (mostrar === "capturados"),
@@ -58,17 +60,22 @@ export default function Capturas({ juego, region, nacional, regional }: Props) {
     if (valor === dex) return
     elegirDex(valor)
     setFiltrado(true)
+    setRecien(null)
   }
 
   function filtrarMarcas(valor: typeof mostrar) {
     if (valor === mostrar) return
     elegirMostrar(valor)
     setFiltrado(true)
+    setRecien(null)
   }
 
   function filtrarConsulta(valor: string) {
     buscar(valor)
-    if (valor.trim() !== consulta.trim()) setFiltrado(true)
+    if (valor.trim() !== consulta.trim()) {
+      setFiltrado(true)
+      setRecien(null)
+    }
   }
 
   function iniciar(e: PointerEvent<HTMLDivElement>) {
@@ -95,10 +102,14 @@ export default function Capturas({ juego, region, nacional, regional }: Props) {
       if (!omitirClic.current) {
         omitirClic.current = true
         marcar("captura", gesto.primera, gesto.marcar)
+        setRecien(gesto.marcar ? gesto.primera : null)
         editar(true)
       }
       gesto.visitadas.add(clave)
-      if (tiene("captura", clave) !== gesto.marcar) marcar("captura", clave, gesto.marcar)
+      if (tiene("captura", clave) !== gesto.marcar) {
+        marcar("captura", clave, gesto.marcar)
+        setRecien(gesto.marcar ? clave : null)
+      }
     }
 
     window.addEventListener("pointermove", mover)
@@ -119,7 +130,9 @@ export default function Capturas({ juego, region, nacional, regional }: Props) {
     const casilla = casillaEn(e.target, rejilla.current)
     const clave = casilla?.dataset.captura
     if (!clave) return
-    marcar("captura", clave, casilla.getAttribute("aria-pressed") !== "true")
+    const capturar = casilla.getAttribute("aria-pressed") !== "true"
+    marcar("captura", clave, capturar)
+    setRecien(capturar ? clave : null)
     editar(true)
   }
 
@@ -130,9 +143,9 @@ export default function Capturas({ juego, region, nacional, regional }: Props) {
           <h1 id="titulo-capturas">Capturas en {nombreJuego(juego)}</h1>
           <p className={s.sub}>{dex === "regional" ? `Pokédex de ${region}` : "Pokédex nacional"}</p>
         </div>
-        <p className={s["trk-n"]} aria-live="polite" aria-atomic="true">{capturas.size}<small>de {filas.length}</small></p>
+        <p className={s["trk-n"]} aria-live="polite" aria-atomic="true"><span key={total} className="entra-uno">{total}</span><small>de {filas.length}</small></p>
         <span className={s["trk-bar"]} aria-hidden="true">
-          <i style={{ width: `${filas.length ? capturas.size / filas.length * 100 : 0}%` }} />
+          <i style={{ width: `${filas.length ? total / filas.length * 100 : 0}%` }} />
         </span>
       </section>
       <div className={s["trk-tools"]}>
@@ -159,7 +172,8 @@ export default function Capturas({ juego, region, nacional, regional }: Props) {
       <div className={`${s.cells} entra`} key={`${dex}:${mostrar}:${consulta.trim()}`} data-filtrado={filtrado || undefined}
         ref={rejilla} onPointerDown={iniciar} onClick={pulsar} onDragStart={(e) => e.preventDefault()}>
         {visibles.map((fila) => (
-          <CasillaCaptura key={fila.nacional} fila={fila} juego={juego} capturado={capturas.has(fila.nacional)} />
+          <CasillaCaptura key={fila.nacional} fila={fila} juego={juego} capturado={capturas.has(fila.nacional)}
+            recien={recien === String(fila.nacional)} />
         ))}
       </div>
       <p className={s.hint}>Pulsa para marcar o desmarcar. Arrastra para marcar varios seguidos.</p>

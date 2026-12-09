@@ -1,6 +1,6 @@
 "use client"
 
-import { useId } from "react"
+import { useId, useState } from "react"
 import { useMarcas } from "./MarcasProvider"
 import type { TipoMarca } from "@/lib/ops"
 import s from "./Casilla.module.css"
@@ -9,7 +9,9 @@ type Props = { tipo: TipoMarca; clave: string; etiqueta: string; bola?: boolean 
 
 export default function Casilla({ tipo, clave, etiqueta, bola }: Props) {
   const id = useId()
+  const [recien, setRecien] = useState(false)
   const { tiene, marcar } = useMarcas()
+  const marcada = tiene(tipo, clave)
   return (
     <>
       <input
@@ -17,10 +19,13 @@ export default function Casilla({ tipo, clave, etiqueta, bola }: Props) {
         type="checkbox"
         className={`vh ${s.chk}`}
         aria-label={etiqueta}
-        checked={tiene(tipo, clave)}
-        onChange={(e) => marcar(tipo, clave, e.target.checked)}
+        checked={marcada}
+        onChange={(e) => {
+          setRecien(e.target.checked)
+          marcar(tipo, clave, e.target.checked)
+        }}
       />
-      <label className={bola ? s.ball : s.box} htmlFor={id}>
+      <label className={bola ? s.ball : s.box} htmlFor={id} data-recien={(recien && marcada) || undefined}>
         <i>
           {!bola && <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" strokeWidth="3" />
