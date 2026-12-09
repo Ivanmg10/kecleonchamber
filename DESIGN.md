@@ -602,7 +602,7 @@ Sin buscador hasta la #3 y con la navegación limitada a las secciones construid
 | Bloques de una ficha | 240ms; 60ms por bloque, tope de 360ms |
 | Sprite de la cabecera de una ficha | 320ms, desde escala .94 |
 | Cadena de evolución | 240ms desde 4px a la izquierda; 120ms + 50ms por paso |
-| Movimientos de la ficha de Pokémon | cada tarjeta entra al aparecer en pantalla al hacer scroll (`animation-timeline: view()`), porque quedan bajo el pliegue; sin soporte, la cascada normal |
+| Movimientos de la ficha de Pokémon | las tarjetas bajo el pliegue esperan ocultas y, al aparecer en pantalla, entran en escalera: 300ms cada una, 60ms entre las que llegan juntas (tope de 480ms). Lo que se ve al cargar entra con la cascada normal (`AparecerAlVer`) |
 | Pestañas (pantallas bajas) | indicador que se desliza en 260ms; panel nuevo en 180ms |
 | Desplegables (juego, Recientes, buscador) | abrir 180ms, cerrar 130ms (`@starting-style`); generaciones del selector escalonadas 28ms |
 | Marcar captura | rebote del sprite o de la pokéball 380ms `cubic-bezier(.34,1.56,.64,1)`; punto 260ms |
