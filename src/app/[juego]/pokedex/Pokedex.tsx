@@ -1,6 +1,5 @@
 "use client"
 
-import Entrada from "@/components/Entrada"
 import { useState } from "react"
 import Link from "next/link"
 import type { Gen, Tipo } from "@data/tipos"
@@ -18,12 +17,19 @@ import s from "./Pokedex.module.css"
 type Props = { juego: ClaveJuego; filas: FilaDex[]; tipos: Tipo[]; maximo: number; gen: Gen }
 
 export default function Pokedex({ juego, filas, tipos, maximo, gen }: Props) {
-  const [filtro, filtrar] = useState<Tipo | null>(null)
+  const [filtro, setFiltro] = useState<Tipo | null>(null)
+  const [filtrado, setFiltrado] = useState(false)
   const { tiene } = useMarcas()
   const filasConCaptura = filas.map((fila) => ({ ...fila, capturado: tiene("captura", String(fila.nacional)) }))
   const capturas = filasConCaptura.filter(({ capturado }) => capturado).length
   const visibles = filasConCaptura.filter((fila) => !filtro || fila.tipos.includes(filtro))
   const edicion = nombreJuego(juego)
+
+  function filtrar(nuevoFiltro: Tipo | null) {
+    if (nuevoFiltro === filtro) return
+    setFiltro(nuevoFiltro)
+    setFiltrado(true)
+  }
 
   return (
     <main className={s.page}>
@@ -42,15 +48,15 @@ export default function Pokedex({ juego, filas, tipos, maximo, gen }: Props) {
           ))}
         </Facetas>
       </div>
-      <div className={s.dexgrid}>
-        {visibles.map(({ slug, nacional, nombre, tipos, capturado }, indice) => (
-          <Entrada indice={indice} ciclo={filtro ?? "todos"} className={capturado ? `${s.dexrow} ${s.done}` : s.dexrow} key={slug}>
+      <div className={`${s.dexgrid} entra`} key={filtro ?? "todos"} data-filtrado={filtrado || undefined}>
+        {visibles.map(({ slug, nacional, nombre, tipos, capturado }) => (
+          <div className={capturado ? `${s.dexrow} ${s.done}` : s.dexrow} key={slug}>
             <Casilla tipo="captura" clave={String(nacional)} etiqueta={`Capturado: ${nombre}`} bola />
             <Sprite src={iconoMenu(nacional, juego)} tam={32} alt="" />
             <span className={s.numero}>{numero3(nacional)}</span>
             <Link href={`/${juego}/pokemon/${slug}`} title={nombre} prefetch={false}>{nombre}</Link>
             <PuntosTipo tipos={tipos} />
-          </Entrada>
+          </div>
         ))}
       </div>
       {filtro && !visibles.length && (

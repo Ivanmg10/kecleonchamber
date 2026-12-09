@@ -158,8 +158,8 @@ function MovimientosPokemon({ ficha, clave }: FichaProps) {
         return (
           <section key={titulo}>
             <h3>{titulo}</h3>
-            <ol className={mvd.lista} role="list">
-              {filas.map((mov, i) => <TarjetaMovimiento indice={i} key={`${mov.slug}-${i}`} mov={mov} juego={clave}
+            <ol className={`${mvd.lista} entra`} role="list">
+              {filas.map((mov, i) => <TarjetaMovimiento key={`${mov.slug}-${i}`} mov={mov} juego={clave}
                 izquierda={mov.nivel != null ? { rotulo: "Nv.", valor: String(mov.nivel) }
                   : mov.codigo ? { rotulo: "MT", valor: mov.codigo } : undefined} />)}
             </ol>
@@ -169,10 +169,10 @@ function MovimientosPokemon({ ficha, clave }: FichaProps) {
       {especiales.length > 0 && (
         <section>
           <h3>Especiales</h3>
-          <ol className={mvd.lista} role="list">
+          <ol className={`${mvd.lista} entra`} role="list">
             {especiales.map(({ mov, nombre, texto }, i) => mov
-              ? <TarjetaMovimiento indice={i} key={i} mov={mov} juego={clave} nota={texto} />
-              : <TarjetaMovimientoSinEnlace indice={i} key={i} nombre={nombre} nota={texto} />)}
+              ? <TarjetaMovimiento key={i} mov={mov} juego={clave} nota={texto} />
+              : <TarjetaMovimientoSinEnlace key={i} nombre={nombre} nota={texto} />)}
           </ol>
         </section>
       )}
@@ -200,7 +200,7 @@ export default async function PaginaPokemon({ params }: Props) {
           clave: especie, href: `/${clave}/pokemon/${slug}`, nombre,
           icono: iconoMenu(nacional, clave), numero: numero3(nacional),
         }))} />
-      <article className={explorador.record}>
+      <article className={`${explorador.record} entra-bloques`}>
         <EnlaceVolver href={`/${clave}/pokedex`} texto="Pokédex nacional" />
         <CabeceraRegistro
           escenario={<Sprite src={spriteJuego(ficha.sprite, clave)} respaldo={spriteGenerico(ficha.sprite)}

@@ -1,6 +1,5 @@
 "use client"
 
-import Entrada from "@/components/Entrada"
 import { memo, useEffect, useMemo, useRef, useState, useSyncExternalStore, type MouseEvent, type PointerEvent } from "react"
 import Sprite from "@/components/Sprite"
 import { useMarcas } from "@/components/marcas/MarcasProvider"
@@ -18,15 +17,15 @@ const sinClave = () => false
 // El proveedor actualiza su contexto al aceptar la clave y encolar la primera marca.
 const sinSuscripcion = () => () => {}
 
-const CasillaCaptura = memo(function CasillaCaptura({ fila, juego, capturado, indice, ciclo }: {
-  fila: FilaCaptura; juego: ClaveJuego; capturado: boolean; indice: number; ciclo: string
+const CasillaCaptura = memo(function CasillaCaptura({ fila, juego, capturado }: {
+  fila: FilaCaptura; juego: ClaveJuego; capturado: boolean
 }) {
   return (
-    <Entrada como="button" indice={indice} ciclo={ciclo} type="button" className={s.cell} data-captura={fila.nacional} aria-pressed={capturado}
+    <button type="button" className={s.cell} data-captura={fila.nacional} aria-pressed={capturado}
       aria-label={`${fila.nombre}, número ${fila.numero}`} title={fila.nombre}>
       <Sprite src={spriteJuego(fila.sprite, juego)} respaldo={spriteGenerico(fila.sprite)} alt="" tam={64} className={s.sprite} />
       <span>{numero3(fila.numero)}</span>
-    </Entrada>
+    </button>
   )
 })
 
@@ -41,6 +40,7 @@ export default function Capturas({ juego, region, nacional, regional }: Props) {
   const [dex, elegirDex] = useState<"regional" | "nacional">(regional ? "regional" : "nacional")
   const [mostrar, elegirMostrar] = useState<(typeof MOSTRAR)[number][0]>("todos")
   const [consulta, buscar] = useState("")
+  const [filtrado, setFiltrado] = useState(false)
   const [editado, editar] = useState(false)
   const rejilla = useRef<HTMLDivElement>(null)
   const arrastre = useRef<Arrastre | null>(null)
@@ -53,6 +53,23 @@ export default function Capturas({ juego, region, nacional, regional }: Props) {
   const visibles = useMemo(() => mostrar === "todos" ? filtradas : filtradas.filter(
     ({ nacional }) => capturas.has(nacional) === (mostrar === "capturados"),
   ), [capturas, filtradas, mostrar])
+
+  function filtrarDex(valor: typeof dex) {
+    if (valor === dex) return
+    elegirDex(valor)
+    setFiltrado(true)
+  }
+
+  function filtrarMarcas(valor: typeof mostrar) {
+    if (valor === mostrar) return
+    elegirMostrar(valor)
+    setFiltrado(true)
+  }
+
+  function filtrarConsulta(valor: string) {
+    buscar(valor)
+    if (valor.trim() !== consulta.trim()) setFiltrado(true)
+  }
 
   function iniciar(e: PointerEvent<HTMLDivElement>) {
     if (!e.isPrimary || e.button !== 0) return
@@ -120,12 +137,12 @@ export default function Capturas({ juego, region, nacional, regional }: Props) {
       </section>
       <div className={s["trk-tools"]}>
         <div className={s.facetas} role="group" aria-label="Pokédex">
-          {regional && <button type="button" aria-pressed={dex === "regional"} onClick={() => elegirDex("regional")}>Regional ({region})</button>}
-          <button type="button" aria-pressed={dex === "nacional"} onClick={() => elegirDex("nacional")}>Nacional</button>
+          {regional && <button type="button" aria-pressed={dex === "regional"} onClick={() => filtrarDex("regional")}>Regional ({region})</button>}
+          <button type="button" aria-pressed={dex === "nacional"} onClick={() => filtrarDex("nacional")}>Nacional</button>
         </div>
         <div className={s.facetas} role="group" aria-label="Mostrar">
           {MOSTRAR.map(([valor, texto]) => (
-            <button type="button" key={valor} aria-pressed={mostrar === valor} onClick={() => elegirMostrar(valor)}>{texto}</button>
+            <button type="button" key={valor} aria-pressed={mostrar === valor} onClick={() => filtrarMarcas(valor)}>{texto}</button>
           ))}
         </div>
         {editado && conClave && pendientes === 0 && <span className={s.saved}><i aria-hidden="true" />Guardado</span>}
@@ -135,14 +152,14 @@ export default function Capturas({ juego, region, nacional, regional }: Props) {
             <circle cx="11.6" cy="10.4" r="2" fill="currentColor" stroke="none" />
           </svg>
           <input type="search" placeholder="Filtrar por nombre o número" aria-label="Filtrar capturas"
-            value={consulta} onChange={(e) => buscar(e.target.value)} />
+            value={consulta} onChange={(e) => filtrarConsulta(e.target.value)} />
           <span className="zz" aria-hidden="true" />
         </label>
       </div>
-      <div className={s.cells} ref={rejilla} onPointerDown={iniciar} onClick={pulsar} onDragStart={(e) => e.preventDefault()}>
-        {visibles.map((fila, indice) => (
-          <CasillaCaptura key={fila.nacional} fila={fila} juego={juego} capturado={capturas.has(fila.nacional)}
-            indice={indice} ciclo={`${dex}:${mostrar}:${consulta.trim()}`} />
+      <div className={`${s.cells} entra`} key={`${dex}:${mostrar}:${consulta.trim()}`} data-filtrado={filtrado || undefined}
+        ref={rejilla} onPointerDown={iniciar} onClick={pulsar} onDragStart={(e) => e.preventDefault()}>
+        {visibles.map((fila) => (
+          <CasillaCaptura key={fila.nacional} fila={fila} juego={juego} capturado={capturas.has(fila.nacional)} />
         ))}
       </div>
       <p className={s.hint}>Pulsa para marcar o desmarcar. Arrastra para marcar varios seguidos.</p>

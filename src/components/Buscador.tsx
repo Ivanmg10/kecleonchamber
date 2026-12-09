@@ -1,6 +1,5 @@
 "use client"
 
-import Entrada from "@/components/Entrada"
 import Link from "next/link"
 import { usePathname, useRouter } from "next/navigation"
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from "react"
@@ -210,9 +209,9 @@ function CampoBusqueda({ juego, variante, inicial = "" }: Props) {
         )}
         <div className={s.panel} hidden={!abierto} aria-busy={cargando}>
           {cargando && <span className={s.carga} aria-hidden="true" />}
-          <ul id={listaId} role="listbox" aria-label="Resultados">
+          <ul key={q.trim()} className="entra" data-filtrado id={listaId} role="listbox" aria-label="Resultados">
             {resultados.map((resultado, i) => (
-              <Entrada como="li" indice={i} ciclo={q.trim()} key={resultado.href} id={`${listaId}-${i}`} className={s.opcion} role="option"
+              <li key={resultado.href} id={`${listaId}-${i}`} className={s.opcion} role="option"
                 aria-selected={i === marcada} onMouseDown={(e) => e.preventDefault()} onClick={() => ir(resultado.href)}>
                 <MiniaturaResultado resultado={resultado} tam={40} className={s.miniatura} />
                 <span>
@@ -225,7 +224,7 @@ function CampoBusqueda({ juego, variante, inicial = "" }: Props) {
                   </span>
                 </span>
                 <span className={s.etiqueta}>{etiquetaResultado(resultado)}</span>
-              </Entrada>
+              </li>
             ))}
           </ul>
           {error && <div className="state err" role="alert"><b>No se pudo buscar.</b>Pulsa Intro para abrir la página.</div>}

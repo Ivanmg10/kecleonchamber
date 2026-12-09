@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next"
 import { Albert_Sans, Epilogue, Fragment_Mono } from "next/font/google"
 import InicioCliente from "@/components/InicioCliente"
-import { ConfiguracionMovimiento } from "@/components/EntradaAnimada"
 import { SCRIPT_INICIO } from "@/lib/inicio"
 import "./globals.css"
 
@@ -26,7 +25,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <script dangerouslySetInnerHTML={{ __html: SCRIPT_INICIO }} />
       </head>
-      <body><InicioCliente /><ConfiguracionMovimiento>{children}</ConfiguracionMovimiento></body>
+      <body><InicioCliente />{children}</body>
     </html>
   )
 }

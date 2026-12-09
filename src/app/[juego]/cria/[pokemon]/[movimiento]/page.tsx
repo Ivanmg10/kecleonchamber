@@ -46,7 +46,7 @@ export default async function PaginaCruce({ params }: Props) {
   const ruta = `/${clave}/cria/${pokemon}`
   const titulo = `${ficha.nombre} con ${fila.nombre}`
   return (
-    <main className={comun.page}>
+    <main className={`${comun.page} entra-bloques`}>
       <Disponible juegos={clavesCria.filter((k) => existeEn(ficha.generacion, k) && tieneMovimientoHuevo(ficha, k, movimiento))} />
       <AnotarReciente reciente={{ juego: clave, href: `${ruta}/${movimiento}`, nombre: titulo, icono: iconoMenu(ficha.nacional, clave) }} />
       <div className={comun.volver}><EnlaceVolver href={ruta} texto={`Cría de ${ficha.nombre}`} /></div>

@@ -132,7 +132,7 @@ export default async function PaginaLugar({ params }: Props) {
       <Disponible juegos={indice.juegos} />
       <AnotarReciente reciente={{ juego: clave, href: `${ruta}/${slug}`, nombre: ficha.nombre, icono: "lugar" }} />
       <ListaLateral etiqueta={etiqueta} juego={clave} actual={slug} filas={filas} />
-      <article className={explorador.record}>
+      <article className={`${explorador.record} entra-bloques`}>
         <EnlaceVolver href={ruta} texto={etiqueta} />
         <CabeceraLugar {...props} />
         <div className={s.paneles}>

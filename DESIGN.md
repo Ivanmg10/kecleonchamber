@@ -591,19 +591,27 @@ Sin buscador hasta la #3 y con la navegación limitada a las secciones construid
 
 | Qué | Duración y curva |
 |---|---|
-| Cambio de edición: la página entera (barra, contenido y fondo) se funde en la nueva | 400ms `ease` (View Transitions; sin soporte, cambio instantáneo) |
+| Cambio de edición: la página entera (barra, contenido y fondo) se funde en la nueva; su lista entra en cascada dentro del fundido | 400ms `ease` (View Transitions; sin soporte, cambio instantáneo) |
 | Hover de color y borde (filas, botones, tarjetas) | 150ms |
 | Elevación al pasar el ratón (2–4px) | 200–250ms `cubic-bezier(.2,.8,.2,1)` o `(.22,1,.36,1)` |
 | Zigzag del buscador que se dibuja | 1,1s `cubic-bezier(.22,1,.36,1)` |
-| Barra de características | 600ms, misma curva |
+| Barras de características: se rellenan al entrar | 700ms, misma curva; 260ms + 50ms por barra (`clip-path`, para no deformar el zigzag) |
 | Barra de progreso de Capturas | 500ms, misma curva |
 | Cola del logo al pasar el ratón | 300ms (barra), 600ms (portada) |
-| Entrada de listas y rejillas | 220ms `cubic-bezier(.22,1,.36,1)`, escalonado 20ms, solo los 30 primeros (Motion) |
-| Brillo de los esqueletos de carga | 1,2s lineal, en bucle mientras carga |
+| Entrada de listas y rejillas (todos los elementos) | 240ms, sube 6px, `cubic-bezier(.22,1,.36,1)`; 12ms por elemento con tope de 240ms (`sibling-index()`) |
+| Lista al filtrar | 180ms; 6ms por elemento, tope de 120ms |
+| Bloques de una ficha | 240ms; 60ms por bloque, tope de 360ms |
+| Sprite de la cabecera de una ficha | 320ms, desde escala .94 |
+| Cadena de evolución | 240ms desde 9px a la izquierda; 180ms + 90ms por paso |
+| Pestañas (pantallas bajas) | indicador que se desliza en 260ms; panel nuevo en 180ms |
+| Desplegables (juego, Recientes, buscador) | abrir 180ms, cerrar 130ms (`@starting-style`); generaciones del selector escalonadas 28ms |
+| Marcar captura | rebote del sprite o de la pokéball 380ms `cubic-bezier(.34,1.56,.64,1)`; punto 260ms |
+| Sprite que llega tarde | hueco quieto (círculo de `--ed` al 15%) y fundido de 240ms al cargar |
+| Navegación lenta | barra en zigzag de 5px arriba, solo si tarda más de 150ms; avanza al 82% en 2,4s y termina en 180ms |
 
 El cambio de tema es instantáneo.
 
-Casi nada se mueve solo: todo responde al ratón, al foco o a un cambio de edición, salvo la entrada de las listas y el brillo de los esqueletos de carga (decisión del propietario, 2026-12-08). Con `prefers-reduced-motion: reduce`, `c.css` anula todas las transiciones y animaciones (también en `::before` y `::after`), y la portada apaga la capa de color de la pared. Los `transform` no se anulan: los estados de hover saltan sin animar y la estrella de evolución, que se coloca con `transform`, sigue en su sitio. El fundido de página al cambiar de edición, la entrada de listas y el brillo de los esqueletos también se anulan.
+Casi nada se mueve solo: se mueve lo que entra en pantalla y lo que responde al ratón, al foco o a una acción; nada se repite en bucle. Todo el movimiento es CSS (sin librerías) y solo toca `opacity`, `translate`, `scale` y `clip-path`. No hay esqueletos de carga: las páginas están precargadas, y las esperas reales (sprites y navegaciones lentas) tienen su propia señal. Con `prefers-reduced-motion: reduce`, `globals.css` anula todas las transiciones y animaciones (también en `::before` y `::after`) y el fundido de página, y la portada apaga la capa de color de la pared. Los `transform` no se anulan: los estados de hover saltan sin animar y la estrella de evolución, que se coloca con `transform`, sigue en su sitio.
 
 ### Modo compañero (alto ≤ 480px)
 

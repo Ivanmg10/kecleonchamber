@@ -124,7 +124,7 @@ export default async function PaginaEvento({ params }: Props) {
   const edicion = nombreJuego(juego)
 
   return (
-    <main className={lista.page}>
+    <main className={`${lista.page} entra-bloques`}>
       <Disponible juegos={juegosDeEvento(evento)} />
       <AnotarReciente reciente={{ juego, href: `${ruta}/${id}`, nombre: evento.nombre,
         icono: primerIcono ? iconoMenu(primerIcono.nacional, juego) : "lugar" }} />

@@ -91,7 +91,7 @@ export default async function PaginaMaquina({ params }: Props) {
   if (medalla) datos.push({ dt: "Medalla", dd: medalla })
 
   return (
-    <main className={s.page}>
+    <main className={`${s.page} entra-bloques`}>
       <Disponible juegos={JUEGOS.map(({ clave }) => clave).filter((clave) => codigoEnJuego(slug, clave, mt))} />
       {icono && <AnotarReciente reciente={{ juego, href: `/${juego}/mt/${slug}`, nombre: codigo, icono }} />}
       <CabeceraRegistro variante="item" tipo={tipo} titulo={codigo}
