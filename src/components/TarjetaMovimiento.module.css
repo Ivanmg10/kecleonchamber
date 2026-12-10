@@ -48,6 +48,6 @@
 :root[data-ed]:not([data-al-ver-listo]) .lista[data-al-ver] > * { animation:var(--animacion-oculto) 4s }
 :root[data-al-ver-listo] .lista[data-al-ver] > :not([data-visto]) { opacity:0; animation:none }
 .lista[data-al-ver] > [data-visto] {
-  --entrada-dy:12px;
-  animation:var(--animacion-entra) 520ms var(--entrada-curva) backwards; animation-delay:var(--retraso,0ms);
+  --entrada-dy:8px;
+  animation:var(--animacion-entra) 440ms var(--entrada-suave) backwards; animation-delay:var(--retraso,0ms);
 }
