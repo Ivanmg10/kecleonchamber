@@ -597,16 +597,16 @@ Sin buscador hasta la #3 y con la navegación limitada a las secciones construid
 | Zigzag del buscador que se dibuja | 1,1s `cubic-bezier(.22,1,.36,1)` |
 | Barra de progreso de Capturas | 500ms, misma curva |
 | Cola del logo al pasar el ratón | 300ms (barra), 600ms (portada) |
-| Entrada de listas y rejillas (todos los elementos) | 420ms, sube 8px, `cubic-bezier(.22,1,.36,1)`; retraso de 40ms por fila + 18ms por columna, con tope de 800ms. En las rejillas, la columna sale de la anchura del contenedor (`container-type`, `--celda`, `--hueco`): todo lo visible entra en diagonal, sin bloques que salgan de golpe |
-| Lista al filtrar | 280ms; 16ms por fila + 8ms por columna, tope de 320ms |
-| Bloques de una ficha | 420ms; 110ms por bloque, tope de 660ms |
-| Sprite de la cabecera de una ficha | 480ms tras 120ms, desde escala .94 |
-| Cadena de evolución | 420ms desde 4px a la izquierda; 200ms + 90ms por paso |
-| Movimientos de la ficha de Pokémon | cada tarjeta espera oculta y entra sola al aparecer en pantalla, en escalera: 520ms, sube 12px, 80ms entre las que llegan juntas (el paso se acorta para no pasar de 1,2s). Al cargar, la escalera empieza cuando su bloque ya casi ha entrado (`AparecerAlVer`) |
+| Entrada de listas y rejillas (todos los elementos) | 360ms, sube 6px, curva en S `cubic-bezier(.3,0,.2,1)` (`--entrada-suave`; la frenada `(.22,1,.36,1)` queda para respuestas: desplegables y pestañas); retraso de 30ms por fila + 14ms por columna, con tope de 560ms. En las rejillas, la columna sale de la anchura del contenedor (`container-type`, `--celda`, `--hueco`): todo lo visible entra en diagonal, sin bloques que salgan de golpe |
+| Lista al filtrar | 240ms; 14ms por fila + 7ms por columna, tope de 280ms |
+| Bloques de una ficha | 360ms; 80ms por bloque, tope de 480ms |
+| Sprite de la cabecera de una ficha | 420ms tras 80ms, desde escala .94 |
+| Cadena de evolución | 360ms desde 4px a la izquierda; 160ms + 70ms por paso |
+| Movimientos de la ficha de Pokémon | cada tarjeta espera oculta y entra sola al aparecer en pantalla, en escalera: 440ms, sube 8px, 70ms entre las que llegan juntas (el paso se acorta para no pasar de 1s). Al cargar, la escalera empieza cuando su bloque ya casi ha entrado (`AparecerAlVer`) |
 | Pestañas (pantallas bajas) | indicador que se desliza en 260ms; panel nuevo en 180ms |
 | Desplegables (juego, Recientes, buscador) | abrir 180ms, cerrar 130ms (`@starting-style`); generaciones del selector escalonadas 28ms |
 | Marcar captura | rebote del sprite o de la pokéball 380ms `cubic-bezier(.34,1.56,.64,1)`; punto 260ms |
-| Al cargar una página | la página (`<main>`) no sale hasta que han llegado las imágenes que se ven y, con clave, las capturas del juego, con un tope de 3 s; la entrada empieza entonces, con todo pintado. En una navegación, la barra de carga sigue hasta que sale (`src/lib/esperaPagina.ts`) |
+| Al cargar una página | la página (`<main>`) no sale hasta que han llegado las imágenes que se ven y, con clave, las capturas del juego, con un tope de 3 s, y sale en un fotograma limpio (dos seguidos de menos de 24ms) para que la entrada no arranque a saltos; la entrada empieza entonces, con todo pintado. En una navegación, la barra de carga sigue hasta que sale (`src/lib/esperaPagina.ts`) |
 | Sprite que llega tarde (tras el tope o al hacer scroll) | hueco quieto (círculo de `--ed` al 15%) y fundido de 240ms al cargar. En Capturas, sin hueco: la silueta se mantiene mientras carga |
 | Navegación lenta | barra en zigzag de 5px arriba, solo si tarda más de 150ms; avanza al 82% en 2,4s y termina en 180ms |
 
