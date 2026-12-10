@@ -158,27 +158,34 @@ function enGen<T>(actual: T, tramos: Tramo[], g: number, convertir: (v: Tramo["v
 
 const aNumero = (v: Tramo["valor"]): number | null | undefined => (typeof v === "number" || v === null ? v : undefined)
 
+function sinTablas(texto: string): string {
+  let profundidad = 0
+  let cursor = 0
+  let fuera = ""
+  for (const { 0: marca, index } of texto.matchAll(/(?:^[ \t]*:+[ \t]*)?\{\||\|\}(?!\})/gm)) {
+    if (marca.endsWith("{|")) {
+      if (profundidad === 0) fuera += texto.slice(cursor, index)
+      profundidad++
+    } else if (profundidad > 0 && --profundidad === 0) {
+      cursor = index + marca.length
+    }
+  }
+  return profundidad > 0 ? fuera : fuera + texto.slice(cursor)
+}
+
 function efectos(wikitext: string, generacion: Gen, titulo: string, ctx: Contexto): Movimiento["efecto"] {
   const efecto = secciones(wikitext).find((s) => s.nivel === 2 && normalizar(s.titulo) === "efecto")
   if (!efecto) {
     ctx.avisos.push(`${titulo} · efecto: sin sección «Efecto»`)
     return []
   }
-  const combate = secciones(efecto.cuerpo).find((s) => normalizar(s.titulo) === "en combate")
+  const sinMarcadoTablas = sinTablas(efecto.cuerpo)
+  const combate = secciones(sinMarcadoTablas).find((s) => normalizar(s.titulo) === "en combate")
   // «En combate» o, sin ella, el cuerpo de «Efecto»; en ambos casos hasta su primera subsección.
-  const cuerpo = (combate ? combate.cuerpo : efecto.cuerpo).split(/^=/m)[0]
+  const cuerpo = (combate ? combate.cuerpo : sinMarcadoTablas).split(/^=/m)[0]
   const bloques: { titulo: string; lineas: string[] }[] = []
-  let profundidadTabla = 0
   for (const l of cuerpo.split("\n")) {
-    const linea = l.trimStart()
-    if (/^:*\s*\{\|/.test(linea)) {
-      if (linea.startsWith(":") && bloques.length === 0) bloques.push({ titulo: "", lineas: [] })
-      profundidadTabla++
-      bloques.at(-1)?.lineas.push(linea.replace(/^:+\s*/, ""))
-    } else if (profundidadTabla > 0) {
-      bloques.at(-1)?.lineas.push(l)
-      if (linea.startsWith("|}")) profundidadTabla--
-    } else if (l.startsWith(";")) bloques.push({ titulo: l.slice(1).trim(), lineas: [] })
+    if (l.startsWith(";")) bloques.push({ titulo: l.slice(1).trim(), lineas: [] })
     else if (l.startsWith(":")) {
       if (bloques.length === 0) bloques.push({ titulo: "", lineas: [] })
       bloques[bloques.length - 1].lineas.push(l.replace(/^:+/, "").trim())
@@ -189,11 +196,10 @@ function efectos(wikitext: string, generacion: Gen, titulo: string, ctx: Context
     const prosa = cuerpo.split("\n").filter((l) => !/^[;:]/.test(l)).join("\n")
     if (limpiar(prosa)) bloques.push({ titulo: "", lineas: [prosa] })
   }
-  const items = bloques.map((b) => {
-    const conTabla = b.lineas.some((l) => l.includes("{|"))
-    const texto = limpiar(b.lineas.join(conTabla ? "\n" : " "))
-    return { r: rango(b.titulo), texto: conTabla ? texto : texto.replace(/\s*\n\s*/g, " ") }
-  })
+  const items = bloques.map((b) => ({
+    r: rango(b.titulo),
+    texto: limpiar(b.lineas.join(" ")).replace(/\s*\n\s*/g, " "),
+  })).filter((b) => b.texto)
   if (items.every((b) => b.r === null)) {
     if (items.length === 1) return [{ desde: generacion, hasta: null, texto: items[0].texto }]
     if (items.length > 1) ctx.avisos.push(`${titulo} · efecto: ${items.length} bloques sin rango de generaciones`)

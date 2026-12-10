@@ -45,7 +45,8 @@ for (const [entrada, salida] of [
   ["300 {{pm|OP}}", "300 ₽"],
   ["{{Ja|ポケモン|Pokémon}}", "ポケモン (Pokémon)"],
   ["{{Imagen pop-up|ver=estuche|descripción=otra}}", "estuche"],
-  ["{{Imagen pop-up|descripción=[[Poción]]}}", "Poción"],
+  ["Evento ({{Imagen pop-up|descripción=[[Poción]]}}).", "Evento."],
+  ["Evento ({{Imagen pop-up|ver=Ver|descripción=Wonder Card.}}).", "Evento."],
   ["{{Imagen pop-up|ver=Imagen|descripción=otra}}", ""],
   ["{{sup/1|RAAm}}", "(Rojo, Azul y Amarillo)"],
   ["{{sup/2|OPC}}", "(Oro, Plata y Cristal)"],
@@ -64,7 +65,9 @@ for (const [entrada, salida] of [
   ["Antes [[Archivo:A.png|miniatura|texto con [[B|enlace]].]] después", "Antes después"],
   ["<b>A</b>&nbsp;&bull; &rarr; &amp; &#x42; &lt;b&gt;", "A • → & B <b>"],
   ["Antes ( {{O|x}} ) .", "Antes."],
-  ["Inicio\n{|\n! A !! B\n|-\n| [[C|c]] || {{rt|4}}\n|}\nFin", "Inicio\nA · B\nc · 4\nFin"],
+  ["Cuerpo de Hielo/Gélido{{!}}Gélido", "Gélido"],
+  ["{{N|Flaquear|Flaquear/Flaqueza{{!}}Flaqueza}}", "Flaqueza"],
+  ["Antes\nImán (objeto){{!}} [[Imán|Imán]]\nDespués", "Antes\nImán\nDespués"],
 ] as const) {
   test(`limpia ${entrada}`, () => assert.equal(limpiar(entrada), salida))
 }

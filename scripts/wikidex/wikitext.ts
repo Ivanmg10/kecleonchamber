@@ -155,6 +155,7 @@ function decodificarEntidades(texto: string): string {
 export function textoLimpio(texto: string): string {
   return decodificarEntidades(sinArchivos(texto
     .replace(/<!--[\s\S]*?-->/g, "")
+    .replace(/<gallery(?:\s[^>]*)?>[\s\S]*?<\/gallery\s*>/gi, "")
     .replace(/<ref\b[^>]*\/>/gi, "")
     .replace(/<ref\b[^>]*>[\s\S]*?<\/ref>/gi, ""))
     .replace(/\[\[([^[\]]*)\]\]/g, (_, c: string) => {

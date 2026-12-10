@@ -32,7 +32,7 @@ function comprobarCatalogoJuegos(): string[] {
   return errores
 }
 
-const RESTOS_WIKI = /\{\{|\}\}|\[\[|\]\]|\{\||\[http|&(?:#(?:x[\da-f]+|\d+)|[a-z][a-z\d]*);|\(\s*\)| ,| \.(?!\.\.)|,\s*,|:\s*,|\brutas\s+y\b/gi
+const RESTOS_WIKI = /\{\{|\}\}|\[\[|\]\]|\{\||\|\}|\||\[http|&(?:#(?:x[\da-f]+|\d+)|[a-z][a-z\d]*);|\(\s*\)| ,| \.(?!\.\.)|,\s*,|:\s*,|\brutas\s+y\b/gi
 const EXCEPCIONES_TEXTO = new Map([
   // La fuente dice «une varias rutas y sirve de atajo»: la conjunción une dos verbos.
   ["lugares/via-subterranea.json.descripcion", "une varias rutas y sirve de atajo"],

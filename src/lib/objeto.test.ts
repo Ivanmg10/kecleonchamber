@@ -17,13 +17,13 @@ test("agrupa los objetos del juego en bolsillos con contenido y ordena sus nombr
   assert.deepEqual(bolsillos.get("balls")?.map(({ nombre }) => nombre), ["Poké Ball"])
 })
 
-test("el índice sin regenerar conserva los objetos y las máquinas a la vista", () => {
+test("agrupa los objetos y las máquinas por el bolsillo del índice", () => {
   const objetos = [
-    { nombre: "Poción", juegos: ["xd"], mt: null },
-    { nombre: "MT01", juegos: ["xd"], mt: "MT01" },
+    { nombre: "Poción", bolsillo: "medicinas", juegos: ["xd"] },
+    { nombre: "MT01", bolsillo: "mt", juegos: ["xd"] },
   ] as const
   const bolsillos = objetosPorBolsillo(objetos, "xd")
-  assert.deepEqual(bolsillos.get("objetos"), [objetos[0]])
+  assert.deepEqual(bolsillos.get("medicinas"), [objetos[0]])
   assert.deepEqual(bolsillos.get("mt"), [objetos[1]])
 })
 

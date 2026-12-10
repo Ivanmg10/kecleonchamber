@@ -15,7 +15,7 @@ const parsear = (titulo: string, archivo: string) => {
   return { m, ctx }
 }
 
-test("conserva las filas de una tabla dentro de un tramo del efecto", () => {
+test("omite las tablas anidadas en un tramo y conserva la prosa", () => {
   const wikitext = fixture("Lanzallamas").split(/^== Efecto ==/m)[0] + [
     "== Efecto ==",
     ";Desde la primera hasta la quinta generación",
@@ -23,11 +23,29 @@ test("conserva las filas de una tabla dentro de un tramo del efecto", () => {
     ':{| class="lista"',
     "! PS !! Potencia",
     "|-",
-    "| 20 || 200",
+    "| 20 ||",
+    "{|",
+    "| 200",
     "|}",
+    "|}",
+    ":Puede causar quemaduras.",
   ].join("\n")
   const m = parsearMovimiento({ titulo: "Lanzallamas", revid: 1, wikitext }, nuevoContexto())
-  assert.equal(m?.efecto[0]?.texto, "Inflige daño.\nPS · Potencia\n20 · 200")
+  assert.equal(m?.efecto[0]?.texto, "Inflige daño. Puede causar quemaduras.")
+})
+
+test("omite las tablas en un efecto sin tramos, incluso si empiezan en línea", () => {
+  const wikitext = fixture("Lanzallamas").split(/^== Efecto ==/m)[0] + [
+    "== Efecto ==",
+    "=== En combate ===",
+    "Inflige daño. {|",
+    "! PS !! Potencia",
+    "| 20 || 200",
+    "|}",
+    "Puede causar quemaduras.",
+  ].join("\n")
+  const m = parsearMovimiento({ titulo: "Lanzallamas", revid: 1, wikitext }, nuevoContexto())
+  assert.equal(m?.efecto[0]?.texto, "Inflige daño. Puede causar quemaduras.")
 })
 
 test("Lanzallamas: la potencia de Gen 5 sale de la nota por regex", () => {

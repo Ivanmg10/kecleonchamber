@@ -25,7 +25,7 @@ test("el catálogo de juegos pasa el gate", async (t) => {
 })
 
 test("el gate encuentra restos de wikitexto en campos y listas de texto", () => {
-  const restos = ["{{", "}}", "[[", "]]", "{|", "[https://example.com", "&bull;", "&#8594;", "( )",
+  const restos = ["{{", "}}", "[[", "]]", "{|", "Destino|Etiqueta", "[https://example.com", "&bull;", "&#8594;", "( )",
     "X , Y", "X .", "X, , Y", "X: , Y", "rutas y"]
   const errores = comprobarTextoVisible({ textos: restos }, "ejemplo")
   for (const i of restos.keys()) assert.ok(errores.some((error) => error.startsWith(`ejemplo.textos[${i}]:`)))

@@ -1,5 +1,5 @@
 import { enJuego, esMarca, genDe, grupoMt } from "@data/enJuego"
-import type { Marca, MtJson, Objeto, ObjetoIndice, Pokemon, PokemonIndice, ViaObjeto } from "@data/tipos"
+import type { Bolsillo, Marca, MtJson, Objeto, ObjetoIndice, Pokemon, PokemonIndice, ViaObjeto } from "@data/tipos"
 import { indiceMovimientos, tablaMt } from "./datos"
 import type { ClaveJuego } from "./juegos"
 import { evolucionEn, existeEn, type VistaEvo } from "./pokemon"
@@ -12,17 +12,13 @@ export const BOLSILLOS = [
   ["bayas", "Bayas"], ["cartas", "Cartas"], ["batalla", "Batalla"], ["clave", "Clave"],
 ] as const
 
-type Bolsillo = typeof BOLSILLOS[number][0]
-type ObjetoAgrupable = {
-  nombre: string; bolsillo?: Bolsillo; juegos: readonly ClaveJuego[]; mt?: string | null
-}
+type ObjetoAgrupable = Pick<ObjetoIndice, "nombre" | "bolsillo"> & { juegos: readonly ClaveJuego[] }
 
 export function objetosPorBolsillo<T extends ObjetoAgrupable>(indice: readonly T[], k: ClaveJuego): Map<Bolsillo, T[]> {
   const bolsillos = new Map<Bolsillo, T[]>()
   const objetos = indice.filter(({ juegos }) => juegos.includes(k)).sort((a, b) => a.nombre.localeCompare(b.nombre, "es"))
   for (const objeto of objetos) {
-    // El índice anterior a la regeneración solo identifica las MT y MO.
-    const bolsillo = objeto.bolsillo ?? (objeto.mt ? "mt" : "objetos")
+    const { bolsillo } = objeto
     const grupo = bolsillos.get(bolsillo)
     if (grupo) grupo.push(objeto)
     else bolsillos.set(bolsillo, [objeto])

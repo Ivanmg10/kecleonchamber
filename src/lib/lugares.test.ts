@@ -21,7 +21,7 @@ test("devuelve null si dos lugares comparten un nombre en el mismo juego", () =>
   assert.equal(resolver("Cueva Granito", "esmeralda"), cueva.slug)
 })
 
-test("resuelve al menos 7.730 de las 7.747 referencias explícitas de obtención, sin ambigüedades", () => {
+test("resuelve al menos 7.967 de las 7.984 referencias explícitas de obtención, sin ambigüedades", () => {
   const indice = indiceLugares()
   const resolver = resolutorLugares(indice)
   let total = 0
@@ -47,6 +47,6 @@ test("resuelve al menos 7.730 de las 7.747 referencias explícitas de obtención
       }
     }
   }
-  assert.equal(total, 7747)
-  assert.ok(resueltas >= 7730, `Se resolvieron ${resueltas} de ${total}`)
+  assert.equal(total, 7984)
+  assert.ok(resueltas >= 7967, `Se resolvieron ${resueltas} de ${total}`)
 })

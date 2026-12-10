@@ -69,9 +69,8 @@ function salidaPlantilla({ nombre, posicionales: [a = "", b = "", c = "", ...res
     case "pm": return "₽"
     case "ja": return b ? `${a} (${b})` : a
     case "imagen pop-up": {
-      const { ver, descripción } = nombrados
-      const texto = ver || descripción || ""
-      return /^imagen$/i.test(texto) ? "" : texto
+      const { ver = "" } = nombrados
+      return /^(?:ver|imagen)$/i.test(ver) ? "" : ver
     }
     case "n2b2": return "Negro 2 y Blanco 2"
     case "nb": return "Negro y Blanco"
@@ -85,7 +84,14 @@ function salidaPlantilla({ nombre, posicionales: [a = "", b = "", c = "", ...res
   return sup ? juegosSup(a, Number(sup[1])) : ""
 }
 
-export function sinPlantillas(s: string): string {
+export function sinPlantillas(s: string, mostrarEtiqueta = false): string {
+  if (mostrarEtiqueta && s.includes("{{!}}")) {
+    // Los separadores dentro de enlaces y parámetros se interpretan al limpiar su propio contenido.
+    s = partirFuera(s, "\n").map((linea) => {
+      const [, ...etiqueta] = partirFuera(linea, "{{!}}")
+      return etiqueta.length ? etiqueta.join("{{!}}").trimStart() : linea
+    }).join("\n")
+  }
   let cursor = 0
   let out = ""
   for (const p of plantillas(s)) {
@@ -93,13 +99,13 @@ export function sinPlantillas(s: string): string {
     out += s.slice(cursor, p.inicio)
     cursor = p.fin
     const elegido = salidaPlantilla(p)
-    if (elegido) out += sinPlantillas(elegido)
+    if (elegido) out += sinPlantillas(elegido, mostrarEtiqueta)
   }
   return out + s.slice(cursor)
 }
 
 export function limpiar(wikitexto: string): string {
-  return textoLimpio(tablasEnTexto(sinPlantillas(wikitexto)))
+  return textoLimpio(sinPlantillas(wikitexto, true))
 }
 
 export function numero(s: string): number | null {
@@ -158,16 +164,16 @@ function partirFuera(s: string, sep: string): string[] {
   let prof = 0
   let desde = 0
   for (let i = 0; i < s.length; i++) {
-    if (s.startsWith("[[", i) || s.startsWith("{{", i)) {
+    if (prof === 0 && s.startsWith(sep, i)) {
+      trozos.push(s.slice(desde, i))
+      i += sep.length - 1
+      desde = i + 1
+    } else if (s.startsWith("[[", i) || s.startsWith("{{", i)) {
       prof++
       i++
     } else if (s.startsWith("]]", i) || s.startsWith("}}", i)) {
       prof = Math.max(0, prof - 1)
       i++
-    } else if (prof === 0 && s.startsWith(sep, i)) {
-      trozos.push(s.slice(desde, i))
-      i += sep.length - 1
-      desde = i + 1
     }
   }
   trozos.push(s.slice(desde))
@@ -244,20 +250,6 @@ export function tablas(wikitexto: string, clase?: string): { inicio: number; fin
     if (clase === undefined) i = j
   }
   return out
-}
-
-function tablasEnTexto(s: string): string {
-  if (!s.includes("{|")) return s
-  let cursor = 0
-  let out = ""
-  for (const { inicio, fin, cabecera, filas } of tablas(s)) {
-    out += s.slice(cursor, inicio)
-    out += [cabecera, ...filas].map((fila) => fila.map(({ contenido }) =>
-      tablasEnTexto(contenido).replace(/\s*\n\s*/g, " "),
-    ).join(" · ")).join("\n")
-    cursor = fin
-  }
-  return out + s.slice(cursor)
 }
 
 export type Resolver = (nombre: string) => string | null
