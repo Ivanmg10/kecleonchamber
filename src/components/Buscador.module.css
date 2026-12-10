@@ -24,17 +24,11 @@
   -webkit-mask:linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
   mask:linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
 }
-.portada .campo :global(.zz) svg{display:block}
-.portada .campo :global(.zz) path{stroke:var(--mut);transition:stroke .4s}
-.portada .campo:focus-within :global(.zz) path{stroke:var(--ink)}
-.portada .campo :global(.zz) rect{
-  width:max(110%, calc(100% + 20px));
-  animation:deslizarZigzag 4s linear infinite;
+.portada .campo :global(.zz) canvas{
+  display:block;width:100%;height:100%;
+  color:var(--mut);transition:color .4s;
 }
-@keyframes deslizarZigzag{
-  from{transform:translateX(0)}
-  to{transform:translateX(20px)}
-}
+.portada .campo:focus-within :global(.zz) canvas{color:var(--ink)}
 .boton{
   display:none;place-items:center;flex:none;width:44px;height:44px;padding:0;
   border:0;border-radius:var(--r-sm);background:transparent;color:var(--ink);
@@ -91,7 +85,6 @@
   .portada input,.pagina input{font-size:20px}
   .pagina .campo :global(.zz){height:6px;-webkit-mask-size:12px 6px;mask-size:12px 6px}
   .portada .campo :global(.zz){height:6px}
-  .portada .campo :global(.zz) svg{width:166.667%;transform:scale(.6);transform-origin:top left}
 }
 @media (max-height:480px) and (max-width:620px){
   .barra{flex:none;width:auto}
