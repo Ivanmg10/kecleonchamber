@@ -7,6 +7,29 @@ import { iconoMt, iconoObjeto, respaldoObjeto } from "./sprites"
 
 export const esCodigoMaquina = (slug: string) => /^m[to]\d+$/.test(slug)
 
+export const BOLSILLOS = [
+  ["objetos", "Objetos"], ["medicinas", "Medicinas"], ["balls", "Poké Balls"], ["mt", "MT y MO"],
+  ["bayas", "Bayas"], ["cartas", "Cartas"], ["batalla", "Batalla"], ["clave", "Clave"],
+] as const
+
+type Bolsillo = typeof BOLSILLOS[number][0]
+type ObjetoAgrupable = {
+  nombre: string; bolsillo?: Bolsillo; juegos: readonly ClaveJuego[]; mt?: string | null
+}
+
+export function objetosPorBolsillo<T extends ObjetoAgrupable>(indice: readonly T[], k: ClaveJuego): Map<Bolsillo, T[]> {
+  const bolsillos = new Map<Bolsillo, T[]>()
+  const objetos = indice.filter(({ juegos }) => juegos.includes(k)).sort((a, b) => a.nombre.localeCompare(b.nombre, "es"))
+  for (const objeto of objetos) {
+    // El índice anterior a la regeneración solo identifica las MT y MO.
+    const bolsillo = objeto.bolsillo ?? (objeto.mt ? "mt" : "objetos")
+    const grupo = bolsillos.get(bolsillo)
+    if (grupo) grupo.push(objeto)
+    else bolsillos.set(bolsillo, [objeto])
+  }
+  return bolsillos
+}
+
 export function viasDeObjeto(objeto: Objeto, k: ClaveJuego): ViaObjeto[] | Marca {
   const obtencion = enJuego(objeto.obtencion, k)
   if (!esMarca(obtencion)) return obtencion.vias

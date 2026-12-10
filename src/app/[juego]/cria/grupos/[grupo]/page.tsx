@@ -43,7 +43,7 @@ export default async function PaginaGrupo({ params }: Props) {
     <main className={`${comun.page} entra-bloques`}>
       <Disponible juegos={juegos} />
       <AnotarReciente reciente={{ juego: clave, href: `${ruta}/${grupo}`, nombre: titulo, icono: iconoMenu(miembros[0].nacional, clave) }} />
-      <div className={comun.volver}><EnlaceVolver href={ruta} texto="Grupos huevo" /></div>
+      <div className={comun.volver}><EnlaceVolver href={`/${clave}/cria`} texto="Grupos huevo" /></div>
       <h1>{titulo}</h1>
       <p className={comun.sub}>{miembros.length} Pokémon hasta la {ORDINALES[gen]} generación. A la derecha, su otro grupo si tiene dos.</p>
       <ul className={`${s.egm} entra`} role="list">

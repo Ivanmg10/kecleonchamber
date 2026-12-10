@@ -1,24 +1,25 @@
 import Link from "next/link"
 import { notFound } from "next/navigation"
-import { enJuego, esMarca, genDe, grupoMt } from "@data/enJuego"
+import { enJuego, esMarca, genDe } from "@data/enJuego"
+import type { ObjetoIndice } from "@data/tipos"
 import Bloque from "@/components/Bloque"
 import ChipTipo from "@/components/ChipTipo"
 import { Disponible } from "@/components/Disponible"
-import { fichaObjeto, indiceMovimientos, lugaresPorSlug, tablaMt } from "@/lib/datos"
+import Pestanas from "@/components/Pestanas"
+import Sprite from "@/components/Sprite"
+import { fichaObjeto, indiceMovimientos, indiceObjetos, lugaresPorSlug, tablaMt } from "@/lib/datos"
 import { esClaveJuego, JUEGOS, nombreJuego, type ClaveJuego } from "@/lib/juegos"
 import { cifra } from "@/lib/nombres"
-import { maquinasDe } from "@/lib/objeto"
+import { BOLSILLOS, imagenObjeto, maquinasDe, objetosPorBolsillo } from "@/lib/objeto"
 import s from "./page.module.css"
 
 type Props = { params: Promise<{ juego: string }> }
-const juegos = JUEGOS.map(({ clave }) => clave).filter(grupoMt)
-
 export const dynamicParams = false
 
 export async function generateMetadata({ params }: Props) {
   const { juego } = await params
   if (!esClaveJuego(juego)) return {}
-  return { title: `MT y MO en ${nombreJuego(juego)}` }
+  return { title: `Objetos en ${nombreJuego(juego)}` }
 }
 
 function ListaMaquinas({ maquinas, juego }: { maquinas: [string, string][]; juego: ClaveJuego }) {
@@ -60,22 +61,55 @@ function ListaMaquinas({ maquinas, juego }: { maquinas: [string, string][]; jueg
   )
 }
 
-export default async function PaginaMaquinas({ params }: Props) {
+function ListaObjetos({ objetos, juego }: { objetos: ObjetoIndice[]; juego: ClaveJuego }) {
+  return (
+    <ul className={`${s.objetos} entra`} role="list">
+      {objetos.map((objeto) => {
+        const img = imagenObjeto(objeto, juego)
+        return (
+          <li key={objeto.slug}>
+            <Link href={`/${juego}/objetos/${objeto.slug}`}>
+              <Sprite src={img?.src ?? null} respaldo={img?.respaldo} silueta="objeto" alt="" tam={32} />
+              <span>{objeto.nombre}</span>
+            </Link>
+          </li>
+        )
+      })}
+    </ul>
+  )
+}
+
+export default async function PaginaObjetos({ params }: Props) {
   const { juego } = await params
   if (!esClaveJuego(juego)) notFound()
+  const indice = indiceObjetos()
+  const juegos = JUEGOS.map(({ clave }) => clave).filter((clave) => indice.some((objeto) => objeto.juegos.includes(clave)))
+  if (!juegos.includes(juego)) notFound()
+
   const maquinas = maquinasDe(juego, tablaMt())
-  if (!maquinas) notFound()
+  const bolsillos = objetosPorBolsillo(indice, juego)
+  const paneles = BOLSILLOS.flatMap(([id, etiqueta]) => {
+    if (id === "mt" && maquinas && (maquinas.tecnicas.length || maquinas.ocultas.length)) {
+      return [{ id, etiqueta, contenido: (
+        <div className={s.maquinas}>
+          <Bloque titulo="Máquinas técnicas" cuenta={cifra(maquinas.tecnicas.length)}>
+            <ListaMaquinas maquinas={maquinas.tecnicas} juego={juego} />
+          </Bloque>
+          <Bloque titulo="Máquinas ocultas" cuenta={cifra(maquinas.ocultas.length)}>
+            <ListaMaquinas maquinas={maquinas.ocultas} juego={juego} />
+          </Bloque>
+        </div>
+      ) }]
+    }
+    const objetos = bolsillos.get(id)
+    return objetos ? [{ id, etiqueta, contenido: <ListaObjetos objetos={objetos} juego={juego} /> }] : []
+  })
 
   return (
     <main className={s.page}>
       <Disponible juegos={juegos} />
-      <h1>MT y MO en {nombreJuego(juego)}</h1>
-      <Bloque titulo="Máquinas técnicas" cuenta={cifra(maquinas.tecnicas.length)}>
-        <ListaMaquinas maquinas={maquinas.tecnicas} juego={juego} />
-      </Bloque>
-      <Bloque titulo="Máquinas ocultas" cuenta={cifra(maquinas.ocultas.length)}>
-        <ListaMaquinas maquinas={maquinas.ocultas} juego={juego} />
-      </Bloque>
+      <h1>Objetos en {nombreJuego(juego)}</h1>
+      <Pestanas paneles={paneles} inicial={paneles[0].id} siempre />
       <p className="foot">Datos: WikiDex (CC BY-SA 3.0).</p>
     </main>
   )

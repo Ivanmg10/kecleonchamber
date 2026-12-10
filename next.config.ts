@@ -3,6 +3,13 @@ import type { NextConfig } from "next"
 const nextConfig: NextConfig = {
   agentRules: false,
   allowedDevOrigins: ["192.168.1.43", "localhost"],
+  async redirects() {
+    return [
+      { source: "/:juego/capturas", destination: "/:juego/tracker", permanent: true },
+      { source: "/:juego/mt", destination: "/:juego/objetos#mt", permanent: true },
+      { source: "/:juego/cria/grupos", destination: "/:juego/cria", permanent: true },
+    ]
+  },
   // Las láminas llevan la versión en la ruta y por eso pueden ser immutable.
   async headers() {
     return [{ source: "/pared/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] }]

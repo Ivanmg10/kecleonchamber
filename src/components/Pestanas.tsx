@@ -1,16 +1,30 @@
 "use client"
 
-import { useId, useLayoutEffect, useRef, useState, type KeyboardEvent, type ReactNode } from "react"
+import { useId, useLayoutEffect, useRef, useState, useSyncExternalStore, type KeyboardEvent, type ReactNode } from "react"
 import s from "./Pestanas.module.css"
 
 type Panel = { id: string; etiqueta: string; contenido: ReactNode }
-type Props = { paneles: Panel[]; inicial: string; orden?: string[] }
+type Props = { paneles: Panel[]; inicial: string; orden?: string[]; siempre?: boolean }
 
-export default function Pestanas({ paneles, inicial, orden }: Props) {
+const sinFragmento = () => ""
+const fragmentoActual = () => window.location.hash.slice(1)
+
+function suscribirFragmento(avisar: () => void) {
+  window.addEventListener("hashchange", avisar)
+  return () => window.removeEventListener("hashchange", avisar)
+}
+
+const sinSuscripcion = () => () => {}
+
+export default function Pestanas({ paneles, inicial, orden, siempre }: Props) {
   const prefijo = useId()
   const lista = useRef<HTMLDivElement>(null)
   const [elegida, elegir] = useState(inicial)
-  const activa = paneles.find(({ id }) => id === elegida)?.id ?? paneles[0]?.id
+  const fragmento = useSyncExternalStore(
+    siempre ? suscribirFragmento : sinSuscripcion, siempre ? fragmentoActual : sinFragmento, sinFragmento,
+  )
+  const activa = paneles.find(({ id }) => id === fragmento)?.id
+    ?? paneles.find(({ id }) => id === elegida)?.id ?? paneles[0]?.id
   const posiciones = new Map(orden?.map((id, i) => [id, i]))
   const botones = orden ? [...paneles].sort((a, b) =>
     (posiciones.get(a.id) ?? orden.length) - (posiciones.get(b.id) ?? orden.length)) : paneles
@@ -27,12 +41,24 @@ export default function Pestanas({ paneles, inicial, orden }: Props) {
       if (!boton?.offsetWidth) return
       tablist.style.setProperty("--x", `${boton.offsetLeft}px`)
       tablist.style.setProperty("--w", `${boton.offsetWidth}px`)
+      if (siempre) {
+        const izquierda = boton.offsetLeft
+        const derecha = izquierda + boton.offsetWidth - tablist.clientWidth
+        tablist.scrollLeft = Math.min(izquierda, Math.max(derecha, tablist.scrollLeft))
+      }
     }
 
     medir()
     window.addEventListener("resize", medir)
     return () => window.removeEventListener("resize", medir)
-  }, [activa])
+  }, [activa, siempre])
+
+  function seleccionar(id: string) {
+    if (siempre) {
+      window.history.replaceState(window.history.state, "", `#${id}`)
+      window.dispatchEvent(new Event("hashchange"))
+    } else elegir(id)
+  }
 
   function mover(e: KeyboardEvent<HTMLButtonElement>, i: number) {
     const n = botones.length
@@ -42,7 +68,7 @@ export default function Pestanas({ paneles, inicial, orden }: Props) {
     const panel = botones[destinos[e.key]]
     if (!panel) return
     e.preventDefault()
-    elegir(panel.id)
+    seleccionar(panel.id)
     document.getElementById(idBoton(panel.id))?.focus()
   }
 
@@ -50,17 +76,18 @@ export default function Pestanas({ paneles, inicial, orden }: Props) {
 
   return (
     <>
-      <div ref={lista} className={s.tabs} role="tablist">
+      <div ref={lista} className={siempre ? `${s.tabs} ${s.visibles}` : s.tabs} role="tablist">
         {botones.map(({ id, etiqueta }, i) => (
           <button type="button" key={id} id={idBoton(id)} role="tab"
             aria-selected={id === activa} aria-controls={idPanel(id)} tabIndex={id === activa ? 0 : -1}
-            onClick={() => elegir(id)} onKeyDown={(e) => mover(e, i)}>
+            onClick={() => seleccionar(id)} onKeyDown={(e) => mover(e, i)}>
             {etiqueta}
           </button>
         ))}
       </div>
       {paneles.map(({ id, contenido }) => (
         <section key={id} id={idPanel(id)} className={id === activa ? `${s.block} ${s.on}` : s.block}
+          hidden={siempre && id !== activa}
           role="tabpanel" aria-labelledby={idBoton(id)}>
           {contenido}
         </section>
