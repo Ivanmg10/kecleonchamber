@@ -200,7 +200,7 @@ function CampoBusqueda({ juego, variante, inicial = "" }: Props) {
         role="search" action={destino} method="get" onKeyDown={teclas}
         onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) cerrarLista() }}>
         <label className={s.campo}>
-          {variante !== "portada" && <Lupa />}
+          <Lupa />
           <input ref={campo} type="search" name="q" autoComplete="off" value={q}
             autoFocus={variante === "pagina" && !consultaValida(inicial)}
             aria-label={barra ? "Buscar" : `Buscar en ${nombreJuego(juego)}`}

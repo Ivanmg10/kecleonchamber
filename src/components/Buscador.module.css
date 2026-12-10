@@ -13,9 +13,14 @@
 .campo:focus-within{color:var(--ink)}
 .campo:focus-within :global(.zz){background:var(--ink)}
 .portada .campo,.pagina .campo{gap:14px;padding-bottom:14px}
-.pagina .campo > svg{width:28px;height:28px}
+.portada .campo > svg,.pagina .campo > svg{width:28px;height:28px}
 .portada input,.pagina input{font:700 34px/1.2 var(--head);letter-spacing:-.015em}
 .portada .campo :global(.zz),.pagina .campo :global(.zz){height:10px;-webkit-mask-size:20px 10px;mask-size:20px 10px}
+.portada .campo :global(.zz){--zz-periodo:20px;animation:deslizarZigzag 1.6s linear infinite}
+@keyframes deslizarZigzag{
+  from{-webkit-mask-position:0 0;mask-position:0 0}
+  to{-webkit-mask-position:var(--zz-periodo) 0;mask-position:var(--zz-periodo) 0}
+}
 .boton{
   display:none;place-items:center;flex:none;width:44px;height:44px;padding:0;
   border:0;border-radius:var(--r-sm);background:transparent;color:var(--ink);
@@ -68,9 +73,10 @@
   .barra{order:0;flex-basis:0;max-width:520px}
   .barra .panel{max-height:calc(100dvh - 64px)}
   .barra kbd{display:none}
-  .pagina .campo > svg{width:22px;height:22px}
+  .portada .campo > svg,.pagina .campo > svg{width:22px;height:22px}
   .portada input,.pagina input{font-size:20px}
   .portada .campo :global(.zz),.pagina .campo :global(.zz){height:6px;-webkit-mask-size:12px 6px;mask-size:12px 6px}
+  .portada .campo :global(.zz){--zz-periodo:12px}
 }
 @media (max-height:480px) and (max-width:620px){
   .barra{flex:none;width:auto}

@@ -435,7 +435,7 @@ Un solo control: **el juego que estás jugando**. Orre agrupa Colosseum, XD y Ba
 
 - **Barra:** campo sin borde ni fondo, con lupa de 20px en `--mut` (su pupila es el ojo de Kecleon), `<input type="search">` de 16px y `kbd` «/» (Fragment Mono 12px, borde `--rule`). `aria-label="Buscar"`.
 - **El subrayado es el zigzag.** Siempre visible, en `--mut` en reposo y en `--ink` con el foco. Es el indicador de foco del campo. Si hay lupa, también pasa a `--ink`.
-- **Portada y página de búsqueda:** campo de al menos 44px de alto en Epilogue 700 34px, con `aria-label="Buscar en {edición}"`. La lupa de 28px solo aparece en la página de búsqueda.
+- **Portada y página de búsqueda:** campo de al menos 44px de alto en Epilogue 700 34px, con `aria-label="Buscar en {edición}"`. Ambos campos llevan lupa de 28px (22px en modo compañero).
 - **Teclado.** Una tecla de un carácter o una tecla muerta para tildes enfoca el buscador y escribe al final de la consulta. En modo compacto también abre el panel si está cerrado. «/» solo lleva el foco. El atajo respeta Espacio, Ctrl, Meta y Alt, los controles de edición, el visor modal, el panel de la clave, la composición IME y los eventos ya cancelados.
 
 ### Cabecera de registro
@@ -620,7 +620,7 @@ La pestaña «MT y MO» muestra dos bloques, «Máquinas técnicas» y «Máquin
 
 El cambio de tema es instantáneo.
 
-Casi nada se mueve solo: se mueve lo que entra en pantalla y lo que responde al ratón, al foco o a una acción; nada se repite en bucle. Todo el movimiento es CSS (sin librerías) y solo toca `opacity`, `translate` y `scale`. Dentro de un bloque no se anima nada por separado: las características entran con su bloque, sin rellenar las barras. No hay esqueletos de carga ni imágenes que aparecen después de la página: las páginas están precargadas, cada página espera a sus imágenes antes de salir y las navegaciones lentas tienen su barra. Con `prefers-reduced-motion: reduce`, `globals.css` anula todas las transiciones y animaciones (también en `::before` y `::after`) y el fundido de página, y la portada apaga la capa de color de la pared. Los `transform` no se anulan: los estados de hover saltan sin animar y la estrella de evolución, que se coloca con `transform`, sigue en su sitio.
+Casi nada se mueve solo: se mueve lo que entra en pantalla y lo que responde al ratón, al foco o a una acción. El propietario decidió una única excepción a la regla de evitar bucles. El zigzag del buscador de la portada desplaza su máscara un periodo cada 1,6s a velocidad constante (20px, 12px en modo compañero). Todo el movimiento es CSS (sin librerías). Dentro de un bloque no se anima nada por separado: las características entran con su bloque, sin rellenar las barras. No hay esqueletos de carga ni imágenes que aparecen después de la página: las páginas están precargadas, cada página espera a sus imágenes antes de salir y las navegaciones lentas tienen su barra. Con `prefers-reduced-motion: reduce`, `globals.css` anula todas las transiciones y animaciones (también en `::before` y `::after`) y el fundido de página, y la portada apaga la capa de color de la pared. Los `transform` no se anulan: los estados de hover saltan sin animar y la estrella de evolución, que se coloca con `transform`, sigue en su sitio.
 
 ### Modo compañero (alto ≤ 480px)
 
