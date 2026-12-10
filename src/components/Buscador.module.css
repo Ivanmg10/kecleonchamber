@@ -15,11 +15,24 @@
 .portada .campo,.pagina .campo{gap:14px;padding-bottom:14px}
 .portada .campo > svg,.pagina .campo > svg{width:28px;height:28px}
 .portada input,.pagina input{font:700 34px/1.2 var(--head);letter-spacing:-.015em}
-.portada .campo :global(.zz),.pagina .campo :global(.zz){height:10px;-webkit-mask-size:20px 10px;mask-size:20px 10px}
-.portada .campo :global(.zz){--zz-periodo:20px;animation:deslizarZigzag 1.6s linear infinite}
+.pagina .campo :global(.zz){height:10px;-webkit-mask-size:20px 10px;mask-size:20px 10px}
+.portada .campo :global(.zz){
+  --zz-periodo:20px;
+  height:10px;overflow:hidden;background:transparent;
+  -webkit-mask:linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  mask:linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
+.portada .campo :global(.zz)::before{
+  content:"";position:absolute;inset:0 0 0 calc(-1 * var(--zz-periodo));
+  background:var(--mut);transition:inherit;
+  -webkit-mask:var(--zz) repeat-x 0 0/var(--zz-periodo) 100%;
+  mask:var(--zz) repeat-x 0 0/var(--zz-periodo) 100%;
+  animation:deslizarZigzag 4s linear infinite;
+}
+.portada .campo:focus-within :global(.zz)::before{background:var(--ink)}
 @keyframes deslizarZigzag{
-  from{-webkit-mask-position:0 0;mask-position:0 0}
-  to{-webkit-mask-position:var(--zz-periodo) 0;mask-position:var(--zz-periodo) 0}
+  from{transform:translateX(0)}
+  to{transform:translateX(var(--zz-periodo))}
 }
 .boton{
   display:none;place-items:center;flex:none;width:44px;height:44px;padding:0;
@@ -75,8 +88,8 @@
   .barra kbd{display:none}
   .portada .campo > svg,.pagina .campo > svg{width:22px;height:22px}
   .portada input,.pagina input{font-size:20px}
-  .portada .campo :global(.zz),.pagina .campo :global(.zz){height:6px;-webkit-mask-size:12px 6px;mask-size:12px 6px}
-  .portada .campo :global(.zz){--zz-periodo:12px}
+  .pagina .campo :global(.zz){height:6px;-webkit-mask-size:12px 6px;mask-size:12px 6px}
+  .portada .campo :global(.zz){--zz-periodo:12px;height:6px}
 }
 @media (max-height:480px) and (max-width:620px){
   .barra{flex:none;width:auto}
