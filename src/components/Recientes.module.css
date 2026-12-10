@@ -5,7 +5,12 @@
 .chevron{width:16px;height:16px;color:var(--mut);transition:transform .2s}
 .rec[aria-expanded="true"] .chevron{transform:rotate(180deg)}
 .panel{position:absolute;top:calc(100% + 10px);left:0;z-index:20;width:300px;max-height:calc(100vh - 90px);overflow:auto;padding:6px;border-radius:var(--r-lg);background:color-mix(in srgb,var(--panel2) 92%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 16px 40px rgb(0 0 0 / .4)}
-.panel[hidden]{display:none}
+.panel{
+  transform-origin:top left;
+  transition:opacity 180ms var(--entrada-curva),translate 180ms var(--entrada-curva),scale 180ms var(--entrada-curva),display 180ms allow-discrete;
+}
+.panel[hidden]{display:none;pointer-events:none;opacity:0;translate:0 -4px;scale:.99;transition-duration:130ms}
+@starting-style{.panel:not([hidden]){opacity:0;translate:0 -6px;scale:.98}}
 .lista{margin:0;padding:0;list-style:none}
 .lista a{display:flex;align-items:center;gap:10px;min-height:44px;padding:2px 12px 2px 6px;border-radius:var(--r);color:var(--ink);font-weight:600;font-size:14px;text-decoration:none}
 .lista a:hover{background:var(--panel)}

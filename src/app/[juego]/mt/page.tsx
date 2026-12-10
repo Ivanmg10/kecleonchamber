@@ -1,4 +1,3 @@
-import Entrada from "@/components/Entrada"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import { enJuego, esMarca, genDe, grupoMt } from "@data/enJuego"
@@ -27,8 +26,8 @@ function ListaMaquinas({ maquinas, juego }: { maquinas: [string, string][]; jueg
   const movimientos = indiceMovimientos()
   const lugares = lugaresPorSlug()
   return (
-    <ul className={s.mtl}>
-      {maquinas.map(([codigo, slugMovimiento], indice) => {
+    <ul className={`${s.mtl} entra`}>
+      {maquinas.map(([codigo, slugMovimiento]) => {
         const slug = codigo.toLowerCase()
         const movimiento = movimientos.get(slugMovimiento)
         const nombre = movimiento?.nombrePorGen[gen]
@@ -39,7 +38,7 @@ function ListaMaquinas({ maquinas, juego }: { maquinas: [string, string][]; jueg
           ? [...new Set(obtencion.vias.flatMap(({ lugares }) => lugares))]
           : null
         return (
-          <Entrada como="li" indice={indice} key={codigo}>
+          <li key={codigo}>
             <Link className={s.no} href={`/${juego}/mt/${slug}`}>{codigo}</Link>
             <div className={s.mv}>
               {movimiento ? (
@@ -54,7 +53,7 @@ function ListaMaquinas({ maquinas, juego }: { maquinas: [string, string][]; jueg
                 <ul className={s.dn}>{donde.map((slug) => <li key={slug}>{lugares.get(slug)?.nombre ?? slug}</li>)}</ul>
               )
             ) : <span className={s.dn}>Sin datos en origen</span>}
-          </Entrada>
+          </li>
         )
       })}
     </ul>

@@ -1,8 +1,0 @@
-@media (prefers-reduced-motion:no-preference) and (scripting:enabled) {
-  /* La última entrada revela las filas restantes sin animarlas ni sacarlas de la rejilla. */
-  .entrada[data-entrada-pendiente="true"] ~ :not(:focus-within) { visibility:hidden }
-}
-
-@media (prefers-reduced-motion:reduce), (scripting:none) {
-  .entrada { opacity:1!important; translate:none!important }
-}

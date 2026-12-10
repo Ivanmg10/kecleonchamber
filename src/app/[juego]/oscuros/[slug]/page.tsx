@@ -38,15 +38,15 @@ function MovimientosCaptura({ movimientos, juego, indice }: {
     return <EstadoDato marca="sin_datos_en_origen" frase="WikiDex no dice qué movimientos tiene al capturarlo." />
   }
   return (
-    <ol className={tarjetas.lista} role="list">
+    <ol className={`${tarjetas.lista} entra`} role="list">
       {movimientos.map(({ slug, nombre }, i) => {
         const mov = slug ? indice.get(slug) : undefined
         const datos = mov?.porGen[3]
         const nombreGen = mov?.nombrePorGen[3]
         return mov && datos && !esMarca(datos)
-          ? <TarjetaMovimiento indice={i} key={i} juego={juego}
+          ? <TarjetaMovimiento key={i} juego={juego}
             mov={{ ...datos, slug: mov.slug, nombre: typeof nombreGen === "string" ? nombreGen : nombre }} />
-          : <TarjetaMovimientoSinEnlace indice={i} key={i} nombre={nombre} oscuro={!slug}
+          : <TarjetaMovimientoSinEnlace key={i} nombre={nombre} oscuro={!slug}
             nota={slug ? "Sin datos en origen" : "Movimiento oscuro · Sin datos en origen"} />
       })}
     </ol>
@@ -74,7 +74,7 @@ export default async function PaginaOscuro({ params }: Props) {
     movimientos.every(({ slug, nombre }, i) => slug === primeros[i].slug && nombre === primeros[i].nombre))
 
   return (
-    <main className={s.page}>
+    <main className={`${s.page} entra-bloques`}>
       <Disponible juegos={JUEGOS_OSCUROS.filter((k) => catalogoOscuros(k).some((p) => p.slug === slug))} />
       <AnotarReciente reciente={{ juego, href: `${ruta}/${slug}`, nombre: `${nombre} oscuro en ${edicion}`,
         icono: iconoMenu(nacional, juego) }} />
@@ -111,10 +111,10 @@ export default async function PaginaOscuro({ params }: Props) {
       </Bloque>
       {especiales.length > 0 && (
         <Bloque titulo="Al purificarlo">
-          <ol className={tarjetas.lista} role="list">
+          <ol className={`${tarjetas.lista} entra`} role="list">
             {especiales.map(({ mov, nombre, texto }, i) => mov
-              ? <TarjetaMovimiento indice={i} key={i} mov={mov} juego={juego} nota={texto} />
-              : <TarjetaMovimientoSinEnlace indice={i} key={i} nombre={nombre} nota={texto} />)}
+              ? <TarjetaMovimiento key={i} mov={mov} juego={juego} nota={texto} />
+              : <TarjetaMovimientoSinEnlace key={i} nombre={nombre} nota={texto} />)}
           </ol>
         </Bloque>
       )}

@@ -2,6 +2,7 @@ import Link from "next/link"
 import { usePathname, useRouter } from "next/navigation"
 import { useDisponibles } from "./Disponible"
 import { gruposPanel, nombreJuego, PORTADA, type ClaveJuego } from "@/lib/juegos"
+import { empezarNavegacion } from "@/lib/navegacion"
 import { rutaEnJuego } from "@/lib/rutas"
 import { iconoPanel } from "@/lib/sprites"
 import s from "./PanelJuegos.module.css"
@@ -54,6 +55,7 @@ export default function PanelJuegos({ juego, abierto, onElegir }: Props) {
 
                     e.preventDefault()
                     const destino = pathname.endsWith("/buscar") ? href + window.location.search : href
+                    if (destino !== pathname + window.location.search) empezarNavegacion()
                     const respuesta = await fetch(destino, { method: "HEAD" }).catch(() => undefined)
                     router.push(respuesta?.status === 404 ? portada : destino)
                   }}

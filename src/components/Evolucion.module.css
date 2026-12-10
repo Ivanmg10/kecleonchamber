@@ -1,5 +1,10 @@
 .evo { min-width:0; overflow-x:auto; padding:10px 8px 16px; margin:-10px -8px 0 }
 .fila { display:flex; align-items:center; justify-content:center; min-width:max-content; margin:0 auto }
+.fila > * {
+  animation:var(--animacion-entra-x) var(--entrada-dur) var(--entrada-suave) backwards;
+  animation-delay:160ms;
+  animation-delay:calc(160ms + (sibling-index() - 1) * 70ms);
+}
 .columna { display:flex; flex-direction:column; gap:20px; flex:none }
 .tarjeta {
   display:flex; flex-direction:column; align-items:center; gap:2px; padding:8px 10px 12px;

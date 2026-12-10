@@ -1,4 +1,5 @@
 .lista {
+  container-type:inline-size; --celda:330px; --hueco:8px;
   list-style:none; margin:0; padding:0; display:grid;
   grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr)); gap:8px;
 }
@@ -39,4 +40,14 @@
 @media (prefers-reduced-motion:no-preference) {
   .tarjeta:not(.sinEnlace):hover { transform:translateY(-2px) }
   .tarjeta:not(.sinEnlace):hover::after { transform:scale(1.06); transform-origin:top right }
+}
+
+/* Movimientos de la ficha de Pokémon (#27): cada tarjeta espera oculta y entra sola, en escalera, al aparecer en
+   pantalla (AparecerAlVer le pone data-visto y su --retraso). Solo con JS (el script de inicio pone data-ed); si
+   AparecerAlVer no llega a montarse (:root sin data-al-ver-listo), salen solas a los 4 s. */
+:root[data-ed]:not([data-al-ver-listo]) .lista[data-al-ver] > * { animation:var(--animacion-oculto) 4s }
+:root[data-al-ver-listo] .lista[data-al-ver] > :not([data-visto]) { opacity:0; animation:none }
+.lista[data-al-ver] > [data-visto] {
+  --entrada-dy:8px;
+  animation:var(--animacion-entra) 440ms var(--entrada-suave) backwards; animation-delay:var(--retraso,0ms);
 }

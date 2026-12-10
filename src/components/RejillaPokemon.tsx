@@ -1,4 +1,4 @@
-import Entrada from "@/components/Entrada"
+import Link from "next/link"
 import type { ClaveJuego } from "@/lib/juegos"
 import { numero3 } from "@/lib/nombres"
 import { iconoMenu } from "@/lib/sprites"
@@ -21,9 +21,9 @@ export default function RejillaPokemon({ titulo, filas, juego }: Props) {
   if (!filas.length) return null
   return (
     <Bloque titulo={titulo} cuenta={`${filas.length} Pokémon`}>
-      <div className={s.mons}>
+      <div className={`${s.mons} entra`}>
         {filas.map(({ slug, nacional, nombre, nivel, nota, href }, i) => (
-          <Entrada como="enlace" indice={i} href={href ?? `/${juego}/pokemon/${slug}`} key={`${slug}-${i}`} prefetch={false}>
+          <Link href={href ?? `/${juego}/pokemon/${slug}`} key={`${slug}-${i}`} prefetch={false}>
             <Sprite src={iconoMenu(nacional, juego)} tam={32} alt="" className={s.icono} />
             {nota ? (
               <span className={s.texto}>
@@ -35,7 +35,7 @@ export default function RejillaPokemon({ titulo, filas, juego }: Props) {
               <span>{numero3(nacional)}</span>
               {nivel != null && <span>nv. {nivel}</span>}
             </span>
-          </Entrada>
+          </Link>
         ))}
       </div>
     </Bloque>

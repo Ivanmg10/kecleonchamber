@@ -1,4 +1,4 @@
-.items { display: grid; align-items: start; grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); gap: 8px }
+.items { container-type: inline-size; --celda: 220px; --hueco: 8px; display: grid; align-items: start; grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); gap: 8px }
 .it {
   position: relative; display: grid; grid-template-columns: 40px minmax(0, 1fr) 44px; align-items: start; gap: 8px;
   height: 112px; padding: 10px 4px 10px 10px; border: 1px solid var(--rule); border-radius: var(--r); background: var(--panel);

@@ -1,6 +1,5 @@
 "use client"
 
-import Entrada from "@/components/Entrada"
 import { Suspense, useState, type CSSProperties } from "react"
 import Link from "next/link"
 import Bloque from "@/components/Bloque"
@@ -86,9 +85,9 @@ export default function Cruce({ juego, mov, nombres, padres, pokemon }: Props) {
         </div>
       </div>
       <Bloque titulo="Padres posibles" cuenta={`${padres.length} en ${nombreJuego(juego)}`}>
-        <ul className={s.parents} role="list">
-          {padres.map(({ slug, sprite, nombre, via, compartidos, otros }, indice) => (
-            <Entrada como="li" indice={indice} key={slug}>
+        <ul className={`${s.parents} entra`} role="list">
+          {padres.map(({ slug, sprite, nombre, via, compartidos, otros }) => (
+            <li key={slug}>
               <button type="button" className={s.par} aria-pressed={elegido === slug}
                 onClick={() => elegir((actual) => actual === slug ? null : slug)}>
                 <Sprite src={spriteJuego(sprite, juego)} respaldo={spriteGenerico(sprite)} tam={64} alt="" />
@@ -106,7 +105,7 @@ export default function Cruce({ juego, mov, nombres, padres, pokemon }: Props) {
                   <CriarAntes juego={juego} movimiento={mov.slug} nombres={nombres} actual={pokemon.slug} padre={{ slug, nombre }} />
                 </Suspense>
               )}
-            </Entrada>
+            </li>
           ))}
         </ul>
       </Bloque>

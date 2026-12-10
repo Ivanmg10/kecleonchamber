@@ -37,7 +37,7 @@
 .q:focus-within { color:var(--ink) }
 .saved { display:inline-flex; align-items:center; gap:6px; font-size:13px; color:var(--mut) }
 .saved i { width:8px; height:8px; border-radius:50%; background:var(--ed) }
-.cells { display:grid; grid-template-columns:repeat(auto-fill,minmax(76px,1fr)); gap:4px; user-select:none; touch-action:pan-y pinch-zoom }
+.cells { container-type:inline-size; --celda:76px; --hueco:4px; display:grid; grid-template-columns:repeat(auto-fill,minmax(76px,1fr)); gap:4px; user-select:none; touch-action:pan-y pinch-zoom }
 .cell {
   position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center;
   gap:2px; min-height:84px; padding:4px; border:1px solid transparent; border-radius:var(--r);
@@ -55,6 +55,13 @@
 .cell[aria-pressed="true"] .sprite { filter:none; opacity:1 }
 .cell[aria-pressed="true"]:hover .sprite { transform:translateY(-3px) }
 .cell[aria-pressed="true"]::after { content:""; position:absolute; top:6px; right:6px; width:8px; height:8px; border-radius:50%; background:var(--ed) }
+.cell .sprite[data-cargando] { background:none }
+.cell[data-recien] .sprite { animation:var(--animacion-pop) 380ms cubic-bezier(.34,1.56,.64,1) }
+.cell[data-recien] .sprite[data-aparece] {
+  animation:var(--animacion-aparece) 240ms var(--entrada-curva),var(--animacion-pop) 380ms cubic-bezier(.34,1.56,.64,1);
+}
+.cell[data-recien]::after { animation:punto 260ms var(--entrada-curva) 120ms backwards }
+@keyframes punto { from { scale:0 } }
 .hint { margin:10px 0 0; font-size:13px; color:var(--mut) }
 @media (max-width:760px) {
   .page { padding:16px 12px 40px }
@@ -62,7 +69,7 @@
   .trk-head h1 { font-size:30px }
   .trk-n { text-align:left; font-size:44px }
   .trk-tools .q { flex-basis:100%; margin:0 }
-  .cells { grid-template-columns:repeat(auto-fill,minmax(64px,1fr)) }
+  .cells { --celda:64px; grid-template-columns:repeat(auto-fill,minmax(64px,1fr)) }
   .cell { min-height:72px }
   .cell .sprite { width:48px; height:48px }
 }
@@ -76,7 +83,7 @@
   .facetas { flex:none }
   .cell { min-height:56px }
   .cell .sprite { width:32px; height:32px }
-  .cells { grid-template-columns:repeat(auto-fill,minmax(52px,1fr)) }
+  .cells { --celda:52px; grid-template-columns:repeat(auto-fill,minmax(52px,1fr)) }
 }
 @media (prefers-reduced-motion:reduce) {
   .cell[aria-pressed="true"]:hover .sprite { transform:none }

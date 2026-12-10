@@ -107,6 +107,36 @@ button{cursor:pointer}
 .state .retry:hover{background:var(--panel2);border-color:var(--mut)}
 .foot{margin:40px 0 0;font-size:13px;color:var(--mut)}
 
+/* Entrada de listas y fichas (#27). Solo CSS: sin JS el contenido se ve igual; sin sibling-index() entran todos a la vez. */
+/* --entrada-curva: frenada para respuestas (desplegables, pestañas). --entrada-suave: curva en S para las entradas; con la
+   frenada, la opacidad llegaba al 70 % en los primeros 100 ms y el resto se arrastraba, y se notaba a saltos. */
+:root{--entrada-curva:cubic-bezier(.22,1,.36,1);--entrada-suave:cubic-bezier(.3,0,.2,1);--entrada-dur:360ms;--entrada-dy:6px;--entrada-fila:30ms;--entrada-col:14ms;--entrada-tope:560ms}
+/* Nombres compartidos con los módulos CSS, que renombran las animaciones locales. */
+:root{--animacion-entra:entra;--animacion-entra-x:entra-x;--animacion-aparece:aparece;--animacion-pop:pop;--animacion-oculto:oculto}
+@keyframes entra{from{opacity:0;translate:0 var(--entrada-dy)}}
+@keyframes entra-x{from{opacity:0;translate:-4px 0}}
+@keyframes aparece{from{opacity:0;scale:.94}}
+@keyframes pop{0%{scale:.7}55%{scale:1.14}100%{scale:1}}
+@keyframes oculto{from,to{opacity:0}}
+.entra>*{animation:entra var(--entrada-dur) var(--entrada-suave) backwards;animation-delay:min(calc((sibling-index() - 1) * var(--entrada-fila)),var(--entrada-tope))}
+/* Rejillas: el retraso va por fila y columna, no por posición, para que todo lo visible entre en diagonal y nada salga de golpe.
+   La rejilla declara container-type:inline-size, --celda (ancho mínimo de columna) y --hueco (separación entre columnas);
+   una lista sin --celda cuenta como una sola columna. Sin aritmética de unidades en calc() se queda el retraso por posición. */
+@supports (scale:calc(10px / 5px)){
+  .entra>*{
+    --entrada-cols:max(1,round(down,calc((100cqi + var(--hueco,0px)) / (var(--celda,100cqi) + var(--hueco,0px))),1));
+    animation-delay:min(calc(round(down,calc((sibling-index() - 1) / var(--entrada-cols)),1) * var(--entrada-fila) + mod(sibling-index() - 1,var(--entrada-cols)) * var(--entrada-col)),var(--entrada-tope));
+  }
+}
+.entra[data-filtrado]>*{animation-duration:240ms;--entrada-fila:14ms;--entrada-col:7ms;--entrada-tope:280ms}
+.entra-bloques>*{animation:entra var(--entrada-dur) var(--entrada-suave) backwards;animation-delay:min(calc((sibling-index() - 1) * 80ms),480ms)}
+.entra-uno{display:inline-block;animation:entra var(--entrada-dur) var(--entrada-suave)}
+/* La página espera a sus imágenes y capturas antes de salir (src/lib/esperaPagina.ts): oculta y con la entrada en pausa.
+   Si el script se quedara colgado, sale sola a los 4 s. */
+:root[data-esperando] main{visibility:hidden;animation:revelar 0s 4s forwards}
+:root[data-esperando] main *{animation-play-state:paused!important}
+@keyframes revelar{to{visibility:visible}}
+
 /* Fundido de página al cambiar de edición. */
 ::view-transition-group(pagina-juego),::view-transition-old(pagina-juego),::view-transition-new(pagina-juego){animation-duration:.4s;animation-timing-function:ease}
 ::view-transition{pointer-events:none}

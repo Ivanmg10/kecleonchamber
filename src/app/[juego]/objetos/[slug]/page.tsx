@@ -45,7 +45,7 @@ export default async function PaginaObjeto({ params }: Props) {
     : []
 
   return (
-    <main className={s.page}>
+    <main className={`${s.page} entra-bloques`}>
       <Disponible juegos={indice.juegos} />
       <AnotarReciente reciente={{
         juego, href: `/${juego}/objetos/${slug}`, nombre, icono: img?.src ?? "lugar",

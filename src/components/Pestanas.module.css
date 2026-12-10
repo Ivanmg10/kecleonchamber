@@ -3,15 +3,22 @@
 .block > h2 { margin:0; font:800 26px/1.1 var(--head); letter-spacing:-.015em }
 .block h3 { margin:24px 0 8px; font:700 18px/1.2 var(--head) }
 @media (max-height:480px) {
-  .tabs { display:flex; gap:4px; margin:8px 0 6px }
+  .tabs { position:relative; display:flex; gap:4px; margin:8px 0 6px }
+  .tabs[style]::before {
+    content:""; position:absolute; inset-block:0; left:0; width:var(--w,0); translate:var(--x,0) 0;
+    background:var(--ed); border-radius:var(--r-sm);
+    transition:translate 260ms var(--entrada-curva),width 260ms var(--entrada-curva);
+  }
   .tabs button {
+    position:relative; z-index:1;
     flex:1; min-width:44px; min-height:44px; border:1px solid var(--rule);
     background:transparent; border-radius:var(--r-sm); color:var(--mut);
     font:700 14px var(--head); overflow-wrap:anywhere; transition:border-color .15s,color .15s;
   }
   .tabs button:hover { border-color:var(--mut); color:var(--ink) }
-  .tabs button[aria-selected="true"] { background:var(--ed); border-color:var(--ed); color:var(--ed-ink) }
+  .tabs button[aria-selected="true"] { border-color:var(--ed); color:var(--ed-ink) }
+  .tabs:not([style]) button[aria-selected="true"] { background:var(--ed) }
   .block { display:none; margin-top:0 }
-  .block.on { display:block }
+  .block.on { display:block; animation:var(--animacion-entra) 180ms var(--entrada-curva) }
   .block > h2 { display:none }
 }

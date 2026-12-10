@@ -51,14 +51,14 @@ export default async function PaginaCriaPokemon({ params }: Props) {
     movimientos = <EstadoDato marca="sin_datos_en_origen" frase={`${ficha.nombre} no tiene movimientos huevo en ${edicion}.`} />
   } else {
     movimientos = (
-      <ul className={tarjetas.lista} role="list">
-        {huevo.map((mov, indice) => <TarjetaMovimiento indice={indice} key={mov.slug} mov={mov} juego={clave} href={`${ruta}/${mov.slug}`} />)}
+      <ul className={`${tarjetas.lista} entra`} role="list">
+        {huevo.map((mov) => <TarjetaMovimiento key={mov.slug} mov={mov} juego={clave} href={`${ruta}/${mov.slug}`} />)}
       </ul>
     )
   }
 
   return (
-    <main className={comun.page}>
+    <main className={`${comun.page} entra-bloques`}>
       <Disponible juegos={clavesCria.filter((k) => existeEn(ficha.generacion, k))} />
       <AnotarReciente reciente={{ juego: clave, href: ruta, nombre: ficha.nombre, icono: iconoMenu(ficha.nacional, clave) }} />
       <div className={comun.volver}><EnlaceVolver href={`/${clave}/cria`} texto="Cadena de cría" /></div>

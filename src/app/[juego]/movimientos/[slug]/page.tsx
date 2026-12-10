@@ -91,7 +91,7 @@ export default async function PaginaMovimiento({ params }: Props) {
   }
 
   return (
-    <main className={s.page}>
+    <main className={`${s.page} entra-bloques`}>
       <Disponible juegos={juegosDe(mov.generacion)} />
       {icono && <AnotarReciente reciente={{ juego: clave, href: `/${clave}/movimientos/${slug}`, nombre, icono }} />}
       <CabeceraRegistro

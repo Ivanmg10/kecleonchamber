@@ -1,4 +1,4 @@
-import Entrada from "@/components/Entrada"
+import Link from "next/link"
 import { notFound } from "next/navigation"
 import { Disponible } from "@/components/Disponible"
 import Icono from "@/components/Icono"
@@ -38,14 +38,14 @@ export default async function PaginaLugares({ params }: Props) {
       {grupos.map(({ tipo, lugares }) => (
         <section key={tipo} className={s.placegroup}>
           <h2>{TIPOS_LUGAR[tipo].plural}<span>{lugares.length}</span></h2>
-          <div className={tipo === "ruta" ? `${s.places} ${s.routes}` : s.places}>
-            {lugares.map(({ slug, nombre }, indice) => {
+          <div className={`${s.places} entra${tipo === "ruta" ? ` ${s.routes}` : ""}`}>
+            {lugares.map(({ slug, nombre }) => {
               const numero = tipo === "ruta" ? numeroRuta(nombre) : null
               return (
-                <Entrada como="enlace" indice={indice} key={slug} href={`/${clave}/lugares/${slug}`} prefetch={false}
+                <Link key={slug} href={`/${clave}/lugares/${slug}`} prefetch={false}
                   aria-label={numero ? nombre : undefined}>
                   {numero ? <span className={s.rno}>{numero}</span> : <><Icono nombre="lugar" />{nombre}</>}
-                </Entrada>
+                </Link>
               )
             })}
           </div>

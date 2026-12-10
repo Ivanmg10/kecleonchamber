@@ -3,6 +3,7 @@
 import { useId, useState } from "react"
 import { useRouter } from "next/navigation"
 import { nombreJuego, type ClaveJuego } from "@/lib/juegos"
+import { empezarNavegacion } from "@/lib/navegacion"
 import { normalizar } from "@/lib/texto"
 import s from "./cria.module.css"
 
@@ -23,6 +24,7 @@ export default function ElegirPokemon({ juego, opciones, placeholder = "Busca un
     const opcion = opciones.find((p) => normalizar(p.nombre) === nombre)
     if (!opcion) return false
     escribir("")
+    empezarNavegacion()
     router.push(`/${juego}/cria/${opcion.slug}`)
     return true
   }

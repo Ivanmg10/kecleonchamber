@@ -7,6 +7,7 @@
 .stage {
   position:relative; display:grid; place-items:center; width:160px; height:160px;
   border-radius:var(--r-lg);
+  animation:var(--animacion-aparece) 420ms var(--entrada-suave) 80ms backwards;
 }
 .stage > :global(.px), .stage > :global(.px-miss), .stage > :global(.sil) { max-width:100%; max-height:100% }
 .dex {

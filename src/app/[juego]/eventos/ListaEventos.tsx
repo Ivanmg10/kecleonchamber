@@ -1,6 +1,6 @@
 "use client"
 
-import Entrada from "@/components/Entrada"
+import Link from "next/link"
 import { useState, type ReactElement } from "react"
 import type { RegionEvento } from "@data/tipos"
 import s from "./ListaEventos.module.css"
@@ -11,18 +11,25 @@ type Props = { juego: string; facetas: Faceta[]; conJuego: Fila[]; sinJuego: Fil
 
 export default function ListaEventos({ juego, facetas, conJuego, sinJuego }: Props) {
   const [region, fijarRegion] = useState<RegionEvento | null>(null)
+  const [filtrado, setFiltrado] = useState(false)
   const elegida = facetas.find(({ clave }) => clave === region)
   const coincide = (fila: Fila) => region === null || fila.regiones.includes(region)
   const con = conJuego.filter(coincide)
   const sin = sinJuego.filter(coincide)
 
+  function filtrar(nuevaRegion: RegionEvento | null) {
+    if (nuevaRegion === region) return
+    fijarRegion(nuevaRegion)
+    setFiltrado(true)
+  }
+
   function lista(filas: Fila[]) {
     return (
-      <div className={s.evlist}>
-        {filas.map(({ href, contenido }, indice) => (
-          <Entrada como="enlace" indice={indice} ciclo={region ?? "todas"} key={href} href={href} className={s.ev}>
+      <div className={`${s.evlist} entra`} key={region ?? "todas"} data-filtrado={filtrado || undefined}>
+        {filas.map(({ href, contenido }) => (
+          <Link key={href} href={href} className={s.ev}>
             {contenido}
-          </Entrada>
+          </Link>
         ))}
       </div>
     )
@@ -31,12 +38,12 @@ export default function ListaEventos({ juego, facetas, conJuego, sinJuego }: Pro
   return (
     <>
       <div className={s.toolbar} role="group" aria-label="Filtrar por región">
-        <button type="button" className={s.facet} aria-pressed={region === null} onClick={() => fijarRegion(null)}>
+        <button type="button" className={s.facet} aria-pressed={region === null} onClick={() => filtrar(null)}>
           Todas las regiones
         </button>
         {facetas.map(({ clave, faceta }) => (
           <button key={clave} type="button" className={s.facet} aria-pressed={region === clave}
-            onClick={() => fijarRegion(clave)}>
+            onClick={() => filtrar(clave)}>
             {faceta}
           </button>
         ))}
