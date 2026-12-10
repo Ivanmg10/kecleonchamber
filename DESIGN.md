@@ -390,7 +390,7 @@ Plano por defecto. La profundidad la dan el tono (`--ground` → `--panel` → `
 | Sí | Cómo |
 |---|---|
 | Borde inferior de la cabecera de registro y de Capturas | `--teeth` en máscara; los dientes son del color de la propia cabecera (`--ed-wash`) |
-| Subrayado del buscador (barra, portada y página de búsqueda) | `--zz` oculto en reposo en barra y página de búsqueda, donde se dibuja al pasar el ratón o al enfocar. En portada está siempre visible, animado y difuminado en los extremos. Mide 12×6 en barra y en modo compañero, y 20×10 en portada y página de búsqueda fuera de ese modo |
+| Subrayado del buscador (barra, portada y página de búsqueda) | La barra y la página de búsqueda usan la máscara `--zz`, oculta en reposo y visible al pasar el ratón o al enfocar. En portada, un rectángulo SVG con un patrón en zigzag se desplaza bajo una máscara fija que difumina los extremos. El periodo y la altura son 12×6 en barra y en modo compañero, y 20×10 en portada y página de búsqueda fuera de ese modo |
 | Barras de características | `.zb`: zigzag de 8px; pista `--ink` al 14 %, relleno `--ed` |
 | Barra de progreso de Capturas | `.trk-bar`: zigzag de 10px con el mismo esquema |
 

@@ -45,6 +45,7 @@ export default function Buscador(props: Props) {
 function CampoBusqueda({ juego, variante, inicial = "" }: Props) {
   const router = useRouter()
   const id = useId()
+  const zigzagId = `zigzag-${id}`
   const formulario = useRef<HTMLFormElement>(null)
   const campo = useRef<HTMLInputElement>(null)
   const lupa = useRef<HTMLButtonElement>(null)
@@ -208,7 +209,18 @@ function CampoBusqueda({ juego, variante, inicial = "" }: Props) {
             aria-autocomplete="list" aria-activedescendant={activa}
             onChange={(e) => cambiarConsulta(e.target.value)} />
           {barra && <kbd aria-hidden="true">/</kbd>}
-          <span className="zz" aria-hidden="true" />
+          <span className="zz" aria-hidden="true">
+            {variante === "portada" && (
+              <svg aria-hidden="true" focusable="false" width="100%" height="10">
+                <defs>
+                  <pattern id={zigzagId} width="20" height="10" patternUnits="userSpaceOnUse">
+                    <path d="M0 7.5 10 2.5 20 7.5" fill="none" strokeWidth="3.1" />
+                  </pattern>
+                </defs>
+                <rect x="-20" width="110%" height="10" fill={`url("#${zigzagId}")`} />
+              </svg>
+            )}
+          </span>
         </label>
         {barra && (
           <button type="button" className={`${s.boton} ${s.cerrar}`} aria-label="Cerrar búsqueda" onClick={cerrarCampo}>
