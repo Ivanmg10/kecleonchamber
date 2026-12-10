@@ -108,13 +108,14 @@ button{cursor:pointer}
 .foot{margin:40px 0 0;font-size:13px;color:var(--mut)}
 
 /* Entrada de listas y fichas (#27). Solo CSS: sin JS el contenido se ve igual; sin sibling-index() entran todos a la vez. */
-:root{--entrada-curva:cubic-bezier(.22,1,.36,1);--entrada-dur:240ms;--entrada-dy:6px;--entrada-fila:18ms;--entrada-col:8ms;--entrada-tope:360ms}
+:root{--entrada-curva:cubic-bezier(.22,1,.36,1);--entrada-dur:420ms;--entrada-dy:8px;--entrada-fila:40ms;--entrada-col:18ms;--entrada-tope:800ms}
 /* Nombres compartidos con los módulos CSS, que renombran las animaciones locales. */
-:root{--animacion-entra:entra;--animacion-entra-x:entra-x;--animacion-aparece:aparece;--animacion-pop:pop}
+:root{--animacion-entra:entra;--animacion-entra-x:entra-x;--animacion-aparece:aparece;--animacion-pop:pop;--animacion-oculto:oculto}
 @keyframes entra{from{opacity:0;translate:0 var(--entrada-dy)}}
 @keyframes entra-x{from{opacity:0;translate:-4px 0}}
 @keyframes aparece{from{opacity:0;scale:.94}}
 @keyframes pop{0%{scale:.7}55%{scale:1.14}100%{scale:1}}
+@keyframes oculto{from,to{opacity:0}}
 .entra>*{animation:entra var(--entrada-dur) var(--entrada-curva) backwards;animation-delay:min(calc((sibling-index() - 1) * var(--entrada-fila)),var(--entrada-tope))}
 /* Rejillas: el retraso va por fila y columna, no por posición, para que todo lo visible entre en diagonal y nada salga de golpe.
    La rejilla declara container-type:inline-size, --celda (ancho mínimo de columna) y --hueco (separación entre columnas);
@@ -125,8 +126,8 @@ button{cursor:pointer}
     animation-delay:min(calc(round(down,calc((sibling-index() - 1) / var(--entrada-cols)),1) * var(--entrada-fila) + mod(sibling-index() - 1,var(--entrada-cols)) * var(--entrada-col)),var(--entrada-tope));
   }
 }
-.entra[data-filtrado]>*{animation-duration:180ms;--entrada-fila:8ms;--entrada-col:4ms;--entrada-tope:180ms}
-.entra-bloques>*{animation:entra var(--entrada-dur) var(--entrada-curva) backwards;animation-delay:min(calc((sibling-index() - 1) * 60ms),360ms)}
+.entra[data-filtrado]>*{animation-duration:280ms;--entrada-fila:16ms;--entrada-col:8ms;--entrada-tope:320ms}
+.entra-bloques>*{animation:entra var(--entrada-dur) var(--entrada-curva) backwards;animation-delay:min(calc((sibling-index() - 1) * 110ms),660ms)}
 .entra-uno{display:inline-block;animation:entra var(--entrada-dur) var(--entrada-curva)}
 /* La página espera a sus imágenes y capturas antes de salir (src/lib/esperaPagina.ts): oculta y con la entrada en pausa.
    Si el script se quedara colgado, sale sola a los 4 s. */

@@ -597,12 +597,12 @@ Sin buscador hasta la #3 y con la navegación limitada a las secciones construid
 | Zigzag del buscador que se dibuja | 1,1s `cubic-bezier(.22,1,.36,1)` |
 | Barra de progreso de Capturas | 500ms, misma curva |
 | Cola del logo al pasar el ratón | 300ms (barra), 600ms (portada) |
-| Entrada de listas y rejillas (todos los elementos) | 240ms, sube 6px, `cubic-bezier(.22,1,.36,1)`; retraso de 18ms por fila + 8ms por columna, con tope de 360ms. En las rejillas, la columna sale de la anchura del contenedor (`container-type`, `--celda`, `--hueco`): todo lo visible entra en diagonal, sin bloques que salgan de golpe |
-| Lista al filtrar | 180ms; 8ms por fila + 4ms por columna, tope de 180ms |
-| Bloques de una ficha | 240ms; 60ms por bloque, tope de 360ms |
-| Sprite de la cabecera de una ficha | 320ms, desde escala .94 |
-| Cadena de evolución | 240ms desde 4px a la izquierda; 120ms + 50ms por paso |
-| Movimientos de la ficha de Pokémon | las tarjetas bajo el pliegue esperan ocultas y, al aparecer en pantalla, entran en escalera: 300ms cada una, 60ms entre las que llegan juntas (tope de 480ms). Lo que se ve al cargar entra con la cascada normal (`AparecerAlVer`) |
+| Entrada de listas y rejillas (todos los elementos) | 420ms, sube 8px, `cubic-bezier(.22,1,.36,1)`; retraso de 40ms por fila + 18ms por columna, con tope de 800ms. En las rejillas, la columna sale de la anchura del contenedor (`container-type`, `--celda`, `--hueco`): todo lo visible entra en diagonal, sin bloques que salgan de golpe |
+| Lista al filtrar | 280ms; 16ms por fila + 8ms por columna, tope de 320ms |
+| Bloques de una ficha | 420ms; 110ms por bloque, tope de 660ms |
+| Sprite de la cabecera de una ficha | 480ms tras 120ms, desde escala .94 |
+| Cadena de evolución | 420ms desde 4px a la izquierda; 200ms + 90ms por paso |
+| Movimientos de la ficha de Pokémon | cada tarjeta espera oculta y entra sola al aparecer en pantalla, en escalera: 520ms, sube 12px, 80ms entre las que llegan juntas (el paso se acorta para no pasar de 1,2s). Al cargar, la escalera empieza cuando su bloque ya casi ha entrado (`AparecerAlVer`) |
 | Pestañas (pantallas bajas) | indicador que se desliza en 260ms; panel nuevo en 180ms |
 | Desplegables (juego, Recientes, buscador) | abrir 180ms, cerrar 130ms (`@starting-style`); generaciones del selector escalonadas 28ms |
 | Marcar captura | rebote del sprite o de la pokéball 380ms `cubic-bezier(.34,1.56,.64,1)`; punto 260ms |

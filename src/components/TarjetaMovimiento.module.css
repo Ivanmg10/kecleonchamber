@@ -42,7 +42,12 @@
   .tarjeta:not(.sinEnlace):hover::after { transform:scale(1.06); transform-origin:top right }
 }
 
-/* Movimientos de la ficha de Pokémon (#27): las tarjetas bajo el pliegue esperan ocultas y entran en escalera al
-   aparecer en pantalla (AparecerAlVer pone data-oculto y luego data-visto con su --retraso). */
-.lista > [data-oculto] { opacity:0; animation:none }
-.lista > [data-visto] { animation:var(--animacion-entra) 300ms var(--entrada-curva) backwards; animation-delay:var(--retraso,0ms) }
+/* Movimientos de la ficha de Pokémon (#27): cada tarjeta espera oculta y entra sola, en escalera, al aparecer en
+   pantalla (AparecerAlVer le pone data-visto y su --retraso). Solo con JS (el script de inicio pone data-ed); si
+   AparecerAlVer no llega a montarse (:root sin data-al-ver-listo), salen solas a los 4 s. */
+:root[data-ed]:not([data-al-ver-listo]) .lista[data-al-ver] > * { animation:var(--animacion-oculto) 4s }
+:root[data-al-ver-listo] .lista[data-al-ver] > :not([data-visto]) { opacity:0; animation:none }
+.lista[data-al-ver] > [data-visto] {
+  --entrada-dy:12px;
+  animation:var(--animacion-entra) 520ms var(--entrada-curva) backwards; animation-delay:var(--retraso,0ms);
+}

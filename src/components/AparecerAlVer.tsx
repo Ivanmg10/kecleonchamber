@@ -2,31 +2,46 @@
 
 import { useEffect } from "react"
 
-const PASO = 60
-const MAX_ESCALONES = 8
+const PASO = 80
+const TOPE_ESCALERA = 1200
 
 /**
- * Los hijos de las listas con `data-al-ver` que quedan bajo el pliegue esperan ocultos y entran al aparecer en
- * pantalla, uno detrás de otro: los que llegan juntos se escalonan 60 ms (#27). Lo que ya se ve al cargar entra con
- * la cascada normal de `.entra`. Sin JS no se oculta nada.
+ * Cada hijo de las listas con `data-al-ver` espera oculto y entra solo al aparecer en pantalla, en escalera: los que
+ * llegan a la vez se escalonan 80 ms en orden de lectura, y con muchos el paso se acorta para que la escalera no pase
+ * de 1,2 s (#27). Marca `:root[data-al-ver-listo]` mientras está montado; el CSS de TarjetaMovimiento hace el resto.
  */
 export default function AparecerAlVer() {
   useEffect(() => {
-    const abajo = Array.from(document.querySelectorAll<HTMLElement>("[data-al-ver] > *"))
-      .filter((el) => el.getBoundingClientRect().top > window.innerHeight)
-    for (const el of abajo) el.dataset.oculto = ""
+    const raiz = document.documentElement
+    raiz.dataset.alVerListo = ""
     const observador = new IntersectionObserver((entradas) => {
-      let escalon = 0
-      for (const { isIntersecting, target } of entradas) {
-        if (!isIntersecting || !(target instanceof HTMLElement)) continue
-        observador.unobserve(target)
-        target.style.setProperty("--retraso", `${Math.min(escalon++, MAX_ESCALONES) * PASO}ms`)
-        delete target.dataset.oculto
-        target.dataset.visto = ""
-      }
+      const nuevas = entradas.filter((e) => e.isIntersecting).map((e) => e.target as HTMLElement)
+      if (nuevas.length === 0) return
+      const paso = Math.min(PASO, TOPE_ESCALERA / nuevas.length)
+      const base = restoDelBloque(nuevas[0])
+      nuevas.forEach((el, i) => {
+        observador.unobserve(el)
+        el.style.setProperty("--retraso", `${Math.round(base + i * paso)}ms`)
+        el.dataset.visto = ""
+      })
     }, { rootMargin: "0px 0px -40px 0px" })
-    for (const el of abajo) observador.observe(el)
-    return () => observador.disconnect()
+    for (const el of document.querySelectorAll("ol[data-al-ver] > *")) observador.observe(el)
+    return () => {
+      observador.disconnect()
+      delete raiz.dataset.alVerListo
+    }
   }, [])
   return null
+}
+
+/**
+ * Lo que le queda a la entrada del bloque de la ficha que contiene la lista (`.entra-bloques > *`), menos un solape
+ * de 200 ms: si la escalera empezara a la vez, se haría debajo del fundido del bloque y se vería entrar todo junto.
+ */
+function restoDelBloque(el: HTMLElement): number {
+  const bloque = el.closest(".entra-bloques > *")
+  const entrada = bloque?.getAnimations().find((a) => a.playState !== "finished")
+  if (!entrada?.effect) return 0
+  const fin = Number(entrada.effect.getComputedTiming().endTime ?? 0)
+  return Math.max(0, fin - Number(entrada.currentTime ?? 0) - 200)
 }
