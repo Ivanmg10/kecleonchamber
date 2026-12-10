@@ -3,7 +3,7 @@ import type { ClaveJuego } from "../../../data/juegos"
 import { genDe } from "../../../data/enJuego"
 import type { Gen, IgualQue, Marca, Metodo, Obtencion, PorJuego, Via } from "../../../data/tipos"
 import { enlaces, plantillasLlamadas } from "../wikitext"
-import { limpiar, normalizar } from "../comun"
+import { limpiar, normalizar, sinPlantillas } from "../comun"
 import { pedir } from "./respuestas"
 import type { EntradaEspecie } from "./especie"
 import type { Contexto, RespuestaVia } from "./respuestas"
@@ -44,7 +44,7 @@ export function destinosObtencion(especies: readonly EntradaEspecie[], lugares: 
     const { principales, orre } = seleccionarLocalizacion(wikitext)
     for (const { valor, texto, alias } of [...principales, ...orre]) {
       if (texto === "" || alias !== null) continue
-      for (const { destino } of enlaces(valor)) {
+      for (const { destino } of enlaces(sinPlantillas(valor))) {
         if (destino && !lugares.has(normalizar(destino))) destinos.add(destino)
       }
     }
@@ -75,7 +75,7 @@ function nivelDe(texto: string): string | null {
 function aVineta(crudo: string, n: number, lugares: Map<string, string>): Vineta {
   const negrita = limpiar(/'''([\s\S]*?)'''/.exec(crudo)?.[1] ?? "").replace(/:$/, "").trim()
   const candidatos = new Set<string>()
-  for (const { destino } of enlaces(crudo)) {
+  for (const { destino } of enlaces(sinPlantillas(crudo))) {
     const canonico = lugares.get(normalizar(destino))
     if (canonico !== undefined) candidatos.add(canonico)
   }

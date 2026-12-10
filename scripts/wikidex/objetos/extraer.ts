@@ -3,15 +3,16 @@ import path from "node:path"
 import { enJuego, esMarca, genDe } from "../../../data/enJuego"
 import { JUEGOS } from "../../../data/juegos"
 import type { ClaveJuego } from "../../../data/juegos"
-import type { Gen, Lugar, LugarIndice, Marca, MtJson, Objeto, ObjetoIndice, ObtencionObjeto, PorJuego } from "../../../data/tipos"
+import type { Bolsillo, Gen, Lugar, LugarIndice, Marca, MtJson, Objeto, ObjetoIndice, ObtencionObjeto, PorJuego } from "../../../data/tipos"
 import { crearCliente, titulosFinales } from "../client"
 import type { Cliente, PaginaCache } from "../client"
-import { escribirAtomico, json, limpiar, normalizar } from "../comun"
+import { compactarPorJuego, escribirAtomico, json, limpiar, normalizar, sinPlantillas } from "../comun"
 import type { Entidad } from "../listas"
 import { mapaLugares } from "../lugares/comun"
 import { ejecutarLlm } from "../llm"
 import type { ResultadoLlm, TareaLlm } from "../llm"
 import { renderMuestra } from "../muestra"
+import type { PokeApi } from "../pokemon/pokeapi"
 import { enlaces } from "../wikitext"
 import { resolverObjeto } from "./alias"
 import { cargarAliasObjetos } from "./catalogo"
@@ -23,6 +24,7 @@ import { INSTRUCCIONES_OBTENCION, idDe, validarBloque } from "./respuestas"
 import type { EntradaBloque, RespuestaVineta } from "./respuestas"
 
 export interface OpcionesExtraccionObjetos {
+  dirCsv?: string
   cliente?: Cliente
   sinModelos?: boolean
   refrescar?: string[]
@@ -61,7 +63,7 @@ function prepararBloque(objeto: string, bloque: Bloque, lugares: Map<string, str
   const entrada: EntradaBloque = { objeto, juegos: bloque.juegos.join(", "), vinetas: [] }
   for (const [i, vineta] of bloque.vinetas.entries()) {
     if (vias[i]) continue
-    const candidatos = [...new Set(enlaces(vineta).map(({ destino }) => destino))]
+    const candidatos = [...new Set(enlaces(sinPlantillas(vineta)).map(({ destino }) => destino))]
       .filter((destino) => lugares.has(normalizar(destino)))
     entrada.vinetas.push({ i, texto: textos[i], candidatos })
   }
@@ -83,25 +85,32 @@ function resolverBloque(
 }
 
 function porJuego<T>(valores: ReadonlyMap<ClaveJuego, T | Marca> | undefined, generacion: Gen): PorJuego<T> {
-  const vistos = new Map<string, ClaveJuego>()
-  return Object.fromEntries(JUEGOS.map(({ clave }) => {
-    const valor = valores?.get(clave) ?? { estado: genDe(clave) < generacion ? "no_disponible" : "sin_datos_en_origen" }
-    const firma = JSON.stringify(valor)
-    const anterior = vistos.get(firma)
-    if (anterior) return [clave, { igualQue: anterior }]
-    vistos.set(firma, clave)
-    return [clave, valor]
-  })) as PorJuego<T>
+  return compactarPorJuego<T>(JUEGOS.map(({ clave }) => [
+    clave, valores?.get(clave) ?? { estado: genDe(clave) < generacion ? "no_disponible" : "sin_datos_en_origen" },
+  ]))
 }
 
-function indiceDe(objeto: Objeto): ObjetoIndice {
+const BOLSILLOS: readonly Bolsillo[] = ["objetos", "medicinas", "balls", "mt", "bayas", "cartas", "batalla", "clave"]
+const BAYAS_SIN_SPRITE = new Set("antiparabaya antiquembaya baya baya-dorada baya-hielo baya-menta baya-milagro baya-misterio bayamarga bayantidoto drash eggant ginema kuo niniku nutpea pumkin strib topo touga yago".split(" "))
+const AROMAS = new Set(["aroma-alegria", "aroma-emocion", "aroma-energia"])
+
+export function clasificarBolsillo({ tablas }: PokeApi) {
+  const categorias = new Map(tablas.item_categories.map((c) => [c.id, BOLSILLOS[Number(c.pocket_id) - 1]]))
+  const porSprite = new Map(tablas.items.map((f) => [f.identifier, categorias.get(f.category_id)]))
+  return ({ mt, categoria, sprite, slug }: Pick<Objeto, "mt" | "categoria" | "sprite" | "slug">): Bolsillo => {
+    if (mt || /^(?:MT|MO|MT\/MO)$/i.test(categoria ?? "")) return "mt"
+    return porSprite.get(sprite ?? "") ?? (BAYAS_SIN_SPRITE.has(slug) ? "bayas" : AROMAS.has(slug) ? "objetos" : "clave")
+  }
+}
+
+function indiceDe(objeto: Objeto, bolsillo: Bolsillo): ObjetoIndice {
   const { slug, nombre, categoria, sprite, generacion, mt, obtencion, enLugares, tiendas } = objeto
   const juegos = JUEGOS.map(({ clave }) => clave).filter((juego) => {
     const valor = enJuego(obtencion, juego)
     return !esMarca(valor) || valor.estado === "sin_estructurar"
       || !esMarca(enJuego(enLugares, juego)) || !esMarca(enJuego(tiendas, juego))
   })
-  return { slug, nombre, categoria, sprite, generacion, mt: mt?.codigo ?? null, juegos }
+  return { slug, nombre, categoria, sprite, generacion, mt: mt?.codigo ?? null, bolsillo, juegos }
 }
 
 function tablaObtencion(objetos: Objeto[]): string[] {
@@ -138,12 +147,12 @@ export async function extraerObjetos(op: OpcionesExtraccionObjetos = {}): Promis
   const lugares = await Promise.all(indiceLugares.map(({ slug }) => leerJson<Lugar>(path.join(dirData, "lugares", slug + ".json"))))
   const nombresLugares = nombresDeFilas(lugares)
   const {
-    alias, ambiguas, preparadas, textos, nombresPorResolver, slugs, slugsRepetidos, sinInfobox, redireccionesDescartadas,
+    alias, ambiguas, preparadas, textos, nombresPorResolver, slugs, slugsRepetidos, sinInfobox, redireccionesDescartadas, api,
   } = await cargarAliasObjetos(cliente, nombresLugares, op)
   const obtencionPorTexto = new Map(textos.map((texto) => [texto, bloquesObtencion(texto)]))
   const directos = mapaLugares(lugares, new Map()).mapa
   const enlacesPorResolver = [...new Set([...obtencionPorTexto.values()].flatMap(({ bloques }) =>
-    bloques.flatMap(({ vinetas }) => vinetas.flatMap((vineta) => enlaces(vineta).map(({ destino }) => destino))),
+    bloques.flatMap(({ vinetas }) => vinetas.flatMap((vineta) => enlaces(sinPlantillas(vineta)).map(({ destino }) => destino))),
   ))].filter((destino) => destino && !directos.has(normalizar(destino)))
   const paginasEnlaces = await cliente.obtenerPaginas(enlacesPorResolver)
   const { mapa: mapaDeLugares, ambiguas: lugaresAmbiguos } = mapaLugares(lugares, titulosFinales(paginasEnlaces, enlacesPorResolver))
@@ -222,7 +231,8 @@ export async function extraerObjetos(op: OpcionesExtraccionObjetos = {}): Promis
   const dirObjetos = path.join(dirData, "objetos")
   await mkdir(dirObjetos, { recursive: true })
   for (const objeto of objetos) await escribirAtomico(path.join(dirObjetos, `${objeto.slug}.json`), json(objeto))
-  await escribirAtomico(path.join(dirData, "objetos.json"), json(objetos.map(indiceDe)))
+  const bolsilloDe = clasificarBolsillo(api)
+  await escribirAtomico(path.join(dirData, "objetos.json"), json(objetos.map((objeto) => indiceDe(objeto, bolsilloDe(objeto)))))
   for (const archivo of await readdir(dirObjetos, { withFileTypes: true })) {
     if (archivo.isFile() && archivo.name.endsWith(".json") && !slugs.has(archivo.name.slice(0, -5))) {
       await unlink(path.join(dirObjetos, archivo.name))

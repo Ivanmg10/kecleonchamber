@@ -1,7 +1,7 @@
 import { JUEGOS } from "../../../data/juegos"
 import type { ClaveJuego } from "../../../data/juegos"
 import type { Moneda, ViaObjeto } from "../../../data/tipos"
-import { limpiar, normalizar, numero } from "../comun"
+import { limpiar, normalizar, numero, sinPlantillas } from "../comun"
 import { juegosDeTitulo } from "../lugares/comun"
 import { enlaces, secciones, textoLimpio } from "../wikitext"
 
@@ -82,7 +82,7 @@ export function juegosDeVineta(
 
 export function lugaresDe(vineta: string, lugares: Map<string, string>): string[] {
   const encontrados = new Set<string>()
-  for (const { destino } of enlaces(vineta)) {
+  for (const { destino } of enlaces(sinPlantillas(vineta))) {
     const slug = lugares.get(normalizar(destino))
     if (slug !== undefined) encontrados.add(slug)
   }
@@ -97,7 +97,7 @@ const CANJES: readonly (readonly [RegExp, Moneda])[] = [
 
 export function viaPorCodigo(vineta: string, lugares: Map<string, string>): ViaObjeto | null {
   const texto = limpiar(vineta)
-  const venta = /a la venta/i.test(vineta) && /por\s+([\d.]+)\s*(?:\{\{PM\}\}|₽)/i.exec(vineta)
+  const venta = /a la venta/i.test(texto) && /por\s+([\d.]+)\s*₽/i.exec(texto)
   if (venta) {
     return { metodo: "tienda", lugares: lugaresDe(vineta, lugares), precio: numero(venta[1]), moneda: "pm", condicion: null, texto }
   }

@@ -32,6 +32,7 @@ import { cargarPokeApi, descargarCsv, ORDEN_JUEGO, ordenVersionForma } from "./p
 import type { PokeApi } from "./pokeapi"
 import { INSTRUCCIONES, nuevoContexto, tareaDe } from "./respuestas"
 import type { Contexto, TipoPendiente } from "./respuestas"
+import { conViaEvolucion } from "./via-evolucion"
 
 export interface OpcionesExtraccion {
   sinModelos?: boolean
@@ -195,6 +196,11 @@ export async function extraerPokemon(op: OpcionesExtraccion = {}): Promise<{ pet
   const final = pasada(nuevoContexto(respuestas))
   const { pokemon, movimientos, mt } = final
   final.avisos.push(...final.ctx.avisos)
+  const especiesBase = new Map(pokemon.filter((p) => p.slug === p.especie).map((p) => [p.nacional, p]))
+  const padres = new Map(api.tablas.pokemon_species.map((fila) => [Number(fila.id), Number(fila.evolves_from_species_id)]))
+  for (const p of pokemon) {
+    p.obtencion = conViaEvolucion(p, especiesBase.get(padres.get(p.nacional) ?? 0))
+  }
 
   // 10. Pokédex regional corregida con PokeAPI
   const regional = corregirRegional(api, pokemon)

@@ -9,7 +9,8 @@ import { normalizarTitulo } from "../client"
 import type { Cliente, PaginaCache } from "../client"
 import { escribirAtomico, json, limpiar } from "../comun"
 import { mapaLugares } from "../lugares/comun"
-import { extraerObjetos } from "./extraer"
+import { cargarPokeApi } from "../pokemon/pokeapi"
+import { clasificarBolsillo, extraerObjetos } from "./extraer"
 import { CATEGORIAS_GEN } from "./ficha"
 import { bloquesObtencion } from "./obtencion"
 import type { EntradaBloque } from "./respuestas"
@@ -19,6 +20,20 @@ const fixtures = [
   ["Antídoto (objeto)", 1], ["Bici", 1], ["Elíxir/Elixir", 1], ["Pokébola/Poké Ball (objeto)", 1],
   ["Pepita de Oro", 1], ["Restos", 2], ["Baya Frambu", 3], ["Banda Recia", 4],
 ] as const
+const dirCsv = path.join(__dirname, "../pokemon/fixtures/pokeapi")
+
+test("clasifica por máquina, por el bolsillo de PokeAPI y por los casos sin correspondencia", async () => {
+  const bolsillo = clasificarBolsillo(await cargarPokeApi(dirCsv))
+  const base = { slug: "baya", sprite: null, categoria: null, mt: null }
+  assert.equal(bolsillo({ ...base, sprite: "potion", categoria: "MO" }), "mt")
+  assert.equal(bolsillo({ ...base, sprite: "potion", mt: { codigo: "MT01", movimiento: {}, precio: {}, medalla: {} } }), "mt")
+  assert.equal(bolsillo({ ...base, sprite: "potion" }), "medicinas")
+  assert.equal(bolsillo({ ...base, sprite: "poke-ball" }), "balls")
+  assert.equal(bolsillo({ ...base, sprite: "thunder-stone" }), "objetos")
+  assert.equal(bolsillo({ ...base, slug: "antiparabaya" }), "bayas")
+  assert.equal(bolsillo({ ...base, slug: "aroma-energia" }), "objetos")
+  assert.equal(bolsillo({ ...base, slug: "desconocido" }), "clave")
+})
 
 test("mapaLugares conserva el título y las mitades, quita ambigüedades y resuelve redirecciones", () => {
   const { mapa, ambiguas } = mapaLugares([
@@ -120,13 +135,16 @@ test("extrae con un modelo falso, conserva los bloques fallidos y junta los sola
       })).reverse() }
     }))
   }
-  const opciones = { cliente, paginas, categorias, listas, dirData, dirInforme, ejecutarModelo }
+  const opciones = { cliente, paginas, categorias, listas, dirData, dirInforme, dirCsv, ejecutarModelo }
   await extraerObjetos(opciones)
 
   assert.deepEqual(pedidos[0], ["Pepita"])
   assert(pedidos[1].includes("Centro Comercial de Azulona"))
   assert(!pedidos[1].includes("Monte Moon"))
-  assert.equal((await leer<ObjetoIndice[]>("objetos.json")).length, fixtures.length + 1)
+  const indice = await leer<ObjetoIndice[]>("objetos.json")
+  assert.equal(indice.length, fixtures.length + 1)
+  assert.equal(indice.find(({ slug }) => slug === "pocion")?.bolsillo, "medicinas")
+  assert.equal(indice.find(({ slug }) => slug === "mt01")?.bolsillo, "mt")
   await assert.rejects(readFile(path.join(dirData, "objetos/sobrante.json")), { code: "ENOENT" })
   assert(log.mock.calls.some(({ arguments: args }) => args[0] === "peticiones a WikiDex: 0"))
 

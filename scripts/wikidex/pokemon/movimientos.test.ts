@@ -15,6 +15,21 @@ const parsear = (titulo: string, archivo: string) => {
   return { m, ctx }
 }
 
+test("conserva las filas de una tabla dentro de un tramo del efecto", () => {
+  const wikitext = fixture("Lanzallamas").split(/^== Efecto ==/m)[0] + [
+    "== Efecto ==",
+    ";Desde la primera hasta la quinta generación",
+    ":Inflige daño.",
+    ':{| class="lista"',
+    "! PS !! Potencia",
+    "|-",
+    "| 20 || 200",
+    "|}",
+  ].join("\n")
+  const m = parsearMovimiento({ titulo: "Lanzallamas", revid: 1, wikitext }, nuevoContexto())
+  assert.equal(m?.efecto[0]?.texto, "Inflige daño.\nPS · Potencia\n20 · 200")
+})
+
 test("Lanzallamas: la potencia de Gen 5 sale de la nota por regex", () => {
   const { m, ctx } = parsear("Lanzallamas", "Lanzallamas")
   assert.deepEqual(m.porGen["5"], { tipo: "fuego", clase: "especial", potencia: 95, precision: 100, pp: 15 })

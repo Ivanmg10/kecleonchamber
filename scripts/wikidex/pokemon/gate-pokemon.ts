@@ -3,7 +3,7 @@ import path from "node:path"
 import { JUEGOS } from "../../../data/juegos"
 import type { ClaveJuego } from "../../../data/juegos"
 import { enJuego, esMarca, grupoMt } from "../../../data/enJuego"
-import type { Aprendizaje, Marca, Movimiento, MovimientoIndice, MtJson, Obtencion, Pokemon, PokemonIndice, PorJuego } from "../../../data/tipos"
+import type { Aprendizaje, Marca, Movimiento, MovimientoIndice, MtJson, Obtencion, Pokemon, PokemonIndice, PorJuego, Via } from "../../../data/tipos"
 import { slug as slugDe } from "../comun"
 import { registrar } from "../gate"
 import { claseEnGen } from "./comun"
@@ -254,6 +254,23 @@ function casosFijos({ pokemon, movimientos }: Datos): string[] {
   }
 
   const charmander = p("charmander")
+  const vias = (slug: string, juego: ClaveJuego): Via[] => {
+    const obtencion = p(slug)?.obtencion
+    const entrada = obtencion ? enJ<Obtencion>(obtencion, juego) : null
+    return entrada && !esMarca(entrada) ? entrada.vias : []
+  }
+  const glameow = vias("glameow", "perla")
+  if (!glameow.some((v) => v.metodo === "salvaje" && v.texto === "Salvaje: rutas 218 y 222."
+    && ["Ruta 218", "Ruta 222"].every((ruta) => v.lugares.includes(ruta)))) {
+    errores.push("glameow · perla: falta la vía salvaje con las rutas 218 y 222 enlazadas")
+  }
+  const blastoise = vias("blastoise", "perla")[0]
+  if (blastoise?.metodo !== "evolucion" || blastoise.texto !== "Evolucionar: a Wartortle (nivel 36)") {
+    errores.push("blastoise · perla: falta la evolución desde Wartortle como primera vía")
+  }
+  for (const [slug, juego] of [["leafeon", "heartgold"], ["espeon", "rojofuego"]] as const) {
+    if (vias(slug, juego).some((v) => v.metodo === "evolucion")) errores.push(`${slug} · ${juego}: la vía de evolución es imposible`)
+  }
   if (charmander) {
     const nivel = (j: ClaveJuego) => {
       const v = enJ<Aprendizaje>(charmander.movimientos, j)

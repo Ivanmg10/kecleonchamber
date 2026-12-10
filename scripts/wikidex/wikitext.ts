@@ -121,19 +121,54 @@ export function enlaces(texto: string): Enlace[] {
   return out
 }
 
+function sinArchivos(texto: string): string {
+  const pila: number[] = []
+  let cursor = 0
+  let out = ""
+  for (const { 0: marca, index } of texto.matchAll(/\[\[|\]\]/g)) {
+    if (marca === "[[") pila.push(index)
+    else {
+      const inicio = pila.pop()
+      if (inicio === undefined || pila.length || !ES_ARCHIVO.test(texto.slice(inicio + 2, index).trimStart())) continue
+      out += texto.slice(cursor, inicio)
+      cursor = index + 2
+    }
+  }
+  return out + texto.slice(cursor)
+}
+
+const ENTIDADES = new Map(Object.entries({
+  amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", bull: "•", rarr: "→", larr: "←",
+  ndash: "–", mdash: "—", hellip: "…", middot: "·", times: "×", iexcl: "¡", iquest: "¿",
+  aacute: "á", eacute: "é", iacute: "í", oacute: "ó", uacute: "ú", ntilde: "ñ", uuml: "ü",
+  Aacute: "Á", Eacute: "É", Iacute: "Í", Oacute: "Ó", Uacute: "Ú", Ntilde: "Ñ", Uuml: "Ü",
+}))
+
+function decodificarEntidades(texto: string): string {
+  return texto.replace(/&(#(?:x[\da-f]+|\d+)|[a-z][a-z\d]*);/gi, (original, codigo: string) => {
+    if (!codigo.startsWith("#")) return ENTIDADES.get(codigo) ?? original
+    const n = /^#x/i.test(codigo) ? Number.parseInt(codigo.slice(2), 16) : Number(codigo.slice(1))
+    return n > 0 && n <= 0x10ffff && !(n >= 0xd800 && n <= 0xdfff) ? String.fromCodePoint(n) : "�"
+  })
+}
+
 export function textoLimpio(texto: string): string {
-  return texto
+  return decodificarEntidades(sinArchivos(texto
     .replace(/<!--[\s\S]*?-->/g, "")
     .replace(/<ref\b[^>]*\/>/gi, "")
-    .replace(/<ref\b[^>]*>[\s\S]*?<\/ref>/gi, "")
+    .replace(/<ref\b[^>]*>[\s\S]*?<\/ref>/gi, ""))
     .replace(/\[\[([^[\]]*)\]\]/g, (_, c: string) => {
       const barra = c.indexOf("|")
       const destino = (barra >= 0 ? c.slice(0, barra) : c).trim()
       return ES_ARCHIVO.test(destino) ? "" : barra >= 0 ? c.slice(barra + 1) : c
     })
+    .replace(/\[(?:https?:\/\/|\/\/)[^\s\]]+(?:\s+([^\]]*))?\]/gi, (_, etiqueta?: string) => etiqueta ?? "")
     .replace(/'{2,3}/g, "")
     .replace(/<br\s*\/?>/gi, "\n")
-    .replace(/<\/?[a-zA-Z][^>]*>/g, "")
+    .replace(/<\/?[a-zA-Z][^>]*>/g, ""))
+    .replace(/\(\s*\)/g, "")
+    .replace(/[^\S\n]+(?=,|\.(?!\.\.))/g, "")
+    .replace(/([,:]),+/g, "$1")
     .replace(/[^\S\n]+/g, " ")
     .trim()
 }

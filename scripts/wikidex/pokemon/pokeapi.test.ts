@@ -18,7 +18,7 @@ test('leerCsv: comillas, "" y saltos dentro de comillas', () => {
   ])
 })
 
-test("fixtures de PokeAPI: los 15 archivos, con su cabecera", async () => {
+test("fixtures de PokeAPI: todos los archivos, con su cabecera", async () => {
   for (const n of ARCHIVOS) assert.ok((await readFile(path.join(DIR, `${n}.csv`), "utf8")).length > 10, n)
 })
 
@@ -96,11 +96,12 @@ test("descargarCsv: solo los que faltan, con reintentos", async () => {
     return new Response("id\n1\n", { status: 200 })
   }) as unknown as typeof fetch
   const dormir = async (ms: number) => void esperas.push(ms)
-  assert.equal(await descargarCsv({ dir, fetch: falso, dormir }), 15)
-  assert.equal(urls.length, 16)
+  assert.equal(await descargarCsv({ dir, fetch: falso, dormir }), ARCHIVOS.length)
+  assert.equal(urls.length, ARCHIVOS.length + 1)
+  assert.ok(urls.some((url) => url.endsWith("/item_categories.csv")))
   assert.ok(urls[0].startsWith("https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/"))
-  assert.equal(esperas.filter((e) => e === 2000).length, 14)
+  assert.equal(esperas.filter((e) => e === 2000).length, ARCHIVOS.length - 1)
   assert.ok(esperas.includes(5000))
   assert.equal(await descargarCsv({ dir, fetch: falso, dormir }), 0)
-  assert.equal(urls.length, 16)
+  assert.equal(urls.length, ARCHIVOS.length + 1)
 })

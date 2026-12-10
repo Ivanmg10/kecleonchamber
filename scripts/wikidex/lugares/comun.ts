@@ -182,9 +182,10 @@ export function precioDe(s: string): { precio: number | null; moneda: Moneda | n
   const pokévales = /^(\d+(?:\.\d{3})*)\s*pokévales$/i.exec(texto)
   if (pokévales) return { precio: numero(pokévales[1]), moneda: "pv", texto }
   // textoLimpio conserva la plantilla PM y el texto del enlace PB.
-  const valor = /^(\d+(?:\.\d{3})*)\s*(\{\{\s*pm\s*\}\}|pb)$/i.exec(textoLimpio(s))
+  const valor = /^(\d+(?:\.\d{3})*)\s*(\{\{\s*pm\s*(?:\|[^{}]*)?\}\}|pb)$/i.exec(textoLimpio(s))
   if (!valor) return { precio: null, moneda: null, texto }
-  return { precio: numero(valor[1]), moneda: valor[2].startsWith("{") ? "pm" : "pb", texto }
+  const pm = valor[2].startsWith("{")
+  return { precio: numero(valor[1]), moneda: pm ? "pm" : "pb", texto: pm ? valor[1] : texto }
 }
 
 export function sexoDe(s: string): "macho" | "hembra" | null {

@@ -282,6 +282,8 @@ export interface Objeto {
   fuente: Fuente
 }
 
+export type Bolsillo = "objetos" | "medicinas" | "balls" | "mt" | "bayas" | "cartas" | "batalla" | "clave"
+
 export interface ObjetoIndice {
   slug: string
   nombre: string
@@ -289,5 +291,6 @@ export interface ObjetoIndice {
   sprite: string | null
   generacion: Gen
   mt: string | null
+  bolsillo: Bolsillo
   juegos: ClaveJuego[]
 }

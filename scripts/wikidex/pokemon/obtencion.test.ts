@@ -12,6 +12,16 @@ const lugares = new Map([
   ["zona safari (johto)", "Zona Safari (Johto)"], ["guarida dragon", "Guarida Dragón"], ["ruta 45", "Ruta 45"],
 ])
 
+test("Glameow en Perla conserva las rutas del texto y sus destinos", () => {
+  const e = { titulo: "Glameow", revid: 1, wikitext: "{{Localización|perla=* '''Salvaje:''' rutas {{rt|218}} y {{rt|222}}.}}" }
+  assert.deepEqual(destinosObtencion([e], new Map()), ["Ruta 218", "Ruta 222"])
+  const mapa = new Map([["ruta 218", "Ruta 218"], ["ruta 222", "Ruta 222"]])
+  const { perla } = parsearObtencion(e, nuevoContexto(), mapa, 4)
+  assert.ok("vias" in perla)
+  assert.equal(perla.vias[0].texto, "Salvaje: rutas 218 y 222.")
+  assert.deepEqual(perla.vias[0].lugares, ["Ruta 218", "Ruta 222"])
+})
+
 test("los destinos solo se buscan en campos de juegos soportados de la primera plantilla", () => {
   const e = {
     titulo: "Ejemplo", revid: 1,
