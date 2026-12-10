@@ -18,7 +18,7 @@ Tareas de modelo: 2556/2562
 | rubi | 259 | 315 | 0 | 149 | 0 |
 | zafiro | 2 | 720 | 0 | 1 | 0 |
 | esmeralda | 68 | 653 | 0 | 2 | 0 |
-| rojofuego | 221 | 466 | 0 | 36 | 0 |
+| rojofuego | 220 | 467 | 0 | 36 | 0 |
 | verdehoja | 0 | 723 | 0 | 0 | 0 |
 | diamante | 416 | 283 | 0 | 24 | 0 |
 | perla | 4 | 719 | 0 | 0 | 0 |
