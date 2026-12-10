@@ -12,10 +12,10 @@ export const dynamicParams = false
 
 export async function generateMetadata({ params }: Props) {
   const { juego: clave } = await params
-  return esClaveJuego(clave) ? { title: `Capturas en ${nombreJuego(clave)}` } : {}
+  return esClaveJuego(clave) ? { title: `Tracker en ${nombreJuego(clave)}` } : {}
 }
 
-export default async function PaginaCapturas({ params }: Props) {
+export default async function PaginaTracker({ params }: Props) {
   const { juego: clave } = await params
   if (!esClaveJuego(clave)) notFound()
   const indice = indicePokemon()

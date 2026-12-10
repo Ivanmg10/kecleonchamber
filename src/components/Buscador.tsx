@@ -3,12 +3,15 @@
 import Link from "next/link"
 import { usePathname, useRouter } from "next/navigation"
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from "react"
+import { flushSync } from "react-dom"
+import { esTeclaDeBusqueda } from "@/lib/atajo-buscador"
 import type { Resultado } from "@/lib/buscar"
 import { nombreJuego, type ClaveJuego } from "@/lib/juegos"
 import { empezarNavegacion } from "@/lib/navegacion"
 import { consultaValida, normalizar } from "@/lib/texto"
 import Icono from "./Icono"
 import { etiquetaResultado, MiniaturaResultado, numeroResultado } from "./ResultadoBusqueda"
+import ZigzagVivo from "./ZigzagVivo"
 import s from "./Buscador.module.css"
 
 type Props = { juego: ClaveJuego; variante: "barra" | "portada" | "pagina"; inicial?: string }
@@ -91,14 +94,19 @@ function CampoBusqueda({ juego, variante, inicial = "" }: Props) {
 
   useEffect(() => {
     const atajo = (e: globalThis.KeyboardEvent) => {
-      if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented) return
-      if (document.activeElement?.closest("input, textarea, select, [contenteditable]")) return
-      e.preventDefault()
+      if (!esTeclaDeBusqueda(e)) return
+      const foco = document.activeElement
+      if (foco?.closest("input, textarea, select") || (foco instanceof HTMLElement && foco.isContentEditable)) return
+      if (document.querySelector('dialog:modal, [role="dialog"][aria-modal="false"]')) return
+      if (e.key === "/") e.preventDefault()
       if (lupa.current && getComputedStyle(lupa.current).display !== "none" && !superpuesto) {
-        setSuperpuesto(true)
-      } else {
-        campo.current?.focus()
+        // Muestra el campo antes de que el navegador inserte el carácter.
+        flushSync(() => setSuperpuesto(true))
       }
+      const input = campo.current
+      if (!input) return
+      input.focus()
+      input.setSelectionRange(input.value.length, input.value.length)
     }
     document.addEventListener("keydown", atajo)
     return () => document.removeEventListener("keydown", atajo)
@@ -196,13 +204,14 @@ function CampoBusqueda({ juego, variante, inicial = "" }: Props) {
           <Lupa />
           <input ref={campo} type="search" name="q" autoComplete="off" value={q}
             autoFocus={variante === "pagina" && !consultaValida(inicial)}
-            placeholder={barra ? "Busca Pokémon, lugares u objetos" : "Charmander, Ruta 104, Piedra Trueno…"}
             aria-label={barra ? "Buscar" : `Buscar en ${nombreJuego(juego)}`}
             role="combobox" aria-expanded={abierto} aria-controls={listaId}
             aria-autocomplete="list" aria-activedescendant={activa}
             onChange={(e) => cambiarConsulta(e.target.value)} />
           {barra && <kbd aria-hidden="true">/</kbd>}
-          <span className="zz" aria-hidden="true" />
+          <span className="zz" aria-hidden="true">
+            {variante === "portada" && <ZigzagVivo />}
+          </span>
         </label>
         {barra && (
           <button type="button" className={`${s.boton} ${s.cerrar}`} aria-label="Cerrar búsqueda" onClick={cerrarCampo}>

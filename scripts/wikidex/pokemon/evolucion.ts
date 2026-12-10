@@ -15,6 +15,13 @@ interface Arista { de: string; a: string; flecha: string }
 
 const una = (s: string) => s.replace(/\s*\n\s*/g, " ").trim()
 
+function sinNotasPosteriores(texto: string): string {
+  return texto
+    .replace(/\s*\(fuera de (?:Hisui|Alola|Galar)\)|\s+fuera de (?:Hisui|Alola|Galar)\b/gi, "")
+    .replace(/\s*[,;]\s*o (?:con )?cordón unión\b(?:\s*\(Leyendas: Arceus\))?|\s*;\s*o piedra hielo\b/gi, "")
+    .trim()
+}
+
 /** Clave de `especies` para un nombre (tolera ’ y '), o null. */
 function buscar(especies: Especies, texto: string): string | null {
   const k = normalizar(texto)
@@ -124,8 +131,8 @@ export function parsearEvolucion(e: EntradaEspecie, ctx: Contexto, especies: Esp
     })
     return por((g) => {
       const x = r?.[String(g)]
-      if (!x) return { estado: "sin_estructurar", texto: una(limpiar(ar.flecha)) }
-      const c: Condicion = { texto: x.texto }
+      if (!x) return { estado: "sin_estructurar", texto: sinNotasPosteriores(una(limpiar(ar.flecha))) }
+      const c: Condicion = { texto: sinNotasPosteriores(x.texto) }
       if (x.objeto) c.objeto = { nombre: x.objeto, sprite: spriteObjeto(api, x.objeto) }
       if (x.momento) c.momento = x.momento
       return c

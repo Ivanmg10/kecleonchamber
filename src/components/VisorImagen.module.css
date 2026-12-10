@@ -1,0 +1,26 @@
+:global(html):has(.visor[open]) { overflow:hidden }
+
+.visor {
+  --alto-imagen:min(86dvh, calc(100dvh - 86px));
+  max-width:none; max-height:none; margin:auto; padding:8px;
+  border:1px solid var(--rule); border-radius:var(--r-lg);
+  background:var(--panel2); color:var(--ink);
+}
+.visor[open] {
+  display:grid; justify-items:center; gap:8px;
+  animation:var(--animacion-aparece) 180ms var(--entrada-curva);
+}
+.visor::backdrop { background:rgb(0 0 0 / .72) }
+.visor img {
+  display:block; width:min(92vw, calc(var(--alto-imagen) * var(--proporcion, 1)));
+  height:auto; max-height:var(--alto-imagen); object-fit:contain; image-rendering:pixelated;
+}
+.cerrar {
+  min-width:44px; min-height:44px; padding:0 12px;
+  border:1px solid var(--rule); border-radius:var(--r-sm); background:var(--panel);
+}
+.cerrar:hover { border-color:var(--mut) }
+
+@media (prefers-reduced-motion:reduce) {
+  .visor[open] { animation:none }
+}

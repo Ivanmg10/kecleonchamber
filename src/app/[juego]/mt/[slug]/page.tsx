@@ -18,7 +18,7 @@ import { aprendenEn } from "@/lib/movimiento"
 import { cifra, CLASES, precio } from "@/lib/nombres"
 import { codigoEnJuego } from "@/lib/objeto"
 import { iconoMt } from "@/lib/sprites"
-import s from "../page.module.css"
+import s from "../../objetos/page.module.css"
 
 type Props = { params: Promise<{ juego: string; slug: string }> }
 

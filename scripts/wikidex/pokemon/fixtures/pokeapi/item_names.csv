@@ -1,4 +1,6 @@
 item_id,local_language_id,name
+4,7,Poké Ball
+17,7,Poción
 82,7,Piedra Fuego
 82,9,Fire Stone
 83,7,Piedra Trueno
@@ -6,3 +8,4 @@ item_id,local_language_id,name
 84,7,Piedra Agua
 84,9,Water Stone
 210,7,Revest. Metálico
+427,7,Bici

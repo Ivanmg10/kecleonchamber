@@ -4,21 +4,31 @@
 .portada{margin-top:28px}
 .campo{position:relative;display:flex;align-items:center;gap:10px;min-height:44px;padding:0 4px 6px;color:var(--mut)}
 .campo input{flex:1;min-width:0;padding:0;border:0;background:transparent;color:var(--ink);font-size:16px}
-.campo input::placeholder{color:var(--mut)}
 .campo input::-webkit-search-cancel-button{display:none}
-.campo :global(.zz){
-  position:absolute;inset:auto 0 0;height:6px;background:var(--mut);
+.campo :global(.zz){position:absolute;inset:auto 0 0}
+.barra .campo :global(.zz),.pagina .campo :global(.zz){
+  height:6px;background:var(--mut);
   -webkit-mask-size:12px 6px;mask-size:12px 6px;
   clip-path:inset(0 100% 0 0);
   transition:clip-path 1.1s cubic-bezier(.22,1,.36,1),background-color .4s;
 }
-.campo:hover :global(.zz),.campo:focus-within :global(.zz){clip-path:inset(0)}
+.barra .campo:is(:hover,:focus-within) :global(.zz),.pagina .campo:is(:hover,:focus-within) :global(.zz){clip-path:inset(0)}
 .campo:focus-within{color:var(--ink)}
-.campo:focus-within :global(.zz){background:var(--ink)}
+.barra .campo:focus-within :global(.zz),.pagina .campo:focus-within :global(.zz){background:var(--ink)}
 .portada .campo,.pagina .campo{gap:14px;padding-bottom:14px}
 .portada .campo > svg,.pagina .campo > svg{width:28px;height:28px}
 .portada input,.pagina input{font:700 34px/1.2 var(--head);letter-spacing:-.015em}
-.portada .campo :global(.zz),.pagina .campo :global(.zz){height:10px;-webkit-mask-size:20px 10px;mask-size:20px 10px}
+.pagina .campo :global(.zz){height:10px;-webkit-mask-size:20px 10px;mask-size:20px 10px}
+.portada .campo :global(.zz){
+  height:10px;overflow:hidden;background:none;
+  -webkit-mask:linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  mask:linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
+.portada .campo :global(.zz) canvas{
+  display:block;width:100%;height:100%;
+  color:var(--mut);transition:color .4s;
+}
+.portada .campo:focus-within :global(.zz) canvas{color:var(--ink)}
 .boton{
   display:none;place-items:center;flex:none;width:44px;height:44px;padding:0;
   border:0;border-radius:var(--r-sm);background:transparent;color:var(--ink);
@@ -73,7 +83,8 @@
   .barra kbd{display:none}
   .portada .campo > svg,.pagina .campo > svg{width:22px;height:22px}
   .portada input,.pagina input{font-size:20px}
-  .portada .campo :global(.zz),.pagina .campo :global(.zz){height:6px;-webkit-mask-size:12px 6px;mask-size:12px 6px}
+  .pagina .campo :global(.zz){height:6px;-webkit-mask-size:12px 6px;mask-size:12px 6px}
+  .portada .campo :global(.zz){height:6px}
 }
 @media (max-height:480px) and (max-width:620px){
   .barra{flex:none;width:auto}

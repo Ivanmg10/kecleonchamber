@@ -74,4 +74,8 @@ test("textoLimpio", () => {
     textoLimpio("* '''Especial''': [[Pokémon inicial|inicial]].<ref>x</ref><br>Nivel 5"),
     "* Especial: inicial.\nNivel 5",
   )
+  assert.equal(
+    textoLimpio('Entrada Safari.\n<gallery mode="packed">\nArchivo:Entrada Safari Interior.png|Entrada Safari Interior.\n</gallery>\nZona Safari.'),
+    "Entrada Safari.\n\nZona Safari.",
+  )
 })

@@ -8,7 +8,7 @@ import { descargarTexto, normalizar } from "../comun"
 export const ARCHIVOS = [
   "version_groups", "pokemon", "pokemon_forms", "pokemon_form_names", "pokemon_species", "pokemon_stats",
   "pokemon_types", "pokemon_types_past", "moves", "move_names", "move_changelog", "pokemon_moves", "items", "item_names",
-  "pokemon_dex_numbers",
+  "pokemon_dex_numbers", "item_categories",
 ] as const
 export type Archivo = (typeof ARCHIVOS)[number]
 

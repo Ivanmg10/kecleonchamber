@@ -3,7 +3,7 @@ import { test } from "node:test"
 import { esNavegacionInterna } from "./navegacion"
 
 const actual = new URL("https://ejemplo.test/rojo/pokemon?q=pika")
-const otraRuta = new URL("/rojo/capturas", actual)
+const otraRuta = new URL("/rojo/tracker", actual)
 const clic = { boton: 0, modificadores: false, target: null, descarga: false }
 
 test("detecta otra ruta del mismo origen", () => {
@@ -25,7 +25,7 @@ test("detecta un cambio de consulta", () => {
 })
 
 test("ignora un enlace a otro origen", () => {
-  assert.equal(esNavegacionInterna(new URL("https://otro.test/rojo/capturas"), actual, clic), false)
+  assert.equal(esNavegacionInterna(new URL("https://otro.test/rojo/tracker"), actual, clic), false)
 })
 
 test("ignora un enlace que abre otra pestaña", () => {

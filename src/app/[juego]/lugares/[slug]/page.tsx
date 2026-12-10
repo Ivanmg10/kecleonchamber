@@ -14,6 +14,7 @@ import explorador from "@/components/ListaLateral.module.css"
 import Pestanas from "@/components/Pestanas"
 import Sprite from "@/components/Sprite"
 import TextoOriginal from "@/components/TextoOriginal"
+import VisorImagen from "@/components/VisorImagen"
 import Encuentros from "@/components/lugar/Encuentros"
 import Entrenadores from "@/components/lugar/Entrenadores"
 import ObjetosLugar from "@/components/lugar/ObjetosLugar"
@@ -56,14 +57,17 @@ function CabeceraLugar({ ficha, clave }: FichaProps) {
     })
   }
   if (ficha.mapa) {
-    datos.push({ dt: "Mapa", dd: <a href={ficha.mapa} target="_blank" rel="noopener">Ver en el mapa</a> })
+    datos.push({
+      dt: "Mapa",
+      dd: <VisorImagen src={ficha.mapa} nombre={`Mapa de ${ficha.nombre}`} className={s.enMapa}>Ver en el mapa</VisorImagen>,
+    })
   }
   const escenario = typeof imagen === "string" && imagen ? (
-    <a className={s.imagen} href={imagen} target="_blank" rel="noopener"
-      aria-label={`${ficha.nombre} en ${edicion}: ver la imagen completa`}>
+    <VisorImagen className={s.imagen} src={imagen} nombre={ficha.nombre}
+      etiqueta={`Ver completa: ${ficha.nombre} en ${edicion}`}>
       <Sprite src={imagen} alt="" tam={320} />
       <span>Ver completa</span>
-    </a>
+    </VisorImagen>
   ) : (
     <div className={s.mapaVacio}><Icono nombre="lugar" /></div>
   )

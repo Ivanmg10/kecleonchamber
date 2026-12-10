@@ -21,10 +21,12 @@ test("Entrenador con {{!}} conserva la clase a la izquierda y el nombre de su pa
     ["Golka{{!}}Jefe Cepo Golka", "", "Golka", null],
   ] as const
   for (const [crudo, nombreCrudo, clase, nombre] of casos) {
-    const plantilla = `{{TE/Entrenador|Entrenador=${crudo}|Nombre=${nombreCrudo}|P1=Pikachu}}`
+    const plantilla = `{{TE/Entrenador|Entrenador=${crudo}|Nombre=${nombreCrudo}|P1=Pikachu|HabP1=Electricidad estática{{!}}Estática|ObjP1=Imán (objeto){{!}}Imán}}`
     const entrenador = leerEntrenadores(plantilla, contexto("Ruta 1", "kanto")).get("rojo")?.[0]
     assert.equal(entrenador?.clase, clase)
     assert.equal(entrenador?.nombre, nombre)
+    assert.equal(entrenador?.equipo[0].habilidad, "Estática")
+    assert.equal(entrenador?.equipo[0].objeto, "Imán")
   }
 })
 

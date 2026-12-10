@@ -15,6 +15,39 @@ const parsear = (titulo: string, archivo: string) => {
   return { m, ctx }
 }
 
+test("omite las tablas anidadas en un tramo y conserva la prosa", () => {
+  const wikitext = fixture("Lanzallamas").split(/^== Efecto ==/m)[0] + [
+    "== Efecto ==",
+    ";Desde la primera hasta la quinta generación",
+    ":Inflige daño.",
+    ':{| class="lista"',
+    "! PS !! Potencia",
+    "|-",
+    "| 20 ||",
+    "{|",
+    "| 200",
+    "|}",
+    "|}",
+    ":Puede causar quemaduras.",
+  ].join("\n")
+  const m = parsearMovimiento({ titulo: "Lanzallamas", revid: 1, wikitext }, nuevoContexto())
+  assert.equal(m?.efecto[0]?.texto, "Inflige daño. Puede causar quemaduras.")
+})
+
+test("omite las tablas en un efecto sin tramos, incluso si empiezan en línea", () => {
+  const wikitext = fixture("Lanzallamas").split(/^== Efecto ==/m)[0] + [
+    "== Efecto ==",
+    "=== En combate ===",
+    "Inflige daño. {|",
+    "! PS !! Potencia",
+    "| 20 || 200",
+    "|}",
+    "Puede causar quemaduras.",
+  ].join("\n")
+  const m = parsearMovimiento({ titulo: "Lanzallamas", revid: 1, wikitext }, nuevoContexto())
+  assert.equal(m?.efecto[0]?.texto, "Inflige daño. Puede causar quemaduras.")
+})
+
 test("Lanzallamas: la potencia de Gen 5 sale de la nota por regex", () => {
   const { m, ctx } = parsear("Lanzallamas", "Lanzallamas")
   assert.deepEqual(m.porGen["5"], { tipo: "fuego", clase: "especial", potencia: 95, precision: 100, pp: 15 })

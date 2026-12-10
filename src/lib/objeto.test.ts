@@ -2,7 +2,30 @@ import assert from "node:assert/strict"
 import { test } from "node:test"
 import { genDe } from "@data/enJuego"
 import { fichaObjeto, fichaPokemon, indiceMovimientos, indiceObjetos, indicePokemon, indicePorSlug, tablaMt } from "./datos"
-import { codigoEnJuego, evolucionaCon, imagenObjeto, maquinasDe, slugObjetoPorSprite, viasDeObjeto } from "./objeto"
+import { codigoEnJuego, evolucionaCon, imagenObjeto, maquinasDe, objetosPorBolsillo, slugObjetoPorSprite, viasDeObjeto } from "./objeto"
+
+test("agrupa los objetos del juego en bolsillos con contenido y ordena sus nombres en español", () => {
+  const objetos = [
+    { nombre: "Zumo de baya", bolsillo: "medicinas", juegos: ["esmeralda"] },
+    { nombre: "Poción", bolsillo: "medicinas", juegos: ["rojo"] },
+    { nombre: "Poké Ball", bolsillo: "balls", juegos: ["esmeralda", "rojo"] },
+    { nombre: "Éter", bolsillo: "medicinas", juegos: ["esmeralda"] },
+  ] as const
+  const bolsillos = objetosPorBolsillo(objetos, "esmeralda")
+  assert.deepEqual(new Set(bolsillos.keys()), new Set(["medicinas", "balls"]))
+  assert.deepEqual(bolsillos.get("medicinas")?.map(({ nombre }) => nombre), ["Éter", "Zumo de baya"])
+  assert.deepEqual(bolsillos.get("balls")?.map(({ nombre }) => nombre), ["Poké Ball"])
+})
+
+test("agrupa los objetos y las máquinas por el bolsillo del índice", () => {
+  const objetos = [
+    { nombre: "Poción", bolsillo: "medicinas", juegos: ["xd"] },
+    { nombre: "MT01", bolsillo: "mt", juegos: ["xd"] },
+  ] as const
+  const bolsillos = objetosPorBolsillo(objetos, "xd")
+  assert.deepEqual(bolsillos.get("medicinas"), [objetos[0]])
+  assert.deepEqual(bolsillos.get("mt"), [objetos[1]])
+})
 
 test("la MT44 de Esmeralda usa el disco psíquico", () => {
   const imagen = imagenObjeto({ sprite: "tm44", mt: "MT44" }, "esmeralda")

@@ -2,11 +2,12 @@ import type { Gen } from "../../../data/tipos"
 import { normalizarTitulo, titulosFinales } from "../client"
 import type { Cliente, PaginaCache } from "../client"
 import { limpiar, slug } from "../comun"
-import { cargarPokeApi } from "../pokemon/pokeapi"
+import { cargarPokeApi, descargarCsv } from "../pokemon/pokeapi"
 import { construirAlias, nombresAResolver } from "./alias"
 import { CATEGORIAS_GEN, codigoDe, infoboxDe, leerFicha } from "./ficha"
 
 interface OpcionesCatalogo {
+  dirCsv?: string
   refrescar?: string[]
   categorias?: Record<string, string[]>
   paginas?: Map<string, PaginaCache>
@@ -29,7 +30,8 @@ export async function cargarAliasObjetos(cliente: Cliente, nombres: Iterable<str
   const paginas = op.paginas ?? await cliente.obtenerPaginas(titulos, { refrescar })
   const nombresPorResolver = nombresAResolver(nombres, titulos)
   const paginasAlias = await cliente.obtenerPaginas(nombresPorResolver)
-  const api = await cargarPokeApi()
+  if (!op.dirCsv) await descargarCsv()
+  const api = await cargarPokeApi(op.dirCsv)
   const sinInfobox: string[] = []
   const redireccionesDescartadas: string[] = []
   const textos: string[] = []
@@ -68,5 +70,5 @@ export async function cargarAliasObjetos(cliente: Cliente, nombres: Iterable<str
   const { mapa: alias, ambiguas } = construirAlias(preparadas.map(({ ficha, infobox, extra }) => ({
     ...ficha, extra, mt: infobox.tipo === "mt" || infobox.tipo === "mo" ? codigoDe(ficha.titulo) : null,
   })), titulosFinales(paginasAlias, nombresPorResolver))
-  return { alias, ambiguas, preparadas, textos, nombresPorResolver, slugs, slugsRepetidos, sinInfobox, redireccionesDescartadas }
+  return { alias, ambiguas, preparadas, textos, nombresPorResolver, slugs, slugsRepetidos, sinInfobox, redireccionesDescartadas, api }
 }

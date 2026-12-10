@@ -73,8 +73,8 @@ test("Eevee: con una respuesta del modelo, cada gen lleva la suya", () => {
   const primera = evolucion("Eevee")
   const pl = primera.ctx.pendientes.find((p) => p.entrada.a === "leafeon")!
   const respuesta = {
-    "4": { texto: "Subir de nivel cerca de una roca musgo", objeto: "roca musgo", momento: null },
-    "5": { texto: "Subir de nivel cerca de una roca musgo", objeto: null, momento: null },
+    "4": { texto: "Subir de nivel cerca de una roca musgo fuera de Galar", objeto: "roca musgo", momento: null },
+    "5": { texto: "Subir de nivel cerca de una roca musgo (fuera de Hisui)", objeto: null, momento: null },
   }
   const { ramas } = evolucion("Eevee", nuevoContexto(new Map([[pl.id, respuesta]])))
   const leafeon = ramas[1][5]

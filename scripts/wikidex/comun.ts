@@ -2,7 +2,9 @@ import { mkdir, rename, writeFile } from "node:fs/promises"
 import path from "node:path"
 import { ABREVIATURAS } from "../../data/juegos"
 import type { ClaveJuego } from "../../data/juegos"
+import type { Marca, PorJuego } from "../../data/tipos"
 import { plantillas, textoLimpio } from "./wikitext"
+import type { Plantilla } from "./wikitext"
 
 export const ORDINALES: Record<string, number> = {
   primera: 1, segunda: 2, tercera: 3, cuarta: 4, quinta: 5, sexta: 6, septima: 7, séptima: 7, octava: 8, novena: 9,
@@ -34,22 +36,76 @@ export function nombres(titulo: string): { nombre: string; hispano: string | nul
   return i < 0 ? { nombre: titulo, hispano: null } : { nombre: titulo.slice(i + 1), hispano: titulo.slice(0, i) }
 }
 
-function sinPlantillas(s: string): string {
+const CODIGOS_SUP: readonly Record<string, string>[] = [
+  { AM: "Amarillo", R: "Rojo", A: "Azul", Y: "Amarillo" },
+  { O: "Oro", P: "Plata", C: "Cristal" },
+  { RF: "Rojo Fuego", VH: "Verde Hoja", R: "Rubí", Z: "Zafiro", E: "Esmeralda" },
+  { PT: "Platino", HG: "HeartGold", SS: "SoulSilver", D: "Diamante", P: "Perla" },
+  { N2: "Negro 2", B2: "Blanco 2", N: "Negro", B: "Blanco" },
+]
+
+function juegosSup(codigo: string, gen: number): string {
+  const codigos = CODIGOS_SUP[gen - 1]
+  const juegos = new Set<string>()
+  let resto = codigo.toUpperCase()
+  while (resto) {
+    const clave = Object.keys(codigos).find((c) => resto.startsWith(c))
+    if (!clave) return ""
+    juegos.add(codigos[clave])
+    resto = resto.slice(clave.length)
+  }
+  const nombres = [...juegos]
+  return nombres.length ? ` (${nombres.length === 1 ? nombres[0] : `${nombres.slice(0, -1).join(", ")} y ${nombres.at(-1)}`})` : ""
+}
+
+function salidaPlantilla({ nombre, posicionales: [a = "", b = "", c = "", ...resto], nombrados }: Plantilla): string {
+  const clave = nombre.toLowerCase()
+  switch (clave) {
+    case "n": case "nombrehaes": case "idioma": return b
+    case "enlacehaes": return c
+    case "t": case "clase": return a
+    case "rt": return a ? `[[Ruta ${a}|${a.replace(/ \([^()]+\)$/, "")}]]` : ""
+    case "!": return "|"
+    case "pm": return "₽"
+    case "ja": return b ? `${a} (${b})` : a
+    case "imagen pop-up": {
+      const { ver = "" } = nombrados
+      return /^(?:ver|imagen)$/i.test(ver) ? "" : ver
+    }
+    case "n2b2": return "Negro 2 y Blanco 2"
+    case "nb": return "Negro y Blanco"
+    case "rz": return "Rubí y Zafiro"
+    case "e": return "Esmeralda"
+    case "gen": return a ? `gen. ${a}` : ""
+    case "p": return [b, c, ...resto].find((t) => t && !/^(?:No emitida|Igual)$/i.test(t)) ?? (a ? `n.º ${a}` : "")
+    case "ee": return c || b
+  }
+  const sup = /^sup\/([1-5])$/.exec(clave)
+  return sup ? juegosSup(a, Number(sup[1])) : ""
+}
+
+export function sinPlantillas(s: string, mostrarEtiqueta = false): string {
+  if (mostrarEtiqueta && s.includes("{{!}}")) {
+    // Los separadores dentro de enlaces y parámetros se interpretan al limpiar su propio contenido.
+    s = partirFuera(s, "\n").map((linea) => {
+      const [, ...etiqueta] = partirFuera(linea, "{{!}}")
+      return etiqueta.length ? etiqueta.join("{{!}}").trimStart() : linea
+    }).join("\n")
+  }
   let cursor = 0
   let out = ""
   for (const p of plantillas(s)) {
     if (p.inicio < cursor) continue // anidada: ya la cubre su plantilla exterior
     out += s.slice(cursor, p.inicio)
     cursor = p.fin
-    const elegido =
-      p.nombre === "N" || p.nombre === "NombreHaEs" ? p.posicionales[1] : p.nombre === "EnlaceHaEs" ? p.posicionales[2] : p.nombre === "T" ? p.posicionales[0] : ""
-    if (elegido) out += sinPlantillas(elegido)
+    const elegido = salidaPlantilla(p)
+    if (elegido) out += sinPlantillas(elegido, mostrarEtiqueta)
   }
   return out + s.slice(cursor)
 }
 
 export function limpiar(wikitexto: string): string {
-  return textoLimpio(sinPlantillas(wikitexto)).replace(/[^\S\n]+/g, " ").trim()
+  return textoLimpio(sinPlantillas(wikitexto, true))
 }
 
 export function numero(s: string): number | null {
@@ -108,16 +164,16 @@ function partirFuera(s: string, sep: string): string[] {
   let prof = 0
   let desde = 0
   for (let i = 0; i < s.length; i++) {
-    if (s.startsWith("[[", i) || s.startsWith("{{", i)) {
+    if (prof === 0 && s.startsWith(sep, i)) {
+      trozos.push(s.slice(desde, i))
+      i += sep.length - 1
+      desde = i + 1
+    } else if (s.startsWith("[[", i) || s.startsWith("{{", i)) {
       prof++
       i++
     } else if (s.startsWith("]]", i) || s.startsWith("}}", i)) {
       prof = Math.max(0, prof - 1)
       i++
-    } else if (prof === 0 && s.startsWith(sep, i)) {
-      trozos.push(s.slice(desde, i))
-      i += sep.length - 1
-      desde = i + 1
     }
   }
   trozos.push(s.slice(desde))
@@ -166,7 +222,7 @@ function parsearTabla(lineas: string[]): Celda[][] {
   return filas.filter((f) => f.length > 0)
 }
 
-export function tablas(wikitexto: string, clase: string): { inicio: number; cabecera: Celda[]; filas: Celda[][] }[] {
+export function tablas(wikitexto: string, clase?: string): { inicio: number; fin: number; cabecera: Celda[]; filas: Celda[][] }[] {
   const lineas = wikitexto.split("\n")
   const posiciones: number[] = []
   let pos = 0
@@ -174,12 +230,12 @@ export function tablas(wikitexto: string, clase: string): { inicio: number; cabe
     posiciones.push(pos)
     pos += l.length + 1
   }
-  const out: { inicio: number; cabecera: Celda[]; filas: Celda[][] }[] = []
+  const out: { inicio: number; fin: number; cabecera: Celda[]; filas: Celda[][] }[] = []
   for (let i = 0; i < lineas.length; i++) {
     const t = lineas[i].trimStart()
     if (!t.startsWith("{|")) continue
     const cl = /class\s*=\s*"([^"]*)"/i.exec(t)
-    if (!cl || !cl[1].toLowerCase().includes(clase.toLowerCase())) continue
+    if (clase !== undefined && !cl?.[1].toLowerCase().includes(clase.toLowerCase())) continue
     let prof = 1
     let j = i + 1
     for (; j < lineas.length; j++) {
@@ -188,8 +244,10 @@ export function tablas(wikitexto: string, clase: string): { inicio: number; cabe
       else if (u.startsWith("|}") && --prof === 0) break
     }
     const filas = parsearTabla(lineas.slice(i + 1, j))
-    if (filas.length === 0) continue
-    out.push({ inicio: posiciones[i] + (lineas[i].length - t.length), cabecera: filas[0], filas: filas.slice(1) })
+    if (filas.length > 0) {
+      out.push({ inicio: posiciones[i] + (lineas[i].length - t.length), fin: j < lineas.length ? posiciones[j] + lineas[j].indexOf("|}") + 2 : wikitexto.length, cabecera: filas[0], filas: filas.slice(1) })
+    }
+    if (clase === undefined) i = j
   }
   return out
 }
@@ -223,4 +281,19 @@ export async function escribirAtomico(archivo: string, texto: string): Promise<v
 
 export function json(v: unknown): string {
   return JSON.stringify(v) + "\n"
+}
+
+export function compactarPorJuego<T>(
+  entradas: Iterable<readonly [ClaveJuego, T | Marca]>,
+  compactar: (valor: T | Marca) => boolean = () => true,
+): PorJuego<T> {
+  const vistos = new Map<string, ClaveJuego>()
+  return Object.fromEntries([...entradas].map(([clave, valor]) => {
+    if (!compactar(valor)) return [clave, valor]
+    const firma = JSON.stringify(valor)
+    const anterior = vistos.get(firma)
+    if (anterior) return [clave, { igualQue: anterior }]
+    vistos.set(firma, clave)
+    return [clave, valor]
+  })) as PorJuego<T>
 }

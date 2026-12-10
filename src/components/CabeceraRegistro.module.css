@@ -23,16 +23,16 @@
 .stage.map {
   display:block; width:320px; height:auto; border-radius:12px; overflow:hidden; background:var(--panel);
 }
-.map img {
+.map > button img {
   display:block; width:100%; height:auto; object-fit:contain; object-position:50% 22%; image-rendering:pixelated;
 }
-.map a { display:block }
-.map a:focus-visible { outline-offset:-2px }
-.map a span {
+.map > button { display:block; width:100%; padding:0; border:0; background:transparent }
+.map > button:focus-visible { outline-offset:-2px }
+.map > button > span:last-child {
   position:absolute; left:8px; bottom:8px; padding:3px 8px; border-radius:999px;
   background:rgb(0 0 0 / .6); color:#fff; font-size:12px; opacity:0; transition:opacity .2s;
 }
-.map:hover a span, .map a:focus-visible span { opacity:1 }
+.map > button:hover > span:last-child, .map > button:focus-visible > span:last-child { opacity:1 }
 .shadow {
   border:1px solid var(--rule);
   background:radial-gradient(circle at 50% 48%,rgb(8 6 6 / .9) 16%,rgb(130 34 30 / .38) 46%,transparent 70%),
@@ -84,5 +84,16 @@
   .catno { grid-column:auto; grid-row:auto; font-size:26px }
   .head.place { grid-template-columns:minmax(0,1fr) auto }
   .stage.map { display:none }
+  .stage.map:has(> button) {
+    display:block; grid-column:1/-1; grid-row:2; justify-self:start;
+    width:auto; padding:0 8px; border-radius:var(--r-sm);
+  }
+  .map > button > :not(:last-child) { display:none }
+  .map > button > span:last-child {
+    position:static; padding:0; background:none; color:var(--ink); opacity:1;
+  }
+  .place .facts:has(button[aria-haspopup="dialog"]) { display:block; margin:0 }
+  .place .facts > :not(:has(button[aria-haspopup="dialog"])), .place .facts dt { display:none }
+  .place .facts dd { margin:0 }
   .place .main, .place .catno { grid-row:1 }
 }

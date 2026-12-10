@@ -39,6 +39,39 @@ test("numero", () => {
   assert.equal(numero("-"), null)
 })
 
+for (const [entrada, salida] of [
+  ["rutas {{rT|3 (Kanto)}} y {{rt|218}}", "rutas 3 y 218"],
+  ["[[CorteMO01{{!}} Corte]]", "Corte"],
+  ["300 {{pm|OP}}", "300 ₽"],
+  ["{{Ja|ポケモン|Pokémon}}", "ポケモン (Pokémon)"],
+  ["{{Imagen pop-up|ver=estuche|descripción=otra}}", "estuche"],
+  ["Evento ({{Imagen pop-up|descripción=[[Poción]]}}).", "Evento."],
+  ["Evento ({{Imagen pop-up|ver=Ver|descripción=Wonder Card.}}).", "Evento."],
+  ["{{Imagen pop-up|ver=Imagen|descripción=otra}}", ""],
+  ["{{sup/1|RAAm}}", "(Rojo, Azul y Amarillo)"],
+  ["{{sup/2|OPC}}", "(Oro, Plata y Cristal)"],
+  ["{{sup/3|RFVH}}", "(Rojo Fuego y Verde Hoja)"],
+  ["{{sup/4|PtHGSS}}", "(Platino, HeartGold y SoulSilver)"],
+  ["{{sup/5|NBN2B2}}", "(Negro, Blanco, Negro 2 y Blanco 2)"],
+  ["{{sup/4|PtUSUL}}", ""],
+  ["{{N2B2}}, {{NB}}, {{RZ}}, {{E}}", "Negro 2 y Blanco 2, Negro y Blanco, Rubí y Zafiro, Esmeralda"],
+  ["{{clase|físico|NB}}", "físico"],
+  ["{{gen|3}}", "gen. 3"],
+  ["{{p|01|No emitida|Igual|Mewtwo contraataca}}", "Mewtwo contraataca"],
+  ["{{P|19|Igual}}", "n.º 19"],
+  ["{{EE|EH|18|La búsqueda de una leyenda}} / {{EE|TOON|10}}", "La búsqueda de una leyenda / 10"],
+  ["{{idioma|zh|急冻鸟|Jídòngniǎo}}", "急冻鸟"],
+  ["[https://example.com/a?x=1 etiqueta] [https://example.com]", "etiqueta"],
+  ["Antes [[Archivo:A.png|miniatura|texto con [[B|enlace]].]] después", "Antes después"],
+  ["<b>A</b>&nbsp;&bull; &rarr; &amp; &#x42; &lt;b&gt;", "A • → & B <b>"],
+  ["Antes ( {{O|x}} ) .", "Antes."],
+  ["Cuerpo de Hielo/Gélido{{!}}Gélido", "Gélido"],
+  ["{{N|Flaquear|Flaquear/Flaqueza{{!}}Flaqueza}}", "Flaqueza"],
+  ["Antes\nImán (objeto){{!}} [[Imán|Imán]]\nDespués", "Antes\nImán\nDespués"],
+] as const) {
+  test(`limpia ${entrada}`, () => assert.equal(limpiar(entrada), salida))
+}
+
 test("rango", () => {
   assert.deepEqual(rango("De la primera a la quinta generación"), { desde: 1, hasta: 5 })
   assert.deepEqual(rango("A partir de la sexta generación"), { desde: 6, hasta: null })

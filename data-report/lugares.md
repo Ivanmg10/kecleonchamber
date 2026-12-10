@@ -1128,7 +1128,7 @@ Lugares: 592
 
 ## Imágenes que fallaron (1)
 
-- Mansión de Mecán (Aura) Mapa.jpg
+- Mansión de Mecán (Aura) Mapa.jpg (no está en disco)
 
 ## Páginas que faltan (0)
 

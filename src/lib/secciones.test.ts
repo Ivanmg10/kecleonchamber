@@ -6,8 +6,8 @@ import { SECCIONES } from "./secciones"
 const etiquetas = (juego: ClaveJuego) => SECCIONES.filter((s) => s.juegos(juego)).map((s) => s.etiqueta)
 
 test("la portada muestra las secciones disponibles en cada juego y en el orden previsto", () => {
-  assert.deepEqual(etiquetas("esmeralda"), ["Pokédex", "Lugares", "MT y MO", "Eventos", "Capturas", "Cría", "Grupos huevo"])
-  assert.deepEqual(etiquetas("colosseum"), ["Pokédex", "Lugares", "Eventos", "Pokémon oscuros", "Capturas"])
-  assert.deepEqual(etiquetas("battle-revolution"), ["Pokédex", "Capturas"])
-  assert.ok(!etiquetas("rojo").some((etiqueta) => etiqueta === "Cría" || etiqueta === "Grupos huevo"))
+  assert.deepEqual(etiquetas("esmeralda"), ["Pokédex", "Lugares", "Objetos", "Eventos", "Tracker", "Cría"])
+  assert.deepEqual(etiquetas("colosseum"), ["Pokédex", "Lugares", "Objetos", "Eventos", "Pokémon oscuros", "Tracker"])
+  assert.deepEqual(etiquetas("battle-revolution"), ["Pokédex", "Tracker"])
+  assert.ok(!etiquetas("rojo").includes("Cría"))
 })
