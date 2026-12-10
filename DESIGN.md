@@ -433,9 +433,9 @@ Un solo control: **el juego que estás jugando**. Orre agrupa Colosseum, XD y Ba
 
 ### Buscador sin caja
 
-- Sin borde ni fondo. Lupa de 20px en `--mut` (la lupa lleva pupila: el ojo de Kecleon) + `<input type="search">` de 16px + `kbd` «/» (Fragment Mono 12px, borde `--rule`). Placeholder: «Busca Pokémon, lugares u objetos». `aria-label="Buscar"`. Pulsar «/» fuera de un campo lo enfoca.
+- Sin borde ni fondo. Lupa de 20px en `--mut` (la lupa lleva pupila: el ojo de Kecleon) + `<input type="search">` de 16px + `kbd` «/» (Fragment Mono 12px, borde `--rule`). `aria-label="Buscar"`. Pulsar «/» fuera de un campo lo enfoca.
 - **El subrayado es el zigzag**: invisible en reposo (`clip-path: inset(0 100% 0 0)`); al pasar el ratón se dibuja de izquierda a derecha en 1,1s (`cubic-bezier(.22,1,.36,1)`) en `--mut`; con el campo enfocado se queda dibujado y pasa a `--ink`, y la lupa también. Sin rojo y sin contorno blanco: ese zigzag en tinta es el indicador de foco.
-- **Portada:** el mismo lenguaje en grande: lupa de 28px, campo en Epilogue 700 34px, zigzag de 10px. Placeholder «Charmander, Ruta 104, Piedra Trueno…», `aria-label="Buscar en {edición}"`.
+- **Portada:** el mismo lenguaje en grande: lupa de 28px, campo en Epilogue 700 34px, zigzag de 10px y `aria-label="Buscar en {edición}"`.
 
 ### Cabecera de registro
 
@@ -447,12 +447,16 @@ La pieza que más identidad lleva: el cuerpo de Kecleon del color de la edición
 - **Número de catálogo:** Fragment Mono 72px en `--ed-text`, alineado arriba a la derecha, con su rótulo debajo («Nacional», «Ruta») en 13px `--mut`. Lleva `aria-label` («Número nacional 004»).
 - **Escenarios:**
   - `dex` (Pokémon y objeto): una pantalla de Pokédex. Borde 1px `--ed` al 40 %, resplandor radial de `--ed` al 26 %, rejilla de puntos de 6px en `--ink` al 9 %, anillo interior. Sprite de la edición a 128px.
-  - `map` (lugar): la imagen del lugar de **WikiDex**, entera y sin recortar (320px de ancho, `object-fit: contain`, pixelada). Solo se enseña en su juego. Al pasar el ratón aparece su pie.
+  - `map` (lugar): la imagen del lugar de **WikiDex**, entera y sin recortar (320px de ancho, `object-fit: contain`, pixelada). Solo se enseña en su juego. «Ver completa» aparece al pasar el ratón o al enfocar.
   - `move` (movimiento): el icono de MT del color de su tipo (`tm-fire` para Lanzallamas) a 120px sobre la pantalla `dex`.
   - `shadow` (Pokémon oscuro de Orre): núcleo negro con halo rojo y el sprite con sombra roja. Es un dato del juego, no un color de interfaz.
 - **≤ 760px:** dos columnas (escenario de 96px y sprite a 64; la imagen de lugar a todo el ancho), número a la derecha en 40px sin rótulo, h1 a 36px.
-- **Compañero:** `padding: 6px 12px 18px`; sprite a 64px, sin imagen de lugar, sin línea secundaria ni descripción ni datos; h1 24px y número 26px en la misma fila.
+- **Compañero.** Con `padding: 6px 12px 18px`, el sprite mide 64px y el h1 de 24px comparte fila con el número de 26px. En lugares, la cabecera compacta muestra «Ver completa» y «Ver en el mapa» como botones de texto cuando hay imágenes disponibles.
 - **Capturas** usa la misma banda con dientes (`.trk-head`) con su contador y la barra de progreso en zigzag.
+
+### Visor de imágenes
+
+«Ver completa» y «Ver en el mapa» abren un `<dialog>` modal con el nombre del lugar o «Mapa de {lugar}». La imagen usa ese mismo texto alternativo y se amplía entera y pixelada hasta 92vw × 86dvh, reservando espacio para «Cerrar» (44 × 44px como mínimo). La superficie usa `--panel2`, borde `--rule` y radio `--r-lg`. Se cierra con el botón, Escape o al pulsar el fondo. Al cerrar, el foco vuelve al botón que lo abrió. Mientras está abierto, la página queda fija.
 
 ### Chips de tipo
 
@@ -583,9 +587,11 @@ Sin buscador hasta la #3 y con la navegación limitada a las secciones construid
 - **Lista** (`/<juego>/cria/grupos`): una fila por grupo (56 px, borde `--rule`, radio 10px): nombre en Epilogue 800 20px, número de Pokémon en Fragment Mono 22px `--ed-text` y sus primeros iconos de 32 px, con la fila fundida a la derecha. Los que no pueden criar van al final, en «No pueden criar».
 - **Grupo** (`/<juego>/cria/grupos/<grupo>`): rejilla `minmax(220px, 1fr)` de Pokémon (icono, nombre y su otro grupo a la derecha). Prototipos: `c2/grupos-huevo.html`, `c2/grupo-huevo.html`.
 
-### Lista de MT y MO
+### Objetos
 
-`/<juego>/mt`: dos bloques, «Máquinas técnicas» y «Máquinas ocultas», con su recuento. Una fila por máquina: número en Fragment Mono 22px `--ed-text`, movimiento (enlace en `--ed-text` si tiene ficha) con su chip de tipo, y dónde se consigue en el juego elegido en 13px `--mut`. En compañero, sin el «dónde». Prototipo: `c2/mt-lista.html`.
+En `/<juego>/objetos`, las pestañas de los bolsillos con contenido se muestran a cualquier altura. Forman una fila con desplazamiento horizontal cuando no caben.
+
+La pestaña «MT y MO» muestra dos bloques, «Máquinas técnicas» y «Máquinas ocultas», con su recuento cuando el juego tiene una tabla. Cada fila lleva el número en Fragment Mono 22px `--ed-text`, el movimiento (enlace en `--ed-text` si tiene ficha) con su chip de tipo y el lugar donde se consigue en 13px `--mut`. En compañero se omite el lugar. Prototipo de la lista de máquinas en `c2/mt-lista.html`.
 
 ### Movimiento y `prefers-reduced-motion`
 
@@ -605,6 +611,7 @@ Sin buscador hasta la #3 y con la navegación limitada a las secciones construid
 | Movimientos de la ficha de Pokémon | cada tarjeta espera oculta y entra sola al aparecer en pantalla, en escalera: 440ms, sube 8px, 70ms entre las que llegan juntas (el paso se acorta para no pasar de 1s). Al cargar, la escalera empieza cuando su bloque ya casi ha entrado (`AparecerAlVer`) |
 | Pestañas (pantallas bajas) | indicador que se desliza en 260ms; panel nuevo en 180ms |
 | Desplegables (juego, Recientes, buscador) | abrir 180ms, cerrar 130ms (`@starting-style`); generaciones del selector escalonadas 28ms |
+| Visor de imágenes | entrada CSS de 180ms, sin animación con `prefers-reduced-motion` |
 | Marcar captura | rebote del sprite o de la pokéball 380ms `cubic-bezier(.34,1.56,.64,1)`; punto 260ms |
 | Al cargar una página | la página (`<main>`) no sale hasta que han llegado las imágenes que se ven y, con clave, las capturas del juego, con un tope de 3 s, y sale en un fotograma limpio (dos seguidos de menos de 24ms) para que la entrada no arranque a saltos; la entrada empieza entonces, con todo pintado. En una navegación, la barra de carga sigue hasta que sale (`src/lib/esperaPagina.ts`) |
 | Sprite que llega tarde (tras el tope o al hacer scroll) | hueco quieto (círculo de `--ed` al 15%) y fundido de 240ms al cargar. En Capturas, sin hueco: la silueta se mantiene mientras carga |

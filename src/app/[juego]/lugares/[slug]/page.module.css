@@ -2,6 +2,11 @@
 .mapaVacio { min-height: 160px; display: grid; place-items: center; color: var(--mut) }
 .mapaVacio :global(.ic) { width: 48px; height: 48px }
 .imagen { min-height: 44px }
+.enMapa {
+  min-width: 44px; min-height: 44px; padding: 0; border: 0; background: transparent;
+  color: var(--ed-text); text-decoration: underline; text-underline-offset: 3px;
+}
+.enMapa:hover { text-decoration-thickness: 2px }
 .paneles > [role="tabpanel"] > section { margin-top: 0 }
 
 @media (max-width: 1100px) {

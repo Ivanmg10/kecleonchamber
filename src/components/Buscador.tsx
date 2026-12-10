@@ -196,7 +196,6 @@ function CampoBusqueda({ juego, variante, inicial = "" }: Props) {
           <Lupa />
           <input ref={campo} type="search" name="q" autoComplete="off" value={q}
             autoFocus={variante === "pagina" && !consultaValida(inicial)}
-            placeholder={barra ? "Busca Pokémon, lugares u objetos" : "Charmander, Ruta 104, Piedra Trueno…"}
             aria-label={barra ? "Buscar" : `Buscar en ${nombreJuego(juego)}`}
             role="combobox" aria-expanded={abierto} aria-controls={listaId}
             aria-autocomplete="list" aria-activedescendant={activa}
