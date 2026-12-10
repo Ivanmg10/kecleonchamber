@@ -3,6 +3,8 @@
 import Link from "next/link"
 import { usePathname, useRouter } from "next/navigation"
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from "react"
+import { flushSync } from "react-dom"
+import { esTeclaDeBusqueda } from "@/lib/atajo-buscador"
 import type { Resultado } from "@/lib/buscar"
 import { nombreJuego, type ClaveJuego } from "@/lib/juegos"
 import { empezarNavegacion } from "@/lib/navegacion"
@@ -91,14 +93,19 @@ function CampoBusqueda({ juego, variante, inicial = "" }: Props) {
 
   useEffect(() => {
     const atajo = (e: globalThis.KeyboardEvent) => {
-      if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented) return
-      if (document.activeElement?.closest("input, textarea, select, [contenteditable]")) return
-      e.preventDefault()
+      if (!esTeclaDeBusqueda(e)) return
+      const foco = document.activeElement
+      if (foco?.closest("input, textarea, select") || (foco instanceof HTMLElement && foco.isContentEditable)) return
+      if (document.querySelector('dialog:modal, [role="dialog"][aria-modal="false"]')) return
+      if (e.key === "/") e.preventDefault()
       if (lupa.current && getComputedStyle(lupa.current).display !== "none" && !superpuesto) {
-        setSuperpuesto(true)
-      } else {
-        campo.current?.focus()
+        // Muestra el campo antes de que el navegador inserte el carácter.
+        flushSync(() => setSuperpuesto(true))
       }
+      const input = campo.current
+      if (!input) return
+      input.focus()
+      input.setSelectionRange(input.value.length, input.value.length)
     }
     document.addEventListener("keydown", atajo)
     return () => document.removeEventListener("keydown", atajo)
@@ -193,7 +200,7 @@ function CampoBusqueda({ juego, variante, inicial = "" }: Props) {
         role="search" action={destino} method="get" onKeyDown={teclas}
         onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) cerrarLista() }}>
         <label className={s.campo}>
-          <Lupa />
+          {variante !== "portada" && <Lupa />}
           <input ref={campo} type="search" name="q" autoComplete="off" value={q}
             autoFocus={variante === "pagina" && !consultaValida(inicial)}
             aria-label={barra ? "Buscar" : `Buscar en ${nombreJuego(juego)}`}

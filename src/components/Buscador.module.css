@@ -8,14 +8,12 @@
 .campo :global(.zz){
   position:absolute;inset:auto 0 0;height:6px;background:var(--mut);
   -webkit-mask-size:12px 6px;mask-size:12px 6px;
-  clip-path:inset(0 100% 0 0);
-  transition:clip-path 1.1s cubic-bezier(.22,1,.36,1),background-color .4s;
+  transition:background-color .4s;
 }
-.campo:hover :global(.zz),.campo:focus-within :global(.zz){clip-path:inset(0)}
 .campo:focus-within{color:var(--ink)}
 .campo:focus-within :global(.zz){background:var(--ink)}
 .portada .campo,.pagina .campo{gap:14px;padding-bottom:14px}
-.portada .campo > svg,.pagina .campo > svg{width:28px;height:28px}
+.pagina .campo > svg{width:28px;height:28px}
 .portada input,.pagina input{font:700 34px/1.2 var(--head);letter-spacing:-.015em}
 .portada .campo :global(.zz),.pagina .campo :global(.zz){height:10px;-webkit-mask-size:20px 10px;mask-size:20px 10px}
 .boton{
@@ -70,7 +68,7 @@
   .barra{order:0;flex-basis:0;max-width:520px}
   .barra .panel{max-height:calc(100dvh - 64px)}
   .barra kbd{display:none}
-  .portada .campo > svg,.pagina .campo > svg{width:22px;height:22px}
+  .pagina .campo > svg{width:22px;height:22px}
   .portada input,.pagina input{font-size:20px}
   .portada .campo :global(.zz),.pagina .campo :global(.zz){height:6px;-webkit-mask-size:12px 6px;mask-size:12px 6px}
 }

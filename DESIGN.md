@@ -390,7 +390,7 @@ Plano por defecto. La profundidad la dan el tono (`--ground` → `--panel` → `
 | Sí | Cómo |
 |---|---|
 | Borde inferior de la cabecera de registro y de Capturas | `--teeth` en máscara; los dientes son del color de la propia cabecera (`--ed-wash`) |
-| Subrayado del buscador (barra y portada) | `--zz` a 12×6 (barra) o 20×10 (portada); se dibuja de izquierda a derecha al pasar el ratón |
+| Subrayado del buscador (barra, portada y página de búsqueda) | `--zz` siempre visible, a 12×6 en barra y en modo compañero, y a 20×10 en portada y página de búsqueda fuera de ese modo |
 | Barras de características | `.zb`: zigzag de 8px; pista `--ink` al 14 %, relleno `--ed` |
 | Barra de progreso de Capturas | `.trk-bar`: zigzag de 10px con el mismo esquema |
 
@@ -433,9 +433,10 @@ Un solo control: **el juego que estás jugando**. Orre agrupa Colosseum, XD y Ba
 
 ### Buscador sin caja
 
-- Sin borde ni fondo. Lupa de 20px en `--mut` (la lupa lleva pupila: el ojo de Kecleon) + `<input type="search">` de 16px + `kbd` «/» (Fragment Mono 12px, borde `--rule`). `aria-label="Buscar"`. Pulsar «/» fuera de un campo lo enfoca.
-- **El subrayado es el zigzag**: invisible en reposo (`clip-path: inset(0 100% 0 0)`); al pasar el ratón se dibuja de izquierda a derecha en 1,1s (`cubic-bezier(.22,1,.36,1)`) en `--mut`; con el campo enfocado se queda dibujado y pasa a `--ink`, y la lupa también. Sin rojo y sin contorno blanco: ese zigzag en tinta es el indicador de foco.
-- **Portada:** el mismo lenguaje en grande: lupa de 28px, campo en Epilogue 700 34px, zigzag de 10px y `aria-label="Buscar en {edición}"`.
+- **Barra:** campo sin borde ni fondo, con lupa de 20px en `--mut` (su pupila es el ojo de Kecleon), `<input type="search">` de 16px y `kbd` «/» (Fragment Mono 12px, borde `--rule`). `aria-label="Buscar"`.
+- **El subrayado es el zigzag.** Siempre visible, en `--mut` en reposo y en `--ink` con el foco. Es el indicador de foco del campo. Si hay lupa, también pasa a `--ink`.
+- **Portada y página de búsqueda:** campo de al menos 44px de alto en Epilogue 700 34px, con `aria-label="Buscar en {edición}"`. La lupa de 28px solo aparece en la página de búsqueda.
+- **Teclado.** Una tecla de un carácter o una tecla muerta para tildes enfoca el buscador y escribe al final de la consulta. En modo compacto también abre el panel si está cerrado. «/» solo lleva el foco. El atajo respeta Espacio, Ctrl, Meta y Alt, los controles de edición, el visor modal, el panel de la clave, la composición IME y los eventos ya cancelados.
 
 ### Cabecera de registro
 
@@ -600,7 +601,7 @@ La pestaña «MT y MO» muestra dos bloques, «Máquinas técnicas» y «Máquin
 | Cambio de edición: la página entera (barra, contenido y fondo) se funde en la nueva; su lista entra en cascada dentro del fundido | 400ms `ease` (View Transitions; sin soporte, cambio instantáneo) |
 | Hover de color y borde (filas, botones, tarjetas) | 150ms |
 | Elevación al pasar el ratón (2–4px) | 200–250ms `cubic-bezier(.2,.8,.2,1)` o `(.22,1,.36,1)` |
-| Zigzag del buscador que se dibuja | 1,1s `cubic-bezier(.22,1,.36,1)` |
+| Cambio de color del zigzag del buscador al enfocar | 400ms |
 | Barra de progreso de Capturas | 500ms, misma curva |
 | Cola del logo al pasar el ratón | 300ms (barra), 600ms (portada) |
 | Entrada de listas y rejillas (todos los elementos) | 360ms, sube 6px, curva en S `cubic-bezier(.3,0,.2,1)` (`--entrada-suave`; la frenada `(.22,1,.36,1)` queda para respuestas: desplegables y pestañas); retraso de 30ms por fila + 14ms por columna, con tope de 560ms. En las rejillas, la columna sale de la anchura del contenedor (`container-type`, `--celda`, `--hueco`): todo lo visible entra en diagonal, sin bloques que salgan de golpe |
@@ -637,7 +638,7 @@ Para la AYN Thor (832×412 y 537×412) y el móvil en horizontal. Lo útil en pa
 ### Accesibilidad
 
 - **Contraste:** AA en los dos temas y en las 23 ediciones (tabla de Colors).
-- **Foco:** botones, enlaces y casillas usan `:focus-visible` con contorno de 2px en `--ink` y separación de 2px. En las casillas, el contorno va en la caja dibujada. Los campos de texto no llevan contorno. Los buscadores indican el foco con el zigzag dibujado y la lupa en `--ink`. El campo de la clave lo indica con el borde en `--ed`.
+- **Foco:** botones, enlaces y casillas usan `:focus-visible` con contorno de 2px en `--ink` y separación de 2px. En las casillas, el contorno va en la caja dibujada. Los campos de texto no llevan contorno. El zigzag del buscador pasa a `--ink` al enfocar. El campo de la clave indica el foco con el borde en `--ed`.
 - **Teclado:** todo es botón o enlace nativo. Esc cierra el panel de juegos, los popovers y la búsqueda en pantalla baja. «/» enfoca el buscador. Las pestañas de compañero usan `role="tablist"`/`tab` con `aria-selected` y `aria-controls`, y cada bloque es `role="tabpanel"`. El foco nunca se pierde al repintar: el botón de tema se actualiza en su sitio, los filtros devuelven el foco al botón pulsado y el panel de juegos lo devuelve a su botón. Las facetas que son enlaces marcan la actual con `aria-current`, no con `aria-pressed`.
 - **Táctil:** objetivos de 44×44 como mínimo (botones de icono, control de juego, facetas, recientes, filas de lista y nombres de la Pokédex, casillas, Poké Ball de la Pokédex, pestañas); los Pokémon del equipo, 72×84.
 - **El color nunca va solo:** los tipos llevan su nombre; las ediciones, su nombre; los métodos, icono con título; los estados, su título.
