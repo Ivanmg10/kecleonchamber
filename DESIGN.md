@@ -390,7 +390,7 @@ Plano por defecto. La profundidad la dan el tono (`--ground` → `--panel` → `
 | Sí | Cómo |
 |---|---|
 | Borde inferior de la cabecera de registro y de Capturas | `--teeth` en máscara; los dientes son del color de la propia cabecera (`--ed-wash`) |
-| Subrayado del buscador (barra, portada y página de búsqueda) | `--zz` siempre visible, a 12×6 en barra y en modo compañero, y a 20×10 en portada y página de búsqueda fuera de ese modo |
+| Subrayado del buscador (barra, portada y página de búsqueda) | `--zz` oculto en reposo en barra y página de búsqueda, donde se dibuja al pasar el ratón o al enfocar. En portada está siempre visible, animado y difuminado en los extremos. Mide 12×6 en barra y en modo compañero, y 20×10 en portada y página de búsqueda fuera de ese modo |
 | Barras de características | `.zb`: zigzag de 8px; pista `--ink` al 14 %, relleno `--ed` |
 | Barra de progreso de Capturas | `.trk-bar`: zigzag de 10px con el mismo esquema |
 
@@ -434,7 +434,7 @@ Un solo control: **el juego que estás jugando**. Orre agrupa Colosseum, XD y Ba
 ### Buscador sin caja
 
 - **Barra:** campo sin borde ni fondo, con lupa de 20px en `--mut` (su pupila es el ojo de Kecleon), `<input type="search">` de 16px y `kbd` «/» (Fragment Mono 12px, borde `--rule`). `aria-label="Buscar"`.
-- **El subrayado es el zigzag.** Siempre visible, en `--mut` en reposo y en `--ink` con el foco. Es el indicador de foco del campo. Si hay lupa, también pasa a `--ink`.
+- **El subrayado es el zigzag.** En barra y página de búsqueda se dibuja al pasar el ratón o al enfocar. En portada está siempre visible. Usa `--mut` sin foco y `--ink` con el foco. Si hay lupa, también pasa a `--ink`.
 - **Portada y página de búsqueda:** campo de al menos 44px de alto en Epilogue 700 34px, con `aria-label="Buscar en {edición}"`. Ambos campos llevan lupa de 28px (22px en modo compañero).
 - **Teclado.** Una tecla de un carácter o una tecla muerta para tildes enfoca el buscador y escribe al final de la consulta. En modo compacto también abre el panel si está cerrado. «/» solo lleva el foco. El atajo respeta Espacio, Ctrl, Meta y Alt, los controles de edición, el visor modal, el panel de la clave, la composición IME y los eventos ya cancelados.
 
@@ -602,6 +602,7 @@ La pestaña «MT y MO» muestra dos bloques, «Máquinas técnicas» y «Máquin
 | Hover de color y borde (filas, botones, tarjetas) | 150ms |
 | Elevación al pasar el ratón (2–4px) | 200–250ms `cubic-bezier(.2,.8,.2,1)` o `(.22,1,.36,1)` |
 | Cambio de color del zigzag del buscador al enfocar | 400ms |
+| Dibujo del zigzag del buscador en barra y página de búsqueda | 1,1s `cubic-bezier(.22,1,.36,1)` |
 | Barra de progreso de Capturas | 500ms, misma curva |
 | Cola del logo al pasar el ratón | 300ms (barra), 600ms (portada) |
 | Entrada de listas y rejillas (todos los elementos) | 360ms, sube 6px, curva en S `cubic-bezier(.3,0,.2,1)` (`--entrada-suave`; la frenada `(.22,1,.36,1)` queda para respuestas: desplegables y pestañas); retraso de 30ms por fila + 14ms por columna, con tope de 560ms. En las rejillas, la columna sale de la anchura del contenedor (`container-type`, `--celda`, `--hueco`): todo lo visible entra en diagonal, sin bloques que salgan de golpe |

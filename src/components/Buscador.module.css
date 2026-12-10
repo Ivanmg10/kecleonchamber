@@ -10,6 +10,11 @@
   -webkit-mask-size:12px 6px;mask-size:12px 6px;
   transition:background-color .4s;
 }
+.barra .campo :global(.zz),.pagina .campo :global(.zz){
+  clip-path:inset(0 100% 0 0);
+  transition:clip-path 1.1s cubic-bezier(.22,1,.36,1),background-color .4s;
+}
+.barra .campo:is(:hover,:focus-within) :global(.zz),.pagina .campo:is(:hover,:focus-within) :global(.zz){clip-path:inset(0)}
 .campo:focus-within{color:var(--ink)}
 .campo:focus-within :global(.zz){background:var(--ink)}
 .portada .campo,.pagina .campo{gap:14px;padding-bottom:14px}
