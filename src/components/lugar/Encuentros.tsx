@@ -1,4 +1,4 @@
-import { Fragment, type CSSProperties } from "react"
+import { Fragment } from "react"
 import Link from "next/link"
 import type { Encuentro } from "@data/tipos"
 import Bloque from "@/components/Bloque"
@@ -6,105 +6,82 @@ import Icono from "@/components/Icono"
 import Sprite from "@/components/Sprite"
 import { indicePorSlug } from "@/lib/datos"
 import { nombreJuego, type ClaveJuego } from "@/lib/juegos"
-import { bandaMetodo, gruposEncuentro, resumenEncuentro } from "@/lib/lugar"
-import { CANAS, METODOS_ENCUENTRO, MOMENTOS, numero3 } from "@/lib/nombres"
-import { iconoMenu, iconoObjeto } from "@/lib/sprites"
+import { bandaMetodo, gruposEncuentro } from "@/lib/lugar"
+import { CANAS, METODOS_ENCUENTRO, MOMENTOS } from "@/lib/nombres"
+import { iconoMenu } from "@/lib/sprites"
 import s from "./Encuentros.module.css"
 
+const FILAS_METODO_LARGO = 24
+
+function tramosDeCana(filas: Encuentro[]): { cana: Encuentro["cana"]; filas: Encuentro[] }[] {
+  const tramos: { cana: Encuentro["cana"]; filas: Encuentro[] }[] = []
+  const ordenadas = [...filas.filter(fila => !fila.cana), ...filas.filter(fila => fila.cana)]
+  for (const fila of ordenadas) {
+    const anterior = tramos.at(-1)
+    if (anterior && anterior.cana === fila.cana) anterior.filas.push(fila)
+    else tramos.push({ cana: fila.cana, filas: [fila] })
+  }
+  return tramos
+}
+
 export default function Encuentros({ encuentros, juego }: { encuentros: Encuentro[]; juego: ClaveJuego }) {
-  const grupos = gruposEncuentro(encuentros)
   const pokemon = indicePorSlug()
   return (
     <Bloque titulo={`Encuentros en ${nombreJuego(juego)}`}>
-      <div className={s.quick}>
-        {grupos.map(({ metodo, filas }) => {
+      <div className={s.metodos}>
+        {gruposEncuentro(encuentros).map(({ metodo, filas }) => {
           const { icono, texto } = METODOS_ENCUENTRO[metodo]
           const banda = bandaMetodo(metodo)
+          const largo = filas.length > FILAS_METODO_LARGO
+          const id = `enc-${metodo}`
           return (
-            <div key={metodo} className={banda ? s[banda] : undefined}>
-              <p><Icono nombre={icono} />{texto}</p>
-              <ul aria-label={texto}>
-                {filas.map(({ slug, nombre, momento, cana, condicion, nivelTexto, porcentaje, porcentajeTexto }, i) => {
-                  const nacional = slug ? pokemon.get(slug)?.nacional : undefined
-                  const probabilidad = porcentaje === null ? porcentajeTexto : `${porcentaje} %`
-                  const condiciones = [cana && CANAS[cana].texto, momento && MOMENTOS[momento], condicion].filter(Boolean).join(" · ")
-                  const contenido = (
-                    <>
-                      {nacional !== undefined && <Sprite src={iconoMenu(nacional, juego)} alt="" tam={32} />}
-                      <span>
-                        <b>{nombre}</b>
-                        <small>
-                          {resumenEncuentro(probabilidad, nivelTexto).map((parte, indice) => (
-                            <Fragment key={indice}>
-                              {indice > 0 && " "}
-                              <span>{indice > 0 ? `· ${parte}` : parte}</span>
-                            </Fragment>
-                          ))}
-                        </small>
-                        {condiciones && <small>{condiciones}</small>}
-                      </span>
-                    </>
-                  )
-                  return (
-                    <li key={i}>
-                      {slug ? <Link href={`/${juego}/pokemon/${slug}`}>{contenido}</Link> : <span>{contenido}</span>}
-                    </li>
-                  )
-                })}
-              </ul>
-            </div>
+            <section key={metodo} className={[s.metodo, banda && s[banda], largo && s.largo].filter(Boolean).join(" ")}
+              aria-labelledby={id}>
+              <h3 id={id} className={s.cab}>
+                <Icono nombre={icono} />{texto}
+                <span className={s.n}>{filas.length}<span className="vh"> encuentros</span></span>
+              </h3>
+              {!largo && (
+                <div className={s.titulos} aria-hidden="true"><span>Especie</span><span>Nivel</span><span>Prob.</span></div>
+              )}
+              {tramosDeCana(filas).map(({ cana, filas: tramo }, i) => (
+                <Fragment key={i}>
+                  {cana && <h4 className={s.sub}>{CANAS[cana].texto}</h4>}
+                  <ul className={s.filas} role="list">
+                    {tramo.map(({ slug, nombre, momento, condicion, nivelTexto, porcentaje, porcentajeTexto }, j) => {
+                      const nacional = slug ? pokemon.get(slug)?.nacional : undefined
+                      const notas = [momento && MOMENTOS[momento], condicion].filter(Boolean).join(" · ")
+                      const especie = (
+                        <>
+                          {nacional !== undefined && <Sprite src={iconoMenu(nacional, juego)} alt="" tam={32} />}
+                          <span>{nombre}</span>
+                        </>
+                      )
+                      return (
+                        <li key={j} className={s.encuentro}>
+                          <span className={s.esp}>
+                            {slug
+                              ? <Link href={`/${juego}/pokemon/${slug}`} className={s.sp}>{especie}</Link>
+                              : <span className={s.sp}>{especie}</span>}
+                            {notas && <small>{notas}</small>}
+                          </span>
+                          <span className={s.lv}>
+                            <span className="vh">Nivel </span>
+                            {/^\d/.test(nivelTexto.replaceAll("\u00a0", " ")) && <span className={s.nv} aria-hidden="true">nv. </span>}
+                            {nivelTexto}
+                          </span>
+                          <span className={s.pr}>
+                            <span className="vh">Probabilidad </span>{porcentaje === null ? porcentajeTexto : `${porcentaje} %`}
+                          </span>
+                        </li>
+                      )
+                    })}
+                  </ul>
+                </Fragment>
+              ))}
+            </section>
           )
         })}
-      </div>
-      <div className={s["mx-wrap"]}>
-        <table className={`${s.mx} ${s.enc1}`}>
-          <thead>
-            <tr>
-              <th scope="col"><span className="vh">Método</span></th>
-              <th scope="col">Especie</th><th scope="col">Nivel</th><th scope="col">Probabilidad</th>
-            </tr>
-          </thead>
-          {grupos.map(({ metodo, filas }) => {
-            const { icono, texto } = METODOS_ENCUENTRO[metodo]
-            const banda = bandaMetodo(metodo)
-            return (
-              <tbody key={metodo} className={banda ? s[banda] : undefined}>
-                {filas.map(({ slug, nombre, momento, cana, condicion, nivelTexto, porcentaje, porcentajeTexto }, i) => {
-                  const nacional = slug ? pokemon.get(slug)?.nacional : undefined
-                  const canaPesca = cana ? CANAS[cana] : null
-                  return (
-                    <tr key={i}>
-                      <th scope="row" className={s.meth}>
-                        {canaPesca ? <Sprite src={iconoObjeto(canaPesca.sprite)} alt={canaPesca.texto} tam={30} />
-                          : <Icono nombre={icono} titulo={texto} />}
-                        {texto}
-                        {momento && <small>{MOMENTOS[momento]}</small>}
-                        {condicion && <small>{condicion}</small>}
-                      </th>
-                      <td>
-                        {slug ? (
-                          <Link href={`/${juego}/pokemon/${slug}`} className={s.sp}>
-                            {nacional !== undefined && <Sprite src={iconoMenu(nacional, juego)} alt="" tam={32} />}
-                            <span>{nombre}{nacional !== undefined && <small>{numero3(nacional)}</small>}</span>
-                          </Link>
-                        ) : nombre}
-                      </td>
-                      <td className={s.lv}>{nivelTexto}</td>
-                      <td className={s.pr}>
-                        {porcentaje === null ? porcentajeTexto : (
-                          <span className={s.rate}>
-                            <b>{porcentaje} %</b>
-                            <i aria-hidden="true" style={{ "--w": `${porcentaje}%` } as CSSProperties} />
-                          </span>
-                        )}
-                      </td>
-                    </tr>
-                  )
-                })}
-              </tbody>
-            )
-          })}
-        </table>
       </div>
     </Bloque>
   )

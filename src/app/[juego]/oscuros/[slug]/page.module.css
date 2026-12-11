@@ -8,14 +8,14 @@
 }
 .rejilla > section > div:first-child > span { display: none }
 .apariciones {
-  margin: 0; padding: 0; list-style: none; overflow: hidden;
-  border: 1px solid var(--rule); border-radius: var(--r); background: var(--panel);
+  margin: 0; padding: 0; list-style: none; display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 6px;
 }
 .apariciones li {
-  display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px;
+  display: flex; flex-wrap: wrap; align-items: center; align-content: center; gap: 4px 16px;
   min-height: 44px; padding: 0 12px;
+  border: 1px solid var(--rule); border-radius: var(--r); background: var(--panel);
 }
-.apariciones li + li { border-top: 1px solid var(--rule) }
 .apariciones a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; font-weight: 600 }
 .apariciones small { color: var(--mut) }
 .nivel { font: 13px var(--mono); color: var(--mut) }

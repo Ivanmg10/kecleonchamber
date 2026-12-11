@@ -12,23 +12,26 @@
 }
 .objetos a:is(:hover, :focus-visible) { border-color:var(--mut); background:var(--panel2); color:var(--ed-text) }
 .maquinas > section:first-child { margin-top:0 }
-.mtl { list-style:none; margin:0; padding:0; display:grid; gap:6px }
+.mtl {
+  list-style:none; margin:0; padding:0; display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(min(360px,100%),1fr)); gap:6px;
+  container-type:inline-size; --celda:360px; --hueco:6px;
+}
 .mtl > li {
-  display:grid; grid-template-columns:72px minmax(0,1fr) minmax(0,1.6fr);
-  align-items:center; gap:16px; min-height:60px; padding:8px 16px 8px 12px;
+  display:grid; grid-template-columns:64px minmax(0,1fr);
+  align-items:center; align-content:center; column-gap:12px; row-gap:0; min-height:60px; padding:6px 14px 6px 12px;
   border:1px solid var(--rule); border-radius:var(--r); background:var(--panel);
 }
 .no { font:400 22px/1 var(--mono); letter-spacing:-.04em; color:var(--ed-text) }
 .mv { display:flex; align-items:center; gap:10px; flex-wrap:wrap }
 .mtl a, .datoEnlace { display:inline-flex; align-items:center; min-height:44px; min-width:44px }
 .mv a, .mv b { font-weight:600 }
-.dn { margin:0; padding:0; list-style:none; font-size:13px; color:var(--mut) }
+.dn { grid-column:2; margin:0; padding:0; list-style:none; font-size:13px; color:var(--mut) }
 .dn li + li { margin-top:2px }
 .sinDatos { color:var(--mut) }
 .hueco { width:120px; height:120px }
 @media (max-width:900px) {
   .mtl > li { grid-template-columns:56px minmax(0,1fr) }
-  .dn { grid-column:2 }
 }
 @media (max-width:760px) {
   .page { padding:16px 12px 40px }

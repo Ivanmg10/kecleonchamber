@@ -1,7 +1,7 @@
 import assert from "node:assert/strict"
 import { test } from "node:test"
 import { fichaLugar, fichaPokemon, indiceLugares, indicePokemon, slugDeLugar } from "./datos"
-import { nombreEntrenador, oscurosDe, type JuegoOscuros } from "./oscuros"
+import { nombreEntrenador, oscurosDe, oscurosPorEntrenador, type FilaOscuroLugar, type JuegoOscuros } from "./oscuros"
 
 const fichas = indicePokemon().map(({ slug }) => fichaPokemon(slug)).filter((ficha) => ficha !== null)
 
@@ -10,6 +10,43 @@ function oscuros(k: JuegoOscuros) {
     .map(({ slug }) => fichaLugar(slug)).filter((ficha) => ficha !== null)
   return oscurosDe(k, fichas, lugares, slugDeLugar)
 }
+
+function filasEnLugar(slug: string): FilaOscuroLugar[] {
+  return oscuros("colosseum").flatMap(({ slug: pokemon, nombre, nacional, apariciones }) =>
+    apariciones.filter(({ lugar }) => lugar === slug)
+      .map((aparicion) => ({ slug: pokemon, nombre, nacional, aparicion })))
+}
+
+test("Pueblo Pirita agrupa los oscuros por entrenador y conserva las variantes de movimientos", () => {
+  const bloques = oscurosPorEntrenador(filasEnLugar("pueblo-pirita"), "Pueblo Pirita")
+  assert.equal(bloques.length, 7)
+  assert.equal(bloques.reduce((total, { filas }) => total + filas.length, 0), 8)
+  assert.deepEqual(bloques.find(({ entrenador }) => entrenador === "Granuja Cail")?.filas
+    .map(({ nombre, combates }) => [nombre, combates]), [["Furret", 4]])
+  assert.deepEqual(bloques.find(({ entrenador }) => entrenador === "Artista Carmen")?.filas
+    .map(({ nombre, combates }) => [nombre, combates]), [["Flaaffy", 1], ["Flaaffy", 2]])
+})
+
+test("Coliseo Minérea muestra a Shuckle en el último bloque, sin entrenador", () => {
+  const ultimo = oscurosPorEntrenador(filasEnLugar("coliseo-minerea"), "Coliseo Minérea").at(-1)
+  assert.equal(ultimo?.entrenador, null)
+  assert.ok(ultimo.filas.some(({ slug }) => slug === "shuckle"))
+})
+
+test("junta movimientos reordenados y conserva las filas con movimientos distintos", () => {
+  const fila = (n: number, nombres: string[]): FilaOscuroLugar => ({
+    slug: "furret", nombre: "Furret", nacional: 162,
+    aparicion: {
+      lugar: "pueblo", lugarNombre: "Plaza", entrenador: null, n, nivel: 30, revancha: false,
+      movimientos: nombres.map((nombre) => ({ slug: null, nombre })), texto: null,
+    },
+  })
+  const primera = fila(1, ["Ataque oscuro", "Rapidez"])
+  const distinta = fila(3, ["Ataque oscuro", "Arañazo"])
+  assert.deepEqual(oscurosPorEntrenador([primera, fila(2, ["Rapidez", "Ataque oscuro"]), distinta], "Pueblo"), [{
+    entrenador: null, donde: "Plaza", filas: [{ ...primera, combates: 2 }, { ...distinta, combates: 1 }],
+  }])
+})
 
 test("Orre combina entrenadores y obtención sin repetir especies y en orden nacional", () => {
   for (const [k, total] of [["colosseum", 48], ["xd", 82]] as const) {

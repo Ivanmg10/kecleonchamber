@@ -336,7 +336,7 @@ Todo cumple AA. Los puntos de tipo de 10px de la Pokédex llevan un borde interi
 - **Facetas:** fila de píldoras bajo la barra (`padding: 12px 24px`). A ≤ 760px es una fila con scroll horizontal sin barra; en compañero se ocultan.
 - **Ficha de Pokémon, de arriba abajo:** cabecera → evolución y características lado a lado (`2fr | 1fr` a ≥ 1301px; apiladas por debajo) → obtención en tu edición → movimientos en tu edición (por nivel, MT y MO, huevo, tutor) → pie de fuentes.
 - **Ficha de lugar:** cabecera con la imagen del lugar → encuentros → entrenadores → objetos (por zonas: Sur, Norte) → pie.
-- **Rejillas de tarjetas:** `repeat(auto-fill, minmax(N, 1fr))` con N = 330 (movimientos), 300 (entrenadores), 280 (fichas de evento), 260 (Pokédex, padres), 220 (objetos), 180 (Pokémon que aprenden), 190 (lugares), 96 (rutas), 76 (capturas). Hueco: 6–8px en listas densas y 12px en tarjetas.
+- **Rejillas de tarjetas.** `repeat(auto-fill, minmax(min(N, 100%), 1fr))` con N = 360 (MT/MO), 330 (movimientos), 320 (obtención), 300 (entrenadores, grupos huevo), 280 (fichas de evento, apariciones de un oscuro), 260 (Pokédex, padres), 240 (tiendas), 220 (objetos), 190 (lugares), 180 (Pokémon que aprenden), 96 (rutas), 76 (capturas). Hueco de 6–8px en listas densas y 12px en tarjetas. Los encuentros y los oscuros del lugar fluyen en columnas de 340px mediante `columns`.
 
 ### Espaciado
 
@@ -491,18 +491,18 @@ Caja con borde `--rule`, radio 10px, fondo `--panel`. Una fila por estadística:
 
 ### Obtención en tu edición
 
-Lista `.obt-list` de filas de 60px: icono del método (44×44: hierba, Poké Ball para inicial, flechas de intercambio, poste de lugar), lugar en 600 con su zona en 13px debajo, y a la derecha la probabilidad (con barra) y el nivel en Fragment Mono. Las filas de hierba llevan la banda de hierba. Si no se consigue: estado «No está en este juego». Debajo, en 13px `--mut`: «Pokédex regional de Esmeralda: no aparece» o su número.
+La obtención de Pokémon, objetos, MT y movimientos usa rejillas de tarjetas de 320px con un hueco de 6px. En la ficha de Pokémon, cada tarjeta lleva el icono del método (44×44), el lugar en 600 con el detalle en 13px debajo y el nivel en Fragment Mono a la derecha cuando consta. Las tarjetas de hierba llevan su banda. Si el Pokémon no se consigue, aparece el estado «No está en este juego». Debajo, en 13px `--mut`, figura el número en la Pokédex regional o «Pokédex regional de Esmeralda: no aparece».
 
-### Tabla de encuentros
+### Encuentros
 
-Densa, sin desplegables y solo de tu edición.
+- Un bloque por método en columnas de 340px. La cabecera muestra el icono, el nombre y el número de encuentros sobre la banda del método. Las filas siguen el orden «Especie», «Nivel», «Prob.» y muestran la probabilidad como texto. Las filas sin caña van primero y las cañas aparecen después como subtítulos.
+- Un método de más de 24 filas ocupa todo el ancho y distribuye sus filas en columnas de 340px. Las listas permiten distribuir las filas en Firefox, que no parte tablas entre columnas.
+- El mismo HTML se muestra como tarjetas compactas a 620px de ancho o menos, o a 480px de alto o menos. Cada tarjeta muestra el sprite cuando está disponible, el nombre, la probabilidad, el nivel y las notas de momento y condición cuando las hay.
+- En los métodos largos y en las tarjetas compactas, el nivel numérico lleva delante «nv.».
 
-- Contenedor con borde `--rule`, radio 10px, fondo `--panel`. Cabecera `--panel2` en Fragment Mono 12px `--mut`: «Especie», «Nivel», «Probabilidad». Celdas `padding: 8px 12px`.
-- Un `<tbody>` por método con su **banda de color** en todas las celdas (hierba, surf, pesca; buceo cuando lo haya) y 2px de `--ground` encima del primero de cada grupo para separar las bandas.
-- Primera columna de 56px con solo el icono del método, centrado arriba: hierba y surf en SVG de 24px con `<title>` («En la hierba», «Surfeando»); cada caña es su propio `<tbody>` con el sprite de la caña a 30px (Caña vieja, Caña buena, Supercaña) y su `alt`.
-- Especie: icono de 32px + nombre en 600 + `#263` en 12px `--mut` debajo. Nivel en Fragment Mono 13px `--mut` («4–5»). Probabilidad: «40 %» en 600 y una barra de 160×4px (pista `--ink` al 14 %, relleno `--ed`).
-- Al pasar el ratón la fila se tiñe un 6 % de `--ink` con un `box-shadow` interior.
-- **Encuentros compactos a ≤ 620px y en compañero.** Cada método tiene una banda con su icono y una rejilla que muestra todas las filas. Cada entrada mide al menos 44px de alto y muestra el icono de menú cuando está disponible, el nombre, la probabilidad y el nivel, además de la caña, el momento y la condición cuando los hay.
+### Oscuros del lugar
+
+Usan la misma disposición que los bloques cortos de encuentros, con un bloque por entrenador y «Sin entrenador» al final. Cada fila muestra el sprite y el nombre, con «Nv. N · movimientos» debajo cuando hay datos. Las revanchas con el mismo Pokémon, nivel y movimientos se agrupan en una fila con «En N combates».
 
 ### Fichas de entrenador con popover
 
@@ -520,6 +520,7 @@ Densa, sin desplegables y solo de tu edición.
 - **Nota:** si el texto está cortado (`.clamped`), la tarjeta se vuelve enfocable (`tabindex="0"`, `aria-describedby` hacia la nota) y al pasar el ratón o al enfocarla aparece debajo `.tip` (`role="tooltip"`) con el nombre y el «dónde» enteros, con la sombra de popover. Así se lee también en táctil sin marcar el objeto.
 - Al pasar el ratón: borde `--mut`, fondo `--panel2`, sprite a escala 1,15.
 - La **baya del día** ocupa toda la fila, sin altura fija ni casilla, con los 8 sprites de bayas.
+- **Tiendas.** Rejilla de tarjetas de 240px con el precio junto al nombre del artículo.
 
 ### Capturas
 
@@ -535,6 +536,7 @@ Tracker por edición; la lista de cada juego se guarda aparte (en la app, base d
 
 Rescatada de la app actual, en el mismo sistema.
 
+- En `/<juego>/cria`, el buscador y los grupos huevo van lado a lado en una rejilla `1fr | 1,4fr` y se apilan a 900px de ancho o menos.
 - Dos pasos lado a lado (`1fr | 1,4fr`; apilados a ≤ 900px): «Pokémon que quieres criar» (tarjeta elegida con borde `--ed` y fondo `--ed-wash`: sprite, nombre en Epilogue 800 22px, «Grupos huevo: Monstruo · Dragón» y un buscador sin caja «Cambiar») y «Movimiento huevo en {edición}» (píldoras de 44px con el punto del color del tipo; la elegida se tiñe de su tipo al 18 %).
 - **El cruce:** panel con `Padre ♂ + Madre ♀ = cría`: el padre que sabe el movimiento (hueco discontinuo de 96px «Elige un padre abajo» si no hay), la madre de la línea evolutiva, y la cría con un halo del color del tipo y «nace con Danza dragón». A ≤ 620px va en vertical; en compañero se oculta.
 - **Padres posibles:** rejilla `minmax(260px, 1fr)` de botones: sprite de 64px, nombre en 600, grupo en 13px `--mut` y el nivel al que lo aprende en Fragment Mono 22px `--ed-text`. Elegido: borde `--ed` y fondo `--ed-wash`.
@@ -586,14 +588,16 @@ Sin buscador hasta la #3 y con la navegación limitada a las secciones construid
 
 ### Grupos huevo
 
-- **Lista** (`/<juego>/cria/grupos`): una fila por grupo (56 px, borde `--rule`, radio 10px): nombre en Epilogue 800 20px, número de Pokémon en Fragment Mono 22px `--ed-text` y sus primeros iconos de 32 px, con la fila fundida a la derecha. Los que no pueden criar van al final, en «No pueden criar».
+- **Lista** (`/<juego>/cria`). Rejilla de tarjetas de 300px con el nombre en Epilogue 800 de 18px y el total en Fragment Mono de 20px `--ed-text` arriba. Los primeros iconos de 32px se muestran debajo con un fundido a la derecha y se ocultan a 480px de alto o menos. «No pueden criar» va al final.
 - **Grupo** (`/<juego>/cria/grupos/<grupo>`): rejilla `minmax(220px, 1fr)` de Pokémon (icono, nombre y su otro grupo a la derecha). Prototipos: `c2/grupos-huevo.html`, `c2/grupo-huevo.html`.
 
 ### Objetos
 
 En `/<juego>/objetos`, las pestañas de los bolsillos con contenido se muestran a cualquier altura. Forman una fila con desplazamiento horizontal cuando no caben.
 
-La pestaña «MT y MO» muestra dos bloques, «Máquinas técnicas» y «Máquinas ocultas», con su recuento cuando el juego tiene una tabla. Cada fila lleva el número en Fragment Mono 22px `--ed-text`, el movimiento (enlace en `--ed-text` si tiene ficha) con su chip de tipo y el lugar donde se consigue en 13px `--mut`. En compañero se omite el lugar. Prototipo de la lista de máquinas en `c2/mt-lista.html`.
+La pestaña «MT y MO» muestra dos bloques, «Máquinas técnicas» y «Máquinas ocultas», con su recuento cuando el juego tiene una tabla. Las tarjetas de 360px llevan el código en Fragment Mono 22px `--ed-text` a la izquierda, el movimiento con su chip de tipo arriba y los lugares donde se consigue debajo en 13px `--mut`. En compañero se omiten los lugares. Prototipo de la lista de máquinas en `c2/mt-lista.html`.
+
+En la ficha de objeto, los párrafos de la descripción y la lista de notas tienen un ancho máximo de 70ch.
 
 ### Movimiento y `prefers-reduced-motion`
 

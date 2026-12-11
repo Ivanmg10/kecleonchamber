@@ -1,43 +1,78 @@
-.mx-wrap { overflow-x: auto; border: 1px solid var(--rule); border-radius: var(--r); background: var(--panel) }
-.mx { width: 100%; min-width: 560px; border-collapse: separate; border-spacing: 0; font-size: 14px }
-.mx th, .mx td { padding: 8px 12px; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: middle }
-.mx tbody:last-child tr:last-child > * { border-bottom: 0 }
-.mx thead th { background: var(--panel2); font: 600 12px var(--mono); color: var(--mut) }
-.mx tbody tr:hover > * { box-shadow: inset 0 0 0 100vmax color-mix(in srgb, var(--ink) 6%, transparent) }
-.mx tbody[class] > tr:first-child > * { border-top: 2px solid var(--ground) }
-.mx tbody > tr > * { background: var(--banda, var(--panel)) }
-.mx small { display: block; font-size: 12px; color: var(--mut); font-weight: 400 }
+.metodos { columns: 340px; column-gap: 12px }
+.metodo {
+  break-inside: avoid; margin: 0 0 12px; border: 1px solid var(--rule);
+  border-radius: var(--r); background: var(--banda, var(--panel));
+}
 .m-hierba { --banda: var(--m-hierba) }
 .m-surf { --banda: var(--m-surf) }
 .m-pesca { --banda: var(--m-pesca) }
 .m-buceo { --banda: var(--m-buceo) }
-.mx th.meth { width: 56px; padding: 10px 8px; text-align: center; vertical-align: top; border-right: 1px solid var(--rule) }
-.meth :global(.ic), .meth :global(.px), .meth :global(.px-miss), .meth :global(.sil) { display: block; margin: 0 auto 2px }
-.sp { display: flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 600 }
-.lv { font: 13px var(--mono); color: var(--mut) }
-.enc1 .pr { width: 40% }
-.rate { display: inline-flex; align-items: center; gap: 12px; white-space: nowrap }
-.rate b { font-weight: 600 }
-.rate i { width: 160px; height: 4px; border-radius: 2px; overflow: hidden; background: color-mix(in srgb, var(--ink) 14%, transparent) }
-.rate i::after { content: ""; display: block; width: var(--w); height: 100%; border-radius: inherit; background: var(--ed) }
-.quick { display: none }
+
+.largo { column-span: all }
+.largo .filas { columns: 340px; column-gap: 0; column-rule: 1px solid var(--rule) }
+.largo .filas > li { break-inside: avoid }
+.largo .sub { break-after: avoid }
+
+.metodo > .cab {
+  display: flex; align-items: center; gap: 8px; min-height: 44px; margin: 0; padding: 6px 12px;
+  background: var(--banda, var(--panel2)); border-bottom: 1px solid var(--rule);
+  border-radius: var(--r) var(--r) 0 0; overflow-wrap: anywhere;
+}
+.cab :global(.ic) { flex-shrink: 0 }
+.n { margin-left: auto; font: 400 12px var(--mono); color: var(--mut) }
+
+.filas { margin: 0; padding: 0; list-style: none }
+.titulos, .filas > li { display: grid; align-items: center; column-gap: 10px; padding: 2px 10px }
+.titulos, .filas > .encuentro { grid-template-columns: minmax(0, 1fr) 20% minmax(72px, 30%) }
+.titulos {
+  padding-block: 6px; background: var(--panel2); font: 600 12px var(--mono);
+  color: var(--mut); border-bottom: 1px solid var(--rule);
+}
+.filas > li:where(:not(:last-child)) { border-bottom: 1px solid var(--rule) }
+.filas > li:hover { box-shadow: inset 0 0 0 100vmax color-mix(in srgb, var(--ink) 6%, transparent) }
+
+.sp { display: flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 600; overflow-wrap: anywhere }
+.sp :global(.px), .sp :global(.px-miss), .sp :global(.sil) { flex-shrink: 0 }
+.esp small { display: block; margin: -8px 0 4px 40px; font-size: 12px; color: var(--mut); overflow-wrap: anywhere }
+.lv { font: 13px var(--mono); color: var(--mut); overflow-wrap: anywhere }
+.nv { display: none }
+.largo .nv { display: block }
+.pr { font-weight: 600; overflow-wrap: anywhere }
+.sub {
+  margin: 0; padding: 6px 10px; background: var(--panel2); font: 600 12px var(--mono);
+  color: var(--mut); border-bottom: 1px solid var(--rule);
+}
+
 @media (max-width: 620px), (max-height: 480px) {
-  .quick { display: grid; gap: 8px }
-  .mx-wrap { display: none }
-  .quick > div {
-    padding: 8px; border: 1px solid var(--rule); border-radius: var(--r); background: var(--banda, var(--panel));
+  .metodos { columns: auto; display: grid; gap: 8px }
+  .metodo { margin: 0; padding: 8px }
+  .largo .filas { columns: auto; column-gap: 6px; column-rule: none }
+  .titulos { display: none }
+  .metodo > .cab {
+    min-height: 0; padding: 0; margin: 0 0 6px; gap: 6px; font-weight: 600;
+    background: none; border: 0;
   }
-  .quick p { display: flex; align-items: center; gap: 6px; margin: 0 0 6px; font-weight: 600 }
-  .quick ul {
+  .filas {
     display: grid; grid-template-columns: repeat(auto-fill, minmax(min(150px, 100%), 1fr)); gap: 6px;
-    margin: 0; padding: 0; list-style: none;
+    container-type: inline-size; --celda: 150px; --hueco: 6px;
   }
-  .quick li > * {
-    display: flex; align-items: center; gap: 6px; min-height: 44px; height: 100%; padding: 4px 6px;
+  .filas > li {
+    position: relative; align-content: start; min-height: 44px; padding: 4px 6px;
     border: 1px solid var(--rule); border-radius: var(--r-sm); background: var(--panel);
-    color: var(--ink); text-decoration: none;
   }
-  .quick b { display: block; font-size: 13px; overflow-wrap: anywhere }
-  .quick small { display: block; font: 11px/1.3 var(--mono); color: var(--mut); overflow-wrap: anywhere }
-  .quick small span { display: inline-block }
+  .sp { gap: 6px; min-height: 0; font-size: 13px }
+  a.sp::after { content: ""; position: absolute; inset: 0; border-radius: var(--r-sm) }
+  a.sp:focus-visible { outline: none }
+  a.sp:focus-visible::after { outline: 2px solid var(--ink); outline-offset: 2px }
+
+  .filas > .encuentro { grid-template-columns: fit-content(50%) minmax(0, 1fr); column-gap: 0; align-items: start }
+  .esp { display: contents }
+  .esp .sp, .esp small { grid-column: 1 / -1 }
+  .esp small { grid-row: 3; margin: 0 }
+  .esp small, .lv, .pr { font: 11px/1.3 var(--mono); color: var(--mut) }
+  .pr { grid-area: 2 / 1 }
+  .lv { grid-area: 2 / 2 }
+  .nv, .largo .nv { display: inline }
+  .lv::before { content: " · "; white-space: pre }
+  .sub { padding: 0; margin: 6px 0 4px; background: none; border: 0 }
 }

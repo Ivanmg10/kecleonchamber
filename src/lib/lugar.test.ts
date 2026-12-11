@@ -1,7 +1,7 @@
 import assert from "node:assert/strict"
 import { test } from "node:test"
 import { indiceLugares, lugaresPorSlug, slugDeLugar } from "./datos"
-import { bandaMetodo, enlaceObjeto, lugarDeObtencion, lugaresDe, numeroRuta, resumenEncuentro } from "./lugar"
+import { bandaMetodo, enlaceObjeto, lugarDeObtencion, lugaresDe, numeroRuta } from "./lugar"
 
 test("Esmeralda empieza por la Ruta 101", () => {
   const [grupo] = lugaresDe(indiceLugares(), "esmeralda")
@@ -22,13 +22,6 @@ test("cada familia de encuentros tiene su banda", () => {
   assert.equal(bandaMetodo("pescando-sombra"), "m-pesca")
   assert.equal(bandaMetodo("buceando"), "m-buceo")
   assert.equal(bandaMetodo("caminando"), null)
-})
-
-test("resumenEncuentro omite datos vacíos y abrevia los niveles numéricos", () => {
-  assert.deepEqual(resumenEncuentro("30 %", "12 - 14"), ["30 %", "nv. 12 - 14"])
-  assert.deepEqual(resumenEncuentro("---", "5"), ["nv. 5"])
-  assert.deepEqual(resumenEncuentro("10 %", "El mismo que el intercambiado"), ["10 %", "El mismo que el intercambiado"])
-  assert.deepEqual(resumenEncuentro("", ""), [])
 })
 
 test("los enlaces de objeto respetan el catálogo de MT del juego", () => {

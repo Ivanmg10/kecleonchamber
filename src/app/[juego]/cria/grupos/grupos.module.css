@@ -1,14 +1,18 @@
-.egl { list-style:none; margin:24px 0 0; padding:0; display:grid; gap:6px }
+.egl {
+  list-style:none; margin:12px 0 0; padding:0; display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr)); gap:6px;
+  container-type:inline-size; --celda:300px; --hueco:6px;
+}
 .egl a {
-  display:grid; grid-template-columns:minmax(0,180px) 48px minmax(0,1fr); align-items:center;
-  gap:16px; min-height:56px; padding:6px 16px; border:1px solid var(--rule); border-radius:var(--r);
+  display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center;
+  gap:6px 12px; min-height:56px; padding:10px 14px; border:1px solid var(--rule); border-radius:var(--r);
   background:var(--panel); color:var(--ink); text-decoration:none; transition:border-color .15s,background-color .15s;
 }
 .egl a:hover, .egm li:is(:hover, :focus-within) { border-color:var(--mut); background:var(--panel2) }
 .egl a:hover .egn { color:var(--ed-text) }
-.egn { font:800 20px/1.1 var(--head); letter-spacing:-.01em }
-.egc { font:400 22px/1 var(--mono); color:var(--ed-text); letter-spacing:-.04em; text-align:right }
-.egi { display:flex; overflow:hidden; gap:2px; mask:linear-gradient(90deg,#000 85%,transparent) }
+.egn { font:800 18px/1.1 var(--head); letter-spacing:-.01em }
+.egc { font:400 20px/1 var(--mono); color:var(--ed-text); letter-spacing:-.04em; text-align:right }
+.egi { grid-column:1/-1; display:flex; overflow:hidden; gap:2px; mask:linear-gradient(90deg,#000 85%,transparent) }
 .egm {
   list-style:none; margin:20px 0 0; padding:0; display:grid;
   grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr)); gap:6px;
@@ -28,13 +32,9 @@
 .ego { font:600 12px var(--text); white-space:nowrap }
 .ego a { display:inline-flex; align-items:center; justify-content:center; min-height:44px; min-width:44px; padding:0 10px 0 4px; color:var(--mut) }
 .pokemon:hover, .ego a:hover { color:var(--ed-text) }
-@media (max-width:760px) {
-  .egl a { grid-template-columns:minmax(0,1fr) auto; gap:4px 12px }
-  .egi { grid-column:1/-1 }
-}
 @media (max-height:480px) {
   .egl { margin-top:8px }
-  .egl a { min-height:48px; grid-template-columns:minmax(0,1fr) auto }
+  .egl a { min-height:48px }
   .egi { display:none }
 }
 @media (prefers-reduced-motion:reduce) { .pokemon:hover :global(.px) { transform:none } }
