@@ -85,7 +85,7 @@ export default function Evolucion({ vista, juego, actual }: Props) {
 
   return (
     <div className={s.evo}>
-      <div className={s.fila}>
+      <div className={s.fila} data-etapas={etapas.length}>
         {etapas.map((etapa, i) => (
           <Fragment key={i}>
             {i > 0 && (

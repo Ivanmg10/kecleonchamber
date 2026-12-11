@@ -10,6 +10,18 @@
 }
 .contenido { margin-top:12px }
 .nota { margin:12px 0 0; font-size:13px; color:var(--mut) }
+.aprendizaje { margin-top:8px }
+.aprendizaje[open], .aprendizaje[open] + .aprendizaje { margin-top:24px }
+.aprendizaje > .metodo + * { margin-top:8px }
+.metodo {
+  display:flex; align-items:center; gap:8px; min-height:44px;
+  cursor:pointer; list-style:none; border-bottom:1px solid var(--rule);
+}
+.metodo::-webkit-details-marker { display:none }
+.aprendizaje > .metodo > h3 { margin:0 }
+.recuento { font:12px var(--mono); color:var(--mut) }
+.chevron { flex:none; width:16px; height:16px; margin-left:auto; color:var(--mut); transition:transform .2s }
+.aprendizaje[open] .chevron { transform:rotate(180deg) }
 @media (min-width:1301px) {
   .evostats:has(> :nth-child(2)) { grid-template-columns:minmax(0,2fr) minmax(0,1fr) }
 }

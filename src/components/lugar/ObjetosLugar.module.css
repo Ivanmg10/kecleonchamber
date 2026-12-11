@@ -31,3 +31,6 @@
   .sprite img { transition: transform .2s cubic-bezier(.2,.8,.2,1) }
   .it:hover .sprite img { transform: scale(1.15) }
 }
+@media (pointer: coarse) {
+  .t a::after { content: ""; position: absolute; left: 0; right: 48px; top: 0; height: 44px }
+}

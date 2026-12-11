@@ -1,3 +1,4 @@
+import { Fragment, type ReactNode } from "react"
 import Link from "next/link"
 import { enJuego, esMarca } from "@data/enJuego"
 import type { DatosGen, Marca, Pokemon } from "@data/tipos"
@@ -10,6 +11,7 @@ import EnlaceVolver from "@/components/EnlaceVolver"
 import EstadoDato from "@/components/EstadoDato"
 import Evolucion from "@/components/Evolucion"
 import Facetas from "@/components/Facetas"
+import Icono from "@/components/Icono"
 import ListaLateral from "@/components/ListaLateral"
 import explorador from "@/components/ListaLateral.module.css"
 import Obtencion from "@/components/Obtencion"
@@ -140,45 +142,54 @@ function MovimientosPokemon({ ficha, clave }: FichaProps) {
     { titulo: "Huevo", filas: aprendizaje.huevo },
     { titulo: "Tutor", filas: aprendizaje.tutor },
   ]
+  const bloques = partes.flatMap<{ titulo: string; cantidad?: number; contenido: ReactNode }>(({ titulo, filas }) => {
+    if (esMarca(filas)) {
+      return [{ titulo, contenido: <EstadoMovimientos ficha={ficha} clave={clave} marca={filas} /> }]
+    }
+    if (!filas?.length) return []
+    return [{
+      titulo,
+      cantidad: filas.length,
+      contenido: (
+        <ol className={`${mvd.lista} entra`} role="list" data-al-ver>
+          {filas.map((mov, i) => <TarjetaMovimiento key={`${mov.slug}-${i}`} mov={mov} juego={clave}
+            izquierda={mov.nivel != null ? { rotulo: "Nv.", valor: String(mov.nivel) }
+              : mov.codigo ? { rotulo: "MT", valor: mov.codigo } : undefined} />)}
+        </ol>
+      ),
+    }]
+  })
+  if (especiales.length > 0) {
+    bloques.push({
+      titulo: "Especiales",
+      cantidad: especiales.length,
+      contenido: (
+        <ol className={`${mvd.lista} entra`} role="list" data-al-ver>
+          {especiales.map(({ mov, nombre, texto }, i) => mov
+            ? <TarjetaMovimiento key={i} mov={mov} juego={clave} nota={texto} />
+            : <TarjetaMovimientoSinEnlace key={i} nombre={nombre} nota={texto} />)}
+        </ol>
+      ),
+    })
+  }
   return (
-    <>
+    <Fragment key={`${clave}/${ficha.slug}`}>
       <AparecerAlVer />
       <h2>Movimientos en {nombreJuego(clave)}</h2>
       {esMarca(aprendizaje) && (
         <div className={s.contenido}><EstadoMovimientos ficha={ficha} clave={clave} marca={aprendizaje} /></div>
       )}
-      {partes.map(({ titulo, filas }) => {
-        if (esMarca(filas)) {
-          return (
-            <section key={titulo}>
-              <h3>{titulo}</h3>
-              <EstadoMovimientos ficha={ficha} clave={clave} marca={filas} />
-            </section>
-          )
-        }
-        if (!filas?.length) return null
-        return (
-          <section key={titulo}>
+      {bloques.map(({ titulo, cantidad, contenido }, i) => (
+        <details className={s.aprendizaje} key={titulo} open={i === 0}>
+          <summary className={s.metodo}>
             <h3>{titulo}</h3>
-            <ol className={`${mvd.lista} entra`} role="list" data-al-ver>
-              {filas.map((mov, i) => <TarjetaMovimiento key={`${mov.slug}-${i}`} mov={mov} juego={clave}
-                izquierda={mov.nivel != null ? { rotulo: "Nv.", valor: String(mov.nivel) }
-                  : mov.codigo ? { rotulo: "MT", valor: mov.codigo } : undefined} />)}
-            </ol>
-          </section>
-        )
-      })}
-      {especiales.length > 0 && (
-        <section>
-          <h3>Especiales</h3>
-          <ol className={`${mvd.lista} entra`} role="list" data-al-ver>
-            {especiales.map(({ mov, nombre, texto }, i) => mov
-              ? <TarjetaMovimiento key={i} mov={mov} juego={clave} nota={texto} />
-              : <TarjetaMovimientoSinEnlace key={i} nombre={nombre} nota={texto} />)}
-          </ol>
-        </section>
-      )}
-    </>
+            {cantidad != null && <span className={s.recuento}>{cantidad}</span>}
+            <Icono nombre="chevron" className={s.chevron} />
+          </summary>
+          {contenido}
+        </details>
+      ))}
+    </Fragment>
   )
 }
 

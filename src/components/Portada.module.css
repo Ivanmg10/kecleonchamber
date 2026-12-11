@@ -1,4 +1,4 @@
-.main{position:relative;z-index:1;min-height:calc(100vh - 64px);display:grid;place-items:center;padding:24px 20px 56px}
+.main{position:relative;z-index:1;min-height:calc(100vh - 64px);display:grid;grid-template-columns:minmax(0,1fr);place-items:center;padding:24px 20px 56px}
 .door{width:min(760px,100%);display:flex;flex-direction:column;align-items:center;text-align:center}
 .mark{width:96px;height:96px;color:var(--ed);transition:color .25s ease-out,transform .6s cubic-bezier(.22,1,.36,1)}
 .mark:hover{transform:rotate(-12deg) scale(1.05)}
@@ -10,6 +10,7 @@
 @media (max-width:760px){.mark{width:72px;height:72px}}
 @media (max-height:480px){
   .main{min-height:0;place-items:start center;padding:8px 12px}
-  .mark,.door nav{display:none}
+  .mark{display:none}
+  .door nav{margin-top:12px}
   .door h1{display:block;margin-top:24px;font-size:28px}
 }

@@ -73,12 +73,9 @@
 @keyframes carga{from{background-position:-40% 0}to{background-position:140% 0}}
 
 @media (max-width:760px){
-  .barra{order:1;flex-basis:100%;max-width:none}
   .barra kbd,.mas span{display:none}
-  .barra .panel{max-height:calc(100dvh - 120px)}
 }
 @media (max-height:480px){
-  .barra{order:0;flex-basis:0;max-width:520px}
   .barra .panel{max-height:calc(100dvh - 64px)}
   .barra kbd{display:none}
   .portada .campo > svg,.pagina .campo > svg{width:22px;height:22px}
@@ -86,9 +83,13 @@
   .pagina .campo :global(.zz){height:6px;-webkit-mask-size:12px 6px;mask-size:12px 6px}
   .portada .campo :global(.zz){height:6px}
 }
-@media (max-height:480px) and (max-width:620px){
+@media (hover:none){
+  .resumen{white-space:normal;overflow-wrap:anywhere}
+}
+@media (max-width:760px){
   .barra{flex:none;width:auto}
   .barra form{display:none}
+  .barra .panel{max-height:calc(100dvh - 64px)}
   .lupa{display:grid}
   .barra .superpuesto{
     position:absolute;inset:0;z-index:40;display:flex;align-items:center;

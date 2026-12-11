@@ -45,6 +45,12 @@ export function gruposEncuentro(encuentros: Encuentro[]): { metodo: MetodoEncuen
   return Array.from(grupos, ([metodo, filas]) => ({ metodo, filas }))
 }
 
+export function resumenEncuentro(probabilidad: string, nivel: string): string[] {
+  const nivelNormalizado = nivel.replaceAll("\u00a0", " ")
+  return [probabilidad, /^\d/.test(nivelNormalizado) ? `nv. ${nivelNormalizado}` : nivelNormalizado]
+    .filter((parte) => parte && parte !== "---")
+}
+
 export function enlaceObjeto(slug: string | null, k: ClaveJuego): string | null {
   if (!slug) return null
   const seccion = /^m[to]\d+$/.test(slug) && grupoMt(k) ? "mt" : "objetos"

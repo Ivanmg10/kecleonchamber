@@ -31,7 +31,7 @@ export default function Obtencion({ obtencion, juego }: { obtencion: DatosObtenc
           <li key={i} className={metodo === "salvaje" ? s.hierba : undefined}>
             <IconoMetodo metodo={metodo} />
             <span className={s.via}>
-              <b>{lugares.length ? lugares.map((lugar, i) => {
+              <b className={lugares.length === 1 ? s.solo : undefined}>{lugares.length ? lugares.map((lugar, i) => {
                 const { href, nombre } = lugarDeObtencion(lugar, juego, slugDeLugar, indice)
                 return (
                   <Fragment key={i}>

@@ -16,7 +16,7 @@
   min-height: 44px; padding: 0 12px;
 }
 .apariciones li + li { border-top: 1px solid var(--rule) }
-.apariciones a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600 }
+.apariciones a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; font-weight: 600 }
 .apariciones small { color: var(--mut) }
 .nivel { font: 13px var(--mono); color: var(--mut) }
 .revancha {
@@ -28,4 +28,8 @@
 @media (max-width: 760px) {
   .page { padding: 16px 12px 40px }
   .page > h1 { font-size: 32px }
+}
+@media (max-height:480px) {
+  .page { padding:8px 12px }
+  .page > h1 { font-size:24px }
 }

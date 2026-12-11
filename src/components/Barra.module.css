@@ -4,7 +4,7 @@
 .brand:hover svg{transform:rotate(-14deg) scale(1.08)}
 .right{display:flex;align-items:center;gap:6px;margin-left:auto}
 @media (max-width:760px){
-  .top{flex-wrap:wrap;gap:4px;padding:6px 12px 8px}
+  .top{gap:4px;padding:6px 12px 8px}
   .brand span{display:none}
   .right{gap:4px}
 }
