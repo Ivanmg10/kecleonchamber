@@ -21,13 +21,23 @@
 .rate i { width: 160px; height: 4px; border-radius: 2px; overflow: hidden; background: color-mix(in srgb, var(--ink) 14%, transparent) }
 .rate i::after { content: ""; display: block; width: var(--w); height: 100%; border-radius: inherit; background: var(--ed) }
 .quick { display: none }
-.qc {
-  display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 4px 8px;
-  border: 1px solid var(--rule); border-radius: var(--r-sm); background: var(--banda, var(--panel));
-}
-.qc b { display: block; font-size: 12px; line-height: 1.2 }
-.qc small { display: block; font: 11px/1.2 var(--mono); color: var(--mut) }
-@media (max-height: 480px) {
-  .quick { display: flex; flex-wrap: wrap; gap: 6px }
+@media (max-width: 620px), (max-height: 480px) {
+  .quick { display: grid; gap: 8px }
   .mx-wrap { display: none }
+  .quick > div {
+    padding: 8px; border: 1px solid var(--rule); border-radius: var(--r); background: var(--banda, var(--panel));
+  }
+  .quick p { display: flex; align-items: center; gap: 6px; margin: 0 0 6px; font-weight: 600 }
+  .quick ul {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(min(150px, 100%), 1fr)); gap: 6px;
+    margin: 0; padding: 0; list-style: none;
+  }
+  .quick li > * {
+    display: flex; align-items: center; gap: 6px; min-height: 44px; height: 100%; padding: 4px 6px;
+    border: 1px solid var(--rule); border-radius: var(--r-sm); background: var(--panel);
+    color: var(--ink); text-decoration: none;
+  }
+  .quick b { display: block; font-size: 13px; overflow-wrap: anywhere }
+  .quick small { display: block; font: 11px/1.3 var(--mono); color: var(--mut); overflow-wrap: anywhere }
+  .quick small span { display: inline-block }
 }

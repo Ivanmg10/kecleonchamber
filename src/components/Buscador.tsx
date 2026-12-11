@@ -199,7 +199,12 @@ function CampoBusqueda({ juego, variante, inicial = "" }: Props) {
       )}
       <form ref={formulario} id={id} className={superpuesto ? s.superpuesto : undefined}
         role="search" action={destino} method="get" onKeyDown={teclas}
-        onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) cerrarLista() }}>
+        onBlur={(e) => {
+          if (!e.currentTarget.contains(e.relatedTarget)) {
+            cerrarLista()
+            if (e.relatedTarget) setSuperpuesto(false)
+          }
+        }}>
         <label className={s.campo}>
           <Lupa />
           <input ref={campo} type="search" name="q" autoComplete="off" value={q}

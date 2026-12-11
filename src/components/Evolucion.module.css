@@ -46,6 +46,16 @@
   .flecha .condicion { max-width:90px; font-size:11px }
   .estrella { zoom:.58 }
 }
+@media (max-width:389px) {
+  .estrella { zoom:.53 }
+}
+@media (pointer:coarse) {
+  .estrella .enlaceObjeto { position:relative }
+  .estrella .enlaceObjeto::after {
+    content:""; position:absolute; top:0; left:50%; transform:translateX(-50%);
+    width:max(100%,84px); height:84px;
+  }
+}
 @media (prefers-reduced-motion:no-preference) {
   .tarjeta:hover { transform:translateY(-3px) }
   .tarjeta:hover .sprite { transform:translateY(-4px) }

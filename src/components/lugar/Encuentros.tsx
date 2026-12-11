@@ -1,4 +1,4 @@
-import type { CSSProperties } from "react"
+import { Fragment, type CSSProperties } from "react"
 import Link from "next/link"
 import type { Encuentro } from "@data/tipos"
 import Bloque from "@/components/Bloque"
@@ -6,7 +6,7 @@ import Icono from "@/components/Icono"
 import Sprite from "@/components/Sprite"
 import { indicePorSlug } from "@/lib/datos"
 import { nombreJuego, type ClaveJuego } from "@/lib/juegos"
-import { bandaMetodo, gruposEncuentro } from "@/lib/lugar"
+import { bandaMetodo, gruposEncuentro, resumenEncuentro } from "@/lib/lugar"
 import { CANAS, METODOS_ENCUENTRO, MOMENTOS, numero3 } from "@/lib/nombres"
 import { iconoMenu, iconoObjeto } from "@/lib/sprites"
 import s from "./Encuentros.module.css"
@@ -19,12 +19,40 @@ export default function Encuentros({ encuentros, juego }: { encuentros: Encuentr
       <div className={s.quick}>
         {grupos.map(({ metodo, filas }) => {
           const { icono, texto } = METODOS_ENCUENTRO[metodo]
-          const especies = new Set(filas.map(({ slug, nombre }) => slug ?? nombre)).size
+          const banda = bandaMetodo(metodo)
           return (
-            <span key={metodo} className={`${s.qc} ${s[bandaMetodo(metodo) ?? ""] ?? ""}`}>
-              <Icono nombre={icono} />
-              <span><b>{texto}</b><small>{especies} especies</small></span>
-            </span>
+            <div key={metodo} className={banda ? s[banda] : undefined}>
+              <p><Icono nombre={icono} />{texto}</p>
+              <ul aria-label={texto}>
+                {filas.map(({ slug, nombre, momento, cana, condicion, nivelTexto, porcentaje, porcentajeTexto }, i) => {
+                  const nacional = slug ? pokemon.get(slug)?.nacional : undefined
+                  const probabilidad = porcentaje === null ? porcentajeTexto : `${porcentaje} %`
+                  const condiciones = [cana && CANAS[cana].texto, momento && MOMENTOS[momento], condicion].filter(Boolean).join(" · ")
+                  const contenido = (
+                    <>
+                      {nacional !== undefined && <Sprite src={iconoMenu(nacional, juego)} alt="" tam={32} />}
+                      <span>
+                        <b>{nombre}</b>
+                        <small>
+                          {resumenEncuentro(probabilidad, nivelTexto).map((parte, indice) => (
+                            <Fragment key={indice}>
+                              {indice > 0 && " "}
+                              <span>{indice > 0 ? `· ${parte}` : parte}</span>
+                            </Fragment>
+                          ))}
+                        </small>
+                        {condiciones && <small>{condiciones}</small>}
+                      </span>
+                    </>
+                  )
+                  return (
+                    <li key={i}>
+                      {slug ? <Link href={`/${juego}/pokemon/${slug}`}>{contenido}</Link> : <span>{contenido}</span>}
+                    </li>
+                  )
+                })}
+              </ul>
+            </div>
           )
         })}
       </div>

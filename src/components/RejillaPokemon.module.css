@@ -15,3 +15,6 @@
   .icono { transition:transform .2s cubic-bezier(.2,.8,.2,1) }
   .mons a:hover .icono { transform:translateY(-3px) }
 }
+@media (hover:none) {
+  .nombre { white-space:normal; overflow-wrap:anywhere }
+}

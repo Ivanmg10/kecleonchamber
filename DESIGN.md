@@ -349,12 +349,12 @@ No hay escala con nombre en `c.css`; estos son los valores que se repiten: 4 y 6
 | ancho ≤ 1300 | Evolución y características se apilan |
 | ancho ≤ 1100 | Fuera la lista lateral; aparece el enlace de vuelta |
 | ancho ≤ 900 | Columnas dobles (`.two`, pasos de Cría) a una |
-| ancho ≤ 760 | Barra en dos filas (buscador a todo el ancho debajo); cabecera en dos columnas (escenario 96px); logotipo oculto; padding 16/12 |
-| ancho ≤ 620 | El cruce de Cría pasa a vertical |
+| ancho ≤ 760 | Barra en una fila con el buscador en un botón; cabecera en dos columnas (escenario 96px); logotipo oculto; padding 16/12 |
+| ancho ≤ 620 | Encuentros compactos; el cruce de Cría pasa a vertical |
 | ancho ≤ 480 | El control de juego enseña solo el Pokémon de portada |
+| ancho ≤ 389 | La estrella de evolución se escala al 53 % |
 | **alto ≤ 480** | **Modo compañero** (ver Components) |
 | alto ≤ 480 y ancho ≥ 700 | Vuelve la lista lateral, a 240px |
-| alto ≤ 480 y ancho ≤ 620 | El buscador de la barra pasa a botón |
 
 Tamaños de referencia: 1440×900 (y 1280×800), 390×844, AYN Thor 832×412 (arriba) y 537×412 (abajo). Ninguno desborda en horizontal (comprobado en las 17 páginas, en los dos temas).
 
@@ -410,8 +410,8 @@ Sobria y baja; el único color es el del juego elegido.
 - **Escritorio:** una fila de 64px de alto como mínimo, `padding: 0 24px`, `gap: 16px`, sin fondo propio (el degradado del `body` hace de fondo). En orden: marca, Recientes, buscador (flexible, máx. 520px), y a la derecha el control de juego y el botón de tema.
 - **Marca:** la cola de Kecleon (`logo.svg`, `fill="currentColor"`) a 28px en `--ed` + «The Kecleon Chamber» en Epilogue 800 18px. Al pasar el ratón la cola gira −14° y crece 1,08. Enlace a la portada, ≥ 44×44, `aria-label="The Kecleon Chamber, portada"`. El logotipo se oculta a ≤ 760px de ancho y en compañero.
 - **Tema:** botón 44×44 sin borde; en oscuro, el sol con `aria-label="Cambiar a tema claro"`; en claro, la luna con «Cambiar a tema oscuro».
-- **≤ 760px:** dos filas; el buscador baja a la segunda a todo el ancho y pierde el `kbd`. «Recientes» se queda en la primera fila, junto al logo, solo con el icono.
-- **Compañero:** una fila de 48px. Con menos de 621px de ancho, el buscador es un botón (lupa, `aria-label="Buscar"`) que abre un campo sobre la barra con botón «Cerrar búsqueda»; Esc lo cierra y devuelve el foco al botón.
+- **≤ 760px.** Una fila con «Recientes» como icono y un botón de lupa (`aria-label="Buscar"`). La lupa abre un campo sobre la barra con el botón «Cerrar búsqueda». Esc cierra el campo y devuelve el foco a la lupa.
+- **Compañero.** Una fila de 48px. Por encima de 760px, el campo de búsqueda sigue visible en la barra.
 - **Portada:** sin buscador en la barra en ningún tamaño; lo sustituye el grande, que en compañero baja a 20px.
 
 ### Control de juego y su panel
@@ -451,8 +451,9 @@ La pieza que más identidad lleva: el cuerpo de Kecleon del color de la edición
   - `map` (lugar): la imagen del lugar de **WikiDex**, entera y sin recortar (320px de ancho, `object-fit: contain`, pixelada). Solo se enseña en su juego. «Ver completa» aparece al pasar el ratón o al enfocar.
   - `move` (movimiento): el icono de MT del color de su tipo (`tm-fire` para Lanzallamas) a 120px sobre la pantalla `dex`.
   - `shadow` (Pokémon oscuro de Orre): núcleo negro con halo rojo y el sprite con sombra roja. Es un dato del juego, no un color de interfaz.
-- **≤ 760px:** dos columnas (escenario de 96px y sprite a 64; la imagen de lugar a todo el ancho), número a la derecha en 40px sin rótulo, h1 a 36px.
-- **Compañero.** Con `padding: 6px 12px 18px`, el sprite mide 64px y el h1 de 24px comparte fila con el número de 26px. En lugares, la cabecera compacta muestra «Ver completa» y «Ver en el mapa» como botones de texto cuando hay imágenes disponibles.
+- **≤ 760px.** Dos columnas con escenario de 96px, número a la derecha en 40px sin rótulo y h1 a 36px. La imagen de lugar ocupa todo el ancho, se centra y se ve completa con un máximo de 220px de alto.
+- **Compañero.** Con `padding: 6px 12px 18px`, el escenario mide 64px y el h1 de 24px comparte fila con el número de 26px. En lugares, la cabecera compacta muestra «Ver completa» y «Ver en el mapa» como botones de texto cuando hay imágenes disponibles. «Ver completa» mide al menos 44px de alto.
+- A ≤ 760px y en compañero, los sprites del escenario miden 64×64px, o 60×60px en objetos y movimientos. En estos dos últimos, el icono de la silueta mide 32×32px.
 - **Capturas** usa la misma banda con dientes (`.trk-head`) con su contador y la barra de progreso en zigzag.
 
 ### Visor de imágenes
@@ -501,7 +502,7 @@ Densa, sin desplegables y solo de tu edición.
 - Primera columna de 56px con solo el icono del método, centrado arriba: hierba y surf en SVG de 24px con `<title>` («En la hierba», «Surfeando»); cada caña es su propio `<tbody>` con el sprite de la caña a 30px (Caña vieja, Caña buena, Supercaña) y su `alt`.
 - Especie: icono de 32px + nombre en 600 + `#263` en 12px `--mut` debajo. Nivel en Fragment Mono 13px `--mut` («4–5»). Probabilidad: «40 %» en 600 y una barra de 160×4px (pista `--ink` al 14 %, relleno `--ed`).
 - Al pasar el ratón la fila se tiñe un 6 % de `--ink` con un `box-shadow` interior.
-- **Compañero: vista rápida.** Una fila por método con su banda (radio 10px): icono del método en 40×40 y chips de 40px de alto (icono de 32 + nombre en 12px 600 + «40 % · nv. 4–5» en Fragment Mono 11px). La pesca va en una sola fila y cada chip empieza por el sprite de su caña. En 537×412 caben los encuentros de Esmeralda de la Ruta 104 sin desplazarse.
+- **Encuentros compactos a ≤ 620px y en compañero.** Cada método tiene una banda con su icono y una rejilla que muestra todas las filas. Cada entrada mide al menos 44px de alto y muestra el icono de menú cuando está disponible, el nombre, la probabilidad y el nivel, además de la caña, el momento y la condición cuando los hay.
 
 ### Fichas de entrenador con popover
 
@@ -549,7 +550,7 @@ La cámara de Kecleon: los Pokémon de la generación están escondidos en la pa
 - **Carga:** los iconos salen de una lámina por generación (`public/pared/v1/gen-N.png`, `npm run pared:laminas`) con caché de un año. La pared está oculta hasta que su lámina ha cargado y entonces entra entera con un fundido de 400 ms; sin fundido con `prefers-reduced-motion` y, sin JavaScript, sin pared. En pantallas de 480 px de alto o menos (sin pared) la lámina no se descarga.
 - **Puerta** (centrada, máx. 760px): la cola del logo a 96px en `--ed` (gira −12° al pasar el ratón), h1 «The Kecleon Chamber», el buscador grande y la navegación: Pokédex, Lugares, Objetos, Movimientos, Eventos, Orre, Capturas, Cría, en 500 `--mut`; al pasar el ratón o con foco pasan a 800 `--ink` sin mover el resto (el ancho en negrita se reserva con un `::after` invisible).
 - La capa de color se apaga con el panel de juegos o el de Recientes abierto (`#games-panel`, `#recent-panel`) y con `prefers-reduced-motion`.
-- **Compañero:** sin pared, sin logo, sin h1 ni navegación: el buscador a 20px.
+- **Compañero.** Sin pared ni logo. El título mide 28px y el buscador 20px. Los enlaces de sección tienen 12px de margen superior.
 - **Fallo conocido para la #2:** comprobar en la app que el panel de juegos abierto también apaga la capa de color de la pared.
 
 ### Estados
@@ -631,17 +632,18 @@ Para la AYN Thor (832×412 y 537×412) y el móvil en horizontal. Lo útil en pa
 - Cabecera compacta (ver Cabecera de registro).
 - **Pestañas** en lugar de bloques: botones de 44px de alto que reparten el ancho, Epilogue 700 14px; la elegida con fondo `--ed`, borde `--ed` y texto `--ed-ink`. Se ve un bloque cada vez y su h2 se oculta.
   - Ficha de Pokémon: «Obtención» (abierta), «Movimientos», «Datos» (evolución y características).
-  - Lugar: «Encuentros» (abierta, con la vista rápida), «Entrenadores», «Objetos».
+  - Lugar: «Encuentros» (abierta, con la lista compacta), «Entrenadores», «Objetos».
 - Lista lateral de 240px cuando el ancho es de 700px o más.
 - Capturas: cabecera de una fila (h1 22px, contador 26px), sin filtro ni ayuda, casillas de 56px con sprite de 32.
-- Eventos: las fechas de reparto ocupan varias líneas en lugar de cortarse.
+- Eventos y Oscuros usan títulos de 24px y `padding: 8px 12px`.
 
 ### Accesibilidad
 
 - **Contraste:** AA en los dos temas y en las 23 ediciones (tabla de Colors).
 - **Foco:** botones, enlaces y casillas usan `:focus-visible` con contorno de 2px en `--ink` y separación de 2px. En las casillas, el contorno va en la caja dibujada. Los campos de texto no llevan contorno. El zigzag del buscador pasa a `--ink` al enfocar. El campo de la clave indica el foco con el borde en `--ed`.
-- **Teclado:** todo es botón o enlace nativo. Esc cierra el panel de juegos, los popovers y la búsqueda en pantalla baja. «/» enfoca el buscador. Las pestañas de compañero usan `role="tablist"`/`tab` con `aria-selected` y `aria-controls`, y cada bloque es `role="tabpanel"`. El foco nunca se pierde al repintar: el botón de tema se actualiza en su sitio, los filtros devuelven el foco al botón pulsado y el panel de juegos lo devuelve a su botón. Las facetas que son enlaces marcan la actual con `aria-current`, no con `aria-pressed`.
+- **Teclado:** todo es botón o enlace nativo. Esc cierra el panel de juegos, los popovers y la búsqueda superpuesta. «/» enfoca el buscador. Las pestañas de compañero usan `role="tablist"`/`tab` con `aria-selected` y `aria-controls`, y cada bloque es `role="tabpanel"`. El foco nunca se pierde al repintar: el botón de tema se actualiza en su sitio, los filtros devuelven el foco al botón pulsado y el panel de juegos lo devuelve a su botón. Las facetas que son enlaces marcan la actual con `aria-current`, no con `aria-pressed`.
 - **Táctil:** objetivos de 44×44 como mínimo (botones de icono, control de juego, facetas, recientes, filas de lista y nombres de la Pokédex, casillas, Poké Ball de la Pokédex, pestañas); los Pokémon del equipo, 72×84.
+- En pantallas táctiles, los nombres de la Pokédex y de las rejillas de Pokémon, las fechas de Eventos y los resúmenes del buscador saltan de línea si necesitan más espacio.
 - **El color nunca va solo:** los tipos llevan su nombre; las ediciones, su nombre; los métodos, icono con título; los estados, su título.
 - **Sprites:** `alt` con el nombre salvo que el nombre ya esté escrito al lado (`alt=""`). Si un sprite no carga, un hueco discontinuo del mismo tamaño con `title="Sin sprite"`.
 - `lang="es"` y textos solo en español.

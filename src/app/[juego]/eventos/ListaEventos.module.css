@@ -36,3 +36,10 @@
   .ev { grid-template-columns:minmax(0,1fr); gap:8px }
   .reg dd { white-space:normal; overflow-wrap:anywhere }
 }
+@media (max-height:480px) {
+  .page { padding:8px 12px }
+  .page > h1 { font-size:24px }
+}
+@media (hover:none) {
+  .reg dd { white-space:normal; overflow-wrap:anywhere }
+}

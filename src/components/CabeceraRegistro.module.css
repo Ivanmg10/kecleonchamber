@@ -68,6 +68,7 @@
   .main { grid-column:1/-1 }
   .head.place { grid-template-columns:minmax(0,1fr) auto }
   .stage.map { grid-column:1/-1; width:100% }
+  .map > button img { max-height:220px; object-position:center }
   .place .main { grid-column:1; grid-row:2 }
   .place .catno { grid-column:2; grid-row:2 }
 }
@@ -88,6 +89,7 @@
     display:block; grid-column:1/-1; grid-row:2; justify-self:start;
     width:auto; padding:0 8px; border-radius:var(--r-sm);
   }
+  .stage.map:has(> button) > button { display:inline-flex; align-items:center; min-height:44px }
   .map > button > :not(:last-child) { display:none }
   .map > button > span:last-child {
     position:static; padding:0; background:none; color:var(--ink); opacity:1;
@@ -96,4 +98,9 @@
   .place .facts > :not(:has(button[aria-haspopup="dialog"])), .place .facts dt { display:none }
   .place .facts dd { margin:0 }
   .place .main, .place .catno { grid-row:1 }
+}
+@media (max-width:760px), (max-height:480px) {
+  .stage > :is(:global(.px), :global(.px-miss), :global(.sil)) { width:64px; height:64px }
+  .stage:is(.item, .move) > :is(:global(.px), :global(.px-miss), :global(.sil)) { width:60px; height:60px }
+  .stage:is(.item, .move) > :global(.sil) > :global(.ic) { width:32px; height:32px }
 }
