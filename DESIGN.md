@@ -141,7 +141,7 @@ Todo se limita a la edición elegida. No hay tablas que comparen ediciones: si a
 - Zigzag de Kecleon como motivo: borde dentado de cabeceras, subrayado del buscador, barras de características y de progreso.
 - Sprites del juego elegido a escala entera (32, 64, 128) con `image-rendering: pixelated`.
 - Tres familias con papeles fijos: Epilogue para títulos, Albert Sans para texto, Fragment Mono solo para cifras y números de catálogo.
-- Datos a la vista, sin desplegables. Lo que se recorta se ve entero al pasar el ratón o al enfocar.
+- Datos a la vista, sin desplegables, salvo los movimientos de la ficha de Pokémon. Por decisión del propietario, se pliegan por método de aprendizaje y el primer bloque visible empieza abierto. Lo que se recorta se ve entero al pasar el ratón o al enfocar.
 - Modo compañero para pantallas de 480 px de alto o menos (AYN Thor, móvil en horizontal).
 
 ## Colors
@@ -352,7 +352,6 @@ No hay escala con nombre en `c.css`; estos son los valores que se repiten: 4 y 6
 | ancho ≤ 760 | Barra en una fila con el buscador en un botón; cabecera en dos columnas (escenario 96px); logotipo oculto; padding 16/12 |
 | ancho ≤ 620 | Encuentros compactos; el cruce de Cría pasa a vertical |
 | ancho ≤ 480 | El control de juego enseña solo el Pokémon de portada |
-| ancho ≤ 389 | La estrella de evolución se escala al 53 % |
 | **alto ≤ 480** | **Modo compañero** (ver Components) |
 | alto ≤ 480 y ancho ≥ 700 | Vuelve la lista lateral, a 240px |
 
@@ -480,10 +479,11 @@ Un movimiento es una tarjeta teñida de su tipo con el símbolo de su clase en g
 
 ### Evolución
 
-- Una columna por etapa; cada tarjeta enlaza a su ficha. Tarjeta: 216px de alto (150 a ≤ 760), borde 2px `--rule`, radio 12px, fondo `--panel`; sprite de la edición a 128px (64 por debajo de 640px), nombre 600 14px, `#004` en Fragment Mono 11px, chips de tipo pequeños. La de la ficha actual: borde `--ed`, fondo `--ed-wash`, `aria-current="page"`. Al pasar el ratón sube 3px con la sombra de evolución y el sprite sube 4px más.
-- Entre etapas, una columna de flechas: la flecha normal de 22px (`ArrowRight`) en `--mut` y debajo la condición en 600 12px `--ink` («Nv. 16»), con el sprite del objeto a 30px («Piedra Trueno», «Intercambio con Roca del Rey») o el sol o la luna («Amistad de día», «Amistad de noche»). Máximo 150px de ancho; se parte en líneas.
-- **Ramas:** cada rama es una fila dentro de la columna, con su flecha alineada a su tarjeta (Slowpoke → Slowbro / Slowking).
-- **Cinco ramas o más: estrella.** La forma base en el centro y las ramas alrededor a 210px de radio (lienzo de 620×600), con rayos punteados en `--rule` y la condición bajo cada satélite; los sprites de la estrella a 64px. A ≤ 760px la estrella se escala al 58 %. En la ficha ocupa todo el ancho y las características bajan (`evoluciones.html`: Eevee en Gen III).
+- Cada tarjeta enlaza a su ficha y lleva borde de 2px en `--rule`, radio de 12px, fondo `--panel`, nombre a 600 14px, número en Fragment Mono a 11px y chips de tipo pequeños. La ficha actual lleva borde `--ed`, fondo `--ed-wash` y `aria-current="page"`. Al pasar el ratón, la tarjeta sube 3px con la sombra de evolución y el sprite sube 4px más.
+- **Bloque de 860px o más.** Las cadenas muestran una columna por etapa. Tarjetas y flechas tienen 216px de alto y los sprites miden 128px. La flecha de 22px en `--mut` lleva debajo la condición en `--ink`, a 12px y con un máximo de 150px de ancho. Cada rama tiene su flecha alineada con su tarjeta.
+- **Bloque de 520px a menos de 860px.** Las cadenas de tres etapas usan tarjetas y flechas de 150px de alto, sprites de 64px, 10px de relleno lateral en las flechas y condiciones de hasta 90px a 11px. Las de dos etapas conservan el formato de escritorio cuando cabe.
+- **Bloque de menos de 520px.** Las cadenas bajan en vertical, con flechas giradas 90° y condiciones justo encima de cada Pokémon. Las ramas se reparten en una rejilla con columnas de hasta 150px y 8px de separación. Las tarjetas de cada etapa se igualan en altura y los sprites miden 64px. Las cadenas se ajustan al ancho del bloque sin desplazamiento lateral.
+- **Cinco ramas o más: estrella.** Con un bloque de 636px o más, las ramas rodean la forma base a 210px de radio en un lienzo de 620×600, con rayos punteados en `--rule` y las condiciones debajo de las tarjetas. Por debajo de 636px, la forma base ocupa toda la primera fila y las ramas forman una rejilla de dos columnas con las condiciones encima y las tarjetas alineadas abajo. Los sprites miden 64px en ambos formatos.
 
 ### Características
 
@@ -669,7 +669,7 @@ Para la AYN Thor (832×412 y 537×412) y el móvil en horizontal. Lo útil en pa
 - **Don't** poner una franja en zigzag bajo la barra superior.
 - **Don't** hacer tablas o matrices que comparen ediciones; tampoco botones «Comparar». (En `c.js` y `c.css` quedan restos de las rondas anteriores, como `.mx-all`, `C.cells`, `.eds` y las variantes de movimientos A, B y C: no se portan.)
 - **Don't** usar bloques invertidos de fondo claro sobre el tema oscuro.
-- **Don't** esconder datos de partida en desplegables.
+- **Don't** esconder datos de partida en desplegables, salvo los movimientos de la ficha de Pokémon. Por decisión del propietario, se pliegan por método de aprendizaje y el primer bloque visible empieza abierto.
 - **Don't** usar fuente pixel en el texto, ni Fragment Mono para palabras.
 - **Don't** poner antetítulos sobre los títulos ni barras laterales de color en las cajas.
 - **Don't** usar glifos Unicode como iconos (flechas incluidas): iconos SVG de 24×24 con trazo 2 y extremos redondeados.
