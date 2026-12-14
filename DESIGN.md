@@ -495,8 +495,10 @@ La obtención de Pokémon, objetos, MT y movimientos usa rejillas de tarjetas de
 
 ### Encuentros
 
-- Un bloque por método en columnas de 340px. La cabecera muestra el icono, el nombre y el número de encuentros sobre la banda del método. Las filas siguen el orden «Especie», «Nivel», «Prob.» y muestran la probabilidad como texto. Las filas sin caña van primero y las cañas aparecen después como subtítulos.
-- Un método de más de 24 filas ocupa todo el ancho y distribuye sus filas en columnas de 340px. Las listas permiten distribuir las filas en Firefox, que no parte tablas entre columnas.
+- Si ninguna fila tiene zona, va un bloque por método en columnas de 340px. La cabecera muestra el icono, el nombre y el número de encuentros sobre la banda del método. Las filas siguen el orden «Especie», «Nivel», «Prob.» y muestran la probabilidad como texto. Las filas sin caña van primero y las cañas aparecen después como subtítulos.
+- Si alguna fila del juego seleccionado tiene zona, va una tarjeta por zona, aunque solo haya una, con sus métodos como subtítulos con su banda. Las filas sin zona van primero, en una tarjeta con el nombre del lugar. El primer tramo se elimina si el lugar tiene al menos dos zonas distintas con « · » y todas comparten ese tramo, considerando todos los juegos. En los demás casos se muestran los nombres completos.
+- Por defecto, cada tarjeta de zona va en una columna de 340px del lugar y apila sus métodos, todos con sus títulos de columna. Una zona ocupa todo el ancho si reúne más de 24 filas y más de la mitad de los encuentros del lugar en el juego seleccionado. En esa tarjeta, los métodos se reparten sin partirlos en columnas de 340px con 12px de separación.
+- En las zonas anchas y en las fichas sin zonas, un método de más de 24 filas ocupa todo el ancho disponible y distribuye sus propias filas en columnas de 340px, con «nv.» en el nivel y sin los títulos de columna. Las listas permiten distribuir las filas en Firefox, que no parte tablas entre columnas.
 - El mismo HTML se muestra como tarjetas compactas a 620px de ancho o menos, o a 480px de alto o menos. Cada tarjeta muestra el sprite cuando está disponible, el nombre, la probabilidad, el nivel y las notas de momento y condición cuando las hay.
 - En los métodos largos y en las tarjetas compactas, el nivel numérico lleva delante «nv.».
 

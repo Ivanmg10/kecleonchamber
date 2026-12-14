@@ -38,7 +38,7 @@ function partirPrimerNivel(texto: string): string[] {
   return trozos
 }
 
-export function plantillas(texto: string): Plantilla[] {
+export function rangosPlantillas(texto: string): [inicio: number, fin: number][] {
   const rangos: [number, number][] = []
   const pila: { tipo: 2 | 3; pos: number }[] = []
   for (let i = 0; i < texto.length; i++) {
@@ -60,8 +60,12 @@ export function plantillas(texto: string): Plantilla[] {
       }
     }
   }
+  return rangos.sort((a, b) => a[0] - b[0])
+}
+
+export function plantillas(texto: string): Plantilla[] {
   const out: Plantilla[] = []
-  for (const [inicio, fin] of rangos) {
+  for (const [inicio, fin] of rangosPlantillas(texto)) {
     const [primero, ...resto] = partirPrimerNivel(texto.slice(inicio + 2, fin - 2))
     const nombre = normalizarNombrePlantilla(primero.split("\n")[0])
     if (!nombre || nombre.startsWith("#")) continue
@@ -81,7 +85,7 @@ export function plantillas(texto: string): Plantilla[] {
     }
     out.push({ nombre, posicionales, nombrados, inicio, fin })
   }
-  return out.sort((a, b) => a.inicio - b.inicio)
+  return out
 }
 
 export function plantillasLlamadas(texto: string, nombre: string | ((n: string) => boolean)): Plantilla[] {

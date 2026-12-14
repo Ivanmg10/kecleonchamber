@@ -34,7 +34,7 @@ Lugares: 592
 | plata | 35 | 48 | 433 | 76 |
 | cristal | 61 | 23 | 433 | 75 |
 | rubi | 69 | 0 | 454 | 69 |
-| zafiro | 16 | 53 | 454 | 69 |
+| zafiro | 17 | 52 | 454 | 69 |
 | esmeralda | 38 | 43 | 454 | 57 |
 | rojofuego | 45 | 2 | 503 | 42 |
 | verdehoja | 35 | 12 | 503 | 42 |

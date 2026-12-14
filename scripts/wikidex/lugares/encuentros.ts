@@ -1,7 +1,7 @@
 import type { ClaveJuego } from "../../../data/juegos"
 import type { Encuentro, MetodoEncuentro, Momento } from "../../../data/tipos"
 import { juegosDeMarca, limpiar, normalizar, tablas } from "../comun"
-import { plantillas, secciones } from "../wikitext"
+import { plantillas, rangosPlantillas, secciones, textoLimpio } from "../wikitext"
 import {
   CABECERAS_CONDICION, CABECERAS_FUERA, CABECERAS_OBJETO, CABECERAS_TIENDA, METODOS,
   canaDe, juegosDeTitulo, momentoDe, nivelDe, nombreYEnlace, porcentajeDe,
@@ -12,6 +12,63 @@ import type { Seccion } from "../wikitext"
 const ENCABEZADO = "TP/Encabezado"
 const PREFIJO_ENCABEZADO = ENCABEZADO + "/"
 const PREFIJO_ENTRADA = "TP/Entrada "
+
+function limpiarZona(texto: string): string {
+  let sinPlantillas = ""
+  let cursor = 0
+  for (const [inicio, fin] of rangosPlantillas(texto)) {
+    if (inicio < cursor) continue
+    sinPlantillas += texto.slice(cursor, inicio)
+    cursor = fin
+  }
+  return textoLimpio(sinPlantillas + texto.slice(cursor))
+    .replace(/\s+/g, " ").replace(/:$/, "").trim().replace(/\p{L}/u, (letra) => letra.toUpperCase())
+}
+
+function leerEtiquetasZona(wikitexto: string, juegosDelLugar: readonly ClaveJuego[]): { inicio: number; texto: string }[] {
+  const etiquetas: { inicio: number; texto: string }[] = []
+  const rangos = rangosPlantillas(wikitexto)
+  let siguientePlantilla = 0
+  let finPlantilla = 0
+  for (const { index, 1: etiqueta } of wikitexto.matchAll(/^;([^\r\n]*)/gm)) {
+    while (siguientePlantilla < rangos.length && rangos[siguientePlantilla][0] < index) {
+      finPlantilla = Math.max(finPlantilla, rangos[siguientePlantilla++][1])
+    }
+    if (index >= finPlantilla) {
+      const texto = juegosDeTitulo(etiqueta, juegosDelLugar) === null ? limpiarZona(etiqueta) : ""
+      etiquetas.push({ inicio: index, texto })
+    }
+  }
+  return etiquetas
+}
+
+function seguirSecciones(
+  cabeceras: Seccion[], etiquetas: ReturnType<typeof leerEtiquetasZona>, juegosDelLugar: readonly ClaveJuego[],
+) {
+  const ruta: { nivel: number; juegos: ClaveJuego[] | null; zona: string }[] = []
+  let siguienteSeccion = 0
+  let siguienteEtiqueta = 0
+  let etiqueta = ""
+  return (posicion: number) => {
+    while (siguienteSeccion < cabeceras.length && cabeceras[siguienteSeccion].inicio <= posicion) {
+      const { nivel, titulo, inicio } = cabeceras[siguienteSeccion++]
+      while (ruta.length && ruta[ruta.length - 1].nivel >= nivel) ruta.pop()
+      const padre = ruta.at(-1)
+      const juegosTitulo = juegosDeTitulo(titulo, juegosDelLugar)
+      const juegos = juegosTitulo?.filter((juego) => juegosDelLugar.includes(juego)) ?? padre?.juegos ?? null
+      const subtitulo = nivel >= 3 && juegosTitulo === null ? limpiarZona(titulo) : ""
+      const zona = [padre?.zona, normalizar(subtitulo) === "pokemon" ? "" : subtitulo].filter(Boolean).join(" · ")
+      ruta.push({ nivel, juegos, zona })
+      etiqueta = ""
+      while (siguienteEtiqueta < etiquetas.length && etiquetas[siguienteEtiqueta].inicio < inicio) siguienteEtiqueta++
+    }
+    while (siguienteEtiqueta < etiquetas.length && etiquetas[siguienteEtiqueta].inicio < posicion) {
+      etiqueta = etiquetas[siguienteEtiqueta++].texto
+    }
+    const seccion = ruta.at(-1)
+    return { juegos: seccion?.juegos ?? null, zona: [seccion?.zona, etiqueta].filter(Boolean).join(" · ") }
+  }
+}
 
 function resolverSlug(nombre: string, ctx: ContextoLugar): string | null {
   let candidato = nombre
@@ -24,13 +81,18 @@ function resolverSlug(nombre: string, ctx: ContextoLugar): string | null {
   return null
 }
 
-function leerPokeEspacios(cabeceras: Seccion[], ctx: ContextoLugar, resultado: Map<ClaveJuego, Encuentro[]>): void {
-  for (const { nivel: profundidad, titulo, cuerpo } of cabeceras) {
+function leerPokeEspacios(
+  wikitexto: string, cabeceras: Seccion[], seccionEn: ReturnType<typeof seguirSecciones>,
+  ctx: ContextoLugar, resultado: Map<ClaveJuego, Encuentro[]>,
+): void {
+  for (const { nivel: profundidad, titulo, cuerpo, inicio } of cabeceras) {
     if (profundidad !== 2) continue
     const juegos = juegosDeTitulo(titulo, ctx.juegosDelLugar)
       ?.filter((juego) => ctx.juegosDelLugar.includes(juego)) ?? ctx.juegosDelLugar
     if (!juegos.length) continue
-    for (const { filas } of tablas(cuerpo, "tabpokemon")) {
+    const inicioCuerpo = wikitexto.indexOf("\n", inicio) + 1
+    for (const { filas, inicio: inicioTabla } of tablas(cuerpo, "tabpokemon")) {
+      const { zona } = seccionEn(inicioCuerpo + inicioTabla)
       for (const [, pokemon, , nivelCrudo, porcentajeCrudo] of filas) {
         if (!pokemon || !nivelCrudo || !porcentajeCrudo) continue
         const { nombre, enlace } = nombreYEnlace(pokemon.contenido)
@@ -39,6 +101,7 @@ function leerPokeEspacios(cabeceras: Seccion[], ctx: ContextoLugar, resultado: M
         const encuentro: Encuentro = {
           slug: ctx.resolverPokemon(enlace), nombre, metodo: "poke-espacio",
           momento: null, cana: null, nivel, nivelTexto, porcentaje, porcentajeTexto, condicion: limpiar(titulo),
+          ...(zona ? { zona } : {}),
         }
         if (encuentro.slug === null) ctx.avisos.push(`${ctx.titulo}: Pokémon sin resolver en encuentros: «${nombre}»`)
         for (const juego of juegos) {
@@ -55,23 +118,15 @@ export function leerEncuentros(wikitexto: string, ctx: ContextoLugar): Map<Clave
   const resultado = new Map<ClaveJuego, Encuentro[]>()
   const { juegosDelLugar } = ctx
   const cabeceras = secciones(wikitexto)
-  const ruta: { nivel: number; juegos: ClaveJuego[] | null }[] = []
-  let siguienteSeccion = 0
+  const etiquetas = leerEtiquetasZona(wikitexto, juegosDelLugar)
+  const seccionEn = seguirSecciones(cabeceras, etiquetas, juegosDelLugar)
   let metodo: MetodoEncuentro | null = null
   let momento: Momento | null = null
   let condicion: string | null = null
   let ignorar = false
 
   for (const plantilla of plantillas(wikitexto)) {
-    while (siguienteSeccion < cabeceras.length && cabeceras[siguienteSeccion].inicio <= plantilla.inicio) {
-      const { nivel, titulo } = cabeceras[siguienteSeccion++]
-      while (ruta.length && ruta[ruta.length - 1].nivel >= nivel) ruta.pop()
-      const juegos = juegosDeTitulo(titulo, juegosDelLugar)?.filter((juego) => juegosDelLugar.includes(juego))
-        ?? ruta[ruta.length - 1]?.juegos ?? null
-      ruta.push({ nivel, juegos })
-    }
-
-    const juegosSeccion = ruta[ruta.length - 1]?.juegos ?? null
+    const { juegos: juegosSeccion, zona } = seccionEn(plantilla.inicio)
     const { nombre: llamada, posicionales } = plantilla
     if (juegosSeccion?.length === 0 || llamada === ENCABEZADO || llamada === "TP/Fin") {
       metodo = momento = condicion = null
@@ -129,6 +184,7 @@ export function leerEncuentros(wikitexto: string, ctx: ContextoLugar): Map<Clave
     const encuentro: Encuentro = {
       slug: resolverSlug(nombre, ctx), nombre, metodo, momento, cana: canaDe(canaCruda),
       nivel, nivelTexto, porcentaje, porcentajeTexto, condicion,
+      ...(zona ? { zona } : {}),
     }
     for (const juego of juegosFila) {
       const filas = resultado.get(juego)
@@ -136,6 +192,8 @@ export function leerEncuentros(wikitexto: string, ctx: ContextoLugar): Map<Clave
       else resultado.set(juego, [encuentro])
     }
   }
-  if (ctx.titulo === "Poké espacio") leerPokeEspacios(cabeceras, ctx, resultado)
+  if (ctx.titulo === "Poké espacio") {
+    leerPokeEspacios(wikitexto, cabeceras, seguirSecciones(cabeceras, etiquetas, juegosDelLugar), ctx, resultado)
+  }
   return resultado
 }

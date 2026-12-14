@@ -27,6 +27,7 @@ export interface Encuentro {
   porcentaje: number | null
   porcentajeTexto: string
   condicion: string | null
+  zona?: string
 }
 
 export interface ObjetoEnLugar {
