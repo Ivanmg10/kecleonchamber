@@ -626,7 +626,7 @@ En la ficha de objeto, los párrafos de la descripción y la lista de notas tien
 | Desplegables (juego, Recientes, buscador) | abrir 180ms, cerrar 130ms (`@starting-style`); generaciones del selector escalonadas 28ms |
 | Visor de imágenes | entrada CSS de 180ms, sin animación con `prefers-reduced-motion` |
 | Marcar captura | rebote del sprite o de la pokéball 380ms `cubic-bezier(.34,1.56,.64,1)`; punto 260ms |
-| Al cargar una página | la página (`<main>`) no sale hasta que han llegado las imágenes que se ven y, con clave, las capturas del juego, con un tope de 3 s, y sale en un fotograma limpio (dos seguidos de menos de 24ms) para que la entrada no arranque a saltos; la entrada empieza entonces, con todo pintado. En una navegación, la barra de carga sigue hasta que sale (`src/lib/esperaPagina.ts`) |
+| Al cargar una página | la página (`<main>`) no sale hasta que han llegado las imágenes que se ven, las fuentes y, con clave, las capturas del juego, con un tope de 3 s, y sale en un fotograma limpio (dos seguidos de menos de 24ms) para que la entrada no arranque a saltos; la entrada empieza entonces, con todo pintado. En una navegación, la barra de carga sigue hasta que sale (`src/lib/esperaPagina.ts`) |
 | Sprite que llega tarde (tras el tope o al hacer scroll) | hueco quieto (círculo de `--ed` al 15%) y fundido de 240ms al cargar. En Capturas, sin hueco: la silueta se mantiene mientras carga |
 | Navegación lenta | barra en zigzag de 5px arriba, solo si tarda más de 150ms; avanza al 82% en 2,4s y termina en 180ms |
 
