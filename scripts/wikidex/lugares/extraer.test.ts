@@ -87,6 +87,15 @@ test("extrae las fixtures sin peticiones, compacta bloques y borra los JSON sobr
   categorias["Edificios de Kanto"] = [centro]
   const ruta104 = paginas.get("Ruta 104")
   assert(ruta104 && !("falta" in ruta104))
+  const cueva = paginas.get("Cueva Granito")
+  assert(cueva && !("falta" in cueva))
+  paginas.set(cueva.titulo, {
+    ...cueva,
+    wikitext: cueva.wikitext + "\n== Pokémon ==\n=== Acceso de prueba ===\n[[Imagen:Foto de prueba ágil.png]]\n"
+      + "{{TP/Encabezado/Caminando}}\n{{TP/Entrada RZE|Zubat|Sí|Sí|Sí|10|50%}}\n{{TP/Fin}}\n"
+      + "=== Salida de prueba ===\n[[File:Foto ausente.png]]\n"
+      + "{{TP/Encabezado/Caminando}}\n{{TP/Entrada RZE|Zubat|Sí|Sí|Sí|10|50%}}\n{{TP/Fin}}\n",
+  })
   for (const [titulo, generaciones] of [
     ["Ruta de Gen VI", "[[Sexta generación|Sexta]]"],
     ["Ruta de Gen III y VI", "{{gen|3}} {{gen|6}}"],
@@ -144,7 +153,7 @@ test("extrae las fixtures sin peticiones, compacta bloques y borra los JSON sobr
   }
   await writeFile(path.join(dirData, "lugares/sobrante.json"), "{}")
   await mkdir(path.join(dirPublic, "wikidex/lugares"), { recursive: true })
-  for (const archivo of ["ruta-104.png", "ruta-104-mapa.gif", "ruta-1-teselia.png"]) {
+  for (const archivo of ["ruta-104.png", "ruta-104-mapa.gif", "ruta-1-teselia.png", "foto-de-prueba-agil.png"]) {
     await writeFile(path.join(dirPublic, "wikidex/lugares", archivo), "")
   }
 
@@ -170,6 +179,10 @@ test("extrae las fixtures sin peticiones, compacta bloques y borra los JSON sobr
   assert.deepEqual(indice.find((lugar) => lugar.slug === mixta.slug)?.juegos, ["rubi", "zafiro", "esmeralda"])
   assert(Array.isArray(enJuego(mixta.encuentros, "rubi")))
   const ruta = await leer<Lugar>("lugares/ruta-104.json")
+  assert.equal(Object.hasOwn(ruta, "imagenesZona"), false)
+  assert.deepEqual((await leer<Lugar>("lugares/cueva-granito.json")).imagenesZona, {
+    "Acceso de prueba": "/wikidex/lugares/foto-de-prueba-agil.png",
+  })
   assert.equal(ruta.tipo, "ruta")
   assert.deepEqual(ruta.regiones, ["hoenn"])
   assert.match(ruta.descripcion, /^La ruta 104 es una ruta terrestre/)

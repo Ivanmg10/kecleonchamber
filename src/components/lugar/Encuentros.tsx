@@ -1,110 +1,138 @@
-import { Fragment, type CSSProperties } from "react"
 import Link from "next/link"
+import { Fragment } from "react"
 import type { Encuentro } from "@data/tipos"
 import Bloque from "@/components/Bloque"
 import Icono from "@/components/Icono"
 import Sprite from "@/components/Sprite"
 import { indicePorSlug } from "@/lib/datos"
 import { nombreJuego, type ClaveJuego } from "@/lib/juegos"
-import { bandaMetodo, gruposEncuentro, resumenEncuentro } from "@/lib/lugar"
-import { CANAS, METODOS_ENCUENTRO, MOMENTOS, numero3 } from "@/lib/nombres"
+import { bandaMetodo, FILAS_METODO_LARGO, gruposEncuentro, zonasEncuentro } from "@/lib/lugar"
+import { CANAS, METODOS_ENCUENTRO, MOMENTOS } from "@/lib/nombres"
 import { iconoMenu, iconoObjeto } from "@/lib/sprites"
+import FotoZona from "./FotoZona"
 import s from "./Encuentros.module.css"
 
-export default function Encuentros({ encuentros, juego }: { encuentros: Encuentro[]; juego: ClaveJuego }) {
-  const grupos = gruposEncuentro(encuentros)
+const ORDEN_CANAS = ["vieja", "buena", "super"] as const
+
+function FilasMetodo({ filas, juego, largo }: {
+  filas: Encuentro[]; juego: ClaveJuego; largo: boolean
+}) {
   const pokemon = indicePorSlug()
+  const canasEnFilas = new Set(filas.map(({ cana }) => cana))
+  const canas = ORDEN_CANAS.filter((cana) => canasEnFilas.has(cana))
   return (
-    <Bloque titulo={`Encuentros en ${nombreJuego(juego)}`}>
-      <div className={s.quick}>
-        {grupos.map(({ metodo, filas }) => {
-          const { icono, texto } = METODOS_ENCUENTRO[metodo]
-          const banda = bandaMetodo(metodo)
-          return (
-            <div key={metodo} className={banda ? s[banda] : undefined}>
-              <p><Icono nombre={icono} />{texto}</p>
-              <ul aria-label={texto}>
-                {filas.map(({ slug, nombre, momento, cana, condicion, nivelTexto, porcentaje, porcentajeTexto }, i) => {
-                  const nacional = slug ? pokemon.get(slug)?.nacional : undefined
-                  const probabilidad = porcentaje === null ? porcentajeTexto : `${porcentaje} %`
-                  const condiciones = [cana && CANAS[cana].texto, momento && MOMENTOS[momento], condicion].filter(Boolean).join(" · ")
-                  const contenido = (
-                    <>
-                      {nacional !== undefined && <Sprite src={iconoMenu(nacional, juego)} alt="" tam={32} />}
-                      <span>
-                        <b>{nombre}</b>
-                        <small>
-                          {resumenEncuentro(probabilidad, nivelTexto).map((parte, indice) => (
-                            <Fragment key={indice}>
-                              {indice > 0 && " "}
-                              <span>{indice > 0 ? `· ${parte}` : parte}</span>
-                            </Fragment>
-                          ))}
-                        </small>
-                        {condiciones && <small>{condiciones}</small>}
-                      </span>
-                    </>
-                  )
-                  return (
-                    <li key={i}>
-                      {slug ? <Link href={`/${juego}/pokemon/${slug}`}>{contenido}</Link> : <span>{contenido}</span>}
-                    </li>
-                  )
-                })}
-              </ul>
-            </div>
-          )
-        })}
-      </div>
-      <div className={s["mx-wrap"]}>
-        <table className={`${s.mx} ${s.enc1}`}>
-          <thead>
-            <tr>
-              <th scope="col"><span className="vh">Método</span></th>
-              <th scope="col">Especie</th><th scope="col">Nivel</th><th scope="col">Probabilidad</th>
-            </tr>
-          </thead>
-          {grupos.map(({ metodo, filas }) => {
-            const { icono, texto } = METODOS_ENCUENTRO[metodo]
-            const banda = bandaMetodo(metodo)
+    <>
+      {canas.length > 0 && (
+        <p className={s.leyendaCanas}>
+          {canas.map((cana, i) => {
+            const { texto, sprite } = CANAS[cana]
             return (
-              <tbody key={metodo} className={banda ? s[banda] : undefined}>
-                {filas.map(({ slug, nombre, momento, cana, condicion, nivelTexto, porcentaje, porcentajeTexto }, i) => {
-                  const nacional = slug ? pokemon.get(slug)?.nacional : undefined
-                  const canaPesca = cana ? CANAS[cana] : null
-                  return (
-                    <tr key={i}>
-                      <th scope="row" className={s.meth}>
-                        {canaPesca ? <Sprite src={iconoObjeto(canaPesca.sprite)} alt={canaPesca.texto} tam={30} />
-                          : <Icono nombre={icono} titulo={texto} />}
-                        {texto}
-                        {momento && <small>{MOMENTOS[momento]}</small>}
-                        {condicion && <small>{condicion}</small>}
-                      </th>
-                      <td>
-                        {slug ? (
-                          <Link href={`/${juego}/pokemon/${slug}`} className={s.sp}>
-                            {nacional !== undefined && <Sprite src={iconoMenu(nacional, juego)} alt="" tam={32} />}
-                            <span>{nombre}{nacional !== undefined && <small>{numero3(nacional)}</small>}</span>
-                          </Link>
-                        ) : nombre}
-                      </td>
-                      <td className={s.lv}>{nivelTexto}</td>
-                      <td className={s.pr}>
-                        {porcentaje === null ? porcentajeTexto : (
-                          <span className={s.rate}>
-                            <b>{porcentaje} %</b>
-                            <i aria-hidden="true" style={{ "--w": `${porcentaje}%` } as CSSProperties} />
-                          </span>
-                        )}
-                      </td>
-                    </tr>
-                  )
-                })}
-              </tbody>
+              <Fragment key={cana}>
+                {i > 0 && " · "}
+                <span><Sprite src={iconoObjeto(sprite)} alt="" tam={20} />{texto}</span>
+              </Fragment>
             )
           })}
-        </table>
+        </p>
+      )}
+      {!largo && (
+        <div className={s.titulos} aria-hidden="true"><span>Especie</span><span>Nivel</span><span>Prob.</span></div>
+      )}
+      <ul className={s.filas} role="list">
+        {filas.map(({ slug, nombre, momento, condicion, cana, nivelTexto, porcentaje, porcentajeTexto }, i) => {
+          const nacional = slug ? pokemon.get(slug)?.nacional : undefined
+          const notas = [momento && MOMENTOS[momento], condicion].filter(Boolean).join(" · ")
+          const especie = (
+            <>
+              {nacional !== undefined && <Sprite src={iconoMenu(nacional, juego)} alt="" tam={32} />}
+              <span>{nombre}</span>
+            </>
+          )
+          return (
+            <li key={i} className={s.encuentro}>
+              <span className={s.esp}>
+                {slug
+                  ? <Link href={`/${juego}/pokemon/${slug}`} className={s.sp}>{especie}</Link>
+                  : <span className={s.sp}>{especie}</span>}
+                {notas && <small>{notas}</small>}
+              </span>
+              <span className={s.datos}>
+                <span className={s.pr}>
+                  <span className="vh">Probabilidad </span>
+                  {cana && (
+                    <span className={s.cana} title={CANAS[cana].texto}>
+                      <Sprite src={iconoObjeto(CANAS[cana].sprite)} alt={CANAS[cana].texto} tam={24} />
+                    </span>
+                  )}
+                  <span>{porcentaje === null ? porcentajeTexto : `${porcentaje} %`}</span>
+                </span>
+                <span className={s.lv}>
+                  <span className="vh">Nivel </span>
+                  {/^\d/.test(nivelTexto.replaceAll("\u00a0", " ")) && <span className={s.nv} aria-hidden="true">nv. </span>}
+                  {nivelTexto}
+                </span>
+              </span>
+            </li>
+          )
+        })}
+      </ul>
+    </>
+  )
+}
+
+export default function Encuentros({ encuentros, encuentrosDelLugar, juego, nombreLugar, imagenesZona }: {
+  encuentros: Encuentro[]; encuentrosDelLugar: readonly Encuentro[]; juego: ClaveJuego; nombreLugar: string
+  imagenesZona?: Record<string, string>
+}) {
+  const zonas = zonasEncuentro(encuentros, nombreLugar, encuentrosDelLugar)
+  return (
+    <Bloque titulo={`Encuentros en ${nombreJuego(juego)}`}>
+      <div className={s.metodos}>
+        {zonas ? zonas.map(({ zona, clave, filas, ancha }, i) => {
+          const id = `enc-z${i}`
+          const foto = clave !== null && imagenesZona && Object.hasOwn(imagenesZona, clave) ? imagenesZona[clave] : null
+          return (
+            <section key={id} className={ancha ? `${s.zona} ${s.zonaAncha}` : s.zona} aria-labelledby={id}>
+              <h3 id={id} className={s.cab}>
+                {foto ? <FotoZona nombre={zona} src={foto} /> : zona}
+                <span className={s.n}>{filas.length}<span className="vh"> encuentros</span></span>
+              </h3>
+              <div className={s.metodosZona}>
+                {gruposEncuentro(filas).map(({ metodo, filas: filasMetodo }) => {
+                  const { icono, texto } = METODOS_ENCUENTRO[metodo]
+                  const banda = bandaMetodo(metodo)
+                  const largo = ancha && filasMetodo.length > FILAS_METODO_LARGO
+                  const idMetodo = `${id}-${metodo}`
+                  return (
+                    <div key={metodo} className={[s.bandaMetodo, banda && s[banda], largo && s.largo].filter(Boolean).join(" ")}
+                      role="group" aria-labelledby={idMetodo}>
+                      <h4 id={idMetodo} className={s.subMetodo}>
+                        <Icono nombre={icono} />{texto}
+                        <span className={s.n}>{filasMetodo.length}<span className="vh"> encuentros</span></span>
+                      </h4>
+                      <FilasMetodo filas={filasMetodo} juego={juego} largo={largo} />
+                    </div>
+                  )
+                })}
+              </div>
+            </section>
+          )
+        }) : gruposEncuentro(encuentros).map(({ metodo, filas }) => {
+          const { icono, texto } = METODOS_ENCUENTRO[metodo]
+          const banda = bandaMetodo(metodo)
+          const largo = filas.length > FILAS_METODO_LARGO
+          const id = `enc-${metodo}`
+          return (
+            <section key={metodo} className={[s.metodo, banda && s[banda], largo && s.largo].filter(Boolean).join(" ")}
+              aria-labelledby={id}>
+              <h3 id={id} className={s.cab}>
+                <Icono nombre={icono} />{texto}
+                <span className={s.n}>{filas.length}<span className="vh"> encuentros</span></span>
+              </h3>
+              <FilasMetodo filas={filas} juego={juego} largo={largo} />
+            </section>
+          )
+        })}
       </div>
     </Bloque>
   )

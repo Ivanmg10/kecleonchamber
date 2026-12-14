@@ -21,6 +21,7 @@ import { MOVIMIENTOS_OSCUROS, entrenadoresDeAura, juegoDeGenEntr, leerEntrenador
 import { descargarImagenes, rutaPublica } from "./imagenes"
 import { INFOBOXES, leerInfobox, tipoDeInfobox } from "./infobox"
 import { leerObjetos, leerTiendas } from "./objetos"
+import { completarPescaSafari, TITULO_SAFARI_JOHTO } from "./safari-johto"
 
 export interface OpcionesExtraccionLugares {
   cliente?: Cliente
@@ -334,7 +335,9 @@ export async function extraerLugares(op: OpcionesExtraccionLugares = {}): Promis
   const archivos = new Set<string>()
   const lugares: Lugar[] = []
   const indice: LugarIndice[] = []
-  const archivosPorLugar = new Map<Lugar, { imagenes: Map<ClaveJuego, string>; mapa: string | null; juegosDelLugar: ClaveJuego[] }>()
+  const archivosPorLugar = new Map<Lugar, {
+    imagenes: Map<ClaveJuego, string>; imagenesZona: Map<string, string>; mapa: string | null; juegosDelLugar: ClaveJuego[]
+  }>()
 
   for (const titulo of titulos) {
     const pagina = paginas.get(titulo)
@@ -372,7 +375,9 @@ export async function extraerLugares(op: OpcionesExtraccionLugares = {}): Promis
 
     const ctx: ContextoLugar = { titulo, ...resolutores, juegosDelLugar, avisos }
     const textoBloques = juegosDelLugar.length ? wikitext : ""
-    const encuentros = leerEncuentros(textoBloques, ctx)
+    const imagenesZona = new Map<string, string>()
+    const encuentros = leerEncuentros(textoBloques, ctx, imagenesZona)
+    if (titulo === TITULO_SAFARI_JOHTO) await completarPescaSafari(encuentros, ctx.avisos)
     const objetos = new Map<ClaveJuego, ObjetoEnLugar[]>([...leerObjetos(textoBloques, ctx)].map(([juego, filas]) =>
       [juego, filas.map((fila) => ({ ...fila, sprite: null }))]))
     const tiendas = new Map<ClaveJuego, Tienda[]>([...leerTiendas(textoBloques, ctx)].map(([juego, filas]) =>
@@ -401,6 +406,7 @@ export async function extraerLugares(op: OpcionesExtraccionLugares = {}): Promis
       }
     }
     for (const archivo of imagenes.values()) archivos.add(archivo)
+    for (const archivo of imagenesZona.values()) archivos.add(archivo)
     if (datos.mapa) archivos.add(datos.mapa)
 
     const lugar: Lugar = {
@@ -414,7 +420,7 @@ export async function extraerLugares(op: OpcionesExtraccionLugares = {}): Promis
       fuente: { titulo: pagina.titulo, revid: pagina.revid },
     }
     lugares.push(lugar)
-    archivosPorLugar.set(lugar, { imagenes, mapa: datos.mapa, juegosDelLugar })
+    archivosPorLugar.set(lugar, { imagenes, imagenesZona, mapa: datos.mapa, juegosDelLugar })
   }
 
   let objetosResueltos = 0
@@ -453,7 +459,7 @@ export async function extraerLugares(op: OpcionesExtraccionLugares = {}): Promis
     ? await imagenesLocales([...archivos], dirPublic)
     : await descargarImagenes(cliente, [...archivos], { dirPublic })
   for (const lugar of lugares) {
-    const { imagenes, mapa, juegosDelLugar } = archivosPorLugar.get(lugar)!
+    const { imagenes, imagenesZona, mapa, juegosDelLugar } = archivosPorLugar.get(lugar)!
     const imagenesEnDisco = new Map<ClaveJuego, string>()
     for (const [juego, archivo] of imagenes) {
       const ruta = rutas.get(archivo)
@@ -461,6 +467,12 @@ export async function extraerLugares(op: OpcionesExtraccionLugares = {}): Promis
     }
     lugar.imagen = porJuego(imagenesEnDisco, juegosDelLugar, lugar.regiones.includes("aura"), false)
     lugar.mapa = mapa ? rutas.get(mapa) ?? null : null
+    const fotosZona = new Map<string, string>()
+    for (const [zona, archivo] of imagenesZona) {
+      const ruta = rutas.get(archivo)
+      if (ruta) fotosZona.set(zona, ruta)
+    }
+    if (fotosZona.size) lugar.imagenesZona = Object.fromEntries(fotosZona)
     const juegos = juegosDelLugar.filter((juego) => CAMPOS.some((campo) => !esMarca(lugar[campo][juego])))
     indice.push({
       slug: lugar.slug, nombre: lugar.nombre, titulo: lugar.titulo, nombreHispano: lugar.nombreHispano,

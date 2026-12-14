@@ -162,6 +162,9 @@ function imagenes({ indice, lugares }: Datos, dirPublic: string): string[] {
   }
   for (const lugar of lugares) {
     if (lugar.mapa !== null && !existe(lugar.mapa)) errores.push(`${lugar.slug}: mapa no existe bajo ${dirPublic}: ${lugar.mapa}`)
+    for (const [zona, ruta] of Object.entries(lugar.imagenesZona ?? {})) {
+      if (!existe(ruta)) errores.push(`${lugar.slug}: imagenesZona.${zona} no existe bajo ${dirPublic}: ${ruta}`)
+    }
   }
   return [...new Set(errores)]
 }
@@ -246,6 +249,20 @@ function comprobarOscuros({ lugares }: Datos): string[] {
   return errores
 }
 
+function comprobarPescaSafari({ lugares }: Datos): string[] {
+  const safari = lugares.find(({ slug }) => slug === "zona-safari-johto")
+  const errores: string[] = []
+  for (const [juego, bloque] of Object.entries(safari?.encuentros ?? {})) {
+    if (!Array.isArray(bloque)) continue
+    for (const fila of bloque) {
+      if (fila.metodo === "pescando" && !Number.isFinite(fila.porcentaje)) {
+        errores.push(`Zona Safari (Johto) [${juego}]: ${fila.zona}, ${fila.nombre}, caña ${fila.cana} (${fila.porcentajeTexto}) sin porcentaje`)
+      }
+    }
+  }
+  return errores
+}
+
 function casosFijosOrre({ lugares }: Datos): string[] {
   const errores: string[] = []
   const pirita = lugares.find(({ slug }) => slug === "pueblo-pirita")
@@ -288,6 +305,7 @@ export function registrarLugares(dirData = "data", dirPublic = "public"): void {
   registrar("lugares · imágenes", con((datos) => imagenes(datos, dirPublic)))
   registrar("lugares · igualQue", con(igualQue))
   registrar("lugares · casos fijos", con(casosFijos))
+  registrar("lugares · pesca de la Zona Safari de Johto", con(comprobarPescaSafari))
   registrar("orre · oscuros", con(comprobarOscuros))
   registrar("orre · casos fijos", con(casosFijosOrre))
 }

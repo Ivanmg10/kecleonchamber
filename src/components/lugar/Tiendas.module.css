@@ -1,5 +1,12 @@
-.articulos { list-style: none; margin: 0; padding: 0; border: 1px solid var(--rule); border-radius: var(--r); background: var(--panel) }
-.articulos li { display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px }
-.articulos li + li { border-top: 1px solid var(--rule) }
+.articulos {
+  list-style: none; margin: 0; padding: 0; display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: 6px;
+  container-type: inline-size; --celda: 240px; --hueco: 6px;
+}
+.articulos li {
+  display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; align-items: center; gap: 8px;
+  min-height: 44px; padding: 0 12px;
+  border: 1px solid var(--rule); border-radius: var(--r); background: var(--panel);
+}
 .articulos a { display: flex; align-items: center; min-height: 44px; font-weight: 600 }
 .precio { color: var(--mut); font: 13px var(--mono) }

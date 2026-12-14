@@ -20,6 +20,7 @@ test("el gate detecta una imagen fuera de región, una cadena y un Pokémon inex
   const lugar = {
     slug: "ejemplo", regiones: ["hoenn"], juegos: ["rubi", "zafiro", "esmeralda"],
     imagen: { rojo: imagen }, mapa: null,
+    imagenesZona: { Entrada: "/wikidex/lugares/foto-ausente.png", Salida: imagen },
     encuentros: {
       rojo: { estado: "no_disponible" },
       rubi: [{ slug: "pokemon-inexistente" }],
@@ -47,6 +48,8 @@ test("el gate detecta una imagen fuera de región, una cadena y un Pokémon inex
   assert(await ejecutarGate() > 0)
   const salida = log.mock.calls.map(({ arguments: args }) => args.join(" ")).join("\n")
   assert.match(salida, /lugares · imágenes[\s\S]*imagen\.rojo.*no_disponible/)
+  assert.match(salida, /imagenesZona\.Entrada no existe bajo/)
+  assert.doesNotMatch(salida, /imagenesZona\.Salida/)
   assert.match(salida, /lugares · igualQue[\s\S]*encuentros\.esmeralda.*encadenado/)
   assert.match(salida, /lugares · referencias[\s\S]*pokemon-inexistente/)
   assert.match(salida, /objeto de lugar inexistente: objeto-inexistente/)

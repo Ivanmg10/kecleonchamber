@@ -3,6 +3,7 @@ import type { Encuentro, Gen, LugarIndice, MetodoEncuentro, MovimientoIndice, Ti
 import type { ClaveJuego } from "./juegos"
 
 export const ORDEN_TIPOS: TipoLugar[] = ["ruta", "ciudad", "pueblo", "bosque", "cueva", "isla", "edificio", "gimnasio", "otro"]
+export const FILAS_METODO_LARGO = 24
 
 export function numeroRuta(nombre: string): string | null {
   return /^Ruta (\d+)$/.exec(nombre)?.[1] ?? null
@@ -45,10 +46,47 @@ export function gruposEncuentro(encuentros: Encuentro[]): { metodo: MetodoEncuen
   return Array.from(grupos, ([metodo, filas]) => ({ metodo, filas }))
 }
 
-export function resumenEncuentro(probabilidad: string, nivel: string): string[] {
-  const nivelNormalizado = nivel.replaceAll("\u00a0", " ")
-  return [probabilidad, /^\d/.test(nivelNormalizado) ? `nv. ${nivelNormalizado}` : nivelNormalizado]
-    .filter((parte) => parte && parte !== "---")
+export function zonasEncuentro(
+  encuentros: Encuentro[], nombreLugar: string, encuentrosDelLugar: readonly Encuentro[] = encuentros,
+): {
+  zona: string; clave: string | null; filas: Encuentro[]; ancha: boolean
+}[] | null {
+  const grupos = new Map<string, Encuentro[]>()
+  const sinZona: Encuentro[] = []
+  for (const encuentro of encuentros) {
+    if (!encuentro.zona) {
+      sinZona.push(encuentro)
+      continue
+    }
+    const filas = grupos.get(encuentro.zona)
+    if (filas) filas.push(encuentro)
+    else grupos.set(encuentro.zona, [encuentro])
+  }
+  if (grupos.size === 0) return null
+
+  const separador = " · "
+  const zonasAnidadas = new Set<string>()
+  const prefijos = new Set<string>()
+  for (const { zona } of encuentrosDelLugar) {
+    if (!zona) continue
+    const corte = zona.indexOf(separador)
+    if (corte === -1) continue
+    zonasAnidadas.add(zona)
+    prefijos.add(zona.slice(0, corte + separador.length))
+  }
+  const [prefijoComun] = zonasAnidadas.size >= 2 && prefijos.size === 1 ? prefijos : []
+
+  const umbralZonaAncha = Math.max(FILAS_METODO_LARGO, encuentros.length / 2)
+  const resultado: { zona: string; clave: string | null; filas: Encuentro[]; ancha: boolean }[] = Array.from(grupos, ([zona, filas]) => ({
+    clave: zona,
+    zona: prefijoComun && zona.startsWith(prefijoComun) ? zona.slice(prefijoComun.length) : zona,
+    filas,
+    ancha: filas.length > umbralZonaAncha,
+  }))
+  if (sinZona.length) {
+    resultado.unshift({ zona: nombreLugar, clave: null, filas: sinZona, ancha: sinZona.length > umbralZonaAncha })
+  }
+  return resultado
 }
 
 export function enlaceObjeto(slug: string | null, k: ClaveJuego): string | null {

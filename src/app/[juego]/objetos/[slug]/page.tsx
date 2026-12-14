@@ -56,8 +56,8 @@ export default async function PaginaObjeto({ params }: Props) {
         <ObtencionObjeto objeto={objeto} juego={juego} />
       </Bloque>
       <Bloque titulo="Descripción">
-        {descripcion.split(/\r?\n/).filter((texto) => texto.trim()).map((texto, i) => <p key={i}>{texto}</p>)}
-        {notas.length > 0 && <ul>{notas.map((nota, i) => <li key={i}>{nota}</li>)}</ul>}
+        {descripcion.split(/\r?\n/).filter((texto) => texto.trim()).map((texto, i) => <p key={i} className={s.texto}>{texto}</p>)}
+        {notas.length > 0 && <ul className={s.texto}>{notas.map((nota, i) => <li key={i}>{nota}</li>)}</ul>}
       </Bloque>
       {evoluciones.length > 0 && (
         <Bloque titulo="Hace evolucionar">

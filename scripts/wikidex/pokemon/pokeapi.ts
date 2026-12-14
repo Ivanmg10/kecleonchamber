@@ -17,14 +17,14 @@ const MS_ENTRE_DESCARGAS = 2000
 const DIR_POKEAPI = path.join(DIR_CACHE, "pokeapi")
 
 export async function descargarCsv(
-  op: { dir?: string; fetch?: typeof fetch; dormir?: (ms: number) => Promise<void> } = {},
+  op: { dir?: string; fetch?: typeof fetch; dormir?: (ms: number) => Promise<void>; archivos?: readonly string[] } = {},
 ): Promise<number> {
   const dir = op.dir ?? DIR_POKEAPI
   const peticion = op.fetch ?? fetch
   const dormir = op.dormir ?? ((ms: number) => new Promise<void>((r) => setTimeout(r, ms)))
   await mkdir(dir, { recursive: true })
   let bajados = 0
-  for (const nombre of ARCHIVOS) {
+  for (const nombre of op.archivos ?? ARCHIVOS) {
     const destino = path.join(dir, `${nombre}.csv`)
     if (await existe(destino)) continue
     if (bajados > 0) await dormir(MS_ENTRE_DESCARGAS)

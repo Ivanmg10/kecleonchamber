@@ -143,10 +143,11 @@ export default async function PaginaLugar({ params }: Props) {
           <Pestanas inicial={oscuros.length ? "osc" : "enc"}
             orden={oscuros.length ? ["osc", "enc", "ent", "obj", "tie"] : ["enc", "ent", "obj", "tie"]} paneles={[
             ...(orre && oscuros.length ? [{ id: "osc", etiqueta: "Pokémon oscuros",
-              contenido: <OscurosLugar filas={oscuros} juego={orre} /> }] : []),
+              contenido: <OscurosLugar filas={oscuros} juego={orre} nombreLugar={ficha.nombre} /> }] : []),
             ...(mostrarEncuentros ? [{ id: "enc", etiqueta: "Encuentros",
               contenido: panel(props, "Encuentros", ficha.encuentros,
-                (filas) => <Encuentros encuentros={filas} juego={clave} />) }] : []),
+                (filas) => <Encuentros encuentros={filas} juego={clave} nombreLugar={ficha.nombre} imagenesZona={ficha.imagenesZona}
+                  encuentrosDelLugar={Object.values(ficha.encuentros).flatMap((entrada) => Array.isArray(entrada) ? entrada : [])} />) }] : []),
             { id: "ent", etiqueta: "Entrenadores", contenido: panel(props, "Entrenadores", ficha.entrenadores,
               (filas) => <Entrenadores entrenadores={filas} slug={slug} juego={clave} />) },
             { id: "obj", etiqueta: "Objetos", contenido: panel(props, "Objetos", ficha.objetos,

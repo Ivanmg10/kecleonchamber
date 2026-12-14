@@ -6,6 +6,7 @@ export const TOPE_ESPERA_PAGINA = 3000
  * capturas del juego (`:root[data-marcas]`, que pone MarcasProvider mientras las pide). Mientras tanto `<main>` está
  * oculto y con las animaciones en pausa (`:root[data-esperando]` en globals.css), así que la entrada empieza con todo
  * pintado: ni sprites que llegan tarde ni pokéballs que cambian de color.
+ * También espera a que se carguen las fuentes para evitar que el texto cambie de tamaño tras la entrada.
  *
  * Mira en cada fotograma, no una sola vez, porque lo pendiente cambia: un sprite que falla se cambia por su respaldo y
  * MarcasProvider marca las capturas en el mismo commit que la página nueva. Además sale tras dos fotogramas seguidos
@@ -20,6 +21,7 @@ export function esperarPagina(tope: number, alTerminar?: () => void): void {
   raiz.dataset.esperando = ""
   const falta = () => {
     if (raiz.dataset.marcas !== undefined) return true
+    if (document.fonts && document.fonts.status !== "loaded") return true
     const pagina = document.querySelector("main")
     if (!pagina) return false
     return Array.from(pagina.querySelectorAll("img")).some((img) => {

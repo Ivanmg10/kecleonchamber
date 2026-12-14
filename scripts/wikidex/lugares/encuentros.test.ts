@@ -21,6 +21,129 @@ const contexto = (titulo: string, region: keyof typeof REGION_JUEGOS): ContextoL
 const tablaZubat = `{{TP/Encabezado/Caminando}}
 {{TP/Entrada RZE|Zubat|Sí|No|Sí|10|50%}}`
 
+test("una cabecera de nivel 3 bajo Pokémon aporta la zona", () => {
+  const imagenesZona = new Map<string, string>()
+  const wikitexto = `== Pokémon ==
+=== Peña ===
+[[Archivo:Zona Safari Peña HGSS.png|210px|thumb|Bloque [[Peña]].]]
+[[Imagen:Segunda foto.png|thumb]]
+{{TP/Encabezado/Caminando}}
+{{TP/Entrada HGSS|Zubat|Sí|Sí|10|50%}}`
+  const encuentros = leerEncuentros(wikitexto, contexto("Zona Safari (Johto)", "johto"), imagenesZona)
+  assert.deepEqual(encuentros.get("heartgold")?.map(({ zona }) => zona), ["Peña"])
+  assert.deepEqual([...imagenesZona], [["Peña", "Zona Safari Peña HGSS.png"]])
+})
+
+test("solo cuenta una foto anterior a la primera entrada de cada zona", () => {
+  const imagenesZona = new Map<string, string>()
+  const wikitexto = `== Pokémon ==
+=== Interior ===
+;Sótano
+[[File:Foto sótano.png|thumb]]
+${tablaZubat}
+;Entrada
+${tablaZubat}
+[[Imagen:Foto tardía.png]]
+${tablaZubat}
+;Salida
+${tablaZubat}`
+  const encuentros = leerEncuentros(wikitexto, contexto("Cueva Granito", "hoenn"), imagenesZona)
+  assert.deepEqual(encuentros.get("rubi")?.map(({ zona }) => zona), [
+    "Interior · Sótano", "Interior · Entrada", "Interior · Entrada", "Interior · Salida",
+  ])
+  assert.deepEqual([...imagenesZona], [["Interior · Sótano", "Foto sótano.png"]])
+})
+
+test("una zona solo toma fotos de su propia subsección de encuentros", () => {
+  for (const marca of ["=== Entrada ===", ";Entrada"]) {
+    for (const foto of ["", "[[Archivo:Foto de encuentros.png|thumb]]"]) {
+      const imagenesZona = new Map<string, string>()
+      const wikitexto = `== Descripción ==
+${marca}
+[[Archivo:Foto de descripción.png|thumb]]
+== Pokémon ==
+${marca}
+${foto}
+${tablaZubat}`
+      const encuentros = leerEncuentros(wikitexto, contexto("Cueva Granito", "hoenn"), imagenesZona)
+      assert.deepEqual(encuentros.get("rubi")?.map(({ zona }) => zona), ["Entrada"])
+      assert.deepEqual([...imagenesZona], foto ? [["Entrada", "Foto de encuentros.png"]] : [])
+    }
+  }
+})
+
+test("la generación no forma parte de la zona del enjambre", () => {
+  const wikitexto = `== Pokémon ==
+=== Segunda generación ===
+==== Enjambre de Qwilfish ====
+{{TP/Encabezado/Pescando}}
+{{TP/Entrada OPC|Qwilfish|Sí|Sí|Sí|10|50%}}`
+  const encuentros = leerEncuentros(wikitexto, contexto("Ruta 32", "johto"))
+  assert.deepEqual(encuentros.get("oro")?.map(({ zona }) => zona), ["Enjambre de Qwilfish"])
+})
+
+test("las etiquetas de generación y de juego no crean zonas ni limitan la tabla", () => {
+  const tabla = `{{TP/Encabezado/Pokémon especiales}}
+{{TP/Entrada DPPt|Cresselia|Sí|Sí|Sí|50|Solo uno}}`
+  const ctx = contexto("Isla Plenilunio", "sinnoh")
+  for (const etiqueta of ["Cuarta generación", "Pokémon Diamante"]) {
+    const encuentros = leerEncuentros(`== Pokémon ==\n;${etiqueta}\n${tabla}`, ctx)
+    assert.deepEqual([...encuentros.keys()], ctx.juegosDelLugar)
+    for (const filas of encuentros.values()) {
+      assert.deepEqual(filas.map(({ nombre }) => nombre), ["Cresselia"])
+      assert.equal(Object.hasOwn(filas[0], "zona"), false)
+    }
+  }
+})
+
+test("las etiquetas de zona persisten tras la prosa y hasta la siguiente etiqueta", () => {
+  const wikitexto = `== Pokémon ==
+=== Tercera generación ===
+;Sureste (entrada)
+Esta zona requiere la bici carrera.
+${tablaZubat}
+;Suroeste
+${tablaZubat}`
+  const encuentros = leerEncuentros(wikitexto, contexto("Zona Safari (Hoenn)", "hoenn"))
+  assert.deepEqual(encuentros.get("rubi")?.map(({ zona }) => zona), ["Sureste (entrada)", "Suroeste"])
+})
+
+test("las cabeceras anidadas forman una zona de fuera a dentro", () => {
+  const wikitexto = `== Pokémon ==
+=== En el interior ===
+==== Primer piso ====
+{{TP/Encabezado/Caminando}}
+{{TP/Entrada DPPt|Zubat|Sí|Sí|Sí|10|50%}}`
+  const encuentros = leerEncuentros(wikitexto, contexto("Monte Corona", "sinnoh"))
+  assert.deepEqual(encuentros.get("diamante")?.map(({ zona }) => zona), ["En el interior · Primer piso"])
+})
+
+test("un encuentro sin subtítulo ni etiqueta omite la clave zona", () => {
+  const encuentros = leerEncuentros(`== Pokémon ==\n${tablaZubat}`, contexto("Ruta 104", "hoenn"))
+  const filas = encuentros.get("rubi")
+  assert.equal(filas?.length, 1)
+  assert.equal(Object.hasOwn(filas![0], "zona"), false)
+})
+
+test("el título de zona conserva el texto de un enlace wiki", () => {
+  const encuentros = leerEncuentros(`==== [[Sótano]] 1 ====\n${tablaZubat}`, contexto("Cueva Granito", "hoenn"))
+  assert.deepEqual(encuentros.get("rubi")?.map(({ zona }) => zona), ["Sótano 1"])
+})
+
+test("la etiqueta se limpia, se añade al subtítulo y termina en la próxima cabecera", () => {
+  const wikitexto = `== Pokémon ==
+=== Entrada ===
+;''[[camino|sendero]]''  alto {{ja|texto}} :
+{{#if:1|
+;Etiqueta dentro de una plantilla
+}}
+${tablaZubat}
+==== '''Pokémon''' ====
+${tablaZubat}`
+  const encuentros = leerEncuentros(wikitexto, contexto("Cueva Granito", "hoenn"))
+  assert.deepEqual(encuentros.get("rubi")?.map(({ zona }) => zona), ["Entrada · Sendero alto", "Entrada"])
+})
+
 test("Interior reparte Zubat según las columnas Sí/No de la plantilla", () => {
   const ctx = contexto("Interior", "hoenn")
   const encuentros = leerEncuentros(`=== Interior ===\n${tablaZubat}`, ctx)

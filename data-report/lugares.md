@@ -34,7 +34,7 @@ Lugares: 592
 | plata | 35 | 48 | 433 | 76 |
 | cristal | 61 | 23 | 433 | 75 |
 | rubi | 69 | 0 | 454 | 69 |
-| zafiro | 16 | 53 | 454 | 69 |
+| zafiro | 17 | 52 | 454 | 69 |
 | esmeralda | 38 | 43 | 454 | 57 |
 | rojofuego | 45 | 2 | 503 | 42 |
 | verdehoja | 35 | 12 | 503 | 42 |
@@ -1146,7 +1146,7 @@ Lugares: 592
 - Ruleta Batalla: Ilustración de la Ruleta Batalla.png
 - Sala Batalla: Ilustración de la Sala Batalla.png
 
-## Otros avisos (120)
+## Otros avisos (140)
 
 - Anticuario (Galería Unión): sin infobox
 - Auditorio Pokémon: sin infobox
@@ -1249,6 +1249,26 @@ Lugares: 592
 - Tienda de bicis (Sinnoh): sin infobox
 - Tienda Pokémon: sin infobox
 - Tómbola (Galería Unión): sin infobox
+- Zona Safari (Johto): pesca en Pantano, Magikarp, caña vieja (Alta): niveles distintos (WikiDex 12–14, PokeAPI 12–15)
+- Zona Safari (Johto): pesca en Pantano, Poliwhirl, caña vieja (2 bloques agua): niveles distintos (WikiDex 17–18, PokeAPI 17–17)
+- Zona Safari (Johto): pesca en Pantano, Corphish, caña buena (10 bloques agua): niveles distintos (WikiDex 26–28, PokeAPI 26–26)
+- Zona Safari (Johto): pesca en Pantano, Gyarados, caña super (6 bloques agua): niveles distintos (WikiDex 45–48, PokeAPI 44–45)
+- Zona Safari (Johto): pesca en Laguna, Krabby, caña vieja (2 bloques agua): niveles distintos (WikiDex 17–18, PokeAPI 17–17)
+- Zona Safari (Johto): pesca en Laguna, Kingler, caña buena (3 bloques agua): umbral distinto en PokeAPI, se usa el hueco de 5 bloques de agua
+- Zona Safari (Johto): pesca en Laguna, Kingler, caña buena (3 bloques agua): niveles distintos (WikiDex 26–27, PokeAPI 26–26)
+- Zona Safari (Johto): pesca en Laguna, Corphish, caña super (15 bloques agua): niveles distintos (WikiDex 46–48, PokeAPI 46–46)
+- Zona Safari (Johto): pesca en Lagos, Goldeen, caña vieja (4 bloques agua): umbral distinto en PokeAPI, se usa el hueco de 2 bloques de agua
+- Zona Safari (Johto): pesca en Lagos, Seaking, caña vieja (10 bloques agua): umbral distinto en PokeAPI, se usa el hueco de 3 bloques de agua
+- Zona Safari (Johto): pesca en Lagos, Dragonair, caña super (20 bloques agua): niveles distintos (WikiDex 42–45, PokeAPI 45–45)
+- Zona Safari (Johto): pesca en Parterre, Magikarp, caña vieja (Alta): niveles distintos (WikiDex 13–17, PokeAPI 12–15)
+- Zona Safari (Johto): pesca en Parterre, Poliwhirl, caña vieja (2 bloques agua): niveles distintos (WikiDex 15–16, PokeAPI 15–15)
+- Zona Safari (Johto): pesca en Parterre, Gyarados, caña super (10 bloques agua): niveles distintos (WikiDex 42–45, PokeAPI 42–42)
+- Zona Safari (Johto): pesca en Albufera, Magikarp, caña vieja (Alta): niveles distintos (WikiDex 12–15, PokeAPI 5–14)
+- Zona Safari (Johto): pesca en Albufera, Poliwhirl, caña buena (Alta): niveles distintos (WikiDex 22–25, PokeAPI 24–25)
+- Zona Safari (Johto): pesca en Albufera, Poliwhirl, caña super (Alta): niveles distintos (WikiDex 35–38, PokeAPI 7–37)
+- Zona Safari (Johto): pesca en Albufera, Poliwag, caña vieja (2 bloques agua): niveles distintos (WikiDex 16–18, PokeAPI 16–16)
+- Zona Safari (Johto): pesca en Albufera, Gyarados, caña buena (3 bloques agua): niveles distintos (WikiDex 26–29, PokeAPI 26–26)
+- Zona Safari (Johto): pesca en Albufera, Barboach, caña super (4 bloques agua): niveles distintos (WikiDex 42–45, PokeAPI 42–42)
 - Zona Safari (Kanto): encuentro sin método para «Nidoran♀»
 - Zona Safari (Kanto): encuentro sin método para «Nidorina»
 - Zona Safari (Kanto): encuentro sin método para «Nidoran♂»

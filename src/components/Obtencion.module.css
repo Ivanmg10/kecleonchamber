@@ -1,4 +1,7 @@
-.lista { list-style:none; margin:0; padding:0; display:grid; gap:6px }
+.lista {
+  list-style:none; margin:0; padding:0; display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr)); gap:6px;
+}
 .lista li {
   display:grid; grid-template-columns:44px minmax(0,1fr) fit-content(30%); align-items:center; gap:12px;
   min-height:60px; padding:8px 16px 8px 8px; border:1px solid var(--rule);

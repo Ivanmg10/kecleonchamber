@@ -1,7 +1,8 @@
 import assert from "node:assert/strict"
 import { test } from "node:test"
+import type { Encuentro } from "@data/tipos"
 import { indiceLugares, lugaresPorSlug, slugDeLugar } from "./datos"
-import { bandaMetodo, enlaceObjeto, lugarDeObtencion, lugaresDe, numeroRuta, resumenEncuentro } from "./lugar"
+import { bandaMetodo, enlaceObjeto, lugarDeObtencion, lugaresDe, numeroRuta, zonasEncuentro } from "./lugar"
 
 test("Esmeralda empieza por la Ruta 101", () => {
   const [grupo] = lugaresDe(indiceLugares(), "esmeralda")
@@ -24,11 +25,100 @@ test("cada familia de encuentros tiene su banda", () => {
   assert.equal(bandaMetodo("caminando"), null)
 })
 
-test("resumenEncuentro omite datos vacíos y abrevia los niveles numéricos", () => {
-  assert.deepEqual(resumenEncuentro("30 %", "12 - 14"), ["30 %", "nv. 12 - 14"])
-  assert.deepEqual(resumenEncuentro("---", "5"), ["nv. 5"])
-  assert.deepEqual(resumenEncuentro("10 %", "El mismo que el intercambiado"), ["10 %", "El mismo que el intercambiado"])
-  assert.deepEqual(resumenEncuentro("", ""), [])
+function encuentro(zona?: string, nombre = "Rattata"): Encuentro {
+  return {
+    slug: null, nombre, metodo: "hierba", momento: null, cana: null, nivel: null,
+    nivelTexto: "4", porcentaje: 20, porcentajeTexto: "20 %", condicion: null, zona,
+  }
+}
+
+test("los encuentros sin zona mantienen los bloques por método", () => {
+  assert.equal(zonasEncuentro([encuentro(), encuentro()], "Ruta 32"), null)
+})
+
+test("los encuentros de una sola zona muestran su tarjeta", () => {
+  const zona = "En la Torre de Game Freak"
+  const filas = [encuentro(zona), encuentro(zona, "Zorua")]
+  assert.deepEqual(zonasEncuentro(filas, "Ciudad Porcelana"), [{ zona, clave: zona, filas, ancha: false }])
+})
+
+test("las filas sin zona van primero con el nombre del lugar", () => {
+  const enjambre = encuentro("Enjambre de Qwilfish", "Qwilfish")
+  const ruta = encuentro()
+  assert.deepEqual(zonasEncuentro([enjambre, ruta], "Ruta 32"), [
+    { zona: "Ruta 32", clave: null, filas: [ruta], ancha: false },
+    { zona: "Enjambre de Qwilfish", clave: enjambre.zona, filas: [enjambre], ancha: false },
+  ])
+})
+
+test("las zonas y sus filas conservan el orden de aparición", () => {
+  const primero = encuentro("Peña")
+  const segundo = encuentro("Bosque")
+  const tercero = encuentro("Peña", "Geodude")
+  assert.deepEqual(zonasEncuentro([primero, segundo, tercero], "Zona Safari"), [
+    { zona: "Peña", clave: "Peña", filas: [primero, tercero], ancha: false },
+    { zona: "Bosque", clave: "Bosque", filas: [segundo], ancha: false },
+  ])
+})
+
+test("las zonas anidadas pierden solo el primer tramo cuando lo comparten", () => {
+  const zonas = ["En el interior · Primer piso", "En el interior · Segundo piso · Sima", "En el exterior"]
+  assert.deepEqual(zonasEncuentro(zonas.map(zona => encuentro(zona)), "Monte Corona")?.map(({ zona, clave }) => [zona, clave]), [
+    ["Primer piso", zonas[0]], ["Segundo piso · Sima", zonas[1]], ["En el exterior", zonas[2]],
+  ])
+})
+
+test("una sola zona anidada conserva su nombre completo aunque se repita", () => {
+  const zona = "Manada de Slowpoke · En toda la cueva"
+  const filas = [encuentro(zona), encuentro(zona, "Slowpoke")]
+  const otrasEdiciones = [encuentro(zona), encuentro("Planta baja (entrada)")]
+  assert.deepEqual(zonasEncuentro(filas, "Monte Mortero", [...filas, ...otrasEdiciones]), [
+    { zona, clave: zona, filas, ancha: false },
+  ])
+})
+
+test("las zonas anidadas con primeros tramos distintos muestran sus nombres completos", () => {
+  const zonas = ["Manada de Marill · Planta baja (entrada)", "Manada de Slowpoke · En toda la cueva"]
+  const filas = zonas.map(zona => encuentro(zona))
+  assert.deepEqual(zonasEncuentro(filas, "Monte Mortero")?.map(({ zona }) => zona), zonas)
+  assert.deepEqual(zonasEncuentro([filas[1]], "Monte Mortero", filas), [
+    { zona: zonas[1], clave: zonas[1], filas: [filas[1]], ancha: false },
+  ])
+})
+
+test("la tarjeta principal ocupa todo el ancho con 28 de 33 encuentros", () => {
+  const filas = [
+    ...Array.from({ length: 28 }, () => encuentro()),
+    ...Array.from({ length: 5 }, () => encuentro("Enjambre de Qwilfish", "Qwilfish")),
+  ]
+  assert.deepEqual(zonasEncuentro(filas, "Ruta 32")?.map(({ zona, ancha }) => [zona, ancha]), [
+    ["Ruta 32", true],
+    ["Enjambre de Qwilfish", false],
+  ])
+})
+
+test("doce zonas de 22 a 40 encuentros caben en las columnas del lugar", () => {
+  const cantidades = [22, 23, 24, 25, 26, 28, 30, 32, 34, 36, 38, 40]
+  const filas = cantidades.flatMap((cantidad, i) =>
+    Array.from({ length: cantidad }, () => encuentro(`Zona ${i + 1}`)))
+  assert.deepEqual(zonasEncuentro(filas, "Zona Safari")?.map(({ ancha }) => ancha), cantidades.map(() => false))
+})
+
+test("una zona con 30 de 300 encuentros cabe en una columna", () => {
+  const filas = [
+    ...Array.from({ length: 30 }, () => encuentro("Peña")),
+    ...Array.from({ length: 270 }, () => encuentro("Prado")),
+  ]
+  assert.deepEqual(zonasEncuentro(filas, "Zona Safari")?.map(({ ancha }) => ancha), [false, true])
+})
+
+test("el ancho de zona requiere superar tanto 24 filas como la mitad del total", () => {
+  const filas = (pena: number, prado: number) => [
+    ...Array.from({ length: pena }, () => encuentro("Peña")),
+    ...Array.from({ length: prado }, () => encuentro("Prado")),
+  ]
+  assert.deepEqual(zonasEncuentro(filas(24, 1), "Zona Safari")?.map(({ ancha }) => ancha), [false, false])
+  assert.deepEqual(zonasEncuentro(filas(25, 25), "Zona Safari")?.map(({ ancha }) => ancha), [false, false])
 })
 
 test("los enlaces de objeto respetan el catálogo de MT del juego", () => {
