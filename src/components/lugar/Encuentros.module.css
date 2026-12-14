@@ -72,6 +72,7 @@
 .cana { flex: none }
 
 @media (max-width: 620px), (max-height: 480px) {
+  .tramos { display: grid; gap: 8px }
   .metodos { columns: auto; display: grid; gap: 8px }
   .zonaAncha > .metodosZona { columns: auto }
   .metodo, .zona { margin: 0; padding: 8px }

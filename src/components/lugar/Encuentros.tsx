@@ -1,14 +1,15 @@
 import Link from "next/link"
-import { Fragment } from "react"
+import { Fragment, type ReactNode } from "react"
 import type { Encuentro } from "@data/tipos"
 import Bloque from "@/components/Bloque"
 import Icono from "@/components/Icono"
 import Sprite from "@/components/Sprite"
 import { indicePorSlug } from "@/lib/datos"
 import { nombreJuego, type ClaveJuego } from "@/lib/juegos"
-import { bandaMetodo, FILAS_METODO_LARGO, gruposEncuentro, zonasEncuentro } from "@/lib/lugar"
+import { bandaMetodo, FILAS_METODO_LARGO, gruposEncuentro, tramos, zonasEncuentro } from "@/lib/lugar"
 import { CANAS, METODOS_ENCUENTRO, MOMENTOS } from "@/lib/nombres"
 import { iconoMenu, iconoObjeto } from "@/lib/sprites"
+import ColumnasCentradas from "./ColumnasCentradas"
 import FotoZona from "./FotoZona"
 import s from "./Encuentros.module.css"
 
@@ -85,53 +86,67 @@ export default function Encuentros({ encuentros, encuentrosDelLugar, juego, nomb
   imagenesZona?: Record<string, string>
 }) {
   const zonas = zonasEncuentro(encuentros, nombreLugar, encuentrosDelLugar)
+  const lista: { ancho: boolean; nodo: ReactNode }[] = zonas ? zonas.map(({ zona, clave, filas, ancha }, i) => {
+    const id = `enc-z${i}`
+    const foto = clave !== null && imagenesZona && Object.hasOwn(imagenesZona, clave) ? imagenesZona[clave] : null
+    return {
+      ancho: ancha,
+      nodo: (
+        <section key={id} className={ancha ? `${s.zona} ${s.zonaAncha}` : s.zona} aria-labelledby={id}>
+          <h3 id={id} className={s.cab}>
+            {foto ? <FotoZona nombre={zona} src={foto} /> : zona}
+            <span className={s.n}>{filas.length}<span className="vh"> encuentros</span></span>
+          </h3>
+          <div className={s.metodosZona}>
+            {gruposEncuentro(filas).map(({ metodo, filas: filasMetodo }) => {
+              const { icono, texto } = METODOS_ENCUENTRO[metodo]
+              const banda = bandaMetodo(metodo)
+              const largo = ancha && filasMetodo.length > FILAS_METODO_LARGO
+              const idMetodo = `${id}-${metodo}`
+              return (
+                <div key={metodo} className={[s.bandaMetodo, banda && s[banda], largo && s.largo].filter(Boolean).join(" ")}
+                  role="group" aria-labelledby={idMetodo}>
+                  <h4 id={idMetodo} className={s.subMetodo}>
+                    <Icono nombre={icono} />{texto}
+                    <span className={s.n}>{filasMetodo.length}<span className="vh"> encuentros</span></span>
+                  </h4>
+                  <FilasMetodo filas={filasMetodo} juego={juego} largo={largo} />
+                </div>
+              )
+            })}
+          </div>
+        </section>
+      ),
+    }
+  }) : gruposEncuentro(encuentros).map(({ metodo, filas }) => {
+    const { icono, texto } = METODOS_ENCUENTRO[metodo]
+    const banda = bandaMetodo(metodo)
+    const largo = filas.length > FILAS_METODO_LARGO
+    const id = `enc-${metodo}`
+    return {
+      ancho: largo,
+      nodo: (
+        <section key={metodo} className={[s.metodo, banda && s[banda], largo && s.largo].filter(Boolean).join(" ")}
+          aria-labelledby={id}>
+          <h3 id={id} className={s.cab}>
+            <Icono nombre={icono} />{texto}
+            <span className={s.n}>{filas.length}<span className="vh"> encuentros</span></span>
+          </h3>
+          <FilasMetodo filas={filas} juego={juego} largo={largo} />
+        </section>
+      ),
+    }
+  })
+
   return (
     <Bloque titulo={`Encuentros en ${nombreJuego(juego)}`}>
-      <div className={s.metodos}>
-        {zonas ? zonas.map(({ zona, clave, filas, ancha }, i) => {
-          const id = `enc-z${i}`
-          const foto = clave !== null && imagenesZona && Object.hasOwn(imagenesZona, clave) ? imagenesZona[clave] : null
-          return (
-            <section key={id} className={ancha ? `${s.zona} ${s.zonaAncha}` : s.zona} aria-labelledby={id}>
-              <h3 id={id} className={s.cab}>
-                {foto ? <FotoZona nombre={zona} src={foto} /> : zona}
-                <span className={s.n}>{filas.length}<span className="vh"> encuentros</span></span>
-              </h3>
-              <div className={s.metodosZona}>
-                {gruposEncuentro(filas).map(({ metodo, filas: filasMetodo }) => {
-                  const { icono, texto } = METODOS_ENCUENTRO[metodo]
-                  const banda = bandaMetodo(metodo)
-                  const largo = ancha && filasMetodo.length > FILAS_METODO_LARGO
-                  const idMetodo = `${id}-${metodo}`
-                  return (
-                    <div key={metodo} className={[s.bandaMetodo, banda && s[banda], largo && s.largo].filter(Boolean).join(" ")}
-                      role="group" aria-labelledby={idMetodo}>
-                      <h4 id={idMetodo} className={s.subMetodo}>
-                        <Icono nombre={icono} />{texto}
-                        <span className={s.n}>{filasMetodo.length}<span className="vh"> encuentros</span></span>
-                      </h4>
-                      <FilasMetodo filas={filasMetodo} juego={juego} largo={largo} />
-                    </div>
-                  )
-                })}
-              </div>
-            </section>
-          )
-        }) : gruposEncuentro(encuentros).map(({ metodo, filas }) => {
-          const { icono, texto } = METODOS_ENCUENTRO[metodo]
-          const banda = bandaMetodo(metodo)
-          const largo = filas.length > FILAS_METODO_LARGO
-          const id = `enc-${metodo}`
-          return (
-            <section key={metodo} className={[s.metodo, banda && s[banda], largo && s.largo].filter(Boolean).join(" ")}
-              aria-labelledby={id}>
-              <h3 id={id} className={s.cab}>
-                <Icono nombre={icono} />{texto}
-                <span className={s.n}>{filas.length}<span className="vh"> encuentros</span></span>
-              </h3>
-              <FilasMetodo filas={filas} juego={juego} largo={largo} />
-            </section>
-          )
+      <div className={s.tramos}>
+        {tramos(lista, (e) => e.ancho).map(({ ancho, items }, i) => {
+          const nodos = items.map(({ nodo }) => nodo)
+          const key = `t${i}`
+          return ancho
+            ? <Fragment key={key}>{nodos}</Fragment>
+            : <ColumnasCentradas key={key} className={s.metodos}>{nodos}</ColumnasCentradas>
         })}
       </div>
     </Bloque>

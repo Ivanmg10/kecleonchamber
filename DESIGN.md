@@ -336,7 +336,7 @@ Todo cumple AA. Los puntos de tipo de 10px de la Pokédex llevan un borde interi
 - **Facetas:** fila de píldoras bajo la barra (`padding: 12px 24px`). A ≤ 760px es una fila con scroll horizontal sin barra; en compañero se ocultan.
 - **Ficha de Pokémon, de arriba abajo:** cabecera → evolución y características lado a lado (`2fr | 1fr` a ≥ 1301px; apiladas por debajo) → obtención en tu edición → movimientos en tu edición (por nivel, MT y MO, huevo, tutor) → pie de fuentes.
 - **Ficha de lugar:** cabecera con la imagen del lugar → encuentros → entrenadores → objetos (por zonas: Sur, Norte) → pie.
-- **Rejillas de tarjetas.** `repeat(auto-fill, minmax(min(N, 100%), 1fr))` con N = 360 (MT/MO), 330 (movimientos), 320 (obtención), 300 (entrenadores, grupos huevo), 280 (fichas de evento, apariciones de un oscuro), 260 (Pokédex, padres), 240 (tiendas), 220 (objetos), 190 (lugares), 180 (Pokémon que aprenden), 96 (rutas), 76 (capturas). Hueco de 6–8px en listas densas y 12px en tarjetas. Los encuentros y los oscuros del lugar fluyen en columnas de 340px mediante `columns`.
+- **Rejillas de tarjetas.** `repeat(auto-fill, minmax(min(N, 100%), 1fr))` con N = 520 (cadenas de «Hace evolucionar» en la página de objeto, 24px de hueco), 360 (MT/MO), 330 (movimientos), 320 (obtención), 300 (entrenadores, grupos huevo), 280 (fichas de evento, apariciones de un oscuro), 260 (Pokédex, padres), 240 (tiendas), 220 (objetos), 190 (lugares), 180 (Pokémon que aprenden), 96 (rutas), 76 (capturas). Hueco de 6–8px en listas densas y 12px en tarjetas. Los encuentros y los oscuros del lugar fluyen en columnas de 340px mediante `columns`; si no llenan el ancho, el grupo se centra y el título sigue a la izquierda (`ColumnasCentradas`). Un método largo o una zona ancha ocupa todo el ancho y parte las columnas en tramos: las tarjetas de encima y de debajo se centran cada grupo por su cuenta.
 
 ### Espaciado
 
@@ -484,6 +484,7 @@ Un movimiento es una tarjeta teñida de su tipo con el símbolo de su clase en g
 - **Bloque de 520px a menos de 860px.** Las cadenas de tres etapas usan tarjetas y flechas de 150px de alto, sprites de 64px, 10px de relleno lateral en las flechas y condiciones de hasta 90px a 11px. Las de dos etapas conservan el formato de escritorio cuando cabe.
 - **Bloque de menos de 520px.** Las cadenas bajan en vertical, con flechas giradas 90° y condiciones justo encima de cada Pokémon. Las ramas se reparten en una rejilla con columnas de hasta 150px y 8px de separación. Las tarjetas de cada etapa se igualan en altura y los sprites miden 64px. Las cadenas se ajustan al ancho del bloque sin desplazamiento lateral.
 - **Cinco ramas o más: estrella.** Con un bloque de 636px o más, las ramas rodean la forma base a 210px de radio en un lienzo de 620×600, con rayos punteados en `--rule` y las condiciones debajo de las tarjetas. Por debajo de 636px, la forma base ocupa toda la primera fila y las ramas forman una rejilla de dos columnas con las condiciones encima y las tarjetas alineadas abajo. Los sprites miden 64px en ambos formatos.
+- **Página de objeto.** Cada línea que el objeto hace evolucionar es una cadena aparte en una rejilla de celdas de 520px como mínimo; `.evo` necesita que su padre le dé ancho (bloque o celda de grid), porque `container-type` anula su ancho natural.
 
 ### Características
 

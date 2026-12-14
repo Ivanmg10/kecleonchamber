@@ -1,3 +1,4 @@
+/* container-type: inline-size anula el ancho natural de .evo: su padre tiene que darle ancho (bloque o celda de grid). Como hijo de flex sin ancho se encoge a 0. */
 .evo { container-type:inline-size; min-width:0; padding:10px 8px 16px; margin:-10px -8px 0 }
 .fila {
   --alto:216px; --sprite:128px; --flecha-padding:30px; --condicion-ancho:150px; --condicion-texto:12px;

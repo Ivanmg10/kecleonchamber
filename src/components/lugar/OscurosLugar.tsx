@@ -5,6 +5,7 @@ import Sprite from "@/components/Sprite"
 import { nombreJuego } from "@/lib/juegos"
 import { oscurosPorEntrenador, type FilaOscuroLugar, type JuegoOscuros } from "@/lib/oscuros"
 import { iconoMenu } from "@/lib/sprites"
+import ColumnasCentradas from "./ColumnasCentradas"
 import s from "./OscurosLugar.module.css"
 
 export default function OscurosLugar({ filas, juego, nombreLugar }: {
@@ -14,7 +15,7 @@ export default function OscurosLugar({ filas, juego, nombreLugar }: {
   const visibles = bloques.reduce((total, { filas }) => total + filas.length, 0)
   return (
     <Bloque titulo="Pokémon oscuros" cuenta={`${visibles} en ${nombreJuego(juego)}`}>
-      <div className={s.metodos}>
+      <ColumnasCentradas className={s.metodos}>
         {bloques.map(({ entrenador, donde, filas }, i) => {
           const id = `osc-entrenador-${i}`
           return (
@@ -51,7 +52,7 @@ export default function OscurosLugar({ filas, juego, nombreLugar }: {
             </section>
           )
         })}
-      </div>
+      </ColumnasCentradas>
     </Bloque>
   )
 }

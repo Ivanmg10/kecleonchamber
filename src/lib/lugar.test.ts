@@ -2,7 +2,7 @@ import assert from "node:assert/strict"
 import { test } from "node:test"
 import type { Encuentro } from "@data/tipos"
 import { indiceLugares, lugaresPorSlug, slugDeLugar } from "./datos"
-import { bandaMetodo, enlaceObjeto, lugarDeObtencion, lugaresDe, numeroRuta, zonasEncuentro } from "./lugar"
+import { bandaMetodo, enlaceObjeto, lugarDeObtencion, lugaresDe, numeroRuta, tramos, zonasEncuentro } from "./lugar"
 
 test("Esmeralda empieza por la Ruta 101", () => {
   const [grupo] = lugaresDe(indiceLugares(), "esmeralda")
@@ -31,6 +31,20 @@ function encuentro(zona?: string, nombre = "Rattata"): Encuentro {
     nivelTexto: "4", porcentaje: 20, porcentajeTexto: "20 %", condicion: null, zona,
   }
 }
+
+test("tramos agrupa consecutivos por ancho", () => {
+  const esAncho = (item: string) => item.startsWith("A")
+  assert.deepEqual(tramos([], esAncho), [])
+  assert.deepEqual(tramos(["c1", "c2"], esAncho), [
+    { ancho: false, items: ["c1", "c2"] },
+  ])
+  assert.deepEqual(tramos(["c1", "A1", "c2", "c3", "A2", "A3"], esAncho), [
+    { ancho: false, items: ["c1"] },
+    { ancho: true, items: ["A1"] },
+    { ancho: false, items: ["c2", "c3"] },
+    { ancho: true, items: ["A2", "A3"] },
+  ])
+})
 
 test("los encuentros sin zona mantienen los bloques por método", () => {
   assert.equal(zonasEncuentro([encuentro(), encuentro()], "Ruta 32"), null)
