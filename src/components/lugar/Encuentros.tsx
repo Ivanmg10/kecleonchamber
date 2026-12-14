@@ -9,6 +9,7 @@ import { nombreJuego, type ClaveJuego } from "@/lib/juegos"
 import { bandaMetodo, FILAS_METODO_LARGO, gruposEncuentro, zonasEncuentro } from "@/lib/lugar"
 import { CANAS, METODOS_ENCUENTRO, MOMENTOS } from "@/lib/nombres"
 import { iconoMenu, iconoObjeto } from "@/lib/sprites"
+import ColumnasCentradas from "./ColumnasCentradas"
 import FotoZona from "./FotoZona"
 import s from "./Encuentros.module.css"
 
@@ -87,7 +88,7 @@ export default function Encuentros({ encuentros, encuentrosDelLugar, juego, nomb
   const zonas = zonasEncuentro(encuentros, nombreLugar, encuentrosDelLugar)
   return (
     <Bloque titulo={`Encuentros en ${nombreJuego(juego)}`}>
-      <div className={s.metodos}>
+      <ColumnasCentradas className={s.metodos}>
         {zonas ? zonas.map(({ zona, clave, filas, ancha }, i) => {
           const id = `enc-z${i}`
           const foto = clave !== null && imagenesZona && Object.hasOwn(imagenesZona, clave) ? imagenesZona[clave] : null
@@ -133,7 +134,7 @@ export default function Encuentros({ encuentros, encuentrosDelLugar, juego, nomb
             </section>
           )
         })}
-      </div>
+      </ColumnasCentradas>
     </Bloque>
   )
 }
