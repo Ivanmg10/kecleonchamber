@@ -1,10 +1,12 @@
-.metodos, .zonaAncha > .metodosZona { columns: 340px; column-gap: 12px }
+.metodos, .zonaAncha > .metodosZona { columns: 340px; column-gap: 20px }
 .metodo, .zona {
-  break-inside: avoid; margin: 0 0 12px; border: 1px solid var(--rule);
+  break-inside: avoid; margin: 0 0 20px; border: 1px solid var(--rule);
   border-radius: var(--r); background: var(--banda, var(--panel));
 }
 .zona { background: var(--panel) }
+.metodosZona { padding-top: 8px }
 .bandaMetodo { break-inside: avoid; background: var(--banda, transparent) }
+.bandaMetodo:not(:last-child) { margin-bottom: 8px }
 .zona:where(:not(.zonaAncha)) > .metodosZona > .bandaMetodo:last-child { border-radius: 0 0 var(--r) var(--r) }
 .m-hierba { --banda: var(--m-hierba) }
 .m-surf { --banda: var(--m-surf) }
@@ -14,7 +16,7 @@
 .largo, .zonaAncha { column-span: all }
 .largo .filas { columns: 340px; column-gap: 0; column-rule: 1px solid var(--rule) }
 .largo .filas > li { break-inside: avoid }
-.largo .sub, .largo .subMetodo { break-after: avoid }
+.largo .subMetodo { break-after: avoid }
 
 .metodo > .cab, .zona > .cab {
   display: flex; align-items: center; gap: 8px; min-height: 44px; margin: 0; padding: 6px 12px;
@@ -24,11 +26,27 @@
 .cab :global(.ic), .subMetodo :global(.ic) { flex-shrink: 0 }
 .n { margin-left: auto; font: 400 12px var(--mono); color: var(--mut) }
 
+.fotoZona { position: relative; min-width: 0 }
+.nombreConFoto {
+  padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: start;
+  overflow-wrap: anywhere; text-decoration: underline dotted; text-underline-offset: .2em;
+}
+.popFoto {
+  position: absolute; z-index: 1; inset-inline-start: 0; top: 100%;
+  width: max-content; max-width: min(240px, calc(100vw - 64px));
+  background: var(--panel2); border: 1px solid var(--rule); border-radius: var(--r);
+  overflow: hidden; box-shadow: 0 8px 24px rgb(0 0 0 / .35);
+}
+.popFoto img { display: block; max-width: 100%; height: auto }
+
 .bandaMetodo > .subMetodo {
   display: flex; align-items: center; gap: 8px; min-height: 36px; margin: 0; padding: 4px 12px;
   font: 600 14px var(--text); background: var(--banda, var(--panel2));
   border-bottom: 1px solid var(--rule); overflow-wrap: anywhere;
 }
+
+.leyendaCanas { margin: 0; padding: 4px 12px; font-size: 12px; color: var(--mut); break-after: avoid }
+.leyendaCanas > span { display: inline-flex; align-items: center; gap: 4px; vertical-align: middle }
 
 .filas { margin: 0; padding: 0; list-style: none }
 .titulos, .filas > li { display: grid; align-items: center; column-gap: 10px; padding: 2px 10px }
@@ -47,11 +65,11 @@
 .lv { grid-area: 1 / 2; font: 13px var(--mono); color: var(--mut); overflow-wrap: anywhere }
 .nv { display: none }
 .largo .nv { display: block }
-.pr { grid-area: 1 / 3; font-weight: 600; overflow-wrap: anywhere }
-.sub {
-  margin: 0; padding: 6px 10px; background: var(--panel2); font: 600 12px var(--mono);
-  color: var(--mut); border-bottom: 1px solid var(--rule);
+.pr {
+  grid-area: 1 / 3; display: flex; align-items: center; gap: 6px;
+  font-weight: 600; overflow-wrap: anywhere;
 }
+.cana { flex: none }
 
 @media (max-width: 620px), (max-height: 480px) {
   .metodos { columns: auto; display: grid; gap: 8px }
@@ -60,9 +78,11 @@
   .largo .filas { columns: auto; column-gap: 6px; column-rule: none }
   .titulos { display: none }
   .metodo > .cab, .zona > .cab {
-    min-height: 0; padding: 0; margin: 0 0 6px; gap: 6px; font-weight: 600;
+    min-height: 0; padding: 0; gap: 6px; font-weight: 600;
     background: none; border: 0;
   }
+  .metodo > .cab { margin-bottom: 6px }
+  .metodo > .cab:has(+ .leyendaCanas) { margin-bottom: 0 }
   .filas {
     display: grid; grid-template-columns: repeat(auto-fill, minmax(min(150px, 100%), 1fr)); gap: 6px;
     container-type: inline-size; --celda: 150px; --hueco: 6px;
@@ -83,7 +103,9 @@
   .datos { display: block; grid-row: 2; overflow-wrap: anywhere }
   .esp small, .datos { font: 11px/1.3 var(--mono); color: var(--mut) }
   .lv, .pr { font: inherit; color: inherit }
+  .pr { display: inline }
+  .cana { position: relative; display: inline-block; margin-inline-end: 6px }
+  .cana > * { width: 20px; height: 20px }
   .nv, .largo .nv { display: inline }
   .lv::before { content: " ·\a0" }
-  .sub { padding: 0; margin: 6px 0 4px; background: none; border: 0 }
 }

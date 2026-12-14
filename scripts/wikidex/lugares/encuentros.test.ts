@@ -22,12 +22,54 @@ const tablaZubat = `{{TP/Encabezado/Caminando}}
 {{TP/Entrada RZE|Zubat|Sí|No|Sí|10|50%}}`
 
 test("una cabecera de nivel 3 bajo Pokémon aporta la zona", () => {
+  const imagenesZona = new Map<string, string>()
   const wikitexto = `== Pokémon ==
 === Peña ===
+[[Archivo:Zona Safari Peña HGSS.png|210px|thumb|Bloque [[Peña]].]]
+[[Imagen:Segunda foto.png|thumb]]
 {{TP/Encabezado/Caminando}}
 {{TP/Entrada HGSS|Zubat|Sí|Sí|10|50%}}`
-  const encuentros = leerEncuentros(wikitexto, contexto("Zona Safari (Johto)", "johto"))
+  const encuentros = leerEncuentros(wikitexto, contexto("Zona Safari (Johto)", "johto"), imagenesZona)
   assert.deepEqual(encuentros.get("heartgold")?.map(({ zona }) => zona), ["Peña"])
+  assert.deepEqual([...imagenesZona], [["Peña", "Zona Safari Peña HGSS.png"]])
+})
+
+test("solo cuenta una foto anterior a la primera entrada de cada zona", () => {
+  const imagenesZona = new Map<string, string>()
+  const wikitexto = `== Pokémon ==
+=== Interior ===
+;Sótano
+[[File:Foto sótano.png|thumb]]
+${tablaZubat}
+;Entrada
+${tablaZubat}
+[[Imagen:Foto tardía.png]]
+${tablaZubat}
+;Salida
+${tablaZubat}`
+  const encuentros = leerEncuentros(wikitexto, contexto("Cueva Granito", "hoenn"), imagenesZona)
+  assert.deepEqual(encuentros.get("rubi")?.map(({ zona }) => zona), [
+    "Interior · Sótano", "Interior · Entrada", "Interior · Entrada", "Interior · Salida",
+  ])
+  assert.deepEqual([...imagenesZona], [["Interior · Sótano", "Foto sótano.png"]])
+})
+
+test("una zona solo toma fotos de su propia subsección de encuentros", () => {
+  for (const marca of ["=== Entrada ===", ";Entrada"]) {
+    for (const foto of ["", "[[Archivo:Foto de encuentros.png|thumb]]"]) {
+      const imagenesZona = new Map<string, string>()
+      const wikitexto = `== Descripción ==
+${marca}
+[[Archivo:Foto de descripción.png|thumb]]
+== Pokémon ==
+${marca}
+${foto}
+${tablaZubat}`
+      const encuentros = leerEncuentros(wikitexto, contexto("Cueva Granito", "hoenn"), imagenesZona)
+      assert.deepEqual(encuentros.get("rubi")?.map(({ zona }) => zona), ["Entrada"])
+      assert.deepEqual([...imagenesZona], foto ? [["Entrada", "Foto de encuentros.png"]] : [])
+    }
+  }
 })
 
 test("la generación no forma parte de la zona del enjambre", () => {

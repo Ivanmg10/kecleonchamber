@@ -39,15 +39,15 @@ test("los encuentros sin zona mantienen los bloques por método", () => {
 test("los encuentros de una sola zona muestran su tarjeta", () => {
   const zona = "En la Torre de Game Freak"
   const filas = [encuentro(zona), encuentro(zona, "Zorua")]
-  assert.deepEqual(zonasEncuentro(filas, "Ciudad Porcelana"), [{ zona, filas, ancha: false }])
+  assert.deepEqual(zonasEncuentro(filas, "Ciudad Porcelana"), [{ zona, clave: zona, filas, ancha: false }])
 })
 
 test("las filas sin zona van primero con el nombre del lugar", () => {
   const enjambre = encuentro("Enjambre de Qwilfish", "Qwilfish")
   const ruta = encuentro()
   assert.deepEqual(zonasEncuentro([enjambre, ruta], "Ruta 32"), [
-    { zona: "Ruta 32", filas: [ruta], ancha: false },
-    { zona: "Enjambre de Qwilfish", filas: [enjambre], ancha: false },
+    { zona: "Ruta 32", clave: null, filas: [ruta], ancha: false },
+    { zona: "Enjambre de Qwilfish", clave: enjambre.zona, filas: [enjambre], ancha: false },
   ])
 })
 
@@ -56,15 +56,15 @@ test("las zonas y sus filas conservan el orden de aparición", () => {
   const segundo = encuentro("Bosque")
   const tercero = encuentro("Peña", "Geodude")
   assert.deepEqual(zonasEncuentro([primero, segundo, tercero], "Zona Safari"), [
-    { zona: "Peña", filas: [primero, tercero], ancha: false },
-    { zona: "Bosque", filas: [segundo], ancha: false },
+    { zona: "Peña", clave: "Peña", filas: [primero, tercero], ancha: false },
+    { zona: "Bosque", clave: "Bosque", filas: [segundo], ancha: false },
   ])
 })
 
 test("las zonas anidadas pierden solo el primer tramo cuando lo comparten", () => {
   const zonas = ["En el interior · Primer piso", "En el interior · Segundo piso · Sima", "En el exterior"]
-  assert.deepEqual(zonasEncuentro(zonas.map(zona => encuentro(zona)), "Monte Corona")?.map(({ zona }) => zona), [
-    "Primer piso", "Segundo piso · Sima", "En el exterior",
+  assert.deepEqual(zonasEncuentro(zonas.map(zona => encuentro(zona)), "Monte Corona")?.map(({ zona, clave }) => [zona, clave]), [
+    ["Primer piso", zonas[0]], ["Segundo piso · Sima", zonas[1]], ["En el exterior", zonas[2]],
   ])
 })
 
@@ -73,7 +73,7 @@ test("una sola zona anidada conserva su nombre completo aunque se repita", () =>
   const filas = [encuentro(zona), encuentro(zona, "Slowpoke")]
   const otrasEdiciones = [encuentro(zona), encuentro("Planta baja (entrada)")]
   assert.deepEqual(zonasEncuentro(filas, "Monte Mortero", [...filas, ...otrasEdiciones]), [
-    { zona, filas, ancha: false },
+    { zona, clave: zona, filas, ancha: false },
   ])
 })
 
@@ -82,7 +82,7 @@ test("las zonas anidadas con primeros tramos distintos muestran sus nombres comp
   const filas = zonas.map(zona => encuentro(zona))
   assert.deepEqual(zonasEncuentro(filas, "Monte Mortero")?.map(({ zona }) => zona), zonas)
   assert.deepEqual(zonasEncuentro([filas[1]], "Monte Mortero", filas), [
-    { zona: zonas[1], filas: [filas[1]], ancha: false },
+    { zona: zonas[1], clave: zonas[1], filas: [filas[1]], ancha: false },
   ])
 })
 

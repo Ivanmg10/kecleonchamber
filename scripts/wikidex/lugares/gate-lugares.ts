@@ -162,6 +162,9 @@ function imagenes({ indice, lugares }: Datos, dirPublic: string): string[] {
   }
   for (const lugar of lugares) {
     if (lugar.mapa !== null && !existe(lugar.mapa)) errores.push(`${lugar.slug}: mapa no existe bajo ${dirPublic}: ${lugar.mapa}`)
+    for (const [zona, ruta] of Object.entries(lugar.imagenesZona ?? {})) {
+      if (!existe(ruta)) errores.push(`${lugar.slug}: imagenesZona.${zona} no existe bajo ${dirPublic}: ${ruta}`)
+    }
   }
   return [...new Set(errores)]
 }

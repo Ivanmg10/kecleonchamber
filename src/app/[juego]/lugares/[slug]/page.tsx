@@ -146,7 +146,7 @@ export default async function PaginaLugar({ params }: Props) {
               contenido: <OscurosLugar filas={oscuros} juego={orre} nombreLugar={ficha.nombre} /> }] : []),
             ...(mostrarEncuentros ? [{ id: "enc", etiqueta: "Encuentros",
               contenido: panel(props, "Encuentros", ficha.encuentros,
-                (filas) => <Encuentros encuentros={filas} juego={clave} nombreLugar={ficha.nombre}
+                (filas) => <Encuentros encuentros={filas} juego={clave} nombreLugar={ficha.nombre} imagenesZona={ficha.imagenesZona}
                   encuentrosDelLugar={Object.values(ficha.encuentros).flatMap((entrada) => Array.isArray(entrada) ? entrada : [])} />) }] : []),
             { id: "ent", etiqueta: "Entrenadores", contenido: panel(props, "Entrenadores", ficha.entrenadores,
               (filas) => <Entrenadores entrenadores={filas} slug={slug} juego={clave} />) },

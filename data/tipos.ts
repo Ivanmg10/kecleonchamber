@@ -90,6 +90,7 @@ export interface Lugar {
   conexiones: Conexion[]
   mapa: string | null
   imagen: PorJuego<string>
+  imagenesZona?: Record<string, string>
   encuentros: PorJuego<Encuentro[]>
   objetos: PorJuego<ObjetoEnLugar[]>
   tiendas: PorJuego<Tienda[]>

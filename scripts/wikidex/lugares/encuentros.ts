@@ -45,10 +45,10 @@ function leerEtiquetasZona(wikitexto: string, juegosDelLugar: readonly ClaveJueg
 function seguirSecciones(
   cabeceras: Seccion[], etiquetas: ReturnType<typeof leerEtiquetasZona>, juegosDelLugar: readonly ClaveJuego[],
 ) {
-  const ruta: { nivel: number; juegos: ClaveJuego[] | null; zona: string }[] = []
+  const ruta: { nivel: number; juegos: ClaveJuego[] | null; zona: string; inicio: number }[] = []
   let siguienteSeccion = 0
   let siguienteEtiqueta = 0
-  let etiqueta = ""
+  let etiqueta: (typeof etiquetas)[number] | undefined
   return (posicion: number) => {
     while (siguienteSeccion < cabeceras.length && cabeceras[siguienteSeccion].inicio <= posicion) {
       const { nivel, titulo, inicio } = cabeceras[siguienteSeccion++]
@@ -58,15 +58,19 @@ function seguirSecciones(
       const juegos = juegosTitulo?.filter((juego) => juegosDelLugar.includes(juego)) ?? padre?.juegos ?? null
       const subtitulo = nivel >= 3 && juegosTitulo === null ? limpiarZona(titulo) : ""
       const zona = [padre?.zona, normalizar(subtitulo) === "pokemon" ? "" : subtitulo].filter(Boolean).join(" · ")
-      ruta.push({ nivel, juegos, zona })
-      etiqueta = ""
+      ruta.push({ nivel, juegos, zona, inicio })
+      etiqueta = undefined
       while (siguienteEtiqueta < etiquetas.length && etiquetas[siguienteEtiqueta].inicio < inicio) siguienteEtiqueta++
     }
     while (siguienteEtiqueta < etiquetas.length && etiquetas[siguienteEtiqueta].inicio < posicion) {
-      etiqueta = etiquetas[siguienteEtiqueta++].texto
+      etiqueta = etiquetas[siguienteEtiqueta++]
     }
     const seccion = ruta.at(-1)
-    return { juegos: seccion?.juegos ?? null, zona: [seccion?.zona, etiqueta].filter(Boolean).join(" · ") }
+    return {
+      juegos: seccion?.juegos ?? null,
+      zona: [seccion?.zona, etiqueta?.texto].filter(Boolean).join(" · "),
+      inicioSubseccion: etiqueta?.texto ? etiqueta.inicio : seccion?.inicio,
+    }
   }
 }
 
@@ -114,20 +118,39 @@ function leerPokeEspacios(
   }
 }
 
-export function leerEncuentros(wikitexto: string, ctx: ContextoLugar): Map<ClaveJuego, Encuentro[]> {
+export function leerEncuentros(
+  wikitexto: string, ctx: ContextoLugar, imagenesZona?: Map<string, string>,
+): Map<ClaveJuego, Encuentro[]> {
   const resultado = new Map<ClaveJuego, Encuentro[]>()
   const { juegosDelLugar } = ctx
   const cabeceras = secciones(wikitexto)
   const etiquetas = leerEtiquetasZona(wikitexto, juegosDelLugar)
   const seccionEn = seguirSecciones(cabeceras, etiquetas, juegosDelLugar)
+  const imagenes = imagenesZona && wikitexto.matchAll(/<!--[^]*?-->|\[\[\s*(?:Archivo|Imagen|File):\s*([^|[\]\r\n]+)(?=\||\]\])/gi)
+  let imagen = imagenes?.next().value
+  const primerasImagenes = new Map<number, string | null>()
   let metodo: MetodoEncuentro | null = null
   let momento: Momento | null = null
   let condicion: string | null = null
   let ignorar = false
 
   for (const plantilla of plantillas(wikitexto)) {
-    const { juegos: juegosSeccion, zona } = seccionEn(plantilla.inicio)
+    // Distingue subsecciones homónimas por su posición en la página.
+    while (imagen && imagen.index < plantilla.inicio) {
+      const { zona, inicioSubseccion } = seccionEn(imagen.index)
+      const archivo = imagen[1]?.trim()
+      if (zona && archivo && inicioSubseccion !== undefined && !primerasImagenes.has(inicioSubseccion)
+        && wikitexto.lastIndexOf("\n", imagen.index) >= inicioSubseccion) {
+        primerasImagenes.set(inicioSubseccion, archivo)
+      }
+      imagen = imagenes?.next().value
+    }
+    const { juegos: juegosSeccion, zona, inicioSubseccion } = seccionEn(plantilla.inicio)
     const { nombre: llamada, posicionales } = plantilla
+    if (imagenesZona && zona && inicioSubseccion !== undefined
+      && llamada.startsWith(PREFIJO_ENTRADA) && !primerasImagenes.has(inicioSubseccion)) {
+      primerasImagenes.set(inicioSubseccion, null)
+    }
     if (juegosSeccion?.length === 0 || llamada === ENCABEZADO || llamada === "TP/Fin") {
       metodo = momento = condicion = null
       ignorar = false
@@ -177,6 +200,8 @@ export function leerEncuentros(wikitexto: string, ctx: ContextoLugar): Map<Clave
 
     const juegosFila = juegos.filter((juego, i) => columnas[i] === "si" && ctx.juegosDelLugar.includes(juego))
     if (juegosFila.length === 0) continue
+    const archivo = inicioSubseccion === undefined ? undefined : primerasImagenes.get(inicioSubseccion)
+    if (archivo && imagenesZona && !imagenesZona.has(zona)) imagenesZona.set(zona, archivo)
 
     const [nivelCrudo = "", porcentajeCrudo = "", canaCruda = ""] = posicionales.slice(1 + columnas.length)
     const { nivel, texto: nivelTexto } = nivelDe(nivelCrudo)

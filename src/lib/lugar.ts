@@ -49,7 +49,7 @@ export function gruposEncuentro(encuentros: Encuentro[]): { metodo: MetodoEncuen
 export function zonasEncuentro(
   encuentros: Encuentro[], nombreLugar: string, encuentrosDelLugar: readonly Encuentro[] = encuentros,
 ): {
-  zona: string; filas: Encuentro[]; ancha: boolean
+  zona: string; clave: string | null; filas: Encuentro[]; ancha: boolean
 }[] | null {
   const grupos = new Map<string, Encuentro[]>()
   const sinZona: Encuentro[] = []
@@ -77,13 +77,14 @@ export function zonasEncuentro(
   const [prefijoComun] = zonasAnidadas.size >= 2 && prefijos.size === 1 ? prefijos : []
 
   const umbralZonaAncha = Math.max(FILAS_METODO_LARGO, encuentros.length / 2)
-  const resultado = Array.from(grupos, ([zona, filas]) => ({
+  const resultado: { zona: string; clave: string | null; filas: Encuentro[]; ancha: boolean }[] = Array.from(grupos, ([zona, filas]) => ({
+    clave: zona,
     zona: prefijoComun && zona.startsWith(prefijoComun) ? zona.slice(prefijoComun.length) : zona,
     filas,
     ancha: filas.length > umbralZonaAncha,
   }))
   if (sinZona.length) {
-    resultado.unshift({ zona: nombreLugar, filas: sinZona, ancha: sinZona.length > umbralZonaAncha })
+    resultado.unshift({ zona: nombreLugar, clave: null, filas: sinZona, ancha: sinZona.length > umbralZonaAncha })
   }
   return resultado
 }
