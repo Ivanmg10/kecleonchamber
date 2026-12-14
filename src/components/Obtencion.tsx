@@ -6,6 +6,7 @@ import type { ClaveJuego } from "@/lib/juegos"
 import { lugarDeObtencion } from "@/lib/lugar"
 import { METODOS } from "@/lib/nombres"
 import { iconoObjeto } from "@/lib/sprites"
+import EnlaceLugar from "./EnlaceLugar"
 import Icono from "./Icono"
 import Sprite from "./Sprite"
 import s from "./Obtencion.module.css"
@@ -32,11 +33,13 @@ export default function Obtencion({ obtencion, juego }: { obtencion: DatosObtenc
             <IconoMetodo metodo={metodo} />
             <span className={s.via}>
               <b className={lugares.length === 1 ? s.solo : undefined}>{lugares.length ? lugares.map((lugar, i) => {
-                const { href, nombre } = lugarDeObtencion(lugar, juego, slugDeLugar, indice)
+                const { href, nombre, imagen } = lugarDeObtencion(lugar, juego, slugDeLugar, indice)
                 return (
                   <Fragment key={i}>
                     {i > 0 && ", "}
-                    {href ? <Link href={href}>{nombre}</Link> : nombre}
+                    {href && imagen
+                      ? <EnlaceLugar href={href} nombre={nombre} imagen={imagen} />
+                      : href ? <Link href={href}>{nombre}</Link> : nombre}
                   </Fragment>
                 )
               }) : METODOS[metodo]}</b>
