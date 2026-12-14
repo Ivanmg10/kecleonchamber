@@ -22,7 +22,7 @@ export type FilaMaquina = {
   movimiento: { slug: string; nombre: string | null }
   tipo: Tipo | null
   lugares: LugarFila[] | null
-  precio: number | null
+  precio: PrecioFila | null
   medalla: string | null
 }
 

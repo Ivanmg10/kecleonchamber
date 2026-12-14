@@ -47,6 +47,25 @@ export function viasDeObjeto(objeto: Objeto, k: ClaveJuego): ViaObjeto[] | Marca
   }))
 }
 
+export function precioEnJuego(objeto: Objeto, k: ClaveJuego): PrecioFila | null {
+  const obtencion = viasDeObjeto(objeto, k)
+  const t = enJuego(objeto.tiendas, k)
+  const vias = esMarca(obtencion) ? [] : obtencion
+  const tiendas = esMarca(t) ? [] : t
+
+  let precioPm: PrecioFila | null = null
+  let precioCanje: PrecioFila | null = null
+  for (const { precio, moneda } of [...vias, ...tiendas]) {
+    if (precio == null) continue
+    if (moneda === "pm" && (precioPm === null || precio < precioPm.cantidad)) {
+      precioPm = { cantidad: precio, moneda }
+    } else if ((moneda === "pb" || moneda === "fichas") && (precioCanje === null || precio < precioCanje.cantidad)) {
+      precioCanje = { cantidad: precio, moneda }
+    }
+  }
+  return precioPm ?? precioCanje
+}
+
 export function resumenObjeto(objeto: Objeto, k: ClaveJuego, lugares: ReadonlyMap<string, LugarIndice>): ResumenObjeto {
   const t = enJuego(objeto.tiendas, k)
   const tiendas = esMarca(t) ? [] : t
@@ -69,23 +88,14 @@ export function resumenObjeto(objeto: Objeto, k: ClaveJuego, lugares: ReadonlyMa
     filas.push({ nombre: lugar.nombre, href, imagen: typeof imagen === "string" && imagen.length > 0 ? imagen : null })
   }
 
-  let precioPm: PrecioFila | null = null
-  let precioCanje: PrecioFila | null = null
-  for (const { precio, moneda } of [...vias, ...tiendas]) {
-    if (precio == null) continue
-    if (moneda === "pm" && (precioPm === null || precio < precioPm.cantidad)) {
-      precioPm = { cantidad: precio, moneda }
-    } else if ((moneda === "pb" || moneda === "fichas") && (precioCanje === null || precio < precioCanje.cantidad)) {
-      precioCanje = { cantidad: precio, moneda }
-    }
-  }
-
-  return { tipo: "vias", metodos: [...metodos], lugares: filas, precio: precioPm ?? precioCanje }
+  return { tipo: "vias", metodos: [...metodos], lugares: filas, precio: precioEnJuego(objeto, k) }
 }
 
-export function precioYMedallaMt(objeto: Objeto | null, k: ClaveJuego): { precio: number | null; medalla: string | null } {
+export function precioYMedallaMt(objeto: Objeto | null, k: ClaveJuego): { precio: PrecioFila | null; medalla: string | null } {
+  const precioEdicion = objeto ? precioEnJuego(objeto, k) : null
+  const compra = objeto?.mt?.precio[String(genDe(k)) as ClaveGen]?.compra
   return {
-    precio: objeto?.mt?.precio[String(genDe(k)) as ClaveGen]?.compra ?? null,
+    precio: precioEdicion ?? (compra != null ? { cantidad: compra, moneda: "pm" } : null),
     medalla: objeto?.mt?.medalla[k] ?? null,
   }
 }

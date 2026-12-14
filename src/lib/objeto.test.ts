@@ -141,7 +141,17 @@ test("Garra Afilada en Perla tiene cuatro lugares y cuesta 48 PB", () => {
   assert.deepEqual(resumen.precio, { cantidad: 48, moneda: "pb" })
 })
 
-test("en Perla la MT14 cuesta 5500 y la MO01 requiere la Medalla Bosque", () => {
-  assert.deepEqual(precioYMedallaMt(fichaObjeto("mt14"), "perla"), { precio: 5500, medalla: null })
+test("en Perla la MT14 cuesta 5500 pm y la MO01 requiere la Medalla Bosque", () => {
+  assert.deepEqual(precioYMedallaMt(fichaObjeto("mt14"), "perla"), {
+    precio: { cantidad: 5500, moneda: "pm" }, medalla: null,
+  })
   assert.deepEqual(precioYMedallaMt(fichaObjeto("mo01"), "perla"), { precio: null, medalla: "Medalla Bosque" })
+})
+
+test("en Rojo la MT15 cuesta 5500 fichas", () => {
+  assert.deepEqual(precioYMedallaMt(fichaObjeto("mt15"), "rojo").precio, { cantidad: 5500, moneda: "fichas" })
+})
+
+test("en Rubí la MT28 usa el precio de su generación cuando la edición no tiene precio", () => {
+  assert.deepEqual(precioYMedallaMt(fichaObjeto("mt28"), "rubi").precio, { cantidad: 2000, moneda: "pm" })
 })

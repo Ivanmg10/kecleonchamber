@@ -81,7 +81,7 @@ function ListaMaquinas({ juego, filas, filtrado, ocultas }: {
             </span>
             {ocultas
               ? <span className={s.medalla}>{medalla ?? ""}</span>
-              : <span className={s.precio}>{precio != null ? formatearPrecio(precio, "pm") : ""}</span>}
+              : <span className={s.precio}>{precio ? formatearPrecio(precio.cantidad, precio.moneda) : ""}</span>}
           </li>
         ))}
       </ul>

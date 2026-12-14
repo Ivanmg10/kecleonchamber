@@ -63,7 +63,7 @@
 .via > .nd { grid-column:2/4 }
 
 .maquinas > section:first-child { margin-top:0 }
-.maquinasLista .fila { grid-template-columns:64px minmax(9em,1.15fr) minmax(0,1fr) 8.5ch }
+.maquinasLista .fila { grid-template-columns:64px minmax(9em,1.15fr) minmax(0,1fr) 13ch }
 .mo .fila { grid-template-columns:64px minmax(9em,1.15fr) minmax(0,1fr) 14ch }
 .codigo {
   font:400 22px/1 var(--mono); letter-spacing:-.04em; color:var(--ed-text);
