@@ -1,8 +1,11 @@
 import assert from "node:assert/strict"
 import { test } from "node:test"
 import { genDe } from "@data/enJuego"
-import { fichaObjeto, fichaPokemon, indiceMovimientos, indiceObjetos, indicePokemon, indicePorSlug, tablaMt } from "./datos"
-import { codigoEnJuego, evolucionaCon, imagenObjeto, maquinasDe, objetosPorBolsillo, slugObjetoPorSprite, viasDeObjeto } from "./objeto"
+import { fichaObjeto, fichaPokemon, indiceMovimientos, indiceObjetos, indicePokemon, indicePorSlug, lugaresPorSlug, tablaMt } from "./datos"
+import {
+  codigoEnJuego, evolucionaCon, imagenObjeto, maquinasDe, objetosPorBolsillo, precioYMedallaMt, resumenObjeto,
+  slugObjetoPorSprite, viasDeObjeto,
+} from "./objeto"
 
 test("agrupa los objetos del juego en bolsillos con contenido y ordena sus nombres en español", () => {
   const objetos = [
@@ -86,4 +89,69 @@ test("la Baya Algama se consigue en las Rutas 115 y 123 de Rubí", () => {
     { lugares: ["ruta-115"], metodo: "suelo", texto: "Al lado de la zona de hierba de esta ruta. · ×6" },
     { lugares: ["ruta-123"], metodo: "suelo", texto: "Al azar diariamente." },
   ])
+})
+
+test("Restos en Perla muestra sus métodos y el primer lugar con imagen, y omite el precio en PV", () => {
+  const objeto = fichaObjeto("restos")
+  assert.ok(objeto)
+  const resumen = resumenObjeto(objeto, "perla", lugaresPorSlug())
+  assert.equal(resumen.tipo, "vias")
+  assert.deepEqual(resumen.metodos, ["suelo", "salvaje", "recogida", "canje"])
+  assert.equal(resumen.lugares[0].nombre, "Calle Victoria (Sinnoh)")
+  assert.equal(resumen.lugares[0].href, "/perla/lugares/ruta-de-la-victoria-calle-victoria-sinnoh")
+  assert.ok(resumen.lugares[0].imagen)
+  assert.equal(resumen.precio, null)
+})
+
+test("Abono Brote en Perla cuesta 200 en tienda", () => {
+  const objeto = fichaObjeto("abono-brote")
+  assert.ok(objeto)
+  const resumen = resumenObjeto(objeto, "perla", lugaresPorSlug())
+  assert.equal(resumen.tipo, "vias")
+  assert.deepEqual(resumen.metodos, ["tienda"])
+  assert.deepEqual(resumen.precio, { cantidad: 200, moneda: "pm" })
+})
+
+test("Agua Fresca en Colosseum se vende en Básix por 200 pm", () => {
+  const objeto = fichaObjeto("agua-fresca")
+  assert.ok(objeto)
+  const resumen = resumenObjeto(objeto, "colosseum", lugaresPorSlug())
+  assert.equal(resumen.tipo, "vias")
+  assert.deepEqual(resumen.metodos, ["tienda"])
+  assert.deepEqual(resumen.lugares.map(({ nombre }) => nombre), ["Básix"])
+  assert.deepEqual(resumen.precio, { cantidad: 200, moneda: "pm" })
+})
+
+test("Hierba Blanca en Perla añade el método de tienda y cuesta 32 PB", () => {
+  const objeto = fichaObjeto("hierba-blanca")
+  assert.ok(objeto)
+  const resumen = resumenObjeto(objeto, "perla", lugaresPorSlug())
+  assert.equal(resumen.tipo, "vias")
+  assert.deepEqual(resumen.metodos, ["canje", "recogida", "tienda"])
+  assert.deepEqual(resumen.precio, { cantidad: 32, moneda: "pb" })
+})
+
+test("Garra Afilada en Perla tiene cuatro lugares y cuesta 48 PB", () => {
+  const objeto = fichaObjeto("garra-afilada")
+  assert.ok(objeto)
+  const resumen = resumenObjeto(objeto, "perla", lugaresPorSlug())
+  assert.equal(resumen.tipo, "vias")
+  assert.equal(resumen.lugares.length, 4)
+  assert.equal(resumen.lugares[0].nombre, "Calle Victoria (Sinnoh)")
+  assert.deepEqual(resumen.precio, { cantidad: 48, moneda: "pb" })
+})
+
+test("en Perla la MT14 cuesta 5500 pm y la MO01 requiere la Medalla Bosque", () => {
+  assert.deepEqual(precioYMedallaMt(fichaObjeto("mt14"), "perla"), {
+    precio: { cantidad: 5500, moneda: "pm" }, medalla: null,
+  })
+  assert.deepEqual(precioYMedallaMt(fichaObjeto("mo01"), "perla"), { precio: null, medalla: "Medalla Bosque" })
+})
+
+test("en Rojo la MT15 cuesta 5500 fichas", () => {
+  assert.deepEqual(precioYMedallaMt(fichaObjeto("mt15"), "rojo").precio, { cantidad: 5500, moneda: "fichas" })
+})
+
+test("en Rubí la MT28 usa el precio de su generación cuando la edición no tiene precio", () => {
+  assert.deepEqual(precioYMedallaMt(fichaObjeto("mt28"), "rubi").precio, { cantidad: 2000, moneda: "pm" })
 })
