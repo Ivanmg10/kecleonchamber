@@ -147,6 +147,19 @@ test("los slugs de lugar dejan espacio para la posición de la marca", () => {
 
 test("Monte Luna/Monte Moon se enlaza con el nombre del índice en Rojo", () => {
   assert.deepEqual(lugarDeObtencion("Monte Luna/Monte Moon", "rojo", slugDeLugar, lugaresPorSlug()), {
-    href: "/rojo/lugares/monte-luna-monte-moon", nombre: "Monte Moon",
+    href: "/rojo/lugares/monte-luna-monte-moon", nombre: "Monte Moon", imagen: null,
+  })
+})
+
+test("Monte Moon usa la imagen de Rojo Fuego", () => {
+  assert.deepEqual(lugarDeObtencion("Monte Luna/Monte Moon", "rojofuego", slugDeLugar, lugaresPorSlug()), {
+    href: "/rojofuego/lugares/monte-luna-monte-moon", nombre: "Monte Moon", imagen: "/wikidex/lugares/mt-moon-fl.png",
+  })
+})
+
+test("un lugar desconocido conserva el nombre sin enlace ni imagen", () => {
+  const nombre = "Lugar inexistente"
+  assert.deepEqual(lugarDeObtencion(nombre, "rojo", slugDeLugar, lugaresPorSlug()), {
+    href: null, nombre, imagen: null,
   })
 })

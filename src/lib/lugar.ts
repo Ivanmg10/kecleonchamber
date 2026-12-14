@@ -1,4 +1,4 @@
-import { grupoMt } from "@data/enJuego"
+import { enJuego, grupoMt } from "@data/enJuego"
 import type { Encuentro, Gen, LugarIndice, MetodoEncuentro, MovimientoIndice, TipoLugar } from "@data/tipos"
 import type { ClaveJuego } from "./juegos"
 
@@ -110,10 +110,17 @@ export function lugarDeObtencion(
   nombre: string, k: ClaveJuego,
   slugDeLugar: (nombre: string, k: ClaveJuego) => string | null,
   lugares: ReadonlyMap<string, LugarIndice>,
-): { href: string | null; nombre: string } {
+): { href: string | null; nombre: string; imagen: string | null } {
   const slug = slugDeLugar(nombre, k)
   const lugar = slug && lugares.get(slug)
-  return lugar ? { href: `/${k}/lugares/${slug}`, nombre: lugar.nombre } : { href: null, nombre }
+  if (!lugar) return { href: null, nombre, imagen: null }
+
+  const imagen = enJuego(lugar.imagen, k)
+  return {
+    href: `/${k}/lugares/${slug}`,
+    nombre: lugar.nombre,
+    imagen: typeof imagen === "string" && imagen ? imagen : null,
+  }
 }
 
 export function nombreMovimientoLugar(nombre: string, gen: Gen, indice: ReadonlyMap<string, MovimientoIndice>): string {
