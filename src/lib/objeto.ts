@@ -1,7 +1,8 @@
 import { enJuego, esMarca, genDe, grupoMt } from "@data/enJuego"
-import type { Bolsillo, Marca, MtJson, Objeto, ObjetoIndice, Pokemon, PokemonIndice, ViaObjeto } from "@data/tipos"
+import type { Bolsillo, ClaveGen, LugarIndice, Marca, MtJson, Objeto, ObjetoIndice, Pokemon, PokemonIndice, ViaObjeto } from "@data/tipos"
 import { indiceMovimientos, tablaMt } from "./datos"
 import type { ClaveJuego } from "./juegos"
+import type { LugarFila, PrecioFila, ResumenObjeto } from "./listaObjetos"
 import { evolucionEn, existeEn, type VistaEvo } from "./pokemon"
 import { iconoMt, iconoObjeto, respaldoObjeto } from "./sprites"
 
@@ -44,6 +45,49 @@ export function viasDeObjeto(objeto: Objeto, k: ClaveJuego): ViaObjeto[] | Marca
       + (cantidad != null && cantidad > 1 ? ` · ×${cantidad}` : "")
       + (recurrente ? " · Recurrente" : ""),
   }))
+}
+
+export function resumenObjeto(objeto: Objeto, k: ClaveJuego, lugares: ReadonlyMap<string, LugarIndice>): ResumenObjeto {
+  const t = enJuego(objeto.tiendas, k)
+  const tiendas = esMarca(t) ? [] : t
+  const obtencion = viasDeObjeto(objeto, k)
+  if (esMarca(obtencion) && tiendas.length === 0) {
+    return { tipo: obtencion.estado === "sin_estructurar" ? "sin_estructurar" : "sin_datos" }
+  }
+
+  const vias = esMarca(obtencion) ? [] : obtencion
+  const metodos = new Set(vias.map(({ metodo }) => metodo))
+  if (tiendas.length > 0) metodos.add("tienda")
+
+  const slugs = new Set([...vias.flatMap((via) => via.lugares), ...tiendas.map(({ lugar }) => lugar)])
+  const filas: LugarFila[] = []
+  for (const slug of slugs) {
+    const lugar = lugares.get(slug)
+    if (!lugar) continue
+    const href = lugar.juegos.includes(k) ? `/${k}/lugares/${slug}` : null
+    const imagen = href ? enJuego(lugar.imagen, k) : null
+    filas.push({ nombre: lugar.nombre, href, imagen: typeof imagen === "string" && imagen.length > 0 ? imagen : null })
+  }
+
+  let precioPm: PrecioFila | null = null
+  let precioCanje: PrecioFila | null = null
+  for (const { precio, moneda } of [...vias, ...tiendas]) {
+    if (precio == null) continue
+    if (moneda === "pm" && (precioPm === null || precio < precioPm.cantidad)) {
+      precioPm = { cantidad: precio, moneda }
+    } else if ((moneda === "pb" || moneda === "fichas") && (precioCanje === null || precio < precioCanje.cantidad)) {
+      precioCanje = { cantidad: precio, moneda }
+    }
+  }
+
+  return { tipo: "vias", metodos: [...metodos], lugares: filas, precio: precioPm ?? precioCanje }
+}
+
+export function precioYMedallaMt(objeto: Objeto | null, k: ClaveJuego): { precio: number | null; medalla: string | null } {
+  return {
+    precio: objeto?.mt?.precio[String(genDe(k)) as ClaveGen]?.compra ?? null,
+    medalla: objeto?.mt?.medalla[k] ?? null,
+  }
 }
 
 export function maquinasDe(k: ClaveJuego, mt: MtJson): { tecnicas: [string, string][]; ocultas: [string, string][] } | null {

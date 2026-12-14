@@ -3,7 +3,7 @@
 import { useId, useLayoutEffect, useRef, useState, useSyncExternalStore, type KeyboardEvent, type ReactNode } from "react"
 import s from "./Pestanas.module.css"
 
-type Panel = { id: string; etiqueta: string; contenido: ReactNode }
+type Panel = { id: string; etiqueta: string; contenido: ReactNode; cuenta?: string; desactivada?: boolean }
 type Props = { paneles: Panel[]; inicial: string; orden?: string[]; siempre?: boolean }
 
 const sinFragmento = () => ""
@@ -23,8 +23,9 @@ export default function Pestanas({ paneles, inicial, orden, siempre }: Props) {
   const fragmento = useSyncExternalStore(
     siempre ? suscribirFragmento : sinSuscripcion, siempre ? fragmentoActual : sinFragmento, sinFragmento,
   )
-  const activa = paneles.find(({ id }) => id === fragmento)?.id
-    ?? paneles.find(({ id }) => id === elegida)?.id ?? paneles[0]?.id
+  const habilitadas = paneles.filter(({ desactivada }) => !desactivada)
+  const activa = habilitadas.find(({ id }) => id === fragmento)?.id
+    ?? habilitadas.find(({ id }) => id === elegida)?.id ?? habilitadas[0]?.id
   const posiciones = new Map(orden?.map((id, i) => [id, i]))
   const botones = orden ? [...paneles].sort((a, b) =>
     (posiciones.get(a.id) ?? orden.length) - (posiciones.get(b.id) ?? orden.length)) : paneles
@@ -51,7 +52,7 @@ export default function Pestanas({ paneles, inicial, orden, siempre }: Props) {
     medir()
     window.addEventListener("resize", medir)
     return () => window.removeEventListener("resize", medir)
-  }, [activa, siempre])
+  }, [activa, siempre, paneles, orden])
 
   function seleccionar(id: string) {
     if (siempre) {
@@ -65,11 +66,19 @@ export default function Pestanas({ paneles, inicial, orden, siempre }: Props) {
     const destinos: Record<string, number> = {
       ArrowLeft: (i + n - 1) % n, ArrowRight: (i + 1) % n, Home: 0, End: n - 1,
     }
-    const panel = botones[destinos[e.key]]
-    if (!panel) return
-    e.preventDefault()
-    seleccionar(panel.id)
-    document.getElementById(idBoton(panel.id))?.focus()
+    let destino = destinos[e.key]
+    if (typeof destino !== "number") return
+    const paso = e.key === "ArrowLeft" || e.key === "End" ? -1 : 1
+    for (let recorridas = 0; recorridas < n; recorridas++) {
+      const panel = botones[destino]
+      if (!panel.desactivada) {
+        e.preventDefault()
+        seleccionar(panel.id)
+        document.getElementById(idBoton(panel.id))?.focus()
+        return
+      }
+      destino = (destino + paso + n) % n
+    }
   }
 
   if (!paneles.length) return null
@@ -77,11 +86,13 @@ export default function Pestanas({ paneles, inicial, orden, siempre }: Props) {
   return (
     <>
       <div ref={lista} className={siempre ? `${s.tabs} ${s.visibles}` : s.tabs} role="tablist">
-        {botones.map(({ id, etiqueta }, i) => (
+        {botones.map(({ id, etiqueta, cuenta, desactivada }, i) => (
           <button type="button" key={id} id={idBoton(id)} role="tab"
             aria-selected={id === activa} aria-controls={idPanel(id)} tabIndex={id === activa ? 0 : -1}
-            onClick={() => seleccionar(id)} onKeyDown={(e) => mover(e, i)}>
+            aria-disabled={desactivada || undefined}
+            onClick={() => { if (!desactivada) seleccionar(id) }} onKeyDown={(e) => mover(e, i)}>
             {etiqueta}
+            {cuenta && <span className={s.cuenta}>{cuenta}</span>}
           </button>
         ))}
       </div>

@@ -336,7 +336,7 @@ Todo cumple AA. Los puntos de tipo de 10px de la Pokédex llevan un borde interi
 - **Facetas:** fila de píldoras bajo la barra (`padding: 12px 24px`). A ≤ 760px es una fila con scroll horizontal sin barra; en compañero se ocultan.
 - **Ficha de Pokémon, de arriba abajo:** cabecera → evolución y características lado a lado (`2fr | 1fr` a ≥ 1301px; apiladas por debajo) → obtención en tu edición → movimientos en tu edición (por nivel, MT y MO, huevo, tutor) → pie de fuentes.
 - **Ficha de lugar:** cabecera con la imagen del lugar → encuentros → entrenadores → objetos (por zonas: Sur, Norte) → pie.
-- **Rejillas de tarjetas.** `repeat(auto-fill, minmax(min(N, 100%), 1fr))` con N = 520 (cadenas de «Hace evolucionar» en la página de objeto, 24px de hueco), 360 (MT/MO), 330 (movimientos), 320 (obtención), 300 (entrenadores, grupos huevo), 280 (fichas de evento, apariciones de un oscuro), 260 (Pokédex, padres), 240 (tiendas), 220 (objetos), 190 (lugares), 180 (Pokémon que aprenden), 96 (rutas), 76 (capturas). Hueco de 6–8px en listas densas y 12px en tarjetas. Los encuentros y los oscuros del lugar fluyen en columnas de 340px mediante `columns`; si no llenan el ancho, el grupo se centra y el título sigue a la izquierda (`ColumnasCentradas`). Un método largo o una zona ancha ocupa todo el ancho y parte las columnas en tramos: las tarjetas de encima y de debajo se centran cada grupo por su cuenta.
+- **Rejillas de tarjetas.** `repeat(auto-fill, minmax(min(N, 100%), 1fr))` con N = 520 (cadenas de «Hace evolucionar» en la página de objeto, 24px de hueco), 520 (filas de la página de Objetos, MT y MO incluidas, 28px de hueco), 330 (movimientos), 320 (obtención), 300 (entrenadores, grupos huevo), 280 (fichas de evento, apariciones de un oscuro), 260 (Pokédex, padres), 240 (tiendas), 190 (lugares), 180 (Pokémon que aprenden), 96 (rutas), 76 (capturas). Hueco de 6–8px en listas densas y 12px en tarjetas. Los encuentros y los oscuros del lugar fluyen en columnas de 340px mediante `columns`; si no llenan el ancho, el grupo se centra y el título sigue a la izquierda (`ColumnasCentradas`). Un método largo o una zona ancha ocupa todo el ancho y parte las columnas en tramos: las tarjetas de encima y de debajo se centran cada grupo por su cuenta.
 
 ### Espaciado
 
@@ -570,7 +570,7 @@ Caja `.state`: borde discontinuo 1,5px `--rule`, radio 10px, `padding: 12px 16px
 |---|---|---|---|
 | No existe en el juego | «No está en este juego» | «{Pokémon} no se puede conseguir en {edición}.» | Obtención, tutores, objeto, MT |
 | La fuente no lo trae | «Sin datos en origen» | «WikiDex no recoge revanchas de Esmeralda en esta ruta.» | Revanchas, movimientos, MT |
-| Búsqueda vacía | «Sin resultados» | «Prueba con otro nombre.» | Buscador |
+| Búsqueda vacía | «Sin resultados» | «Prueba con otro nombre.» en el buscador. «Ningún objeto se llama así en {Juego}.» en Objetos. | Buscador, filtro de Objetos |
 
 Dentro de tablas y tarjetas, «Sin datos en origen» va en línea: píldora discontinua `.nd` (12px `--mut`) o texto centrado `.nd-row`.
 
@@ -600,9 +600,12 @@ Sin buscador hasta la #3 y con la navegación limitada a las secciones construid
 
 ### Objetos
 
-En `/<juego>/objetos`, las pestañas de los bolsillos con contenido se muestran a cualquier altura. Forman una fila con desplazamiento horizontal cuando no caben.
-
-La pestaña «MT y MO» muestra dos bloques, «Máquinas técnicas» y «Máquinas ocultas», con su recuento cuando el juego tiene una tabla. Las tarjetas de 360px llevan el código en Fragment Mono 22px `--ed-text` a la izquierda, el movimiento con su chip de tipo arriba y los lugares donde se consigue debajo en 13px `--mut`. En compañero se omiten los lugares. Prototipo de la lista de máquinas en `c2/mt-lista.html`.
+- En `/<juego>/objetos`, las filas llenan la rejilla de izquierda a derecha en columnas de 520px como mínimo cuando hay espacio, con 28px de hueco. Cada fila lleva el sprite y el nombre enlazado a la ficha, los iconos de obtención, el primer lugar y el precio si consta. Con `EnlaceLugar`, la imagen del lugar aparece al pasar el ratón o al enfocar su enlace con el teclado. En táctil, el enlace lleva directamente al lugar. «+N» despliega los lugares restantes.
+- Si un bolsillo tiene varias categorías, cada una forma un subgrupo con su recuento. Las categorías van en orden alfabético, con «Otros» al final. El filtro oculta los subgrupos vacíos.
+- El filtro de la cabecera lleva un embudo, el rótulo «Filtrar» y un subrayado en zigzag siempre visible. El campo va sin texto de ayuda y filtra por nombre en todos los bolsillos. Las máquinas también se pueden buscar por código.
+- Las pestañas de los bolsillos se muestran a cualquier altura y se desplazan horizontalmente cuando no caben. Muestran el recuento filtrado. Las que quedan a cero se apagan y se omiten al navegar con las flechas.
+- Cuando el juego tiene una tabla de máquinas, «MT y MO» muestra primero «Máquinas ocultas» y luego «Máquinas técnicas», cada bloque con su recuento. Las filas enlazan el código y el movimiento cuando tiene ficha, muestran el chip de tipo y los lugares, y rematan con la medalla en MO o el precio en MT cuando consta. En compañero las filas de máquinas ocupan una línea y se omiten los lugares.
+- Si el filtro deja todos los bolsillos a cero, aparece «Sin resultados» con «Ningún objeto se llama así en {Juego}.».
 
 En la ficha de objeto, los párrafos de la descripción y la lista de notas tienen un ancho máximo de 70ch.
 
