@@ -21,6 +21,7 @@ import { MOVIMIENTOS_OSCUROS, entrenadoresDeAura, juegoDeGenEntr, leerEntrenador
 import { descargarImagenes, rutaPublica } from "./imagenes"
 import { INFOBOXES, leerInfobox, tipoDeInfobox } from "./infobox"
 import { leerObjetos, leerTiendas } from "./objetos"
+import { completarPescaSafari, TITULO_SAFARI_JOHTO } from "./safari-johto"
 
 export interface OpcionesExtraccionLugares {
   cliente?: Cliente
@@ -376,6 +377,7 @@ export async function extraerLugares(op: OpcionesExtraccionLugares = {}): Promis
     const textoBloques = juegosDelLugar.length ? wikitext : ""
     const imagenesZona = new Map<string, string>()
     const encuentros = leerEncuentros(textoBloques, ctx, imagenesZona)
+    if (titulo === TITULO_SAFARI_JOHTO) await completarPescaSafari(encuentros, ctx.avisos)
     const objetos = new Map<ClaveJuego, ObjetoEnLugar[]>([...leerObjetos(textoBloques, ctx)].map(([juego, filas]) =>
       [juego, filas.map((fila) => ({ ...fila, sprite: null }))]))
     const tiendas = new Map<ClaveJuego, Tienda[]>([...leerTiendas(textoBloques, ctx)].map(([juego, filas]) =>
