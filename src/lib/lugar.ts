@@ -46,6 +46,17 @@ export function gruposEncuentro(encuentros: Encuentro[]): { metodo: MetodoEncuen
   return Array.from(grupos, ([metodo, filas]) => ({ metodo, filas }))
 }
 
+export function tramos<T>(items: readonly T[], esAncho: (item: T) => boolean): { ancho: boolean; items: T[] }[] {
+  const resultado: { ancho: boolean; items: T[] }[] = []
+  for (const item of items) {
+    const ancho = esAncho(item)
+    const ultimo = resultado.at(-1)
+    if (ultimo?.ancho === ancho) ultimo.items.push(item)
+    else resultado.push({ ancho, items: [item] })
+  }
+  return resultado
+}
+
 export function zonasEncuentro(
   encuentros: Encuentro[], nombreLugar: string, encuentrosDelLugar: readonly Encuentro[] = encuentros,
 ): {
