@@ -56,7 +56,9 @@ export default function Evolucion({ vista, juego, actual }: Props) {
   const [base, ramas] = etapas
 
   if (vista.modo === "estrella" && etapas.length === 2 && base.length === 1 && ramas.length >= 5) {
-    const radio = 210
+    // Elipse más alta que ancha: tarjeta y condición miden ~200px, y en vertical los vecinos laterales no deben pisarse.
+    const radio = 230
+    const radioY = 260
     const direcciones = ramas.map((_, i) => {
       const angulo = i / ramas.length * 2 * Math.PI - Math.PI / 2
       return { x: Math.cos(angulo), y: Math.sin(angulo) }
@@ -66,14 +68,14 @@ export default function Evolucion({ vista, juego, actual }: Props) {
       <div className={s.evo}>
         <div className={s.estrella}>
           <div className={s.centro}>{tarjeta(base[0])}</div>
-          <svg className={s.rayos} viewBox="-260 -260 520 520" aria-hidden="true">
+          <svg className={s.rayos} viewBox="-260 -320 520 640" aria-hidden="true">
             {direcciones.map(({ x, y }, i) => (
-              <line key={ramas[i].slug} x1={x * 70} y1={y * 70} x2={x * (radio - 80)} y2={y * (radio - 80)} />
+              <line key={ramas[i].slug} x1={x * 70} y1={y * 70} x2={x * (radio - 80)} y2={y * (radioY - 80)} />
             ))}
           </svg>
           {ramas.map((rama, i) => (
             <div className={s.satelite} key={rama.slug}
-              style={{ "--x": `${direcciones[i].x * radio}px`, "--y": `${direcciones[i].y * radio}px` } as CSSProperties}>
+              style={{ "--x": `${direcciones[i].x * radio}px`, "--y": `${direcciones[i].y * radioY}px` } as CSSProperties}>
               {tarjeta(rama)}
               {rama.condicion && <Requisito condicion={rama.condicion} juego={juego} />}
             </div>

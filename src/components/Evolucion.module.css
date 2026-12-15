@@ -37,9 +37,9 @@
   font-size:var(--condicion-texto,12px); font-weight:600; text-align:center; overflow-wrap:anywhere;
 }
 .momento > :global(.ic) { width:16px; height:16px; margin-right:2px; color:var(--mut) }
-.estrella { position:relative; width:620px; height:600px; margin:0 auto }
+.estrella { position:relative; width:620px; height:740px; margin:0 auto }
 .rayos {
-  position:absolute; left:50%; top:50%; width:520px; height:520px; transform:translate(-50%,-50%);
+  position:absolute; left:50%; top:50%; width:520px; height:640px; transform:translate(-50%,-50%);
   stroke:var(--rule); stroke-width:2; stroke-dasharray:2 6; stroke-linecap:round;
 }
 .centro, .satelite {
