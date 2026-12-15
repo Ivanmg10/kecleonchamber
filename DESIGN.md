@@ -129,7 +129,7 @@ Los nombres de token (`--ground`, `--ed-wash`…) son los de `c.css`. La #2 los 
 
 **Creative North Star: «La piel de Kecleon»**
 
-Kecleon cambia de color según dónde está. La web hace lo mismo: una base neutra y sobria, casi verde-negra, que toma el color de la edición que juegas (Esmeralda, Rubí, Rojo Fuego, Colosseum…). Cambias de juego en la barra y cambian a la vez la cola del logo, el fondo de las cabeceras, los números de catálogo, los sprites y todo dato que se enseña. Lo que no cambia es la forma: el zigzag de su barriga, usado como motivo gráfico en unos pocos sitios fijos.
+Kecleon cambia de color según dónde está. La web hace lo mismo: una base neutra y sobria, casi verde-negra, que toma el color de la edición que juegas (Esmeralda, Rubí, Rojo Fuego, Colosseum…). Cambias de juego en la barra y cambian a la vez la cabeza del logo, el fondo de las cabeceras, los números de catálogo, los sprites y todo dato que se enseña. Lo que no cambia es la forma: el zigzag de su barriga, usado como motivo gráfico en unos pocos sitios fijos.
 
 Es una herramienta para consultar con el juego en marcha, así que la base es muy legible y densa donde hace falta (encuentros, objetos, entrenadores, movimientos) y con más aire en lo que se lee con calma (cabecera de ficha, evolución). El alma de juego la ponen los sprites pixelados del juego elegido, a tamaños enteros, y los símbolos oficiales; nunca una fuente pixel en el texto.
 
@@ -174,7 +174,7 @@ Con sintaxis de color relativo, `--ground`, `--panel`, `--panel2` y `--rule` se 
 
 ### Color de la edición
 
-Cada edición define cuatro tokens. `--ed` es el color de la edición (relleno de barras, borde de lo actual, cola del logo); `--ed-ink` es el texto sobre `--ed`; `--ed-text` es `--ed` ajustado para texto (números de catálogo, enlaces); `--ed-wash` es el fondo tintado (cabeceras, elemento actual).
+Cada edición define cuatro tokens. `--ed` es el color de la edición (relleno de barras, borde de lo actual, cabeza del logo); `--ed-ink` es el texto sobre `--ed`; `--ed-text` es `--ed` ajustado para texto (números de catálogo, enlaces); `--ed-wash` es el fondo tintado (cabeceras, elemento actual).
 
 | Edición | Tema | `--ed` | `--ed-ink` | `--ed-text` | `--ed-wash` |
 |---|---|---|---|---|---|
@@ -305,7 +305,7 @@ Todo cumple AA. Los puntos de tipo de 10px de las filas de la Pokédex llevan un
 
 | Papel | Estilo | Dónde | ≤ 760 px de ancho | Compañero |
 |---|---|---|---|---|
-| Portada | Epilogue 800, `clamp(34px, 5vw, 56px)`/1, −0,03em | «The Kecleon Chamber» en la portada | igual | oculto |
+| Portada | Logo con nombre (SVG en el `<h1>`, `aria-label` «The Kecleon Chamber»), 560px de ancho máx. | «The Kecleon Chamber» en la portada | igual | 96px de alto |
 | Registro | Epilogue 800, 52px/1, −0,025em | h1 de ficha (Pokémon, lugar, objeto, movimiento) | 36px | 24px |
 | Página | Epilogue 800, 44px/1, −0,025em | h1 de listados y herramientas (Pokédex, Lugares, Cría, Capturas) | 32px (Capturas 30) | 24px (Capturas 22) |
 | Número de catálogo | Fragment Mono 400, 72px/0,9, −0,05em, `--ed-text` | 004, 104, contador de capturas (64px) | 40px | 26px |
@@ -315,7 +315,7 @@ Todo cumple AA. Los puntos de tipo de 10px de las filas de la Pokédex llevan un
 | Texto | Albert Sans 400, 15px/1,5 | Todo el texto corrido; párrafos a 60–70ch como máximo | igual | igual |
 | Secundario | Albert Sans 13px, `--mut` | Rótulos de datos, «dónde», pies | igual | igual |
 | Cifra | Fragment Mono 11–14px | Niveles, `#004`, Pot./Prec./PP, dinero, recuentos | igual | igual |
-| Marca | Epilogue 800, 18px | «The Kecleon Chamber» en la barra | oculto | oculto |
+| Marca | Logo con nombre (SVG) a 92px de alto | «The Kecleon Chamber» en la barra | solo la cabeza, 28px | solo la cabeza, 28px |
 | Buscador grande | Epilogue 700, 34px/1,2 | Campo de la portada | 24px | 20px |
 
 ### Named Rules
@@ -349,7 +349,7 @@ No hay escala con nombre en `c.css`; estos son los valores que se repiten: 4 y 6
 | ancho ≤ 1300 | Evolución y características se apilan |
 | ancho ≤ 1100 | Fuera la lista lateral; aparece el enlace de vuelta |
 | ancho ≤ 900 | Columnas dobles (`.two`, pasos de Cría) a una |
-| ancho ≤ 760 | Barra en una fila con el buscador en un botón; cabecera en dos columnas (escenario 96px); logotipo oculto; padding 16/12 |
+| ancho ≤ 760 | Barra en una fila con el buscador en un botón; cabecera en dos columnas (escenario 96px); en la marca, solo la cabeza; padding 16/12 |
 | ancho ≤ 620 | Encuentros compactos; el cruce de Cría pasa a vertical |
 | ancho ≤ 480 | El control de juego enseña solo el Pokémon de portada |
 | **alto ≤ 480** | **Modo compañero** (ver Components) |
@@ -406,8 +406,9 @@ Plano por defecto. La profundidad la dan el tono (`--ground` → `--panel` → `
 
 Sobria y baja; el único color es el del juego elegido.
 
-- **Escritorio:** una fila de 64px de alto como mínimo, `padding: 0 24px`, `gap: 16px`, sin fondo propio (el degradado del `body` hace de fondo). En orden: marca, Recientes, buscador (flexible, máx. 520px), y a la derecha el control de juego y el botón de tema.
-- **Marca:** la cola de Kecleon (`logo.svg`, `fill="currentColor"`) a 28px en `--ed` + «The Kecleon Chamber» en Epilogue 800 18px. Al pasar el ratón la cola gira −14° y crece 1,08. Enlace a la portada, ≥ 44×44, `aria-label="The Kecleon Chamber, portada"`. El logotipo se oculta a ≤ 760px de ancho y en compañero.
+- **Escritorio:** una fila de 104px de alto como mínimo, `padding: 0 24px`, `gap: 16px`, sin fondo propio (el degradado del `body` hace de fondo). En orden: marca, Recientes, buscador (flexible, máx. 520px), y a la derecha el control de juego y el botón de tema.
+- **Marca:** El logo con nombre del propietario (`LogoNombre`, `design/logo/logo.svg`): cabeza maciza en `--ed` y letras en `--ink`, a 92px de alto. A ≤ 760px y en compañero, solo la cabeza (`Logo`) a 28px. Al pasar el ratón crece 1,04, sin girar. Enlace a la portada, ≥ 44×44, `aria-label="The Kecleon Chamber, portada"`.
+- **Favicon e imagen para compartir:** `src/app/icon.svg` es la cabeza, oscura (#141a16) en pestañas claras y clara (#eef1ee) en oscuras. `src/app/opengraph-image.tsx` genera 1200×630 con el logo sobre #0f1311.
 - **Tema:** botón 44×44 sin borde; en oscuro, el sol con `aria-label="Cambiar a tema claro"`; en claro, la luna con «Cambiar a tema oscuro».
 - **≤ 760px.** Una fila con «Recientes» como icono y un botón de lupa (`aria-label="Buscar"`). La lupa abre un campo sobre la barra con el botón «Cerrar búsqueda». Esc cierra el campo y devuelve el foco a la lupa.
 - **Compañero.** Una fila de 48px. Por encima de 760px, el campo de búsqueda sigue visible en la barra.
@@ -559,9 +560,9 @@ La cámara de Kecleon: los Pokémon de la generación están escondidos en la pa
   - color (`seen`): enmascarada con un círculo de 150px que sigue al puntero (`--x`, `--y`).
   - Una máscara elíptica deja el centro limpio para el contenido.
 - **Carga:** los iconos salen de una lámina por generación (`public/pared/v1/gen-N.png`, `npm run pared:laminas`) con caché de un año. La pared está oculta hasta que su lámina ha cargado y entonces entra entera con un fundido de 400 ms; sin fundido con `prefers-reduced-motion` y, sin JavaScript, sin pared. En pantallas de 480 px de alto o menos (sin pared) la lámina no se descarga.
-- **Puerta** (centrada, máx. 760px): la cola del logo a 96px en `--ed` (gira −12° al pasar el ratón), h1 «The Kecleon Chamber», el buscador grande y la navegación: Pokédex, Lugares, Objetos, Movimientos, Eventos, Orre, Capturas, Cría, en 500 `--mut`; al pasar el ratón o con foco pasan a 800 `--ink` sin mover el resto (el ancho en negrita se reserva con un `::after` invisible).
+- **Puerta** (centrada, máx. 760px): el logo con nombre en el `<h1>` (máx. 560px de ancho, crece 1,04 al pasar el ratón), el buscador grande y la navegación: Pokédex, Lugares, Objetos, Movimientos, Eventos, Orre, Capturas, Cría, en 500 `--mut`; al pasar el ratón o con foco pasan a 800 `--ink` sin mover el resto (el ancho en negrita se reserva con un `::after` invisible).
 - La capa de color se apaga con el panel de juegos o el de Recientes abierto (`#games-panel`, `#recent-panel`) y con `prefers-reduced-motion`.
-- **Compañero.** Sin pared ni logo. El título mide 28px y el buscador 20px. Los enlaces de sección tienen 12px de margen superior.
+- **Compañero.** Sin pared. El logo con nombre mide 96px de alto y el buscador 20px. Los enlaces de sección tienen 12px de margen superior.
 - **Fallo conocido para la #2:** comprobar en la app que el panel de juegos abierto también apaga la capa de color de la pared.
 
 ### Estados
@@ -589,11 +590,11 @@ En la lista de eventos, cada evento enlaza a su ficha, que enseña las fechas de
 
 ### Página 404
 
-Centrada: la cola del logo a 80 px en `--ed`, «Esta página no existe» (Epilogue 800, `clamp(30px, 4.4vw, 48px)`), «Puede que la dirección esté mal escrita o que no exista en {juego}.» en `--mut` y el botón «Volver a la portada de {juego}» en `--ed`/`--ed-ink`. Prototipo: `c2/404.html`.
+Centrada: la cabeza del logo a 80 px en `--ed`, «Esta página no existe» (Epilogue 800, `clamp(30px, 4.4vw, 48px)`), «Puede que la dirección esté mal escrita o que no exista en {juego}.» en `--mut` y el botón «Volver a la portada de {juego}» en `--ed`/`--ed-ink`. Prototipo: `c2/404.html`.
 
 ### Portada con pocas secciones
 
-Sin buscador hasta la #3 y con la navegación limitada a las secciones construidas; sin ninguna, quedan el logo, el nombre y la pared. En compañero, el nombre se queda visible (28 px). Prototipo: `c2/index.html?secciones=`.
+Sin buscador hasta la #3 y con la navegación limitada a las secciones construidas; sin ninguna, quedan el logo con nombre y la pared. En compañero, solo queda el logo con nombre (96px de alto). Prototipo: `c2/index.html?secciones=`.
 
 ### Grupos huevo
 
@@ -630,7 +631,7 @@ En la ficha de objeto, los párrafos de la descripción y la lista de notas tien
 | Cambio de color del zigzag del buscador al enfocar | 400ms |
 | Dibujo del zigzag del buscador en barra y página de búsqueda | 1,1s `cubic-bezier(.22,1,.36,1)` |
 | Barra de progreso de Capturas | 500ms, misma curva |
-| Cola del logo al pasar el ratón | 300ms (barra), 600ms (portada) |
+| Logo al pasar el ratón | 300ms (barra), 600ms (portada) |
 | Entrada de listas y rejillas (todos los elementos) | 360ms, sube 6px, curva en S `cubic-bezier(.3,0,.2,1)` (`--entrada-suave`; la frenada `(.22,1,.36,1)` queda para respuestas: desplegables y pestañas); retraso de 30ms por fila + 14ms por columna, con tope de 560ms. En las rejillas, la columna sale de la anchura del contenedor (`container-type`, `--celda`, `--hueco`): todo lo visible entra en diagonal, sin bloques que salgan de golpe |
 | Lista al filtrar | 240ms; 14ms por fila + 7ms por columna, tope de 280ms |
 | Bloques de una ficha | 360ms; 80ms por bloque, tope de 480ms |
