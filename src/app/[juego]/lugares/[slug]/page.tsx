@@ -39,7 +39,10 @@ export async function generateMetadata({ params }: Props) {
 }
 
 function CabeceraLugar({ ficha, clave }: FichaProps) {
-  const imagen = enJuego(ficha.imagen, clave)
+  const m = ficha.mapas?.[clave]
+  const imagen = m ? m.plantas[0].ruta : enJuego(ficha.imagen, clave)
+  const galeria = m?.plantas.map(p => ({ src: p.ruta, nombre: p.planta ?? ficha.nombre }))
+  const cantidad = galeria && galeria.length > 1 ? ` · ${galeria.length} plantas` : ""
   const lugares = lugaresPorSlug()
   const edicion = nombreJuego(clave)
   const datos: { dt: string; dd: ReactNode }[] = []
@@ -63,11 +66,14 @@ function CabeceraLugar({ ficha, clave }: FichaProps) {
     })
   }
   const escenario = typeof imagen === "string" && imagen ? (
-    <VisorImagen className={s.imagen} src={imagen} nombre={ficha.nombre}
-      etiqueta={`Ver completa: ${ficha.nombre} en ${edicion}`}>
-      <Sprite src={imagen} alt="" tam={320} />
-      <span>Ver completa</span>
-    </VisorImagen>
+    <>
+      <VisorImagen className={s.imagen} src={imagen} nombre={ficha.nombre} galeria={galeria}
+        etiqueta={`Ver completa: ${ficha.nombre} en ${edicion}${cantidad}`}>
+        <Sprite src={imagen} alt="" tam={320} />
+        <span>Ver completa{cantidad}</span>
+      </VisorImagen>
+      {m?.origen === "otro_juego" && <p className={s.origen}>Mapa de {juego(m.juego).nombre}</p>}
+    </>
   ) : (
     <div className={s.mapaVacio}><Icono nombre="lugar" /></div>
   )
