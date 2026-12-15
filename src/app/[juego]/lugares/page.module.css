@@ -1,30 +1,30 @@
-.sub { margin: 8px 0 0; color: var(--mut) }
-.placegroup { margin-top: 28px }
-.placegroup h2 { display: flex; align-items: baseline; gap: 10px; margin: 0 0 10px; font: 800 22px/1.1 var(--head) }
-.placegroup h2 span { font: 13px var(--mono); color: var(--mut) }
-.places { container-type: inline-size; --celda: 190px; --hueco: 6px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(190px, 100%), 1fr)); gap: 6px }
-.places a {
-  display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 12px;
-  border: 1px solid var(--rule); border-radius: var(--r); background: var(--panel);
-  color: var(--ink); text-decoration: none; font-weight: 600; overflow-wrap: anywhere;
+.titulo { display:flex; flex-direction:column; gap:6px; min-width:0 }
+.sub { margin:0; color:var(--mut); font-size:14px }
+.fila {
+  position:relative; display:grid; grid-template-columns:minmax(0,1fr) auto;
+  align-items:center; gap:10px; min-height:44px; padding:0 8px;
+  border-bottom:1px solid var(--rule); font-size:13px; transition:background-color .15s;
 }
-.places a:hover { border-color: var(--mut); background: var(--panel2) }
-.places a :global(.ic) { flex-shrink: 0 }
-.routes { --celda: 96px; grid-template-columns: repeat(auto-fill, minmax(min(96px, 100%), 1fr)) }
-.routes a { justify-content: center }
-.rno { font: 400 22px/1 var(--mono); color: var(--ed-text); letter-spacing: -.04em }
-
-@media (prefers-reduced-motion: no-preference) {
-  .places a { transition: border-color .15s, background-color .15s, transform .2s }
-  .places a:hover { transform: translateY(-2px) }
+.fila:hover { background:var(--panel2) }
+.fila:is(:hover,:focus-within) { z-index:2 }
+.nombre { min-width:0; font-weight:600; font-size:14px }
+.nombre > span { display:flex; min-width:0 }
+.nombre a {
+  display:block; min-width:0; min-height:44px; line-height:44px; color:var(--ink); text-decoration:none;
+  overflow:hidden; white-space:nowrap; text-overflow:ellipsis;
 }
-.page { padding: 28px 36px 48px; max-width: 1360px; margin: 0 auto }
-.page > h1 { margin: 0; font: 800 44px/1 var(--head); letter-spacing: -.025em }
-@media (max-width: 760px) {
-  .page { padding: 16px 12px 40px }
-  .page > h1 { font-size: 32px }
+.nombre a:is(:hover,:focus-visible) { color:var(--ed-text) }
+.datos {
+  display:flex; align-items:center; gap:14px; color:var(--mut);
+  font:400 13px var(--mono); font-variant-numeric:tabular-nums; white-space:nowrap;
 }
-@media (max-height: 480px) {
-  .page { padding: 8px 12px }
-  .page > h1 { font-size: 24px }
+.dato { display:inline-flex; align-items:center; gap:5px }
+.datos :global(.ic) { width:16px; height:16px; flex:none }
+.lider { display:flex; align-items:center; gap:8px; white-space:nowrap }
+.lider small { font:400 12px var(--text); color:var(--mut) }
+.lider b { font:600 13px var(--text); color:var(--ink) }
+@container (max-width:600px) {
+  .fila { grid-template-columns:minmax(0,1fr); row-gap:0; padding:2px 8px 6px }
+  .nombre a { min-height:36px; line-height:36px }
 }
+@media (pointer:coarse) { .nombre a { min-height:44px; line-height:44px } }

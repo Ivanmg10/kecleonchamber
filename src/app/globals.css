@@ -12,6 +12,8 @@
   --teeth:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='10'%3E%3Cpath d='M0 0h20L10 10z'/%3E%3C/svg%3E");
   color-scheme:dark;
 }
+@property --pestana-x { syntax:"<length>"; inherits:true; initial-value:0px }
+@property --pestana-w { syntax:"<length>"; inherits:true; initial-value:0px }
 :root{--m-hierba:color-mix(in oklab,#86a23e 14%,var(--panel));--m-surf:color-mix(in oklab,#2f80d6 22%,var(--panel));--m-buceo:color-mix(in oklab,#1c3f8f 38%,var(--panel));--m-pesca:color-mix(in oklab,#57b2ec 13%,var(--panel))}
 :root[data-theme="light"]{--ground:#eef0ee;--panel:#ffffff;--panel2:#f6f7f5;--ink:#141a16;--mut:#56605a;--rule:#d9ddd9;
   --ed:#177a4f;--ed-ink:#ffffff;--ed-text:#11663f;--ed-wash:#e3f0e8;--diff:#8a5a00;--diff-wash:#fbedcd;--kz:#c0352d;color-scheme:light}

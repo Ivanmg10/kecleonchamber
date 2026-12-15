@@ -1,6 +1,9 @@
-import { enJuego, grupoMt } from "@data/enJuego"
-import type { Encuentro, Gen, LugarIndice, MetodoEncuentro, MovimientoIndice, TipoLugar } from "@data/tipos"
-import type { ClaveJuego } from "./juegos"
+import { enJuego, esMarca, grupoMt } from "@data/enJuego"
+import type { Encuentro, Gen, Lugar, LugarIndice, MetodoEncuentro, MovimientoIndice, Region, Tipo, TipoLugar } from "@data/tipos"
+import { juego, type ClaveJuego } from "./juegos"
+import { GRUPOS_LUGAR, type FilaLugar, type GrupoLugar, type PestanaLugares, type ResumenLugar } from "./listaLugares"
+import { TIPOS } from "./nombres"
+import { normalizar } from "./texto"
 
 export const ORDEN_TIPOS: TipoLugar[] = ["ruta", "ciudad", "pueblo", "bosque", "cueva", "isla", "edificio", "gimnasio", "otro"]
 export const FILAS_METODO_LARGO = 24
@@ -9,21 +12,83 @@ export function numeroRuta(nombre: string): string | null {
   return /^Ruta (\d+)$/.exec(nombre)?.[1] ?? null
 }
 
+export function compararLugares(a: { nombre: string }, b: { nombre: string }): number {
+  const ruta = /^Ruta (\d+)\b/
+  const primero = ruta.exec(a.nombre)
+  const segundo = ruta.exec(b.nombre)
+  if (primero && segundo) return Number(primero[1]) - Number(segundo[1])
+  if (primero) return -1
+  if (segundo) return 1
+  return a.nombre.localeCompare(b.nombre, "es")
+}
+
 export function lugaresDe(indice: LugarIndice[], k: ClaveJuego) {
   const lugares = indice.filter((lugar) => lugar.juegos.includes(k))
   return ORDEN_TIPOS.map((tipo) => ({
     tipo,
-    lugares: lugares.filter((lugar) => lugar.tipo === tipo).sort((a, b) => {
-      if (tipo === "ruta") {
-        const primero = numeroRuta(a.nombre)
-        const segundo = numeroRuta(b.nombre)
-        if (primero !== null && segundo !== null) return Number(primero) - Number(segundo)
-        if (primero !== null) return -1
-        if (segundo !== null) return 1
-      }
-      return a.nombre.localeCompare(b.nombre, "es")
-    }),
+    lugares: lugares.filter((lugar) => lugar.tipo === tipo).sort(compararLugares),
   })).filter((grupo) => grupo.lugares.length > 0)
+}
+
+export function imagenCabecera(ficha: Lugar, k: ClaveJuego): string | null {
+  const mapa = ficha.mapas?.[k]
+  if (mapa) return mapa.plantas[0].ruta
+  const imagen = enJuego(ficha.imagen, k)
+  return typeof imagen === "string" ? imagen : null
+}
+
+export function regionPrincipal(k: ClaveJuego): Region | null {
+  const { region } = juego(k)
+  return region ? normalizar(region) as Region : null
+}
+
+export function resumenLugar(ficha: Lugar, k: ClaveJuego): ResumenLugar {
+  const encuentros = enJuego(ficha.encuentros, k)
+  const objetos = enJuego(ficha.objetos, k)
+  const entrenadores = enJuego(ficha.entrenadores, k)
+  const tiendas = enJuego(ficha.tiendas, k)
+  const combates = Array.isArray(entrenadores) ? entrenadores : []
+  const lider = ficha.tipo === "gimnasio" && combates.find(e => e.lider)
+  if (lider) {
+    const tipo = normalizar(lider.especialidad ?? "")
+    const tipoLider = tipo !== "desconocido" && Object.hasOwn(TIPOS, tipo) ? tipo as Tipo : null
+    return { tipo: "lider", nombre: lider.nombre ?? lider.clase, tipoLider }
+  }
+
+  const especies = Array.isArray(encuentros) ? new Set(encuentros.map(e => e.slug ?? e.nombre)).size : 0
+  const nObjetos = Array.isArray(objetos) ? objetos.length : 0
+  const nEntrenadores = combates.filter(e => !e.revancha).length
+  const tienda = Array.isArray(tiendas) && tiendas.length > 0
+  if (especies || nObjetos || nEntrenadores || tienda) {
+    return { tipo: "datos", especies, objetos: nObjetos, entrenadores: nEntrenadores, tienda }
+  }
+
+  const marcas = [encuentros, objetos, entrenadores, tiendas].filter(esMarca)
+  if (marcas.some(m => m.estado === "sin_estructurar")) return { tipo: "sin_estructurar" }
+  if (marcas.some(m => m.estado === "sin_datos_en_origen")) return { tipo: "sin_datos" }
+  return { tipo: "vacio" }
+}
+
+export function pestanasLugares(
+  indice: LugarIndice[], k: ClaveJuego, ficha: (slug: string) => Lugar | null,
+): PestanaLugares[] {
+  const principal = regionPrincipal(k)
+  const grupos = new Map<GrupoLugar, FilaLugar[]>()
+  const lugares = indice.filter(lugar => lugar.juegos.includes(k)).sort(compararLugares)
+  for (const { slug, nombre, nombreHispano, regiones, tipo } of lugares) {
+    const id = tipo === "pueblo" ? "ciudad" : tipo
+    const filas = grupos.get(id) ?? []
+    const datos = ficha(slug)
+    filas.push({
+      slug, nombre, nombreHispano,
+      region: principal && regiones.includes(principal) ? principal : regiones[0],
+      imagen: datos ? imagenCabecera(datos, k) : null,
+      resumen: datos ? resumenLugar(datos, k) : { tipo: "vacio" },
+    })
+    grupos.set(id, filas)
+  }
+  return GRUPOS_LUGAR.map(grupo => ({ ...grupo, filas: grupos.get(grupo.id) ?? [] }))
+    .filter(grupo => grupo.filas.length > 0)
 }
 
 export const claveMarca = (slug: string, n: number): string => `${slug}-${n}`

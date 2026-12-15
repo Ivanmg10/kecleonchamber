@@ -336,7 +336,7 @@ Todo cumple AA. Los puntos de tipo de 10px de la Pokédex llevan un borde interi
 - **Facetas:** fila de píldoras bajo la barra (`padding: 12px 24px`). A ≤ 760px es una fila con scroll horizontal sin barra; en compañero se ocultan.
 - **Ficha de Pokémon, de arriba abajo:** cabecera → evolución y características lado a lado (`2fr | 1fr` a ≥ 1301px; apiladas por debajo) → obtención en tu edición → movimientos en tu edición (por nivel, MT y MO, huevo, tutor) → pie de fuentes.
 - **Ficha de lugar:** cabecera con la imagen del lugar → encuentros → entrenadores → objetos (por zonas: Sur, Norte) → pie.
-- **Rejillas de tarjetas.** `repeat(auto-fill, minmax(min(N, 100%), 1fr))` con N = 520 (cadenas de «Hace evolucionar» en la página de objeto, 24px de hueco), 520 (filas de la página de Objetos, MT y MO incluidas, 28px de hueco), 330 (movimientos), 320 (obtención), 300 (entrenadores, grupos huevo), 280 (fichas de evento, apariciones de un oscuro), 260 (Pokédex, padres), 240 (tiendas), 190 (lugares), 180 (Pokémon que aprenden), 96 (rutas), 76 (capturas). Hueco de 6–8px en listas densas y 12px en tarjetas. Los encuentros y los oscuros del lugar fluyen en columnas de 340px mediante `columns`; si no llenan el ancho, el grupo se centra y el título sigue a la izquierda (`ColumnasCentradas`). Un método largo o una zona ancha ocupa todo el ancho y parte las columnas en tramos: las tarjetas de encima y de debajo se centran cada grupo por su cuenta.
+- **Rejillas de tarjetas.** `repeat(auto-fill, minmax(min(N, 100%), 1fr))` con N = 520 (cadenas de «Hace evolucionar» en la página de objeto, 24px de hueco), 520 (filas de la página de Objetos, MT y MO incluidas, 28px de hueco), 330 (movimientos), 320 (obtención), 300 (entrenadores, grupos huevo), 280 (fichas de evento, apariciones de un oscuro), 260 (Pokédex, padres), 240 (tiendas), 180 (Pokémon que aprenden), 76 (capturas). Lugares: filas como Objetos, N=520 con 28px de hueco. Hueco de 6–8px en listas densas y 12px en tarjetas. Los encuentros y los oscuros del lugar fluyen en columnas de 340px mediante `columns`; si no llenan el ancho, el grupo se centra y el título sigue a la izquierda (`ColumnasCentradas`). Un método largo o una zona ancha ocupa todo el ancho y parte las columnas en tramos: las tarjetas de encima y de debajo se centran cada grupo por su cuenta.
 
 ### Espaciado
 
@@ -609,6 +609,15 @@ Sin buscador hasta la #3 y con la navegación limitada a las secciones construid
 
 En la ficha de objeto, los párrafos de la descripción y la lista de notas tienen un ancho máximo de 70ch.
 
+### Lugares
+
+- En `/<juego>/lugares` solo aparecen las pestañas de los tipos con lugares en el juego, cada una con su recuento. El orden es Rutas · Ciudades y pueblos · Bosques · Cuevas · Islas · Edificios · Gimnasios · Otros.
+- Si una pestaña reúne lugares de dos regiones, se divide en subgrupos por región (Johto y Kanto). La región principal del juego aparece primero y recoge los lugares que pertenecen a ambas.
+- Las rutas se ordenan por número, incluidas las que se llaman «Ruta N (Kanto)».
+- El nombre enlaza a la ficha. `EnlaceLugar` muestra la imagen de cabecera al pasar el ratón o enfocar el enlace. A la derecha, cada icono va seguido de su cifra. La hierba indica especies, la Poké Ball (`suelo`) indica objetos y el entrenador indica combates sin revanchas. La tienda aparece sin cifra.
+- En los gimnasios con líder, los iconos se sustituyen por «Líder», el nombre y el chip de tipo si se conoce. Cuando faltan datos, la fila indica «Sin datos en origen» o «Detalle en la ficha», según corresponda.
+- El filtro por nombre funciona como en Objetos. Si no hay resultados, aparece «Sin resultados» con «Ningún lugar se llama así en {juego}.».
+
 ### Movimiento y `prefers-reduced-motion`
 
 | Qué | Duración y curva |
@@ -626,7 +635,7 @@ En la ficha de objeto, los párrafos de la descripción y la lista de notas tien
 | Sprite de la cabecera de una ficha | 420ms tras 80ms, desde escala .94 |
 | Cadena de evolución | 360ms desde 4px a la izquierda; 160ms + 70ms por paso |
 | Movimientos de la ficha de Pokémon | cada tarjeta espera oculta y entra sola al aparecer en pantalla, en escalera: 440ms, sube 8px, 70ms entre las que llegan juntas (el paso se acorta para no pasar de 1s). Al cargar, la escalera empieza cuando su bloque ya casi ha entrado (`AparecerAlVer`) |
-| Pestañas (pantallas bajas) | indicador que se desliza en 260ms; panel nuevo en 180ms |
+| Pestañas | el tramo de color del zigzag se desliza en 260ms (sin animación en la primera carga); panel nuevo en 180ms |
 | Desplegables (juego, Recientes, buscador) | abrir 180ms, cerrar 130ms (`@starting-style`); generaciones del selector escalonadas 28ms |
 | Visor de imágenes | entrada CSS de 180ms, sin animación con `prefers-reduced-motion` |
 | Marcar captura | rebote del sprite o de la pokéball 380ms `cubic-bezier(.34,1.56,.64,1)`; punto 260ms |
@@ -644,7 +653,7 @@ Para la AYN Thor (832×412 y 537×412) y el móvil en horizontal. Lo útil en pa
 
 - Barra de una fila de 48px (ver Barra superior). Sin facetas.
 - Cabecera compacta (ver Cabecera de registro).
-- **Pestañas** en lugar de bloques: botones de 44px de alto que reparten el ancho, Epilogue 700 14px; la elegida con fondo `--ed`, borde `--ed` y texto `--ed-ink`. Se ve un bloque cada vez y su h2 se oculta.
+- **Pestañas** en lugar de bloques: botones de 44px de alto que reparten el ancho, Epilogue 700 14px, sin cajas, sobre un trazo en zigzag tenue (`--mut` 40 %). La elegida lleva texto `--ink`, recuento `--ed-text` y su tramo del zigzag en `--ed`. Se ve un bloque cada vez y su h2 se oculta.
   - Ficha de Pokémon: «Obtención» (abierta), «Movimientos», «Datos» (evolución y características).
   - Lugar: «Encuentros» (abierta, con la lista compacta), «Entrenadores», «Objetos».
 - Lista lateral de 240px cuando el ancho es de 700px o más.

@@ -40,8 +40,14 @@ export default function Pestanas({ paneles, inicial, orden, siempre }: Props) {
     const medir = () => {
       const boton = tablist.querySelector<HTMLButtonElement>('[aria-selected="true"]')
       if (!boton?.offsetWidth) return
-      tablist.style.setProperty("--x", `${boton.offsetLeft}px`)
-      tablist.style.setProperty("--w", `${boton.offsetWidth}px`)
+      const ultimo = tablist.lastElementChild as HTMLElement
+      tablist.style.setProperty("--pestana-x", `${boton.offsetLeft}px`)
+      tablist.style.setProperty("--pestana-w", `${boton.offsetWidth}px`)
+      tablist.style.setProperty("--pestana-total", `${ultimo.offsetLeft + ultimo.offsetWidth}px`)
+      if (tablist.dataset.listo === undefined) {
+        getComputedStyle(tablist).getPropertyValue("--pestana-x")
+        tablist.dataset.listo = ""
+      }
       if (siempre) {
         const izquierda = boton.offsetLeft
         const derecha = izquierda + boton.offsetWidth - tablist.clientWidth

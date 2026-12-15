@@ -4,7 +4,7 @@ import Link from "next/link"
 import { useEffect, useState } from "react"
 import s from "./Obtencion.module.css"
 
-export default function EnlaceLugar({ href, nombre, imagen }: { href: string; nombre: string; imagen: string }) {
+export default function EnlaceLugar({ href, nombre, imagen, prefetch }: { href: string; nombre: string; imagen: string; prefetch?: boolean }) {
   const [visible, setVisible] = useState(false)
 
   useEffect(() => {
@@ -27,6 +27,7 @@ export default function EnlaceLugar({ href, nombre, imagen }: { href: string; no
         if (evento.pointerType === "mouse") setVisible(false)
       }}>
       <Link href={href}
+        prefetch={prefetch}
         onFocus={(evento) => {
           if (evento.currentTarget.matches(":focus-visible")) setVisible(true)
         }}

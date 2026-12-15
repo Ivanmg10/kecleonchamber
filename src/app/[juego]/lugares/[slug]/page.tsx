@@ -22,7 +22,7 @@ import OscurosLugar from "@/components/lugar/OscurosLugar"
 import Tiendas from "@/components/lugar/Tiendas"
 import { fichaLugar, indiceLugares, indiceMovimientos, lugaresPorSlug, objetosPorSlug } from "@/lib/datos"
 import { esClaveJuego, juego, nombreJuego, type ClaveJuego } from "@/lib/juegos"
-import { lugaresDe, nombreMovimientoLugar, numeroRuta } from "@/lib/lugar"
+import { imagenCabecera, lugaresDe, nombreMovimientoLugar, numeroRuta } from "@/lib/lugar"
 import { TIPOS_LUGAR } from "@/lib/nombres"
 import { imagenObjeto } from "@/lib/objeto"
 import { catalogoOscuros, esJuegoOscuros } from "@/lib/oscuros"
@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: Props) {
 
 function CabeceraLugar({ ficha, clave }: FichaProps) {
   const m = ficha.mapas?.[clave]
-  const imagen = m ? m.plantas[0].ruta : enJuego(ficha.imagen, clave)
+  const imagen = imagenCabecera(ficha, clave)
   const galeria = m?.plantas.map(p => ({ src: p.ruta, nombre: p.planta ?? ficha.nombre }))
   const cantidad = galeria && galeria.length > 1 ? ` · ${galeria.length} plantas` : ""
   const lugares = lugaresPorSlug()
