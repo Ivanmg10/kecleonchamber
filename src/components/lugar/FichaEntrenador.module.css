@@ -18,7 +18,7 @@
   display: inline-block; margin-left: 6px; padding: 1px 8px; border: 1px solid var(--rule);
   border-radius: 999px; font: 12px var(--mono); color: var(--mut);
 }
-.team { display: flex; flex-wrap: wrap; gap: 4px; margin: 2px 0 0 -6px }
+.team { position: relative; display: flex; flex-wrap: wrap; gap: 4px; margin: 2px 0 0 -6px }
 .mon {
   display: flex; flex-direction: column; align-items: center; justify-content: center;
   min-width: 72px; min-height: 84px; padding: 4px 6px; border: 0; border-radius: var(--r); background: transparent;
@@ -27,7 +27,8 @@
 .mon span { font: 12px var(--mono) }
 .mon em { font-style: normal; color: var(--mut); margin-left: 4px }
 .pop {
-  position: absolute; left: 12px; right: 12px; top: calc(100% - 8px); padding: 12px 14px;
+  /* Para dejar 12px a cada lado de la ficha, izquierda 12 − (10 + 80 + 12 − 6), derecha 12 − 6. */
+  position: absolute; left: -84px; right: 6px; top: calc(100% + 2px); padding: 12px 14px;
   background: var(--panel2); border: 1px solid var(--rule); border-radius: var(--r);
   box-shadow: 0 8px 24px rgb(0 0 0 / .35);
   transform-origin: top center;
