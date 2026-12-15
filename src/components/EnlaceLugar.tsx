@@ -3,6 +3,7 @@
 import Link from "next/link"
 import { useEffect, useRef, useState } from "react"
 import { ESPERA_HOVER } from "@/lib/esperaHover"
+import c from "./CabeceraRegistro.module.css"
 import s from "./Obtencion.module.css"
 
 export default function EnlaceLugar({ href, nombre, imagen, prefetch }: { href: string; nombre: string; imagen: string; prefetch?: boolean }) {
@@ -53,7 +54,7 @@ export default function EnlaceLugar({ href, nombre, imagen, prefetch }: { href: 
         onBlur={cerrar}>
         {nombre}
       </Link>
-      <span className={s.previa} aria-hidden="true" data-abierta={visible || undefined}>
+      <span className={`${c.dex} ${s.previa}`} aria-hidden="true" data-abierta={visible || undefined}>
         {montada && <img src={imagen} alt="" />}
       </span>
     </span>
