@@ -3,6 +3,7 @@
 import Link from "next/link"
 import { useState, type ReactElement } from "react"
 import type { RegionEvento } from "@data/tipos"
+import Facetas from "@/components/Facetas"
 import s from "./ListaEventos.module.css"
 
 type Faceta = { clave: RegionEvento; nombre: string; faceta: string }
@@ -37,17 +38,17 @@ export default function ListaEventos({ juego, facetas, conJuego, sinJuego }: Pro
 
   return (
     <>
-      <div className={s.toolbar} role="group" aria-label="Filtrar por región">
-        <button type="button" className={s.facet} aria-pressed={region === null} onClick={() => filtrar(null)}>
+      <Facetas grupo etiqueta="Filtrar por región" className={s.toolbar}>
+        <button type="button" aria-pressed={region === null} onClick={() => filtrar(null)}>
           Todas las regiones
         </button>
         {facetas.map(({ clave, faceta }) => (
-          <button key={clave} type="button" className={s.facet} aria-pressed={region === clave}
+          <button key={clave} type="button" aria-pressed={region === clave}
             onClick={() => filtrar(clave)}>
             {faceta}
           </button>
         ))}
-      </div>
+      </Facetas>
       {elegida && !con.length && !sin.length && (
         <p className="state" role="status">Ningún evento de {juego} se repartió en {elegida.nombre}.</p>
       )}

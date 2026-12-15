@@ -1,12 +1,11 @@
-import Link from "next/link"
 import { notFound } from "next/navigation"
 import { Disponible } from "@/components/Disponible"
-import Icono from "@/components/Icono"
-import { indiceLugares } from "@/lib/datos"
+import { fichaLugar, indiceLugares } from "@/lib/datos"
 import { esClaveJuego, JUEGOS, juego, nombreJuego } from "@/lib/juegos"
-import { lugaresDe, numeroRuta } from "@/lib/lugar"
-import { TIPOS_LUGAR } from "@/lib/nombres"
-import s from "./page.module.css"
+import { pestanasLugares, regionPrincipal } from "@/lib/lugar"
+import Lugares from "./Lugares"
+// ponytail: estilos de lista compartidos con Objetos importando su módulo; si un tercer listado los usa, pasarlos a src/components
+import o from "../objetos/page.module.css"
 
 type Props = { params: Promise<{ juego: string }> }
 
@@ -22,8 +21,8 @@ export default async function PaginaLugares({ params }: Props) {
   const { juego: clave } = await params
   if (!esClaveJuego(clave)) notFound()
   const indice = indiceLugares()
-  const grupos = lugaresDe(indice, clave)
-  if (!grupos.length) notFound()
+  const pestanas = pestanasLugares(indice, clave, fichaLugar)
+  if (!pestanas.length) notFound()
 
   const { region, gen } = juego(clave)
   const ediciones = JUEGOS.filter((j) => j.region === region && j.gen === gen)
@@ -31,26 +30,10 @@ export default async function PaginaLugares({ params }: Props) {
     .format(ediciones.map((j) => nombreJuego(j.clave)))
 
   return (
-    <main className={s.page}>
+    <main className={o.page}>
       <Disponible juegos={[...new Set(indice.flatMap(({ juegos }) => juegos))]} />
-      <h1>Lugares de {region}</h1>
-      <p className={s.sub}>{subtitulo}</p>
-      {grupos.map(({ tipo, lugares }) => (
-        <section key={tipo} className={s.placegroup}>
-          <h2>{TIPOS_LUGAR[tipo].plural}<span>{lugares.length}</span></h2>
-          <div className={`${s.places} entra${tipo === "ruta" ? ` ${s.routes}` : ""}`}>
-            {lugares.map(({ slug, nombre }) => {
-              const numero = tipo === "ruta" ? numeroRuta(nombre) : null
-              return (
-                <Link key={slug} href={`/${clave}/lugares/${slug}`} prefetch={false}
-                  aria-label={numero ? nombre : undefined}>
-                  {numero ? <span className={s.rno}>{numero}</span> : <><Icono nombre="lugar" />{nombre}</>}
-                </Link>
-              )
-            })}
-          </div>
-        </section>
-      ))}
+      <Lugares juego={clave} nombreJuego={nombreJuego(clave)} region={region} subtitulo={subtitulo}
+        principal={regionPrincipal(clave)} pestanas={pestanas} />
     </main>
   )
 }

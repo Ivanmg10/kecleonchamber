@@ -1,6 +1,7 @@
 "use client"
 
-import { useId, useLayoutEffect, useRef, useState, useSyncExternalStore, type KeyboardEvent, type ReactNode } from "react"
+import { useId, useRef, useState, useSyncExternalStore, type KeyboardEvent, type ReactNode } from "react"
+import { useTramo } from "./useTramo"
 import s from "./Pestanas.module.css"
 
 type Panel = { id: string; etiqueta: string; contenido: ReactNode; cuenta?: string; desactivada?: boolean }
@@ -33,26 +34,7 @@ export default function Pestanas({ paneles, inicial, orden, siempre }: Props) {
   const idBoton = (id: string) => `${prefijo}-tab-${id}`
   const idPanel = (id: string) => `${prefijo}-panel-${id}`
 
-  useLayoutEffect(() => {
-    const tablist = lista.current
-    if (!tablist) return
-
-    const medir = () => {
-      const boton = tablist.querySelector<HTMLButtonElement>('[aria-selected="true"]')
-      if (!boton?.offsetWidth) return
-      tablist.style.setProperty("--x", `${boton.offsetLeft}px`)
-      tablist.style.setProperty("--w", `${boton.offsetWidth}px`)
-      if (siempre) {
-        const izquierda = boton.offsetLeft
-        const derecha = izquierda + boton.offsetWidth - tablist.clientWidth
-        tablist.scrollLeft = Math.min(izquierda, Math.max(derecha, tablist.scrollLeft))
-      }
-    }
-
-    medir()
-    window.addEventListener("resize", medir)
-    return () => window.removeEventListener("resize", medir)
-  }, [activa, siempre, paneles, orden])
+  useTramo(lista, !!siempre)
 
   function seleccionar(id: string) {
     if (siempre) {
@@ -85,7 +67,7 @@ export default function Pestanas({ paneles, inicial, orden, siempre }: Props) {
 
   return (
     <>
-      <div ref={lista} className={siempre ? `${s.tabs} ${s.visibles}` : s.tabs} role="tablist">
+      <div ref={lista} className={`${s.tabs} tramo${siempre ? ` ${s.visibles}` : ""}`} role="tablist">
         {botones.map(({ id, etiqueta, cuenta, desactivada }, i) => (
           <button type="button" key={id} id={idBoton(id)} role="tab"
             aria-selected={id === activa} aria-controls={idPanel(id)} tabIndex={id === activa ? 0 : -1}

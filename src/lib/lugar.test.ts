@@ -1,8 +1,84 @@
 import assert from "node:assert/strict"
 import { test } from "node:test"
 import type { Encuentro } from "@data/tipos"
-import { indiceLugares, lugaresPorSlug, slugDeLugar } from "./datos"
-import { bandaMetodo, enlaceObjeto, lugarDeObtencion, lugaresDe, numeroRuta, tramos, zonasEncuentro } from "./lugar"
+import { fichaLugar, indiceLugares, lugaresPorSlug, slugDeLugar } from "./datos"
+import {
+  bandaMetodo, enlaceObjeto, imagenCabecera, lugarDeObtencion, lugaresDe, numeroRuta,
+  pestanasLugares, resumenLugar, tramos, zonasEncuentro,
+} from "./lugar"
+
+const indice = indiceLugares()
+const oro = pestanasLugares(indice, "oro", fichaLugar)
+
+test("las rutas de Oro se ordenan por número incluso con el sufijo de Kanto", () => {
+  const rutas = oro.find(p => p.id === "ruta")!.filas.map(f => f.nombre)
+  const numeros = rutas.map(nombre => Number(/^Ruta (\d+)/.exec(nombre)![1]))
+  assert.deepEqual(numeros, [...numeros].sort((a, b) => a - b))
+  assert.equal(rutas[rutas.indexOf("Ruta 28 (Kanto)") + 1], "Ruta 29")
+  assert.equal(numeroRuta("Ruta 1 (Kanto)"), null)
+})
+
+test("Oro reúne ciudades y pueblos y muestra los ocho tipos de lugares", () => {
+  assert.deepEqual(oro.map(p => p.id), ["ruta", "ciudad", "bosque", "cueva", "isla", "edificio", "gimnasio", "otro"])
+  assert.deepEqual(oro.map(p => p.filas.length), [46, 20, 1, 11, 1, 34, 17, 11])
+  assert.equal(oro[1].etiqueta, "Ciudades y pueblos")
+})
+
+test("Colosseum omite los tipos sin lugares", () => {
+  const paneles = pestanasLugares(indice, "colosseum", fichaLugar)
+  assert.deepEqual(paneles.map(p => p.id), ["ciudad", "edificio", "otro"])
+  assert.deepEqual(paneles.map(p => p.filas.length), [5, 3, 9])
+})
+
+test("los lugares compartidos de Oro se asignan a Johto", () => {
+  const filas = oro.flatMap(p => p.filas)
+  assert.equal(filas.find(f => f.slug === "ruta-28-kanto")?.region, "johto")
+  assert.equal(filas.find(f => f.slug === "cataratas-tohjo")?.region, "johto")
+  assert.equal(filas.find(f => f.nombre === "Ruta 1 (Kanto)")?.region, "kanto")
+})
+
+test("el resumen cuenta especies distintas, objetos y entrenadores sin revanchas", () => {
+  assert.deepEqual(resumenLugar(fichaLugar("ruta-29")!, "oro"),
+    { tipo: "datos", especies: 7, objetos: 3, entrenadores: 0, tienda: false })
+  assert.deepEqual(resumenLugar(fichaLugar("ruta-30")!, "oro"),
+    { tipo: "datos", especies: 12, objetos: 7, entrenadores: 3, tienda: false })
+  const parque = resumenLugar(fichaLugar("parque-nacional")!, "oro")
+  assert.equal(parque.tipo, "datos")
+  assert.equal(parque.entrenadores, 4)
+})
+
+test("los gimnasios muestran el líder si figura en la ficha", () => {
+  assert.deepEqual(resumenLugar(fichaLugar("gimnasio-de-ciudad-endrino")!, "oro"),
+    { tipo: "lider", nombre: "Débora", tipoLider: "dragon" })
+  assert.deepEqual(resumenLugar(fichaLugar("gimnasio-de-ciudad-malva")!, "oro"),
+    { tipo: "lider", nombre: "Pegaso", tipoLider: null })
+  assert.deepEqual(resumenLugar(fichaLugar("gimnasio-de-ciudad-iris")!, "oro"),
+    { tipo: "datos", especies: 0, objetos: 1, entrenadores: 5, tienda: false })
+})
+
+test("Basix incluye tienda en Colosseum", () => {
+  const resumen = resumenLugar(fichaLugar("basix")!, "colosseum")
+  assert.equal(resumen.tipo, "datos")
+  assert.equal(resumen.objetos, 13)
+  assert.equal(resumen.entrenadores, 14)
+  assert.equal(resumen.tienda, true)
+})
+
+test("el resumen distingue los datos ausentes de los que quedan por estructurar", () => {
+  assert.deepEqual(resumenLugar(fichaLugar("academia-pokemon-de-primo")!, "oro"), { tipo: "sin_datos" })
+  const ruta = fichaLugar("ruta-29")!
+  assert.deepEqual(resumenLugar({
+    ...ruta,
+    encuentros: { ...ruta.encuentros, oro: { estado: "sin_estructurar", texto: "x" } },
+    objetos: { ...ruta.objetos, oro: [] },
+    entrenadores: { ...ruta.entrenadores, oro: [] },
+    tiendas: { ...ruta.tiendas, oro: [] },
+  }, "oro"), { tipo: "sin_estructurar" })
+})
+
+test("Ciudad Trigal usa la imagen de cabecera de Oro", () => {
+  assert.equal(imagenCabecera(fichaLugar("ciudad-trigal")!, "oro"), "/wikidex/lugares/ciudad-trigal-opc.png")
+})
 
 test("Esmeralda empieza por la Ruta 101", () => {
   const [grupo] = lugaresDe(indiceLugares(), "esmeralda")
