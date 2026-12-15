@@ -19,11 +19,25 @@
 .enlaceLugar { position:relative }
 .previa {
   position:absolute; z-index:1; inset-inline-start:0; top:100%; margin-top:4px;
-  width:max-content; max-width:min(240px,calc(100vw - 64px));
-  background:var(--panel2); border:1px solid var(--rule); border-radius:var(--r);
-  overflow:hidden; box-shadow:0 8px 24px rgb(0 0 0 / .35); pointer-events:none;
+  width: max-content; max-width: min(264px, calc(100vw - 64px));
+  border-radius: var(--r-lg); padding: 12px;
+  overflow: hidden; filter: drop-shadow(0 8px 24px rgb(0 0 0 / .35));
+  transform-origin: top left;
+  opacity: 0; visibility: hidden; translate: 0 -6px; scale: .98; pointer-events: none;
+  transition: opacity 130ms var(--entrada-curva), translate 130ms var(--entrada-curva), scale 130ms var(--entrada-curva), visibility 130ms;
 }
-.previa img { display:block; max-width:100%; height:auto }
+.previa[data-lado="arriba"] {
+  top: auto; bottom: 100%; margin-top: 0; margin-bottom: 4px;
+  transform-origin: bottom left; translate: 0 6px;
+}
+.previa[data-abierta] {
+  opacity: 1; visibility: visible; translate: 0; scale: 1;
+  transition-duration: 180ms
+}
+.previa img {
+  display: block; width: auto; height: auto; max-width: 100%;
+  max-height: var(--alto-img, none); border-radius: var(--r-sm);
+}
 @media (pointer:coarse) {
   .solo a { position:relative }
   .solo a::after { content:""; position:absolute; inset:-13px 0 }
