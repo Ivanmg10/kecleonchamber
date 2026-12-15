@@ -2,7 +2,7 @@ import assert from "node:assert/strict"
 import { readFileSync } from "node:fs"
 import path from "node:path"
 import { test } from "node:test"
-import { leerInfobox } from "./infobox"
+import { generacionesDeEncabezados, leerInfobox } from "./infobox"
 
 const fixture = (nombre: string) => readFileSync(path.join(__dirname, "..", "fixtures", nombre + ".wikitext"), "utf8")
 
@@ -124,4 +124,10 @@ test("una página sin infobox conserva los nombres del título y deja un aviso",
   assert.deepEqual(datos.imagenes, [])
   assert.equal(datos.mapa, null)
   assert.equal(datos.descartadas.length, 1)
+})
+
+test("las generaciones de los encabezados cuentan todos los ordinales del título", () => {
+  const texto = "==== Primera, tercera y séptima generación ====\n=== Segunda y cuarta generación ===\n=== [[Quinta generación]] ===\n=== Personajes ==="
+  assert.deepEqual(generacionesDeEncabezados(texto), [1, 2, 3, 4, 5, 7])
+  assert.equal(generacionesDeEncabezados("== Pokémon =="), null)
 })

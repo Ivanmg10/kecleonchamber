@@ -2,13 +2,26 @@ import assert from "node:assert/strict"
 import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises"
 import { tmpdir } from "node:os"
 import path from "node:path"
-import { test } from "node:test"
+import { test, type TestContext } from "node:test"
 import { enJuego, JUEGOS_PRINCIPALES } from "../../../data/enJuego"
 import type { Lugar, LugarIndice, Movimiento } from "../../../data/tipos"
-import type { Cliente, PaginaCache } from "../client"
+import type { Cliente, InfoArchivo, PaginaCache } from "../client"
 import { ejecutarGate, limpiarRegistro } from "../gate"
 import { cargarResolutores, extraerLugares } from "./extraer"
 import { registrarLugares } from "./gate-lugares"
+import { rutaPublica } from "./imagenes"
+
+function clienteFalso(inventario: Record<string, Partial<InfoArchivo>> = {}, ausente?: string): Cliente {
+  const inesperada = async () => { throw new Error("Se intentó hacer una petición") }
+  return {
+    obtenerPaginas: inesperada, miembrosCategoria: inesperada, urlsImagenes: inesperada,
+    descargarImagen: inesperada, peticiones: () => 0, deCache: () => 0,
+    archivosDeCategoria: async () => ({ archivos: Object.keys(inventario), subcategorias: [] }),
+    infoArchivos: async archivos => new Map(archivos.filter(a => a !== ausente).map(a => [a, {
+      categorias: [], usadoEn: [], ancho: 10, alto: 10, url: null, ...inventario[a],
+    }])),
+  }
+}
 
 test("el índice de lugares conserva el título y el nombre hispano de cada ficha", async () => {
   const data = path.join(process.cwd(), "data")
@@ -114,7 +127,8 @@ test("extrae las fixtures sin peticiones, compacta bloques y borra los JSON sobr
   ).join("\n")
   paginas.set(tituloVariantes, {
     ...plateada, pedido: tituloVariantes, titulo: tituloVariantes,
-    wikitext: plateada.wikitext.replace("| P1 = Diglett", "| P1 = Wormadam basura")
+    wikitext: plateada.wikitext.replace("{{Gimnasio", "{{Gimnasio\n| generaciones = Primera, Segunda, Tercera y Cuarta")
+      .replace("| P1 = Diglett", "| P1 = Wormadam basura")
       .replace("| P2 = Sandshrew", "| P2 = Unown K")
       .replace("| P1 = Geodude", "| P1 = Basculin azul")
       .replace("| P2 = Onix", "| P2 = Meowth/Pikachu")
@@ -129,11 +143,7 @@ test("extrae las fixtures sin peticiones, compacta bloques y borra los JSON sobr
     pokemon: [], movimientos: [], objetos: [], eventos: [],
     lugares: [...paginas.keys(), "Lugar de Aura"],
   }
-  const inesperada = async () => { throw new Error("Se intentó hacer una petición") }
-  const cliente: Cliente = {
-    obtenerPaginas: inesperada, miembrosCategoria: inesperada, urlsImagenes: inesperada,
-    descargarImagen: inesperada, peticiones: () => 0, deCache: () => paginas.size,
-  }
+  const cliente = clienteFalso()
   const log = t.mock.method(console, "log", () => {})
 
   await mkdir(path.join(dirData, "lugares"), { recursive: true })
@@ -232,6 +242,11 @@ test("extrae las fixtures sin peticiones, compacta bloques y borra los JSON sobr
   assert(movimientos.some((m) => m.nombre === "Venganza" && m.slug === "venganza"))
   assert(!movimientos.some((m) => m.nombre === "Rayo Hielo"))
   const variantes = await leer<Lugar>("lugares/gimnasio-con-variantes.json")
+  for (const [juego, cantidad] of [["oro", 2], ["plata", 2], ["cristal", 3]] as const) {
+    const entrenadores = enJuego(variantes.entrenadores, juego)
+    assert(Array.isArray(entrenadores) && entrenadores.length === cantidad)
+    assert(entrenadores.some(e => e.equipo.some(p => p.movimientos.some(m => m.nombre === "Rapidez" && m.slug === "rapidez"))))
+  }
   const equipos = enJuego(variantes.entrenadores, "rojo")
   assert(Array.isArray(equipos))
   assert.deepEqual(equipos.flatMap((e) => e.equipo.map((p) => p.slug)), ["wormadam-basura", "unown", "basculin", "pikachu", "ninetales"])
@@ -259,6 +274,163 @@ test("extrae las fixtures sin peticiones, compacta bloques y borra los JSON sobr
   await ejecutarGate()
   const fallos = log.mock.calls.map(({ arguments: args }) => String(args[0])).filter((linea) => linea.startsWith("✗"))
   assert.deepEqual(fallos, ["✗ lugares · recuentos", "✗ orre · oscuros", "✗ orre · casos fijos"])
+})
+
+const conObjetos = "\n== Objetos ==\n{{TP/Encabezado/Objeto}}\n{{TP/Objeto|Poción|En el suelo}}\n{{TP/Fin}}"
+
+async function extraerEjemplos(t: TestContext, cliente: Cliente, ejemplos: string[][], locales?: string[]) {
+  const dir = await mkdtemp(path.join(tmpdir(), "wikidex-mapas-"))
+  t.after(() => rm(dir, { recursive: true, force: true }))
+  t.mock.method(console, "log", () => {})
+  await mkdir(path.join(dir, "movimientos"))
+  await writeFile(path.join(dir, "pokemon.json"), "[]")
+  await mkdir(path.join(dir, "wikidex/lugares"), { recursive: true })
+  for (const archivo of locales ?? []) await writeFile(path.join(dir, rutaPublica(archivo)), "")
+  const paginas = new Map<string, PaginaCache>()
+  const categorias: Record<string, string[]> = {}
+  for (const [titulo, categoria, wikitext] of ejemplos) {
+    paginas.set(titulo, { pedido: titulo, titulo, pageid: paginas.size + 1, revid: 1, timestamp: "", wikitext })
+    const miembros = categorias[categoria] ??= []
+    miembros.push(titulo)
+  }
+  await extraerLugares({
+    cliente, categorias, paginas, dirData: dir, dirInforme: dir, dirPublic: dir, sinImagenes: locales !== undefined,
+    listas: { lugares: [...paginas.keys()], pokemon: [], movimientos: [], objetos: [], eventos: [] },
+    aliasObjetos: new Map(), spriteObjeto: () => null,
+  })
+  const indice: LugarIndice[] = JSON.parse(await readFile(path.join(dir, "lugares.json"), "utf8"))
+  return {
+    ficha: async (slug: string): Promise<Lugar> => JSON.parse(await readFile(path.join(dir, "lugares", slug + ".json"), "utf8")),
+    entrada: (slug: string) => indice.find(l => l.slug === slug)!,
+    informe: await readFile(path.join(dir, "lugares.md"), "utf8"),
+  }
+}
+
+test("recorta juegos por encabezados, imagen y corrección manual antes de asignar mapas", async t => {
+  const cliente = clienteFalso({ "Ruta 99 OPC.png": { usadoEn: ["Ruta 99"] } })
+  const { ficha, entrada, informe } = await extraerEjemplos(t, cliente, [
+    ["Ruta 48", "Rutas de Johto", "{{Ruta}}\n=== [[Cuarta generación]] ===" + conObjetos],
+    ["Ruta 99", "Rutas de Johto", "{{Ruta| imagen = Ruta 99 HGSS.png }}"],
+    ["Isla Cereza", "Islas de Kanto", "{{Isla|generaciones={{gen|1}}}}" + conObjetos],
+    ["Ruta vacía", "Rutas de Johto", "{{Ruta}}\n== Primera_generación =="],
+    ["Ruta con ficha", "Rutas de Johto", "{{Ruta|generaciones={{gen|2}}}}\n==== Cuarta generación ====" + conObjetos],
+  ], ["Ruta 99 HGSS.png", "Ruta 99 OPC.png"])
+  assert.deepEqual(entrada("ruta-48").juegos, ["heartgold", "soulsilver"])
+  assert.deepEqual(entrada("ruta-con-ficha").juegos, ["oro", "plata", "cristal"])
+  assert.deepEqual(entrada("ruta-99").juegos, ["heartgold", "soulsilver"])
+  assert.deepEqual(entrada("isla-cereza").juegos, ["rojofuego", "verdehoja"])
+  const ruta = await ficha("ruta-99")
+  assert.equal(ruta.imagen.heartgold, rutaPublica("Ruta 99 HGSS.png"))
+  assert.equal(ruta.imagen.soulsilver, ruta.imagen.heartgold)
+  assert.equal(ruta.mapas, undefined)
+  for (const lugar of [ruta, await ficha("isla-cereza")]) {
+    const indice = entrada(lugar.slug)
+    for (const juego of JUEGOS_PRINCIPALES.filter(j => !indice.juegos.includes(j))) {
+      for (const campo of [lugar.imagen, indice.imagen, lugar.encuentros, lugar.objetos, lugar.tiendas, lugar.entrenadores]) {
+        assert.deepEqual(campo[juego], { estado: "no_disponible" })
+      }
+    }
+  }
+  assert.deepEqual(entrada("ruta-vacia").juegos, ["oro", "plata", "cristal", "heartgold", "soulsilver"])
+  assert.match(informe, /Ruta vacía: .*no coinciden con la región/)
+  assert.match(informe, /Lugar sin juegos \(1\)\s+- Ruta vacía/)
+  assert.match(informe, /Juegos sin confirmar \(1\)\s+- Ruta 99/)
+})
+
+test("elige por señal y área, ordena plantas y respeta los mapas revisados y las exclusiones", async t => {
+  const uso = { usadoEn: ["Cueva Clara"] }
+  const inventario = {
+    "Cueva Clara S2 Cristal.png": uso,
+    "Cueva Clara PB Cristal.png": uso,
+    "Cueva Clara S1 Cristal.png": uso,
+    "Cueva Clara S1 Cristal.jpg": { ...uso, ancho: 20 },
+    "Cueva Clara PB.jpg": { ...uso, categorias: ["Capturas de Pokémon Cristal"], ancho: 300 },
+    "Bosque Claro.png": { categorias: ["Mapas de bosques de Johto"] },
+    "Bosque Claro HGSS.png": { usadoEn: ["Bosque Claro"] },
+    "Torre OPC.png": { usadoEn: ["Torre"] },
+    "Roca Musgo OPC.png": { usadoEn: ["Roca Musgo"] },
+    "Cloacas N2B2.png": { usadoEn: ["Cloacas Porcelana"] },
+    "Compartido.png": { usadoEn: ["Bosque Claro", "Cueva Clara"] },
+    "Sin dueño.png": {},
+  }
+  const revisados = ["con agua", "sin agua", "salas traseras"].map(p => "Cloacas Porcelana " + p + " N2B2.png")
+  const { ficha, entrada, informe } = await extraerEjemplos(t, clienteFalso(inventario), [
+    ["Cueva Clara", "Cuevas y montañas de Johto", "{{Cueva}}" + conObjetos],
+    ["Bosque Claro", "Bosques de Johto", "{{Bosque}}" + conObjetos],
+    ["Torre", "Edificios de Johto", "{{Edificio|imagen HGSS=Foto.png}}" + conObjetos],
+    ["Roca Musgo", "Otros lugares de Johto", "{{Lugar}}" + conObjetos],
+    ["Ruta sin mapa", "Rutas de Johto", "{{Ruta|imagen HGSS=Foto.png}}" + conObjetos],
+    ["Cloacas Porcelana", "Otros lugares de Teselia", "{{Lugar|imagen N2B2=Foto.png}}"],
+  ], [...Object.keys(inventario), ...revisados, "Foto.png"])
+  const cueva = await ficha("cueva-clara")
+  const plantas = [
+    { planta: "Planta baja", ruta: rutaPublica("Cueva Clara PB Cristal.png") },
+    { planta: "Sótano 1", ruta: rutaPublica("Cueva Clara S1 Cristal.jpg") },
+    { planta: "Sótano 2", ruta: rutaPublica("Cueva Clara S2 Cristal.png") },
+  ]
+  assert.deepEqual(cueva.mapas?.cristal, { origen: "juego", juego: "cristal", plantas })
+  assert.deepEqual(cueva.mapas?.oro, { origen: "otro_juego", juego: "cristal", plantas })
+  assert.equal(cueva.imagen.oro, plantas[0].ruta)
+  assert.deepEqual(entrada(cueva.slug).imagen, cueva.imagen)
+  const bosque = await ficha("bosque-claro")
+  assert.equal(bosque.mapas?.heartgold?.origen, "juego")
+  assert.equal(bosque.mapas?.oro?.origen, "generico")
+  assert.equal(bosque.imagen.oro, rutaPublica("Bosque Claro.png"))
+  const cloacas = await ficha("cloacas-porcelana")
+  assert.deepEqual(cloacas.mapas?.negro2?.plantas.map(p => p.ruta), revisados.map(rutaPublica))
+  assert.deepEqual(Object.keys(cloacas.mapas ?? {}), ["negro2", "blanco2"])
+  const torre = await ficha("torre")
+  assert.equal(torre.mapas, undefined)
+  assert.deepEqual(torre.imagen.oro, { estado: "sin_datos_en_origen" })
+  assert.equal((await ficha("roca-musgo")).mapas, undefined)
+  const ruta = await ficha("ruta-sin-mapa")
+  assert.equal(ruta.mapas, undefined)
+  assert.equal(ruta.imagen.oro, rutaPublica("Foto.png"))
+  assert.match(informe, /## Mapas/)
+  assert.match(informe, /\| oro \| 0 \| 1 \| 1 \| 1 \| 1 \|/)
+  assert.match(informe, /\| cueva \| 1 \| 0 \| 4 \| 0 \| 0 \|/)
+  assert.match(informe, /Sin mapa[\s\S]*oro[\s\S]*Ruta sin mapa.*ruta-sin-mapa/)
+  assert.doesNotMatch(informe.split("### Sin mapa")[1].split("### Mapas ambiguos")[0], /Roca Musgo|Torre/)
+  assert.match(informe, /Mapas ambiguos \(1\)\s+- Compartido.png/)
+  assert.match(informe, /sin casar: 1/)
+})
+
+test("consulta la categoría de una foto ajena al inventario y descarga todas las plantas junto con ella", async t => {
+  const plantas = ["Ruta 40 PB HGSS.png", "Ruta 40 S1 HGSS.png"]
+  const cliente = clienteFalso({
+    "Costa.png": { categorias: ["Capturas de Pokémon Oro HeartGold y Pokémon Plata SoulSilver"] },
+    [plantas[0]]: { usadoEn: ["Ruta 40"] },
+    [plantas[1]]: { usadoEn: ["Ruta 40"] },
+  })
+  cliente.archivosDeCategoria = async () => ({ archivos: plantas, subcategorias: [] })
+  cliente.urlsImagenes = async nombres => new Map(nombres.map(n => [n, n]))
+  const descargas: string[] = []
+  cliente.descargarImagen = async (archivo, destino) => {
+    descargas.push(archivo)
+    await writeFile(destino, "")
+    return "descargada"
+  }
+  const { ficha, entrada } = await extraerEjemplos(t, cliente, [
+    ["Ruta 40", "Rutas de Johto", "{{Ruta|imagen=Costa.png}}"],
+  ])
+  assert.deepEqual(descargas.sort(), ["Costa.png", ...plantas])
+  assert.deepEqual(entrada("ruta-40").juegos, ["heartgold", "soulsilver"])
+  assert.deepEqual((await ficha("ruta-40")).mapas?.heartgold?.plantas.map(p => p.ruta), plantas.map(rutaPublica))
+})
+
+test("un cliente sin consultas de archivos falla al extraer mapas", async t => {
+  const cliente = clienteFalso()
+  delete cliente.infoArchivos
+  await assert.rejects(extraerEjemplos(t, cliente, [
+    ["Ruta 40", "Rutas de Johto", "{{Ruta}}"],
+  ]), /El cliente no admite consultas de archivos/)
+})
+
+test("falla si falta un archivo revisado en WikiDex", async t => {
+  const archivo = "Acceso al Frente.png"
+  await assert.rejects(extraerEjemplos(t, clienteFalso({}, archivo), [
+    ["Acceso al Frente", "Otros lugares de Johto", "{{Lugar}}"],
+  ]), { message: "mapas-revisados.json: no existe en WikiDex: " + archivo })
 })
 
 test("una página ausente conserva los JSON y el índice de la extracción anterior", async (t) => {

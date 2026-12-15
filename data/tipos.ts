@@ -79,6 +79,14 @@ export interface Entrenador {
 
 export interface Conexion { slug: string | null; nombre: string; direccion: string | null }
 
+export interface PlantaMapa { ruta: string; planta: string | null }
+
+export interface MapaLugar {
+  origen: "juego" | "generico" | "otro_juego"
+  juego: ClaveJuego
+  plantas: PlantaMapa[]
+}
+
 export interface Lugar {
   slug: string
   titulo: string
@@ -89,6 +97,7 @@ export interface Lugar {
   descripcion: string
   conexiones: Conexion[]
   mapa: string | null
+  mapas?: Partial<Record<ClaveJuego, MapaLugar>>
   imagen: PorJuego<string>
   imagenesZona?: Record<string, string>
   encuentros: PorJuego<Encuentro[]>

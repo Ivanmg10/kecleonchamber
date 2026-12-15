@@ -4,7 +4,7 @@ import { tmpdir } from "node:os"
 import path from "node:path"
 import { test } from "node:test"
 import type { Cliente } from "../client"
-import { descargarImagenes, rutaPublica } from "./imagenes"
+import { descargarImagenes, rutaPublica, rutasPublicas } from "./imagenes"
 
 test("rutaPublica normaliza el nombre y pone la extensión en minúsculas", () => {
   assert.equal(rutaPublica("Ruta 104.png"), "/wikidex/lugares/ruta-104.png")
@@ -60,4 +60,12 @@ test("descargarImagenes consulta una vez, reutiliza archivos y registra los fall
   })
   assert.equal(await readFile(destinoNuevo, "utf8"), "ruta")
   assert.equal(await readFile(destinoExistente, "utf8"), "mapa")
+})
+
+test("dos archivos con la misma ruta pública llevan sufijo y los demás no", () => {
+  const rutas = rutasPublicas(["Ciudad porcelana.png", "Ciudad Porcelana.png", "Ruta 1.png"])
+  assert.equal(rutas.get("Ruta 1.png"), "/wikidex/lugares/ruta-1.png")
+  const [a, b] = [rutas.get("Ciudad porcelana.png")!, rutas.get("Ciudad Porcelana.png")!]
+  assert.notEqual(a, b)
+  for (const ruta of [a, b]) assert.match(ruta, /^\/wikidex\/lugares\/ciudad-porcelana-[0-9a-f]{6}\.png$/)
 })
