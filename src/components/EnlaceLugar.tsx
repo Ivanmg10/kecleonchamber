@@ -2,7 +2,7 @@
 
 import Link from "next/link"
 import { useEffect, useRef, useState } from "react"
-import { esperaHover, marcarCierreHover } from "@/lib/esperaHover"
+import { ESPERA_HOVER } from "@/lib/esperaHover"
 import s from "./Obtencion.module.css"
 
 export default function EnlaceLugar({ href, nombre, imagen, prefetch }: { href: string; nombre: string; imagen: string; prefetch?: boolean }) {
@@ -16,10 +16,7 @@ export default function EnlaceLugar({ href, nombre, imagen, prefetch }: { href: 
 
   function cerrar() {
     cancelarEspera()
-    if (visible) {
-      marcarCierreHover()
-      setVisible(false)
-    }
+    if (visible) setVisible(false)
   }
 
   useEffect(() => cancelarEspera, [])
@@ -28,10 +25,7 @@ export default function EnlaceLugar({ href, nombre, imagen, prefetch }: { href: 
     if (!visible) return
 
     function cerrarConEscape(evento: KeyboardEvent) {
-      if (evento.key === "Escape") {
-        marcarCierreHover()
-        setVisible(false)
-      }
+      if (evento.key === "Escape") setVisible(false)
     }
 
     document.addEventListener("keydown", cerrarConEscape)
@@ -43,7 +37,7 @@ export default function EnlaceLugar({ href, nombre, imagen, prefetch }: { href: 
       onPointerEnter={(evento) => {
         if (evento.pointerType !== "mouse" || visible) return
         setMontada(true)
-        espera.current = setTimeout(() => setVisible(true), esperaHover())
+        espera.current = setTimeout(() => setVisible(true), ESPERA_HOVER)
       }}
       onPointerLeave={(evento) => {
         if (evento.pointerType === "mouse") cerrar()

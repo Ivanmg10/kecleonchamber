@@ -1,7 +1,7 @@
 "use client"
 
 import { useEffect, useId, useRef, useState } from "react"
-import { esperaHover, marcarCierreHover } from "@/lib/esperaHover"
+import { ESPERA_HOVER } from "@/lib/esperaHover"
 import s from "./Encuentros.module.css"
 
 export default function FotoZona({ nombre, src }: { nombre: string; src: string }) {
@@ -10,7 +10,6 @@ export default function FotoZona({ nombre, src }: { nombre: string; src: string 
   const [modo, setModo] = useState<"raton" | "foco" | "fijo" | null>(null)
   const visible = modo !== null
   const [montada, setMontada] = useState(false)
-  const estabaVisible = useRef(false)
   const espera = useRef<ReturnType<typeof setTimeout> | undefined>(undefined)
 
   function cancelarEspera() {
@@ -20,8 +19,6 @@ export default function FotoZona({ nombre, src }: { nombre: string; src: string 
   useEffect(() => cancelarEspera, [])
 
   useEffect(() => {
-    if (estabaVisible.current && !visible) marcarCierreHover()
-    estabaVisible.current = visible
     if (!visible) return
     function cerrarFuera(evento: PointerEvent) {
       if (!contenedor.current?.contains(evento.target as Node)) setModo(null)
@@ -42,7 +39,7 @@ export default function FotoZona({ nombre, src }: { nombre: string; src: string 
       onPointerEnter={(evento) => {
         if (evento.pointerType !== "mouse" || visible) return
         setMontada(true)
-        espera.current = setTimeout(() => setModo(actual => actual ?? "raton"), esperaHover())
+        espera.current = setTimeout(() => setModo(actual => actual ?? "raton"), ESPERA_HOVER)
       }}
       onPointerLeave={(evento) => {
         if (evento.pointerType !== "mouse") return

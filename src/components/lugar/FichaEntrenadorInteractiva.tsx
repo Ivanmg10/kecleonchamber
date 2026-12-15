@@ -6,7 +6,7 @@ import type { Entrenador, PokemonDeEntrenador } from "@data/tipos"
 import Sprite from "@/components/Sprite"
 import Casilla from "@/components/marcas/Casilla"
 import { useMarcas } from "@/components/marcas/MarcasProvider"
-import { esperaHover, marcarCierreHover } from "@/lib/esperaHover"
+import { ESPERA_HOVER } from "@/lib/esperaHover"
 import type { ClaveJuego } from "@/lib/juegos"
 import { cifra } from "@/lib/nombres"
 import s from "./FichaEntrenador.module.css"
@@ -29,7 +29,6 @@ export default function FichaEntrenadorInteractiva({ entrenador, equipo, clave, 
   const activo = useRef<HTMLDivElement>(null)
   const espera = useRef<ReturnType<typeof setTimeout> | undefined>(undefined)
   const esperaAbrir = useRef<ReturnType<typeof setTimeout> | undefined>(undefined)
-  const estabaAbierto = useRef(false)
   const pulsadoConRaton = useRef(false)
 
   function cancelarApertura() {
@@ -57,8 +56,6 @@ export default function FichaEntrenadorInteractiva({ entrenador, equipo, clave, 
   }
 
   useEffect(() => {
-    if (estabaAbierto.current && !abierto) marcarCierreHover()
-    estabaAbierto.current = abierto !== null
     if (!abierto) return
     const { fijo } = abierto
     function cerrarOtro(evento: Event) {
@@ -111,13 +108,12 @@ export default function FichaEntrenadorInteractiva({ entrenador, equipo, clave, 
               onPointerEnter={(evento) => {
                 if (evento.pointerType !== "mouse" || abierto?.fijo) return
                 cancelarApertura()
-                esperaAbrir.current = setTimeout(() => abrir(i, "hover"), abierto ? 0 : esperaHover())
+                esperaAbrir.current = setTimeout(() => abrir(i, "hover"), ESPERA_HOVER)
               }}
               onPointerLeave={(evento) => {
                 if (evento.pointerType !== "mouse") return
                 cancelarApertura()
                 if (!visible || abierto.fijo) return
-                marcarCierreHover()
                 espera.current = setTimeout(() => {
                   if (!activo.current?.contains(document.activeElement)) setAbierto(null)
                 }, 120)
