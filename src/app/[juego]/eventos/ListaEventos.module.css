@@ -1,14 +1,7 @@
 .page { padding:28px 36px 48px; max-width:1360px; margin:0 auto }
 .page > h1 { margin:0; font:800 44px/1 var(--head); letter-spacing:-.025em }
 .sub { margin:8px 0 0; color:var(--mut) }
-.toolbar { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:20px 0 16px }
-.facet {
-  display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:0 14px;
-  border:1px solid var(--rule); border-radius:999px; background:transparent;
-  font-size:14px; color:var(--ink); cursor:pointer; transition:background-color .15s,border-color .15s;
-}
-.facet:hover { background:var(--panel2); border-color:var(--mut) }
-.facet[aria-pressed="true"] { border-color:var(--ed); color:var(--ed-text) }
+.toolbar { margin:20px 0 16px }
 .evlist { display:grid; gap:8px }
 .ev {
   display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1.6fr);

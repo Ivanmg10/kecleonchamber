@@ -1,18 +1,13 @@
-.facetas { display:flex; flex-wrap:wrap; gap:6px; padding:12px 24px }
-.facetas > :is(a, button) {
-  display:inline-flex; align-items:center; justify-content:center; gap:8px; min-width:44px; min-height:44px;
-  border:1px solid var(--rule); border-radius:999px; padding:0 14px;
-  font-size:14px; color:var(--ink); text-decoration:none; transition:background-color .15s,border-color .15s;
+:where(.facetas) {
+  position:relative; display:flex; gap:4px; padding-bottom:4px; overflow-x:auto; scrollbar-width:none;
 }
-.facetas > button { background:transparent }
-.facetas > :is(a, button):hover { background:var(--panel2); border-color:var(--mut) }
+.facetas > :where(a, button) {
+  position:relative; z-index:1; display:inline-flex; align-items:center; justify-content:center; gap:8px; flex:none;
+  min-width:44px; min-height:44px; padding:0 14px; border:0; border-radius:0; background:none;
+  color:var(--mut); font:700 14px var(--head); white-space:nowrap; text-decoration:none; cursor:pointer; transition:color .15s;
+}
+.facetas > :where(a, button):hover,
+.facetas > :is([aria-pressed="true"], [aria-current="page"]) { color:var(--ink) }
+.facetas > :where(a, button):focus-visible { outline-offset:-3px }
 .facetas b { font:600 12px var(--mono); color:var(--mut) }
-.facetas > :is([aria-pressed="true"], [aria-current]:not([aria-current="false"])) {
-  border-color:var(--ed); color:var(--ed-text);
-}
-.facetas > button[aria-pressed="true"] { background:var(--ed-wash) }
-@media (max-width:760px) {
-  .facetas { padding:10px 12px; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none }
-  .facetas > :is(a, button) { flex:none }
-}
-@media (max-height:480px) { .facetas { display:none } }
+.facetas > :is([aria-pressed="true"], [aria-current="page"]) b { color:var(--ed-text) }

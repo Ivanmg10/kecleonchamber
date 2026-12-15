@@ -2,16 +2,6 @@
 .block { min-width:0; margin-top:44px }
 .block > h2 { margin:0; font:800 26px/1.1 var(--head); letter-spacing:-.015em }
 .block h3 { margin:24px 0 8px; font:700 18px/1.2 var(--head) }
-.tabs[data-listo] { transition:--pestana-x 260ms var(--entrada-curva),--pestana-w 260ms var(--entrada-curva) }
-.tabs[style]:has(button[aria-selected="true"])::before {
-  content:""; position:absolute; left:0; bottom:0; height:6px; pointer-events:none;
-  width:max(100%,var(--pestana-total,0px));
-  --base:color-mix(in srgb,var(--mut) 40%,transparent);
-  background:linear-gradient(90deg,
-    var(--base) var(--pestana-x), var(--ed) var(--pestana-x),
-    var(--ed) calc(var(--pestana-x) + var(--pestana-w)), var(--base) calc(var(--pestana-x) + var(--pestana-w)));
-  -webkit-mask:var(--zz) 0 0/12px 6px repeat-x; mask:var(--zz) 0 0/12px 6px repeat-x;
-}
 .tabs button {
   position:relative; z-index:1;
   flex:1; min-width:44px; min-height:44px; border:0; border-radius:0;

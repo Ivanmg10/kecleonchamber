@@ -3,6 +3,7 @@
 import { useState } from "react"
 import Link from "next/link"
 import type { Gen, Tipo } from "@data/tipos"
+import ChipTipo from "@/components/ChipTipo"
 import Facetas from "@/components/Facetas"
 import PuntosTipo from "@/components/PuntosTipo"
 import Sprite from "@/components/Sprite"
@@ -35,19 +36,16 @@ export default function Pokedex({ juego, filas, tipos, maximo, gen }: Props) {
     <main className={s.page}>
       <h1>Pokédex nacional</h1>
       <p className={s.sub}>{capturas} de {maximo} · {edicion}</p>
-      <div className={s.filtros}>
-        <Facetas etiqueta="Filtrar por tipo">
-          <button type="button" aria-pressed={filtro === null}
-            onClick={(e) => { filtrar(null); e.currentTarget.focus() }}>Todos</button>
-          {tipos.map((tipo) => (
-            <button type="button" key={tipo} aria-pressed={filtro === tipo}
-              onClick={(e) => { filtrar(tipo); e.currentTarget.focus() }}>
-              <span className={s.punto} style={{ backgroundColor: TIPOS[tipo].color }} aria-hidden="true" />
-              {TIPOS[tipo].nombre}
-            </button>
-          ))}
-        </Facetas>
-      </div>
+      <Facetas etiqueta="Filtrar por tipo" className={s.filtros}>
+        <button type="button" aria-pressed={filtro === null}
+          onClick={(e) => { filtrar(null); e.currentTarget.focus() }}>Todos</button>
+        {tipos.map((tipo) => (
+          <button type="button" key={tipo} className={s.chip} aria-pressed={filtro === tipo}
+            onClick={(e) => { filtrar(tipo); e.currentTarget.focus() }}>
+            <ChipTipo tipo={tipo} pequeno />
+          </button>
+        ))}
+      </Facetas>
       <div className={`${s.dexgrid} entra`} key={filtro ?? "todos"} data-filtrado={filtrado || undefined}>
         {visibles.map(({ slug, nacional, nombre, tipos, capturado }) => (
           <div className={capturado ? `${s.dexrow} ${s.done}` : s.dexrow} key={slug}>

@@ -1,6 +1,7 @@
 "use client"
 
 import { memo, useEffect, useMemo, useRef, useState, useSyncExternalStore, type MouseEvent, type PointerEvent } from "react"
+import Facetas from "@/components/Facetas"
 import Sprite from "@/components/Sprite"
 import { useMarcas } from "@/components/marcas/MarcasProvider"
 import { filtrar, type FilaCaptura } from "@/lib/capturas"
@@ -149,15 +150,15 @@ export default function Capturas({ juego, region, nacional, regional }: Props) {
         </span>
       </section>
       <div className={s["trk-tools"]}>
-        <div className={s.facetas} role="group" aria-label="Pokédex">
+        <Facetas grupo etiqueta="Pokédex" className={s.grupo}>
           {regional && <button type="button" aria-pressed={dex === "regional"} onClick={() => filtrarDex("regional")}>Regional ({region})</button>}
           <button type="button" aria-pressed={dex === "nacional"} onClick={() => filtrarDex("nacional")}>Nacional</button>
-        </div>
-        <div className={s.facetas} role="group" aria-label="Mostrar">
+        </Facetas>
+        <Facetas grupo etiqueta="Mostrar" className={s.grupo}>
           {MOSTRAR.map(([valor, texto]) => (
             <button type="button" key={valor} aria-pressed={mostrar === valor} onClick={() => filtrarMarcas(valor)}>{texto}</button>
           ))}
-        </div>
+        </Facetas>
         {editado && conClave && pendientes === 0 && <span className={s.saved}><i aria-hidden="true" />Guardado</span>}
         <label className={s.q}>
           <svg className="ic" viewBox="0 0 24 24" aria-hidden="true">

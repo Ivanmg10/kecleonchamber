@@ -223,7 +223,7 @@ export default async function PaginaPokemon({ params }: Props) {
           datos={atributos(ficha, datos)} numero={numero} rotuloNumero="Nacional" ariaNumero={`Número nacional ${numero.slice(1)}`}
         />
         {ficha.formas.length > 1 && (
-          <Facetas etiqueta="Formas">
+          <Facetas etiqueta="Formas" className={s.formas}>
             {ficha.formas.map(({ slug: formaSlug, forma }) => (
               <Link key={formaSlug} href={`${ruta}/${formaSlug}`} aria-current={formaSlug === slug ? "page" : undefined}>
                 {forma}
