@@ -9,6 +9,11 @@ const albert = Albert_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "
 const fragment = Fragment_Mono({ subsets: ["latin"], weight: "400", variable: "--font-fragment", display: "swap" })
 
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    process.env.VERCEL_PROJECT_PRODUCTION_URL
+      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+      : "http://localhost:3000",
+  ),
   title: { default: "The Kecleon Chamber", template: "%s · The Kecleon Chamber" },
 }
 
