@@ -30,6 +30,13 @@
   position: absolute; left: 12px; right: 12px; top: calc(100% - 8px); padding: 12px 14px;
   background: var(--panel2); border: 1px solid var(--rule); border-radius: var(--r);
   box-shadow: 0 8px 24px rgb(0 0 0 / .35);
+  transform-origin: top center;
+  opacity: 0; visibility: hidden; translate: 0 -6px; scale: .98; pointer-events: none;
+  transition: opacity 130ms var(--entrada-curva), translate 130ms var(--entrada-curva), scale 130ms var(--entrada-curva), visibility 130ms;
+}
+.pop[data-abierta] {
+  opacity: 1; visibility: visible; translate: 0; scale: 1; pointer-events: auto;
+  transition-duration: 180ms
 }
 .pop::before { content: ""; position: absolute; left: 0; right: 0; top: -10px; height: 10px }
 .pop b { display: block }

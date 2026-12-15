@@ -36,6 +36,13 @@
   width: max-content; max-width: min(240px, calc(100vw - 64px));
   background: var(--panel2); border: 1px solid var(--rule); border-radius: var(--r);
   overflow: hidden; box-shadow: 0 8px 24px rgb(0 0 0 / .35);
+  transform-origin: top left;
+  opacity: 0; visibility: hidden; translate: 0 -6px; scale: .98; pointer-events: none;
+  transition: opacity 130ms var(--entrada-curva), translate 130ms var(--entrada-curva), scale 130ms var(--entrada-curva), visibility 130ms;
+}
+.popFoto[data-abierta] {
+  opacity: 1; visibility: visible; translate: 0; scale: 1; pointer-events: auto;
+  transition-duration: 180ms
 }
 .popFoto img { display: block; max-width: 100%; height: auto }
 

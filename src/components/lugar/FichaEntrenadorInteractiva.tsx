@@ -6,6 +6,7 @@ import type { Entrenador, PokemonDeEntrenador } from "@data/tipos"
 import Sprite from "@/components/Sprite"
 import Casilla from "@/components/marcas/Casilla"
 import { useMarcas } from "@/components/marcas/MarcasProvider"
+import { esperaHover, marcarCierreHover } from "@/lib/esperaHover"
 import type { ClaveJuego } from "@/lib/juegos"
 import { cifra } from "@/lib/nombres"
 import s from "./FichaEntrenador.module.css"
@@ -27,9 +28,27 @@ export default function FichaEntrenadorInteractiva({ entrenador, equipo, clave, 
   const [abierto, setAbierto] = useState<{ indice: number; fijo: boolean } | null>(null)
   const activo = useRef<HTMLDivElement>(null)
   const espera = useRef<ReturnType<typeof setTimeout> | undefined>(undefined)
+  const esperaAbrir = useRef<ReturnType<typeof setTimeout> | undefined>(undefined)
+  const estabaAbierto = useRef(false)
   const pulsadoConRaton = useRef(false)
 
+  function cancelarApertura() {
+    clearTimeout(esperaAbrir.current)
+  }
+
+  useEffect(() => {
+    function cancelarSiAbreOtro(evento: Event) {
+      if ((evento as CustomEvent<string>).detail !== id) cancelarApertura()
+    }
+    window.addEventListener(ABRIR_POPOVER, cancelarSiAbreOtro)
+    return () => {
+      window.removeEventListener(ABRIR_POPOVER, cancelarSiAbreOtro)
+      cancelarApertura()
+    }
+  }, [id])
+
   function abrir(indice: number, modo: "hover" | "normal" | "fijo" = "normal") {
+    cancelarApertura()
     if (modo === "hover" && abierto?.fijo) return
     clearTimeout(espera.current)
     const evento = new CustomEvent(ABRIR_POPOVER, { detail: id, cancelable: modo === "hover" })
@@ -38,6 +57,8 @@ export default function FichaEntrenadorInteractiva({ entrenador, equipo, clave, 
   }
 
   useEffect(() => {
+    if (estabaAbierto.current && !abierto) marcarCierreHover()
+    estabaAbierto.current = abierto !== null
     if (!abierto) return
     const { fijo } = abierto
     function cerrarOtro(evento: Event) {
@@ -88,10 +109,15 @@ export default function FichaEntrenadorInteractiva({ entrenador, equipo, clave, 
           return (
             <div key={i} ref={visible ? activo : undefined}
               onPointerEnter={(evento) => {
-                if (evento.pointerType === "mouse") abrir(i, "hover")
+                if (evento.pointerType !== "mouse" || abierto?.fijo) return
+                cancelarApertura()
+                esperaAbrir.current = setTimeout(() => abrir(i, "hover"), abierto ? 0 : esperaHover())
               }}
               onPointerLeave={(evento) => {
-                if (!visible || abierto.fijo || evento.pointerType !== "mouse") return
+                if (evento.pointerType !== "mouse") return
+                cancelarApertura()
+                if (!visible || abierto.fijo) return
+                marcarCierreHover()
                 espera.current = setTimeout(() => {
                   if (!activo.current?.contains(document.activeElement)) setAbierto(null)
                 }, 120)
@@ -109,6 +135,7 @@ export default function FichaEntrenadorInteractiva({ entrenador, equipo, clave, 
                   pulsadoConRaton.current = evento.pointerType === "mouse"
                 }}
                 onClick={(evento) => {
+                  cancelarApertura()
                   const raton = evento.detail > 0 && pulsadoConRaton.current
                   if (visible && (!raton || abierto.fijo)) setAbierto(null)
                   else abrir(i, raton ? "fijo" : "normal")
@@ -116,7 +143,7 @@ export default function FichaEntrenadorInteractiva({ entrenador, equipo, clave, 
                 <Sprite src={miembro.sprite?.src ?? null} respaldo={miembro.sprite?.respaldo} alt="" tam={64} />
                 <span>{nivel}{sexo && <em>{sexo}</em>}</span>
               </button>
-              <div id={pop} className={s.pop} hidden={!visible}>
+              <div id={pop} className={s.pop} data-abierta={visible || undefined}>
                 <b>{miembro.nombre}{sexo && ` ${sexo}`}{nivel && ` · ${nivel}`}</b>
                 {miembro.oscuro && <span className={s["tag-shadow"]}>Oscuro</span>}
                 {miembro.movimientos.length > 0 && (
