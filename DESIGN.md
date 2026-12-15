@@ -494,7 +494,7 @@ Caja con borde `--rule`, radio 10px, fondo `--panel`. Una fila por estadística:
 
 La obtención de Pokémon, objetos, MT y movimientos usa rejillas de tarjetas de 320px con un hueco de 6px. En la ficha de Pokémon, cada tarjeta lleva el icono del método (44×44), el lugar en 600 con el detalle en 13px debajo y el nivel en Fragment Mono a la derecha cuando consta. Las tarjetas de hierba llevan su banda. Si el Pokémon no se consigue, aparece el estado «No está en este juego». Debajo, en 13px `--mut`, figura el número en la Pokédex regional o «Pokédex regional de Esmeralda: no aparece».
 
-Al pasar el ratón por un enlace de lugar o enfocarlo con el teclado, `EnlaceLugar` muestra la imagen del lugar dentro de una pantalla de Pokédex (el escenario `dex` de la cabecera).
+Al pasar el ratón por un enlace de lugar o enfocarlo con el teclado, `EnlaceLugar` muestra la imagen del lugar dentro de una pantalla de Pokédex (el escenario `dex` de la cabecera). Si no cabe debajo y hay más sitio encima, se abre encima; si tampoco cabe, la imagen se encoge para caber. La página no se mueve.
 
 ### Encuentros
 
@@ -502,7 +502,7 @@ Al pasar el ratón por un enlace de lugar o enfocarlo con el teclado, `EnlaceLug
 - En pesca se quitan los subtítulos de caña. Si la fila tiene caña, su icono de 24px va delante del porcentaje y muestra su nombre al pasar el ratón.
 - Justo debajo de la cabecera de cada método con cañas aparece una leyenda de 12px en `--mut`, con `padding: 4px 12px`, también en compacta. Muestra solo las cañas que aparecen en el bloque, en el orden «Caña vieja», «Caña buena», «Supercaña», con iconos de 20px y separadas por « · ».
 - Si alguna fila del juego seleccionado tiene zona, va una tarjeta por zona, aunque solo haya una, con sus métodos como subtítulos con su banda. Las filas sin zona van primero, en una tarjeta con el nombre del lugar. El primer tramo se elimina si el lugar tiene al menos dos zonas distintas con « · » y todas comparten ese tramo, considerando todos los juegos. En los demás casos se muestran los nombres completos.
-- Si la zona tiene foto, su nombre lleva un subrayado punteado. La foto, de hasta 240px, aparece dentro de una pantalla de Pokédex (el escenario `dex` de la cabecera) tras 500 ms con el ratón encima o al instante al enfocarlo con el teclado o tocarlo.
+- Si la zona tiene foto, su nombre lleva un subrayado punteado. La foto, de hasta 240px, aparece dentro de una pantalla de Pokédex (el escenario `dex` de la cabecera) tras 500 ms con el ratón encima o al instante al enfocarlo con el teclado o tocarlo. Si no cabe debajo y hay más sitio encima, se abre encima; si tampoco cabe, la imagen se encoge para caber. La página no se mueve.
 - Por defecto, cada tarjeta de zona va en una columna de 340px del lugar y apila sus métodos, todos con sus títulos de columna. Una zona ocupa todo el ancho si reúne más de 24 filas y más de la mitad de los encuentros del lugar en el juego seleccionado. En esa tarjeta, los métodos se reparten sin partirlos en columnas de 340px.
 - Hay 20px entre las columnas y las tarjetas, también entre las columnas de una zona ancha. Dentro de cada zona, el fondo del panel queda visible en los 8px que separan la cabecera del primer método y los métodos entre sí, también en compacta.
 - En las zonas anchas y en las fichas sin zonas, un método de más de 24 filas ocupa todo el ancho disponible y distribuye sus propias filas en columnas de 340px, con «nv.» en el nivel y sin los títulos de columna. Las listas permiten distribuir las filas en Firefox, que no parte tablas entre columnas.

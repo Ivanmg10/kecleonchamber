@@ -3,13 +3,18 @@
 import Link from "next/link"
 import { useEffect, useRef, useState } from "react"
 import { ESPERA_HOVER } from "@/lib/esperaHover"
+import { useColocarPrevia } from "./useColocarPrevia"
 import c from "./CabeceraRegistro.module.css"
 import s from "./Obtencion.module.css"
 
 export default function EnlaceLugar({ href, nombre, imagen, prefetch }: { href: string; nombre: string; imagen: string; prefetch?: boolean }) {
+  const ancla = useRef<HTMLSpanElement>(null)
+  const tarjeta = useRef<HTMLSpanElement>(null)
   const [visible, setVisible] = useState(false)
   const [montada, setMontada] = useState(false)
   const espera = useRef<ReturnType<typeof setTimeout> | undefined>(undefined)
+
+  useColocarPrevia(ancla, tarjeta, visible)
 
   function cancelarEspera() {
     clearTimeout(espera.current)
@@ -34,7 +39,7 @@ export default function EnlaceLugar({ href, nombre, imagen, prefetch }: { href: 
   }, [visible])
 
   return (
-    <span className={s.enlaceLugar}
+    <span ref={ancla} className={s.enlaceLugar}
       onPointerEnter={(evento) => {
         if (evento.pointerType !== "mouse" || visible) return
         setMontada(true)
@@ -54,7 +59,7 @@ export default function EnlaceLugar({ href, nombre, imagen, prefetch }: { href: 
         onBlur={cerrar}>
         {nombre}
       </Link>
-      <span className={`${c.dex} ${s.previa}`} aria-hidden="true" data-abierta={visible || undefined}>
+      <span ref={tarjeta} className={`${c.dex} ${s.previa}`} aria-hidden="true" data-abierta={visible || undefined}>
         {montada && <img src={imagen} alt="" />}
       </span>
     </span>

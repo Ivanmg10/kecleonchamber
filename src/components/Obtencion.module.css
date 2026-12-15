@@ -26,11 +26,18 @@
   opacity: 0; visibility: hidden; translate: 0 -6px; scale: .98; pointer-events: none;
   transition: opacity 130ms var(--entrada-curva), translate 130ms var(--entrada-curva), scale 130ms var(--entrada-curva), visibility 130ms;
 }
+.previa[data-lado="arriba"] {
+  top: auto; bottom: 100%; margin-top: 0; margin-bottom: 4px;
+  transform-origin: bottom left; translate: 0 6px;
+}
 .previa[data-abierta] {
   opacity: 1; visibility: visible; translate: 0; scale: 1;
   transition-duration: 180ms
 }
-.previa img { display: block; max-width: 100%; height: auto; border-radius: var(--r-sm) }
+.previa img {
+  display: block; width: auto; height: auto; max-width: 100%;
+  max-height: var(--alto-img, none); border-radius: var(--r-sm);
+}
 @media (pointer:coarse) {
   .solo a { position:relative }
   .solo a::after { content:""; position:absolute; inset:-13px 0 }

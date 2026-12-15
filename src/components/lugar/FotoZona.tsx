@@ -2,16 +2,20 @@
 
 import { useEffect, useId, useRef, useState } from "react"
 import { ESPERA_HOVER } from "@/lib/esperaHover"
+import { useColocarPrevia } from "../useColocarPrevia"
 import c from "../CabeceraRegistro.module.css"
 import s from "./Encuentros.module.css"
 
 export default function FotoZona({ nombre, src }: { nombre: string; src: string }) {
   const id = useId()
   const contenedor = useRef<HTMLSpanElement>(null)
+  const tarjeta = useRef<HTMLSpanElement>(null)
   const [modo, setModo] = useState<"raton" | "foco" | "fijo" | null>(null)
   const visible = modo !== null
   const [montada, setMontada] = useState(false)
   const espera = useRef<ReturnType<typeof setTimeout> | undefined>(undefined)
+
+  useColocarPrevia(contenedor, tarjeta, visible)
 
   function cancelarEspera() {
     clearTimeout(espera.current)
@@ -63,7 +67,7 @@ export default function FotoZona({ nombre, src }: { nombre: string; src: string 
         }}>
         {nombre}
       </button>
-      <span id={id} className={`${c.dex} ${s.popFoto}`} data-abierta={visible || undefined}>
+      <span ref={tarjeta} id={id} className={`${c.dex} ${s.popFoto}`} data-abierta={visible || undefined}>
         {montada && <img src={src} alt={`Foto de ${nombre}`} />}
       </span>
     </span>
