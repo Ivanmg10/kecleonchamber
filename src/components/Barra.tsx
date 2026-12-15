@@ -3,6 +3,7 @@ import BotonTema from "./BotonTema"
 import Buscador from "./Buscador"
 import ControlJuego from "./ControlJuego"
 import Logo from "./Logo"
+import LogoNombre from "./LogoNombre"
 import Pendiente from "./marcas/Pendiente"
 import Recientes from "./Recientes"
 import type { ClaveJuego } from "@/lib/juegos"
@@ -13,8 +14,8 @@ export default function Barra({ juego }: { juego?: ClaveJuego }) {
   return (
     <header className={s.top}>
       <Link className={s.brand} href={juego ? `/${juego}` : "/"} aria-label="The Kecleon Chamber, portada">
-        <Logo />
-        <span>The Kecleon Chamber</span>
+        <LogoNombre className={s.nombre} />
+        <Logo className={s.cabeza} />
       </Link>
       {juego && <Recientes juego={juego} />}
       {juego && <Buscador juego={juego} variante="barra" />}
