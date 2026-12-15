@@ -1,0 +1,97 @@
+# Revisión visual (Opus) — mapas encontrados fuera de categorías
+- Acceso al Frente: «Acceso al Frente.png» → HGSS ✓
+- Arboleda Promesa: «Arboleda Promesa.png» → NB ✓
+- Bahía Arenisca: «Bahía Arenisca NB.png» → NB (miniatura no cargó; por nombre) ?
+- Bosque Azulejo: «Bosque azulejo.png» → NB/N2B2 ✓ (juego sin marcar)
+- Bosque de los Perdidos: «Bosque de los Perdidos N2B2.png» → N2B2 ✓
+- Bosque Vetusto: «Bosque Vetusto DP.png» (+ «Bosque Vetusto Exterior DP.png») → DP ✓
+- Bosque Verde: «Bosque verde amarillo.png» → Amarillo ✓ (R/A siguen sin mapa)
+- Cámara Orientación: «Cueva Loza NB P2.png» → NB (para N2B2 es de otro juego)
+- Castillo Batalla: «Frente batalla en Sinnoh y Johto.png» → mapa general del Frente Batalla (compartido) ~
+- Caverna Agudeza / Valor / Veraz: solo capturas LPA y DBPR → sin mapa DPPt ✗
+- Ciudad Canal: «Ciudad Canal DP.png» → DP ✓
+- Ciudad Celeste: «Ciudad Celeste RA.png», «Ciudad Celeste RAAm.png» → RAA ✓
+- Ciudad Marga: «Ciudad Marga.png» → Teselia (juego sin marcar) ✓
+- Ciudad Negra: ✗
+- Cloacas Porcelana: «Cloacas Porcelana con agua N2B2.png» / «sin agua N2B2» → N2B2 ✓; NB ✗
+- Cueva Cambiante: «Cueva Cambiante Esmeralda.png» → E. Afectados R/Z, pero Cueva Cambiante NO existe en R/Z → juego fantasma en datos
+- Cueva Extravío (Pt): «Cueva Extravío.jpg», «Cueva Extravío 2.jpg» sin miniatura ? (recomprobar)
+- Cueva Granito (RZE): «Cueva Granito.png» sin miniatura ?; «Cueva Granito 2.png» = mapa parcial ~
+- Cueva Marina (Teselia): «Cueva Mar.png», «Cueva Marina Int 1/2.png» sin miniatura ?
+- Cueva Superación (N2B2): «Gruta Superación Entrada.png» ✓; «Sótano 1/2» sin miniatura ?
+- Entrada Safari (HGSS): «Entrada Safari.png», «Entrada Safari Interior.png» sin miniatura ?
+- Escondite Team Rocket: «Escondite Rocket OPC S1-S3», «HGSS S1-S3» → por nombre ✓ (plantas)
+- Fábrica Batalla (Sinnoh): solo mapa general del Frente Batalla ~
+- Frente Batalla (4ª gen): «Frente Batalla 4ª.png», «Frente Batalla.png» ✓
+- Gimnasio de Ciudad Férrica: «Ciudad Férrica Gimnasio.png» → RZE ✓ (patrón «Ciudad X Gimnasio»)
+- Gimnasio Malvalona (RZE): «Ciudad Malvalona Gimnasio.png» ✓ («Campo Gimnasio X.jpg» = arena ROZA/anime, no)
+- Gimnasio Pirita (DPPt): «Ciudad Pirita Gimnasio.png» ✓
+- Gimnasio Lavacalda (RZE): «Gimnasio Pueblo Lavacalda PB.png», «… -1.png» ✓ (plantas)
+- Gimnasio Arrecípolis (RZE): solo arena «Campo Gimnasio» ✗ (en «Sin lugar»: «Ciudad Arrecípolis Gimnasio.png» existe → casar)
+- Gimnasio Algaria (RZE): «Ciudad Algaria Gimnasio.png» ✓
+- Gimnasio Caolín (N2B2): «Interior del gimnasio de Ciudad Caolín B/N» sin miniatura ? (por nombre: NB/N2B2?)
+- Gimnasio Corazón (DPPt): solo arena ✗
+- Gimnasio Engobe (NB): «Gimnasio de Ciudad Engobe N2B2.png» sin miniatura; es N2B2 (otro juego) ~
+- Gimnasio Esmalte (N2B2): «Gym 2 1 teselia.png», «Gym 2 2 teselia.png» ✓ (juego sin marcar)
+- Gimnasio Fayenza (N2B2): «Interior/Sala del gimnasio Fayenza NB.png» → NB (otro juego) ~; «Entrada al interior del gimnasio Fayenza» ✓?
+- Gimnasio Gres (N2B2): «Interior del gimnasio de Ciudad Gres.png» sin miniatura ?
+- Gimnasio Loza (N2B2): «Interior del Gimnasio Loza N2B2.png» sin miniatura, por nombre ✓
+- Gimnasio Marga (NB): «Interior del gimnasio de Ciudad Marga N2…» → otro juego ~
+- Gimnasio Mayólica (N2B2): «Interior del gimnasio de Ciudad Mayólica» parece mapa (¿NB?) ~
+- Gimnasio Pradera / Rocavelo / Vetusta (DPPt): solo DBPR o arena ✗
+- Gran Pantano (DPPt): «Gran Pantano Pt.png», «Gran Pantano.png» sin miniatura ? (por nombre Pt ✓ probable)
+- Guarida Rocket (RAA): «Guarida Rocket S1-S4 RAAm.png» ✓ por nombre (plantas)
+- Isla Canela: «Isla Canela OPC.png» → OPC ✓; RAA ✗
+- Isla Libertad (Teselia): «Isla Libertad.png» sin miniatura ?
+- Isla Lunanueva (Pt): «Isla Lunanueva Pt.png» ?; «Isla Lunanueva DP.png» ? (por nombre ✓)
+- Islas Espuma (RAA): «Isla espuma0-4.PNG» ✓ (plantas, estilo 1ª gen)
+- Islas Remolino (OPC/HGSS): «Islas Remolino S1/S2 OPC.png» ✓, «Planta baja OPC/HGSS», «S1/S2 HGSS» por nombre ✓
+- Malvamar (RZE): solo ROZA ✗
+- Malvanova (RZE): «Malvalanova.png», «Exterior Malvalanova.png» ✓
+- Manantial Despedida (DPPt): «Fuente Despedida Pt.png» por nombre ✓ (Pt); DP ✗
+- Mansión (DP): las candidatas son de mansiones de Kanto (casadas por el prefijo «Mansión») ✗ — OJO, falso positivo del cruce por prefijo
+- Montaña Reversia (NB): solo «B2N2 exterior», «N2 PB/S1», «B2 PB/S1» → otro juego ~
+- Montaña Sólida (DPPt): «Montaña Dura DP/Pt.png», «Interior de la Montaña Dura DP/Pt.png», «Cámara de Heatran DP/Pt.png» ✓
+- Monte Moon: «Interior de MT. Moon PB/S1/S2 RVA.png» → RA ✓ (plantas); OPC/HGSS ✗
+- Monte Mortero: solo «Introducción Monte Mortero HGSS» (captura) ✗
+- Mundo Distorsión (DPPt): «Mundo Distorsión Nivel B1-B5.jpg» sin miniatura ?
+- Paraíso Floral (DPPt): «Paraíso Floral.png» sin miniatura ?
+- Parque Batalla (DPPt): «Parque Batalla DP.png» sin miniatura ?; «Torre Batalla (Sinnoh).png» ~
+- Pasadizo Ancestral (NB): «Mapa del pasadizo ancestral B2N2» → otro juego ~
+- Paso Escarpado/Desfiladero (RZE): candidatas de otros desfiladeros (Alud, Nevado, Umbrío…) ✗ — falso positivo por prefijo
+- Plaza Monte Moon (C): «Plaza Monte Moon HGSS.png» → otro juego ~
+- Plaza Wi-Fi (DP): «Plaza Wi-Fi agua/fuego» = capturas de minijuego ✗ (no es un mapa)
+- Pueblo Arcilla (N2B2): «Pueblo Arcilla.png» ✓ (Teselia, juego sin marcar)
+- Pueblo Caelestis (DPPt): «Pueblo Caelestis DP.png» ✓ DP; «Pueblo Caelestis Pt.png» sin miniatura, por nombre ✓ Pt
+- Pueblo Chamota (Teselia): «Pueblo Chamota.png» ✓ (juego sin marcar)
+- Pueblo Lavanda (RAA): «Pueblo Lavanda RfVh.png» → otro juego ~
+- Pueblo Terracota (N2B2): «Pueblo Terracota.jpg» ✓
+- Reserva Natural (Teselia): «Reserva Natural.png» sin miniatura ?
+- Roca Hielo / Roca Musgo: solo capturas LPA/XY; no son zonas de mapa ✗
+- Ruinas Caelestis, Pico Roca, Hierro, Iceberg (DPPt): solo DBPR/EpEc ✗
+- Ruinas de Sinjoh (DPPt, HGSS): «Ruinas Sinjoh HGSS.png», «Estrado Mistral HGSS.png» sin miniatura ? (por nombre HGSS)
+- Ruinas Sosiego (DPPt): «Ruinas Sosiego DP.png», «Ruinas Sosiego Pt.png» ✓
+- Ruleta Batalla (DP): solo mapa general del Frente Batalla ~
+- Ruta 21 (Teselia): «Ruta 21 Teselia.png» sin miniatura, por nombre ✓ probable; el resto son Ruta 210/211 (falso positivo por prefijo)
+- Ruta 22 (Teselia): «Terrakion ruta22.png» ES un mapa (y es la imagen actual) ✓ — mapa sin categoría
+- Ruta 223 (DP): solo «Ruta 223 Pt.png» → otro juego ~
+- Ruta 47 / Ruta 48 (Cristal): solo HGSS; estas rutas NO existen en Cristal → juego fantasma en datos
+- Calle Victoria N2B2: candidatas de Kalos/Kanto/Sinnoh por prefijo; nada claro de Teselia ✗ (revisar las +29)
+- Ruta Helada: «Ruta Helada OPC PB/S1/S2», «HGSS PB/S1/S2/S3» ✓ por nombre (plantas)
+- Sala Batalla (DP): mapa general del Frente ~
+- Sala del Origen: solo LPA/DBPR ✗
+- Senda Dindón (HGSS): «Senda Dindón.png» ✓ (mapa HGSS)
+- Sendero Costero (Pt): solo capturas/DBPR ✗
+- Sendero del Manantial (DP): «Vía Manantial.png» sin miniatura ?
+- Sendero Desolado (Pt): «Senda Desolada.jpg» sin miniatura ?
+- Sendero Ígneo (RZE): «Senda Ígnea.png» sin miniatura ?
+- Submarino Explorador 1 (RZ): «Explorador 1.png» ✓ (mapa gen 3)
+- Subsuelo (DPPt): capturas de instrucciones ✗ (el Subsuelo no es un mapa fijo)
+- Metro Batalla (Teselia): solo el mapa del manga ✗
+- Túnel del Ruinamaníaco (Pt): «Túnel Maníaco 26-28.png», «Mina Maníaco Largo 10-25 Unown.png» = tiras del túnel ~
+- Túnel Trigal (OPC/HGSS): «Subterraneo PB/S1/S2 OPC/HGSS.png» ✓ (casado por USO en la página, el nombre no coincide), «Túnel Trigal HGSS.png» ✓
+- Vía Subterránea (RA): «Subterráneo (5-6).png», «(7-8).png» = tiras de mapa ~
+- Zona Descanso (DP): «Zona Descanso DP.png» sin miniatura, por nombre ✓
+- Zona Nexo (NB): captura ✗
+- Zona Safari (Johto) (HGSS): «Zona Safari <área> HGSS.png» (≈20 áreas) ✓, «Las secciones de la zona safari.png» ✓ (vista de conjunto)
+- Zona Sobrevivir (DPPt): «Zona Sobrevivir DP.png», «Pt.png» sin miniatura, por nombre ✓

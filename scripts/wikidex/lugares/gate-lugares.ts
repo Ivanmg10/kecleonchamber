@@ -45,7 +45,9 @@ function recuentos({ indice, lugares }: Datos): string[] {
 
 function comprobarJuegos({ indice, lugares }: Datos): string[] {
   const errores: string[] = []
+  const juegosPorSlug = new Map(indice.map(l => [l.slug, l.juegos]))
   function comprobarCampo(slug: string, campo: string, valores: PorJuego<unknown>, regionales: readonly ClaveJuego[]) {
+    const juegos = juegosPorSlug.get(slug) ?? []
     for (const [juego, valor] of Object.entries(valores)) {
       const ubicacion = `${slug}: ${campo}.${juego}`
       const clave = juego as ClaveJuego
@@ -55,6 +57,14 @@ function comprobarJuegos({ indice, lugares }: Datos): string[] {
         errores.push(`${ubicacion}: juego fuera del catálogo de lugares`)
       } else if (!regionales.includes(clave) && (!esMarca(valor) || valor.estado === "sin_estructurar")) {
         errores.push(`${ubicacion}: bloque fuera de las regiones del lugar`)
+      }
+    }
+    const claves = new Set([...JUEGOS_PRINCIPALES, ...regionales, ...Object.keys(valores) as ClaveJuego[]])
+    for (const juego of claves) {
+      if (juegos.includes(juego)) continue
+      const valor = valores[juego]
+      if (!esMarca(valor) || valor.estado !== "no_disponible") {
+        errores.push(`${slug}: ${campo}.${juego}: fuera de los juegos del índice debe ser no_disponible`)
       }
     }
   }
@@ -69,6 +79,11 @@ function comprobarJuegos({ indice, lugares }: Datos): string[] {
     const regionales = lugar.regiones.includes("aura") ? JUEGOS_AURA : juegosDeRegiones(lugar.regiones)
     for (const campo of CAMPOS) {
       comprobarCampo(lugar.slug, campo, lugar[campo], regionales)
+    }
+    for (const juego of Object.keys(lugar.mapas ?? {})) {
+      if (!juegosPorSlug.get(lugar.slug)?.includes(juego as ClaveJuego)) {
+        errores.push(`${lugar.slug}: mapas.${juego} fuera de los juegos del índice`)
+      }
     }
   }
   return errores
@@ -160,7 +175,18 @@ function imagenes({ indice, lugares }: Datos, dirPublic: string): string[] {
       if (!existe(ruta)) errores.push(`${lugar.slug}: imagen.${juego} no existe bajo ${dirPublic}: ${ruta}`)
     }
   }
+  const imagenesIndice = new Map(indice.map(l => [l.slug, l.imagen]))
   for (const lugar of lugares) {
+    for (const [juego, { plantas }] of Object.entries(lugar.mapas ?? {})) {
+      const clave = juego as ClaveJuego
+      const primera = plantas[0]?.ruta
+      if (!primera || lugar.imagen[clave] !== primera || imagenesIndice.get(lugar.slug)?.[clave] !== primera) {
+        errores.push(`${lugar.slug}: imagen.${juego} debe coincidir con la primera planta en ficha e índice`)
+      }
+      for (const [i, { ruta }] of plantas.entries()) {
+        if (!existe(ruta)) errores.push(`${lugar.slug}: mapas.${juego}.plantas[${i}] no existe bajo ${dirPublic}: ${ruta}`)
+      }
+    }
     if (lugar.mapa !== null && !existe(lugar.mapa)) errores.push(`${lugar.slug}: mapa no existe bajo ${dirPublic}: ${lugar.mapa}`)
     for (const [zona, ruta] of Object.entries(lugar.imagenesZona ?? {})) {
       if (!existe(ruta)) errores.push(`${lugar.slug}: imagenesZona.${zona} no existe bajo ${dirPublic}: ${ruta}`)
@@ -231,9 +257,7 @@ function casosFijos({ lugares }: Datos): string[] {
 
   const teselia = lugares.find((lugar) => lugar.slug === "ruta-1-teselia")
   for (const juego of ["negro", "blanco", "negro2", "blanco2"] as const) {
-    const imagen = teselia?.imagen[juego]
-    if (juego === "negro" || juego === "blanco" ? typeof imagen !== "string"
-      : !esMarca(imagen) || imagen.estado !== "sin_datos_en_origen") {
+    if (teselia?.imagen[juego] !== "/wikidex/lugares/ruta-1-teselia.png") {
       errores.push(`Ruta 1 (Teselia): imagen incorrecta en ${juego}`)
     }
   }

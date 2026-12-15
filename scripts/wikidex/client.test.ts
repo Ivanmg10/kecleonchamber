@@ -188,6 +188,65 @@ describe("cliente WikiDex", () => {
     assert.equal(urls.length, 2)
   })
 
+  it("archivosDeCategoria sigue la continuación y comparte caché con y sin prefijo", async () => {
+    const cliente = nuevoCliente(({ searchParams: p }, n) => {
+      assert.equal(p.get("list"), "categorymembers")
+      assert.equal(p.get("cmtitle"), "Categoría:Mapas")
+      assert.equal(p.get("cmtype"), "file|subcat")
+      assert.equal(p.get("cmnamespace"), "6|14")
+      assert.equal(p.get("cmlimit"), "500")
+      if (n === 1) return json({
+        continue: { continue: "-||", cmcontinue: "x|y" },
+        query: { categorymembers: [{ ns: 6, title: "Archivo:A.png" }] },
+      })
+      assert.equal(p.get("continue"), "-||")
+      assert.equal(p.get("cmcontinue"), "x|y")
+      return json({ query: { categorymembers: [{ ns: 14, title: "Categoría:Rutas" }] } })
+    })
+    const esperado = { archivos: ["A.png"], subcategorias: ["Rutas"] }
+    assert.deepEqual(await cliente.archivosDeCategoria("Categoría:Mapas"), esperado)
+    assert.deepEqual(await nuevoCliente().archivosDeCategoria("Mapas"), esperado)
+    assert.equal(urls.length, 2)
+  })
+
+  it("infoArchivos une continuaciones por archivo, pide lotes de 50 y cachea también las ausencias", async () => {
+    const archivos = titulos(51).map((t) => t + ".png")
+    const cliente = nuevoCliente(({ searchParams: p }, n) => {
+      assert.equal(p.get("prop"), "categories|fileusage|imageinfo")
+      assert.equal(p.get("cllimit"), "max")
+      assert.equal(p.get("fulimit"), "max")
+      assert.equal(p.get("funamespace"), "0")
+      assert.equal(p.get("iiprop"), "size|url")
+      const lote = n === 3 ? archivos.slice(50) : archivos.slice(0, 50)
+      const titles = lote.map((a) => "Archivo:" + a)
+      assert.equal(p.get("titles"), titles.join("|"))
+      if (n === 3) return json({ query: { pages: [{ title: titles[0], missing: true }] } })
+      if (n === 2) {
+        assert.equal(p.get("clcontinue"), "c")
+        assert.equal(p.get("fucontinue"), "f")
+        assert.equal(p.get("continue"), "||")
+        return json({ query: { pages: [{
+          title: titles[0], categories: [{ title: "Categoría:Rutas" }], fileusage: [{ title: "Ruta 2" }],
+        }] } })
+      }
+      return json({
+        continue: { continue: "||", clcontinue: "c", fucontinue: "f" },
+        query: { pages: titles.map((title) => ({
+          title, categories: [{ title: "Categoría:Mapas" }], fileusage: [{ title: "Ruta 1" }],
+          imageinfo: [{ width: 120, height: 80, url: "https://x/A.png" }],
+        })) },
+      })
+    })
+    const info = await cliente.infoArchivos(archivos)
+    assert.equal(info.size, 50)
+    assert.equal(info.has(archivos[50]), false)
+    assert.deepEqual(info.get(archivos[0]), {
+      categorias: ["Mapas", "Rutas"], usadoEn: ["Ruta 1", "Ruta 2"], ancho: 120, alto: 80, url: "https://x/A.png",
+    })
+    assert.deepEqual(await nuevoCliente().infoArchivos(archivos.slice(48)), new Map([...info].slice(48)))
+    assert.equal(urls.length, 3)
+  })
+
   it("urlsImagenes devuelve url o null y cachea", async () => {
     const cliente = nuevoCliente(() =>
       json({

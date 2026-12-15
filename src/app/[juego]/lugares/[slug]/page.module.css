@@ -1,7 +1,8 @@
 .carga { grid-column: 2 }
 .mapaVacio { min-height: 160px; display: grid; place-items: center; color: var(--mut) }
 .mapaVacio :global(.ic) { width: 48px; height: 48px }
-.imagen { min-height: 44px }
+.imagen { position: relative; min-height: 44px }
+.origen { margin: 4px 8px 8px; color: var(--mut); font-size: 13px; text-align: center }
 .enMapa {
   min-width: 44px; min-height: 44px; padding: 0; border: 0; background: transparent;
   color: var(--ed-text); text-decoration: underline; text-underline-offset: 3px;

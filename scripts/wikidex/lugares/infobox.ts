@@ -55,6 +55,17 @@ function archivoDe(valor: string): string {
     .trimEnd()
 }
 
+export function generacionesDeEncabezados(texto: string): number[] | null {
+  // «=== Primera, tercera y séptima generación ===» cuenta las tres.
+  const patron = /^={2,4}[ \t]*\[{0,2}((?:[a-zé]+(?:,[ \t]*|[ \t]+y[ \t]+))*[a-zé]+)[ _]generación/gim
+  const generaciones = new Set<number>()
+  for (const [, lista] of texto.matchAll(patron)) {
+    const ordinales = lista.toLowerCase().split(/,\s*|\s+y\s+/)
+    if (ordinales.every((o) => o in ORDINALES)) for (const o of ordinales) generaciones.add(ORDINALES[o])
+  }
+  return generaciones.size ? [...generaciones].sort((a, b) => a - b) : null
+}
+
 function leerGeneraciones(valor: string): number[] | null {
   const generaciones = new Set<number>()
   for (const { posicionales: [generacion] } of plantillasLlamadas(valor, (nombre) => nombre.toLowerCase() === "gen")) {

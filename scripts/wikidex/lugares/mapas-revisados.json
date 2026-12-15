@@ -1,0 +1,561 @@
+{
+  "mapas": [
+    {
+      "slug": "acceso-al-frente",
+      "juegos": ["heartgold", "soulsilver"],
+      "archivos": [
+        { "archivo": "Acceso al Frente.png" }
+      ]
+    },
+    {
+      "slug": "arboleda-promesa",
+      "juegos": ["negro", "blanco"],
+      "archivos": [
+        { "archivo": "Arboleda Promesa.png" }
+      ]
+    },
+    {
+      "slug": "bahia-arenisca",
+      "juegos": ["negro", "blanco"],
+      "archivos": [
+        { "archivo": "Bahía Arenisca NB.png" }
+      ]
+    },
+    {
+      "slug": "bosque-azulejo",
+      "archivos": [
+        { "archivo": "Bosque azulejo.png" }
+      ]
+    },
+    {
+      "slug": "bosque-de-los-perdidos-bosque-perdidos",
+      "juegos": ["negro2", "blanco2"],
+      "archivos": [
+        { "archivo": "Bosque de los Perdidos N2B2.png" }
+      ]
+    },
+    {
+      "slug": "bosque-eterna-bosque-vetusto",
+      "juegos": ["diamante", "perla"],
+      "archivos": [
+        { "archivo": "Bosque Vetusto DP.png" }
+      ]
+    },
+    {
+      "slug": "bosque-verde",
+      "juegos": ["amarillo"],
+      "archivos": [
+        { "archivo": "Bosque verde amarillo.png" }
+      ]
+    },
+    {
+      "slug": "ciudad-canal",
+      "juegos": ["diamante", "perla"],
+      "archivos": [
+        { "archivo": "Ciudad Canal DP.png" }
+      ]
+    },
+    {
+      "slug": "ciudad-celeste",
+      "juegos": ["rojo", "azul"],
+      "archivos": [
+        { "archivo": "Ciudad Celeste RA.png" }
+      ]
+    },
+    {
+      "slug": "ciudad-celeste",
+      "juegos": ["amarillo"],
+      "archivos": [
+        { "archivo": "Ciudad Celeste RAAm.png" }
+      ]
+    },
+    {
+      "slug": "ciudad-marga",
+      "archivos": [
+        { "archivo": "Ciudad Marga.png" }
+      ]
+    },
+    {
+      "slug": "cloacas-porcelana",
+      "juegos": ["negro2", "blanco2"],
+      "archivos": [
+        { "archivo": "Cloacas Porcelana con agua N2B2.png", "planta": "Con agua" },
+        { "archivo": "Cloacas Porcelana sin agua N2B2.png", "planta": "Sin agua" },
+        { "archivo": "Cloacas Porcelana salas traseras N2B2.png", "planta": "Salas traseras" }
+      ]
+    },
+    {
+      "slug": "cueva-extravio-sinnoh",
+      "juegos": ["platino"],
+      "archivos": [
+        { "archivo": "Cueva Extravío.jpg", "planta": "Zona 1" },
+        { "archivo": "Cueva Extravío 2.jpg", "planta": "Zona 2" }
+      ]
+    },
+    {
+      "slug": "cueva-marina-gruta-marina",
+      "archivos": [
+        { "archivo": "Cueva Marina Int 1.png" }
+      ]
+    },
+    {
+      "slug": "cueva-superacion-gruta-superacion",
+      "juegos": ["negro2", "blanco2"],
+      "archivos": [
+        { "archivo": "Gruta Superación Entrada.png", "planta": "Entrada" },
+        { "archivo": "Gruta Superación Sótano 1.png", "planta": "Sótano 1" }
+      ]
+    },
+    {
+      "slug": "entrada-safari",
+      "juegos": ["heartgold", "soulsilver"],
+      "archivos": [
+        { "archivo": "Entrada Safari.png", "planta": "Exterior" },
+        { "archivo": "Entrada Safari Interior.png", "planta": "Interior" }
+      ]
+    },
+    {
+      "slug": "escondite-team-rocket",
+      "juegos": ["oro", "plata", "cristal"],
+      "archivos": [
+        { "archivo": "Escondite Rocket OPC S1.png" },
+        { "archivo": "Escondite Rocket OPC S2.png" },
+        { "archivo": "Escondite Rocket OPC S3.png" }
+      ]
+    },
+    {
+      "slug": "escondite-team-rocket",
+      "juegos": ["heartgold", "soulsilver"],
+      "archivos": [
+        { "archivo": "Escondite Rocket HGSS S1.png" },
+        { "archivo": "Escondite Rocket HGSS S2.png" },
+        { "archivo": "Escondite Rocket HGSS S3.png" }
+      ]
+    },
+    {
+      "slug": "gimnasio-de-ciudad-ferrica",
+      "juegos": ["rubi", "zafiro", "esmeralda"],
+      "archivos": [
+        { "archivo": "Ciudad Férrica Gimnasio.png" }
+      ]
+    },
+    {
+      "slug": "gimnasio-de-ciudad-malvavilla-gimnasio-de-ciudad-malvalona",
+      "juegos": ["rubi", "zafiro", "esmeralda"],
+      "archivos": [
+        { "archivo": "Ciudad Malvalona Gimnasio.png" }
+      ]
+    },
+    {
+      "slug": "gimnasio-de-ciudad-pirita",
+      "juegos": ["diamante", "perla", "platino"],
+      "archivos": [
+        { "archivo": "Ciudad Pirita Gimnasio.png" }
+      ]
+    },
+    {
+      "slug": "gimnasio-de-pueblo-lavacalda",
+      "juegos": ["rubi", "zafiro", "esmeralda"],
+      "archivos": [
+        { "archivo": "Gimnasio Pueblo Lavacalda PB.png", "planta": "Planta baja" },
+        { "archivo": "Gimnasio Pueblo Lavacalda -1.png", "planta": "Sótano 1" }
+      ]
+    },
+    {
+      "slug": "gimnasio-pokemon-de-arrecipolis",
+      "juegos": ["rubi", "zafiro", "esmeralda"],
+      "archivos": [
+        { "archivo": "Ciudad Arrecípolis Gimnasio.png" }
+      ]
+    },
+    {
+      "slug": "gimnasio-pokemon-de-ciudad-algaria",
+      "juegos": ["rubi", "zafiro", "esmeralda"],
+      "archivos": [
+        { "archivo": "Ciudad Algaria Gimnasio.png" }
+      ]
+    },
+    {
+      "slug": "gimnasio-pokemon-de-ciudad-esmalte",
+      "archivos": [
+        { "archivo": "Ciudad Esmalte Gimnasio.png", "planta": "Entrada" },
+        { "archivo": "Gym 2 1 teselia.png", "planta": "Zona 1" },
+        { "archivo": "Gym 2 2 teselia.png", "planta": "Zona 2" }
+      ]
+    },
+    {
+      "slug": "gimnasio-pokemon-de-ciudad-gres",
+      "archivos": [
+        { "archivo": "Interior del gimnasio de Ciudad Gres.png" }
+      ]
+    },
+    {
+      "slug": "gimnasio-pokemon-de-ciudad-loza",
+      "juegos": ["negro2", "blanco2"],
+      "archivos": [
+        { "archivo": "Interior del Gimnasio Loza N2B2.png" }
+      ]
+    },
+    {
+      "slug": "gran-pantano",
+      "juegos": ["platino"],
+      "archivos": [
+        { "archivo": "Gran Pantano Pt.png" }
+      ]
+    },
+    {
+      "slug": "gran-pantano",
+      "archivos": [
+        { "archivo": "Gran Pantano.png" }
+      ]
+    },
+    {
+      "slug": "guarida-rocket",
+      "juegos": ["rojo", "azul", "amarillo"],
+      "archivos": [
+        { "archivo": "Guarida Rocket S1 RAAm.png" },
+        { "archivo": "Guarida Rocket S2 RAAm.png" },
+        { "archivo": "Guarida Rocket S3 RAAm.png" },
+        { "archivo": "Guarida Rocket S4 RAAm.png" }
+      ]
+    },
+    {
+      "slug": "isla-canela",
+      "juegos": ["oro", "plata", "cristal"],
+      "archivos": [
+        { "archivo": "Isla Canela OPC.png" }
+      ]
+    },
+    {
+      "slug": "isla-libertad",
+      "archivos": [
+        { "archivo": "Isla Libertad.png" }
+      ]
+    },
+    {
+      "slug": "isla-lunanueva",
+      "juegos": ["diamante", "perla"],
+      "archivos": [
+        { "archivo": "Isla Lunanueva DP.png" }
+      ]
+    },
+    {
+      "slug": "isla-lunanueva",
+      "juegos": ["platino"],
+      "archivos": [
+        { "archivo": "Isla Lunanueva Pt.png" }
+      ]
+    },
+    {
+      "slug": "islas-espuma",
+      "juegos": ["rojo", "azul", "amarillo"],
+      "archivos": [
+        { "archivo": "Isla espuma0.PNG", "planta": "Planta baja" },
+        { "archivo": "Isla espuma1.PNG", "planta": "Sótano 1" },
+        { "archivo": "Isla espuma2.PNG", "planta": "Sótano 2" },
+        { "archivo": "Isla espuma3.PNG", "planta": "Sótano 3" },
+        { "archivo": "Isla espuma4.PNG", "planta": "Sótano 4" }
+      ]
+    },
+    {
+      "slug": "islas-remolino",
+      "juegos": ["oro", "plata", "cristal"],
+      "archivos": [
+        { "archivo": "Islas Remolino Planta baja OPC.png" },
+        { "archivo": "Islas Remolino S1 OPC.png" },
+        { "archivo": "Islas Remolino S2 OPC.png" }
+      ]
+    },
+    {
+      "slug": "islas-remolino",
+      "juegos": ["heartgold", "soulsilver"],
+      "archivos": [
+        { "archivo": "Islas Remolino Planta baja HGSS.png" },
+        { "archivo": "Islas Remolino S1 HGSS.png" },
+        { "archivo": "Islas Remolino S2 HGSS.png" }
+      ]
+    },
+    {
+      "slug": "malvanova-malvalanova",
+      "juegos": ["rubi", "zafiro", "esmeralda"],
+      "archivos": [
+        { "archivo": "Exterior Malvalanova.png", "planta": "Exterior" },
+        { "archivo": "Malvalanova.png", "planta": "Interior" }
+      ]
+    },
+    {
+      "slug": "manantial-despedida-fuente-despedida",
+      "juegos": ["platino"],
+      "archivos": [
+        { "archivo": "Fuente Despedida Pt.png" }
+      ]
+    },
+    {
+      "slug": "montana-solida-montana-dura",
+      "juegos": ["diamante", "perla"],
+      "archivos": [
+        { "archivo": "Montaña Dura DP.png", "planta": "Exterior" },
+        { "archivo": "Interior de la Montaña Dura DP.png", "planta": "Interior" },
+        { "archivo": "Cámara de Heatran DP.png", "planta": "Cámara de Heatran" }
+      ]
+    },
+    {
+      "slug": "montana-solida-montana-dura",
+      "juegos": ["platino"],
+      "archivos": [
+        { "archivo": "Montaña Dura Pt.png", "planta": "Exterior" },
+        { "archivo": "Interior de la Montaña Dura Pt.png", "planta": "Interior" },
+        { "archivo": "Cámara de Heatran Pt.png", "planta": "Cámara de Heatran" }
+      ]
+    },
+    {
+      "slug": "monte-luna-monte-moon",
+      "juegos": ["rojo", "azul"],
+      "archivos": [
+        { "archivo": "Interior de MT. Moon PB RVA.png", "planta": "Planta baja" },
+        { "archivo": "Interior de MT. Moon S1 RVA.png", "planta": "Sótano 1" },
+        { "archivo": "Interior de MT. Moon S2 RVA.png", "planta": "Sótano 2" }
+      ]
+    },
+    {
+      "slug": "mundo-distorsion",
+      "juegos": ["platino"],
+      "archivos": [
+        { "archivo": "Mundo Distorsión Nivel B1.jpg", "planta": "Nivel 1" },
+        { "archivo": "Mundo Distorsión Nivel B2.jpg", "planta": "Nivel 2" },
+        { "archivo": "Mundo Distorsión Nivel B3.jpg", "planta": "Nivel 3" },
+        { "archivo": "Mundo Distorsión Nivel B4.jpg", "planta": "Nivel 4" },
+        { "archivo": "Mundo Distorsión Nivel B5.jpg", "planta": "Nivel 5" }
+      ]
+    },
+    {
+      "slug": "paraiso-floral",
+      "juegos": ["platino"],
+      "archivos": [
+        { "archivo": "Paraíso Floral.png" }
+      ]
+    },
+    {
+      "slug": "parque-de-batalla-parque-batalla",
+      "juegos": ["diamante", "perla"],
+      "archivos": [
+        { "archivo": "Parque Batalla DP.png" }
+      ]
+    },
+    {
+      "slug": "pueblo-arcilla",
+      "archivos": [
+        { "archivo": "Pueblo Arcilla.png" }
+      ]
+    },
+    {
+      "slug": "pueblo-caelestis",
+      "juegos": ["diamante", "perla"],
+      "archivos": [
+        { "archivo": "Pueblo Caelestis DP.png" }
+      ]
+    },
+    {
+      "slug": "pueblo-caelestis",
+      "juegos": ["platino"],
+      "archivos": [
+        { "archivo": "Pueblo Caelestis Pt.png" }
+      ]
+    },
+    {
+      "slug": "pueblo-chamota",
+      "archivos": [
+        { "archivo": "Pueblo Chamota.png" }
+      ]
+    },
+    {
+      "slug": "pueblo-terracota",
+      "archivos": [
+        { "archivo": "Pueblo Terracota.jpg" }
+      ]
+    },
+    {
+      "slug": "reserva-natural",
+      "archivos": [
+        { "archivo": "Reserva Natural.png" }
+      ]
+    },
+    {
+      "slug": "ruinas-de-sinjoh",
+      "juegos": ["heartgold", "soulsilver"],
+      "archivos": [
+        { "archivo": "Ruinas Sinjoh HGSS.png" }
+      ]
+    },
+    {
+      "slug": "ruinas-sosiego-sinnoh",
+      "juegos": ["diamante", "perla"],
+      "archivos": [
+        { "archivo": "Ruinas Sosiego DP.png" }
+      ]
+    },
+    {
+      "slug": "ruinas-sosiego-sinnoh",
+      "juegos": ["platino"],
+      "archivos": [
+        { "archivo": "Ruinas Sosiego Pt.png" }
+      ]
+    },
+    {
+      "slug": "ruta-21-teselia",
+      "archivos": [
+        { "archivo": "Ruta 21 Teselia.png" }
+      ]
+    },
+    {
+      "slug": "ruta-22-teselia",
+      "archivos": [
+        { "archivo": "Terrakion ruta22.png", "planta": null }
+      ]
+    },
+    {
+      "slug": "ruta-helada",
+      "juegos": ["oro", "plata", "cristal"],
+      "archivos": [
+        { "archivo": "Ruta Helada OPC PB.png" },
+        { "archivo": "Ruta Helada OPC S1.png" },
+        { "archivo": "Ruta Helada OPC S2.png" }
+      ]
+    },
+    {
+      "slug": "ruta-helada",
+      "juegos": ["heartgold", "soulsilver"],
+      "archivos": [
+        { "archivo": "Ruta Helada HGSS PB.png" },
+        { "archivo": "Ruta Helada HGSS S1.png" },
+        { "archivo": "Ruta Helada HGSS S2.png" },
+        { "archivo": "Ruta Helada HGSS S3.png" }
+      ]
+    },
+    {
+      "slug": "senda-dindon",
+      "juegos": ["heartgold", "soulsilver"],
+      "archivos": [
+        { "archivo": "Senda Dindón.png" }
+      ]
+    },
+    {
+      "slug": "sendero-del-manantial-via-manantial",
+      "juegos": ["diamante", "perla"],
+      "archivos": [
+        { "archivo": "Vía Manantial.png" }
+      ]
+    },
+    {
+      "slug": "sendero-desolado-senda-desolada",
+      "juegos": ["platino"],
+      "archivos": [
+        { "archivo": "Senda Desolada.jpg" }
+      ]
+    },
+    {
+      "slug": "sendero-igneo-senda-ignea",
+      "archivos": [
+        { "archivo": "Senda Ígnea.png" }
+      ]
+    },
+    {
+      "slug": "submarino-explorador-1",
+      "juegos": ["rubi", "zafiro"],
+      "archivos": [
+        { "archivo": "Explorador 1.png", "planta": null }
+      ]
+    },
+    {
+      "slug": "tunel-trigal",
+      "juegos": ["oro", "plata", "cristal"],
+      "archivos": [
+        { "archivo": "Subterraneo PB OPC.png" },
+        { "archivo": "Subterraneo S1 OPC.png" },
+        { "archivo": "Subterraneo S2 OPC.png" }
+      ]
+    },
+    {
+      "slug": "tunel-trigal",
+      "juegos": ["heartgold", "soulsilver"],
+      "archivos": [
+        { "archivo": "Subterraneo PB HGSS.png" },
+        { "archivo": "Subterraneo S1 HGSS.png" },
+        { "archivo": "Subterraneo S2 HGSS.png" }
+      ]
+    },
+    {
+      "slug": "zona-descanso",
+      "juegos": ["diamante", "perla"],
+      "archivos": [
+        { "archivo": "Zona Descanso DP.png" }
+      ]
+    },
+    {
+      "slug": "zona-safari-johto",
+      "juegos": ["heartgold", "soulsilver"],
+      "archivos": [
+        { "archivo": "Las secciones de la zona safari.png", "planta": "Vista general" },
+        { "archivo": "Zona Safari Bosque HGSS.png" },
+        { "archivo": "Zona Safari Desierto HGSS.png" },
+        { "archivo": "Zona Safari Lagos HGSS.png" },
+        { "archivo": "Zona Safari Laguna HGSS.png" },
+        { "archivo": "Zona Safari Montaña HGSS.png" },
+        { "archivo": "Zona Safari Pantano HGSS.png" },
+        { "archivo": "Zona Safari Parterre HGSS.png" },
+        { "archivo": "Zona Safari Peña HGSS.png" },
+        { "archivo": "Zona Safari Páramo HGSS.png" },
+        { "archivo": "Zona Safari Sabana HGSS.png" },
+        { "archivo": "Zona Safari Prado.png", "planta": "Prado" },
+        { "archivo": "Zona safari Albufera HGSS.png", "planta": "Albufera" }
+      ]
+    },
+    {
+      "slug": "zona-sobrevivir",
+      "juegos": ["diamante", "perla"],
+      "archivos": [
+        { "archivo": "Zona Sobrevivir DP.png" }
+      ]
+    },
+    {
+      "slug": "zona-sobrevivir",
+      "juegos": ["platino"],
+      "archivos": [
+        { "archivo": "Zona Sobrevivir Pt.png" }
+      ]
+    }
+  ],
+  "sinMapa": [
+    "camino-de-bicis",
+    "roca-musgo",
+    "roca-hielo",
+    "campo-magnetico-especial",
+    "maquina-de-redes",
+    "puesto-del-rasca-y-gana",
+    "subsuelo",
+    "subterraneo-de-combates-metro-batalla",
+    "plaza-wi-fi"
+  ],
+  "juegos": {
+    "isla-cereza": ["rojofuego", "verdehoja"],
+    "cueva-cambiante": ["esmeralda"],
+    "mundo-distorsion": ["platino"],
+    "frente-batalla-cuarta-generacion": ["platino", "heartgold", "soulsilver"],
+    "ruta-47": ["heartgold", "soulsilver"],
+    "torre-de-batalla-torre-batalla-pokemon-cristal": ["cristal"],
+    "go-park": [],
+    "edificio-azulona": ["rojo", "azul", "amarillo", "oro", "plata", "cristal", "rojofuego", "verdehoja", "heartgold", "soulsilver"],
+    "laboratorio-de-isla-canela": ["rojo", "azul", "amarillo", "rojofuego", "verdehoja"],
+    "ciudad-engobe": ["negro2", "blanco2"],
+    "ciudad-hormigon": ["negro2", "blanco2"],
+    "cloacas-porcelana": ["negro2", "blanco2"],
+    "gimnasio-pokemon-de-ciudad-engobe": ["negro2", "blanco2"],
+    "gimnasio-pokemon-de-ciudad-hormigon": ["negro2", "blanco2"],
+    "montana-reversia": ["negro2", "blanco2"],
+    "pasadizo-ancestral": ["negro2", "blanco2"],
+    "rancho-ocre": ["negro2", "blanco2"],
+    "poligono-hormigon": ["negro2", "blanco2"],
+    "cavernogal-blanco": ["blanco2"],
+    "rascacielos-negro": ["negro2"]
+  }
+}

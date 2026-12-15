@@ -11,10 +11,21 @@
   animation:var(--animacion-aparece) 180ms var(--entrada-curva);
 }
 .visor::backdrop { background:rgb(0 0 0 / .72) }
+.visor:has(.plantas) { --alto-imagen:min(86dvh, calc(100dvh - 138px)) }
 .visor img {
   display:block; width:min(92vw, calc(var(--alto-imagen) * var(--proporcion, 1)));
   height:auto; max-height:var(--alto-imagen); object-fit:contain; image-rendering:pixelated;
 }
+.plantas {
+  display:flex; align-items:center; gap:8px; max-width:92vw;
+  text-align:center; overflow-wrap:anywhere; font-size:13px;
+}
+.plantas button {
+  display:grid; place-items:center; flex:none; width:44px; height:44px;
+  border:0; border-radius:var(--r-sm); background:transparent; font-size:26px;
+}
+.plantas button:enabled:hover { background:var(--panel) }
+.plantas button:disabled { color:var(--mut); opacity:.5; cursor:default }
 .cerrar {
   min-width:44px; min-height:44px; padding:0 12px;
   border:1px solid var(--rule); border-radius:var(--r-sm); background:var(--panel);

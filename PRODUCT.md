@@ -37,7 +37,7 @@ Coge el contenido de WikiDex y lo reorganiza alrededor de **la partida que está
 - Solo en español.
 - Los datos salen de WikiDex (CC BY-SA 3.0), extraídos a un dataset propio por juego (`data/`). La web no depende de la red en runtime. Ver issue #1.
 - Nunca se inventa un dato. Lo que no existe en un juego se dice ("no está en este juego"); lo que WikiDex no trae se dice ("sin datos en origen"); lo que no se pudo estructurar se muestra con su texto original.
-- Las imágenes de localizaciones pertenecen a un juego concreto y solo se enseñan en ese juego.
+- La imagen de un lugar es el mapa de la zona en el juego elegido. Si tiene varias plantas, se pueden recorrer en el visor. Si el mapa es de otro juego, se indica de cuál. Si no hay mapa, se muestra una imagen del lugar o su icono.
 - Sprites por juego de PokeAPI/sprites.
 - Stack: Next.js 16.4 (App Router) + React 19 + TypeScript, con CSS propio (tokens de `DESIGN.md` y CSS Modules). Capturas y marcas en Neon (Postgres) vía Vercel, tras una clave privada. La app se rehace desde cero en este repo (issue #2).
 

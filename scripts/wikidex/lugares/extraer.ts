@@ -2,9 +2,9 @@ import { mkdir, readdir, readFile, stat, unlink } from "node:fs/promises"
 import path from "node:path"
 import { JUEGOS_PRINCIPALES, esMarca, genDe } from "../../../data/enJuego"
 import type { ClaveJuego } from "../../../data/juegos"
-import type { Lugar, LugarIndice, Movimiento, ObjetoEnLugar, PokemonIndice, PorJuego, Region, Tienda, TipoLugar } from "../../../data/tipos"
+import type { Lugar, LugarIndice, MapaLugar, Movimiento, ObjetoEnLugar, PlantaMapa, PokemonIndice, PorJuego, Region, Tienda, TipoLugar } from "../../../data/tipos"
 import { crearCliente, normalizarTitulo } from "../client"
-import type { Cliente, PaginaCache } from "../client"
+import type { Cliente, InfoArchivo, PaginaCache } from "../client"
 import { escribirAtomico, json, limpiar, nombres, normalizar, slug } from "../comun"
 import type { Resolver } from "../comun"
 import { leerListas } from "../listas"
@@ -18,8 +18,10 @@ import { CATEGORIAS_LUGAR, JUEGOS_AURA, REGION_JUEGOS, juegosDeRegiones, juegosD
 import type { ContextoLugar } from "./comun"
 import { leerEncuentros } from "./encuentros"
 import { MOVIMIENTOS_OSCUROS, entrenadoresDeAura, juegoDeGenEntr, leerEntrenadores, oscurosDistintos } from "./entrenadores"
-import { descargarImagenes, rutaPublica } from "./imagenes"
-import { INFOBOXES, leerInfobox, tipoDeInfobox } from "./infobox"
+import { descargarImagenes, rutasPublicas } from "./imagenes"
+import { INFOBOXES, generacionesDeEncabezados, leerInfobox, tipoDeInfobox, type DatosInfobox } from "./infobox"
+import { casarConLugar, inventarioMapas, juegoMasCercano, juegosDeArchivo, nombresDeLugar, ordenarPlantas, plantaDeArchivo, type ArchivoMapa } from "./mapas"
+import revisados from "./mapas-revisados.json"
 import { leerObjetos, leerTiendas } from "./objetos"
 import { completarPescaSafari, TITULO_SAFARI_JOHTO } from "./safari-johto"
 
@@ -40,6 +42,26 @@ export interface OpcionesExtraccionLugares {
 const REGIONES = Object.keys(REGION_JUEGOS) as Region[]
 const CAMPOS = ["encuentros", "objetos", "tiendas", "entrenadores", "imagen"] as const
 const CATEGORIA_AURA = "Lugares de Aura"
+const CORRECCIONES = new Map(Object.entries(revisados.juegos) as [string, ClaveJuego[]][])
+const SIN_MAPA = new Set(revisados.sinMapa)
+
+type DestinoMapa = ClaveJuego | "generico"
+type ArchivoPlanta = { archivo: string; planta: string | null }
+interface ArchivosLugar {
+  infobox: DatosInfobox["imagenes"]
+  imagenes: Map<ClaveJuego, string>
+  imagenesZona: Map<string, string>
+  mapa: string | null
+  juegosDelLugar: ClaveJuego[]
+  mapas: Map<DestinoMapa, { revisado: boolean; plantas: ArchivoPlanta[] }>
+}
+
+interface RevisionLugares {
+  sinJuegos: string[]
+  sinConfirmar: string[]
+  ambiguos: string[]
+  sinCasar: number
+}
 
 interface PaginaAura {
   titulo: string
@@ -216,11 +238,141 @@ function leerPaginaAura(titulo: string, wikitext: string): PaginaAura {
   }
 }
 
+const EXTERIORES = new Set<TipoLugar>(["ciudad", "pueblo", "ruta"])
+const PRIORIDAD = { nombre: 4, capturas: 3, "region-gen": 2, region: 1 }
+
+function admiteMapas(lugar: Lugar) {
+  return lugar.tipo !== "edificio" && !SIN_MAPA.has(lugar.slug) && !lugar.regiones.includes("aura")
+}
+
+function elegirPlantas(lugar: Lugar, datos: ArchivosLugar, candidatos: ArchivoMapa[]) {
+  const nombres = nombresDeLugar(lugar.titulo)
+  type Candidato = ArchivoPlanta & { prioridad: number; area: number }
+  const mejores = new Map<DestinoMapa, Map<string | null, Candidato>>()
+  const revisadosDelLugar = new Set(revisados.mapas.filter(m => m.slug === lugar.slug).flatMap(m => m.archivos.map(a => a.archivo)))
+  for (const { archivo, categorias, ancho, alto } of candidatos) {
+    if (revisadosDelLugar.has(archivo)) continue
+    // La ficha de una ciudad también enseña su gimnasio, pero ese mapa es del gimnasio.
+    if (lugar.tipo !== "gimnasio" && categorias.some(c => c.startsWith("Mapas de gimnasios"))) continue
+    const pista = juegosDeArchivo(archivo, categorias)
+    if (!pista) continue
+    const leida = plantaDeArchivo(archivo, nombres)
+    // En un exterior, «Ciudad Loza 2» es otra versión del mapa, no una planta.
+    const planta = leida && /^\d+$/.test(leida) && EXTERIORES.has(lugar.tipo) ? null : leida
+    const prioridad = PRIORIDAD[pista.senal]
+    const area = ancho * alto
+    const destinos: DestinoMapa[] = pista.senal === "region" ? ["generico"] : pista.juegos
+    for (const destino of destinos) {
+      if (destino !== "generico" && !datos.juegosDelLugar.includes(destino)) continue
+      const plantas = mejores.get(destino) ?? new Map<string | null, Candidato>()
+      const actual = plantas.get(planta)
+      if (!actual || prioridad > actual.prioridad || (prioridad === actual.prioridad && area > actual.area)) {
+        plantas.set(planta, { archivo, planta, prioridad, area })
+      }
+      mejores.set(destino, plantas)
+    }
+  }
+  for (const [destino, plantas] of mejores) {
+    datos.mapas.set(destino, { revisado: false, plantas: [...plantas.values()] })
+  }
+  for (const entrada of revisados.mapas) {
+    if (entrada.slug !== lugar.slug) continue
+    const plantas = entrada.archivos.map(({ archivo, planta }: { archivo: string; planta?: string | null }) => ({
+      archivo, planta: planta === undefined ? plantaDeArchivo(archivo, nombres) : planta,
+    }))
+    const destinos = entrada.juegos ? datos.juegosDelLugar.filter(j => entrada.juegos.includes(j)) : ["generico" as const]
+    for (const destino of destinos) datos.mapas.set(destino, { revisado: true, plantas })
+  }
+}
+
+async function prepararImagenes(cliente: Cliente, porLugar: Map<Lugar, ArchivosLugar>, archivos: Set<string>, revision: RevisionLugares) {
+  const lugares = [...porLugar.keys()]
+  const info = new Map<string, InfoArchivo>()
+  const porSlug = new Map<string, ArchivoMapa[]>()
+  if (lugares.some(l => !l.regiones.includes("aura"))) {
+    if (!cliente.archivosDeCategoria || !cliente.infoArchivos) throw new Error("El cliente no admite consultas de archivos")
+    for (const mapa of await inventarioMapas(cliente)) {
+      info.set(mapa.archivo, mapa)
+      const destino = casarConLugar(mapa.archivo, mapa, lugares)
+      if (destino === "ambiguo") revision.ambiguos.push(mapa.archivo)
+      else if (!destino) revision.sinCasar++
+      else {
+        const mapas = porSlug.get(destino.slug) ?? []
+        mapas.push(mapa)
+        porSlug.set(destino.slug, mapas)
+      }
+    }
+    const manuales = new Set(revisados.mapas.flatMap(m => m.archivos.map(a => a.archivo)))
+    const pendientes = new Set(manuales)
+    for (const { infobox } of porLugar.values()) {
+      for (const { archivo, juegos } of infobox) if (!juegos) pendientes.add(archivo)
+    }
+    for (const archivo of info.keys()) pendientes.delete(archivo)
+    for (const [archivo, datos] of await cliente.infoArchivos([...pendientes])) info.set(archivo, datos)
+    for (const archivo of manuales) {
+      if (!info.has(archivo)) throw new Error(`mapas-revisados.json: no existe en WikiDex: ${archivo}`)
+    }
+  }
+
+  for (const [lugar, datos] of porLugar) {
+    const { imagenes, juegosDelLugar } = datos
+    for (const { archivo, juegos } of datos.infobox) {
+      const ediciones = juegos ?? juegosDeArchivo(archivo, info.get(archivo)?.categorias ?? [])?.juegos
+        ?? juegosMasAntiguos(juegosDelLugar)
+      for (const juego of ediciones) {
+        if (!juegosDelLugar.includes(juego)) continue
+        if (juegos !== null || !imagenes.has(juego)) imagenes.set(juego, archivo)
+      }
+    }
+    for (const archivo of imagenes.values()) archivos.add(archivo)
+    if (!admiteMapas(lugar)) continue
+    elegirPlantas(lugar, datos, porSlug.get(lugar.slug) ?? [])
+    for (const { plantas } of datos.mapas.values()) {
+      for (const { archivo } of plantas) archivos.add(archivo)
+    }
+  }
+}
+
+function aplicarMapas(lugar: Lugar, juegos: ClaveJuego[], datos: ArchivosLugar, rutas: Map<string, string>,
+  imagenesEnDisco: Map<ClaveJuego, string>) {
+  const disponibles = new Map<DestinoMapa, PlantaMapa[]>()
+  for (const [destino, opcion] of datos.mapas) {
+    const plantas = opcion.plantas.flatMap(({ archivo, planta }) => {
+      const ruta = rutas.get(archivo)
+      return ruta ? [{ ruta, planta }] : []
+    })
+    if (plantas.length) disponibles.set(destino, opcion.revisado ? plantas : ordenarPlantas(plantas))
+  }
+  // Solo cuentan los juegos ya presentes. Un respaldo nunca es fuente de otro.
+  const conMapa = juegos.filter(j => disponibles.has(j))
+  const conImagen = juegos.filter(j => imagenesEnDisco.has(j))
+  const generico = disponibles.get("generico")
+  for (const juego of juegos) {
+    const propio = disponibles.get(juego)
+    let mapa: MapaLugar | undefined
+    if (propio) mapa = { origen: "juego", juego, plantas: propio }
+    else if (generico) mapa = { origen: "generico", juego, plantas: generico }
+    else {
+      const otro = juegoMasCercano(juego, conMapa)
+      if (otro) mapa = { origen: "otro_juego", juego: otro, plantas: disponibles.get(otro)! }
+    }
+    if (mapa) {
+      lugar.mapas ??= {}
+      lugar.mapas[juego] = mapa
+      lugar.imagen[juego] = mapa.plantas[0].ruta
+    } else if (esMarca(lugar.imagen[juego])) {
+      const otro = juegoMasCercano(juego, conImagen)
+      if (otro) lugar.imagen[juego] = imagenesEnDisco.get(otro)!
+    }
+  }
+}
+
 async function imagenesLocales(archivos: readonly string[], dirPublic: string) {
   const rutas = new Map<string, string>()
   const fallos: string[] = []
+  const publicas = rutasPublicas(archivos)
   for (const archivo of archivos) {
-    const ruta = rutaPublica(archivo)
+    const ruta = publicas.get(archivo)!
     const entrada = await stat(path.join(dirPublic, ruta)).catch((e: NodeJS.ErrnoException) => {
       if (e.code !== "ENOENT" && e.code !== "ENOTDIR") throw e
     })
@@ -230,9 +382,53 @@ async function imagenesLocales(archivos: readonly string[], dirPublic: string) {
   return { rutas, fallos }
 }
 
+function informeMapas(lugares: Lugar[], indice: LugarIndice[], revision: RevisionLugares): string[] {
+  const lineas = ["", "## Mapas", ""]
+  const cuenta = () => ({ juego: 0, generico: 0, otro_juego: 0, imagen: 0, nada: 0 })
+  const porJuego = new Map(JUEGOS_PRINCIPALES.map(j => [j, cuenta()]))
+  const porTipo = new Map<TipoLugar, ReturnType<typeof cuenta>>()
+  const sinMapa = new Map<ClaveJuego, string[]>()
+  for (const [i, { tipo, titulo, slug, juegos }] of indice.entries()) {
+    if (tipo === "edificio") continue
+    for (const juego of juegos) {
+      const total = porJuego.get(juego)
+      if (!total) continue
+      const lugar = lugares[i]
+      const mapa = lugar.mapas?.[juego]
+      const clave = mapa?.origen ?? (typeof lugar.imagen[juego] === "string" ? "imagen" : "nada")
+      total[clave]++
+      const delTipo = porTipo.get(tipo) ?? cuenta()
+      delTipo[clave]++
+      porTipo.set(tipo, delTipo)
+      if (!mapa && !SIN_MAPA.has(slug)) {
+        const filas = sinMapa.get(juego) ?? []
+        filas.push(`${titulo} (${slug})`)
+        sinMapa.set(juego, filas)
+      }
+    }
+  }
+  function tabla(nombre: string, filas: Map<string, ReturnType<typeof cuenta>>) {
+    lineas.push(`### Por ${nombre.toLowerCase()}`, "",
+      `| ${nombre} | juego | genérico | otro juego | imagen que no es mapa | nada |`, "| --- | ---: | ---: | ---: | ---: | ---: |")
+    for (const [fila, n] of filas) lineas.push(`| ${fila} | ${n.juego} | ${n.generico} | ${n.otro_juego} | ${n.imagen} | ${n.nada} |`)
+    lineas.push("")
+  }
+  tabla("Juego", porJuego)
+  tabla("Tipo", porTipo)
+  lineas.push("### Sin mapa", "")
+  for (const juego of JUEGOS_PRINCIPALES) {
+    const filas = sinMapa.get(juego)
+    if (filas) lineas.push(`#### ${juego} (${filas.length})`, "", ...filas.map(f => "- " + f), "")
+  }
+  lineas.push(`### Mapas ambiguos (${revision.ambiguos.length})`, "", ...revision.ambiguos.map(a => "- " + a),
+    "", `Archivos de mapa sin casar: ${revision.sinCasar}`)
+  return lineas
+}
+
 function informe(lugares: Lugar[], avisos: string[], movimientosSinResolver: Set<string>, imagenesFallidas: string[],
   paginasQueFaltan: string[], multirregionales: string[], juegosFuera: string[], sinPresencia: string[],
-  aura: PaginaAura[], objetosResueltos: number, objetosSinResolver: ReadonlyMap<string, number>): string {
+  aura: PaginaAura[], objetosResueltos: number, objetosSinResolver: ReadonlyMap<string, number>,
+  indice: LugarIndice[], revision: RevisionLugares): string {
   const porTipo = new Map<TipoLugar, number>()
   for (const lugar of lugares) porTipo.set(lugar.tipo, (porTipo.get(lugar.tipo) ?? 0) + 1)
   const lineas = ["# Localizaciones de WikiDex", "", `Lugares: ${lugares.length}`, "", "## Por tipo", ""]
@@ -255,6 +451,7 @@ function informe(lugares: Lugar[], avisos: string[], movimientosSinResolver: Set
     }
   }
 
+  lineas.push(...informeMapas(lugares, indice, revision))
   const pendientes = new Set(avisos)
   function listar(titulo: string, filas: readonly string[]): void {
     lineas.push("", `## ${titulo} (${filas.length})`, "")
@@ -281,6 +478,8 @@ function informe(lugares: Lugar[], avisos: string[], movimientosSinResolver: Set
   listarAvisos("Cabeceras y abreviaturas desconocidas", /(?:cabecera|abreviatura).*desconocida|campo de imagen descartado/)
   listarAvisos("Filas con columnas descuadradas", /columnas Sí\/No, se esperaban/)
   listar("Juegos explícitos fuera de los juegos del lugar", juegosFuera)
+  listar("Juegos sin confirmar", revision.sinConfirmar)
+  listar("Lugar sin juegos", revision.sinJuegos)
   listar("Lugares sin presencia en Gen I–V según su campo generaciones", sinPresencia)
   listar("Imágenes que fallaron", imagenesFallidas)
   listar("Páginas que faltan", paginasQueFaltan)
@@ -335,9 +534,8 @@ export async function extraerLugares(op: OpcionesExtraccionLugares = {}): Promis
   const archivos = new Set<string>()
   const lugares: Lugar[] = []
   const indice: LugarIndice[] = []
-  const archivosPorLugar = new Map<Lugar, {
-    imagenes: Map<ClaveJuego, string>; imagenesZona: Map<string, string>; mapa: string | null; juegosDelLugar: ClaveJuego[]
-  }>()
+  const archivosPorLugar = new Map<Lugar, ArchivosLugar>()
+  const revision: RevisionLugares = { sinJuegos: [], sinConfirmar: [], ambiguos: [], sinCasar: 0 }
 
   for (const titulo of titulos) {
     const pagina = paginas.get(titulo)
@@ -351,18 +549,32 @@ export async function extraerLugares(op: OpcionesExtraccionLugares = {}): Promis
     const { wikitext } = pagina
     const aura = miembros.has("aura") ? leerPaginaAura(titulo, wikitext) : null
     const datos = leerInfobox(titulo, wikitext, aura?.juegos ?? juegosRegion)
-    const generaciones = datos.generaciones
+    const clave = slug(titulo)
+    const correccion = CORRECCIONES.get(clave)
+    const generaciones = datos.generaciones ?? generacionesDeEncabezados(wikitext)
     let juegosDelLugar = aura?.juegos ?? juegosRegion
     if (aura) {
       paginasAura.push(aura)
       if (aura.sinJuego) avisos.push(`${titulo}: Aura sin juego explícito. Se usan Colosseum y XD`)
+    } else if (correccion) {
+      juegosDelLugar = correccion
     } else if (generaciones !== null) {
       const recorte = juegosRegion.filter((juego) => generaciones.includes(genDe(juego)))
       if (!generaciones.some((gen) => gen <= 5)) {
         juegosDelLugar = []
         sinPresencia.push(titulo)
       } else if (recorte.length) juegosDelLugar = recorte
-      else avisos.push(`${titulo}: las generaciones del infobox (${generaciones.join(", ")}) no coinciden con la región. Se usan los juegos de la región`)
+      else {
+        const origen = datos.generaciones ? "del infobox" : "de los encabezados"
+        avisos.push(`${titulo}: las generaciones ${origen} (${generaciones.join(", ")}) no coinciden con la región. Se usan los juegos de la región`)
+      }
+    } else if (miembros.has("kanto") || miembros.has("johto")) {
+      revision.sinConfirmar.push(titulo)
+    }
+    if (!aura && !correccion && datos.generaciones === null && generaciones !== null) {
+      // Los encabezados por generación no suelen cubrir todas las secciones: los juegos con sección propia se quedan.
+      const explicitos = new Set(secciones(wikitext).flatMap((s) => juegosDeTitulo(s.titulo, []) ?? []))
+      juegosDelLugar = juegosRegion.filter((juego) => juegosDelLugar.includes(juego) || explicitos.has(juego))
     }
     for (const campo of datos.descartadas) {
       avisos.push(`${titulo}: ${campo === "sin infobox" ? campo : `campo de imagen descartado «${campo}»`}`)
@@ -396,21 +608,14 @@ export async function extraerLugares(op: OpcionesExtraccionLugares = {}): Promis
       for (const juego of bloques.keys()) if (!juegosDelLugar.includes(juego)) bloques.delete(juego)
     }
 
-    const imagenes = new Map<ClaveJuego, string>()
     for (const { archivo, juegos } of datos.imagenes) {
       if (juegos === null && regiones.length > 1) multirregionales.push(`${titulo}: ${archivo}`)
-      const ediciones = juegos ?? juegosMasAntiguos(juegosDelLugar)
-      for (const juego of ediciones) {
-        if (!juegosDelLugar.includes(juego)) continue
-        if (juegos !== null || !imagenes.has(juego)) imagenes.set(juego, archivo)
-      }
     }
-    for (const archivo of imagenes.values()) archivos.add(archivo)
     for (const archivo of imagenesZona.values()) archivos.add(archivo)
     if (datos.mapa) archivos.add(datos.mapa)
 
     const lugar: Lugar = {
-      slug: slug(titulo), titulo, nombre: datos.nombre, nombreHispano: datos.nombreHispano,
+      slug: clave, titulo, nombre: datos.nombre, nombreHispano: datos.nombreHispano,
       tipo: aura ? tipoDeInfobox(plantillas(wikitext).find((p) => INFOBOXES.some((t) => t === normalizar(p.nombre)))?.nombre ?? "") : tipo,
       regiones,
       descripcion: descripcionDe(wikitext), conexiones: datos.conexiones, mapa: null,
@@ -420,7 +625,9 @@ export async function extraerLugares(op: OpcionesExtraccionLugares = {}): Promis
       fuente: { titulo: pagina.titulo, revid: pagina.revid },
     }
     lugares.push(lugar)
-    archivosPorLugar.set(lugar, { imagenes, imagenesZona, mapa: datos.mapa, juegosDelLugar })
+    archivosPorLugar.set(lugar, {
+      infobox: datos.imagenes, imagenes: new Map(), mapas: new Map(), imagenesZona, mapa: datos.mapa, juegosDelLugar,
+    })
   }
 
   let objetosResueltos = 0
@@ -428,13 +635,14 @@ export async function extraerLugares(op: OpcionesExtraccionLugares = {}): Promis
   const escribirInforme = (fallos: string[]) => escribirAtomico(
     path.join(dirInforme, "lugares.md"),
     informe(lugares, avisos, movimientosSinResolver, fallos, faltan, multirregionales, juegosFuera, sinPresencia, paginasAura,
-      objetosResueltos, objetosSinResolver),
+      objetosResueltos, objetosSinResolver, indice, revision),
   )
   if (faltan.length) {
     await escribirInforme([])
     throw new Error(`Faltan ${faltan.length} páginas de lugares: ${faltan.slice(0, 10).join(", ")}`)
   }
 
+  await prepararImagenes(cliente, archivosPorLugar, archivos, revision)
   const filasObjeto = lugares.flatMap(({ objetos, tiendas }) => [
     ...Object.values(objetos).flatMap((bloque) => Array.isArray(bloque) ? bloque : []),
     ...Object.values(tiendas).flatMap((bloque) => Array.isArray(bloque) ? bloque.flatMap(({ articulos }) => articulos) : []),
@@ -459,7 +667,8 @@ export async function extraerLugares(op: OpcionesExtraccionLugares = {}): Promis
     ? await imagenesLocales([...archivos], dirPublic)
     : await descargarImagenes(cliente, [...archivos], { dirPublic })
   for (const lugar of lugares) {
-    const { imagenes, imagenesZona, mapa, juegosDelLugar } = archivosPorLugar.get(lugar)!
+    const datos = archivosPorLugar.get(lugar)!
+    const { imagenes, imagenesZona, mapa, juegosDelLugar } = datos
     const imagenesEnDisco = new Map<ClaveJuego, string>()
     for (const [juego, archivo] of imagenes) {
       const ruta = rutas.get(archivo)
@@ -473,11 +682,22 @@ export async function extraerLugares(op: OpcionesExtraccionLugares = {}): Promis
       if (ruta) fotosZona.set(zona, ruta)
     }
     if (fotosZona.size) lugar.imagenesZona = Object.fromEntries(fotosZona)
-    const juegos = juegosDelLugar.filter((juego) => CAMPOS.some((campo) => !esMarca(lugar[campo][juego])))
+    // La corrección a mano es definitiva, aunque algún juego no tenga datos.
+    let juegos = CORRECCIONES.has(lugar.slug) ? juegosDelLugar
+      : juegosDelLugar.filter((juego) => CAMPOS.some((campo) => !esMarca(lugar[campo][juego])))
+    if (!juegos.length && !CORRECCIONES.has(lugar.slug)) {
+      revision.sinJuegos.push(lugar.titulo)
+      juegos = juegosDelLugar
+    }
+    for (const juego of juegosDelLugar) {
+      if (juegos.includes(juego)) continue
+      for (const campo of CAMPOS) lugar[campo][juego] = { estado: "no_disponible" }
+    }
+    if (admiteMapas(lugar)) aplicarMapas(lugar, juegos, datos, rutas, imagenesEnDisco)
     indice.push({
       slug: lugar.slug, nombre: lugar.nombre, titulo: lugar.titulo, nombreHispano: lugar.nombreHispano,
       tipo: lugar.tipo, regiones: lugar.regiones,
-      juegos: juegos.length ? juegos : juegosDelLugar, imagen: lugar.imagen,
+      juegos, imagen: lugar.imagen,
     })
   }
 

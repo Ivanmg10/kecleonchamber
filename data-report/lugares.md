@@ -27,126 +27,414 @@ Lugares: 592
 
 | Juego | ok | igualQue | no_disponible | sin_datos_en_origen |
 | --- | ---: | ---: | ---: | ---: |
-| rojo | 48 | 0 | 503 | 41 |
-| azul | 23 | 25 | 503 | 41 |
-| amarillo | 44 | 4 | 503 | 41 |
-| oro | 83 | 0 | 433 | 76 |
-| plata | 35 | 48 | 433 | 76 |
-| cristal | 61 | 23 | 433 | 75 |
-| rubi | 69 | 0 | 454 | 69 |
-| zafiro | 17 | 52 | 454 | 69 |
-| esmeralda | 38 | 43 | 454 | 57 |
-| rojofuego | 45 | 2 | 503 | 42 |
-| verdehoja | 35 | 12 | 503 | 42 |
-| diamante | 71 | 0 | 440 | 81 |
-| perla | 22 | 49 | 440 | 81 |
-| platino | 68 | 8 | 440 | 76 |
-| heartgold | 97 | 2 | 414 | 79 |
-| soulsilver | 56 | 43 | 414 | 79 |
-| negro | 49 | 0 | 459 | 84 |
-| blanco | 26 | 24 | 459 | 83 |
-| negro2 | 64 | 0 | 459 | 69 |
-| blanco2 | 43 | 21 | 459 | 69 |
+| rojo | 48 | 0 | 516 | 28 |
+| azul | 23 | 25 | 516 | 28 |
+| amarillo | 44 | 4 | 515 | 29 |
+| oro | 83 | 0 | 451 | 58 |
+| plata | 35 | 48 | 451 | 58 |
+| cristal | 61 | 23 | 450 | 58 |
+| rubi | 69 | 0 | 459 | 64 |
+| zafiro | 17 | 52 | 459 | 64 |
+| esmeralda | 38 | 43 | 456 | 55 |
+| rojofuego | 45 | 2 | 513 | 32 |
+| verdehoja | 35 | 12 | 513 | 32 |
+| diamante | 71 | 0 | 449 | 72 |
+| perla | 22 | 49 | 449 | 72 |
+| platino | 68 | 8 | 452 | 64 |
+| heartgold | 97 | 2 | 429 | 64 |
+| soulsilver | 56 | 43 | 429 | 64 |
+| negro | 49 | 0 | 475 | 68 |
+| blanco | 26 | 24 | 475 | 67 |
+| negro2 | 64 | 0 | 471 | 57 |
+| blanco2 | 43 | 21 | 471 | 57 |
 
 ## objetos
 
 | Juego | ok | igualQue | no_disponible | sin_datos_en_origen |
 | --- | ---: | ---: | ---: | ---: |
-| rojo | 46 | 0 | 503 | 43 |
-| azul | 0 | 46 | 503 | 43 |
-| amarillo | 1 | 45 | 503 | 43 |
-| oro | 95 | 0 | 433 | 64 |
-| plata | 1 | 94 | 433 | 64 |
-| cristal | 32 | 64 | 433 | 63 |
-| rubi | 85 | 0 | 454 | 53 |
-| zafiro | 1 | 84 | 454 | 53 |
-| esmeralda | 17 | 68 | 454 | 53 |
-| rojofuego | 49 | 5 | 503 | 35 |
-| verdehoja | 0 | 54 | 503 | 35 |
-| diamante | 93 | 0 | 440 | 59 |
-| perla | 1 | 92 | 440 | 59 |
-| platino | 49 | 44 | 440 | 59 |
-| heartgold | 113 | 10 | 414 | 55 |
-| soulsilver | 2 | 121 | 414 | 55 |
-| negro | 91 | 0 | 459 | 42 |
-| blanco | 2 | 90 | 459 | 41 |
-| negro2 | 47 | 44 | 459 | 42 |
-| blanco2 | 3 | 88 | 459 | 42 |
+| rojo | 46 | 0 | 516 | 30 |
+| azul | 0 | 46 | 516 | 30 |
+| amarillo | 1 | 45 | 515 | 31 |
+| oro | 92 | 0 | 451 | 49 |
+| plata | 1 | 91 | 451 | 49 |
+| cristal | 33 | 61 | 450 | 48 |
+| rubi | 85 | 0 | 459 | 48 |
+| zafiro | 1 | 84 | 459 | 48 |
+| esmeralda | 17 | 68 | 456 | 51 |
+| rojofuego | 49 | 5 | 513 | 25 |
+| verdehoja | 0 | 54 | 513 | 25 |
+| diamante | 92 | 0 | 449 | 51 |
+| perla | 1 | 91 | 449 | 51 |
+| platino | 50 | 43 | 452 | 47 |
+| heartgold | 115 | 7 | 429 | 41 |
+| soulsilver | 2 | 120 | 429 | 41 |
+| negro | 82 | 0 | 475 | 35 |
+| blanco | 2 | 81 | 475 | 34 |
+| negro2 | 56 | 35 | 471 | 30 |
+| blanco2 | 3 | 88 | 471 | 30 |
 
 ## tiendas
 
 | Juego | ok | igualQue | no_disponible | sin_datos_en_origen |
 | --- | ---: | ---: | ---: | ---: |
-| rojo | 11 | 0 | 503 | 78 |
-| azul | 0 | 11 | 503 | 78 |
-| amarillo | 1 | 10 | 503 | 78 |
-| oro | 23 | 1 | 433 | 135 |
-| plata | 0 | 24 | 433 | 135 |
-| cristal | 0 | 24 | 433 | 135 |
-| rubi | 20 | 2 | 454 | 116 |
-| zafiro | 0 | 22 | 454 | 116 |
-| esmeralda | 0 | 22 | 454 | 116 |
-| rojofuego | 8 | 3 | 503 | 78 |
-| verdehoja | 0 | 11 | 503 | 78 |
-| diamante | 19 | 2 | 440 | 131 |
-| perla | 0 | 21 | 440 | 131 |
-| platino | 2 | 19 | 440 | 131 |
-| heartgold | 22 | 7 | 414 | 149 |
-| soulsilver | 0 | 29 | 414 | 149 |
-| negro | 21 | 2 | 459 | 110 |
-| blanco | 1 | 22 | 459 | 110 |
-| negro2 | 1 | 22 | 459 | 110 |
-| blanco2 | 0 | 23 | 459 | 110 |
+| rojo | 11 | 0 | 516 | 65 |
+| azul | 0 | 11 | 516 | 65 |
+| amarillo | 1 | 10 | 515 | 66 |
+| oro | 23 | 1 | 451 | 117 |
+| plata | 0 | 24 | 451 | 117 |
+| cristal | 0 | 24 | 450 | 118 |
+| rubi | 20 | 2 | 459 | 111 |
+| zafiro | 0 | 22 | 459 | 111 |
+| esmeralda | 0 | 22 | 456 | 114 |
+| rojofuego | 8 | 3 | 513 | 68 |
+| verdehoja | 0 | 11 | 513 | 68 |
+| diamante | 19 | 2 | 449 | 122 |
+| perla | 0 | 21 | 449 | 122 |
+| platino | 2 | 19 | 452 | 119 |
+| heartgold | 22 | 7 | 429 | 134 |
+| soulsilver | 0 | 29 | 429 | 134 |
+| negro | 19 | 2 | 475 | 96 |
+| blanco | 1 | 20 | 475 | 96 |
+| negro2 | 3 | 20 | 471 | 98 |
+| blanco2 | 0 | 23 | 471 | 98 |
 
 ## entrenadores
 
 | Juego | ok | igualQue | no_disponible | sin_datos_en_origen |
 | --- | ---: | ---: | ---: | ---: |
-| rojo | 45 | 0 | 503 | 44 |
-| azul | 0 | 45 | 503 | 44 |
-| amarillo | 36 | 9 | 503 | 44 |
-| oro | 75 | 4 | 433 | 80 |
-| plata | 0 | 79 | 433 | 80 |
-| cristal | 3 | 77 | 433 | 79 |
-| rubi | 62 | 0 | 454 | 76 |
-| zafiro | 4 | 58 | 454 | 76 |
-| esmeralda | 38 | 5 | 454 | 95 |
-| rojofuego | 41 | 4 | 503 | 44 |
-| verdehoja | 0 | 45 | 503 | 44 |
-| diamante | 63 | 0 | 440 | 89 |
-| perla | 0 | 63 | 440 | 89 |
-| platino | 76 | 0 | 440 | 76 |
-| heartgold | 81 | 4 | 414 | 93 |
-| soulsilver | 0 | 85 | 414 | 93 |
-| negro | 81 | 0 | 459 | 52 |
-| blanco | 0 | 81 | 459 | 52 |
-| negro2 | 0 | 0 | 459 | 133 |
-| blanco2 | 0 | 0 | 459 | 133 |
+| rojo | 45 | 0 | 516 | 31 |
+| azul | 0 | 45 | 516 | 31 |
+| amarillo | 36 | 9 | 515 | 32 |
+| oro | 74 | 4 | 451 | 63 |
+| plata | 0 | 78 | 451 | 63 |
+| cristal | 3 | 76 | 450 | 63 |
+| rubi | 62 | 0 | 459 | 71 |
+| zafiro | 4 | 58 | 459 | 71 |
+| esmeralda | 38 | 5 | 456 | 93 |
+| rojofuego | 41 | 4 | 513 | 34 |
+| verdehoja | 0 | 45 | 513 | 34 |
+| diamante | 63 | 0 | 449 | 80 |
+| perla | 0 | 63 | 449 | 80 |
+| platino | 76 | 0 | 452 | 64 |
+| heartgold | 81 | 4 | 429 | 78 |
+| soulsilver | 0 | 85 | 429 | 78 |
+| negro | 70 | 0 | 475 | 47 |
+| blanco | 0 | 70 | 475 | 47 |
+| negro2 | 0 | 0 | 471 | 121 |
+| blanco2 | 0 | 0 | 471 | 121 |
 
 ## imagen
 
 | Juego | ok | igualQue | no_disponible | sin_datos_en_origen |
 | --- | ---: | ---: | ---: | ---: |
-| rojo | 46 | 0 | 503 | 43 |
-| azul | 46 | 0 | 503 | 43 |
-| amarillo | 39 | 0 | 503 | 50 |
-| oro | 106 | 0 | 433 | 53 |
-| plata | 106 | 0 | 433 | 53 |
-| cristal | 86 | 0 | 433 | 73 |
-| rubi | 115 | 0 | 454 | 23 |
-| zafiro | 115 | 0 | 454 | 23 |
-| esmeralda | 72 | 0 | 454 | 66 |
-| rojofuego | 52 | 0 | 503 | 37 |
-| verdehoja | 52 | 0 | 503 | 37 |
-| diamante | 121 | 0 | 440 | 31 |
-| perla | 121 | 0 | 440 | 31 |
-| platino | 75 | 0 | 440 | 77 |
-| heartgold | 104 | 0 | 414 | 74 |
-| soulsilver | 104 | 0 | 414 | 74 |
-| negro | 95 | 0 | 459 | 38 |
-| blanco | 95 | 0 | 459 | 38 |
-| negro2 | 8 | 0 | 459 | 125 |
-| blanco2 | 8 | 0 | 459 | 125 |
+| rojo | 58 | 0 | 516 | 18 |
+| azul | 58 | 0 | 516 | 18 |
+| amarillo | 58 | 0 | 515 | 19 |
+| oro | 121 | 0 | 451 | 20 |
+| plata | 121 | 0 | 451 | 20 |
+| cristal | 120 | 0 | 450 | 22 |
+| rubi | 111 | 0 | 459 | 22 |
+| zafiro | 111 | 0 | 459 | 22 |
+| esmeralda | 111 | 0 | 456 | 25 |
+| rojofuego | 64 | 0 | 513 | 15 |
+| verdehoja | 64 | 0 | 513 | 15 |
+| diamante | 117 | 0 | 449 | 26 |
+| perla | 117 | 0 | 449 | 26 |
+| platino | 113 | 0 | 452 | 27 |
+| heartgold | 140 | 0 | 429 | 23 |
+| soulsilver | 140 | 0 | 429 | 23 |
+| negro | 87 | 0 | 475 | 30 |
+| blanco | 87 | 0 | 475 | 30 |
+| negro2 | 89 | 0 | 471 | 32 |
+| blanco2 | 89 | 0 | 471 | 32 |
+
+## Mapas
+
+### Por juego
+
+| Juego | juego | genérico | otro juego | imagen que no es mapa | nada |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| rojo | 48 | 0 | 5 | 0 | 2 |
+| azul | 48 | 0 | 5 | 0 | 2 |
+| amarillo | 49 | 0 | 4 | 1 | 2 |
+| oro | 99 | 0 | 1 | 3 | 4 |
+| plata | 99 | 0 | 1 | 3 | 4 |
+| cristal | 99 | 0 | 1 | 3 | 4 |
+| rubi | 62 | 20 | 0 | 7 | 5 |
+| zafiro | 62 | 20 | 0 | 7 | 5 |
+| esmeralda | 63 | 20 | 2 | 7 | 5 |
+| rojofuego | 53 | 0 | 0 | 1 | 3 |
+| verdehoja | 53 | 0 | 0 | 1 | 3 |
+| diamante | 56 | 15 | 7 | 18 | 9 |
+| perla | 56 | 15 | 7 | 18 | 9 |
+| platino | 66 | 10 | 3 | 19 | 9 |
+| heartgold | 112 | 0 | 0 | 3 | 6 |
+| soulsilver | 112 | 0 | 0 | 3 | 6 |
+| negro | 17 | 42 | 3 | 13 | 10 |
+| blanco | 17 | 42 | 3 | 13 | 10 |
+| negro2 | 25 | 43 | 4 | 12 | 8 |
+| blanco2 | 25 | 43 | 4 | 13 | 8 |
+
+### Por tipo
+
+| Tipo | juego | genérico | otro juego | imagen que no es mapa | nada |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| otro | 114 | 20 | 20 | 63 | 82 |
+| bosque | 17 | 7 | 4 | 4 | 8 |
+| ciudad | 150 | 59 | 3 | 4 | 0 |
+| isla | 21 | 7 | 2 | 6 | 6 |
+| cueva | 154 | 28 | 7 | 46 | 7 |
+| gimnasio | 158 | 15 | 6 | 21 | 11 |
+| ruta | 554 | 91 | 5 | 1 | 0 |
+| pueblo | 53 | 43 | 3 | 0 | 0 |
+
+### Sin mapa
+
+#### amarillo (1)
+
+- Islas Fallo (islas-fallo)
+
+#### oro (4)
+
+- Gimnasio Costero/Litoral (gimnasio-costero-litoral)
+- Monte Luna/Monte Moon (monte-luna-monte-moon)
+- Monte Mortero (monte-mortero)
+- S.S. Aqua (ss-aqua)
+
+#### plata (4)
+
+- Gimnasio Costero/Litoral (gimnasio-costero-litoral)
+- Monte Luna/Monte Moon (monte-luna-monte-moon)
+- Monte Mortero (monte-mortero)
+- S.S. Aqua (ss-aqua)
+
+#### cristal (4)
+
+- Gimnasio Costero/Litoral (gimnasio-costero-litoral)
+- Monte Luna/Monte Moon (monte-luna-monte-moon)
+- Monte Mortero (monte-mortero)
+- S.S. Aqua (ss-aqua)
+
+#### rubi (8)
+
+- Cueva Granito (cueva-granito)
+- Isla del Sur (isla-del-sur)
+- Malvamar (malvamar)
+- Mercado de ciudad Portual (mercado-de-ciudad-portual)
+- Monte Pírico (monte-pirico)
+- Nao Abandonada (nao-abandonada)
+- Paraje espejismo (paraje-espejismo)
+- Paso Escarpado/Desfiladero (paso-escarpado-desfiladero)
+
+#### zafiro (8)
+
+- Cueva Granito (cueva-granito)
+- Isla del Sur (isla-del-sur)
+- Malvamar (malvamar)
+- Mercado de ciudad Portual (mercado-de-ciudad-portual)
+- Monte Pírico (monte-pirico)
+- Nao Abandonada (nao-abandonada)
+- Paraje espejismo (paraje-espejismo)
+- Paso Escarpado/Desfiladero (paso-escarpado-desfiladero)
+
+#### esmeralda (8)
+
+- Cueva Granito (cueva-granito)
+- Isla del Sur (isla-del-sur)
+- Malvamar (malvamar)
+- Mercado de ciudad Portual (mercado-de-ciudad-portual)
+- Monte Pírico (monte-pirico)
+- Nao Abandonada (nao-abandonada)
+- Paraje espejismo (paraje-espejismo)
+- Paso Escarpado/Desfiladero (paso-escarpado-desfiladero)
+
+#### rojofuego (2)
+
+- Isla Cereza (isla-cereza)
+- Surcamar Veloce (surcamar-veloce)
+
+#### verdehoja (2)
+
+- Isla Cereza (isla-cereza)
+- Surcamar Veloce (surcamar-veloce)
+
+#### diamante (20)
+
+- Bahía Gresca (bahia-gresca)
+- Castillo Batalla (castillo-batalla)
+- Caverna Agudeza (caverna-agudeza)
+- Caverna Valor (caverna-valor)
+- Caverna Veraz (caverna-veraz)
+- Fábrica Batalla (Sinnoh) (fabrica-batalla-sinnoh)
+- Gimnasio Pokémon de Ciudad Canal (gimnasio-pokemon-de-ciudad-canal)
+- Gimnasio Pokémon de Ciudad Corazón (gimnasio-pokemon-de-ciudad-corazon)
+- Gimnasio Pokémon de Ciudad Marina (gimnasio-pokemon-de-ciudad-marina)
+- Gimnasio Pokémon de Ciudad Pradera (gimnasio-pokemon-de-ciudad-pradera)
+- Gimnasio Pokémon de Ciudad Puntaneva (gimnasio-pokemon-de-ciudad-puntaneva)
+- Gimnasio Pokémon de Ciudad Rocavelo (gimnasio-pokemon-de-ciudad-rocavelo)
+- Gimnasio Pokémon de Ciudad Vetusta (gimnasio-pokemon-de-ciudad-vetusta)
+- Playa Arena (playa-arena)
+- Roca blanca (roca-blanca)
+- Ruinas Caelestis (ruinas-caelestis)
+- Ruinas de Sinjoh (ruinas-de-sinjoh)
+- Ruleta Batalla (ruleta-batalla)
+- Sala Batalla (sala-batalla)
+- Sala del Origen (sala-del-origen)
+
+#### perla (20)
+
+- Bahía Gresca (bahia-gresca)
+- Castillo Batalla (castillo-batalla)
+- Caverna Agudeza (caverna-agudeza)
+- Caverna Valor (caverna-valor)
+- Caverna Veraz (caverna-veraz)
+- Fábrica Batalla (Sinnoh) (fabrica-batalla-sinnoh)
+- Gimnasio Pokémon de Ciudad Canal (gimnasio-pokemon-de-ciudad-canal)
+- Gimnasio Pokémon de Ciudad Corazón (gimnasio-pokemon-de-ciudad-corazon)
+- Gimnasio Pokémon de Ciudad Marina (gimnasio-pokemon-de-ciudad-marina)
+- Gimnasio Pokémon de Ciudad Pradera (gimnasio-pokemon-de-ciudad-pradera)
+- Gimnasio Pokémon de Ciudad Puntaneva (gimnasio-pokemon-de-ciudad-puntaneva)
+- Gimnasio Pokémon de Ciudad Rocavelo (gimnasio-pokemon-de-ciudad-rocavelo)
+- Gimnasio Pokémon de Ciudad Vetusta (gimnasio-pokemon-de-ciudad-vetusta)
+- Playa Arena (playa-arena)
+- Roca blanca (roca-blanca)
+- Ruinas Caelestis (ruinas-caelestis)
+- Ruinas de Sinjoh (ruinas-de-sinjoh)
+- Ruleta Batalla (ruleta-batalla)
+- Sala Batalla (sala-batalla)
+- Sala del Origen (sala-del-origen)
+
+#### platino (22)
+
+- Bahía Gresca (bahia-gresca)
+- Castillo Batalla (castillo-batalla)
+- Caverna Agudeza (caverna-agudeza)
+- Caverna Valor (caverna-valor)
+- Caverna Veraz (caverna-veraz)
+- Gimnasio Pokémon de Ciudad Canal (gimnasio-pokemon-de-ciudad-canal)
+- Gimnasio Pokémon de Ciudad Corazón (gimnasio-pokemon-de-ciudad-corazon)
+- Gimnasio Pokémon de Ciudad Marina (gimnasio-pokemon-de-ciudad-marina)
+- Gimnasio Pokémon de Ciudad Pradera (gimnasio-pokemon-de-ciudad-pradera)
+- Gimnasio Pokémon de Ciudad Puntaneva (gimnasio-pokemon-de-ciudad-puntaneva)
+- Gimnasio Pokémon de Ciudad Rocavelo (gimnasio-pokemon-de-ciudad-rocavelo)
+- Gimnasio Pokémon de Ciudad Vetusta (gimnasio-pokemon-de-ciudad-vetusta)
+- Mansión (mansion)
+- Playa Arena (playa-arena)
+- Roca blanca (roca-blanca)
+- Ruinas Caelestis (ruinas-caelestis)
+- Ruinas de Cumbre de Roca/Ruinas Pico Roca (Sinnoh) (ruinas-de-cumbre-de-roca-ruinas-pico-roca-sinnoh)
+- Ruinas de Sinjoh (ruinas-de-sinjoh)
+- Ruinas Hierro (Sinnoh) (ruinas-hierro-sinnoh)
+- Ruinas Iceberg (Sinnoh) (ruinas-iceberg-sinnoh)
+- Sala del Origen (sala-del-origen)
+- Sendero Costero/Vía Costera (sendero-costero-via-costera)
+
+#### heartgold (6)
+
+- Cueva Acantilado (cueva-acantilado)
+- Frente Batalla (cuarta generación) (frente-batalla-cuarta-generacion)
+- Gimnasio Costero/Litoral (gimnasio-costero-litoral)
+- Monte Luna/Monte Moon (monte-luna-monte-moon)
+- Monte Mortero (monte-mortero)
+- S.S. Aqua (ss-aqua)
+
+#### soulsilver (6)
+
+- Cueva Acantilado (cueva-acantilado)
+- Frente Batalla (cuarta generación) (frente-batalla-cuarta-generacion)
+- Gimnasio Costero/Litoral (gimnasio-costero-litoral)
+- Monte Luna/Monte Moon (monte-luna-monte-moon)
+- Monte Mortero (monte-mortero)
+- S.S. Aqua (ss-aqua)
+
+#### negro (19)
+
+- Acuatúnel (acuatunel)
+- Almacenes Frigoríficos (almacenes-frigorificos)
+- Bosque Blanco (bosque-blanco)
+- Bosque Nexo (bosque-nexo)
+- Cámara de Pruebas (camara-de-pruebas)
+- Cámara Orientación/Estancia Orientación (camara-orientacion-estancia-orientacion)
+- Ciudad Negra (ciudad-negra)
+- Claro oculto (claro-oculto)
+- Claro Reflexión/Claro Filosofía (claro-reflexion-claro-filosofia)
+- Cueva Manantial (cueva-manantial)
+- Gimnasio Pokémon de Ciudad Marga (gimnasio-pokemon-de-ciudad-marga)
+- Gimnasio Pokémon de Ciudad Teja (gimnasio-pokemon-de-ciudad-teja)
+- Isla Milos (isla-milos)
+- Pantano Teja (pantano-teja)
+- Ruta de la Victoria/Calle Victoria (Pokémon Negro 2 y Pokémon Blanco 2) (ruta-de-la-victoria-calle-victoria-pokemon-negro-2-y-pokemon-blanco-2)
+- Santuario de la Abundancia/Santuario Abundancia (santuario-de-la-abundancia-santuario-abundancia)
+- Solar de Ciudad Porcelana (solar-de-ciudad-porcelana)
+- Túnel Clay/Túnel Yakón (tunel-clay-tunel-yakon)
+- Zona Nexo (zona-nexo)
+
+#### blanco (19)
+
+- Acuatúnel (acuatunel)
+- Almacenes Frigoríficos (almacenes-frigorificos)
+- Bosque Blanco (bosque-blanco)
+- Bosque Nexo (bosque-nexo)
+- Cámara de Pruebas (camara-de-pruebas)
+- Cámara Orientación/Estancia Orientación (camara-orientacion-estancia-orientacion)
+- Ciudad Negra (ciudad-negra)
+- Claro oculto (claro-oculto)
+- Claro Reflexión/Claro Filosofía (claro-reflexion-claro-filosofia)
+- Cueva Manantial (cueva-manantial)
+- Gimnasio Pokémon de Ciudad Marga (gimnasio-pokemon-de-ciudad-marga)
+- Gimnasio Pokémon de Ciudad Teja (gimnasio-pokemon-de-ciudad-teja)
+- Isla Milos (isla-milos)
+- Pantano Teja (pantano-teja)
+- Ruta de la Victoria/Calle Victoria (Pokémon Negro 2 y Pokémon Blanco 2) (ruta-de-la-victoria-calle-victoria-pokemon-negro-2-y-pokemon-blanco-2)
+- Santuario de la Abundancia/Santuario Abundancia (santuario-de-la-abundancia-santuario-abundancia)
+- Solar de Ciudad Porcelana (solar-de-ciudad-porcelana)
+- Túnel Clay/Túnel Yakón (tunel-clay-tunel-yakon)
+- Zona Nexo (zona-nexo)
+
+#### negro2 (16)
+
+- Acuatúnel (acuatunel)
+- Almacenes Frigoríficos (almacenes-frigorificos)
+- Bosque Blanco (bosque-blanco)
+- Bosque Nexo (bosque-nexo)
+- Cámara Orientación/Estancia Orientación (camara-orientacion-estancia-orientacion)
+- Ciudad Negra (ciudad-negra)
+- Claro oculto (claro-oculto)
+- Cueva Manantial (cueva-manantial)
+- Gimnasio Pokémon de Ciudad Teja (gimnasio-pokemon-de-ciudad-teja)
+- Isla Milos (isla-milos)
+- Pantano Teja (pantano-teja)
+- Ruinas Subterráneas (ruinas-subterraneas)
+- Ruta de la Victoria/Calle Victoria (Pokémon Negro 2 y Pokémon Blanco 2) (ruta-de-la-victoria-calle-victoria-pokemon-negro-2-y-pokemon-blanco-2)
+- Santuario de la Abundancia/Santuario Abundancia (santuario-de-la-abundancia-santuario-abundancia)
+- Solar de Ciudad Porcelana (solar-de-ciudad-porcelana)
+- Túnel Clay/Túnel Yakón (tunel-clay-tunel-yakon)
+
+#### blanco2 (17)
+
+- Acuatúnel (acuatunel)
+- Almacenes Frigoríficos (almacenes-frigorificos)
+- Bosque Blanco (bosque-blanco)
+- Bosque Nexo (bosque-nexo)
+- Cámara Orientación/Estancia Orientación (camara-orientacion-estancia-orientacion)
+- Cavernogal Blanco (cavernogal-blanco)
+- Ciudad Negra (ciudad-negra)
+- Claro oculto (claro-oculto)
+- Cueva Manantial (cueva-manantial)
+- Gimnasio Pokémon de Ciudad Teja (gimnasio-pokemon-de-ciudad-teja)
+- Isla Milos (isla-milos)
+- Pantano Teja (pantano-teja)
+- Ruinas Subterráneas (ruinas-subterraneas)
+- Ruta de la Victoria/Calle Victoria (Pokémon Negro 2 y Pokémon Blanco 2) (ruta-de-la-victoria-calle-victoria-pokemon-negro-2-y-pokemon-blanco-2)
+- Santuario de la Abundancia/Santuario Abundancia (santuario-de-la-abundancia-santuario-abundancia)
+- Solar de Ciudad Porcelana (solar-de-ciudad-porcelana)
+- Túnel Clay/Túnel Yakón (tunel-clay-tunel-yakon)
+
+### Mapas ambiguos (1)
+
+- Guarida Aqua.png
+
+Archivos de mapa sin casar: 81
 
 ## Pokémon sin resolver (0)
 
@@ -161,7 +449,7 @@ Lugares: 592
 - Mansión Batalla: entrenador «Dama del Combate Meridia» descartado por un Pokémon fuera de Gen I–V: «Dragalge»
 - Mansión Batalla: entrenador «Dama del Combate Aurora» descartado por un Pokémon fuera de Gen I–V: «Klefki»
 
-## Movimientos sin resolver (1024 apariciones), nombres distintos (53)
+## Movimientos sin resolver (1023 apariciones), nombres distintos (53)
 
 - Armad. ácida
 - At. rápido
@@ -1077,7 +1365,7 @@ Lugares: 592
 ## Filas con columnas descuadradas (0)
 
 
-## Juegos explícitos fuera de los juegos del lugar (31)
+## Juegos explícitos fuera de los juegos del lugar (35)
 
 - Castillo Batalla: «Combate por el sello de plata» (plata)
 - Ciudad Azafrán: «En la serie Rubí y Zafiro» (rubi, zafiro)
@@ -1095,6 +1383,10 @@ Lugares: 592
 - Cueva Cambiante: «Pokémon Rojo Fuego y Verde Hoja» (rojofuego, verdehoja)
 - Dojo Karate: «En la serie Rubí y Zafiro» (rubi, zafiro)
 - Faro de Olivo: «En la Serie Diamante y Perla» (diamante, perla)
+- Isla Cereza: «{{N|Red|Rojo}} contra Bruno» (rojo)
+- Isla Cereza: «{{N|Blue|Azul}} y Koga contra Agatha» (azul)
+- Isla Cereza: «{{N|Yellow|Amarillo}} y Blaine contra Lance» (amarillo)
+- Isla Cereza: «{{N|Yellow|Amarillo}} contra Lance» (amarillo)
 - Isla Origen: «Pokémon Rojo Fuego y Verde Hoja» (rojofuego, verdehoja)
 - Máquina de redes: «Rubí» (rubi)
 - Máquina de redes: «Zafiro» (zafiro)
@@ -1110,6 +1402,105 @@ Lugares: 592
 - Terminal Global: «Pokémon Platino, Oro HeartGold, Plata SoulSilver, Negro, Blanco, Negro 2 y Blanco 2» (negro, blanco, negro2, blanco2)
 - Torre Oculta: «Obtención de la [[esfera roja]], la [[esfera azul]] y la [[esfera verde]]» (azul)
 - Torre Quemada: «En la serie Diamante y Perla» (diamante, perla)
+
+## Juegos sin confirmar (36)
+
+- Academia Pokémon de Primo
+- Camino de bicis
+- Cápsula del tiempo
+- Cementerio de Pueblo Lavanda
+- Club de Fans de entrenadores
+- Club Wi-Fi
+- Federación de Motociclistas de Kanto
+- Gimnasio Costero/Litoral
+- Gimnasio de Ciudad Azafrán
+- Gimnasio de Ciudad Carmín
+- Gimnasio de Ciudad Endrino
+- Gimnasio de Ciudad Fucsia
+- Gimnasio de Ciudad Iris
+- Gimnasio de Ciudad Malva
+- Gimnasio de Ciudad Olivo
+- Gimnasio de Ciudad Orquídea
+- Gimnasio de Ciudad Verde
+- Gimnasio de Isla Canela
+- Gimnasio de Pueblo Azalea
+- Gimnasio de Pueblo Caoba
+- Granja Mu-mu
+- Guardería Pokémon
+- Herbolario
+- Islas Fallo
+- Máquina de redes
+- Pokémon Daisuki Club/Club de Fans de Pokémon
+- Puesto del Rasca y Gana
+- Salón de la Fama/Hall de la Fama
+- Surcamar Veloce
+- Teatro de Danza
+- Terminal Global
+- Tienda de bicis (Johto)
+- Tienda de bicis (Kanto)
+- Tienda Pokémon
+- Torre Oculta
+- Torre Radio de Pueblo Lavanda
+
+## Lugar sin juegos (57)
+
+- Anticuario (Galería Unión)
+- Auditorio Pokémon
+- Bazar (Galería Unión)
+- Bosque Espejismo
+- Bosque Nexo
+- Bosque Virgen
+- Café Revancha
+- Cafetería (Galería Unión)
+- Cámara de Purificación
+- Camino de bicis
+- Campo magnético especial
+- Cápsula del tiempo
+- Casa del protagonista
+- Centro Pokémon
+- Club de Fans de entrenadores
+- Cuenca Irregular/Boquete Irregular
+- Cueva Espejismo
+- Cueva Ignota
+- Cueva Incierta
+- Cuidados Pokémon
+- Escuela de Entrenadores de Ciudad Engobe
+- Escuela de lucha (Galería Unión)
+- Federación de Motociclistas de Kanto
+- Floristería (Galería Unión)
+- Gimnasio Costero/Litoral
+- Gran Caverna Subterránea/Grutas del Subsuelo
+- Guardería Pokémon
+- Imprenta del Periódico Local Pokémon
+- Isla Espejismo (paraje espejismo)
+- Isla Milos
+- Jardín de infancia (Galería Unión)
+- Laboratorio Pokémon del Profesor Abedul
+- Laboratorio Pokémon del Profesor Serbal
+- Llanura Sinnombre
+- Máquina de redes
+- Monte Espejismo
+- Paraje espejismo
+- Parque Hansa
+- Periódico Local Pokémon
+- Pokémon Daisuki Club/Club de Fans de Pokémon
+- Puesto del Rasca y Gana
+- Recreativos
+- Resort de Batalla/Resort Batalla
+- Roca blanca
+- Roca Hielo
+- Roca Musgo
+- Sala Unión
+- Salón de belleza (Galería Unión)
+- Salón de la Fama/Hall de la Fama
+- Subsuelo
+- Taberna Bahía
+- Tienda de Batalla
+- Tienda de bicis (Hoenn)
+- Tienda de bicis (Johto)
+- Tienda de bicis (Kanto)
+- Tienda de bicis (Sinnoh)
+- Tómbola (Galería Unión)
 
 ## Lugares sin presencia en Gen I–V según su campo generaciones (12)
 
@@ -1128,7 +1519,7 @@ Lugares: 592
 
 ## Imágenes que fallaron (1)
 
-- Mansión de Mecán (Aura) Mapa.jpg (no está en disco)
+- Mansión de Mecán (Aura) Mapa.jpg
 
 ## Páginas que faltan (0)
 

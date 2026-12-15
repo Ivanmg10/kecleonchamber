@@ -39,6 +39,7 @@ La página `/<juego>/prueba-marcas` solo existe con `npm run dev`; en producció
 - `src/`: la app (rutas por juego en `src/app/`, componentes, utilidades en `src/lib/`).
 - `data/`: catálogo de juegos y tipos del dataset por juego.
 - `scripts/wikidex/`: extractor de WikiDex y sus pruebas; `scripts/db.ts` crea la tabla de marcas.
+  - `lugares/mapas-revisados.json`: mapas que WikiDex no categoriza, lugares sin mapa y correcciones de juegos; revisado a mano.
 - `db/`: esquema SQL de Neon.
 - `design/`: propuestas y prototipos del diseño.
 - `docs/archivo/`: documentos de la app anterior, solo de consulta.
