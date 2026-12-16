@@ -5,6 +5,7 @@ import Link from "next/link"
 import cab from "@/components/CabeceraRegistro.module.css"
 import Caracteristicas from "@/components/Caracteristicas"
 import Tipos from "@/components/Tipos"
+import EnlaceLugar from "@/components/EnlaceLugar"
 import Icono from "@/components/Icono"
 import Sprite from "@/components/Sprite"
 import type { ClaveJuego } from "@/lib/juegos"
@@ -82,8 +83,20 @@ function Contenido({ entrada, dex, juego, hoja, elegir, cerrar, abierta, alterna
           <section>
             <h3>Cómo conseguirlo</h3>
             <ul>
-              {obtencion.map(({ texto, condicion }, i) => (
-                <li key={i}>{texto}{condicion && <div className={s.condicion}>{condicion}</div>}</li>
+              {obtencion.map(({ texto, condicion, metodo, lugares, nivel }, i) => (
+                <li key={i}>
+                  {lugares ? <>
+                    {metodo} · {lugares.map((lugar, j) => (
+                      <Fragment key={j}>
+                        {j > 0 && ", "}
+                        {lugar.href && lugar.imagen
+                          ? <EnlaceLugar href={lugar.href} nombre={lugar.nombre} imagen={lugar.imagen} prefetch={false} />
+                          : lugar.href ? <Link href={lugar.href} prefetch={false}>{lugar.nombre}</Link> : lugar.nombre}
+                      </Fragment>
+                    ))}{nivel && ` · nv. ${nivel}`}
+                  </> : texto}
+                  {condicion && <div className={s.condicion}>{condicion}</div>}
+                </li>
               ))}
             </ul>
           </section>

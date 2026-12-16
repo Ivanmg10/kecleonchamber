@@ -1,13 +1,16 @@
 import { enJuego, esMarca } from "@data/enJuego"
 import type { DatosGen, Marca, Obtencion, Pokemon, Stats, Tipo } from "@data/tipos"
 import { textoVia } from "./buscar"
-import { fichaPokemon, indicePorSlug, pokedexConFormas } from "./datos"
+import { fichaPokemon, indicePorSlug, lugaresPorSlug, pokedexConFormas, slugDeLugar } from "./datos"
 import { juego, nombreJuego, type ClaveJuego } from "./juegos"
-import { nombreGrupoHuevo } from "./nombres"
+import { lugarDeObtencion } from "./lugar"
+import { METODOS, nombreGrupoHuevo } from "./nombres"
 import { evolucionEn } from "./pokemon"
 import { limpiarTexto } from "./texto"
 
-export type ViaPanel = { texto: string; condicion: string | null }
+export type LugarPanel = { nombre: string; href: string | null; imagen: string | null }
+/** `texto` es la línea completa (para la hoja plegada); si hay `lugares`, el panel los pinta enlazados tras `metodo` y antes de `nivel`. */
+export type ViaPanel = { texto: string; condicion: string | null; metodo?: string; lugares?: LugarPanel[]; nivel?: string | null }
 export type EtapaEvo = { nacional: number; nombre: string; condicion: string | null }[]
 export type EntradaPokedex = {
   slug: string
@@ -51,9 +54,15 @@ function viasPanel(dato: Obtencion | Marca | null, k: ClaveJuego): ViaPanel[] {
       : dato?.estado === "sin_estructurar" ? limpiarTexto(dato.texto)[0] : "Sin datos en origen"
     return [{ texto, condicion: null }]
   }
+  const indice = lugaresPorSlug()
   return dato.vias.map(via => ({
     texto: textoVia(via, k),
     condicion: via.lugares.length || via.nivel ? via.condicion : null,
+    ...(via.lugares.length ? {
+      metodo: METODOS[via.metodo],
+      lugares: via.lugares.map(lugar => lugarDeObtencion(lugar, k, slugDeLugar, indice)),
+      nivel: via.nivel,
+    } : {}),
   }))
 }
 

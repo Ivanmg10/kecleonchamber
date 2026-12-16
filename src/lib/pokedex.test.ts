@@ -32,3 +32,10 @@ test("Eevee tiene cinco evoluciones en Esmeralda", () => {
 test("Colosseum solo tiene Pokédex nacional", () => {
   assert.ok(entradasPokedex("colosseum").every(e => e.regional === null))
 })
+
+test("las vías con lugares los traen enlazados para el panel", () => {
+  const kecleon = entradasPokedex("esmeralda").find(e => e.nacional === 352)!
+  const via = kecleon.obtencion[0]
+  assert.equal(via.metodo, "Salvaje")
+  assert.ok(via.lugares?.some(l => l.nombre === "Ruta 118" && l.href === "/esmeralda/lugares/ruta-118"))
+})
