@@ -20,3 +20,4 @@
   .nombre{display:none}
   .cabeza{display:block}
 }
+@media (min-width:761px) and (min-height:481px){.top:not(:has(.brand)){min-height:64px}}
