@@ -42,6 +42,11 @@ export function regionPrincipal(k: ClaveJuego): Region | null {
   return region ? normalizar(region) as Region : null
 }
 
+export function hayTiendas(ficha: Lugar, k: ClaveJuego): boolean {
+  const tiendas = enJuego(ficha.tiendas, k)
+  return Array.isArray(tiendas) ? tiendas.length > 0 : tiendas?.estado === "sin_estructurar"
+}
+
 export function resumenLugar(ficha: Lugar, k: ClaveJuego): ResumenLugar {
   const encuentros = enJuego(ficha.encuentros, k)
   const objetos = enJuego(ficha.objetos, k)

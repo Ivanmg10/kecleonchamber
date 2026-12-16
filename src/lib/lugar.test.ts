@@ -1,9 +1,9 @@
 import assert from "node:assert/strict"
 import { test } from "node:test"
-import type { Encuentro } from "@data/tipos"
+import type { Encuentro, Lugar, Tienda } from "@data/tipos"
 import { fichaLugar, indiceLugares, lugaresPorSlug, slugDeLugar } from "./datos"
 import {
-  bandaMetodo, enlaceObjeto, imagenCabecera, lugarDeObtencion, lugaresDe, numeroRuta,
+  bandaMetodo, enlaceObjeto, hayTiendas, imagenCabecera, lugarDeObtencion, lugaresDe, numeroRuta,
   pestanasLugares, resumenLugar, tramos, zonasEncuentro,
 } from "./lugar"
 
@@ -74,6 +74,36 @@ test("el resumen distingue los datos ausentes de los que quedan por estructurar"
     entrenadores: { ...ruta.entrenadores, oro: [] },
     tiendas: { ...ruta.tiendas, oro: [] },
   }, "oro"), { tipo: "sin_estructurar" })
+})
+
+const tienda: Tienda = {
+  nombre: "Tienda Pokémon",
+  articulos: [{
+    nombre: "Poké Ball", slug: "poke-ball", sprite: null, precio: 100, moneda: "pm",
+    precioTexto: "100", categoria: "Poké Balls", movimientoMt: null,
+  }],
+}
+
+function conTiendas(tiendas: Partial<Lugar["tiendas"]>): Lugar {
+  const ruta = fichaLugar("ruta-29")!
+  return { ...ruta, tiendas: { ...ruta.tiendas, ...tiendas } }
+}
+
+test("hayTiendas muestra tiendas con artículos y texto sin estructurar", () => {
+  assert.equal(hayTiendas(conTiendas({ oro: [tienda] }), "oro"), true)
+  assert.equal(hayTiendas(conTiendas({ oro: { estado: "sin_estructurar", texto: "Poké Ball" } }), "oro"), true)
+})
+
+test("hayTiendas oculta listas vacías y marcas sin contenido", () => {
+  assert.equal(hayTiendas(conTiendas({ oro: [] }), "oro"), false)
+  assert.equal(hayTiendas(conTiendas({ oro: { estado: "sin_datos_en_origen" } }), "oro"), false)
+  assert.equal(hayTiendas(conTiendas({ oro: { estado: "no_disponible" } }), "oro"), false)
+})
+
+test("hayTiendas resuelve igualQue con y sin tiendas en el juego de destino", () => {
+  const oro = { igualQue: "plata" } as const
+  assert.equal(hayTiendas(conTiendas({ oro, plata: [tienda] }), "oro"), true)
+  assert.equal(hayTiendas(conTiendas({ oro, plata: { estado: "sin_datos_en_origen" } }), "oro"), false)
 })
 
 test("Ciudad Trigal usa la imagen de cabecera de Oro", () => {

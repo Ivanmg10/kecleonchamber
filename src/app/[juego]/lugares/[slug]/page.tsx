@@ -22,7 +22,7 @@ import OscurosLugar from "@/components/lugar/OscurosLugar"
 import Tiendas from "@/components/lugar/Tiendas"
 import { fichaLugar, indiceLugares, indiceMovimientos, lugaresPorSlug, objetosPorSlug } from "@/lib/datos"
 import { esClaveJuego, juego, nombreJuego, type ClaveJuego } from "@/lib/juegos"
-import { imagenCabecera, lugaresDe, nombreMovimientoLugar, numeroRuta } from "@/lib/lugar"
+import { hayTiendas, imagenCabecera, lugaresDe, nombreMovimientoLugar, numeroRuta } from "@/lib/lugar"
 import { TIPOS_LUGAR } from "@/lib/nombres"
 import { imagenObjeto } from "@/lib/objeto"
 import { catalogoOscuros, esJuegoOscuros } from "@/lib/oscuros"
@@ -158,8 +158,8 @@ export default async function PaginaLugar({ params }: Props) {
               (filas) => <Entrenadores entrenadores={filas} slug={slug} juego={clave} />) },
             { id: "obj", etiqueta: "Objetos", contenido: panel(props, "Objetos", ficha.objetos,
               (filas) => <ObjetosLugar objetos={objetosConSprite(filas, clave)} slug={slug} juego={clave} />) },
-            { id: "tie", etiqueta: "Tiendas", contenido: panel(props, "Tiendas", ficha.tiendas,
-              (filas) => <Tiendas tiendas={filas} juego={clave} />) },
+            ...(hayTiendas(ficha, clave) ? [{ id: "tie", etiqueta: "Tiendas", contenido: panel(props, "Tiendas", ficha.tiendas,
+              (filas) => <Tiendas tiendas={filas} juego={clave} />) }] : []),
           ]} />
         </div>
         <p className="foot">Datos: WikiDex (CC BY-SA 3.0). Sprites: PokeAPI.
