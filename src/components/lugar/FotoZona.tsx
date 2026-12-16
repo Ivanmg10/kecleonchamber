@@ -9,6 +9,7 @@ import s from "./Encuentros.module.css"
 export default function FotoZona({ nombre, src }: { nombre: string; src: string }) {
   const id = useId()
   const contenedor = useRef<HTMLSpanElement>(null)
+  const boton = useRef<HTMLButtonElement>(null)
   const tarjeta = useRef<HTMLSpanElement>(null)
   const [modo, setModo] = useState<"raton" | "foco" | "fijo" | null>(null)
   const visible = modo !== null
@@ -29,7 +30,9 @@ export default function FotoZona({ nombre, src }: { nombre: string; src: string 
       if (!contenedor.current?.contains(evento.target as Node)) setModo(null)
     }
     function cerrarConEscape(evento: KeyboardEvent) {
-      if (evento.key === "Escape") setModo(null)
+      if (evento.key !== "Escape") return
+      if (contenedor.current?.contains(document.activeElement)) boton.current?.focus()
+      setModo(null)
     }
     document.addEventListener("pointerdown", cerrarFuera)
     document.addEventListener("keydown", cerrarConEscape)
@@ -51,7 +54,7 @@ export default function FotoZona({ nombre, src }: { nombre: string; src: string 
         cancelarEspera()
         setModo(actual => actual === "raton" ? null : actual)
       }}>
-      <button type="button" className={s.nombreConFoto} aria-controls={id} aria-expanded={visible}
+      <button ref={boton} type="button" className={s.nombreConFoto} aria-controls={id} aria-expanded={visible}
         onFocus={(evento) => {
           if (!evento.currentTarget.matches(":focus-visible")) return
           cancelarEspera()

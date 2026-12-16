@@ -28,8 +28,12 @@
 
 .fotoZona { position: relative; min-width: 0 }
 .nombreConFoto {
+  position: relative;
   padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: start;
   overflow-wrap: anywhere; text-decoration: underline dotted; text-underline-offset: .2em;
+}
+.nombreConFoto::after {
+  content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 44px; translate: 0 -50%;
 }
 .popFoto {
   position: absolute; z-index: 1; inset-inline-start: 0; top: 100%;

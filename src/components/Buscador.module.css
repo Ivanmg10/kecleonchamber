@@ -51,7 +51,8 @@
 
 .panel{
   position:absolute;inset:calc(100% + 8px) 0 auto;z-index:30;
-  border:1px solid var(--rule);border-radius:var(--r);background:var(--panel);padding:6px;text-align:left;
+  border:1px solid var(--rule);border-radius:var(--r-lg);background:var(--panel);padding:6px;text-align:left;
+  box-shadow:0 16px 40px rgb(0 0 0 / .4);
   max-height:calc(100dvh - 100px);overflow:auto;
   transform-origin:top center;
   transition:opacity 180ms var(--entrada-curva),translate 180ms var(--entrada-curva),scale 180ms var(--entrada-curva),display 180ms allow-discrete;

@@ -11,7 +11,6 @@ import EnlaceVolver from "@/components/EnlaceVolver"
 import EstadoDato from "@/components/EstadoDato"
 import Evolucion from "@/components/Evolucion"
 import Facetas from "@/components/Facetas"
-import Icono from "@/components/Icono"
 import ListaLateral from "@/components/ListaLateral"
 import explorador from "@/components/ListaLateral.module.css"
 import Obtencion from "@/components/Obtencion"
@@ -136,33 +135,33 @@ function MovimientosPokemon({ ficha, clave }: FichaProps) {
   const movs = indiceMovimientos()
   const aprendizaje = aprendizajeEn(ficha, clave, movs)
   const especiales = especialesEn(ficha, clave, movs)
-  const partes: { titulo: string; filas: FilaAprendizaje[] | Marca | null }[] = esMarca(aprendizaje) ? [] : [
-    { titulo: "Por nivel", filas: aprendizaje.nivel },
-    { titulo: "MT y MO", filas: aprendizaje.mt },
-    { titulo: "Huevo", filas: aprendizaje.huevo },
-    { titulo: "Tutor", filas: aprendizaje.tutor },
+  const partes: { id: string; etiqueta: string; filas: FilaAprendizaje[] | Marca | null }[] = esMarca(aprendizaje) ? [] : [
+    { id: "nivel", etiqueta: "Por nivel", filas: aprendizaje.nivel },
+    { id: "mt", etiqueta: "MT y MO", filas: aprendizaje.mt },
+    { id: "huevo", etiqueta: "Huevo", filas: aprendizaje.huevo },
+    { id: "tutor", etiqueta: "Tutor", filas: aprendizaje.tutor },
   ]
-  const bloques = partes.flatMap<{ titulo: string; cantidad?: number; contenido: ReactNode }>(({ titulo, filas }) => {
+  const paneles = partes.flatMap<{ id: string; etiqueta: string; cuenta?: string; contenido: ReactNode }>(({ id, etiqueta, filas }) => {
     if (esMarca(filas)) {
-      return [{ titulo, contenido: <EstadoMovimientos ficha={ficha} clave={clave} marca={filas} /> }]
+      return [{ id, etiqueta, contenido: <EstadoMovimientos ficha={ficha} clave={clave} marca={filas} /> }]
     }
     if (!filas?.length) return []
     return [{
-      titulo,
-      cantidad: filas.length,
+      id, etiqueta,
+      cuenta: String(filas.length),
       contenido: (
         <ol className={`${mvd.lista} entra`} role="list" data-al-ver>
           {filas.map((mov, i) => <TarjetaMovimiento key={`${mov.slug}-${i}`} mov={mov} juego={clave}
             izquierda={mov.nivel != null ? { rotulo: "Nv.", valor: String(mov.nivel) }
-              : mov.codigo ? { rotulo: "MT", valor: mov.codigo } : undefined} />)}
+              : mov.codigo ? { rotulo: mov.codigo.slice(0, 2), valor: mov.codigo.slice(2) } : undefined} />)}
         </ol>
       ),
     }]
   })
   if (especiales.length > 0) {
-    bloques.push({
-      titulo: "Especiales",
-      cantidad: especiales.length,
+    paneles.push({
+      id: "especiales", etiqueta: "Especiales",
+      cuenta: String(especiales.length),
       contenido: (
         <ol className={`${mvd.lista} entra`} role="list" data-al-ver>
           {especiales.map(({ mov, nombre, texto }, i) => mov
@@ -172,6 +171,7 @@ function MovimientosPokemon({ ficha, clave }: FichaProps) {
       ),
     })
   }
+  const primerId = paneles[0]?.id
   return (
     <Fragment key={`${clave}/${ficha.slug}`}>
       <AparecerAlVer />
@@ -179,16 +179,10 @@ function MovimientosPokemon({ ficha, clave }: FichaProps) {
       {esMarca(aprendizaje) && (
         <div className={s.contenido}><EstadoMovimientos ficha={ficha} clave={clave} marca={aprendizaje} /></div>
       )}
-      {bloques.map(({ titulo, cantidad, contenido }, i) => (
-        <details className={s.aprendizaje} key={titulo} open={i === 0}>
-          <summary className={s.metodo}>
-            <h3>{titulo}</h3>
-            {cantidad != null && <span className={s.recuento}>{cantidad}</span>}
-            <Icono nombre="chevron" className={s.chevron} />
-          </summary>
-          {contenido}
-        </details>
-      ))}
+      {primerId && (
+        <Pestanas siempre fija recordar="kc:metodo-movimientos" etiqueta="Método de aprendizaje"
+          inicial={primerId} paneles={paneles} />
+      )}
     </Fragment>
   )
 }

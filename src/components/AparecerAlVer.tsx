@@ -2,13 +2,13 @@
 
 import { useEffect } from "react"
 
-const PASO = 70
-const TOPE_ESCALERA = 1000
+const PASO = 35
+const TOPE_ESCALERA = 500
 
 /**
  * Cada hijo de las listas con `data-al-ver` espera oculto y entra solo al aparecer en pantalla, en escalera: los que
- * llegan a la vez se escalonan 70 ms en orden de lectura, y con muchos el paso se acorta para que la escalera no pase
- * de 1 s (#27). Marca `:root[data-al-ver-listo]` mientras está montado; el CSS de TarjetaMovimiento hace el resto.
+ * llegan a la vez se escalonan 35 ms en orden de lectura, y con muchos el paso se acorta para que la escalera no pase
+ * de 500 ms (#27). Marca `:root[data-al-ver-listo]` mientras está montado; el CSS de TarjetaMovimiento hace el resto.
  */
 export default function AparecerAlVer() {
   useEffect(() => {

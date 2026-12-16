@@ -141,7 +141,7 @@ Todo se limita a la edición elegida. No hay tablas que comparen ediciones: si a
 - Zigzag de Kecleon como motivo: borde dentado de cabeceras, subrayado del buscador, barras de características y de progreso.
 - Sprites del juego elegido a escala entera (32, 64, 128) con `image-rendering: pixelated`.
 - Tres familias con papeles fijos: Epilogue para títulos, Albert Sans para texto, Fragment Mono solo para cifras y números de catálogo.
-- Datos a la vista, sin desplegables, salvo los movimientos de la ficha de Pokémon. Por decisión del propietario, se pliegan por método de aprendizaje y el primer bloque visible empieza abierto. Lo que se recorta se ve entero al pasar el ratón o al enfocar.
+- Datos a la vista. En la ficha de Pokémon, el selector de movimientos muestra un método cada vez. Las pestañas siempre están visibles, se quedan fijas arriba al bajar y recuerdan el método en el navegador. Lo que se recorta se ve entero al pasar el ratón o al enfocar.
 - Modo compañero para pantallas de 480 px de alto o menos (AYN Thor, móvil en horizontal).
 
 ## Colors
@@ -334,7 +334,7 @@ Todo cumple AA. Los puntos de tipo de 10px de las filas de la Pokédex llevan un
 - **Registro:** `padding: 24px 36px 48px`. Bloques separados 44px.
 - **Página** (listados y herramientas): `max-width: 1360px`, centrada, `padding: 28px 36px 48px`.
 - **Facetas:** una sola fila de pestañas en zigzag, con el mismo trazo y el mismo tramo deslizante que en Lugares. Si no cabe, se desplaza horizontalmente. En compañero, la Pokédex y las Formas la ocultan; el Tracker y Eventos la mantienen. La usan la Pokédex (fichas de tipo pequeñas), las Formas, el Tracker y Eventos.
-- **Ficha de Pokémon, de arriba abajo:** cabecera → evolución y características lado a lado (`2fr | 1fr` a ≥ 1301px; apiladas por debajo) → obtención en tu edición → movimientos en tu edición (por nivel, MT y MO, huevo, tutor) → pie de fuentes.
+- **Ficha de Pokémon, de arriba abajo:** cabecera → evolución y características lado a lado (`2fr | 1fr` a ≥ 1301px; apiladas por debajo) → obtención en tu edición → movimientos en tu edición con selector de método (Por nivel, MT y MO, Huevo, Tutor, Especiales) → pie de fuentes.
 - **Ficha de lugar:** cabecera con la imagen del lugar → encuentros → entrenadores → objetos (por zonas: Sur, Norte) → pie.
 - **Rejillas de tarjetas.** `repeat(auto-fill, minmax(min(N, 100%), 1fr))` con N = 520 (cadenas de «Hace evolucionar» en la página de objeto, 24px de hueco), 520 (filas de la página de Objetos, MT y MO incluidas, 28px de hueco), 330 (movimientos), 320 (obtención), 300 (entrenadores, grupos huevo), 280 (fichas de evento, apariciones de un oscuro), 260 (Pokédex, padres), 240 (tiendas), 180 (Pokémon que aprenden), 76 (capturas). Lugares: filas como Objetos, N=520 con 28px de hueco. Hueco de 6–8px en listas densas y 12px en tarjetas. Los encuentros y los oscuros del lugar fluyen en columnas de 340px mediante `columns`; si no llenan el ancho, el grupo se centra y el título sigue a la izquierda (`ColumnasCentradas`). Un método largo o una zona ancha ocupa todo el ancho y parte las columnas en tramos: las tarjetas de encima y de debajo se centran cada grupo por su cuenta.
 
@@ -365,7 +365,7 @@ Plano por defecto. La profundidad la dan el tono (`--ground` → `--panel` → `
 
 | Papel | Valor | Dónde |
 |---|---|---|
-| Panel flotante | `0 16px 40px rgb(0 0 0 / .4)` + fondo `color-mix(--panel2 92%, transparent)` + `backdrop-filter: blur(10px)` | Panel de juegos |
+| Panel flotante | `0 16px 40px rgb(0 0 0 / .4)` | Panel de juegos, Recientes, la clave y panel del buscador |
 | Popover | `0 8px 24px rgb(0 0 0 / .35)` | Movimientos del equipo de un entrenador, nota de objeto recortado |
 | Elevación al pasar el ratón | `0 6px 18px rgb(0 0 0 / .22)` con `translateY(-2px)` | Ficha de entrenador, evento |
 | Elevación de evolución | `0 8px 20px rgb(0 0 0 / .25)` con `translateY(-3px)` | Tarjeta de evolución |
@@ -419,7 +419,7 @@ Sobria y baja; el único color es el del juego elegido.
 Un solo control: **el juego que estás jugando**. Orre agrupa Colosseum, XD y Battle Revolution (Pokémon de portada: Empoleon). Sustituye al antiguo selector de generación + ediciones (decisión del propietario).
 
 - **Botón:** sin caja. Icono de menú de Gen III del Pokémon de portada de la edición a 32px (Rubí → Groudon 383, Zafiro → Kyogre 382, Esmeralda → Rayquaza 384, Rojo Fuego → Charizard 6, Verde Hoja → Venusaur 3, Colosseum → Espeon 196, XD → Lugia 249) + nombre del juego en Epilogue 800 16px + chevron de 16px que gira 180° al abrir. Al pasar el ratón el sprite sube 2px. Es un botón de divulgación: `aria-expanded`, `aria-controls="games-panel"`, `aria-label="Juego: Esmeralda. Cambiar de juego"`. A ≤ 480px de ancho, solo el sprite.
-- **Panel** (`.menu.games`, `#games-panel`, una lista sin `role` de menú): flota bajo el botón alineado a la derecha, `width: min(620px, 100vw − 24px)`, radio 14px, fondo `--panel2` al 92 % con desenfoque de 10px y la sombra de panel flotante. Agrupa los juegos por generación: una fila por grupo con el numeral (I, II, III, IV, V en Fragment Mono 20px; «Orre») y los juegos en línea. Cada grupo es `role="group"` con `aria-label="Generación III"` (el numeral lleva `aria-hidden`). Cada juego es un botón con `aria-pressed` de 44px de alto con el icono de Gen VII de su Pokémon de portada (40×30) y el nombre en 600 14px. El elegido: fondo `--ed-wash` y borde interior 1px `--ed`. Los que no existen en el prototipo o no aplican en la página: `aria-disabled="true"`, gris y con el sprite desaturado al 35 %, con `title` explicativo. El numeral de un grupo con juegos activos va en `--ink`; el de uno sin ninguno, en `--mut`.
+- **Panel** (`.menu.games`, `#games-panel`, una lista sin `role` de menú): flota bajo el botón alineado a la derecha, `width: min(620px, 100vw − 24px)`, radio 14px, fondo `--panel2` al 92 % con desenfoque de 10px y la sombra de panel flotante. Agrupa los juegos por generación: una fila por grupo con el numeral (I, II, III, IV, V en Fragment Mono 20px; «Orre») y los juegos en línea. Cada grupo es `role="group"` con `aria-label="Generación III"` (el numeral lleva `aria-hidden`). Cada juego es un enlace de 44px de alto con el icono de Gen VII de su Pokémon de portada (40×30) y el nombre en 600 14px. El elegido lleva `aria-current`, fondo `--ed-wash` y borde interior 1px `--ed`. Los que no existen en el prototipo o no aplican en la página: `aria-disabled="true"`, gris y con el sprite desaturado al 35 %, con `title` explicativo. El numeral de un grupo con juegos activos va en `--ink`; el de uno sin ninguno, en `--mut`.
 - **≤ 760px y compañero:** el panel pasa a `position: fixed` a todo el ancho (12px de margen) desde `top: 54px`, con scroll propio.
 - Se cierra con Esc, con clic fuera y al elegir; si el foco estaba dentro, vuelve al botón. Elegir un juego cambia `data-ed` en `<html>` y vuelve a pintar todo lo que depende de la edición (`C.onEd`).
 
@@ -435,6 +435,7 @@ Un solo control: **el juego que estás jugando**. Orre agrupa Colosseum, XD y Ba
 
 - **Barra:** ficha con fondo `--ed-wash` y pinchos de 12×6 px en el borde inferior, siempre del color de la ficha. Al pasar el ratón, el tinte aumenta muy poco. Al enfocar, la ficha y sus pinchos pasan a una mezcla de `--ed` al 24 % con `--panel`. Lupa de 20px en `--ed-text` (su pupila es el ojo de Kecleon) y `<input type="search">` de 16px con texto de ayuda «Buscar en {juego}» en `--mut`. `aria-label="Buscar"`.
 - **El subrayado es el zigzag.** En barra y página de búsqueda se dibuja al pasar el ratón o al enfocar. En portada está siempre visible. Usa `--mut` sin foco y `--ink` con el foco. Si hay lupa, también pasa a `--ink`.
+- El panel del buscador es opaco, con fondo `--panel`, borde `--rule`, radio `--r-lg` y la sombra de panel flotante.
 - **Portada y página de búsqueda:** campo de al menos 44px de alto en Epilogue 700 34px, con `aria-label="Buscar en {edición}"`. Ambos campos llevan lupa de 28px (22px en modo compañero).
 - **Teclado.** Una tecla de un carácter o una tecla muerta para tildes enfoca el buscador y escribe al final de la consulta. En modo compacto también abre el panel si está cerrado. «/» solo lleva el foco. El atajo respeta Espacio, Ctrl, Meta y Alt, los controles de edición, el visor modal, el panel de la clave, la composición IME y los eventos ya cancelados.
 
@@ -472,9 +473,9 @@ La pieza que más identidad lleva: el cuerpo de Kecleon del color de la edición
 Un movimiento es una tarjeta teñida de su tipo con el símbolo de su clase en grande (propuesta D, la elegida).
 
 - Lista `ol.mvd`, rejilla `minmax(330px, 1fr)`, hueco 8px.
-- Tarjeta: fondo `color-mix(--t 17%, --panel)`, borde 1px `--t` al 32 %, radio 10px, mínimo 72px de alto, `padding: 10px 92px 10px 14px`.
-- Columna izquierda (si hay): rótulo 10px («Nv.», «MT») sobre la cifra en Fragment Mono 22px («7», «MT35»).
-- Nombre en 600 15px; debajo «Fuego · Especial» en 12px; debajo «Pot. 95 · Prec. 100 · PP 15» con los valores en Fragment Mono 13px y los rótulos en 10px. Valor ausente: «—»; potencia variable: «Var.»; sin dato: «Sin datos en origen».
+- Tarjeta: fondo `color-mix(--t 17%, --panel)`, borde 1px `--t` al 32 %, radio 10px, `min-height:70px`, `padding:10px clamp(36px,10vw,92px) 10px 14px`.
+- Columna izquierda (si hay) con rótulo de 12px sobre la cifra en Fragment Mono 22px. «Nv.» sobre «7», «MT» sobre «01» o «MO» sobre «04».
+- Nombre en 600 15px; debajo «Fuego · Especial» en 12px; debajo «Pot. 95 · Prec. 100 · PP 15» con los valores en Fragment Mono 13px y los rótulos en 12px. Valor ausente: «—»; potencia variable: «Var.»; sin dato: «Sin datos en origen».
 - **Símbolo de clase oficial sin fondo** (`catsym.js`): los tres símbolos (Físico, Especial, Estado) sacados píxel a píxel de las insignias de Diamante y Perla (vía Pokémon Showdown), en SVG `crispEdges`. Se pinta como máscara (`--sym`) en el `::after`: 104×80 en la esquina superior derecha (desplazado −10/−12px, se sale por el borde), color `color-mix(--t 55%, --ink)`, opacidad .3. Al pasar el ratón: opacidad .55 y escala 1,06; la tarjeta sube 2px y el borde pasa al 65 %.
 - En Gen III la clase depende del tipo (los juegos no enseñaban insignia): Normal, Lucha, Volador, Tierra, Roca, Bicho, Fantasma, Veneno y Acero son físicos; el resto, especiales; los de estado, Estado. El pie de la ficha lo dice.
 
@@ -638,10 +639,11 @@ En la ficha de objeto, los párrafos de la descripción y la lista de notas tien
 | Bloques de una ficha | 360ms; 80ms por bloque, tope de 480ms |
 | Sprite de la cabecera de una ficha | 420ms tras 80ms, desde escala .94 |
 | Cadena de evolución | 360ms desde 4px a la izquierda; 160ms + 70ms por paso |
-| Movimientos de la ficha de Pokémon | cada tarjeta espera oculta y entra sola al aparecer en pantalla, en escalera: 440ms, sube 8px, 70ms entre las que llegan juntas (el paso se acorta para no pasar de 1s). Al cargar, la escalera empieza cuando su bloque ya casi ha entrado (`AparecerAlVer`) |
+| Movimientos de la ficha de Pokémon | cada tarjeta espera oculta y entra sola al aparecer en pantalla, en escalera: 440ms, sube 8px, 35ms entre las que llegan juntas (el paso se acorta para no pasar de 500ms). Al cargar, la escalera empieza cuando su bloque ya casi ha entrado (`AparecerAlVer`) |
 | Pestañas y facetas | el tramo de color del zigzag se desliza en 260ms (sin animación en la primera carga); en las pestañas, el panel nuevo entra en 180ms |
-| Desplegables (juego, Recientes, buscador) | abrir 180ms, cerrar 130ms (`@starting-style`); generaciones del selector escalonadas 28ms |
-| Vistas previas al pasar el ratón (imagen de lugar, foto de zona, equipo de entrenador) | Salen tras 500 ms con el ratón encima o al instante con el teclado, al hacer clic o al tocar. Tardan 180 ms en abrirse y 130 ms en cerrarse, con `visibility` y opacidad, para que la salida también se vea en Firefox. |
+| Desplegables (juego, Recientes, buscador, «+N», nota de objeto recortado y panel de la clave) | abrir 180ms, cerrar 130ms (`@starting-style`); generaciones del selector escalonadas 28ms |
+| Vistas previas al pasar el ratón (imagen de lugar, foto de zona, equipo de entrenador y «+N») | Salen tras 500 ms con el ratón encima o al instante con el teclado, al hacer clic o al tocar. Tardan 180 ms en abrirse y 130 ms en cerrarse, con `visibility` y opacidad, para que la salida también se vea en Firefox. |
+| Pieles de las vistas previas | La foto de zona y la foto de lugar usan la pantalla de Pokédex (`c.dex`). Los paneles de texto (equipo del entrenador, «+N» y nota de objeto) usan fondo `--panel2` y borde `--rule`. |
 | Visor de imágenes | entrada CSS de 180ms, sin animación con `prefers-reduced-motion` |
 | Marcar captura | rebote del sprite o de la pokéball 380ms `cubic-bezier(.34,1.56,.64,1)`; punto 260ms |
 | Al cargar una página | la página (`<main>`) no sale hasta que han llegado las imágenes que se ven, las fuentes y, con clave, las capturas del juego, con un tope de 3 s, y sale en un fotograma limpio (dos seguidos de menos de 24ms) para que la entrada no arranque a saltos; la entrada empieza entonces, con todo pintado. En una navegación, la barra de carga sigue hasta que sale (`src/lib/esperaPagina.ts`) |
@@ -670,7 +672,7 @@ Para la AYN Thor (832×412 y 537×412) y el móvil en horizontal. Lo útil en pa
 - **Contraste:** AA en los dos temas y en las 23 ediciones (tabla de Colors).
 - **Foco:** botones, enlaces y casillas usan `:focus-visible` con contorno de 2px en `--ink` y separación de 2px. En las casillas, el contorno va en la caja dibujada. Los campos de texto no llevan contorno. El zigzag del buscador pasa a `--ink` al enfocar. El campo de la clave indica el foco con el borde en `--ed`.
 - **Teclado:** todo es botón o enlace nativo. Esc cierra el panel de juegos, los popovers y la búsqueda superpuesta. «/» enfoca el buscador. Las pestañas de compañero usan `role="tablist"`/`tab` con `aria-selected` y `aria-controls`, y cada bloque es `role="tabpanel"`. El foco nunca se pierde al repintar: el botón de tema se actualiza en su sitio, los filtros devuelven el foco al botón pulsado y el panel de juegos lo devuelve a su botón. Las facetas que son enlaces marcan la actual con `aria-current`, no con `aria-pressed`.
-- **Táctil:** objetivos de 44×44 como mínimo (botones de icono, control de juego, facetas, recientes, filas de lista y nombres de la Pokédex, casillas, Poké Ball de la Pokédex, pestañas); los Pokémon del equipo, 72×84.
+- **Táctil:** objetivos de 44×44 como mínimo (botones de icono, control de juego, facetas, recientes, filas de lista y nombres de la Pokédex, casillas, Poké Ball de la Pokédex, pestañas). «+N» mide 44 × 44 px y el nombre de la foto de zona tiene un área de toque de 44 px de alto. Los Pokémon del equipo, 72×84.
 - En pantallas táctiles, los nombres de la Pokédex y de las rejillas de Pokémon, las fechas de Eventos y los resúmenes del buscador saltan de línea si necesitan más espacio.
 - **El color nunca va solo:** los tipos llevan su nombre; las ediciones, su nombre; los métodos, icono con título; los estados, su título.
 - **Sprites:** `alt` con el nombre salvo que el nombre ya esté escrito al lado (`alt=""`). Si un sprite no carga, un hueco discontinuo del mismo tamaño con `title="Sin sprite"`.
@@ -697,7 +699,7 @@ Para la AYN Thor (832×412 y 537×412) y el móvil en horizontal. Lo útil en pa
 - **Don't** poner una franja en zigzag bajo la barra superior.
 - **Don't** hacer tablas o matrices que comparen ediciones; tampoco botones «Comparar». (En `c.js` y `c.css` quedan restos de las rondas anteriores, como `.mx-all`, `C.cells`, `.eds` y las variantes de movimientos A, B y C: no se portan.)
 - **Don't** usar bloques invertidos de fondo claro sobre el tema oscuro.
-- **Don't** esconder datos de partida en desplegables, salvo los movimientos de la ficha de Pokémon. Por decisión del propietario, se pliegan por método de aprendizaje y el primer bloque visible empieza abierto.
+- **Don't** esconder datos de partida en desplegables. En la ficha de Pokémon, el selector de movimientos muestra un método cada vez.
 - **Don't** usar fuente pixel en el texto, ni Fragment Mono para palabras.
 - **Don't** poner antetítulos sobre los títulos ni barras laterales de color en las cajas.
 - **Don't** usar glifos Unicode como iconos (flechas incluidas): iconos SVG de 24×24 con trazo 2 y extremos redondeados.

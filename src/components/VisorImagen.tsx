@@ -1,6 +1,7 @@
 "use client"
 
 import { useEffect, useRef, useState, type ReactNode } from "react"
+import Icono from "./Icono"
 import s from "./VisorImagen.module.css"
 
 type Props = {
@@ -64,10 +65,10 @@ export default function VisorImagen({ src, nombre, children, className, etiqueta
         {plantas && actual && (
           <div className={s.plantas}>
             <button ref={anterior} type="button" aria-label="Planta anterior" disabled={indice === 0}
-              onClick={() => cambiarPlanta(-1)}>‹</button>
+              onClick={() => cambiarPlanta(-1)}><Icono nombre="chevron" className={s.anterior} /></button>
             <span aria-live="polite">{actual.nombre} · {indice + 1} de {plantas.length}</span>
             <button ref={siguiente} type="button" aria-label="Planta siguiente" disabled={indice === plantas.length - 1}
-              onClick={() => cambiarPlanta(1)}>›</button>
+              onClick={() => cambiarPlanta(1)}><Icono nombre="chevron" className={s.siguiente} /></button>
           </div>
         )}
         <button type="button" className={s.cerrar} onClick={() => visor.current?.close()}>Cerrar</button>

@@ -21,6 +21,7 @@
   .block > h2 { display:none }
 }
 .tabs.visibles { position:relative; display:flex; gap:4px; margin:16px 0 0; padding-bottom:4px; overflow-x:auto }
+.tabs.fija { position:sticky; top:0; z-index:5; background:var(--ground) }
 .visibles button { flex:none; padding:0 14px; white-space:nowrap }
 .visibles button:focus-visible { outline-offset:-3px }
 .visibles ~ .block { margin-top:16px }
