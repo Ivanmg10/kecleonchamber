@@ -531,6 +531,7 @@ Usan la misma disposición que los bloques cortos de encuentros, con un bloque p
 - Al pasar el ratón: borde `--mut`, fondo `--panel2`, sprite a escala 1,15.
 - La **baya del día** ocupa toda la fila, sin altura fija ni casilla, con los 8 sprites de bayas.
 - **Tiendas.** Rejilla de tarjetas de 240px con el precio junto al nombre del artículo.
+- Tiendas solo aparece si el lugar tiene tiendas en el juego elegido.
 
 ### Capturas
 
