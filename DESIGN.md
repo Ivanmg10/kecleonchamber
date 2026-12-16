@@ -330,7 +330,7 @@ Todo cumple AA.
 
 ## Layout
 
-- **Pokédex**. Mosaico de sprites con panel lateral fijo de 340px (280px en compañero). A ≤ 700px se convierte en una hoja inferior con resumen y botón «Más». El interruptor Sprite/Icono recuerda la vista en `kc:vista-pokedex`. Un zigzag vertical lo separa del desplegable de tipo, nuevo uso del zigzag pedido por el propietario.
+- **Pokédex**. Mosaico de sprites con panel lateral fijo de 340px (280px en compañero). El panel solo cambia al hacer clic en una tesela (o al moverse con las flechas); pasar el ratón no lo cambia. A ≤ 700px se convierte en una hoja inferior con resumen y botón «Más». El interruptor Sprite/Icono recuerda la vista en `kc:vista-pokedex`. Un zigzag vertical lo separa del desplegable de tipo, nuevo uso del zigzag pedido por el propietario.
   La rejilla usa `tabindex` móvil. Las flechas seleccionan un Pokémon y la vuelta desde la ficha con `#<nacional>` centra su tesela.
 - **Explorador** (fichas de Pokémon y de lugar): rejilla `300px | 1fr`. La lista lateral es `sticky`, con scroll propio (`max-height: calc(100vh - 72px)`), filas de 44px con icono de 32px, número y nombre. A ≤ 1100px de ancho la lista se oculta y aparece encima del registro el enlace «Pokédex nacional» / «Lugares de Hoenn» con el icono volver.
 - **Registro:** `padding: 24px 36px 48px`. Bloques separados 44px.

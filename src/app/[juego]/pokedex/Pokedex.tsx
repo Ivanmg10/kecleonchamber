@@ -98,7 +98,6 @@ export default function Pokedex({ juego, entradas, tipos, region, gen }: Props) 
   const base = dex === "regional" ? regional : nacional
   const [fijoElegido, setFijo] = useState<number | null>(null)
   const fijo = fijoElegido ?? n ?? base[0]?.nacional
-  const [previa, setPrevia] = useState<number | null>(null)
   const hoja = useSyncExternalStore(suscribirHoja, () => window.matchMedia(mediaHoja).matches, () => false)
   const guardada = useSyncExternalStore(suscribirVista, leerVista, () => "sprite" as const)
   const [temporal, setTemporal] = useState<Vista | null>(null)
@@ -106,7 +105,6 @@ export default function Pokedex({ juego, entradas, tipos, region, gen }: Props) 
   const visibles = useMemo(() => filtrar(tipo ? base.filter(e => e.tipos.includes(tipo)) : base, consulta),
     [base, tipo, consulta])
   const seleccion = visibles.find(e => e.nacional === fijo) ?? visibles[0]
-  const actual = !hoja && previa !== null ? visibles.find(e => e.nacional === previa) ?? seleccion : seleccion
   const teselaHash = useRef<HTMLButtonElement>(null)
   const centrada = useRef(false)
 
@@ -153,7 +151,6 @@ export default function Pokedex({ juego, entradas, tipos, region, gen }: Props) 
 
   function elegir(numero: number) {
     setFijo(numero)
-    setPrevia(null)
     if (!visibles.some(e => e.nacional === numero)) {
       setConsulta("")
       setTipo(null)
@@ -202,16 +199,15 @@ export default function Pokedex({ juego, entradas, tipos, region, gen }: Props) 
           <FiltroTipo base={base} tipos={tipos} tipo={tipo} elegir={setTipo} />
         </div>
       </div>
-      {actual ? (
+      {seleccion ? (
         <div className={s.mosaico}>
           <div className={s.teselas} data-vista={vista} role="group" aria-label="Pokémon"
-            onKeyDown={navegar} onPointerLeave={() => setPrevia(null)}>
+            onKeyDown={navegar}>
             {visibles.map(({ nacional, nombre, numero, sprite, ausente }) => (
               <button type="button" key={nacional} aria-label={`${nombre}, número ${numero}`}
                 ref={nacional === n ? teselaHash : null} tabIndex={nacional === seleccion.nacional ? 0 : -1}
                 aria-pressed={nacional === seleccion.nacional} className={ausente ? s.ausente : undefined}
-                onClick={() => elegir(nacional)}
-                onPointerOver={e => { if (!hoja && e.pointerType === "mouse") setPrevia(nacional) }}>
+                onClick={() => elegir(nacional)}>
                 {vista === "sprite"
                   ? <Sprite src={spriteJuego(sprite, juego)} respaldo={spriteGenerico(sprite)} tam={64} alt="" />
                   : <Sprite src={iconoMenu(nacional, juego)} tam={32} alt="" />}
@@ -219,7 +215,7 @@ export default function Pokedex({ juego, entradas, tipos, region, gen }: Props) 
               </button>
             ))}
           </div>
-          <PanelPokemon entrada={actual} dex={dex} juego={juego} hoja={hoja} elegir={elegir} />
+          <PanelPokemon entrada={seleccion} dex={dex} juego={juego} hoja={hoja} elegir={elegir} />
         </div>
       ) : <div className="state" role="status"><b>Sin resultados</b>Ningún Pokémon coincide.</div>}
       <p className="foot">Datos: WikiDex (CC BY-SA 3.0). Nombres y tipos de la {ORDINALES[gen]} generación. Sprites e iconos: PokeAPI.</p>
