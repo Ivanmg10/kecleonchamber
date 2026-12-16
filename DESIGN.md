@@ -389,7 +389,7 @@ Plano por defecto. La profundidad la dan el tono (`--ground` → `--panel` → `
 | Sí | Cómo |
 |---|---|
 | Borde inferior de la cabecera de registro y de Capturas | `--teeth` en máscara; los dientes son del color de la propia cabecera (`--ed-wash`) |
-| Subrayado del buscador (barra, portada y página de búsqueda) | La barra y la página de búsqueda usan la máscara `--zz`. En la barra el subrayado se ve siempre. En la página de búsqueda la máscara está oculta en reposo y visible al pasar el ratón o al enfocar. En portada, un canvas dibuja el zigzag bajo una máscara fija que difumina los extremos. El periodo y la altura son 12×6 en barra y en modo compañero, y 20×10 en portada y página de búsqueda fuera de ese modo |
+| Subrayado del buscador (barra, portada y página de búsqueda) | La barra usa una ficha con dientes de 12×6 px en el borde inferior, sin subrayado en zigzag. En la página de búsqueda la máscara `--zz` está oculta en reposo y visible al pasar el ratón o al enfocar. En portada, un canvas dibuja el zigzag bajo una máscara fija que difumina los extremos. En ambas, el periodo y la altura del zigzag son 12×6 en modo compañero y 20×10 fuera de ese modo |
 | Barras de características | `.zb`: zigzag de 8px; pista `--ink` al 14 %, relleno `--ed` |
 | Barra de progreso de Capturas | `.trk-bar`: zigzag de 10px con el mismo esquema |
 
@@ -433,7 +433,7 @@ Un solo control: **el juego que estás jugando**. Orre agrupa Colosseum, XD y Ba
 
 ### Buscador sin caja
 
-- **Barra:** campo sin borde ni fondo, con lupa de 20px en `--mut` (su pupila es el ojo de Kecleon) y `<input type="search">` de 16px. El subrayado en zigzag se ve siempre en la barra. `aria-label="Buscar"`.
+- **Barra:** ficha con fondo `--ed-wash` y dientes del mismo color de 12×6 px en el borde inferior. Al enfocar, el fondo mezcla un 24 % de `--ed` con `--panel` y los dientes pasan a `--ed`. Lupa de 20px en `--ed-text` (su pupila es el ojo de Kecleon) y `<input type="search">` de 16px con texto de ayuda «Buscar en {juego}» en `--mut`. `aria-label="Buscar"`.
 - **El subrayado es el zigzag.** En barra y página de búsqueda se dibuja al pasar el ratón o al enfocar. En portada está siempre visible. Usa `--mut` sin foco y `--ink` con el foco. Si hay lupa, también pasa a `--ink`.
 - **Portada y página de búsqueda:** campo de al menos 44px de alto en Epilogue 700 34px, con `aria-label="Buscar en {edición}"`. Ambos campos llevan lupa de 28px (22px en modo compañero).
 - **Teclado.** Una tecla de un carácter o una tecla muerta para tildes enfoca el buscador y escribe al final de la consulta. En modo compacto también abre el panel si está cerrado. «/» solo lleva el foco. El atajo respeta Espacio, Ctrl, Meta y Alt, los controles de edición, el visor modal, el panel de la clave, la composición IME y los eventos ya cancelados.
