@@ -95,10 +95,16 @@
   border:1px solid var(--rule); border-radius:var(--r-lg); background:var(--panel); padding:20px;
   box-shadow:0 16px 40px rgb(0 0 0 / .4);
 }
-.cerrar { display:grid; place-items:center; width:44px; height:44px; padding:0; background:none; border:0; border-radius:var(--r) }
-.cerrar:hover { background:var(--ed-wash) }
+.cerrar { position:relative; display:grid; place-items:center; width:32px; height:32px; padding:0; border:0; border-radius:50%; color:var(--mut);
+  background:color-mix(in srgb,var(--ground) 70%,transparent); transition:color .15s,background-color .15s,scale .2s var(--entrada-curva) }
+.cerrar::before { content:""; position:absolute; inset:-6px }
+.cerrar :global(.ic) { width:18px; height:18px }
+.cerrar:hover { color:var(--ink); background:var(--panel2); scale:1.06 }
+.imagen { display:grid; place-items:center; text-decoration:none }
+.imagen > * { transition:scale .3s var(--entrada-curva) }
+.imagen:hover > * { scale:1.06 }
 .panel .resumen { position:relative }
-.panel .cerrar { position:absolute; top:0; right:0 }
+.panel .cerrar { position:absolute; top:10px; right:10px }
 .panel .resumen > :first-child { display:grid; place-items:center; height:150px; border-radius:var(--r); margin-bottom:14px }
 .numeros { color:var(--mut); font:12px var(--mono) }
 .titulos h2 { margin:4px 0; font:800 26px/1.1 var(--head); letter-spacing:-.02em }

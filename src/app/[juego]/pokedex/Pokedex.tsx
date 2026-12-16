@@ -144,6 +144,16 @@ export default function Pokedex({ juego, entradas, tipos, region, gen }: Props) 
     if (n) teselaActiva.current?.scrollIntoView({ block: "center" })
   }, [n])
 
+  useEffect(() => {
+    if (abierto === null) return
+    const fuera = (e: PointerEvent) => {
+      const destino = e.target as Element | null
+      if (!destino?.closest("[data-panel-pokedex], [data-teselas]")) setAbierto(null)
+    }
+    document.addEventListener("pointerdown", fuera)
+    return () => document.removeEventListener("pointerdown", fuera)
+  }, [abierto])
+
   function cerrar() {
     setAbierto(null)
     teselaActiva.current?.focus()
@@ -247,7 +257,7 @@ export default function Pokedex({ juego, entradas, tipos, region, gen }: Props) 
         </div>
       </div>
       {visibles.length ? (
-        <div className={`${s.teselas} entra`} key={`${dex}:${tipo ?? ""}:${consulta.trim()}:${vista}`}
+        <div data-teselas className={`${s.teselas} entra`} key={`${dex}:${tipo ?? ""}:${consulta.trim()}:${vista}`}
           data-filtrado={filtrado || undefined} data-vista={vista} role="group" aria-label="Pokémon"
           onKeyDown={navegar}>
           {visibles.map(({ nacional, nombre, numero, sprite, ausente }) => (

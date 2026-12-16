@@ -38,7 +38,7 @@ export default function PanelPokemon({ entrada, dex, juego, hoja, elegir, cerrar
   }, [entrada?.nacional])
 
   return (
-    <aside ref={panel} className={hoja ? s.hoja : s.panel} role="region" tabIndex={-1} aria-label={actual?.nombre}
+    <aside ref={panel} data-panel-pokedex className={hoja ? s.hoja : s.panel} role="region" tabIndex={-1} aria-label={actual?.nombre}
       hidden={!entrada} inert={!entrada} onKeyDown={escapar} aria-live="polite">
       {actual && <Contenido entrada={actual} dex={dex} juego={juego} hoja={hoja}
         elegir={numero => { panel.current?.focus({ preventScroll: true }); elegir(numero) }}
@@ -56,7 +56,8 @@ function Contenido({ entrada, dex, juego, hoja, elegir, cerrar, abierta, alterna
   return (
     <div key={nacional} className="entra-bloques">
       <div className={s.resumen}>
-        {hoja ? imagen : <div className={cab.dex}>{imagen}</div>}
+        <Link href={`/${juego}/pokemon/${slug}`} prefetch={false} className={hoja ? s.imagen : `${cab.dex} ${s.imagen}`}
+          aria-label={`Ver ficha de ${nombre}`}>{imagen}</Link>
         <div className={s.titulos}>
           <div className={s.numeros}>
             {dex === "regional" && regional !== null && `${numero3(regional)} · nac. `}{numero3(nacional)}
