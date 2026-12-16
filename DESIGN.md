@@ -406,11 +406,11 @@ Plano por defecto. La profundidad la dan el tono (`--ground` → `--panel` → `
 
 Sobria y baja; el único color es el del juego elegido.
 
-- **Escritorio:** una fila de 92px de alto como mínimo, `padding: 0 24px`, `gap: 16px`, sin fondo propio (el degradado del `body` hace de fondo). En orden: marca, Recientes, buscador (flexible, máx. 520px), y a la derecha el control de juego y el botón de tema.
+- **Escritorio:** una fila de 92px de alto como mínimo, `padding: 0 24px`, `gap: 16px`, sin fondo propio (el degradado del `body` hace de fondo). En orden: marca, buscador (flexible, máx. 520px), y a la derecha el control de juego, Recientes y el botón de tema.
 - **Marca:** El logo con nombre del propietario (`LogoNombre`, `design/logo/logo.svg`): cabeza maciza en `--ed` y letras en `--ink`, a 80px de alto. A ≤ 760px y en compañero, solo la cabeza (`Logo`) a 28px. Al pasar el ratón la cabeza pasa a `--ed-text` en 250 ms; no se mueve. Enlace a la portada, ≥ 44×44, `aria-label="The Kecleon Chamber, portada"`. No sale en la portada.
 - **Favicon e imagen para compartir:** `src/app/icon.svg` es la cabeza, oscura (#141a16) en pestañas claras y clara (#eef1ee) en oscuras. `src/app/opengraph-image.tsx` genera 1200×630 con el logo sobre #0f1311.
 - **Tema:** botón 44×44 sin borde; en oscuro, el sol con `aria-label="Cambiar a tema claro"`; en claro, la luna con «Cambiar a tema oscuro».
-- **≤ 760px.** Una fila con «Recientes» como icono y un botón de lupa (`aria-label="Buscar"`). La lupa abre un campo sobre la barra con el botón «Cerrar búsqueda». Esc cierra el campo y devuelve el foco a la lupa.
+- **≤ 760px.** Una fila con un botón de lupa (`aria-label="Buscar"`) y, a la derecha, el control de juego, el icono de «Recientes» y el botón de tema. La lupa abre un campo sobre la barra con el botón «Cerrar búsqueda». Esc cierra el campo y devuelve el foco a la lupa.
 - **Compañero.** Una fila de 48px. Por encima de 760px, el campo de búsqueda sigue visible en la barra.
 - **Portada:** sin buscador en la barra en ningún tamaño; lo sustituye el grande, que en compañero baja a 20px. Sin marca en la barra en ningún tamaño (el logo con nombre ya está en la puerta); la barra mide 64px.
 
@@ -426,7 +426,7 @@ Un solo control: **el juego que estás jugando**. Orre agrupa Colosseum, XD y Ba
 ### Recientes
 
 - Botón de divulgación sin caja, como el del control de juego, con el icono `reloj` de 20px en `--mut` (pasa a `--ed-text` al pasar el ratón), «Recientes» en 700 14px y un chevron de 16px que gira 180° al abrir. Lleva `aria-expanded`, `aria-controls="recent-panel"` y `aria-label="Recientes: abiertos hace poco en {juego}"`. A ≤ 760px y en compañero se muestra solo el icono en un botón de 44 × 44.
-- El panel (`#recent-panel`) flota bajo el botón, alineado a la izquierda, con 300px de ancho, 6px de relleno y la misma superficie que el panel de juegos. Contiene una lista con `aria-label="Abiertos hace poco"` de los recientes del juego elegido (hasta 5, del más nuevo al más viejo). Cada fila es un enlace de 44px de alto mínimo, con el sprite de 32px (o el icono de lugar de 24px en `--mut`) y el nombre en 600 14px. Al pasar el ratón, el fondo es `--panel`. La ficha en la que estás lleva `aria-current="page"`, fondo `--ed-wash` y borde interior de 1px en `--ed`.
+- El panel (`#recent-panel`) flota bajo el botón, alineado a la derecha, con 300px de ancho, 6px de relleno y la misma superficie que el panel de juegos. Contiene una lista con `aria-label="Abiertos hace poco"` de los recientes del juego elegido (hasta 5, del más nuevo al más viejo). Cada fila es un enlace de 44px de alto mínimo, con el sprite de 32px (o el icono de lugar de 24px en `--mut`) y el nombre en 600 14px. Al pasar el ratón, el fondo es `--panel`. La ficha en la que estás lleva `aria-current="page"`, fondo `--ed-wash` y borde interior de 1px en `--ed`.
 - Sin recientes se muestra «Aún no has abierto nada en {juego}» en 14px `--mut`.
 - A ≤ 760px y en compañero, el panel usa `position: fixed` a todo el ancho (12px de margen) desde `top: 54px`, igual que el panel de juegos.
 - Se cierra con Esc, con clic fuera y al elegir. Si el foco estaba dentro, vuelve al botón. En la 404 sin juego no aparece; en la 404 de una ficha dentro de un juego sí, como el control de juego.

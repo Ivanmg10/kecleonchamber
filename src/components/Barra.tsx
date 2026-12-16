@@ -12,10 +12,10 @@ export default function Barra({ juego }: { juego?: ClaveJuego }) {
   return (
     <header className={s.top}>
       <MarcaBarra juego={juego} />
-      {juego && <Recientes juego={juego} />}
       {juego && <Buscador juego={juego} variante="barra" />}
       <div className={s.right}>
         {juego && <ControlJuego juego={juego} />}
+        {juego && <Recientes juego={juego} />}
         {juego && <Pendiente />}
         <BotonTema />
       </div>
