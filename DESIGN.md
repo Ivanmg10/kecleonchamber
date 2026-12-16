@@ -433,7 +433,7 @@ Un solo control: **el juego que estás jugando**. Orre agrupa Colosseum, XD y Ba
 
 ### Buscador sin caja
 
-- **Barra:** ficha con fondo `--ed-wash` y dientes del mismo color de 12×6 px en el borde inferior. Al enfocar, el fondo mezcla un 24 % de `--ed` con `--panel` y los dientes pasan a `--ed`. Lupa de 20px en `--ed-text` (su pupila es el ojo de Kecleon) y `<input type="search">` de 16px con texto de ayuda «Buscar en {juego}» en `--mut`. `aria-label="Buscar"`.
+- **Barra:** ficha con fondo `--ed-wash` y pinchos de 12×6 px en el borde inferior, siempre del color de la ficha. Al pasar el ratón, el tinte aumenta muy poco. Al enfocar, la ficha y sus pinchos pasan a una mezcla de `--ed` al 24 % con `--panel`. Lupa de 20px en `--ed-text` (su pupila es el ojo de Kecleon) y `<input type="search">` de 16px con texto de ayuda «Buscar en {juego}» en `--mut`. `aria-label="Buscar"`.
 - **El subrayado es el zigzag.** En barra y página de búsqueda se dibuja al pasar el ratón o al enfocar. En portada está siempre visible. Usa `--mut` sin foco y `--ink` con el foco. Si hay lupa, también pasa a `--ink`.
 - **Portada y página de búsqueda:** campo de al menos 44px de alto en Epilogue 700 34px, con `aria-label="Buscar en {edición}"`. Ambos campos llevan lupa de 28px (22px en modo compañero).
 - **Teclado.** Una tecla de un carácter o una tecla muerta para tildes enfoca el buscador y escribe al final de la consulta. En modo compacto también abre el panel si está cerrado. «/» solo lleva el foco. El atajo respeta Espacio, Ctrl, Meta y Alt, los controles de edición, el visor modal, el panel de la clave, la composición IME y los eventos ya cancelados.

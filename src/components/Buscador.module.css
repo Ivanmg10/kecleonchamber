@@ -12,11 +12,11 @@
 }
 .barra .campo::after{
   content:"";position:absolute;inset:100% 0 auto;height:6px;
-  background-color:var(--ed-wash);transition:background-color .25s;
+  background-color:inherit;transition:background-color .25s;
   mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='6' viewBox='0 0 12 6'%3E%3Cpath d='M0 0H12L6 6Z'/%3E%3C/svg%3E") 0 0/12px 6px repeat-x;
 }
+@media (hover:hover){.barra .campo:hover{background-color:color-mix(in srgb,var(--ed) 12%,var(--ed-wash))}}
 .barra .campo:focus-within{background-color:color-mix(in srgb,var(--ed) 24%,var(--panel))}
-.barra .campo:focus-within::after{background-color:var(--ed)}
 .barra .campo input::placeholder{color:var(--mut);opacity:1}
 .barra .campo :global(.ic){color:var(--ed-text)}
 .barra .campo :global(.zz){display:none}
