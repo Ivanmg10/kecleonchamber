@@ -1,12 +1,35 @@
-# The Kecleon Chamber
+<p align="center">
+  <img src="docs/readme/logo.svg" alt="The Kecleon Chamber" width="440">
+</p>
 
-Una referencia de Gen I–V organizada por juego (rutas, Pokémon, objetos, MT, entrenadores, eventos y Orre) con un tracker de capturas por partida. Uso personal. Ver [`PRODUCT.md`](PRODUCT.md).
+<p align="center">
+  Mi referencia de Pokémon de Gen I–V, organizada <strong>por juego</strong>.<br>
+  Rutas, Pokémon, objetos, MT, entrenadores, eventos y Orre, con datos de WikiDex, y un tracker de capturas por partida.
+</p>
 
-## Stack
+<p align="center">
+  <img src="docs/readme/portada.png" alt="Portada en Esmeralda" width="49%">
+  <img src="docs/readme/ficha.png" alt="Ficha de Kecleon en Esmeralda" width="49%">
+</p>
 
-- Next.js 16 (App Router) + React 19 + TypeScript
-- CSS propio: tokens de [`DESIGN.md`](DESIGN.md) y CSS Modules, sin librerías de estilos
-- Neon (Postgres) para las capturas y marcas, tras una clave privada
+## Qué tiene
+
+- **Todo por juego.** Eliges la edición en la barra y se filtra todo: sprites, encuentros, objetos y búsqueda.
+- **Lugares** con encuentros, objetos, entrenadores, tiendas y el mapa de la zona.
+- **Pokémon** con cómo conseguirlo en tu juego, movimientos, evoluciones y cría.
+- **Objetos, MT, eventos** de distribución y los **Pokémon oscuros** de Colosseum y XD.
+- **Tracker** de capturas, una lista por partida, guardada tras una clave privada.
+
+Es de uso personal; qué es y para qué está en [`PRODUCT.md`](PRODUCT.md).
+
+## Arrancar
+
+```sh
+npm ci
+npm run dev
+```
+
+Para guardar capturas hace falta un `.env.local` con las [variables](#variables).
 
 ## Comandos
 
@@ -44,8 +67,8 @@ La página `/<juego>/prueba-marcas` solo existe con `npm run dev`; en producció
 - `design/`: propuestas y prototipos del diseño.
 - `docs/archivo/`: documentos de la app anterior, solo de consulta.
 
-## Más
+## Créditos
 
-- [`DESIGN.md`](DESIGN.md): sistema visual.
-- [`PRODUCT.md`](PRODUCT.md): qué es y para quién.
-- [`ATTRIBUTION.md`](ATTRIBUTION.md): fuentes y licencias.
+Datos de [WikiDex](https://www.wikidex.net) (CC BY-SA 3.0); sprites de PokeAPI. Pokémon es © Nintendo, Creatures y GAME FREAK. Detalle de fuentes y licencias en [`ATTRIBUTION.md`](ATTRIBUTION.md).
+
+Más: [`DESIGN.md`](DESIGN.md), sistema visual.
