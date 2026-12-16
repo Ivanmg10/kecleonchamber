@@ -1,7 +1,7 @@
 .explorer { display:grid; grid-template-columns:300px minmax(0,1fr) }
 .record { min-width:0; padding:24px 36px 48px }
 .lista {
-  position:sticky; top:0; align-self:start; max-height:calc(100vh - 72px);
+  position:sticky; top:var(--barra-alto,0px); align-self:start; max-height:calc(100vh - var(--barra-alto,0px));
   border-right:1px solid var(--rule); overflow:auto;
 }
 .lista h2 {
@@ -29,7 +29,6 @@
 }
 @media (max-width:760px) { .record { padding:16px 12px 40px } }
 @media (max-height:480px) {
-  .lista { max-height:calc(100vh - 56px) }
   .record { padding:8px 12px 12px }
 }
 @media (max-height:480px) and (min-width:700px) {

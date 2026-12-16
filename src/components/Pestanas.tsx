@@ -88,13 +88,16 @@ export default function Pestanas({ paneles, inicial, orden, siempre, etiqueta, r
     if (fija && id !== activa) {
       window.requestAnimationFrame(() => {
         const fila = lista.current?.getBoundingClientRect()
-        if (!fila || fila.top > 1) return
+        const alto = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--barra-alto")) || 0
+        if (!fila || fila.top > alto + 1) return
         const panel = document.getElementById(idPanel(id))
         if (!panel || panel.hidden) return
         const inicio = panel.getBoundingClientRect().top
         if (inicio >= fila.bottom) return
+        // En compañero, al subir reaparece la barra aunque su altura visible sea ahora cero.
+        const destinoBarra = alto || document.querySelector<HTMLElement>("header[data-oculta]")?.offsetHeight || 0
         window.scrollTo({
-          top: window.scrollY + inicio - fila.height,
+          top: window.scrollY + inicio - fila.height - destinoBarra,
           behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
         })
       })

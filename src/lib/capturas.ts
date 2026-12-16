@@ -20,7 +20,7 @@ export function listaRegional(indice: PokemonIndice[], k: ClaveJuego): FilaCaptu
   return filas.length ? filas.sort((a, b) => a.numero - b.numero) : null
 }
 
-export function filtrar(filas: FilaCaptura[], q: string): FilaCaptura[] {
+export function filtrar<T extends { numero: number; nombre: string }>(filas: T[], q: string): T[] {
   const consulta = normalizar(q.trim())
   if (!consulta) return filas
   const numero = /^#?\d+$/.test(consulta) ? Number(consulta.replace(/^#/, "")) : null

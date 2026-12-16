@@ -5,7 +5,7 @@ import type { DatosGen, Marca, Pokemon } from "@data/tipos"
 import AnotarReciente from "@/components/AnotarReciente"
 import CabeceraRegistro from "@/components/CabeceraRegistro"
 import Caracteristicas from "@/components/Caracteristicas"
-import ChipTipo from "@/components/ChipTipo"
+import Tipos from "@/components/Tipos"
 import { Disponible } from "@/components/Disponible"
 import EnlaceVolver from "@/components/EnlaceVolver"
 import EstadoDato from "@/components/EstadoDato"
@@ -22,7 +22,8 @@ import mvd from "@/components/TarjetaMovimiento.module.css"
 import TextoOriginal from "@/components/TextoOriginal"
 import { fichaPokemon, indiceMovimientos, indicePorSlug, pokedexConFormas } from "@/lib/datos"
 import { esClaveJuego, juego, nombreJuego, type ClaveJuego } from "@/lib/juegos"
-import { nombreGrupoHuevo, numero3 } from "@/lib/nombres"
+import { numero3 } from "@/lib/nombres"
+import { atributosPokemon } from "@/lib/pokedex"
 import { aprendizajeEn, especialesEn, evolucionEn, juegosDe, type MovFila } from "@/lib/pokemon"
 import { iconoMenu, spriteGenerico, spriteJuego } from "@/lib/sprites"
 import s from "./page.module.css"
@@ -30,33 +31,12 @@ import s from "./page.module.css"
 type Props = { params: Promise<{ juego: string; slug: string }> }
 type FichaProps = { ficha: Pokemon; clave: ClaveJuego }
 
-const decimal = new Intl.NumberFormat("es", { minimumFractionDigits: 1, maximumFractionDigits: 1 })
-const porcentaje = new Intl.NumberFormat("es")
-
 export async function generateMetadata({ params }: Props) {
   const { juego: clave, slug } = await params
   const ficha = fichaPokemon(slug)
   if (!ficha || !esClaveJuego(clave)) return {}
   const nombre = ficha.forma ? `${ficha.nombre} (${ficha.forma})` : ficha.nombre
   return { title: `${nombre} en ${nombreJuego(clave)}` }
-}
-
-function atributos(ficha: Pokemon, datos: DatosGen | undefined) {
-  const lista = []
-  if (datos?.habilidades?.length) {
-    lista.push({ dt: "Habilidades", dd: datos.habilidades
-      .map(({ nombre, oculta }) => oculta ? `${nombre} (oculta)` : nombre).join(" · ") })
-  }
-  if (datos?.gruposHuevo?.length) {
-    lista.push({ dt: "Grupos huevo", dd: datos.gruposHuevo.map(nombreGrupoHuevo).join(" · ") })
-  }
-  if (ficha.sexo !== undefined) {
-    lista.push({ dt: "Sexo", dd: ficha.sexo === null
-      ? "Sin sexo" : `${porcentaje.format(ficha.sexo.macho)} % ♂ / ${porcentaje.format(ficha.sexo.hembra)} % ♀` })
-  }
-  if (ficha.peso != null) lista.push({ dt: "Peso", dd: `${decimal.format(ficha.peso)} kg` })
-  if (ficha.altura != null) lista.push({ dt: "Altura", dd: `${decimal.format(ficha.altura)} m` })
-  return lista
 }
 
 function DatosPokemon({ ficha, clave, datos }: FichaProps & { datos: DatosGen | undefined }) {
@@ -208,13 +188,13 @@ export default async function PaginaPokemon({ params }: Props) {
           icono: iconoMenu(nacional, clave), numero: numero3(nacional),
         }))} />
       <article className={`${explorador.record} entra-bloques`}>
-        <EnlaceVolver href={`/${clave}/pokedex`} texto="Pokédex nacional" />
+        <EnlaceVolver href={`/${clave}/pokedex#${ficha.nacional}`} texto="Pokédex" />
         <CabeceraRegistro
           escenario={<Sprite src={spriteJuego(ficha.sprite, clave)} respaldo={spriteGenerico(ficha.sprite)}
             alt={`${ficha.nombre} en ${edicion}`} tam={128} />}
           titulo={ficha.nombre} secundaria={`Pokémon ${ficha.categoria}`}
-          chips={datos?.tipos.map((tipo) => <ChipTipo key={tipo} tipo={tipo} />)}
-          datos={atributos(ficha, datos)} numero={numero} rotuloNumero="Nacional" ariaNumero={`Número nacional ${numero.slice(1)}`}
+          chips={datos && <Tipos tipos={datos.tipos} />}
+          datos={atributosPokemon(ficha, datos)} numero={numero} rotuloNumero="Nacional" ariaNumero={`Número nacional ${numero.slice(1)}`}
         />
         {ficha.formas.length > 1 && (
           <Facetas etiqueta="Formas" className={s.formas}>
