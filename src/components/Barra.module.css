@@ -1,8 +1,8 @@
-.top{position:relative;z-index:20;display:flex;align-items:center;gap:16px;padding:0 24px;min-height:104px}
+.top{position:relative;z-index:20;display:flex;align-items:center;gap:16px;padding:0 24px;min-height:92px}
 .brand{display:flex;align-items:center;min-height:44px;min-width:44px;color:var(--ink);text-decoration:none}
-.brand svg{color:var(--ed);transition:color .25s ease-out,transform .3s cubic-bezier(.2,.8,.2,1);flex:none}
-.brand:hover svg{transform:scale(1.04)}
-.nombre{height:92px;width:auto;aspect-ratio:1180/456}
+.brand svg{color:var(--ed);transition:color .25s ease-out;flex:none}
+.brand:hover svg{color:var(--ed-text)}
+.nombre{height:80px;width:auto;aspect-ratio:1180/456}
 .cabeza{display:none;width:28px;height:28px}
 .right{display:flex;align-items:center;gap:6px;margin-left:auto}
 @media (max-width:760px){

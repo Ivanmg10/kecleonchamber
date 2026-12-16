@@ -315,7 +315,7 @@ Todo cumple AA. Los puntos de tipo de 10px de las filas de la Pokédex llevan un
 | Texto | Albert Sans 400, 15px/1,5 | Todo el texto corrido; párrafos a 60–70ch como máximo | igual | igual |
 | Secundario | Albert Sans 13px, `--mut` | Rótulos de datos, «dónde», pies | igual | igual |
 | Cifra | Fragment Mono 11–14px | Niveles, `#004`, Pot./Prec./PP, dinero, recuentos | igual | igual |
-| Marca | Logo con nombre (SVG) a 92px de alto | «The Kecleon Chamber» en la barra | solo la cabeza, 28px | solo la cabeza, 28px |
+| Marca | Logo con nombre (SVG) a 80px de alto | «The Kecleon Chamber» en la barra | solo la cabeza, 28px | solo la cabeza, 28px |
 | Buscador grande | Epilogue 700, 34px/1,2 | Campo de la portada | 24px | 20px |
 
 ### Named Rules
@@ -389,7 +389,7 @@ Plano por defecto. La profundidad la dan el tono (`--ground` → `--panel` → `
 | Sí | Cómo |
 |---|---|
 | Borde inferior de la cabecera de registro y de Capturas | `--teeth` en máscara; los dientes son del color de la propia cabecera (`--ed-wash`) |
-| Subrayado del buscador (barra, portada y página de búsqueda) | La barra y la página de búsqueda usan la máscara `--zz`, oculta en reposo y visible al pasar el ratón o al enfocar. En portada, un canvas dibuja el zigzag bajo una máscara fija que difumina los extremos. El periodo y la altura son 12×6 en barra y en modo compañero, y 20×10 en portada y página de búsqueda fuera de ese modo |
+| Subrayado del buscador (barra, portada y página de búsqueda) | La barra y la página de búsqueda usan la máscara `--zz`. En la barra el subrayado se ve siempre. En la página de búsqueda la máscara está oculta en reposo y visible al pasar el ratón o al enfocar. En portada, un canvas dibuja el zigzag bajo una máscara fija que difumina los extremos. El periodo y la altura son 12×6 en barra y en modo compañero, y 20×10 en portada y página de búsqueda fuera de ese modo |
 | Barras de características | `.zb`: zigzag de 8px; pista `--ink` al 14 %, relleno `--ed` |
 | Barra de progreso de Capturas | `.trk-bar`: zigzag de 10px con el mismo esquema |
 
@@ -406,8 +406,8 @@ Plano por defecto. La profundidad la dan el tono (`--ground` → `--panel` → `
 
 Sobria y baja; el único color es el del juego elegido.
 
-- **Escritorio:** una fila de 104px de alto como mínimo, `padding: 0 24px`, `gap: 16px`, sin fondo propio (el degradado del `body` hace de fondo). En orden: marca, Recientes, buscador (flexible, máx. 520px), y a la derecha el control de juego y el botón de tema.
-- **Marca:** El logo con nombre del propietario (`LogoNombre`, `design/logo/logo.svg`): cabeza maciza en `--ed` y letras en `--ink`, a 92px de alto. A ≤ 760px y en compañero, solo la cabeza (`Logo`) a 28px. Al pasar el ratón crece 1,04, sin girar. Enlace a la portada, ≥ 44×44, `aria-label="The Kecleon Chamber, portada"`. No sale en la portada.
+- **Escritorio:** una fila de 92px de alto como mínimo, `padding: 0 24px`, `gap: 16px`, sin fondo propio (el degradado del `body` hace de fondo). En orden: marca, Recientes, buscador (flexible, máx. 520px), y a la derecha el control de juego y el botón de tema.
+- **Marca:** El logo con nombre del propietario (`LogoNombre`, `design/logo/logo.svg`): cabeza maciza en `--ed` y letras en `--ink`, a 80px de alto. A ≤ 760px y en compañero, solo la cabeza (`Logo`) a 28px. Al pasar el ratón la cabeza pasa a `--ed-text` en 250 ms; no se mueve. Enlace a la portada, ≥ 44×44, `aria-label="The Kecleon Chamber, portada"`. No sale en la portada.
 - **Favicon e imagen para compartir:** `src/app/icon.svg` es la cabeza, oscura (#141a16) en pestañas claras y clara (#eef1ee) en oscuras. `src/app/opengraph-image.tsx` genera 1200×630 con el logo sobre #0f1311.
 - **Tema:** botón 44×44 sin borde; en oscuro, el sol con `aria-label="Cambiar a tema claro"`; en claro, la luna con «Cambiar a tema oscuro».
 - **≤ 760px.** Una fila con «Recientes» como icono y un botón de lupa (`aria-label="Buscar"`). La lupa abre un campo sobre la barra con el botón «Cerrar búsqueda». Esc cierra el campo y devuelve el foco a la lupa.
@@ -433,7 +433,7 @@ Un solo control: **el juego que estás jugando**. Orre agrupa Colosseum, XD y Ba
 
 ### Buscador sin caja
 
-- **Barra:** campo sin borde ni fondo, con lupa de 20px en `--mut` (su pupila es el ojo de Kecleon), `<input type="search">` de 16px y `kbd` «/» (Fragment Mono 12px, borde `--rule`). `aria-label="Buscar"`.
+- **Barra:** campo sin borde ni fondo, con lupa de 20px en `--mut` (su pupila es el ojo de Kecleon) y `<input type="search">` de 16px. El subrayado en zigzag se ve siempre en la barra. `aria-label="Buscar"`.
 - **El subrayado es el zigzag.** En barra y página de búsqueda se dibuja al pasar el ratón o al enfocar. En portada está siempre visible. Usa `--mut` sin foco y `--ink` con el foco. Si hay lupa, también pasa a `--ink`.
 - **Portada y página de búsqueda:** campo de al menos 44px de alto en Epilogue 700 34px, con `aria-label="Buscar en {edición}"`. Ambos campos llevan lupa de 28px (22px en modo compañero).
 - **Teclado.** Una tecla de un carácter o una tecla muerta para tildes enfoca el buscador y escribe al final de la consulta. En modo compacto también abre el panel si está cerrado. «/» solo lleva el foco. El atajo respeta Espacio, Ctrl, Meta y Alt, los controles de edición, el visor modal, el panel de la clave, la composición IME y los eventos ya cancelados.
@@ -560,7 +560,7 @@ La cámara de Kecleon: los Pokémon de la generación están escondidos en la pa
   - color (`seen`): enmascarada con un círculo de 150px que sigue al puntero (`--x`, `--y`).
   - Una máscara elíptica deja el centro limpio para el contenido.
 - **Carga:** los iconos salen de una lámina por generación (`public/pared/v1/gen-N.png`, `npm run pared:laminas`) con caché de un año. La pared está oculta hasta que su lámina ha cargado y entonces entra entera con un fundido de 400 ms; sin fundido con `prefers-reduced-motion` y, sin JavaScript, sin pared. En pantallas de 480 px de alto o menos (sin pared) la lámina no se descarga.
-- **Puerta** (centrada, máx. 760px): el logo con nombre en el `<h1>` (máx. 560px de ancho, crece 1,04 al pasar el ratón), el buscador grande y la navegación: Pokédex, Lugares, Objetos, Movimientos, Eventos, Orre, Capturas, Cría, en 500 `--mut`; al pasar el ratón o con foco pasan a 800 `--ink` sin mover el resto (el ancho en negrita se reserva con un `::after` invisible).
+- **Puerta** (centrada, máx. 760px): el logo con nombre en el `<h1>` (máx. 560px de ancho, la cabeza pasa a `--ed-text` al pasar el ratón), el buscador grande y la navegación: Pokédex, Lugares, Objetos, Movimientos, Eventos, Orre, Capturas, Cría, en 500 `--mut`; al pasar el ratón o con foco pasan a 800 `--ink` sin mover el resto (el ancho en negrita se reserva con un `::after` invisible).
 - La capa de color se apaga con el panel de juegos o el de Recientes abierto (`#games-panel`, `#recent-panel`) y con `prefers-reduced-motion`.
 - **Compañero.** Sin pared. El logo con nombre mide 96px de alto y el buscador 20px. Los enlaces de sección tienen 12px de margen superior.
 - **Fallo conocido para la #2:** comprobar en la app que el panel de juegos abierto también apaga la capa de color de la pared.

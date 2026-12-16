@@ -213,7 +213,6 @@ function CampoBusqueda({ juego, variante, inicial = "" }: Props) {
             role="combobox" aria-expanded={abierto} aria-controls={listaId}
             aria-autocomplete="list" aria-activedescendant={activa}
             onChange={(e) => cambiarConsulta(e.target.value)} />
-          {barra && <kbd aria-hidden="true">/</kbd>}
           <span className="zz" aria-hidden="true">
             {variante === "portada" && <ZigzagVivo />}
           </span>

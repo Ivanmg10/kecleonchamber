@@ -1,8 +1,8 @@
 .main{position:relative;z-index:1;min-height:calc(100vh - 64px);display:grid;grid-template-columns:minmax(0,1fr);place-items:center;padding:24px 20px 56px}
 .door{width:min(760px,100%);display:flex;flex-direction:column;align-items:center;text-align:center}
 .door h1{margin:0;width:min(560px,100%)}
-.logo{display:block;width:100%;height:auto;aspect-ratio:1180/456;color:var(--ed);transition:color .25s ease-out,transform .6s cubic-bezier(.22,1,.36,1)}
-.logo:hover{transform:scale(1.04)}
+.logo{display:block;width:100%;height:auto;aspect-ratio:1180/456;color:var(--ed);transition:color .25s ease-out}
+.logo:hover{color:var(--ed-text)}
 .door nav{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 4px;margin-top:40px}
 .door nav a{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-height:44px;padding:0 10px;color:var(--mut);text-decoration:none;font-weight:500;transition:color .2s}
 .door nav a::after{content:attr(data-t);height:0;overflow:hidden;visibility:hidden;font-weight:800}
