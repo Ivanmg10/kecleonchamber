@@ -1,6 +1,6 @@
 "use client"
 
-import { Fragment, useLayoutEffect, useRef, useState } from "react"
+import { Fragment, useLayoutEffect, useRef, useState, type KeyboardEvent } from "react"
 import Link from "next/link"
 import cab from "@/components/CabeceraRegistro.module.css"
 import Caracteristicas from "@/components/Caracteristicas"
@@ -14,27 +14,47 @@ import { iconoMenu, spriteGenerico, spriteJuego } from "@/lib/sprites"
 import s from "./Pokedex.module.css"
 
 type Props = {
-  entrada: EntradaPokedex
+  entrada: EntradaPokedex | null
+  cerrar: () => void
+  escapar: (evento: KeyboardEvent) => void
   dex: "regional" | "nacional"
   juego: ClaveJuego
   hoja: boolean
   elegir: (nacional: number) => void
 }
 
-export default function PanelPokemon({ entrada, dex, juego, hoja, elegir }: Props) {
+export default function PanelPokemon({ entrada, dex, juego, hoja, elegir, cerrar, escapar }: Props) {
   const [abierta, setAbierta] = useState(false)
   const panel = useRef<HTMLElement>(null)
 
-  useLayoutEffect(() => {
-    if (hoja && abierta) panel.current?.scrollIntoView({ block: "nearest" })
-  }, [hoja, abierta])
+  // Conserva el contenido durante la transición de salida.
+  const [ultima, setUltima] = useState(entrada)
+  if (entrada && entrada !== ultima) setUltima(entrada)
+  if (!entrada && abierta) setAbierta(false)
+  const actual = entrada ?? ultima
 
+  useLayoutEffect(() => {
+    if (panel.current) panel.current.scrollTop = 0
+  }, [entrada?.nacional])
+
+  return (
+    <aside ref={panel} className={hoja ? s.hoja : s.panel} role="region" tabIndex={-1} aria-label={actual?.nombre}
+      hidden={!entrada} inert={!entrada} onKeyDown={escapar} aria-live="polite">
+      {actual && <Contenido entrada={actual} dex={dex} juego={juego} hoja={hoja}
+        elegir={numero => { panel.current?.focus({ preventScroll: true }); elegir(numero) }}
+        cerrar={cerrar} abierta={abierta} alternar={() => setAbierta(!abierta)} />}
+    </aside>
+  )
+}
+
+function Contenido({ entrada, dex, juego, hoja, elegir, cerrar, abierta, alternar }:
+  Omit<Props, "entrada" | "escapar"> & { entrada: EntradaPokedex; abierta: boolean; alternar: () => void }) {
   const { nacional, regional, nombre, sprite, categoria, tipos, obtencion, stats, evolucion, atributos, slug } = entrada
   const imagen = <Sprite src={spriteJuego(sprite, juego)} respaldo={spriteGenerico(sprite)} tam={hoja ? 64 : 128} alt="" />
   const descripcion = <p className={s.categoria}>Pokémon {categoria}</p>
 
   return (
-    <aside ref={panel} className={hoja ? s.hoja : s.panel} aria-live="polite">
+    <div key={nacional} className="entra-bloques">
       <div className={s.resumen}>
         {hoja ? imagen : <div className={cab.dex}>{imagen}</div>}
         <div className={s.titulos}>
@@ -47,13 +67,16 @@ export default function PanelPokemon({ entrada, dex, juego, hoja, elegir }: Prop
           {hoja && <p className={s.primera}>{obtencion[0]?.texto}</p>}
         </div>
         {hoja && (
-          <button type="button" aria-expanded={abierta} onClick={() => setAbierta(!abierta)}>
+          <button type="button" aria-expanded={abierta} onClick={alternar}>
             {abierta ? "Menos" : "Más"}
           </button>
         )}
+        <button type="button" className={s.cerrar} aria-label="Cerrar ficha" onClick={cerrar}>
+          <Icono nombre="cerrar" />
+        </button>
       </div>
       {(!hoja || abierta) && (
-        <div className={s.detalle}>
+        <div className={`${s.detalle} entra-bloques`}>
           {hoja && descripcion}
           <section>
             <h3>Cómo conseguirlo</h3>
@@ -96,7 +119,7 @@ export default function PanelPokemon({ entrada, dex, juego, hoja, elegir }: Prop
           <section>
             <h3>Datos</h3>
             <dl className={s.datos}>
-              {atributos.map(({ dt, dd }) => <Fragment key={dt}><dt>{dt}</dt><dd>{dd}</dd></Fragment>)}
+              {atributos.map(({ dt, dd }) => <div key={dt}><dt>{dt}</dt><dd>{dd}</dd></div>)}
             </dl>
           </section>
           <div className={s.pie}>
@@ -106,6 +129,6 @@ export default function PanelPokemon({ entrada, dex, juego, hoja, elegir }: Prop
           </div>
         </div>
       )}
-    </aside>
+    </div>
   )
 }

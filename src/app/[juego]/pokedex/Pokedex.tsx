@@ -89,34 +89,60 @@ export default function Pokedex({ juego, entradas, tipos, region, gen }: Props) 
   const nacional = useMemo(() => entradas.map(e => ({ ...e, numero: e.nacional })), [entradas])
   const hash = useSyncExternalStore(suscribirHash, () => window.location.hash, () => "")
   const numeroHash = Number(hash.slice(1))
-  const entradaHash = Number.isInteger(numeroHash) ? entradas.find(e => e.nacional === numeroHash) : undefined
+  const entradaHash = /^#\d+$/.test(hash) ? entradas.find(e => e.nacional === numeroHash) : undefined
   const n = entradaHash?.nacional
   const [dexElegido, setDex] = useState<"regional" | "nacional" | null>(null)
   const dex = dexElegido ?? (regional.length && entradaHash?.regional !== null ? "regional" : "nacional")
   const [tipo, setTipo] = useState<Tipo | null>(null)
   const [consulta, setConsulta] = useState("")
   const base = dex === "regional" ? regional : nacional
-  const [fijoElegido, setFijo] = useState<number | null>(null)
-  const fijo = fijoElegido ?? n ?? base[0]?.nacional
+  const [ultimoHash, setUltimoHash] = useState(hash)
+  const [abierto, setAbierto] = useState<number | null>(n ?? null)
+  const [enfocado, setEnfocado] = useState<number | null>(n ?? null)
+  const [filtrado, setFiltrado] = useState(false)
   const hoja = useSyncExternalStore(suscribirHoja, () => window.matchMedia(mediaHoja).matches, () => false)
   const guardada = useSyncExternalStore(suscribirVista, leerVista, () => "sprite" as const)
   const [temporal, setTemporal] = useState<Vista | null>(null)
   const vista = temporal ?? guardada
   const visibles = useMemo(() => filtrar(tipo ? base.filter(e => e.tipos.includes(tipo)) : base, consulta),
     [base, tipo, consulta])
-  const seleccion = visibles.find(e => e.nacional === fijo) ?? visibles[0]
-  const teselaHash = useRef<HTMLButtonElement>(null)
-  const centrada = useRef(false)
+  const abierta = visibles.find(e => e.nacional === abierto) ?? null
+  const foco = visibles.find(e => e.nacional === enfocado) ?? visibles[0]
+  const teselaActiva = useRef<HTMLButtonElement>(null)
+
+  if (hash !== ultimoHash) {
+    setUltimoHash(hash)
+    setAbierto(n ?? null)
+    setEnfocado(n ?? null)
+    if (n) {
+      setDex(null)
+      setTipo(null)
+      setConsulta("")
+    }
+  } else if (abierto !== null && !abierta) {
+    setAbierto(null)
+  }
 
   useEffect(() => {
-    if (centrada.current || !teselaHash.current) return
-    teselaHash.current.scrollIntoView({ block: "center" })
-    centrada.current = true
+    if (n) teselaActiva.current?.scrollIntoView({ block: "center" })
   }, [n])
+
+  function cerrar() {
+    setAbierto(null)
+    teselaActiva.current?.focus()
+  }
+
+  function escapar(evento: KeyboardEvent) {
+    if (evento.key === "Escape" && abierta) {
+      evento.preventDefault()
+      cerrar()
+    }
+  }
 
   function navegar(evento: KeyboardEvent<HTMLDivElement>) {
     const rejilla = evento.currentTarget
-    const indice = visibles.indexOf(seleccion)
+    escapar(evento)
+    const indice = visibles.indexOf(foco)
     let destino: number
     switch (evento.key) {
       case "ArrowLeft": destino = indice - 1; break
@@ -134,12 +160,13 @@ export default function Pokedex({ juego, entradas, tipos, region, gen }: Props) 
     evento.preventDefault()
     const tesela = rejilla.children[destino]
     if (!(tesela instanceof HTMLButtonElement)) return
-    elegir(visibles[destino].nacional)
+    if (abierta) setAbierto(visibles[destino].nacional)
     tesela.focus({ preventScroll: true })
     tesela.scrollIntoView({ block: "nearest" })
   }
 
   function cambiarVista(valor: Vista) {
+    if (valor !== vista) setFiltrado(true)
     try {
       localStorage.setItem(claveVista, valor)
       setTemporal(null)
@@ -150,8 +177,10 @@ export default function Pokedex({ juego, entradas, tipos, region, gen }: Props) 
   }
 
   function elegir(numero: number) {
-    setFijo(numero)
+    setAbierto(numero)
+    setEnfocado(numero)
     if (!visibles.some(e => e.nacional === numero)) {
+      setFiltrado(true)
       setConsulta("")
       setTipo(null)
       if (!base.some(e => e.nacional === numero)) setDex("nacional")
@@ -171,17 +200,17 @@ export default function Pokedex({ juego, entradas, tipos, region, gen }: Props) 
             <circle cx="11.6" cy="10.4" r="2" fill="currentColor" stroke="none" />
           </svg>
           <input type="search" placeholder="Nombre o número" aria-label="Buscar en la Pokédex"
-            value={consulta} onChange={e => setConsulta(e.target.value)} />
+            value={consulta} onChange={e => { setFiltrado(true); setConsulta(e.target.value) }} />
           <span className="zz" aria-hidden="true" />
         </label>
       </header>
       <div className={s.fila}>
         {regional.length > 0 && (
           <Facetas grupo etiqueta="Pokédex">
-            <button type="button" aria-pressed={dex === "regional"} onClick={() => setDex("regional")}>
+            <button type="button" aria-pressed={dex === "regional"} onClick={() => { setFiltrado(true); setDex("regional") }}>
               {region} <b>{regional.length}</b>
             </button>
-            <button type="button" aria-pressed={dex === "nacional"} onClick={() => setDex("nacional")}>
+            <button type="button" aria-pressed={dex === "nacional"} onClick={() => { setFiltrado(true); setDex("nacional") }}>
               Nacional <b>{nacional.length}</b>
             </button>
           </Facetas>
@@ -196,28 +225,29 @@ export default function Pokedex({ juego, entradas, tipos, region, gen }: Props) 
             </button>
           </div>
           <span className={s.sep} aria-hidden="true" />
-          <FiltroTipo base={base} tipos={tipos} tipo={tipo} elegir={setTipo} />
+          <FiltroTipo base={base} tipos={tipos} tipo={tipo} elegir={t => { setFiltrado(true); setTipo(t) }} />
         </div>
       </div>
-      {seleccion ? (
-        <div className={s.mosaico}>
-          <div className={s.teselas} data-vista={vista} role="group" aria-label="Pokémon"
-            onKeyDown={navegar}>
-            {visibles.map(({ nacional, nombre, numero, sprite, ausente }) => (
-              <button type="button" key={nacional} aria-label={`${nombre}, número ${numero}`}
-                ref={nacional === n ? teselaHash : null} tabIndex={nacional === seleccion.nacional ? 0 : -1}
-                aria-pressed={nacional === seleccion.nacional} className={ausente ? s.ausente : undefined}
-                onClick={() => elegir(nacional)}>
-                {vista === "sprite"
-                  ? <Sprite src={spriteJuego(sprite, juego)} respaldo={spriteGenerico(sprite)} tam={64} alt="" />
-                  : <Sprite src={iconoMenu(nacional, juego)} tam={32} alt="" />}
-                {numero3(numero)}
-              </button>
-            ))}
-          </div>
-          <PanelPokemon entrada={seleccion} dex={dex} juego={juego} hoja={hoja} elegir={elegir} />
+      {visibles.length ? (
+        <div className={`${s.teselas} entra`} key={`${dex}:${tipo ?? ""}:${consulta.trim()}:${vista}`}
+          data-filtrado={filtrado || undefined} data-vista={vista} role="group" aria-label="Pokémon"
+          onKeyDown={navegar}>
+          {visibles.map(({ nacional, nombre, numero, sprite, ausente }) => (
+            <button type="button" key={nacional} aria-label={`${nombre}, número ${numero}`}
+              ref={nacional === abierta?.nacional ? teselaActiva : null} tabIndex={nacional === foco.nacional ? 0 : -1}
+              aria-pressed={nacional === abierta?.nacional} className={ausente ? s.ausente : undefined}
+              onFocus={() => setEnfocado(nacional)}
+              onClick={() => { setEnfocado(nacional); setAbierto(abierto === nacional ? null : nacional) }}>
+              {vista === "sprite"
+                ? <Sprite src={spriteJuego(sprite, juego)} respaldo={spriteGenerico(sprite)} tam={64} alt="" />
+                : <Sprite src={iconoMenu(nacional, juego)} tam={32} alt="" />}
+              {numero3(numero)}
+            </button>
+          ))}
         </div>
       ) : <div className="state" role="status"><b>Sin resultados</b>Ningún Pokémon coincide.</div>}
+      <PanelPokemon entrada={abierta} dex={dex} juego={juego} hoja={hoja} elegir={elegir}
+        cerrar={cerrar} escapar={escapar} />
       <p className="foot">Datos: WikiDex (CC BY-SA 3.0). Nombres y tipos de la {ORDINALES[gen]} generación. Sprites e iconos: PokeAPI.</p>
     </main>
   )

@@ -330,9 +330,9 @@ Todo cumple AA.
 
 ## Layout
 
-- **Pokédex**. Mosaico de sprites con panel lateral fijo de 340px (280px en compañero). El panel solo cambia al hacer clic en una tesela (o al moverse con las flechas); pasar el ratón no lo cambia. A ≤ 700px se convierte en una hoja inferior con resumen y botón «Más». El interruptor Sprite/Icono recuerda la vista en `kc:vista-pokedex`. Un zigzag vertical lo separa del desplegable de tipo, nuevo uso del zigzag pedido por el propietario.
-  La rejilla usa `tabindex` móvil. Las flechas seleccionan un Pokémon y la vuelta desde la ficha con `#<nacional>` centra su tesela.
-- **Explorador** (fichas de Pokémon y de lugar): rejilla `300px | 1fr`. La lista lateral es `sticky`, con scroll propio (`max-height: calc(100vh - 72px)`), filas de 44px con icono de 32px, número y nombre. A ≤ 1100px de ancho la lista se oculta y aparece encima del registro el enlace «Pokédex nacional» / «Lugares de Hoenn» con el icono volver.
+- **Pokédex**. La rejilla ocupa todo el ancho y entra por filas como en el Tracker. El panel empieza cerrado salvo al volver con un fragmento nacional válido. Un clic abre la ficha y otro en la misma tesela la cierra. Las flechas mueven el foco y solo cambian la ficha si ya está abierta. Esc y el botón de cierre devuelven el foco a la tesela. El cajón fijo de 340px (280px en compañero) flota a la derecha sobre la rejilla. A ≤ 700px aparece una hoja inferior con resumen, «Más» y cierre. Entran desde la derecha o desde abajo en 240ms y salen en 180ms. Al cambiar de Pokémon, las secciones entran escalonadas. El interruptor Sprite/Icono recuerda la vista en `kc:vista-pokedex`. Un zigzag vertical lo separa del desplegable de tipo, nuevo uso del zigzag pedido por el propietario.
+  La rejilla usa `tabindex` móvil. La vuelta desde la ficha con `#<nacional>` centra su tesela.
+- **Explorador** (fichas de Pokémon y de lugar): rejilla `300px | 1fr`. La lista lateral es `sticky`, con scroll propio (`max-height: calc(100vh - var(--barra-alto, 0px))`), filas de 44px con icono de 32px, número y nombre. A ≤ 1100px de ancho la lista se oculta y aparece encima del registro el enlace «Pokédex nacional» / «Lugares de Hoenn» con el icono volver.
 - **Registro:** `padding: 24px 36px 48px`. Bloques separados 44px.
 - **Página** (listados y herramientas): `max-width: 1360px`, centrada, `padding: 28px 36px 48px`.
 - **Facetas:** una sola fila de pestañas en zigzag, con el mismo trazo y el mismo tramo deslizante que en Lugares. Si no cabe, se desplaza horizontalmente. La Pokédex la usa para elegir entre regional y nacional cuando hay regional. En compañero la mantienen la Pokédex, el Tracker y Eventos. Las Formas la ocultan.
@@ -406,9 +406,9 @@ Plano por defecto. La profundidad la dan el tono (`--ground` → `--panel` → `
 
 ### Barra superior (`C.mountBar`)
 
-Sobria y baja; el único color es el del juego elegido.
+La barra permanece fija arriba en toda la web. Al pasar de 24px de desplazamiento se compacta a 64px en 200ms, muestra solo la cabeza de 28px y marca el borde inferior con `--rule`. A ≤ 760px ya mide 64px. En compañero conserva su altura de 48px, se oculta al bajar más allá de su altura y reaparece al subir. `--barra-alto` indica la altura visible (0 al ocultarse) y sitúa el cajón, las pestañas y la lista lateral bajo la barra.
 
-- **Escritorio:** una fila de 92px de alto como mínimo, `padding: 0 24px`, `gap: 16px`, sin fondo propio (el degradado del `body` hace de fondo). En orden: marca, buscador (flexible, máx. 520px), y a la derecha el control de juego, Recientes y el botón de tema.
+- **Escritorio:** una fila de 92px de alto como mínimo, `padding: 0 24px`, `gap: 16px`, fondo opaco `--ground`. En orden: marca, buscador (flexible, máx. 520px), y a la derecha el control de juego, Recientes y el botón de tema.
 - **Marca:** El logo con nombre del propietario (`LogoNombre`, `design/logo/logo.svg`): cabeza maciza en `--ed` y letras en `--ink`, a 80px de alto. A ≤ 760px y en compañero, solo la cabeza (`Logo`) a 28px. Al pasar el ratón la cabeza pasa a `--ed-text` en 250 ms; no se mueve. Enlace a la portada, ≥ 44×44, `aria-label="The Kecleon Chamber, portada"`. No sale en la portada.
 - **Favicon e imagen para compartir:** `src/app/icon.svg` es la cabeza, oscura (#141a16) en pestañas claras y clara (#eef1ee) en oscuras. `src/app/opengraph-image.tsx` genera 1200×630 con el logo sobre #0f1311.
 - **Tema:** botón 44×44 sin borde; en oscuro, el sol con `aria-label="Cambiar a tema claro"`; en claro, la luna con «Cambiar a tema oscuro».
@@ -450,7 +450,7 @@ La pieza que más identidad lleva: el cuerpo de Kecleon del color de la edición
 - **Contenido:** h1 de registro, línea secundaria en `--mut` («Pokémon Lagartija», «Ruta de Hoenn · terrestre y marítima»), chips de tipo, una descripción opcional (máx. 60ch) y los datos en `<dl class="facts">` (rejilla `auto-fit, minmax(110px, 1fr)`; `dt` 13px `--mut`, `dd` 600). Sin cajas entre datos.
 - **Número de catálogo:** Fragment Mono 72px en `--ed-text`, alineado arriba a la derecha, con su rótulo debajo («Nacional», «Ruta») en 13px `--mut`. Lleva `aria-label` («Número nacional 004»).
 - **Escenarios:**
-  - `dex` (Pokémon y objeto): una pantalla de Pokédex. Borde 1px `--ed` al 40 %, resplandor radial de `--ed` al 26 %, rejilla de puntos de 6px en `--ink` al 9 %, anillo interior. Sprite de la edición a 128px.
+  - `dex` (Pokémon y objeto): una pantalla de Pokédex. Borde 1px `--ed` al 40 %, fondo liso de `--ground` al 55 % mezclado con `--ed-wash` y anillo interior, sin resplandor ni rejilla de puntos. Sprite de la edición a 128px.
   - `map` (lugar): la imagen del lugar de **WikiDex**, entera y sin recortar (320px de ancho, `object-fit: contain`, pixelada). Solo se enseña en su juego. «Ver completa» aparece al pasar el ratón o al enfocar.
   - `move` (movimiento): el icono de MT del color de su tipo (`tm-fire` para Lanzallamas) a 120px sobre la pantalla `dex`.
   - `shadow` (Pokémon oscuro de Orre): núcleo negro con halo rojo y el sprite con sombra roja. Es un dato del juego, no un color de interfaz.
