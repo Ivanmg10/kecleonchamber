@@ -1,6 +1,6 @@
 "use client"
 
-import { useEffect, useId, useMemo, useRef, useState, useSyncExternalStore, type KeyboardEvent } from "react"
+import { useEffect, useId, useMemo, useRef, useState, useSyncExternalStore, type CSSProperties, type KeyboardEvent } from "react"
 import type { Gen, Tipo } from "@data/tipos"
 import ChipTipo from "@/components/ChipTipo"
 import Facetas from "@/components/Facetas"
@@ -48,7 +48,10 @@ function leerVista(): Vista {
   }
 }
 
-function FiltroTipo({ tipos, base, tipo, elegir }: {
+type Representantes = Record<Tipo, number | undefined>
+
+function FiltroTipo({ juego, representantes, tipos, base, tipo, elegir }: {
+  juego: ClaveJuego; representantes: Representantes
   tipos: Tipo[]; base: EntradaPokedex[]; tipo: Tipo | null; elegir: (tipo: Tipo | null) => void
 }) {
   const id = useId()
@@ -72,12 +75,19 @@ function FiltroTipo({ tipos, base, tipo, elegir }: {
         <Icono nombre="chevron" className={s.chevron} />
       </button>
       <div id={id} className={s.tipos} hidden={!abierto} inert={!abierto}>
-        <button type="button" aria-pressed={tipo === null} onClick={() => aplicar(null)}>Todos los tipos</button>
-        {cuentas.map(({ t, total }) => (
-          <button type="button" key={t} aria-pressed={tipo === t} disabled={!total} onClick={() => aplicar(t)}>
-            <ChipTipo tipo={t} pequeno /><b>{total}</b>
-          </button>
-        ))}
+        <button type="button" className={s.todos} aria-pressed={tipo === null} onClick={() => aplicar(null)}>
+          Todos los tipos <b>{base.length}</b>
+        </button>
+        {cuentas.map(({ t, total }) => {
+          const n = representantes[t]
+          return (
+            <button type="button" key={t} className={s.tipo} style={{ "--t": TIPOS[t].color } as CSSProperties}
+              aria-pressed={tipo === t} disabled={!total} onClick={() => aplicar(t)}>
+              {n === undefined ? <span className={s.hueco} /> : <Sprite src={iconoMenu(n, juego)} tam={32} alt="" />}
+              <ChipTipo tipo={t} pequeno /><b>{total}</b>
+            </button>
+          )
+        })}
       </div>
     </div>
   )
@@ -87,6 +97,13 @@ export default function Pokedex({ juego, entradas, tipos, region, gen }: Props) 
   const regional = useMemo(() => entradas.flatMap(e => e.regional === null ? [] : [{ ...e, numero: e.regional }])
     .sort((a, b) => a.numero - b.numero), [entradas])
   const nacional = useMemo(() => entradas.map(e => ({ ...e, numero: e.nacional })), [entradas])
+  const representantes = useMemo(() => {
+    const primeros = {} as Representantes
+    for (const entrada of regional.length ? regional : nacional) {
+      for (const t of entrada.tipos) primeros[t] ??= entrada.nacional
+    }
+    return primeros
+  }, [regional, nacional])
   const hash = useSyncExternalStore(suscribirHash, () => window.location.hash, () => "")
   const numeroHash = Number(hash.slice(1))
   const entradaHash = /^#\d+$/.test(hash) ? entradas.find(e => e.nacional === numeroHash) : undefined
@@ -225,7 +242,8 @@ export default function Pokedex({ juego, entradas, tipos, region, gen }: Props) 
             </button>
           </div>
           <span className={s.sep} aria-hidden="true" />
-          <FiltroTipo base={base} tipos={tipos} tipo={tipo} elegir={t => { setFiltrado(true); setTipo(t) }} />
+          <FiltroTipo juego={juego} representantes={representantes} base={base} tipos={tipos} tipo={tipo}
+            elegir={t => { setFiltrado(true); setTipo(t) }} />
         </div>
       </div>
       {visibles.length ? (

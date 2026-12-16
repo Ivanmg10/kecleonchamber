@@ -7,7 +7,7 @@ import type { TarjetaEvo, VistaEvo } from "@/lib/pokemon"
 import { numero3 } from "@/lib/nombres"
 import { imagenObjeto, slugObjetoPorSprite } from "@/lib/objeto"
 import { spriteGenerico, spriteJuego } from "@/lib/sprites"
-import ChipTipo from "./ChipTipo"
+import Tipos from "./Tipos"
 import Icono from "./Icono"
 import Sprite from "./Sprite"
 import s from "./Evolucion.module.css"
@@ -22,7 +22,7 @@ function Tarjeta({ tarjeta, juego, actual }: Omit<Props, "vista"> & { tarjeta: T
       <Sprite src={spriteJuego(sprite, juego)} respaldo={spriteGenerico(sprite)} alt="" tam={128} className={s.sprite} />
       <span className={s.nombre}><b>{nombre}</b><small>{numero3(nacional)}</small></span>
       {tipos.length > 0 && (
-        <span className={s.tipos}>{tipos.map((tipo) => <ChipTipo key={tipo} tipo={tipo} pequeno />)}</span>
+        <span className={s.tipos}><Tipos tipos={tipos} pequeno /></span>
       )}
     </Link>
   )

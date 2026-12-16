@@ -1,6 +1,14 @@
 .type {
-  display:inline-flex; align-items:center; height:24px; padding:0 10px;
-  border-radius:var(--r-sm); font:600 12px/1 var(--text);
+  --dientes:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='6' height='8' viewBox='0 0 6 8'%3E%3Cpath d='M0 0H3L6 4 3 8H0Z'/%3E%3C/svg%3E");
+  display:inline-flex; align-items:center; height:24px; padding:0 14px 0 10px;
+  border-radius:var(--r-sm) 0 0 var(--r-sm); font:700 12px/1 var(--text);
   background:var(--t); color:var(--t-ink); white-space:nowrap;
+  -webkit-mask:linear-gradient(#000 0 0) left/calc(100% - 5px) 100% no-repeat, var(--dientes) right top/6px 8px repeat-y;
+  mask:linear-gradient(#000 0 0) left/calc(100% - 5px) 100% no-repeat, var(--dientes) right top/6px 8px repeat-y;
 }
-.pequeno { height:20px; padding:0 7px; font-size:11px }
+.pequeno { height:20px; padding:0 11px 0 7px; font-size:11px }
+.plano { border-radius:var(--r-sm); font-weight:600; padding:0 10px }
+.plano.pequeno { padding:0 7px }
+.par { display:inline-flex; vertical-align:middle }
+.plano, .par > :first-child:not(:only-child) { -webkit-mask:none; mask:none }
+.par > :nth-child(2) { border-radius:0; box-shadow:inset 1px 0 0 rgb(0 0 0 / .25) }

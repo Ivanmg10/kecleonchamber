@@ -98,7 +98,7 @@ export default async function PaginaMovimiento({ params }: Props) {
         datosEnCompanero
         escenario={datos && icono && <Sprite src={icono} alt={`MT de tipo ${TIPOS[datos.tipo].nombre}`} tam={120} />}
         tipo={datos?.tipo} titulo={nombre} secundaria={`Movimiento · ${ORDINALES[mov.generacion]} generación`}
-        chips={datos && <ChipTipo tipo={datos.tipo} />} descripcion={efectoEn(mov.efecto, gen) ?? undefined} datos={atributos}
+        chips={datos && <ChipTipo tipo={datos.tipo} plano />} descripcion={efectoEn(mov.efecto, gen) ?? undefined} datos={atributos}
       />
       {objeto && (
         <Bloque titulo={`${codigo} en ${nombreJuego(clave)}`}>

@@ -5,7 +5,7 @@ import AnotarReciente from "@/components/AnotarReciente"
 import Bloque from "@/components/Bloque"
 import CabeceraRegistro from "@/components/CabeceraRegistro"
 import cabecera from "@/components/CabeceraRegistro.module.css"
-import ChipTipo from "@/components/ChipTipo"
+import Tipos from "@/components/Tipos"
 import { Disponible } from "@/components/Disponible"
 import EnlaceVolver from "@/components/EnlaceVolver"
 import EstadoDato from "@/components/EstadoDato"
@@ -84,7 +84,7 @@ export default async function PaginaOscuro({ params }: Props) {
         titulo={nombre} secundaria={`Pokémon oscuro de ${edicion}`}
         chips={<>
           <span className={cabecera["tag-shadow"]}>Pokémon oscuro</span>
-          {!esMarca(datos) && datos.tipos.map((tipo) => <ChipTipo key={tipo} tipo={tipo} />)}
+          {!esMarca(datos) && <Tipos tipos={datos.tipos} />}
         </>}
         numero={numero} rotuloNumero="Nacional" ariaNumero={`Número nacional ${numero}`} />
       <Bloque titulo="Dónde se arrebata">

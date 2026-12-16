@@ -331,6 +331,7 @@ Todo cumple AA.
 ## Layout
 
 - **Pokédex**. La rejilla ocupa todo el ancho y entra por filas como en el Tracker. El panel empieza cerrado salvo al volver con un fragmento nacional válido. Un clic abre la ficha y otro en la misma tesela la cierra. Las flechas mueven el foco y solo cambian la ficha si ya está abierta. Esc y el botón de cierre devuelven el foco a la tesela. El cajón fijo de 340px (280px en compañero) flota a la derecha sobre la rejilla. A ≤ 700px aparece una hoja inferior con resumen, «Más» y cierre. Entran desde la derecha o desde abajo en 240ms y salen en 180ms. Al cambiar de Pokémon, las secciones entran escalonadas. El interruptor Sprite/Icono recuerda la vista en `kc:vista-pokedex`. Un zigzag vertical lo separa del desplegable de tipo, nuevo uso del zigzag pedido por el propietario.
+- **Filtro de tipo de la Pokédex**. La fila «Todos los tipos» muestra el total de la base activa. Debajo, una rejilla de tres columnas muestra cada tipo con su chip, su recuento y el icono de menú del primer Pokémon de ese tipo en orden regional. Si el juego carece de Pokédex regional se usa el orden nacional. Al cambiar de base se actualizan los recuentos y se conservan los iconos.
   La rejilla usa `tabindex` móvil. La vuelta desde la ficha con `#<nacional>` centra su tesela.
 - **Explorador** (fichas de Pokémon y de lugar): rejilla `300px | 1fr`. La lista lateral es `sticky`, con scroll propio (`max-height: calc(100vh - var(--barra-alto, 0px))`), filas de 44px con icono de 32px, número y nombre. A ≤ 1100px de ancho la lista se oculta y aparece encima del registro el enlace «Pokédex nacional» / «Lugares de Hoenn» con el icono volver.
 - **Registro:** `padding: 24px 36px 48px`. Bloques separados 44px.
@@ -465,8 +466,9 @@ La pieza que más identidad lleva: el cuerpo de Kecleon del color de la edición
 
 ### Chips de tipo
 
-- `display: inline-flex`, 24px de alto, `padding: 0 10px`, radio 6px, Albert Sans 600 12px, fondo `--t` y texto `--t-ink` (tabla de Colors). Nunca se parten de línea.
-- Versión pequeña en tarjetas de evolución: 20px de alto, 11px.
+- `ChipTipo` lleva fondo sólido `--t`, texto `--t-ink` en Albert Sans 700 de 12px y radio de 6px a la izquierda. El borde derecho dentado es un nuevo uso del zigzag de Kecleon pedido por el propietario. Mide 24px de alto con `padding: 0 14px 0 10px`. La versión pequeña mide 20px, con texto de 11px y `padding: 0 11px 0 7px`.
+- `Tipos` une los dos tipos de un Pokémon sin hueco ni salto de línea. Una sombra interior de 1px separa los colores y solo el extremo derecho del par lleva dientes.
+- Las cabeceras de movimiento y MT usan `plano`, con radio de 6px en las cuatro esquinas, peso 600, relleno lateral de 10px (7px en pequeño) y sin máscara.
 - Variantes de dato: punto de 10×10 del color del tipo con el nombre al lado en los movimientos huevo de Cría.
 - `.tag-shadow` (Orre): fondo `#1b1111`, texto `#f3d6d3`, borde interior `#6b2a26`; marca «Pokémon oscuro».
 

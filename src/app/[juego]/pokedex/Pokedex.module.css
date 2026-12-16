@@ -33,23 +33,42 @@
 .filtro { position:relative }
 .selector .chevron { width:16px; height:16px; transition:transform .2s }
 .selector[aria-expanded="true"] .chevron { transform:rotate(180deg) }
-.tipos{position:absolute;top:calc(100% + 10px);left:auto;right:0;z-index:20;width:316px;max-height:calc(100vh - 90px);overflow:auto;padding:6px;border-radius:var(--r-lg);background:var(--panel2);box-shadow:0 16px 40px rgb(0 0 0 / .4)}
-.tipos{
+.tipos {
+  position:absolute; top:calc(100% + 10px); right:0; z-index:20;
+  display:grid; grid-template-columns:repeat(3,1fr); gap:6px; padding:10px;
+  width:360px; max-width:calc(100vw - 24px); max-height:calc(100vh - 90px); overflow:auto;
+  border:1px solid var(--rule); border-radius:var(--r-lg); background:var(--panel2);
+  box-shadow:0 16px 40px rgb(0 0 0 / .4);
   transform-origin:top right;
   transition:opacity 180ms var(--entrada-curva),translate 180ms var(--entrada-curva),scale 180ms var(--entrada-curva),display 180ms allow-discrete;
 }
 .tipos[hidden]{display:none;pointer-events:none;opacity:0;translate:0 -4px;scale:.99;transition-duration:130ms}
 @starting-style{.tipos:not([hidden]){opacity:0;translate:0 -6px;scale:.98}}
-.tipos { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); max-width:calc(100vw - 24px) }
 .tipos button {
-  display:flex; align-items:center; justify-content:space-between; height:40px; padding:0 3px;
-  background:none; border:0; border-radius:var(--r-sm); font-size:14px;
+  border-radius:var(--r); transition:background-color 150ms, border-color 150ms;
 }
-.tipos button:first-child { grid-column:1/-1; justify-content:center; font-weight:600 }
-.tipos button:hover:enabled { background:var(--panel) }
-.tipos button[aria-pressed="true"] { background:var(--ed-wash); box-shadow:inset 0 0 0 1px var(--ed) }
-.tipos button:disabled { opacity:.45; cursor:default }
-.tipos b { font:11px var(--mono); color:var(--mut) }
+.todos {
+  grid-column:1/-1; display:flex; align-items:center; justify-content:space-between;
+  min-height:44px; padding:0 12px; font:700 14px var(--head); color:var(--ink);
+  background:var(--panel); border:1px solid var(--rule);
+}
+.todos[aria-pressed="true"] { border-color:var(--ed); box-shadow:inset 0 0 0 1px var(--ed) }
+.tipos b { font:12px var(--mono); color:var(--mut) }
+.tipo {
+  position:relative; display:grid; justify-items:center; gap:4px; padding:8px 4px 10px;
+  border:1px solid color-mix(in srgb,var(--t) 28%,transparent);
+  background:color-mix(in srgb,var(--t) var(--mezcla,9%),var(--panel));
+}
+:global([data-theme="light"]) .tipos { --mezcla:14% }
+.tipo b { position:absolute; top:6px; right:8px; font-weight:600 }
+.hueco { width:32px; height:32px }
+.tipo:where(:enabled):hover {
+  --mezcla:17%; border-color:color-mix(in srgb,var(--t) 60%,transparent);
+}
+.tipo[aria-pressed="true"] {
+  --mezcla:22%; border-color:var(--t); box-shadow:inset 0 0 0 1px var(--t);
+}
+.tipo:disabled { opacity:.3; cursor:default }
 
 .teselas { container-type:inline-size; --celda:76px; --hueco:4px; display:grid; grid-template-columns:repeat(auto-fill,minmax(var(--celda),1fr)); gap:var(--hueco) }
 .teselas button {
@@ -105,7 +124,7 @@
 .datos dt { color:var(--mut) }
 .datos dd { margin:0; text-align:right }
 .pie { margin-top:8px }
-.panel .pie { position:sticky; bottom:0; padding:14px 0 6px; background:linear-gradient(transparent,var(--panel) 14px) }
+.panel .pie { position:sticky; bottom:0; padding:6px 0; border-top:1px solid var(--rule); background:var(--panel) }
 .pie a { display:flex; align-items:center; min-height:44px; gap:6px; color:var(--ed-text); font-weight:600; text-decoration:none }
 .pie a:hover { text-decoration:underline }
 
@@ -129,7 +148,7 @@
   .cabecera h1 { font-size:24px }
   .sub { display:none }
   .fila { margin:4px 0 }
-  .tipos { max-height:300px }
+  .tipos { max-height:calc(100vh - var(--barra-alto,0px) - 80px) }
   .panel { width:280px; max-height:480px; right:8px; bottom:8px }
   .teselas button { min-height:76px }
   .panel .resumen > :first-child { height:88px }

@@ -1,7 +1,7 @@
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import Buscador from "@/components/Buscador"
-import ChipTipo from "@/components/ChipTipo"
+import Tipos from "@/components/Tipos"
 import { etiquetaResultado, MiniaturaResultado, numeroResultado } from "@/components/ResultadoBusqueda"
 import { aResultado, buscar, MAX_CONSULTA, type Resultado, type TipoResultado } from "@/lib/buscar"
 import { esClaveJuego, nombreJuego } from "@/lib/juegos"
@@ -45,7 +45,7 @@ function Fila({ resultado }: { resultado: Resultado }) {
           : <span className={s.resumen}>{resumen.join(" / ")}</span>}
       </span>
       {pokemon
-        ? !!tipos?.length && <span className={s.tipos}>{tipos.map((tipo) => <ChipTipo key={tipo} tipo={tipo} pequeno />)}</span>
+        ? !!tipos?.length && <span className={s.tipos}><Tipos tipos={tipos} pequeno /></span>
         : <span className={s.etiqueta}>{etiquetaResultado(resultado)}</span>}
     </Link>
   )

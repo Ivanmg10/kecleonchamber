@@ -5,7 +5,7 @@ import type { Evento, PokemonDeEvento, PokemonIndice } from "@data/tipos"
 import AnotarReciente from "@/components/AnotarReciente"
 import Bloque from "@/components/Bloque"
 import CabeceraRegistro from "@/components/CabeceraRegistro"
-import ChipTipo from "@/components/ChipTipo"
+import Tipos from "@/components/Tipos"
 import { Disponible } from "@/components/Disponible"
 import EnlaceVolver from "@/components/EnlaceVolver"
 import Icono from "@/components/Icono"
@@ -136,7 +136,7 @@ export default async function PaginaEvento({ params }: Props) {
           : <Icono nombre="lugar" className={s.lugar} />}
         titulo={evento.nombre}
         secundaria={secundaria}
-        chips={tipos?.map((tipo) => <ChipTipo key={tipo} tipo={tipo} />)}
+        chips={tipos && <Tipos tipos={tipos} />}
         datos={unico ? datosCabecera(unico) : []}
         numero={especie && numero3(especie.nacional)}
         rotuloNumero="Nacional"

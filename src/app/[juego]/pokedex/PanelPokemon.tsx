@@ -4,7 +4,7 @@ import { Fragment, useLayoutEffect, useRef, useState, type KeyboardEvent } from 
 import Link from "next/link"
 import cab from "@/components/CabeceraRegistro.module.css"
 import Caracteristicas from "@/components/Caracteristicas"
-import ChipTipo from "@/components/ChipTipo"
+import Tipos from "@/components/Tipos"
 import Icono from "@/components/Icono"
 import Sprite from "@/components/Sprite"
 import type { ClaveJuego } from "@/lib/juegos"
@@ -63,7 +63,7 @@ function Contenido({ entrada, dex, juego, hoja, elegir, cerrar, abierta, alterna
           </div>
           <h2>{nombre}</h2>
           {!hoja && descripcion}
-          <div className={s.chips}>{tipos.map(t => <ChipTipo key={t} tipo={t} pequeno />)}</div>
+          <div className={s.chips}><Tipos tipos={tipos} pequeno /></div>
           {hoja && <p className={s.primera}>{obtencion[0]?.texto}</p>}
         </div>
         {hoja && (

@@ -5,7 +5,7 @@ import type { DatosGen, Marca, Pokemon } from "@data/tipos"
 import AnotarReciente from "@/components/AnotarReciente"
 import CabeceraRegistro from "@/components/CabeceraRegistro"
 import Caracteristicas from "@/components/Caracteristicas"
-import ChipTipo from "@/components/ChipTipo"
+import Tipos from "@/components/Tipos"
 import { Disponible } from "@/components/Disponible"
 import EnlaceVolver from "@/components/EnlaceVolver"
 import EstadoDato from "@/components/EstadoDato"
@@ -193,7 +193,7 @@ export default async function PaginaPokemon({ params }: Props) {
           escenario={<Sprite src={spriteJuego(ficha.sprite, clave)} respaldo={spriteGenerico(ficha.sprite)}
             alt={`${ficha.nombre} en ${edicion}`} tam={128} />}
           titulo={ficha.nombre} secundaria={`Pokémon ${ficha.categoria}`}
-          chips={datos?.tipos.map((tipo) => <ChipTipo key={tipo} tipo={tipo} />)}
+          chips={datos && <Tipos tipos={datos.tipos} />}
           datos={atributosPokemon(ficha, datos)} numero={numero} rotuloNumero="Nacional" ariaNumero={`Número nacional ${numero.slice(1)}`}
         />
         {ficha.formas.length > 1 && (
