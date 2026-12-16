@@ -8,14 +8,14 @@ const filas = [
   ["velocidad", "Velocidad"],
 ] as const
 
-export default function Caracteristicas({ stats }: { stats: Stats }) {
+export default function Caracteristicas({ stats, compacta }: { stats: Stats; compacta?: boolean }) {
   const barras = filas.flatMap(([clave, nombre]) => {
     const valor = stats[clave]
     return valor === undefined ? [] : [{ clave, nombre, valor }]
   })
 
   return (
-    <dl className={s.statbox}>
+    <dl className={compacta ? s.compacta : s.statbox}>
       {barras.map(({ clave, nombre, valor }) => (
         <div className={s.fila} key={clave}>
           <dt>{nombre}</dt>
@@ -27,6 +27,12 @@ export default function Caracteristicas({ stats }: { stats: Stats }) {
           </dd>
         </div>
       ))}
+      {compacta && (
+        <div className={s.fila}>
+          <dt>Total</dt>
+          <dd><span>{barras.reduce((suma, barra) => suma + barra.valor, 0)}</span></dd>
+        </div>
+      )}
     </dl>
   )
 }

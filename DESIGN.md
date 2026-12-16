@@ -281,7 +281,7 @@ Peores casos entre las 23 ediciones, sobre las superficies teñidas. Lo comprueb
 | `--mut` sobre la banda de buceo | 6,27 | 4,71 |
 | `--ink` sobre tarjeta de movimiento (peor tipo) | 10,83 | 13,57 |
 
-Todo cumple AA. Los puntos de tipo de 10px de las filas de la Pokédex llevan un borde interior de `--ink` al 55 % para llegar a 3:1 como gráfico sobre el fondo (sin él, 12 de 17 tipos no llegaban en claro).
+Todo cumple AA.
 
 ### Named Rules
 
@@ -330,13 +330,15 @@ Todo cumple AA. Los puntos de tipo de 10px de las filas de la Pokédex llevan un
 
 ## Layout
 
+- **Pokédex**. Mosaico de sprites con panel lateral fijo de 340px (280px en compañero). A ≤ 700px se convierte en una hoja inferior con resumen y botón «Más». El interruptor Sprite/Icono recuerda la vista en `kc:vista-pokedex`. Un zigzag vertical lo separa del desplegable de tipo, nuevo uso del zigzag pedido por el propietario.
+  La rejilla usa `tabindex` móvil. Las flechas seleccionan un Pokémon y la vuelta desde la ficha con `#<nacional>` centra su tesela.
 - **Explorador** (fichas de Pokémon y de lugar): rejilla `300px | 1fr`. La lista lateral es `sticky`, con scroll propio (`max-height: calc(100vh - 72px)`), filas de 44px con icono de 32px, número y nombre. A ≤ 1100px de ancho la lista se oculta y aparece encima del registro el enlace «Pokédex nacional» / «Lugares de Hoenn» con el icono volver.
 - **Registro:** `padding: 24px 36px 48px`. Bloques separados 44px.
 - **Página** (listados y herramientas): `max-width: 1360px`, centrada, `padding: 28px 36px 48px`.
-- **Facetas:** una sola fila de pestañas en zigzag, con el mismo trazo y el mismo tramo deslizante que en Lugares. Si no cabe, se desplaza horizontalmente. En compañero, la Pokédex y las Formas la ocultan; el Tracker y Eventos la mantienen. La usan la Pokédex (fichas de tipo pequeñas), las Formas, el Tracker y Eventos.
+- **Facetas:** una sola fila de pestañas en zigzag, con el mismo trazo y el mismo tramo deslizante que en Lugares. Si no cabe, se desplaza horizontalmente. La Pokédex la usa para elegir entre regional y nacional cuando hay regional. En compañero la mantienen la Pokédex, el Tracker y Eventos. Las Formas la ocultan.
 - **Ficha de Pokémon, de arriba abajo:** cabecera → evolución y características lado a lado (`2fr | 1fr` a ≥ 1301px; apiladas por debajo) → obtención en tu edición → movimientos en tu edición con selector de método (Por nivel, MT y MO, Huevo, Tutor, Especiales) → pie de fuentes.
 - **Ficha de lugar:** cabecera con la imagen del lugar → encuentros → entrenadores → objetos (por zonas: Sur, Norte) → pie.
-- **Rejillas de tarjetas.** `repeat(auto-fill, minmax(min(N, 100%), 1fr))` con N = 520 (cadenas de «Hace evolucionar» en la página de objeto, 24px de hueco), 520 (filas de la página de Objetos, MT y MO incluidas, 28px de hueco), 330 (movimientos), 320 (obtención), 300 (entrenadores, grupos huevo), 280 (fichas de evento, apariciones de un oscuro), 260 (Pokédex, padres), 240 (tiendas), 180 (Pokémon que aprenden), 76 (capturas). Lugares: filas como Objetos, N=520 con 28px de hueco. Hueco de 6–8px en listas densas y 12px en tarjetas. Los encuentros y los oscuros del lugar fluyen en columnas de 340px mediante `columns`; si no llenan el ancho, el grupo se centra y el título sigue a la izquierda (`ColumnasCentradas`). Un método largo o una zona ancha ocupa todo el ancho y parte las columnas en tramos: las tarjetas de encima y de debajo se centran cada grupo por su cuenta.
+- **Rejillas de tarjetas.** `repeat(auto-fill, minmax(min(N, 100%), 1fr))` con N = 520 (cadenas de «Hace evolucionar» en la página de objeto, 24px de hueco), 520 (filas de la página de Objetos, MT y MO incluidas, 28px de hueco), 330 (movimientos), 320 (obtención), 300 (entrenadores, grupos huevo), 280 (fichas de evento, apariciones de un oscuro), 260 (padres), 240 (tiendas), 180 (Pokémon que aprenden), 76 (capturas y Pokédex). Lugares: filas como Objetos, N=520 con 28px de hueco. Hueco de 6–8px en listas densas y 12px en tarjetas. Los encuentros y los oscuros del lugar fluyen en columnas de 340px mediante `columns`; si no llenan el ancho, el grupo se centra y el título sigue a la izquierda (`ColumnasCentradas`). Un método largo o una zona ancha ocupa todo el ancho y parte las columnas en tramos: las tarjetas de encima y de debajo se centran cada grupo por su cuenta.
 
 ### Espaciado
 
@@ -465,7 +467,7 @@ La pieza que más identidad lleva: el cuerpo de Kecleon del color de la edición
 
 - `display: inline-flex`, 24px de alto, `padding: 0 10px`, radio 6px, Albert Sans 600 12px, fondo `--t` y texto `--t-ink` (tabla de Colors). Nunca se parten de línea.
 - Versión pequeña en tarjetas de evolución: 20px de alto, 11px.
-- Variantes de dato: punto de 10×10 del color del tipo (filas de la Pokédex, movimientos huevo en Cría). En Cría va con el nombre al lado. En las filas de la Pokédex lleva borde interior de `--ink` al 55 % y el grupo es `role="img"` con `aria-label="Planta y Veneno"`.
+- Variantes de dato: punto de 10×10 del color del tipo con el nombre al lado en los movimientos huevo de Cría.
 - `.tag-shadow` (Orre): fondo `#1b1111`, texto `#f3d6d3`, borde interior `#6b2a26`; marca «Pokémon oscuro».
 
 ### Tarjetas de movimiento
@@ -672,8 +674,8 @@ Para la AYN Thor (832×412 y 537×412) y el móvil en horizontal. Lo útil en pa
 - **Contraste:** AA en los dos temas y en las 23 ediciones (tabla de Colors).
 - **Foco:** botones, enlaces y casillas usan `:focus-visible` con contorno de 2px en `--ink` y separación de 2px. En las casillas, el contorno va en la caja dibujada. Los campos de texto no llevan contorno. El zigzag del buscador pasa a `--ink` al enfocar. El campo de la clave indica el foco con el borde en `--ed`.
 - **Teclado:** todo es botón o enlace nativo. Esc cierra el panel de juegos, los popovers y la búsqueda superpuesta. «/» enfoca el buscador. Las pestañas de compañero usan `role="tablist"`/`tab` con `aria-selected` y `aria-controls`, y cada bloque es `role="tabpanel"`. El foco nunca se pierde al repintar: el botón de tema se actualiza en su sitio, los filtros devuelven el foco al botón pulsado y el panel de juegos lo devuelve a su botón. Las facetas que son enlaces marcan la actual con `aria-current`, no con `aria-pressed`.
-- **Táctil:** objetivos de 44×44 como mínimo (botones de icono, control de juego, facetas, recientes, filas de lista y nombres de la Pokédex, casillas, Poké Ball de la Pokédex, pestañas). «+N» mide 44 × 44 px y el nombre de la foto de zona tiene un área de toque de 44 px de alto. Los Pokémon del equipo, 72×84.
-- En pantallas táctiles, los nombres de la Pokédex y de las rejillas de Pokémon, las fechas de Eventos y los resúmenes del buscador saltan de línea si necesitan más espacio.
+- **Táctil:** objetivos de 44×44 como mínimo (botones de icono, control de juego, facetas, recientes, filas de lista, teselas de la Pokédex, casillas, pestañas). «+N» mide 44 × 44 px y el nombre de la foto de zona tiene un área de toque de 44 px de alto. Los Pokémon del equipo, 72×84.
+- En pantallas táctiles, los nombres de las rejillas de Pokémon, las fechas de Eventos y los resúmenes del buscador saltan de línea si necesitan más espacio.
 - **El color nunca va solo:** los tipos llevan su nombre; las ediciones, su nombre; los métodos, icono con título; los estados, su título.
 - **Sprites:** `alt` con el nombre salvo que el nombre ya esté escrito al lado (`alt=""`). Si un sprite no carga, un hueco discontinuo del mismo tamaño con `title="Sin sprite"`.
 - `lang="es"` y textos solo en español.

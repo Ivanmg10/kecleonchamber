@@ -1,72 +1,228 @@
 "use client"
 
-import { useState } from "react"
-import Link from "next/link"
+import { useEffect, useId, useMemo, useRef, useState, useSyncExternalStore, type KeyboardEvent } from "react"
 import type { Gen, Tipo } from "@data/tipos"
 import ChipTipo from "@/components/ChipTipo"
 import Facetas from "@/components/Facetas"
-import PuntosTipo from "@/components/PuntosTipo"
+import Icono from "@/components/Icono"
 import Sprite from "@/components/Sprite"
-import Casilla from "@/components/marcas/Casilla"
-import { useMarcas } from "@/components/marcas/MarcasProvider"
+import { useDesplegable } from "@/components/useDesplegable"
+import { filtrar } from "@/lib/capturas"
 import { nombreJuego, type ClaveJuego } from "@/lib/juegos"
 import { numero3, ORDINALES, TIPOS } from "@/lib/nombres"
-import type { FilaDex } from "@/lib/pokemon"
-import { iconoMenu } from "@/lib/sprites"
+import type { EntradaPokedex } from "@/lib/pokedex"
+import { iconoMenu, spriteGenerico, spriteJuego } from "@/lib/sprites"
+import PanelPokemon from "./PanelPokemon"
 import s from "./Pokedex.module.css"
 
-type Props = { juego: ClaveJuego; filas: FilaDex[]; tipos: Tipo[]; maximo: number; gen: Gen }
+type Props = { juego: ClaveJuego; entradas: EntradaPokedex[]; tipos: Tipo[]; region: string | null; gen: Gen }
+type Vista = "sprite" | "icono"
+const claveVista = "kc:vista-pokedex"
+const mediaHoja = "(max-width:700px)"
 
-export default function Pokedex({ juego, filas, tipos, maximo, gen }: Props) {
-  const [filtro, setFiltro] = useState<Tipo | null>(null)
-  const [filtrado, setFiltrado] = useState(false)
-  const { tiene } = useMarcas()
-  const filasConCaptura = filas.map((fila) => ({ ...fila, capturado: tiene("captura", String(fila.nacional)) }))
-  const capturas = filasConCaptura.filter(({ capturado }) => capturado).length
-  const visibles = filasConCaptura.filter((fila) => !filtro || fila.tipos.includes(filtro))
-  const edicion = nombreJuego(juego)
+function suscribirHash(avisar: () => void) {
+  window.addEventListener("hashchange", avisar)
+  return () => window.removeEventListener("hashchange", avisar)
+}
 
-  function filtrar(nuevoFiltro: Tipo | null) {
-    if (nuevoFiltro === filtro) return
-    setFiltro(nuevoFiltro)
-    setFiltrado(true)
+function suscribirHoja(avisar: () => void) {
+  const medio = window.matchMedia(mediaHoja)
+  medio.addEventListener("change", avisar)
+  return () => medio.removeEventListener("change", avisar)
+}
+
+function suscribirVista(avisar: () => void) {
+  window.addEventListener("storage", avisar)
+  window.addEventListener(claveVista, avisar)
+  return () => {
+    window.removeEventListener("storage", avisar)
+    window.removeEventListener(claveVista, avisar)
+  }
+}
+
+function leerVista(): Vista {
+  try {
+    return localStorage.getItem(claveVista) === "icono" ? "icono" : "sprite"
+  } catch {
+    return "sprite"
+  }
+}
+
+function FiltroTipo({ tipos, base, tipo, elegir }: {
+  tipos: Tipo[]; base: EntradaPokedex[]; tipo: Tipo | null; elegir: (tipo: Tipo | null) => void
+}) {
+  const id = useId()
+  const { caja, boton, abierto, alternar, cerrar } = useDesplegable(id)
+  const cuentas = useMemo(() => tipos.map(t => ({
+    t, total: base.filter(e => e.tipos.includes(t)).length,
+  })), [base, tipos])
+
+  function aplicar(t: Tipo | null) {
+    elegir(t)
+    cerrar()
+    boton.current?.focus()
+  }
+
+  return (
+    <div ref={caja} className={s.filtro}>
+      <button type="button" ref={boton} className={s.selector} onClick={alternar}
+        aria-expanded={abierto} aria-controls={id}
+        aria-label={tipo ? `Filtrar por tipo: ${TIPOS[tipo].nombre}` : "Filtrar por tipo"}>
+        {tipo ? <ChipTipo tipo={tipo} pequeno /> : "Tipo"}
+        <Icono nombre="chevron" className={s.chevron} />
+      </button>
+      <div id={id} className={s.tipos} hidden={!abierto} inert={!abierto}>
+        <button type="button" aria-pressed={tipo === null} onClick={() => aplicar(null)}>Todos los tipos</button>
+        {cuentas.map(({ t, total }) => (
+          <button type="button" key={t} aria-pressed={tipo === t} disabled={!total} onClick={() => aplicar(t)}>
+            <ChipTipo tipo={t} pequeno /><b>{total}</b>
+          </button>
+        ))}
+      </div>
+    </div>
+  )
+}
+
+export default function Pokedex({ juego, entradas, tipos, region, gen }: Props) {
+  const regional = useMemo(() => entradas.flatMap(e => e.regional === null ? [] : [{ ...e, numero: e.regional }])
+    .sort((a, b) => a.numero - b.numero), [entradas])
+  const nacional = useMemo(() => entradas.map(e => ({ ...e, numero: e.nacional })), [entradas])
+  const hash = useSyncExternalStore(suscribirHash, () => window.location.hash, () => "")
+  const numeroHash = Number(hash.slice(1))
+  const entradaHash = Number.isInteger(numeroHash) ? entradas.find(e => e.nacional === numeroHash) : undefined
+  const n = entradaHash?.nacional
+  const [dexElegido, setDex] = useState<"regional" | "nacional" | null>(null)
+  const dex = dexElegido ?? (regional.length && entradaHash?.regional !== null ? "regional" : "nacional")
+  const [tipo, setTipo] = useState<Tipo | null>(null)
+  const [consulta, setConsulta] = useState("")
+  const base = dex === "regional" ? regional : nacional
+  const [fijoElegido, setFijo] = useState<number | null>(null)
+  const fijo = fijoElegido ?? n ?? base[0]?.nacional
+  const [previa, setPrevia] = useState<number | null>(null)
+  const hoja = useSyncExternalStore(suscribirHoja, () => window.matchMedia(mediaHoja).matches, () => false)
+  const guardada = useSyncExternalStore(suscribirVista, leerVista, () => "sprite" as const)
+  const [temporal, setTemporal] = useState<Vista | null>(null)
+  const vista = temporal ?? guardada
+  const visibles = useMemo(() => filtrar(tipo ? base.filter(e => e.tipos.includes(tipo)) : base, consulta),
+    [base, tipo, consulta])
+  const seleccion = visibles.find(e => e.nacional === fijo) ?? visibles[0]
+  const actual = !hoja && previa !== null ? visibles.find(e => e.nacional === previa) ?? seleccion : seleccion
+  const teselaHash = useRef<HTMLButtonElement>(null)
+  const centrada = useRef(false)
+
+  useEffect(() => {
+    if (centrada.current || !teselaHash.current) return
+    teselaHash.current.scrollIntoView({ block: "center" })
+    centrada.current = true
+  }, [n])
+
+  function navegar(evento: KeyboardEvent<HTMLDivElement>) {
+    const rejilla = evento.currentTarget
+    const indice = visibles.indexOf(seleccion)
+    let destino: number
+    switch (evento.key) {
+      case "ArrowLeft": destino = indice - 1; break
+      case "ArrowRight": destino = indice + 1; break
+      case "ArrowUp":
+      case "ArrowDown": {
+        const columnas = getComputedStyle(rejilla).gridTemplateColumns.split(" ").length
+        destino = indice + (evento.key === "ArrowUp" ? -columnas : columnas)
+        break
+      }
+      case "Home": destino = 0; break
+      case "End": destino = visibles.length - 1; break
+      default: return
+    }
+    evento.preventDefault()
+    const tesela = rejilla.children[destino]
+    if (!(tesela instanceof HTMLButtonElement)) return
+    elegir(visibles[destino].nacional)
+    tesela.focus({ preventScroll: true })
+    tesela.scrollIntoView({ block: "nearest" })
+  }
+
+  function cambiarVista(valor: Vista) {
+    try {
+      localStorage.setItem(claveVista, valor)
+      setTemporal(null)
+      window.dispatchEvent(new Event(claveVista))
+    } catch {
+      setTemporal(valor)
+    }
+  }
+
+  function elegir(numero: number) {
+    setFijo(numero)
+    setPrevia(null)
+    if (!visibles.some(e => e.nacional === numero)) {
+      setConsulta("")
+      setTipo(null)
+      if (!base.some(e => e.nacional === numero)) setDex("nacional")
+    }
   }
 
   return (
     <main className={s.page}>
-      <h1>Pokédex nacional</h1>
-      <p className={s.sub}>{capturas} de {maximo} · {edicion}</p>
-      <Facetas etiqueta="Filtrar por tipo" className={s.filtros}>
-        <button type="button" aria-pressed={filtro === null}
-          onClick={(e) => { filtrar(null); e.currentTarget.focus() }}>Todos</button>
-        {tipos.map((tipo) => (
-          <button type="button" key={tipo} className={s.chip} aria-pressed={filtro === tipo}
-            onClick={(e) => { filtrar(tipo); e.currentTarget.focus() }}>
-            <ChipTipo tipo={tipo} pequeno />
-          </button>
-        ))}
-      </Facetas>
-      <div className={`${s.dexgrid} entra`} key={filtro ?? "todos"} data-filtrado={filtrado || undefined}>
-        {visibles.map(({ slug, nacional, nombre, tipos, capturado }) => (
-          <div className={capturado ? `${s.dexrow} ${s.done}` : s.dexrow} key={slug}>
-            <Casilla tipo="captura" clave={String(nacional)} etiqueta={`Capturado: ${nombre}`} bola />
-            <Sprite src={iconoMenu(nacional, juego)} tam={32} alt="" />
-            <span className={s.numero}>{numero3(nacional)}</span>
-            <Link href={`/${juego}/pokemon/${slug}`} title={nombre} prefetch={false}>{nombre}</Link>
-            <PuntosTipo tipos={tipos} />
-          </div>
-        ))}
-      </div>
-      {filtro && !visibles.length && (
-        <div className="state" role="status">
-          <b>Sin resultados</b>
-          Ningún Pokémon de {edicion} es de tipo {TIPOS[filtro].nombre}.
+      <header className={s.cabecera}>
+        <div>
+          <h1>{dex === "regional" ? `Pokédex de ${region}` : "Pokédex nacional"}</h1>
+          <p className={s.sub}>{nombreJuego(juego)} · {base.length} Pokémon</p>
         </div>
-      )}
-      <p className="foot">
-        Datos: WikiDex (CC BY-SA 3.0). Nombres y tipos de la {ORDINALES[gen]} generación. Iconos: PokeAPI.
-        {" "}Las capturas se guardan con tu clave, una lista por juego.
-      </p>
+        <label className={s.q}>
+          <svg className="ic" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.5" cy="11.5" r="6.5" /><path d="m20 21-4.8-4.8" />
+            <circle cx="11.6" cy="10.4" r="2" fill="currentColor" stroke="none" />
+          </svg>
+          <input type="search" placeholder="Nombre o número" aria-label="Buscar en la Pokédex"
+            value={consulta} onChange={e => setConsulta(e.target.value)} />
+          <span className="zz" aria-hidden="true" />
+        </label>
+      </header>
+      <div className={s.fila}>
+        {regional.length > 0 && (
+          <Facetas grupo etiqueta="Pokédex">
+            <button type="button" aria-pressed={dex === "regional"} onClick={() => setDex("regional")}>
+              {region} <b>{regional.length}</b>
+            </button>
+            <button type="button" aria-pressed={dex === "nacional"} onClick={() => setDex("nacional")}>
+              Nacional <b>{nacional.length}</b>
+            </button>
+          </Facetas>
+        )}
+        <div className={s.mandos}>
+          <div className={s.vista} role="group" aria-label="Imagen">
+            <button type="button" aria-label="Sprite" aria-pressed={vista === "sprite"} onClick={() => cambiarVista("sprite")}>
+              <Sprite src={spriteJuego("25", juego)} respaldo={spriteGenerico("25")} tam={24} alt="" /><span>Sprite</span>
+            </button>
+            <button type="button" aria-label="Icono" aria-pressed={vista === "icono"} onClick={() => cambiarVista("icono")}>
+              <Sprite src={iconoMenu(25, juego)} tam={24} alt="" /><span>Icono</span>
+            </button>
+          </div>
+          <span className={s.sep} aria-hidden="true" />
+          <FiltroTipo base={base} tipos={tipos} tipo={tipo} elegir={setTipo} />
+        </div>
+      </div>
+      {actual ? (
+        <div className={s.mosaico}>
+          <div className={s.teselas} data-vista={vista} role="group" aria-label="Pokémon"
+            onKeyDown={navegar} onPointerLeave={() => setPrevia(null)}>
+            {visibles.map(({ nacional, nombre, numero, sprite, ausente }) => (
+              <button type="button" key={nacional} aria-label={`${nombre}, número ${numero}`}
+                ref={nacional === n ? teselaHash : null} tabIndex={nacional === seleccion.nacional ? 0 : -1}
+                aria-pressed={nacional === seleccion.nacional} className={ausente ? s.ausente : undefined}
+                onClick={() => elegir(nacional)}
+                onPointerOver={e => { if (!hoja && e.pointerType === "mouse") setPrevia(nacional) }}>
+                {vista === "sprite"
+                  ? <Sprite src={spriteJuego(sprite, juego)} respaldo={spriteGenerico(sprite)} tam={64} alt="" />
+                  : <Sprite src={iconoMenu(nacional, juego)} tam={32} alt="" />}
+                {numero3(numero)}
+              </button>
+            ))}
+          </div>
+          <PanelPokemon entrada={actual} dex={dex} juego={juego} hoja={hoja} elegir={elegir} />
+        </div>
+      ) : <div className="state" role="status"><b>Sin resultados</b>Ningún Pokémon coincide.</div>}
+      <p className="foot">Datos: WikiDex (CC BY-SA 3.0). Nombres y tipos de la {ORDINALES[gen]} generación. Sprites e iconos: PokeAPI.</p>
     </main>
   )
 }

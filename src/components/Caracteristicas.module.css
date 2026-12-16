@@ -17,3 +17,10 @@
   position:absolute; inset:0 auto 0 0; width:var(--w); background:var(--ed);
   transition:width .6s cubic-bezier(.22,1,.36,1);
 }
+
+.compacta { margin:0 }
+.compacta .fila {
+  grid-template-columns:64px 30px minmax(0,1fr); gap:8px; padding:2px 0; border:0; font-size:13px;
+}
+.compacta .fila dd { display:contents; font:13px var(--mono) }
+.compacta .fila:last-child { border-top:1px solid var(--rule); font-weight:700 }
