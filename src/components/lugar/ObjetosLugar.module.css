@@ -19,12 +19,18 @@
   font: 12px var(--mono); color: var(--mut); overflow-wrap: anywhere;
 }
 .tip {
-  display: none; position: absolute; left: 8px; right: 8px; top: calc(100% - 6px); z-index: 1;
+  position: absolute; left: 8px; right: 8px; top: calc(100% - 6px); z-index: 1;
   padding: 10px 12px; border: 1px solid var(--rule); border-radius: var(--r); background: var(--panel2);
   font-size: 13px; overflow-wrap: anywhere; box-shadow: 0 8px 24px rgb(0 0 0 / .35);
+  transform-origin: top center;
+  opacity: 0; visibility: hidden; translate: 0 -6px; scale: .98; pointer-events: none;
+  transition: opacity 130ms var(--entrada-curva), translate 130ms var(--entrada-curva), scale 130ms var(--entrada-curva), visibility 130ms;
 }
 .clamped:hover, .clamped:focus-within { z-index: 1 }
-.clamped:hover .tip, .clamped:focus-within .tip { display: block }
+.clamped:hover .tip, .clamped:focus-within .tip {
+  opacity: 1; visibility: visible; translate: 0; scale: 1; pointer-events: auto;
+  transition-duration: 180ms;
+}
 
 @media (prefers-reduced-motion: no-preference) {
   .it { transition: border-color .15s, background-color .15s }

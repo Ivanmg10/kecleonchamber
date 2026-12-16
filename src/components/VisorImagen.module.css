@@ -22,8 +22,10 @@
 }
 .plantas button {
   display:grid; place-items:center; flex:none; width:44px; height:44px;
-  border:0; border-radius:var(--r-sm); background:transparent; font-size:26px;
+  border:0; border-radius:var(--r-sm); background:transparent;
 }
+.anterior { rotate:90deg }
+.siguiente { rotate:-90deg }
 .plantas button:enabled:hover { background:var(--panel) }
 .plantas button:disabled { color:var(--mut); opacity:.5; cursor:default }
 .cerrar {

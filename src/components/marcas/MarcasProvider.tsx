@@ -173,21 +173,20 @@ export function MarcasProvider({ juego, children }: { juego: ClaveJuego; childre
   return (
     <Contexto value={valor}>
       {children}
-      {panel && (
-        <PanelClave
-          onCerrar={() => {
-            espera.current = null
-            setPanel(false)
-          }}
-          onAceptar={() => {
-            const op = espera.current
-            espera.current = null
-            setPanel(false)
-            if (op) aplicarYEnviar(op)
-            else void flush()
-          }}
-        />
-      )}
+      <PanelClave
+        abierto={panel}
+        onCerrar={() => {
+          espera.current = null
+          setPanel(false)
+        }}
+        onAceptar={() => {
+          const op = espera.current
+          espera.current = null
+          setPanel(false)
+          if (op) aplicarYEnviar(op)
+          else void flush()
+        }}
+      />
     </Contexto>
   )
 }

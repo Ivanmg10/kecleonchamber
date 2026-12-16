@@ -83,7 +83,7 @@
 
 .mas { position:relative; flex:none }
 .masBoton {
-  min-width:36px; height:44px; padding:0 6px; border:0; border-radius:var(--r-sm); background:none;
+  min-width:44px; height:44px; padding:0 6px; border:0; border-radius:var(--r-sm); background:none;
   color:var(--mut); font:400 12px var(--mono); cursor:pointer;
 }
 .masBoton:is(:hover,[aria-expanded="true"]) { color:var(--ed-text); background:var(--panel) }
@@ -91,6 +91,13 @@
   position:absolute; z-index:3; inset-inline-end:0; top:100%; min-width:200px;
   max-width:min(320px,calc(100vw - 32px)); padding:4px 10px; background:var(--panel2);
   border:1px solid var(--rule); border-radius:var(--r); box-shadow:0 8px 24px rgb(0 0 0 / .35); font-size:13px;
+  transform-origin:top right;
+  opacity:0; visibility:hidden; translate:0 -6px; scale:.98; pointer-events:none;
+  transition:opacity 130ms var(--entrada-curva), translate 130ms var(--entrada-curva), scale 130ms var(--entrada-curva), visibility 130ms;
+}
+.panel[data-abierta] {
+  opacity:1; visibility:visible; translate:0; scale:1; pointer-events:auto;
+  transition-duration:180ms;
 }
 .panel::before { content:""; position:absolute; inset-inline:0; top:-8px; height:8px }
 /* ponytail: lista vertical sin scroll; en Negro 2 un objeto puede llevar ~18 lugares. Si molesta, rejilla de 2 columnas. */
@@ -122,7 +129,6 @@
   .maquinasLista .lugar { grid-column:2/4; grid-row:2 }
 }
 @media (pointer:coarse) {
-  .masBoton { min-width:44px }
   .lugar a { min-height:44px }
 }
 @media (max-width:760px) {

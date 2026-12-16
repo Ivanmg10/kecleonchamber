@@ -1,4 +1,10 @@
 .keyp{position:fixed;top:68px;right:24px;z-index:40;width:min(380px,calc(100vw - 24px));padding:16px 16px 14px;border-radius:var(--r-lg);background:color-mix(in srgb,var(--panel2) 94%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 16px 40px rgb(0 0 0 / .4)}
+.keyp{
+  transform-origin:top right;
+  transition:opacity 180ms var(--entrada-curva),translate 180ms var(--entrada-curva),scale 180ms var(--entrada-curva),display 180ms allow-discrete;
+}
+.keyp[hidden]{display:none;pointer-events:none;opacity:0;translate:0 -4px;scale:.99;transition-duration:130ms}
+@starting-style{.keyp:not([hidden]){opacity:0;translate:0 -6px;scale:.98}}
 .keyp h2{margin:0;font:800 18px/1.2 var(--head)}
 .keyp p{margin:4px 0 12px;font-size:13px;color:var(--mut)}
 .keyp form{display:flex;gap:8px}
