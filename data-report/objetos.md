@@ -155,8 +155,8 @@ Tareas de modelo: 2556/2562
 
 ## Nombres de lugares sin resolver como objeto
 
-- Pokédex: 27
-- Deportivas: 16
+- Pokédex: 25
+- Deportivas: 14
 - Rokikos: 10
 - Muñeco Azurill: 9
 - Muñeco Marill: 9
@@ -167,7 +167,6 @@ Tareas de modelo: 2556/2562
 - Tarjeta Radio: 7
 - Adorno arena: 6
 - Bola de lodo: 6
-- C-Gear: 6
 - Cojín Ball: 6
 - Cojín diamante: 6
 - Cojín Pika: 6
@@ -200,6 +199,7 @@ Tareas de modelo: 2556/2562
 - Tarjeta expansión: 5
 - Tarjeta Mapa: 5
 - Barba tupida: 4
+- C-Gear: 4
 - Caja de regalo: 4
 - Gorro rojo: 4
 - Guitarra eléctrica: 4
