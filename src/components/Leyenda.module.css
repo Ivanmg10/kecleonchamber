@@ -1,0 +1,6 @@
+.leyenda {
+  display:flex; flex-wrap:wrap; gap:4px 14px; margin:0 0 14px; padding:6px 12px;
+  font-size:13px; color:var(--mut);
+}
+.leyenda span { display:inline-flex; align-items:center; gap:6px }
+.leyenda svg { width:16px; height:16px }

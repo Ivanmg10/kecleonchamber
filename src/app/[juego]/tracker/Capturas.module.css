@@ -70,7 +70,7 @@
 }
 @media (max-height:480px) {
   .page { padding:8px 12px }
-  .trk-head { padding:8px 12px 18px; grid-template-columns:minmax(0,1fr) auto; align-items:center }
+  .trk-head { padding:12px 14px 22px; grid-template-columns:minmax(0,1fr) auto; align-items:center }
   .trk-head h1 { font-size:22px }
   .trk-head .sub, .trk-n small, .trk-tools .q, .saved, .hint { display:none }
   .trk-n { font-size:26px }

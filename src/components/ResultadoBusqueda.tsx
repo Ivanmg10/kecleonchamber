@@ -1,4 +1,8 @@
+import type { CSSProperties } from "react"
 import type { Resultado } from "@/lib/buscar"
+import { TIPOS } from "@/lib/nombres"
+import ChipTipo from "./ChipTipo"
+import s from "./ResultadoBusqueda.module.css"
 import Icono from "./Icono"
 import Sprite from "./Sprite"
 
@@ -20,17 +24,28 @@ export function numeroResultado(numero: number) {
   return `#${String(numero).padStart(3, "0")}`
 }
 
+export function ResumenResultado({ resultado }: { resultado: Resultado }) {
+  return (
+    <>
+      {resultado.tipoMov && <span className={s.tipo}><ChipTipo tipo={resultado.tipoMov} plano /></span>}
+      {resultado.resumen.join(" / ")}
+    </>
+  )
+}
+
 export function MiniaturaResultado({ resultado, tam, className }: {
   resultado: Resultado
   tam: number
   className: string
 }) {
-  const { tipo, imagen, respaldo } = resultado
+  const { tipo, tipoMov, imagen, respaldo } = resultado
   return (
     <span className={className} aria-hidden="true">
-      {imagen
-        ? <Sprite src={imagen} respaldo={respaldo} silueta={tipo === "objeto" ? "objeto" : undefined} alt="" tam={tam} />
-        : tipo !== "pokemon" && tipo !== "oscuro" && <Icono nombre={tipo} />}
+      {tipo === "movimiento" && tipoMov
+        ? <span className={s.disco} style={{ "--t": TIPOS[tipoMov].color } as CSSProperties} />
+        : imagen
+          ? <Sprite src={imagen} respaldo={respaldo} silueta={tipo === "objeto" ? "objeto" : undefined} alt="" tam={tam} />
+          : tipo !== "pokemon" && tipo !== "oscuro" && <Icono nombre={tipo} />}
     </span>
   )
 }

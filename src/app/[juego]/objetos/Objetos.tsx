@@ -2,9 +2,11 @@
 
 import Link from "next/link"
 import { useId, useRef, useState } from "react"
+import type { MetodoObjeto } from "@data/tipos"
 import Bloque from "@/components/Bloque"
 import ChipTipo from "@/components/ChipTipo"
 import Icono from "@/components/Icono"
+import Leyenda from "@/components/Leyenda"
 import Pestanas from "@/components/Pestanas"
 import Sprite from "@/components/Sprite"
 import type { ClaveJuego } from "@/lib/juegos"
@@ -25,6 +27,22 @@ function Lugares({ lugares }: { lugares: LugarFila[] }) {
   )
 }
 
+function IconosMetodos({ metodos }: { metodos: MetodoObjeto[] }) {
+  const visibles = metodos.length > 4 ? metodos.slice(0, 3) : metodos
+  const ocultos = metodos.slice(visibles.length).map(m => METODOS_OBJETO[m].texto)
+  return (
+    <span className={s.iconos}>
+      {visibles.map(m => <Icono key={m} nombre={METODOS_OBJETO[m].icono} titulo={METODOS_OBJETO[m].texto} />)}
+      {ocultos.length > 0 && (
+        <span className={s.mas} title={ocultos.join(", ")}>
+          <span aria-hidden="true">+{ocultos.length}</span>
+          <span className="vh">y también {ocultos.slice(0, -1).join(", ")} y {ocultos.at(-1)}</span>
+        </span>
+      )}
+    </span>
+  )
+}
+
 function ListaObjetos({ juego, filas, filtrado }: { juego: ClaveJuego; filas: FilaObjeto[]; filtrado: boolean }) {
   return (
     <ul className={`${s.filas} entra`} role="list" data-filtrado={filtrado || undefined}>
@@ -39,12 +57,7 @@ function ListaObjetos({ juego, filas, filtrado }: { juego: ClaveJuego; filas: Fi
             <span className={s.via}>
               {resumen.tipo === "vias" ? (
                 <>
-                  <span className={s.iconos}>
-                    {resumen.metodos.map((metodo) => {
-                      const { icono, texto } = METODOS_OBJETO[metodo]
-                      return <Icono key={metodo} nombre={icono} titulo={texto} />
-                    })}
-                  </span>
+                  <IconosMetodos metodos={resumen.metodos} />
                   <span className={s.lugar}><Lugares lugares={resumen.lugares} /></span>
                 </>
               ) : (
@@ -122,15 +135,22 @@ export default function Objetos({ juego, nombreJuego, bolsillos }: Props) {
     }
 
     const visibles = bolsillo.objetos.filter(({ nombre }) => coincideConsulta([nombre], consulta))
+    const presentes = new Set(visibles.flatMap(({ resumen }) => resumen.tipo === "vias" ? resumen.metodos : []))
+    const items = (Object.keys(METODOS_OBJETO) as MetodoObjeto[]).filter(m => presentes.has(m)).map(m => METODOS_OBJETO[m])
     const grupos = gruposPorCategoria(bolsillo.objetos, visibles)
     return {
       id, etiqueta, cuenta: cifra(visibles.length), desactivada: visibles.length === 0,
-      contenido: grupos ? grupos.map(({ categoria, filas }) => (
-        <section className={s.grupo} key={categoria}>
-          <h3>{categoria}<span className={s.n}>{cifra(filas.length)}</span></h3>
-          <ListaObjetos juego={juego} filas={filas} filtrado={filtrado} />
-        </section>
-      )) : <ListaObjetos juego={juego} filas={visibles} filtrado={filtrado} />,
+      contenido: (
+        <>
+          <Leyenda items={items} />
+          {grupos ? grupos.map(({ categoria, filas }) => (
+            <section className={s.grupo} key={categoria}>
+              <h2>{categoria}<span className={s.n}>{cifra(filas.length)}</span></h2>
+              <ListaObjetos juego={juego} filas={filas} filtrado={filtrado} />
+            </section>
+          )) : <ListaObjetos juego={juego} filas={visibles} filtrado={filtrado} />}
+        </>
+      ),
     }
   })
 

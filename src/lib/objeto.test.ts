@@ -3,7 +3,7 @@ import { test } from "node:test"
 import { genDe } from "@data/enJuego"
 import { fichaObjeto, fichaPokemon, indiceMovimientos, indiceObjetos, indicePokemon, indicePorSlug, lugaresPorSlug, tablaMt } from "./datos"
 import {
-  codigoEnJuego, evolucionaCon, imagenObjeto, maquinasDe, objetosPorBolsillo, precioYMedallaMt, resumenObjeto,
+  codigoEnJuego, evolucionaCon, imagenObjeto, maquinasDe, objetosPorBolsillo, precioCabecera, precioYMedallaMt, resumenObjeto,
   slugObjetoPorSprite, viasDeObjeto,
 } from "./objeto"
 
@@ -154,4 +154,17 @@ test("en Rojo la MT15 cuesta 5500 fichas", () => {
 
 test("en Rubí la MT28 usa el precio de su generación cuando la edición no tiene precio", () => {
   assert.deepEqual(precioYMedallaMt(fichaObjeto("mt28"), "rubi").precio, { cantidad: 2000, moneda: "pm" })
+})
+
+test("precio de cabecera según las tiendas de Esmeralda", () => {
+  assert.equal(precioCabecera(fichaObjeto("caramelo-raro")!, "esmeralda"), "48 PB")
+  assert.equal(precioCabecera(fichaObjeto("pocion")!, "esmeralda"), "300 ₽")
+  assert.equal(precioCabecera(fichaObjeto("mt30")!, "esmeralda"), null)
+})
+
+test("Roca del Rey en Esmeralda incluye todos los métodos de la ficha y la tienda", () => {
+  const objeto = fichaObjeto("roca-del-rey")!
+  const resumen = resumenObjeto(objeto, "esmeralda", lugaresPorSlug())
+  assert.equal(resumen.tipo, "vias")
+  assert.deepEqual(resumen.metodos, ["regalo", "recogida", "salvaje", "premio", "canje", "tienda"])
 })

@@ -8,7 +8,7 @@ import ObtencionObjeto from "@/components/ObtencionObjeto"
 import Sprite from "@/components/Sprite"
 import { fichaObjeto, fichaPokemon, indicePokemon, indicePorSlug, objetosPorSlug, tablaMt } from "@/lib/datos"
 import { esClaveJuego, JUEGOS, nombreJuego } from "@/lib/juegos"
-import { codigoEnJuego, esCodigoMaquina, evolucionesDeObjeto, imagenObjeto } from "@/lib/objeto"
+import { BOLSILLOS, codigoEnJuego, esCodigoMaquina, evolucionesDeObjeto, imagenObjeto, precioCabecera } from "@/lib/objeto"
 import s from "./page.module.css"
 
 type Props = { params: Promise<{ juego: string; slug: string }> }
@@ -39,6 +39,10 @@ export default async function PaginaObjeto({ params }: Props) {
 
   const edicion = nombreJuego(juego)
   const { nombre, sprite, categoria, descripcion, notas } = objeto
+  const etiqueta = BOLSILLOS.find(([clave]) => clave === indice.bolsillo)![1]
+  const precio = precioCabecera(objeto, juego)
+  const datos: { dt: string; dd: string }[] = [{ dt: "Bolsillo", dd: etiqueta }]
+  if (precio !== null) datos.push({ dt: "Precio", dd: precio })
   const img = imagenObjeto({ sprite, mt: objeto.mt?.codigo }, juego)
   const evoluciones = sprite
     ? evolucionesDeObjeto(sprite, juego, () => indicePokemon().map((p) => fichaPokemon(p.slug)), indicePorSlug())
@@ -50,7 +54,7 @@ export default async function PaginaObjeto({ params }: Props) {
       <AnotarReciente reciente={{
         juego, href: `/${juego}/objetos/${slug}`, nombre, icono: img?.src ?? "lugar",
       }} />
-      <CabeceraRegistro variante="item" titulo={nombre} secundaria={categoria ?? "Objeto"} datos={[]}
+      <CabeceraRegistro variante="item" titulo={nombre} secundaria={categoria ?? "Objeto"} datos={datos} datosEnCompanero
         escenario={<Sprite src={img?.src ?? null} respaldo={img?.respaldo} silueta="objeto" alt="" tam={120} />} />
       <Bloque titulo={`Dónde se consigue en ${edicion}`}>
         <ObtencionObjeto objeto={objeto} juego={juego} />

@@ -81,7 +81,7 @@
   .place .catno { grid-column:2; grid-row:2 }
 }
 @media (max-height:480px), (max-width:760px) {
-  .head { grid-template-columns:auto minmax(0,1fr) auto; align-items:start; padding:6px 12px 18px; gap:0 12px }
+  .head { grid-template-columns:auto minmax(0,1fr) auto; align-items:start; padding:16px 16px 28px; gap:0 12px }
   .stage { width:64px; height:64px }
   .move > :global(.ic) { width:48px; height:48px }
   .main { grid-column:auto }
@@ -96,7 +96,7 @@
   .place .main, .place .catno { grid-row:1 }
 }
 @media (max-height:480px) {
-  .head { align-items:center }
+  .head { align-items:center; padding:12px 14px 22px }
   .sub, .desc, .facts, .catno small { display:none }
   .datosEnCompanero .desc { display:block }
   .datosEnCompanero .facts { display:grid; gap:4px 12px; margin-top:8px }
