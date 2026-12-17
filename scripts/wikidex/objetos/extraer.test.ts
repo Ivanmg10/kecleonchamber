@@ -244,4 +244,31 @@ test("extrae con un modelo falso, conserva los bloques fallidos y junta los sola
   assert.match(informe, /Banda Recia: .*Canje por 17 PB/)
   assert.match(informe, /Banda Recia: .*Canje por 18 PB/)
   assert.doesNotMatch(informe, /Banda Recia: .*Canje por 16 PB/)
+
+  await t.test("separa los canjes de Poción por edición y compacta solo Rubí y Zafiro", async () => {
+    const pocion = paginas.get("Poción")!
+    assert(!("falta" in pocion))
+    paginas.set(pocion.titulo, {
+      ...pocion,
+      wikitext: [
+        pocion.wikitext.split("== Obtención ==")[0],
+        "== Obtención ==",
+        "; Pokémon Rubí, Pokémon Zafiro y Pokémon Esmeralda",
+        "* Canje por 16 PB.{{Sup/3|E}}",
+        "* Canje por 17 PB{{sup/3|RZ}}.",
+      ].join("\n"),
+    })
+    await extraerObjetos({ ...opciones, sinModelos: true })
+    assert.equal(llamadas, llamadasConModelos)
+    const { obtencion } = await leer<Objeto>("objetos/pocion.json")
+    assert.deepEqual(obtencion.zafiro, { igualQue: "rubi" })
+    assert(!("igualQue" in obtencion.esmeralda))
+    for (const [juego, precio] of [["rubi", 17], ["zafiro", 17], ["esmeralda", 16]] as const) {
+      const valor = enJuego(obtencion, juego)
+      assert(!esMarca(valor))
+      assert.deepEqual(valor.vias.map(({ precio }) => precio), [precio])
+      assert.equal(valor.vias[0].texto, `Canje por ${precio} PB.`)
+      assert.equal(valor.texto, valor.vias[0].texto)
+    }
+  })
 })

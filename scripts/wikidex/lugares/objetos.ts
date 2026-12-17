@@ -1,6 +1,7 @@
 import type { ClaveJuego } from "../../../data/juegos"
 import type { ArticuloTienda, ObjetoEnLugar, Tienda } from "../../../data/tipos"
 import { limpiar, normalizar, slug } from "../comun"
+import { marcaDeEdicion, quitarMarca } from "../ediciones"
 import { enlaces, plantillasLlamadas, secciones } from "../wikitext"
 import type { Plantilla, Seccion } from "../wikitext"
 import { CABECERAS_OBJETO, CABECERAS_TIENDA, juegosDeTitulo, nombreYEnlace, precioDe } from "./comun"
@@ -89,6 +90,31 @@ function juegosDeFila(
   return ediciones
 }
 
+function restringirPorMarca(
+  fila: Plantilla, juegosBloque: readonly ClaveJuego[], ctx: ContextoLugar, titulo: string, descripcionCruda?: string,
+) {
+  let descripcion = limpiar(descripcionCruda ?? "")
+  let ediciones = juegosDeFila(fila, juegosBloque, ctx, titulo, descripcion)
+  if (!ediciones.length) return { ediciones, descripcion }
+
+  const { nombrados, posicionales } = fila
+  for (const [origen, crudo] of [["nota", nombrados.nota], ["descripcion", descripcionCruda]] as const) {
+    if (!crudo) continue
+    const m = marcaDeEdicion(crudo)
+    if (!m) continue
+    const coincidentes = ediciones.filter((juego) => m.juegos.includes(juego))
+    if (!coincidentes.length) {
+      ctx.avisos.push(`${ctx.titulo}: se ignora la marca «${m.marca}» de «${limpiar(posicionales[0] ?? "")}» en «${titulo}» porque no coincide con los juegos del bloque`)
+      continue
+    }
+    ediciones = coincidentes
+    if (origen === "descripcion" && juegosBloque.some((juego) => !m.juegos.includes(juego))) {
+      descripcion = quitarMarca(descripcion, m.marca)
+    }
+  }
+  return { ediciones, descripcion }
+}
+
 function identificarObjeto(crudo: string, extra: string) {
   const { nombre, enlace } = nombreYEnlace(crudo)
   let movimientoMt: string | null = null
@@ -115,8 +141,7 @@ export function leerObjetos(wikitexto: string, ctx: ContextoLugar): Map<ClaveJue
 
       for (const fila of filas) {
         const [crudo = "", descripcionCruda = "", extra = ""] = fila.posicionales
-        const descripcion = limpiar(descripcionCruda)
-        const ediciones = juegosDeFila(fila, juegosBloque, ctx, titulo, descripcion)
+        const { ediciones, descripcion } = restringirPorMarca(fila, juegosBloque, ctx, titulo, descripcionCruda)
         if (!ediciones.length) continue
         const extraLimpio = normalizar(limpiar(extra))
         const cantidad = /[x×]\s*(\d+)/.exec(extraLimpio)?.[1]
@@ -152,7 +177,7 @@ export function leerTiendas(wikitexto: string, ctx: ContextoLugar): Map<ClaveJue
           tiendasEtiqueta.clear()
           etiqueta = etiquetas.next().value
         }
-        const ediciones = juegosDeFila(fila, juegosBloque, ctx, titulo)
+        const { ediciones } = restringirPorMarca(fila, juegosBloque, ctx, titulo)
         if (!ediciones.length) continue
         const [crudo = "", precioCrudo = "", extra = ""] = fila.posicionales
         const { precio, moneda, texto: precioTexto } = precioDe(precioCrudo)

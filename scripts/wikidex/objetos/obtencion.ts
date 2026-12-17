@@ -2,6 +2,7 @@ import { JUEGOS } from "../../../data/juegos"
 import type { ClaveJuego } from "../../../data/juegos"
 import type { Moneda, ViaObjeto } from "../../../data/tipos"
 import { limpiar, normalizar, numero, sinPlantillas } from "../comun"
+import { marcaDeEdicion } from "../ediciones"
 import { juegosDeTitulo } from "../lugares/comun"
 import { enlaces, secciones, textoLimpio } from "../wikitext"
 
@@ -78,6 +79,23 @@ export function juegosDeVineta(
     else avisar(restriccion)
   }
   return ediciones
+}
+
+/** Ediciones de una viñeta: primero «(solo en …)» y después la marca final.
+ *  `marca` solo viene si la marca final restringe el bloque (para quitarla del texto). */
+export function edicionesDeVineta(
+  vineta: string, juegos: readonly ClaveJuego[], avisar: (restriccion: string) => void,
+): { ediciones: readonly ClaveJuego[]; marca: string | null } {
+  const ediciones = juegosDeVineta(vineta, juegos, avisar)
+  const m = marcaDeEdicion(vineta)
+  if (!m) return { ediciones, marca: null }
+  const coincidentes = ediciones.filter((juego) => m.juegos.includes(juego))
+  if (!coincidentes.length) {
+    avisar(m.marca)
+    return { ediciones, marca: null }
+  }
+  const marca = juegos.some((juego) => !m.juegos.includes(juego)) ? m.marca : null
+  return { ediciones: coincidentes, marca }
 }
 
 export function lugaresDe(vineta: string, lugares: Map<string, string>): string[] {

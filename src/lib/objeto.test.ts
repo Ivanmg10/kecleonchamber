@@ -162,9 +162,18 @@ test("precio de cabecera según las tiendas de Esmeralda", () => {
   assert.equal(precioCabecera(fichaObjeto("mt30")!, "esmeralda"), null)
 })
 
-test("Roca del Rey en Esmeralda incluye todos los métodos de la ficha y la tienda", () => {
+test("Roca del Rey en Esmeralda tiene el canje y la tienda del Frente Batalla, sin el premio de la Torre Batalla", () => {
   const objeto = fichaObjeto("roca-del-rey")!
   const resumen = resumenObjeto(objeto, "esmeralda", lugaresPorSlug())
   assert.equal(resumen.tipo, "vias")
-  assert.deepEqual(resumen.metodos, ["regalo", "recogida", "salvaje", "premio", "canje", "tienda"])
+  assert.deepEqual(resumen.metodos, ["regalo", "recogida", "salvaje", "canje", "tienda"])
+  assert.equal(precioCabecera(objeto, "esmeralda"), "64 PB")
+})
+
+test("Roca del Rey en Rubí tiene el premio de la Torre Batalla, sin el canje ni la tienda del Frente Batalla", () => {
+  const objeto = fichaObjeto("roca-del-rey")!
+  const resumen = resumenObjeto(objeto, "rubi", lugaresPorSlug())
+  assert.equal(resumen.tipo, "vias")
+  assert.deepEqual(resumen.metodos, ["regalo", "recogida", "salvaje", "premio"])
+  assert.equal(precioCabecera(objeto, "rubi"), null)
 })

@@ -7,6 +7,7 @@ import type { Bolsillo, Gen, Lugar, LugarIndice, Marca, MtJson, Objeto, ObjetoIn
 import { crearCliente, titulosFinales } from "../client"
 import type { Cliente, PaginaCache } from "../client"
 import { compactarPorJuego, escribirAtomico, json, limpiar, normalizar, sinPlantillas } from "../comun"
+import { quitarMarca } from "../ediciones"
 import type { Entidad } from "../listas"
 import { mapaLugares } from "../lugares/comun"
 import { ejecutarLlm } from "../llm"
@@ -18,7 +19,7 @@ import { resolverObjeto } from "./alias"
 import { cargarAliasObjetos } from "./catalogo"
 import { cruzarLugares } from "./cruce"
 import { leerMt } from "./ficha"
-import { bloquesObtencion, juegosDeVineta, viaPorCodigo } from "./obtencion"
+import { bloquesObtencion, edicionesDeVineta, viaPorCodigo } from "./obtencion"
 import type { Bloque } from "./obtencion"
 import { INSTRUCCIONES_OBTENCION, idDe, validarBloque } from "./respuestas"
 import type { EntradaBloque, RespuestaVineta } from "./respuestas"
@@ -195,14 +196,23 @@ export async function extraerObjetos(op: OpcionesExtraccionObjetos = {}): Promis
       vinetas.código += bloque.vias.length - bloque.entrada.vinetas.length
       vinetas[sinEstructurar ? "sin_estructurar" : "modelo"] += bloque.entrada.vinetas.length
       const ediciones = sinEstructurar ? [] : bloque.vinetas.map((vineta) =>
-        juegosDeVineta(vineta, bloque.juegos, (restriccion) => {
+        edicionesDeVineta(vineta, bloque.juegos, (restriccion) => {
           desconocidas.push(`${ficha.titulo}: «${limpiar(vineta)}» · se ignora «${restriccion}» porque no coincide con los juegos del bloque`)
         }),
       )
       for (const juego of bloque.juegos) {
         let valorDelJuego = valor
         if (!sinEstructurar) {
-          const vias = valor.vias.filter((_, i) => ediciones[i].includes(juego))
+          const vias = valor.vias.flatMap((via, i) => {
+            if (!ediciones[i].ediciones.includes(juego)) return []
+            const { marca } = ediciones[i]
+            if (marca === null) return [via]
+            return [{
+              ...via,
+              texto: quitarMarca(via.texto, marca),
+              condicion: via.condicion === null ? null : quitarMarca(via.condicion, marca),
+            }]
+          })
           if (!vias.length) continue
           valorDelJuego = { vias, texto: vias.map(({ texto }) => texto).join("\n") }
         }
