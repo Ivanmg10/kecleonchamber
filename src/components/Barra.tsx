@@ -4,6 +4,7 @@ import Buscador from "./Buscador"
 import ControlJuego from "./ControlJuego"
 import MarcaBarra from "./MarcaBarra"
 import Pendiente from "./marcas/Pendiente"
+import PuntoSesion from "./marcas/PuntoSesion"
 import Recientes from "./Recientes"
 import type { ClaveJuego } from "@/lib/juegos"
 import s from "./Barra.module.css"
@@ -18,6 +19,7 @@ export default function Barra({ juego }: { juego?: ClaveJuego }) {
         {juego && <ControlJuego juego={juego} />}
         {juego && <Recientes juego={juego} />}
         {juego && <Pendiente />}
+        {juego && <PuntoSesion />}
         <BotonTema />
       </div>
     </BarraFija>

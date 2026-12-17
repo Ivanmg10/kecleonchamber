@@ -1,6 +1,6 @@
 .top{position:sticky;top:0;background:var(--ground);border-bottom:1px solid transparent;transition:min-height 320ms var(--entrada-curva),translate 260ms var(--entrada-curva),border-color 320ms;z-index:20;display:flex;align-items:center;gap:16px;padding:0 24px;min-height:92px}
 .top[data-compacta]{border-color:var(--rule)}
-.top[data-oculta]{translate:0 -100%}
+.top[data-oculta]:not(:has([aria-expanded="true"])){translate:0 -100%}
 /* Portada: sin logo en la barra y con la pared de sprites detrás; la barra es transparente hasta que se compacta. */
 .top:not(:has(.brand)){background:transparent;transition:min-height 320ms var(--entrada-curva),translate 260ms var(--entrada-curva),border-color 320ms,background-color 320ms}
 .top:not(:has(.brand))[data-compacta]{background:color-mix(in srgb,var(--ground) 88%,transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}

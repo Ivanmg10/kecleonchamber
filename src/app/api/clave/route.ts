@@ -26,3 +26,11 @@ export async function POST(request: Request) {
   respuesta.cookies.set(COOKIE_FLAG, "1", opciones)
   return respuesta
 }
+
+export async function DELETE() {
+  const respuesta = new NextResponse(null, { status: 204 })
+  const opciones = { secure: true, sameSite: "lax", path: "/", maxAge: 0 } as const
+  respuesta.cookies.set(COOKIE_SESION, "", { ...opciones, httpOnly: true })
+  respuesta.cookies.set(COOKIE_FLAG, "", opciones)
+  return respuesta
+}
