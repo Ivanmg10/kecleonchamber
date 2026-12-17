@@ -37,8 +37,12 @@ function fila(evento: Evento, juego: ClaveJuego) {
           {iconos.slice(0, 8).map(({ slug, nacional }) =>
             <Sprite key={slug} src={iconoMenu(nacional, juego)} alt="" tam={32} />,
           )}
-          {iconos.length > 8 && <em>+{iconos.length - 8}</em>}
-          {nivel !== null && <em>nv. {nivel}</em>}
+          {(iconos.length > 8 || nivel !== null) && (
+            <span className={s.extra}>
+              {iconos.length > 8 && <em>+{iconos.length - 8}</em>}
+              {nivel !== null && <em>nv. {nivel}</em>}
+            </span>
+          )}
         </span>
         <dl className={s.reg}>
           {REGIONES.map(({ clave, nombre }) => {
