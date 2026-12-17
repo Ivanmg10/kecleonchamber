@@ -29,6 +29,7 @@
 .par b { display:block }
 .par small { display:block; font-size:13px; color:var(--mut) }
 .lv { font:400 22px/1 var(--mono); color:var(--ed-text); letter-spacing:-.04em; text-align:right }
+.huevo { font-family:inherit; font-size:13px; font-weight:600; color:var(--mut); letter-spacing:0 }
 .lv small { font:600 10px var(--text); letter-spacing:0 }
 .antes { display:inline-flex; align-items:center; min-height:44px; padding:0 12px }
 @media (max-width:620px) {

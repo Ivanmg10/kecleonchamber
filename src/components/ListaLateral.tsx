@@ -3,6 +3,7 @@ import Link from "next/link"
 import type { ClaveJuego } from "@/lib/juegos"
 import CentrarActual from "./CentrarActual"
 import Icono from "./Icono"
+import TeclasLista from "./TeclasLista"
 import Sprite from "./Sprite"
 import s from "./ListaLateral.module.css"
 
@@ -19,7 +20,8 @@ type Props = { etiqueta: string; filas: FilaLateral[]; actual: string; juego: Cl
 
 export default function ListaLateral({ etiqueta, juego, filas, actual }: Props) {
   return (
-    <nav className={s.lista} aria-label={etiqueta}>
+    <nav className={s.lista} aria-label={etiqueta} tabIndex={-1}>
+      <TeclasLista actual={actual} />
       <CentrarActual actual={actual} juego={juego} />
       <h2>{etiqueta} <span>{filas.length}</span></h2>
       <ul role="list">

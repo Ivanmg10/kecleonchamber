@@ -15,6 +15,7 @@
 .gtag { font:600 11px var(--mono); padding:2px 6px; border-radius:4px; border:1px solid var(--rule); color:var(--mut) }
 .icons { display:flex; flex-wrap:wrap; align-items:center }
 .icons em { margin-left:6px; font:12px var(--mono); color:var(--mut) }
+.icons em + em::before { content:"·"; margin:0 8px 0 2px; color:var(--mut) }
 .reg { display:grid; grid-template-columns:auto minmax(0,1fr); gap:2px 10px; margin:0; font-size:13px }
 .fecha { display:contents }
 .reg dt { font:600 12px var(--mono); color:var(--mut) }
@@ -22,7 +23,8 @@
 .reg .no { color:var(--mut) }
 .reg .eu { font-weight:600 }
 .sinJuego { margin-top:44px }
-.sinJuego h2 { margin:0 0 12px; font:800 26px/1.1 var(--head); letter-spacing:-.015em }
+.grupo + .grupo { margin-top:24px }
+.grupo h2, .sinJuego h2 { margin:0 0 12px; font:800 26px/1.1 var(--head); letter-spacing:-.015em }
 @media (max-width:760px) {
   .page { padding:16px 12px 40px }
   .page > h1 { font-size:32px }

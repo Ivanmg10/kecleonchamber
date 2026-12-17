@@ -180,14 +180,14 @@ export default async function PaginaPokemon({ params }: Props) {
   const ruta = `/${clave}/pokemon`
   return (
     <main className={explorador.explorer}>
-      <Disponible juegos={juegosDe(ficha.generacion)} />
+      <Disponible juegos={juegosDe(ficha.generacion)} motivo={`${ficha.nombre} llega en la ${ficha.generacion}.ª generación`} />
       <AnotarReciente reciente={{ juego: clave, href: `${ruta}/${slug}`, nombre: ficha.nombre, icono: iconoMenu(ficha.nacional, clave) }} />
       <ListaLateral etiqueta="Pokédex nacional" juego={clave} actual={ficha.especie}
         filas={pokedexConFormas(clave).map(({ slug, especie, nacional, nombre }) => ({
           clave: especie, href: `/${clave}/pokemon/${slug}`, nombre,
           icono: iconoMenu(nacional, clave), numero: numero3(nacional),
         }))} />
-      <article className={`${explorador.record} entra-bloques`}>
+      <article id="ficha" tabIndex={-1} className={`${explorador.record} entra-bloques`}>
         <EnlaceVolver href={`/${clave}/pokedex#${ficha.nacional}`} texto="Pokédex" />
         <CabeceraRegistro
           escenario={<Sprite src={spriteJuego(ficha.sprite, clave)} respaldo={spriteGenerico(ficha.sprite)}

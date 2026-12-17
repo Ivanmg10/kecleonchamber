@@ -7,9 +7,9 @@ export function juegosDeEvento(e: Evento): ClaveJuego[] {
 }
 
 export const REGIONES: { clave: RegionEvento; corta: "EU" | "JP" | "AM"; nombre: string; faceta: string }[] = [
-  { clave: "europa", corta: "EU", nombre: "Europa", faceta: "Repartidos en Europa" },
-  { clave: "japon", corta: "JP", nombre: "Japón", faceta: "En Japón" },
-  { clave: "america", corta: "AM", nombre: "América", faceta: "En América" },
+  { clave: "europa", corta: "EU", nombre: "Europa", faceta: "Europa" },
+  { clave: "japon", corta: "JP", nombre: "Japón", faceta: "Japón" },
+  { clave: "america", corta: "AM", nombre: "América", faceta: "América" },
 ]
 
 export function eventosDe(k: ClaveJuego, todos: Evento[]): { conJuego: Evento[]; sinJuego: Evento[] } {

@@ -25,7 +25,7 @@ function nombreVia(via: ViaPadre) {
     case "nivel": return <><small>Nv.</small>{" "}{via.nivel}</>
     case "mt": return via.codigo
     case "tutor": return "Tutor"
-    case "huevo": return "Huevo"
+    case "huevo": return "por huevo"
   }
 }
 
@@ -40,7 +40,7 @@ function comoLoSabe(via: ViaPadre, nombre: string) {
 
 function CriarAntes({ juego, movimiento, nombres, actual, padre }: {
   juego: ClaveJuego
-  movimiento: string
+  movimiento: MovFila
   nombres: Record<string, string>
   actual: string
   padre: Pick<Padre, "slug" | "nombre">
@@ -49,8 +49,8 @@ function CriarAntes({ juego, movimiento, nombres, actual, padre }: {
   if (!puedeCriarAntes(padre.slug, actual, cadena)) return null
   const previos = [...cadena.slice(1 - MAX_CADENA), actual]
   return (
-    <Link className={s.antes} href={rutaDeEtapa(juego, padre.slug, movimiento, previos)} aria-label={`Criar antes a ${padre.nombre}`}>
-      Criar antes
+    <Link className={s.antes} href={rutaDeEtapa(juego, padre.slug, movimiento.slug, previos)}>
+      Cómo tener un {padre.nombre} con {movimiento.nombre}
     </Link>
   )
 }
@@ -98,11 +98,11 @@ export default function Cruce({ juego, mov, nombres, padres, pokemon }: Props) {
                     {otros.length > 0 && ` · también ${otros.map(nombreGrupoHuevo).join(", ")}`}
                   </small>
                 </span>
-                <span className={s.lv}>{nombreVia(via)}</span>
+                <span className={via.tipo === "huevo" ? `${s.lv} ${s.huevo}` : s.lv}>{nombreVia(via)}</span>
               </button>
               {via.tipo === "huevo" && (
                 <Suspense>
-                  <CriarAntes juego={juego} movimiento={mov.slug} nombres={nombres} actual={pokemon.slug} padre={{ slug, nombre }} />
+                  <CriarAntes juego={juego} movimiento={mov} nombres={nombres} actual={pokemon.slug} padre={{ slug, nombre }} />
                 </Suspense>
               )}
             </li>

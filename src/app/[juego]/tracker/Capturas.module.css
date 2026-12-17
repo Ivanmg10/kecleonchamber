@@ -9,6 +9,7 @@
 .trk-head h1 { margin:0; font:800 44px/1 var(--head); letter-spacing:-.025em }
 .sub { margin:8px 0 0; color:var(--mut) }
 .trk-n { margin:0; font:400 64px/.9 var(--mono); letter-spacing:-.05em; color:var(--ed-text); text-align:right }
+.barra { display:none }
 .trk-n small { display:block; margin-top:6px; font:600 13px var(--text); letter-spacing:0; color:var(--mut) }
 .trk-bar {
   grid-column:1/-1; position:relative; height:10px; background:color-mix(in srgb,var(--ink) 14%,transparent);
@@ -72,8 +73,11 @@
   .page { padding:8px 12px }
   .trk-head { padding:12px 14px 22px; grid-template-columns:minmax(0,1fr) auto; align-items:center }
   .trk-head h1 { font-size:22px }
-  .trk-head .sub, .trk-n small, .trk-tools .q, .saved, .hint { display:none }
-  .trk-n { font-size:26px }
+  .trk-head .sub, .trk-tools .q, .saved, .hint { display:none }
+  .trk-n { display:flex; align-items:baseline; font-size:26px }
+  .trk-n small { display:inline; font-size:.55em; margin:0; color:var(--mut) }
+  .de { display:none }
+  .barra { display:inline }
   .trk-tools { margin:8px 0; flex-wrap:nowrap; overflow-x:auto; padding:4px }
   .cell { min-height:56px }
   .cell .sprite { width:32px; height:32px }

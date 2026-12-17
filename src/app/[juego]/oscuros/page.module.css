@@ -1,0 +1,3 @@
+@media (max-width:480px) {
+  .oscuros:global(.entra) { grid-template-columns:minmax(0,1fr) }
+}

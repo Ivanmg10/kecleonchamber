@@ -24,6 +24,7 @@ function fila(evento: Evento, juego: ClaveJuego) {
   const nivel = nivelUnico(evento)
 
   return {
+    ticket: /ticket/i.test(evento.nombre),
     regiones: REGIONES.filter(({ clave }) => repartidoEn(evento, clave)).map(({ clave }) => clave),
     href: `/${juego}/eventos/${evento.id}`,
     contenido: (
@@ -40,13 +41,13 @@ function fila(evento: Evento, juego: ClaveJuego) {
           {nivel !== null && <em>nv. {nivel}</em>}
         </span>
         <dl className={s.reg}>
-          {REGIONES.map(({ clave, corta, nombre }) => {
+          {REGIONES.map(({ clave, nombre }) => {
             const fecha = evento.fechas[clave]
             const texto = textoFecha(fecha)
             const clase = "estado" in fecha || esTextoDeNoReparto(texto) ? s.no : clave === "europa" ? s.eu : undefined
             return (
               <div className={s.fecha} key={clave}>
-                <dt aria-label={nombre}>{corta}</dt>
+                <dt>{nombre}</dt>
                 <dd className={clase} title={texto}>
                   {texto}
                 </dd>
@@ -73,7 +74,6 @@ export default async function PaginaEventos({ params }: Props) {
     <main className={s.page}>
       <Disponible juegos={[...new Set(todos.flatMap(juegosDeEvento))]} />
       <h1>Eventos en {edicion}</h1>
-      <p className={s.sub}>{total} eventos</p>
       <ListaEventos juego={edicion} facetas={REGIONES} conJuego={conJuego.map((evento) => fila(evento, juego))}
         sinJuego={sinJuego.map((evento) => fila(evento, juego))} />
       <p className="foot">Datos: WikiDex (CC BY-SA 3.0). Sprites: PokeAPI.</p>

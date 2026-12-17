@@ -3,6 +3,7 @@ import { Disponible } from "@/components/Disponible"
 import RejillaPokemon from "@/components/RejillaPokemon"
 import { nombreJuego } from "@/lib/juegos"
 import { catalogoOscuros, esJuegoOscuros, JUEGOS_OSCUROS } from "@/lib/oscuros"
+import lista from "./page.module.css"
 import s from "./[slug]/page.module.css"
 
 type Props = { params: Promise<{ juego: string }> }
@@ -31,7 +32,7 @@ export default async function PaginaOscuros({ params }: Props) {
       <h1>Pokémon oscuros de {nombreJuego(juego)}</h1>
       <p className={s.sub}>{oscuros.length} Pokémon</p>
       <div className={s.rejilla}>
-        <RejillaPokemon titulo="Pokémon oscuros" filas={filas} juego={juego} />
+        <RejillaPokemon className={lista.oscuros} titulo="Pokémon oscuros" filas={filas} juego={juego} />
       </div>
     </main>
   )
