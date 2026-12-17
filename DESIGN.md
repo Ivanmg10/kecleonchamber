@@ -160,6 +160,7 @@ Neutros verdosos muy apagados en los dos temas; un solo acento, el de la edició
 | `--rule` | `#2a322d` | `#d9ddd9` | Bordes y separadores (decorativos, no informativos) |
 | `--diff` | `#e3b04b` | `#8a5a00` | Ocre de «distinto»: hoy solo lo usan restos de comparación y la nota «Movimiento oscuro» |
 | `--diff-wash` | `#2e2512` | `#fbedcd` | Fondo del ocre |
+| `--sesion` | `#3cba74` | `#1d8049` | Sesión iniciada, independiente de la edición |
 
 Con sintaxis de color relativo, `--ground`, `--panel`, `--panel2` y `--rule` se tiñen con la edición (#17): conservan la luminosidad (L en oklab) de estos valores y toman el croma de `--ed` multiplicado por un factor. Los valores de la tabla son la base y lo que ve un navegador sin esa sintaxis.
 
@@ -289,7 +290,7 @@ Todo cumple AA.
 
 **La regla del morado.** Nada de morado en la interfaz. Solo aparece en los chips y tarjetas de tipo, porque es el color canónico del dato. La otra excepción es el color de edición de XD (#17, decisión del propietario).
 
-**La regla del rojo retirado.** El rojo del zigzag (`--kz`: `#e0524a` en oscuro, `#c0352d` en claro) sigue en `c.css`, pero ya no se ve en la interfaz: el propietario lo quitó de la franja bajo la barra, del buscador y de todos los hovers. Toda regla que lo usaba la pisa la iteración 4 (`--ink` o `--ed`). En la #2 no se porta. El único rojo que queda es el de Orre (Pokémon oscuro y «Movimiento oscuro»), y es un dato.
+**La regla del rojo retirado.** El punto sin sesión es la única excepción de interfaz para `--kz` (`#e0524a` en oscuro y `#c0352d` en claro). El rojo de Orre (Pokémon oscuro y «Movimiento oscuro») es un dato.
 
 **La regla sin etiqueta invertida.** Ningún bloque de fondo claro sobre el tema oscuro (la antigua `.label`), en ningún tema.
 
@@ -369,7 +370,7 @@ Plano por defecto. La profundidad la dan el tono (`--ground` → `--panel` → `
 
 | Papel | Valor | Dónde |
 |---|---|---|
-| Panel flotante | `0 16px 40px rgb(0 0 0 / .4)` | Panel de juegos, Recientes, la clave y panel del buscador |
+| Panel flotante | `0 16px 40px rgb(0 0 0 / .4)` | Panel de juegos, Recientes, desplegable de sesión y panel del buscador |
 | Popover | `0 8px 24px rgb(0 0 0 / .35)` | Movimientos del equipo de un entrenador, nota de objeto recortado |
 | Elevación al pasar el ratón | `0 6px 18px rgb(0 0 0 / .22)` con `translateY(-2px)` | Ficha de entrenador, evento |
 | Elevación de evolución | `0 8px 20px rgb(0 0 0 / .25)` con `translateY(-3px)` | Tarjeta de evolución |
@@ -401,7 +402,7 @@ Plano por defecto. La profundidad la dan el tono (`--ground` → `--panel` → `
 |---|---|
 | Franja bajo la barra superior | La quitó el propietario: paso suave con el degradado del `body` |
 | Control de juego de la barra | `.gen.game .zz{display:none}` |
-| En rojo, en ningún sitio | Ver «La regla del rojo retirado» |
+| En rojo, solo el punto sin sesión | Ver «La regla del rojo retirado» |
 | Como relleno o fondo de bloques | Es una línea o un borde, nunca una textura de fondo |
 
 ## Components
@@ -443,7 +444,7 @@ Un solo control: **el juego que estás jugando**. Orre agrupa Colosseum, XD y Ba
 - **El subrayado es el zigzag.** En la página de búsqueda se dibuja al pasar el ratón o al enfocar. En portada está siempre visible. Usa `--mut` sin foco y `--ink` con el foco. Si hay lupa, también pasa a `--ink`.
 - El panel del buscador es opaco, con fondo `--panel`, borde `--rule`, radio `--r-lg` y la sombra de panel flotante.
 - **Portada y página de búsqueda:** campo de al menos 44px de alto en Epilogue 700 34px, con `aria-label="Buscar en {edición}"`. Ambos campos llevan lupa de 28px (22px en modo compañero).
-- **Teclado.** Una tecla de un carácter o una tecla muerta para tildes enfoca el buscador y escribe al final de la consulta. En modo compacto también abre el panel si está cerrado. «/» solo lleva el foco. El atajo respeta Espacio, Ctrl, Meta y Alt, los controles de edición, el visor modal, el panel de la clave, la composición IME y los eventos ya cancelados.
+- **Teclado.** Una tecla de un carácter o una tecla muerta para tildes enfoca el buscador y escribe al final de la consulta. En modo compacto también abre el panel si está cerrado. «/» solo lleva el foco. El atajo respeta Espacio, Ctrl, Meta y Alt, los controles de edición, el visor modal, el desplegable de sesión, la composición IME y los eventos ya cancelados.
 
 ### Cabecera de registro
 
@@ -546,7 +547,7 @@ Usan la misma disposición que los bloques cortos de encuentros, con un bloque p
 
 ### Capturas
 
-En Capturas, la lista de cada juego se guarda aparte (en la app, base de datos local sin cuentas).
+Las marcas de Capturas, los entrenadores vencidos y los objetos recogidos se guardan por juego en el servidor con una clave por dispositivo. Se ven en todos los dispositivos con sesión y se actualizan al volver a la pestaña o recuperar la conexión.
 
 - **Por defecto, la Pokédex regional del juego que juegas:** Hoenn (202) en Rubí, Zafiro y Esmeralda; Kanto (los 151 primeros) en Rojo Fuego y Verde Hoja. Con la faceta «Nacional» se ve la nacional. Lo que marcas cuenta en las dos.
 - Cabecera con dientes y el mismo fondo que la de registro (`--ed-wash` con un 14 % de `--ed` en tema claro). Muestra «Capturas en Esmeralda», «Pokédex de Hoenn», contador en Fragment Mono 64px `--ed-text` («0» y «de 202» debajo, «0/202» en una línea en compañero) y la barra de progreso en zigzag de 10px.
@@ -597,10 +598,16 @@ Las dos cajas comparten forma y se distinguen por el título. - **Texto original
 
 Las regiones se escriben completas y «Europa» aparece seleccionada por defecto. La lista se divide en «Repartos» y «Tickets». Cuando coinciden «+N» y el nivel, se separan con « · ». Cada evento enlaza a su ficha con las fechas de reparto completas.
 
-### Panel de la clave y «Pendiente de guardar»
+### Punto de sesión y «Pendiente de guardar»
 
-- **Panel de la clave** (`.keyp`, `role="dialog"`): cae de la barra (fijo, 68 px desde arriba, alineado a la derecha, 380 px; a todo el ancho con 12 px de margen en móvil y compañero), con el fondo y la sombra del panel de juegos. Título «Escribe tu clave para guardar», «Se recuerda en este dispositivo.», campo de contraseña (Fragment Mono 16px, borde `--mut`, `aria-label="Clave"`) y botón «Guardar» en `--ed`/`--ed-ink`. El foco va al campo; Esc o «Cerrar» lo cierran y la marca que lo abrió se deshace. Clave mala: borde `--diff`, `aria-invalid` y «Esa clave no es correcta.» con `role="alert"`.
-- **«Pendiente de guardar»** (`.pend`): botón de 44 px en la barra, antes del tema, solo si hay marcas sin guardar: punto `--diff` con halo, «Pendiente de guardar» y el número en Fragment Mono. En ≤ 620 px y compañero, solo punto y número. Pulsarlo reintenta; sin conexión lleva `aria-disabled`. Prototipo: `c2/estados.html`.
+- **Punto de sesión.** Entre «Pendiente de guardar» y el tema, botón de 44 × 44 px con un punto de 10 px y halo de 3 px al 25 %. Sin sesión usa `--kz` («Iniciar sesión»), con sesión usa `--sesion` («Sesión iniciada»). Al comprobar la cookie usa `--mut` sin halo.
+- **Desplegable de sesión.** Diálogo de 360 px alineado a la derecha, 8 px bajo el botón, con el fondo y la sombra del panel de juegos. En móvil y compañero se fija a 58 px de arriba con márgenes de 12 px. El título lleva un punto de 8 px del color del estado. El foco va al campo «Clave» o al primer botón. Esc o un clic fuera cierran el panel.
+  - **Entrar.** «Iniciar sesión». «Tus marcas se guardan y se ven en todos tus dispositivos. Se recuerda en este dispositivo.» Campo de contraseña y «Entrar».
+  - **Marcar.** «Escribe tu clave para guardar». «Se recuerda en este dispositivo.» Campo de contraseña y «Guardar». Si se cierra sin entrar, se descarta la marca.
+  - **Sesión.** «Sesión iniciada». «Tus marcas se guardan en el servidor y se ven en todos tus dispositivos.» Botón secundario «Cerrar sesión».
+  - **Aviso.** «Sesión iniciada». «Tienes 1 marca sin guardar. Si cierras sesión, se pierde.» o «Tienes N marcas sin guardar. Si cierras sesión, se pierden.» La acción principal «Cancelar» vuelve a la sesión. «Cerrar sesión igualmente» descarta la cola al cerrar con éxito.
+- **Errores.** Se anuncian con `role="alert"`. «Esa clave no es correcta.» añade `aria-invalid` y borde `--diff`. Otros mensajes son «La clave no está configurada en el servidor.», «No se ha podido comprobar la clave.» y «No se ha podido cerrar la sesión.»
+- **«Pendiente de guardar»** (`.pend`): botón de 44 px en la barra, antes del punto de sesión, solo si hay marcas sin guardar: punto `--diff` con halo, «Pendiente de guardar» y el número en Fragment Mono. En ≤ 620 px y compañero, solo punto y número. Pulsarlo reintenta; sin conexión lleva `aria-disabled`. Prototipo: `c2/estados.html`.
 
 ### Página 404
 
@@ -653,7 +660,7 @@ En la ficha de objeto, la cabecera muestra «Bolsillo» y «Precio» cuando cons
 | Cadena de evolución | 360ms desde 4px a la izquierda; 160ms + 70ms por paso |
 | Movimientos de la ficha de Pokémon | cada tarjeta espera oculta y entra sola al aparecer en pantalla, en escalera: 440ms, sube 8px, 35ms entre las que llegan juntas (el paso se acorta para no pasar de 500ms). Al cargar, la escalera empieza cuando su bloque ya casi ha entrado (`AparecerAlVer`) |
 | Pestañas y facetas | el tramo de color del zigzag se desliza en 260ms (sin animación en la primera carga); en las pestañas, el panel nuevo entra en 180ms |
-| Desplegables (juego, Recientes, buscador, «+N», nota de objeto recortado y panel de la clave) | abrir 180ms, cerrar 130ms (`@starting-style`); generaciones del selector escalonadas 28ms |
+| Desplegables (juego, Recientes, buscador, «+N», nota de objeto recortado y desplegable de sesión) | abrir 180ms, cerrar 130ms (`@starting-style`); generaciones del selector escalonadas 28ms |
 | Vistas previas al pasar el ratón (imagen de lugar, foto de zona, equipo de entrenador y «+N») | Salen tras 500 ms con el ratón encima o al instante con el teclado, al hacer clic o al tocar. Tardan 180 ms en abrirse y 130 ms en cerrarse, con `visibility` y opacidad, para que la salida también se vea en Firefox. |
 | Pieles de las vistas previas | La foto de zona y la foto de lugar usan la pantalla de Pokédex (`c.dex`). Los paneles de texto (equipo del entrenador, «+N» y nota de objeto) usan fondo `--panel2` y borde `--rule`. |
 | Visor de imágenes | entrada CSS de 180ms, sin animación con `prefers-reduced-motion` |
@@ -710,7 +717,7 @@ Para la AYN Thor (832×412 y 537×412) y el móvil en horizontal. Lo útil en pa
 ### Don't:
 
 - **Don't** usar morado en la interfaz (sí en los chips y tarjetas de tipo y en el color de edición de XD).
-- **Don't** usar el rojo del zigzag (`--kz`) en ningún elemento de interfaz ni en hovers.
+- **Don't** usar el rojo del zigzag (`--kz`) en la interfaz salvo en el punto sin sesión. Tampoco se usa en hovers.
 - **Don't** poner una franja en zigzag bajo la barra superior.
 - **Don't** hacer tablas o matrices que comparen ediciones; tampoco botones «Comparar». (En `c.js` y `c.css` quedan restos de las rondas anteriores, como `.mx-all`, `C.cells`, `.eds` y las variantes de movimientos A, B y C: no se portan.)
 - **Don't** usar bloques invertidos de fondo claro sobre el tema oscuro.

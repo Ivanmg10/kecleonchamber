@@ -6,7 +6,7 @@
   --ground:#0f1311;--panel:#161b18;--panel2:#1c221f;--ink:#eef1ee;--mut:#a4ada7;--rule:#2a322d;
   --ed:#2a9d68;--ed-ink:#04140c;--ed-text:#6fd3a4;--ed-wash:#1a2d23;
   --diff:#e3b04b;--diff-wash:#2e2512;
-  --kz:#e0524a;--r-sm:6px;--r:10px;--r-lg:14px;
+  --kz:#e0524a;--sesion:#3cba74;--r-sm:6px;--r:10px;--r-lg:14px;
   --head:var(--font-epilogue),system-ui,sans-serif;--text:var(--font-albert),system-ui,sans-serif;--mono:var(--font-fragment),ui-monospace,monospace;
   --zz:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='8' viewBox='0 0 16 8'%3E%3Cpath d='M0 6 8 2 16 6' fill='none' stroke='%23000' stroke-width='2.5'/%3E%3C/svg%3E");
   --teeth:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='10'%3E%3Cpath d='M0 0h20L10 10z'/%3E%3C/svg%3E");
@@ -16,7 +16,7 @@
 @property --pestana-w { syntax:"<length>"; inherits:true; initial-value:0px }
 :root{--m-hierba:color-mix(in oklab,#86a23e 14%,var(--panel));--m-surf:color-mix(in oklab,#2f80d6 22%,var(--panel));--m-buceo:color-mix(in oklab,#1c3f8f 38%,var(--panel));--m-pesca:color-mix(in oklab,#57b2ec 13%,var(--panel))}
 :root[data-theme="light"]{--ground:#eef0ee;--panel:#ffffff;--panel2:#f6f7f5;--ink:#141a16;--mut:#56605a;--rule:#d9ddd9;
-  --ed:#177a4f;--ed-ink:#ffffff;--ed-text:#11663f;--ed-wash:#e3f0e8;--diff:#8a5a00;--diff-wash:#fbedcd;--kz:#c0352d;color-scheme:light}
+  --ed:#177a4f;--ed-ink:#ffffff;--ed-text:#11663f;--ed-wash:#e3f0e8;--diff:#8a5a00;--diff-wash:#fbedcd;--kz:#c0352d;--sesion:#1d8049;color-scheme:light}
 :root[data-theme="light"]{--m-buceo:color-mix(in oklab,#1c3f8f 18%,var(--panel))}
 
 /* Colores de las 23 ediciones. Esmeralda es el valor por defecto de :root y no necesita bloque. */
