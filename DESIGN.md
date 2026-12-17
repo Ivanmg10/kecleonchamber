@@ -600,7 +600,7 @@ Las regiones se escriben completas y «Europa» aparece seleccionada por defecto
 
 ### Punto de sesión y «Pendiente de guardar»
 
-- **Punto de sesión.** Entre «Pendiente de guardar» y el tema, botón de 44 × 44 px con un punto de 10 px y halo de 3 px al 25 %. Sin sesión usa `--kz` («Iniciar sesión»), con sesión usa `--sesion` («Sesión iniciada»). Al comprobar la cookie usa `--mut` sin halo. Al pasar el ratón el botón no cambia de fondo: el punto crece un 30 % y se aclara (un 30 % de `--ink`), con el halo al 35 %, en 200 ms; sin animación si se pide movimiento reducido.
+- **Punto de sesión.** Entre «Pendiente de guardar» y el tema, botón de 44 × 44 px con un punto de 10 px y halo de 3 px al 25 %. Sin sesión usa `--kz` («Iniciar sesión»), con sesión usa `--sesion` («Sesión iniciada»). Al comprobar la cookie usa `--mut` sin halo. Al pasar el ratón el botón no cambia de fondo: el punto no cambia de tamaño, solo de color: se mezcla con un 30 % de `--ink` y el halo sube al 35 %, en 200 ms (sin transición si se pide movimiento reducido).
 - **Desplegable de sesión.** Diálogo de 360 px alineado a la derecha, 8 px bajo el botón, con el fondo y la sombra del panel de juegos. En móvil y compañero se fija a 58 px de arriba con márgenes de 12 px. El título lleva un punto de 8 px del color del estado. El foco va al campo «Clave» o al primer botón. Esc o un clic fuera cierran el panel.
   - **Entrar.** «Iniciar sesión». «Tus marcas se guardan y se ven en todos tus dispositivos. Se recuerda en este dispositivo.» Campo de contraseña y «Entrar».
   - **Marcar.** «Escribe tu clave para guardar». «Se recuerda en este dispositivo.» Campo de contraseña y «Guardar». Si se cierra sin entrar, se descarta la marca.
