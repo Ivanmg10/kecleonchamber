@@ -1,12 +1,66 @@
-import { enJuego, esMarca, grupoMt } from "@data/enJuego"
-import type { Encuentro, Gen, Lugar, LugarIndice, MetodoEncuentro, MovimientoIndice, Region, Tipo, TipoLugar } from "@data/tipos"
+import { enJuego, esMarca } from "@data/enJuego"
+import type { Cana, Encuentro, Gen, Lugar, LugarIndice, MetodoEncuentro, MovimientoIndice, Region, Tipo, TipoLugar } from "@data/tipos"
+import { fichaLugar, indiceLugares } from "./datos"
 import { juego, type ClaveJuego } from "./juegos"
 import { GRUPOS_LUGAR, type FilaLugar, type GrupoLugar, type PestanaLugares, type ResumenLugar } from "./listaLugares"
 import { TIPOS } from "./nombres"
 import { normalizar } from "./texto"
 
+export { claveMarca, enlaceObjeto } from "./lugarCompartido"
+
 export const ORDEN_TIPOS: TipoLugar[] = ["ruta", "ciudad", "pueblo", "bosque", "cueva", "isla", "edificio", "gimnasio", "otro"]
 export const FILAS_METODO_LARGO = 24
+
+export function pestanaInicial(orden: string[], conDatos: Record<string, boolean>): string {
+  return orden.find(k => conDatos[k] === true) ?? orden[0]
+}
+
+type Edificio = Pick<LugarIndice, "slug" | "nombre">
+const edificiosPorCiudad = new Map<string, Edificio[]>()
+
+function norm(texto: string) {
+  return normalizar(texto).trim().replace(/\s+/g, " ")
+}
+
+export function edificiosDe(ciudad: LugarIndice, clave: ClaveJuego): Edificio[] {
+  if (ciudad.tipo !== "ciudad" && ciudad.tipo !== "pueblo") return []
+  const id = ciudad.slug + ":" + clave
+  const guardados = edificiosPorCiudad.get(id)
+  if (guardados) return guardados
+
+  const nombres = new Set([ciudad.nombre, ...ciudad.titulo.split("/")].map(norm))
+  const sufijos = Array.from(nombres, nombre => "-" + nombre.replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""))
+  const alternativas = Array.from(nombres, nombre => nombre.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")
+  const ubicacion = new RegExp("(ubicad[oa]|situad[oa]|se encuentra|localizad[oa])( [^ ]+){0,4} en (la )?(" + alternativas + ")(?![a-z])")
+  const sufijo = new RegExp(" (?:(?:de|del|en) (?:la )?(" + alternativas + ")|\\((" + alternativas + ")\\))$")
+  const edificios = indiceLugares()
+    .filter(l => ["edificio", "gimnasio", "otro"].includes(l.tipo) && l.slug !== ciudad.slug && l.juegos.includes(clave))
+    .filter(({ slug }) => sufijos.some(fin => slug.endsWith(fin)) || ubicacion.test(norm(fichaLugar(slug)?.descripcion ?? "")))
+    .sort((a, b) => a.nombre.localeCompare(b.nombre, "es"))
+    .map(({ slug, nombre }) => {
+      const limpio = nombre.trim().replace(/\s+/g, " ")
+      const corte = norm(limpio).search(sufijo)
+      return { slug, nombre: corte > 0 ? limpio.slice(0, corte) : nombre }
+    })
+  edificiosPorCiudad.set(id, edificios)
+  return edificios
+}
+
+export const ORDEN_CANAS: Cana[] = ["vieja", "buena", "super"]
+
+export type EncuentroAgrupado = Encuentro & { canas: Cana[] }
+
+export function agruparEncuentros(filas: Encuentro[]): EncuentroAgrupado[] {
+  const grupos = new Map<string, EncuentroAgrupado>()
+  for (const fila of filas) {
+    const { slug, nombre, nivelTexto, porcentaje, porcentajeTexto, momento, condicion, cana } = fila
+    const id = JSON.stringify([slug ?? nombre, nivelTexto, porcentaje, porcentajeTexto, momento, condicion])
+    const grupo: EncuentroAgrupado = grupos.get(id) ?? { ...fila, canas: [] }
+    if (cana) grupo.canas = ORDEN_CANAS.filter(c => c === cana || grupo.canas.includes(c))
+    grupos.set(id, grupo)
+  }
+  return [...grupos.values()]
+}
 
 export function numeroRuta(nombre: string): string | null {
   return /^Ruta (\d+)$/.exec(nombre)?.[1] ?? null
@@ -96,8 +150,6 @@ export function pestanasLugares(
     .filter(grupo => grupo.filas.length > 0)
 }
 
-export const claveMarca = (slug: string, n: number): string => `${slug}-${n}`
-
 export function bandaMetodo(m: MetodoEncuentro): "m-hierba" | "m-surf" | "m-pesca" | "m-buceo" | null {
   if (m === "hierba" || m === "hierba-oscura" || m === "hierba-movimiento") return "m-hierba"
   if (m.startsWith("surfeando")) return "m-surf"
@@ -106,14 +158,14 @@ export function bandaMetodo(m: MetodoEncuentro): "m-hierba" | "m-surf" | "m-pesc
   return null
 }
 
-export function gruposEncuentro(encuentros: Encuentro[]): { metodo: MetodoEncuentro; filas: Encuentro[] }[] {
+export function gruposEncuentro(encuentros: Encuentro[]): { metodo: MetodoEncuentro; filas: EncuentroAgrupado[] }[] {
   const grupos = new Map<MetodoEncuentro, Encuentro[]>()
   for (const encuentro of encuentros) {
     const filas = grupos.get(encuentro.metodo)
     if (filas) filas.push(encuentro)
     else grupos.set(encuentro.metodo, [encuentro])
   }
-  return Array.from(grupos, ([metodo, filas]) => ({ metodo, filas }))
+  return Array.from(grupos, ([metodo, filas]) => ({ metodo, filas: agruparEncuentros(filas) }))
 }
 
 export function tramos<T>(items: readonly T[], esAncho: (item: T) => boolean): { ancho: boolean; items: T[] }[] {
@@ -168,12 +220,6 @@ export function zonasEncuentro(
     resultado.unshift({ zona: nombreLugar, clave: null, filas: sinZona, ancha: sinZona.length > umbralZonaAncha })
   }
   return resultado
-}
-
-export function enlaceObjeto(slug: string | null, k: ClaveJuego): string | null {
-  if (!slug) return null
-  const seccion = /^m[to]\d+$/.test(slug) && grupoMt(k) ? "mt" : "objetos"
-  return `/${k}/${seccion}/${slug}`
 }
 
 export function lugarDeObtencion(

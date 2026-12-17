@@ -4,6 +4,7 @@
   background:var(--ed-wash); transition:background-color .25s ease-out;
   mask:linear-gradient(#000 0 0) top/100% calc(100% - 10px) no-repeat,var(--teeth) bottom/20px 10px repeat-x;
 }
+:root[data-theme=light] .head { background:color-mix(in oklab, var(--ed-wash), var(--ed) 14%) }
 .stage {
   position:relative; display:grid; place-items:center; width:160px; height:160px;
   border-radius:var(--r-lg);
@@ -21,16 +22,22 @@
 .stage.map {
   display:block; width:320px; height:auto; border-radius:12px; overflow:hidden; background:var(--panel);
 }
-.map > button img {
-  display:block; width:100%; height:auto; object-fit:contain; object-position:50% 22%; image-rendering:pixelated;
+.map > button img { display:block; width:320px; height:auto; image-rendering:pixelated }
+.map > button {
+  display:block; position:relative; width:100%; max-height:360px; overflow:hidden;
+  padding:0; border:0; background:transparent;
 }
-.map > button { display:block; width:100%; padding:0; border:0; background:transparent }
+.map > button::after {
+  content:""; position:absolute; inset:auto 0 0 0; height:110px;
+  background:linear-gradient(transparent, var(--panel) 88%);
+}
 .map > button:focus-visible { outline-offset:-2px }
 .map > button > span:last-child {
-  position:absolute; left:8px; bottom:8px; padding:3px 8px; border-radius:999px;
-  background:rgb(0 0 0 / .6); color:#fff; font-size:12px; opacity:0; transition:opacity .2s;
+  position:absolute; left:0; right:0; margin:auto; width:max-content; bottom:12px; z-index:1;
+  min-height:44px; padding:0 18px; border-radius:999px; background:var(--panel); color:var(--ink);
+  border:1px solid var(--rule); font-weight:600; font-size:14px; display:inline-flex; align-items:center;
+  box-shadow:0 4px 14px #0006; opacity:1; transform:none;
 }
-.map > button:hover > span:last-child, .map > button:focus-visible > span:last-child { opacity:1 }
 .shadow {
   border:1px solid var(--rule);
   background:radial-gradient(circle at 50% 48%,rgb(8 6 6 / .9) 16%,rgb(130 34 30 / .38) 46%,transparent 70%),
@@ -44,6 +51,9 @@
   display:inline-flex; align-items:center; height:24px; padding:0 10px; border-radius:var(--r-sm);
   background:#1b1111; color:#f3d6d3; font:600 12px var(--text); box-shadow:inset 0 0 0 1px #6b2a26;
 }
+.companero { display:none }
+.companero p { font-size:15px; color:var(--mut); margin:2px 0 0 }
+.companero a { display:inline-flex; align-items:center; min-height:44px; color:var(--ed-text); font-weight:600 }
 .main { min-width:0; overflow-wrap:anywhere }
 .head h1 { margin:6px 0 0; font:800 52px/1 var(--head); letter-spacing:-.025em }
 .sub { margin:8px 0 0; color:var(--mut) }
@@ -70,32 +80,28 @@
   .place .main { grid-column:1; grid-row:2 }
   .place .catno { grid-column:2; grid-row:2 }
 }
-@media (max-height:480px) {
-  .head { grid-template-columns:auto minmax(0,1fr) auto; align-items:center; padding:6px 12px 18px; gap:0 12px }
+@media (max-height:480px), (max-width:760px) {
+  .head { grid-template-columns:auto minmax(0,1fr) auto; align-items:start; padding:6px 12px 18px; gap:0 12px }
   .stage { width:64px; height:64px }
   .move > :global(.ic) { width:48px; height:48px }
   .main { grid-column:auto }
   .head h1 { margin:0; font-size:24px }
-  .sub, .desc, .facts, .catno small { display:none }
-  .datosEnCompanero .desc { display:block }
-  .datosEnCompanero .facts { display:grid; gap:4px 12px; margin-top:8px }
   .chips { margin-top:4px }
   .catno { grid-column:auto; grid-row:auto; font-size:26px }
   .head.place { grid-template-columns:minmax(0,1fr) auto }
   .stage.map { display:none }
-  .stage.map:has(> button) {
-    display:block; grid-column:1/-1; grid-row:2; justify-self:start;
-    width:auto; padding:0 8px; border-radius:var(--r-sm);
-  }
-  .stage.map:has(> button) > button { display:inline-flex; align-items:center; min-height:44px }
-  .map > button > :not(:last-child) { display:none }
-  .map > button > span:last-child {
-    position:static; padding:0; background:none; color:var(--ink); opacity:1;
-  }
-  .place .facts:has(button[aria-haspopup="dialog"]) { display:block; margin:0 }
-  .place .facts > :not(:has(button[aria-haspopup="dialog"])), .place .facts dt { display:none }
-  .place .facts dd { margin:0 }
+  .place .facts > :has(button[aria-haspopup="dialog"]) { display:none }
+  .sinNumero .companero { display:none }
+  .companero { display:flex; flex-wrap:wrap; gap:4px 20px; margin-top:2px }
   .place .main, .place .catno { grid-row:1 }
+}
+@media (max-height:480px) {
+  .head { align-items:center }
+  .sub, .desc, .facts, .catno small { display:none }
+  .datosEnCompanero .desc { display:block }
+  .datosEnCompanero .facts { display:grid; gap:4px 12px; margin-top:8px }
+  .place .facts, .sinNumero .catno { display:none }
+  .sinNumero .companero { display:flex }
 }
 @media (max-width:760px), (max-height:480px) {
   .stage > :is(:global(.px), :global(.px-miss), :global(.sil)) { width:64px; height:64px }

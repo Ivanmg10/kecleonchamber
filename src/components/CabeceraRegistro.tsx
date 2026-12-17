@@ -13,6 +13,8 @@ type Props = {
   descripcion?: string
   datos: { dt: string; dd: ReactNode }[]
   datosEnCompanero?: boolean
+  companero?: ReactNode
+  numeroEnCompanero?: boolean
   numero?: string
   rotuloNumero?: string
   ariaNumero?: string
@@ -20,9 +22,10 @@ type Props = {
 
 export default function CabeceraRegistro({
   escenario, tipo, variante = tipo ? "move" : "dex", titulo, secundaria, chips, descripcion, datos,
-  datosEnCompanero, numero, rotuloNumero, ariaNumero,
+  datosEnCompanero, companero, numeroEnCompanero = true, numero, rotuloNumero, ariaNumero,
 }: Props) {
-  const cabecera = [s.head, variante === "map" && s.place, datosEnCompanero && s.datosEnCompanero]
+  const cabecera = [s.head, variante === "map" && s.place, datosEnCompanero && s.datosEnCompanero,
+    !numeroEnCompanero && s.sinNumero]
     .filter(Boolean).join(" ")
   const escenarioClase = variante === "item" ? `${s.dex} ${s.item}` : s[variante]
   return (
@@ -33,6 +36,7 @@ export default function CabeceraRegistro({
       </div>
       <div className={s.main}>
         <h1>{titulo}</h1>
+        {companero && <div className={s.companero}>{companero}</div>}
         <p className={s.sub}>{secundaria}</p>
         {chips && <div className={s.chips}>{chips}</div>}
         {descripcion && <p className={s.desc}>{descripcion}</p>}

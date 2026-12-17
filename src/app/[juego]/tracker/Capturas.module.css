@@ -5,6 +5,7 @@
   transition:background-color .25s ease-out;
   mask:linear-gradient(#000 0 0) top/100% calc(100% - 10px) no-repeat,var(--teeth) bottom/20px 10px repeat-x;
 }
+:root[data-theme=light] .trk-head { background:color-mix(in oklab, var(--ed-wash), var(--ed) 14%) }
 .trk-head h1 { margin:0; font:800 44px/1 var(--head); letter-spacing:-.025em }
 .sub { margin:8px 0 0; color:var(--mut) }
 .trk-n { margin:0; font:400 64px/.9 var(--mono); letter-spacing:-.05em; color:var(--ed-text); text-align:right }

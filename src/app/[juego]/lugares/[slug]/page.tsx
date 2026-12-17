@@ -22,7 +22,7 @@ import OscurosLugar from "@/components/lugar/OscurosLugar"
 import Tiendas from "@/components/lugar/Tiendas"
 import { fichaLugar, indiceLugares, indiceMovimientos, lugaresPorSlug, objetosPorSlug } from "@/lib/datos"
 import { esClaveJuego, juego, nombreJuego, type ClaveJuego } from "@/lib/juegos"
-import { hayTiendas, imagenCabecera, lugaresDe, nombreMovimientoLugar, numeroRuta } from "@/lib/lugar"
+import { edificiosDe, hayTiendas, imagenCabecera, lugaresDe, nombreMovimientoLugar, numeroRuta, pestanaInicial } from "@/lib/lugar"
 import { TIPOS_LUGAR } from "@/lib/nombres"
 import { imagenObjeto } from "@/lib/objeto"
 import { catalogoOscuros, esJuegoOscuros } from "@/lib/oscuros"
@@ -46,6 +46,19 @@ function CabeceraLugar({ ficha, clave }: FichaProps) {
   const lugares = lugaresPorSlug()
   const edicion = nombreJuego(clave)
   const datos: { dt: string; dd: ReactNode }[] = []
+  const ciudad = lugares.get(ficha.slug)
+  const edificios = ciudad ? edificiosDe(ciudad, clave) : []
+  if (edificios.length) {
+    datos.push({
+      dt: "Dentro de la ciudad",
+      dd: edificios.map(({ slug, nombre }, i) => (
+        <Fragment key={slug}>
+          {i > 0 && " · "}
+          <Link href={`/${clave}/lugares/${slug}`}>{nombre}</Link>
+        </Fragment>
+      )),
+    })
+  }
   if (ficha.conexiones.length) {
     datos.push({
       dt: "Conecta con",
@@ -81,9 +94,17 @@ function CabeceraLugar({ ficha, clave }: FichaProps) {
   return (
     <CabeceraRegistro variante="map" escenario={escenario} titulo={ficha.nombre}
       secundaria={`${TIPOS_LUGAR[ficha.tipo].singular} de ${juego(clave).region}`}
+      companero={<>
+        {imagen && <VisorImagen className={s.enMapa} src={imagen} nombre={ficha.nombre} galeria={galeria}>Ver completa</VisorImagen>}
+        {ficha.mapa && <VisorImagen className={s.enMapa} src={ficha.mapa} nombre={`Mapa de ${ficha.nombre}`}>Ver en el mapa</VisorImagen>}
+      </>}
       descripcion={ficha.descripcion} datos={datos}
       numero={numeroRuta(ficha.nombre) ?? undefined} rotuloNumero="Ruta" />
   )
+}
+
+function tieneDatos(valor: unknown) {
+  return Array.isArray(valor) && valor.length > 0
 }
 
 function panel<T>({ ficha, clave }: FichaProps, etiqueta: string, datos: PorJuego<T[]>, render: (filas: T[]) => ReactNode) {
@@ -135,32 +156,41 @@ export default async function PaginaLugar({ params }: Props) {
     apariciones.filter(({ lugar }) => lugar === slug)
       .map((aparicion) => ({ slug: pokemon, nombre, nacional, aparicion }))) : []
   const encuentros = enJuego(ficha.encuentros, clave)
-  const mostrarEncuentros = !orre || !esMarca(encuentros) || encuentros.estado !== "sin_datos_en_origen"
+  const conDatos = {
+    osc: oscuros.length > 0,
+    enc: tieneDatos(encuentros),
+    ent: tieneDatos(enJuego(ficha.entrenadores, clave)),
+    obj: tieneDatos(enJuego(ficha.objetos, clave)),
+    tie: tieneDatos(enJuego(ficha.tiendas, clave)),
+  }
+  const mostrarEncuentros = (indice.tipo !== "edificio" || conDatos.enc)
+    && (!orre || !esMarca(encuentros) || encuentros.estado !== "sin_datos_en_origen")
+  const paneles = [
+    ...(orre && oscuros.length ? [{ id: "osc", etiqueta: "Pokémon oscuros",
+      contenido: <OscurosLugar filas={oscuros} juego={orre} nombreLugar={ficha.nombre} /> }] : []),
+    ...(mostrarEncuentros ? [{ id: "enc", etiqueta: "Encuentros",
+      contenido: panel(props, "Encuentros", ficha.encuentros,
+        (filas) => <Encuentros encuentros={filas} juego={clave} nombreLugar={ficha.nombre} imagenesZona={ficha.imagenesZona}
+          encuentrosDelLugar={Object.values(ficha.encuentros).flatMap((entrada) => Array.isArray(entrada) ? entrada : [])} />) }] : []),
+    { id: "ent", etiqueta: "Entrenadores", contenido: panel(props, "Entrenadores", ficha.entrenadores,
+      (filas) => <Entrenadores entrenadores={filas} slug={slug} juego={clave} />) },
+    { id: "obj", etiqueta: "Objetos", contenido: panel(props, "Objetos", ficha.objetos,
+      (filas) => <ObjetosLugar objetos={objetosConSprite(filas, clave)} slug={slug} juego={clave} />) },
+    ...(hayTiendas(ficha, clave) ? [{ id: "tie", etiqueta: "Tiendas", contenido: panel(props, "Tiendas", ficha.tiendas,
+      (filas) => <Tiendas tiendas={filas} juego={clave} />) }] : []),
+  ]
+  const orden = paneles.map(panel => panel.id)
 
   return (
     <main className={explorador.explorer}>
       <Disponible juegos={indice.juegos} />
       <AnotarReciente reciente={{ juego: clave, href: `${ruta}/${slug}`, nombre: ficha.nombre, icono: "lugar" }} />
       <ListaLateral etiqueta={etiqueta} juego={clave} actual={slug} filas={filas} />
-      <article className={`${explorador.record} entra-bloques`}>
+      <article id="ficha" tabIndex={-1} className={`${explorador.record} entra-bloques`}>
         <EnlaceVolver href={ruta} texto={etiqueta} />
         <CabeceraLugar {...props} />
         <div className={s.paneles}>
-          <Pestanas inicial={oscuros.length ? "osc" : "enc"}
-            orden={oscuros.length ? ["osc", "enc", "ent", "obj", "tie"] : ["enc", "ent", "obj", "tie"]} paneles={[
-            ...(orre && oscuros.length ? [{ id: "osc", etiqueta: "Pokémon oscuros",
-              contenido: <OscurosLugar filas={oscuros} juego={orre} nombreLugar={ficha.nombre} /> }] : []),
-            ...(mostrarEncuentros ? [{ id: "enc", etiqueta: "Encuentros",
-              contenido: panel(props, "Encuentros", ficha.encuentros,
-                (filas) => <Encuentros encuentros={filas} juego={clave} nombreLugar={ficha.nombre} imagenesZona={ficha.imagenesZona}
-                  encuentrosDelLugar={Object.values(ficha.encuentros).flatMap((entrada) => Array.isArray(entrada) ? entrada : [])} />) }] : []),
-            { id: "ent", etiqueta: "Entrenadores", contenido: panel(props, "Entrenadores", ficha.entrenadores,
-              (filas) => <Entrenadores entrenadores={filas} slug={slug} juego={clave} />) },
-            { id: "obj", etiqueta: "Objetos", contenido: panel(props, "Objetos", ficha.objetos,
-              (filas) => <ObjetosLugar objetos={objetosConSprite(filas, clave)} slug={slug} juego={clave} />) },
-            ...(hayTiendas(ficha, clave) ? [{ id: "tie", etiqueta: "Tiendas", contenido: panel(props, "Tiendas", ficha.tiendas,
-              (filas) => <Tiendas tiendas={filas} juego={clave} />) }] : []),
-          ]} />
+          <Pestanas inicial={pestanaInicial(orden, conDatos)} orden={orden} paneles={paneles} />
         </div>
         <p className="foot">Datos: WikiDex (CC BY-SA 3.0). Sprites: PokeAPI.
           {" "}Entrenadores: Pokémon Showdown.</p>

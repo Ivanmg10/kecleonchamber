@@ -1,10 +1,11 @@
 import assert from "node:assert/strict"
 import { test } from "node:test"
+import { enJuego } from "@data/enJuego"
 import type { Encuentro, Lugar, Tienda } from "@data/tipos"
 import { fichaLugar, indiceLugares, lugaresPorSlug, slugDeLugar } from "./datos"
 import {
-  bandaMetodo, enlaceObjeto, hayTiendas, imagenCabecera, lugarDeObtencion, lugaresDe, numeroRuta,
-  pestanasLugares, resumenLugar, tramos, zonasEncuentro,
+  agruparEncuentros, bandaMetodo, edificiosDe, enlaceObjeto, hayTiendas, imagenCabecera, lugarDeObtencion, lugaresDe, numeroRuta,
+  pestanaInicial, pestanasLugares, resumenLugar, tramos, zonasEncuentro,
 } from "./lugar"
 
 const indice = indiceLugares()
@@ -268,4 +269,53 @@ test("un lugar desconocido conserva el nombre sin enlace ni imagen", () => {
   assert.deepEqual(lugarDeObtencion(nombre, "rojo", slugDeLugar, lugaresPorSlug()), {
     href: null, nombre, imagen: null,
   })
+})
+
+test("edificios por edición y nombres alternativos de las ciudades", () => {
+  const nombres = (nombre: string, clave: "esmeralda" | "rubi") =>
+    edificiosDe(indice.find(l => l.nombre === nombre)!, clave).map(e => e.nombre)
+  assert.deepEqual(nombres("Ciudad Calagua", "esmeralda"), ["Centro Comercial", "Motel Aguacala", "Museo"])
+  assert.deepEqual(nombres("Ciudad Calagua", "rubi"), ["Centro Comercial", "Museo"])
+  assert.deepEqual(nombres("Ciudad Malvalona", "esmeralda"), ["Casino", "Gimnasio"])
+  assert.deepEqual(nombres("Pueblo Escaso", "esmeralda"), [])
+})
+
+test("los 15 edificios de las 10 localidades de Hoenn en Esmeralda", () => {
+  const localidades = indice.filter(l => l.regiones.includes("hoenn") && l.juegos.includes("esmeralda"))
+  const edificios = localidades.flatMap(l => edificiosDe(l, "esmeralda").map(e => [l.nombre, e.nombre]))
+  assert.deepEqual(edificios, [
+    ["Arrecípolis", "Gimnasio Pokémon"],
+    ["Ciudad Algaria", "Gimnasio Pokémon"],
+    ["Ciudad Arborada", "Gimnasio Pokémon"],
+    ["Ciudad Calagua", "Centro Comercial"],
+    ["Ciudad Calagua", "Motel Aguacala"],
+    ["Ciudad Calagua", "Museo"],
+    ["Ciudad Férrica", "Devon S. A."],
+    ["Ciudad Férrica", "Gimnasio"],
+    ["Ciudad Malvalona", "Casino"],
+    ["Ciudad Malvalona", "Gimnasio"],
+    ["Ciudad Petalia", "Gimnasio"],
+    ["Ciudad Portual", "Mercado"],
+    ["Ciudad Portual", "Submarino Explorador 1"],
+    ["Pueblo Azuliza", "Gimnasio"],
+    ["Pueblo Lavacalda", "Gimnasio"],
+  ])
+})
+
+test("la primera pestaña con datos respeta el orden visible", () => {
+  const orden = ["enc", "ent", "obj", "tie"]
+  assert.equal(pestanaInicial(orden, { tie: true }), "tie")
+  assert.equal(pestanaInicial(["ent", "obj"], {}), "ent")
+  const ruta = fichaLugar("ruta-119")!
+  const encuentros = enJuego(ruta.encuentros, "rubi")
+  assert.equal(pestanaInicial(orden, { enc: Array.isArray(encuentros) && encuentros.length > 0, ent: true }), "enc")
+})
+
+test("encuentros especiales de Ruta 119 en Rubí", () => {
+  const filas = enJuego(fichaLugar("ruta-119")!.encuentros, "rubi")
+  assert.ok(Array.isArray(filas))
+  const especiales = agruparEncuentros(filas.filter(f => f.metodo === "especial"))
+  assert.deepEqual(especiales.map(f => [f.nombre, f.canas]), [
+    ["Feebas", ["vieja", "buena", "super"]], ["Kecleon", []],
+  ])
 })
