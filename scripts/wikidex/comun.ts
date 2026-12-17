@@ -1,6 +1,6 @@
 import { mkdir, rename, writeFile } from "node:fs/promises"
 import path from "node:path"
-import { ABREVIATURAS } from "../../data/juegos"
+import { ABREVIATURAS, JUEGOS } from "../../data/juegos"
 import type { ClaveJuego } from "../../data/juegos"
 import type { Marca, PorJuego } from "../../data/tipos"
 import { plantillas, textoLimpio } from "./wikitext"
@@ -43,6 +43,29 @@ const CODIGOS_SUP: readonly Record<string, string>[] = [
   { PT: "Platino", HG: "HeartGold", SS: "SoulSilver", D: "Diamante", P: "Perla" },
   { N2: "Negro 2", B2: "Blanco 2", N: "Negro", B: "Blanco" },
 ]
+
+const CLAVES_SUP: readonly Record<string, ClaveJuego>[] = [
+  { AM: "amarillo", R: "rojo", A: "azul", Y: "amarillo" },
+  { O: "oro", P: "plata", C: "cristal" },
+  { RF: "rojofuego", VH: "verdehoja", R: "rubi", Z: "zafiro", E: "esmeralda" },
+  { PT: "platino", HG: "heartgold", SS: "soulsilver", D: "diamante", P: "perla" },
+  { N2: "negro2", B2: "blanco2", N: "negro", B: "blanco" },
+]
+
+/** Juegos de un código de {{Sup/N|…}} (p. ej. "RZ", "Pt", "N2"); null si el código o la generación no se reconocen. */
+export function clavesSup(codigo: string, gen: number): ClaveJuego[] | null {
+  const codigos = CLAVES_SUP[gen - 1]
+  if (!codigos || !codigo) return null
+  const juegos = new Set<ClaveJuego>()
+  let resto = codigo.toUpperCase()
+  while (resto) {
+    const clave = Object.keys(codigos).find((c) => resto.startsWith(c))
+    if (!clave) return null
+    juegos.add(codigos[clave])
+    resto = resto.slice(clave.length)
+  }
+  return JUEGOS.map(({ clave }) => clave).filter((clave) => juegos.has(clave))
+}
 
 function juegosSup(codigo: string, gen: number): string {
   const codigos = CODIGOS_SUP[gen - 1]

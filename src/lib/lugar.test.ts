@@ -21,7 +21,7 @@ test("las rutas de Oro se ordenan por número incluso con el sufijo de Kanto", (
 
 test("Oro reúne ciudades y pueblos y muestra los ocho tipos de lugares", () => {
   assert.deepEqual(oro.map(p => p.id), ["ruta", "ciudad", "bosque", "cueva", "isla", "edificio", "gimnasio", "otro"])
-  assert.deepEqual(oro.map(p => p.filas.length), [46, 20, 1, 11, 1, 34, 17, 11])
+  assert.deepEqual(oro.map(p => p.filas.length), [46, 20, 1, 11, 1, 34, 17, 9])
   assert.equal(oro[1].etiqueta, "Ciudades y pueblos")
 })
 

@@ -36,12 +36,12 @@ test("Ruta 104 conserva la marca recurrente de MT09 sin tomarla por un movimient
 for (const { parentesis, descripcion, juegos } of [
   {
     parentesis: "solo en [[Pokémon Esmeralda]]",
-    descripcion: "Al sur de las Estudiantes Cati-Feli (solo en Pokémon Esmeralda).",
+    descripcion: "Al sur de las Estudiantes Cati-Feli.",
     juegos: ["esmeralda"],
   },
   {
     parentesis: "sólo en Pokémon Esmeralda",
-    descripcion: "Al sur de las Estudiantes Cati-Feli (sólo en Pokémon Esmeralda).",
+    descripcion: "Al sur de las Estudiantes Cati-Feli.",
     juegos: ["esmeralda"],
   },
   {
@@ -64,6 +64,53 @@ for (const { parentesis, descripcion, juegos } of [
     assert.deepEqual(ctx.avisos, [])
   })
 }
+
+for (const { fila, juegos, descripcion, aviso } of [
+  {
+    fila: "{{TP/Objeto|Zinc|Al sur de las [[Estudiantes]] Cati-Feli.{{sup/3|E}}}}",
+    juegos: ["esmeralda"],
+    descripcion: "Al sur de las Estudiantes Cati-Feli.",
+  },
+  {
+    fila: "{{TP/Objeto|Zinc|Premio.|nota = {{sup/3|R}}{{sup/3|E}}}}",
+    juegos: ["rubi", "esmeralda"],
+    descripcion: "Premio.",
+  },
+  {
+    fila: "{{TP/Objeto|Zinc|La entrega por un [[Growlithe]]{{sup/3|R}}/[[Vulpix]]{{sup/3|Z}}.}}",
+    juegos: ["rubi", "zafiro", "esmeralda"],
+    descripcion: "La entrega por un Growlithe (Rubí)/Vulpix (Zafiro).",
+  },
+  {
+    fila: "{{TP/Objeto|Zinc|Premio (Rojo Fuego).}}",
+    juegos: ["rubi", "zafiro", "esmeralda"],
+    descripcion: "Premio (Rojo Fuego).",
+    aviso: /se ignora la marca/,
+  },
+]) {
+  test(`Ruta 121 asigna «${fila}» a ${juegos.join(", ")}`, () => {
+    const ctx = contexto("Ruta 121", "hoenn")
+    const objetos = leerObjetos(`=== Tercera generación ===
+{{TP/Encabezado/Objeto}}
+${fila}
+{{TP/Fin}}`, ctx)
+    assert.deepEqual([...objetos.keys()], juegos)
+    for (const filas of objetos.values()) assert.deepEqual(filas.map((fila) => fila.descripcion), [descripcion])
+    assert.equal(ctx.avisos.length, aviso ? 1 : 0)
+    if (aviso) assert.match(ctx.avisos[0], aviso)
+  })
+}
+
+test("la nota del artículo restringe la tienda a Esmeralda y conserva el precio", () => {
+  const ctx = contexto("Ruta 121", "hoenn")
+  const tiendas = leerTiendas(`=== Tercera generación ===
+{{TP/Encabezado/Tienda}}
+{{TP/Objeto|Zinc|16 [[PB]]|nota = {{sup/3|E}}}}
+{{TP/Fin}}`, ctx)
+  assert.deepEqual([...tiendas.keys()], ["esmeralda"])
+  assert.equal(tiendas.get("esmeralda")?.[0].articulos[0].precio, 16)
+  assert.deepEqual(ctx.avisos, [])
+})
 
 test("Ruta 1 de Teselia separa los objetos de las dos parejas de juegos", () => {
   const ctx = contexto("Ruta 1 (Teselia)", "teselia")
