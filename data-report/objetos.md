@@ -17,21 +17,21 @@ Tareas de modelo: 2556/2562
 | cristal | 40 | 683 | 0 | 0 | 0 |
 | rubi | 259 | 315 | 0 | 149 | 0 |
 | zafiro | 2 | 720 | 0 | 1 | 0 |
-| esmeralda | 68 | 653 | 0 | 2 | 0 |
+| esmeralda | 70 | 651 | 0 | 2 | 0 |
 | rojofuego | 220 | 467 | 0 | 36 | 0 |
 | verdehoja | 0 | 723 | 0 | 0 | 0 |
-| diamante | 416 | 283 | 0 | 24 | 0 |
-| perla | 4 | 719 | 0 | 0 | 0 |
-| platino | 128 | 592 | 0 | 3 | 0 |
-| heartgold | 414 | 291 | 0 | 17 | 1 |
+| diamante | 415 | 283 | 0 | 25 | 0 |
+| perla | 5 | 718 | 0 | 0 | 0 |
+| platino | 131 | 589 | 0 | 3 | 0 |
+| heartgold | 404 | 301 | 0 | 17 | 1 |
 | soulsilver | 7 | 716 | 0 | 0 | 0 |
 | negro | 447 | 233 | 0 | 42 | 1 |
-| blanco | 39 | 682 | 0 | 2 | 0 |
+| blanco | 44 | 677 | 0 | 2 | 0 |
 | negro2 | 352 | 363 | 0 | 7 | 1 |
-| blanco2 | 31 | 692 | 0 | 0 | 0 |
+| blanco2 | 33 | 690 | 0 | 0 | 0 |
 | colosseum | 109 | 483 | 0 | 131 | 0 |
 | xd | 101 | 609 | 0 | 13 | 0 |
-| battle-revolution | 0 | 521 | 0 | 202 | 0 |
+| battle-revolution | 0 | 522 | 0 | 201 | 0 |
 
 ## Recuentos por infobox
 
@@ -235,7 +235,6 @@ Tareas de modelo: 2556/2562
 - Cojín Agua: 3
 - Cojín amarillo: 3
 - Cojín beso: 3
-- Cojín Beso: 3
 - Cojín fuego: 3
 - Cojín Fuego: 3
 - Cojín planta: 3
@@ -273,28 +272,15 @@ Tareas de modelo: 2556/2562
 - Muñeco Cyndaquil: 3
 - Muñeco de Azurill: 3
 - Muñeco de Baltoy: 3
-- Muñeco de Blastoise: 3
-- Muñeco de Charizard: 3
-- Muñeco de Chikorita: 3
-- Muñeco de Clefairy: 3
-- Muñeco de Cyndaquil: 3
-- Muñeco de Ditto: 3
 - Muñeco de Duskull: 3
 - Muñeco de Gulpin: 3
 - Muñeco de Jigglypuff: 3
 - Muñeco de Kecleon: 3
-- Muñeco de Lapras: 3
 - Muñeco de Marill: 3
-- Muñeco de Meowth: 3
 - Muñeco de Pichu: 3
 - Muñeco de Pikachu: 3
 - Muñeco de Skitty: 3
-- Muñeco de Smoochum: 3
-- Muñeco de Snorlax: 3
 - Muñeco de Swablu: 3
-- Muñeco de Togepi: 3
-- Muñeco de Totodile: 3
-- Muñeco de Venusaur: 3
 - Muñeco de Wailmer: 3
 - Muñeco de Wynaut: 3
 - Muñeco Ditto: 3
@@ -349,7 +335,6 @@ Tareas de modelo: 2556/2562
 - Pokocho secoamargo: 3
 - Pokocho secodulce: 3
 - Póster beso: 3
-- Póster Beso: 3
 - Póster Poké Ball: 3
 - Póster PokéBall: 3
 - Saquito fragante: 3
@@ -370,8 +355,6 @@ Tareas de modelo: 2556/2562
 - Tapete Surf: 3
 - Tapete Trueno: 3
 - Televisor: 3
-- Tienda azul: 3
-- Tienda roja: 3
 - Valla ancha: 3
 - Valla larga: 3
 - Cinta cabezada: 2
@@ -389,8 +372,11 @@ Tareas de modelo: 2556/2562
 - Disco de combate 9: 2
 - Muñeco de Lotad: 2
 - Muñeco de Seedot: 2
+- Tienda azul: 2
+- Tienda roja: 2
 - Ápice luna: 1
 - Ápice sol: 1
+- Cojín Beso: 1
 - Disco de combate 16: 1
 - Disco de combate 18: 1
 - Disco de combate 19: 1
@@ -409,4 +395,18 @@ Tareas de modelo: 2556/2562
 - Huevo extraño: 1
 - Llave sótano: 1
 - Muestra ADN: 1
+- Muñeco de Blastoise: 1
+- Muñeco de Charizard: 1
+- Muñeco de Chikorita: 1
+- Muñeco de Clefairy: 1
+- Muñeco de Cyndaquil: 1
+- Muñeco de Ditto: 1
+- Muñeco de Lapras: 1
+- Muñeco de Meowth: 1
+- Muñeco de Smoochum: 1
+- Muñeco de Snorlax: 1
+- Muñeco de Togepi: 1
+- Muñeco de Totodile: 1
+- Muñeco de Venusaur: 1
+- Póster Beso: 1
 - Radar Discal: 1
