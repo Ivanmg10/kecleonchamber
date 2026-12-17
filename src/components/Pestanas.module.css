@@ -14,7 +14,7 @@
 .tabs button[aria-selected="true"] { color:var(--ink) }
 .tabs button[aria-selected="true"] .cuenta { color:var(--ed-text); opacity:1 }
 .cuenta { margin-left:6px; font:400 12px var(--mono); opacity:.85; font-variant-numeric:tabular-nums }
-@media (max-height:480px) {
+@media (max-height:480px), (max-width:760px) {
   .tabs { position:relative; display:flex; gap:4px; margin:8px 0 6px; padding-bottom:4px }
   .block { display:none; margin-top:0 }
   .block.on { display:block; animation:var(--animacion-entra) 180ms var(--entrada-curva) }

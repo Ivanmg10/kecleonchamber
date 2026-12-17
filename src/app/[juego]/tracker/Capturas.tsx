@@ -141,10 +141,10 @@ export default function Capturas({ juego, region, nacional, regional }: Props) {
     <main className={s.page}>
       <section className={s["trk-head"]} aria-labelledby="titulo-capturas">
         <div>
-          <h1 id="titulo-capturas">Tracker en {nombreJuego(juego)}</h1>
+          <h1 id="titulo-capturas">Capturas en {nombreJuego(juego)}</h1>
           <p className={s.sub}>{dex === "regional" ? `Pokédex de ${region}` : "Pokédex nacional"}</p>
         </div>
-        <p className={s["trk-n"]} aria-live="polite" aria-atomic="true"><span key={total} className="entra-uno">{total}</span><small>de {filas.length}</small></p>
+        <p className={s["trk-n"]} aria-live="polite" aria-atomic="true"><span key={total} className="entra-uno">{total}</span><small><span className={s.de}>de </span><span className={s.barra}>/</span>{filas.length}</small></p>
         <span className={s["trk-bar"]} aria-hidden="true">
           <i style={{ width: `${filas.length ? total / filas.length * 100 : 0}%` }} />
         </span>

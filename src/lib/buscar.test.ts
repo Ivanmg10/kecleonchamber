@@ -85,7 +85,7 @@ test("resume la MT06 con el movimiento de Rojo Fuego", () => {
   assert.equal(mt.tipo, "mt")
   assert.equal(mt.slug, "mt06")
   assert.equal(mt.href, "/rojofuego/mt/mt06")
-  assert.deepEqual(aResultado("rojofuego", mt).resumen, ["MT06 · Tóxico"])
+  assert.deepEqual(aResultado("rojofuego", mt).resumen, ["Enseña Tóxico"])
 })
 
 test("enlaza las MT sin código en la tabla del juego a su ficha de objeto", () => {
@@ -178,4 +178,16 @@ test("limita el desplegable y cuenta todos los resultados y vías", () => {
   assert.equal(completo.resumen.length, 3)
   assert.deepEqual(limitado.resumen, completo.resumen.slice(0, 2))
   assert.equal(limitado.mas, 1)
+})
+
+test("Surf y MO03 aparecen juntos en Movimientos en Esmeralda", () => {
+  const { resultados } = buscarApi("esmeralda", "surf")
+  assert.deepEqual(resultados.map(r => [r.tipo, r.nombre]), [["movimiento", "Surf"], ["mt", "MO03"]])
+  const [surf, mo] = resultados
+  assert.equal(surf.tipoMov, "agua")
+  assert.equal(surf.clase, "especial")
+  assert.deepEqual(surf.resumen, ["Especial · 95"])
+  assert.equal(mo.grupo, "movimiento")
+  assert.deepEqual(mo.resumen, ["Enseña Surf"])
+  assert.equal(buscarApi("esmeralda", "mo03").resultados[0].grupo, undefined)
 })

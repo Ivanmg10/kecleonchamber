@@ -142,7 +142,7 @@ Todo se limita a la edición elegida. No hay tablas que comparen ediciones: si a
 - Sprites del juego elegido a escala entera (32, 64, 128) con `image-rendering: pixelated`.
 - Tres familias con papeles fijos: Epilogue para títulos, Albert Sans para texto, Fragment Mono solo para cifras y números de catálogo.
 - Datos a la vista. En la ficha de Pokémon, el selector de movimientos muestra un método cada vez. Las pestañas siempre están visibles, se quedan fijas arriba al bajar y recuerdan el método en el navegador. Lo que se recorta se ve entero al pasar el ratón o al enfocar.
-- Modo compañero para pantallas de 480 px de alto o menos (AYN Thor, móvil en horizontal).
+- Modo compañero para pantallas de 480 px de alto o menos (AYN Thor, móvil en horizontal). Las pestañas de ficha y la cabecera de registro compacta también se activan a 760 px de ancho o menos.
 
 ## Colors
 
@@ -306,11 +306,11 @@ Todo cumple AA.
 | Papel | Estilo | Dónde | ≤ 760 px de ancho | Compañero |
 |---|---|---|---|---|
 | Portada | Logo con nombre (SVG en el `<h1>`, `aria-label` «The Kecleon Chamber»), 560px de ancho máx. | «The Kecleon Chamber» en la portada | igual | 96px de alto |
-| Registro | Epilogue 800, 52px/1, −0,025em | h1 de ficha (Pokémon, lugar, objeto, movimiento) | 36px | 24px |
+| Registro | Epilogue 800, 52px/1, −0,025em | h1 de ficha (Pokémon, lugar, objeto, movimiento) | 24px | 24px |
 | Página | Epilogue 800, 44px/1, −0,025em | h1 de listados y herramientas (Pokédex, Lugares, Cría, Capturas) | 32px (Capturas 30) | 24px (Capturas 22) |
-| Número de catálogo | Fragment Mono 400, 72px/0,9, −0,05em, `--ed-text` | 004, 104, contador de capturas (64px) | 40px | 26px |
-| Bloque | Epilogue 800, 26px/1,1, −0,015em; 44px arriba, 12 abajo | h2 de sección | igual | oculto (lo sustituye la pestaña) |
-| Grupo | Epilogue 800, 22px/1,1 | h2 de grupos de lugares, nombre en resultado de búsqueda | igual | igual |
+| Número de catálogo | Fragment Mono 400, 72px/0,9, −0,05em, `--ed-text` | 004, 104, contador de capturas (64px) | 26px en fichas, 40px en Capturas | 26px |
+| Bloque | Epilogue 800, 26px/1,1, −0,015em; 44px arriba, 12 abajo | h2 de sección | oculto si lo sustituye una pestaña | igual que a ≤ 760px |
+| Grupo | Epilogue 800, 22px/1,1 | h2 de grupos de lugares y categorías de objetos, nombre en resultado de búsqueda | igual | igual |
 | Sub-bloque | Epilogue 700, 18px/1,2; 24px arriba, 8 abajo | h3 («Por nivel», «Revanchas», «Sur») | igual | 15px |
 | Texto | Albert Sans 400, 15px/1,5 | Todo el texto corrido; párrafos a 60–70ch como máximo | igual | igual |
 | Secundario | Albert Sans 13px, `--mut` | Rótulos de datos, «dónde», pies | igual | igual |
@@ -330,16 +330,16 @@ Todo cumple AA.
 
 ## Layout
 
-- **Pokédex**. La rejilla ocupa todo el ancho y entra por filas como en el Tracker. El panel empieza cerrado salvo al volver con un fragmento nacional válido. Un clic abre la ficha y otro en la misma tesela la cierra. Las flechas mueven el foco y solo cambian la ficha si ya está abierta. Esc y el botón de cierre devuelven el foco a la tesela. El cajón fijo de 340px (280px en compañero) flota a la derecha sobre la rejilla. A ≤ 700px aparece una hoja inferior con resumen, «Más» y cierre. Entran desde la derecha o desde abajo en 240ms y salen en 180ms. Al cambiar de Pokémon, las secciones entran escalonadas. El interruptor Sprite/Icono recuerda la vista en `kc:vista-pokedex`. Un zigzag vertical lo separa del desplegable de tipo, nuevo uso del zigzag pedido por el propietario. Un clic fuera del cajón (o de la hoja) lo cierra; el sprite de la escena es un enlace a la ficha y crece un 6 % al pasar el ratón. El botón cerrar es un círculo de 32px (área de 44px) sobre la escena, en `--mut` que pasa a `--ink`. En las estadísticas compactas el total va sin línea separadora.
+- **Pokédex**. La rejilla ocupa todo el ancho y entra por filas como en Capturas. El panel empieza cerrado salvo al volver con un fragmento nacional válido. Un clic abre la ficha y otro en la misma tesela la cierra. Las flechas mueven el foco y solo cambian la ficha si ya está abierta. Esc y el botón de cierre devuelven el foco a la tesela. El cajón fijo de 340px (280px en compañero) flota a la derecha sobre la rejilla. A ≤ 700px aparece una hoja inferior con resumen, «Más» y cierre. Entran desde la derecha o desde abajo en 240ms y salen en 180ms. Al cambiar de Pokémon, las secciones entran escalonadas. El interruptor Sprite/Icono recuerda la vista en `kc:vista-pokedex`. Un zigzag vertical lo separa del desplegable de tipo, nuevo uso del zigzag pedido por el propietario. Un clic fuera del cajón (o de la hoja) lo cierra; el sprite de la escena es un enlace a la ficha y crece un 6 % al pasar el ratón. El botón cerrar es un círculo de 32px (área de 44px) sobre la escena, en `--mut` que pasa a `--ink`. En las estadísticas compactas el total va sin línea separadora.
 - **Filtro de tipo de la Pokédex**. La fila «Todos los tipos» muestra el total de la base activa. Debajo, una rejilla de tres columnas muestra cada tipo con su chip, su recuento y el icono de menú del primer Pokémon de ese tipo en orden regional. Si el juego carece de Pokédex regional se usa el orden nacional. Al cambiar de base se actualizan los recuentos y se conservan los iconos.
   La rejilla usa `tabindex` móvil. La vuelta desde la ficha con `#<nacional>` centra su tesela.
 - **Explorador** (fichas de Pokémon y de lugar): rejilla `300px | 1fr`. La lista lateral es `sticky`, con scroll propio (`max-height: calc(100vh - var(--barra-alto, 0px))`), filas de 44px con icono de 32px, número y nombre. A ≤ 1100px de ancho la lista se oculta y aparece encima del registro el enlace «Pokédex nacional» / «Lugares de Hoenn» con el icono volver.
 - **Registro:** `padding: 24px 36px 48px`. Bloques separados 44px.
 - **Página** (listados y herramientas): `max-width: 1360px`, centrada, `padding: 28px 36px 48px`.
-- **Facetas:** una sola fila de pestañas en zigzag, con el mismo trazo y el mismo tramo deslizante que en Lugares. Si no cabe, se desplaza horizontalmente. La Pokédex la usa para elegir entre regional y nacional cuando hay regional. En compañero la mantienen la Pokédex, el Tracker y Eventos. Las Formas la ocultan.
+- **Facetas:** una sola fila de pestañas en zigzag, con el mismo trazo y el mismo tramo deslizante que en Lugares. Si no cabe, se desplaza horizontalmente. La Pokédex la usa para elegir entre regional y nacional cuando hay regional. En compañero la mantienen la Pokédex, Capturas y Eventos. Las Formas la ocultan.
 - **Ficha de Pokémon, de arriba abajo:** cabecera → evolución y características lado a lado (`2fr | 1fr` a ≥ 1301px; apiladas por debajo) → obtención en tu edición → movimientos en tu edición con selector de método (Por nivel, MT y MO, Huevo, Tutor, Especiales) → pie de fuentes.
-- **Ficha de lugar:** cabecera con la imagen del lugar → encuentros → entrenadores → objetos (por zonas: Sur, Norte) → pie.
-- **Rejillas de tarjetas.** `repeat(auto-fill, minmax(min(N, 100%), 1fr))` con N = 520 (cadenas de «Hace evolucionar» en la página de objeto, 24px de hueco), 520 (filas de la página de Objetos, MT y MO incluidas, 28px de hueco), 330 (movimientos), 320 (obtención), 300 (entrenadores, grupos huevo), 280 (fichas de evento, apariciones de un oscuro), 260 (padres), 240 (tiendas), 180 (Pokémon que aprenden), 76 (capturas y Pokédex). Lugares: filas como Objetos, N=520 con 28px de hueco. Hueco de 6–8px en listas densas y 12px en tarjetas. Los encuentros y los oscuros del lugar fluyen en columnas de 340px mediante `columns`; si no llenan el ancho, el grupo se centra y el título sigue a la izquierda (`ColumnasCentradas`). Un método largo o una zona ancha ocupa todo el ancho y parte las columnas en tramos: las tarjetas de encima y de debajo se centran cada grupo por su cuenta.
+- **Ficha de lugar.** Tras la cabecera van «Pokémon oscuros» (en Orre, si los hay), «Encuentros», «Entrenadores», «Objetos» por zonas, «Tiendas» si las hay y el pie. En edificios sin encuentros se omite «Encuentros». Con pestañas se abre la primera con datos del juego elegido o, si ninguna tiene datos, la primera visible.
+- **Rejillas de tarjetas.** `repeat(auto-fill, minmax(min(N, 100%), 1fr))` con N = 520 (cadenas de «Hace evolucionar» en la página de objeto, 24px de hueco), 520 (filas de la página de Objetos, MT y MO incluidas, 28px de hueco), 330 (movimientos), 320 (obtención), 300 (entrenadores, grupos huevo), 280 (fichas de evento, apariciones de un oscuro), 260 (padres), 240 (tiendas), 180 (Pokémon que aprenden), 76 (capturas y Pokédex). Lugares y Objetos se rellenan por columnas de arriba abajo, con N=520 y 28px de hueco. Hueco de 6–8px en listas densas y 12px en tarjetas. Los encuentros y los oscuros del lugar fluyen en columnas de 340px mediante `columns`; si no llenan el ancho, el grupo se centra y el título sigue a la izquierda (`ColumnasCentradas`). Un método largo o una zona ancha ocupa todo el ancho y parte las columnas en tramos: las tarjetas de encima y de debajo se centran cada grupo por su cuenta.
 
 ### Espaciado
 
@@ -351,11 +351,12 @@ No hay escala con nombre en `c.css`; estos son los valores que se repiten: 4 y 6
 |---|---|
 | ancho ≤ 1300 | Evolución y características se apilan |
 | ancho ≤ 1100 | Fuera la lista lateral; aparece el enlace de vuelta |
-| ancho ≤ 900 | Columnas dobles (`.two`, pasos de Cría) a una |
-| ancho ≤ 760 | Barra en una fila con el buscador en un botón; cabecera en dos columnas (escenario 96px); en la marca, solo la cabeza; padding 16/12 |
+| ancho ≤ 900 | Columnas dobles (`.two`) a una |
+| ancho ≤ 760 | Barra en una fila con el buscador en un botón, solo la cabeza en la marca y padding 16/12 |
+| **alto ≤ 480 o ancho ≤ 760** | **Pestañas de ficha y cabecera de registro compacta** con sprite pequeño y sin imagen de mapa. Por ancho se conservan la descripción y los datos salvo «Mapa» |
 | ancho ≤ 620 | Encuentros compactos; el cruce de Cría pasa a vertical |
 | ancho ≤ 480 | El control de juego enseña solo el Pokémon de portada |
-| **alto ≤ 480** | **Modo compañero** (ver Components) |
+| **alto ≤ 480** | **Modo compañero** completo. Se ocultan la descripción y los datos salvo en las fichas de movimiento |
 | alto ≤ 480 y ancho ≥ 700 | Vuelve la lista lateral, a 240px |
 
 Tamaños de referencia: 1440×900 (y 1280×800), 390×844, AYN Thor 832×412 (arriba) y 537×412 (abajo). Ninguno desborda en horizontal (comprobado en las 17 páginas, en los dos temas).
@@ -391,7 +392,7 @@ Plano por defecto. La profundidad la dan el tono (`--ground` → `--panel` → `
 
 | Sí | Cómo |
 |---|---|
-| Borde inferior de la cabecera de registro y de Capturas | `--teeth` en máscara; los dientes son del color de la propia cabecera (`--ed-wash`) |
+| Borde inferior de la cabecera de registro y de Capturas | `--teeth` en máscara; los dientes son del color de la propia cabecera (`--ed-wash` en oscuro, mezclado con un 14 % de `--ed` en claro) |
 | Subrayado del buscador (barra, portada y página de búsqueda) | La barra usa una ficha con dientes de 12×6 px en el borde inferior, sin subrayado en zigzag. En la página de búsqueda la máscara `--zz` está oculta en reposo y visible al pasar el ratón o al enfocar. En portada, un canvas dibuja el zigzag bajo una máscara fija que difumina los extremos. En ambas, el periodo y la altura del zigzag son 12×6 en modo compañero y 20×10 fuera de ese modo |
 | Barras de características | `.zb`: zigzag de 8px; pista `--ink` al 14 %, relleno `--ed` |
 | Barra de progreso de Capturas | `.trk-bar`: zigzag de 10px con el mismo esquema |
@@ -422,7 +423,7 @@ La barra permanece fija arriba en toda la web. Al pasar de 24px de desplazamient
 Un solo control: **el juego que estás jugando**. Orre agrupa Colosseum, XD y Battle Revolution (Pokémon de portada: Empoleon). Sustituye al antiguo selector de generación + ediciones (decisión del propietario).
 
 - **Botón:** sin caja. Icono de menú de Gen III del Pokémon de portada de la edición a 32px (Rubí → Groudon 383, Zafiro → Kyogre 382, Esmeralda → Rayquaza 384, Rojo Fuego → Charizard 6, Verde Hoja → Venusaur 3, Colosseum → Espeon 196, XD → Lugia 249) + nombre del juego en Epilogue 800 16px + chevron de 16px que gira 180° al abrir. Al pasar el ratón el sprite sube 2px. Es un botón de divulgación: `aria-expanded`, `aria-controls="games-panel"`, `aria-label="Juego: Esmeralda. Cambiar de juego"`. A ≤ 480px de ancho, solo el sprite.
-- **Panel** (`.menu.games`, `#games-panel`, una lista sin `role` de menú): flota bajo el botón alineado a la derecha, `width: min(620px, 100vw − 24px)`, radio 14px, fondo `--panel2` al 92 % con desenfoque de 10px y la sombra de panel flotante. Agrupa los juegos por generación: una fila por grupo con el numeral (I, II, III, IV, V en Fragment Mono 20px; «Orre») y los juegos en línea. Cada grupo es `role="group"` con `aria-label="Generación III"` (el numeral lleva `aria-hidden`). Cada juego es un enlace de 44px de alto con el icono de Gen VII de su Pokémon de portada (40×30) y el nombre en 600 14px. El elegido lleva `aria-current`, fondo `--ed-wash` y borde interior 1px `--ed`. Los que no existen en el prototipo o no aplican en la página: `aria-disabled="true"`, gris y con el sprite desaturado al 35 %, con `title` explicativo. El numeral de un grupo con juegos activos va en `--ink`; el de uno sin ninguno, en `--mut`.
+- **Panel** (`.menu.games`, `#games-panel`, una lista sin `role` de menú): flota bajo el botón alineado a la derecha, `width: min(620px, 100vw − 24px)`, radio 14px, fondo `--panel2` al 92 % con desenfoque de 10px y la sombra de panel flotante. Agrupa los juegos por generación: una fila por grupo con el numeral (I, II, III, IV, V en Fragment Mono 20px; «Orre») y los juegos en línea. Cada grupo es `role="group"` con `aria-label="Generación III"` (el numeral lleva `aria-hidden`). Cada juego es un enlace de 44px de alto con el icono de Gen VII de su Pokémon de portada (40×30) y el nombre en 600 14px. El elegido lleva `aria-current`, fondo `--ed-wash` y borde interior 1px `--ed`. Los que no existen en el prototipo o no aplican en la página: `aria-disabled="true"`, gris y con el sprite desaturado al 35 %, con una línea visible que explica el motivo. El numeral de un grupo con juegos activos va en `--ink`; el de uno sin ninguno, en `--mut`.
 - **≤ 760px y compañero:** el panel pasa a `position: fixed` a todo el ancho (12px de margen) desde `top: 54px`, con scroll propio.
 - Se cierra con Esc, con clic fuera y al elegir; si el foco estaba dentro, vuelve al botón. Elegir un juego cambia `data-ed` en `<html>` y vuelve a pintar todo lo que depende de la edición (`C.onEd`).
 
@@ -436,8 +437,10 @@ Un solo control: **el juego que estás jugando**. Orre agrupa Colosseum, XD y Ba
 
 ### Buscador sin caja
 
-- **Barra:** ficha con fondo `--ed-wash` y pinchos de 12×6 px en el borde inferior, siempre del color de la ficha. Al pasar el ratón, el tinte aumenta muy poco. Al enfocar, la ficha y sus pinchos pasan a una mezcla de `--ed` al 24 % con `--panel`. Lupa de 20px en `--ed-text` (su pupila es el ojo de Kecleon) y `<input type="search">` de 16px con texto de ayuda «Buscar en {juego}» en `--mut`. `aria-label="Buscar"`.
-- **El subrayado es el zigzag.** En barra y página de búsqueda se dibuja al pasar el ratón o al enfocar. En portada está siempre visible. Usa `--mut` sin foco y `--ink` con el foco. Si hay lupa, también pasa a `--ink`.
+- **Barra:** ficha con fondo `--ed-wash` y pinchos de 12×6 px en el borde inferior, siempre del color de la ficha. Al pasar el ratón, el tinte aumenta muy poco. Al enfocar, la ficha y sus pinchos pasan a una mezcla de `--ed` al 24 % con `--panel`. Lupa de 20px en `--ed-text` (su pupila es el ojo de Kecleon) y `<input type="search">` de 16px con `aria-label="Buscar"`.
+- **Ayuda.** La barra, incluida la búsqueda superpuesta, la portada y la página de búsqueda muestran «Buscar en {juego}» en `--mut`.
+- **Resultados.** Las MT y MO llevan el disco y el chip de tipo. La máquina aparece justo debajo del movimiento que enseña.
+- **El subrayado es el zigzag.** En la página de búsqueda se dibuja al pasar el ratón o al enfocar. En portada está siempre visible. Usa `--mut` sin foco y `--ink` con el foco. Si hay lupa, también pasa a `--ink`.
 - El panel del buscador es opaco, con fondo `--panel`, borde `--rule`, radio `--r-lg` y la sombra de panel flotante.
 - **Portada y página de búsqueda:** campo de al menos 44px de alto en Epilogue 700 34px, con `aria-label="Buscar en {edición}"`. Ambos campos llevan lupa de 28px (22px en modo compañero).
 - **Teclado.** Una tecla de un carácter o una tecla muerta para tildes enfoca el buscador y escribe al final de la consulta. En modo compacto también abre el panel si está cerrado. «/» solo lleva el foco. El atajo respeta Espacio, Ctrl, Meta y Alt, los controles de edición, el visor modal, el panel de la clave, la composición IME y los eventos ya cancelados.
@@ -446,17 +449,17 @@ Un solo control: **el juego que estás jugando**. Orre agrupa Colosseum, XD y Ba
 
 La pieza que más identidad lleva: el cuerpo de Kecleon del color de la edición, con los dientes de su barriga.
 
-- Banda con fondo `--ed-wash` (transición de color 250ms al cambiar de edición), esquinas superiores de 14px y **borde inferior dentado** (máscara: rectángulo hasta `100% − 10px` + `--teeth` de 20×10 en el borde). `padding: 24px 28px 34px`.
+- Banda con fondo `--ed-wash`, mezclado en tema claro con un 14 % de `--ed` en `oklab` (transición de color 250ms al cambiar de edición), esquinas superiores de 14px y **borde inferior dentado** (máscara: rectángulo hasta `100% − 10px` + `--teeth` de 20×10 en el borde). `padding: 24px 28px 34px`.
 - Rejilla `escenario 160px | contenido | número de catálogo`.
-- **Contenido:** h1 de registro, línea secundaria en `--mut` («Pokémon Lagartija», «Ruta de Hoenn · terrestre y marítima»), chips de tipo, una descripción opcional (máx. 60ch) y los datos en `<dl class="facts">` (rejilla `auto-fit, minmax(110px, 1fr)`; `dt` 13px `--mut`, `dd` 600). Sin cajas entre datos.
+- **Contenido:** h1 de registro, línea secundaria en `--mut` («Pokémon Lagartija», «Ruta de Hoenn · terrestre y marítima»), chips de tipo, una descripción opcional (máx. 60ch) y los datos en `<dl class="facts">` (rejilla `auto-fit, minmax(110px, 1fr)`; `dt` 13px `--mut`, `dd` 600). Sin cajas entre datos. En Pokémon, «Tamaño» reúne altura y peso en metros y kilos separados por « · ». Si falta una medida se muestra solo la otra. Si faltan ambas se omite el dato.
 - **Número de catálogo:** Fragment Mono 72px en `--ed-text`, alineado arriba a la derecha, con su rótulo debajo («Nacional», «Ruta») en 13px `--mut`. Lleva `aria-label` («Número nacional 004»).
 - **Escenarios:**
   - `dex` (Pokémon y objeto): una pantalla de Pokédex. Borde 1px `--ed` al 40 %, fondo liso de `--ground` al 55 % mezclado con `--ed-wash` y anillo interior, sin resplandor ni rejilla de puntos. Sprite de la edición a 128px.
-  - `map` (lugar): la imagen del lugar de **WikiDex**, entera y sin recortar (320px de ancho, `object-fit: contain`, pixelada). Solo se enseña en su juego. «Ver completa» aparece al pasar el ratón o al enfocar.
+  - `map` (lugar): en escritorio, la imagen pixelada de **WikiDex** solo se muestra en su juego. Mide 320px de ancho y hasta 360px de alto. Si es más alta, se recorta desde arriba para mostrar la parte superior. El borde inferior se funde con `--panel`. La pastilla «Ver completa» permanece visible, centrada al pie, con al menos 44px de alto.
   - `move` (movimiento): el icono de MT del color de su tipo (`tm-fire` para Lanzallamas) a 120px sobre la pantalla `dex`.
   - `shadow` (Pokémon oscuro de Orre): núcleo negro con halo rojo y el sprite con sombra roja. Es un dato del juego, no un color de interfaz.
-- **≤ 760px.** Dos columnas con escenario de 96px, número a la derecha en 40px sin rótulo y h1 a 36px. La imagen de lugar ocupa todo el ancho, se centra y se ve completa con un máximo de 220px de alto.
-- **Compañero.** Con `padding: 6px 12px 18px`, el escenario mide 64px y el h1 de 24px comparte fila con el número de 26px. En lugares, la cabecera compacta muestra «Ver completa» y «Ver en el mapa» como botones de texto cuando hay imágenes disponibles. «Ver completa» mide al menos 44px de alto.
+- **Alto ≤ 480px o ancho ≤ 760px.** La cabecera compacta usa escenario de 64px, h1 de 24px y número de 26px sin rótulo, con `padding: 16px 16px 28px` y el contenido alineado arriba. En lugares, la fila «Ver completa · Ver en el mapa» sustituye a la imagen y al dato «Mapa». Cada acción aparece solo si tiene imagen. Si solo se cumple el límite de ancho, se mantienen la descripción y los demás datos.
+- **Solo con alto ≤ 480px.** El padding baja a `12px 14px 22px` (también en Capturas) y el contenido se centra en vertical. Se ocultan la línea secundaria, la descripción y los datos. Las fichas de movimiento conservan la descripción y los datos. Las MT ocultan el número y muestran «enseña {movimiento}» con enlace al movimiento.
 - A ≤ 760px y en compañero, los sprites del escenario miden 64×64px, o 60×60px en objetos y movimientos. En estos dos últimos, el icono de la silueta mide 32×32px.
 - **Capturas** usa la misma banda con dientes (`.trk-head`) con su contador y la barra de progreso en zigzag.
 
@@ -498,21 +501,23 @@ Caja con borde `--rule`, radio 10px, fondo `--panel`. Una fila por estadística:
 
 ### Obtención en tu edición
 
-La obtención de Pokémon, objetos, MT y movimientos usa rejillas de tarjetas de 320px con un hueco de 6px. En la ficha de Pokémon, cada tarjeta lleva el icono del método (44×44), el lugar en 600 con el detalle en 13px debajo y el nivel en Fragment Mono a la derecha cuando consta. Las tarjetas de hierba llevan su banda. Si el Pokémon no se consigue, aparece el estado «No está en este juego». Debajo, en 13px `--mut`, figura el número en la Pokédex regional o «Pokédex regional de Esmeralda: no aparece».
+La obtención de Pokémon, objetos, MT y movimientos usa rejillas de tarjetas de 320px con un hueco de 6px. Los lugares se presentan como píldoras en 600. Debajo va una sola línea de detalle en 13px, sin repetir el método ni los lugares. En la ficha de Pokémon, cada tarjeta lleva el icono del método (44×44) y el nivel en Fragment Mono a la derecha cuando consta. Las tarjetas de hierba llevan su banda. Si el Pokémon no se consigue, aparece el estado «No está en este juego». Debajo, en 13px `--mut`, figura el número en la Pokédex regional o «Pokédex regional de Esmeralda: no aparece».
 
 Al pasar el ratón por un enlace de lugar o enfocarlo con el teclado, `EnlaceLugar` muestra la imagen del lugar dentro de una pantalla de Pokédex (el escenario `dex` de la cabecera). Si no cabe debajo y hay más sitio encima, se abre encima; si tampoco cabe, la imagen se encoge para caber. La página no se mueve.
 
 ### Encuentros
 
+- Los edificios sin datos de encuentros en el juego elegido no muestran el bloque ni la pestaña. En Orre también se omiten cuando la fuente no aporta datos.
 - Si ninguna fila tiene zona, va un bloque por método en columnas de 340px. La cabecera muestra el icono, el nombre y el número de encuentros sobre la banda del método. Las filas siguen el orden de los datos y muestran las columnas «Especie», «Nivel», «Prob.».
 - En pesca se quitan los subtítulos de caña. Si la fila tiene caña, su icono de 24px va delante del porcentaje y muestra su nombre al pasar el ratón.
+- En especiales, las filas del mismo método y zona que solo difieren en la caña se reúnen en una. Deben coincidir especie, nivel, probabilidad, momento y condición. Se muestran las cañas sin repetir en el orden de la leyenda. La nota bajo el nombre reúne momento, condición y probabilidad textual si no hay porcentaje numérico, separados por « · ». El recuento usa las filas agrupadas.
 - Justo debajo de la cabecera de cada método con cañas aparece una leyenda de 12px en `--mut`, con `padding: 4px 12px`, también en compacta. Muestra solo las cañas que aparecen en el bloque, en el orden «Caña vieja», «Caña buena», «Supercaña», con iconos de 20px y separadas por « · ».
 - Si alguna fila del juego seleccionado tiene zona, va una tarjeta por zona, aunque solo haya una, con sus métodos como subtítulos con su banda. Las filas sin zona van primero, en una tarjeta con el nombre del lugar. El primer tramo se elimina si el lugar tiene al menos dos zonas distintas con « · » y todas comparten ese tramo, considerando todos los juegos. En los demás casos se muestran los nombres completos.
 - Si la zona tiene foto, su nombre lleva un subrayado punteado. La foto, de hasta 240px, aparece dentro de una pantalla de Pokédex (el escenario `dex` de la cabecera) tras 500 ms con el ratón encima o al instante al enfocarlo con el teclado o tocarlo. Si no cabe debajo y hay más sitio encima, se abre encima; si tampoco cabe, la imagen se encoge para caber. La página no se mueve.
 - Por defecto, cada tarjeta de zona va en una columna de 340px del lugar y apila sus métodos, todos con sus títulos de columna. Una zona ocupa todo el ancho si reúne más de 24 filas y más de la mitad de los encuentros del lugar en el juego seleccionado. En esa tarjeta, los métodos se reparten sin partirlos en columnas de 340px.
 - Hay 20px entre las columnas y las tarjetas, también entre las columnas de una zona ancha. Dentro de cada zona, el fondo del panel queda visible en los 8px que separan la cabecera del primer método y los métodos entre sí, también en compacta.
 - En las zonas anchas y en las fichas sin zonas, un método de más de 24 filas ocupa todo el ancho disponible y distribuye sus propias filas en columnas de 340px, con «nv.» en el nivel y sin los títulos de columna. Las listas permiten distribuir las filas en Firefox, que no parte tablas entre columnas.
-- El mismo HTML se muestra como tarjetas compactas a 620px de ancho o menos, o a 480px de alto o menos. Cada tarjeta muestra el sprite cuando está disponible, el nombre, la probabilidad, el nivel y las notas de momento y condición cuando las hay. El icono de caña se muestra a 20px delante del porcentaje en la línea de datos.
+- El mismo HTML se muestra como tarjetas compactas a 620px de ancho o menos, o a 480px de alto o menos. Cada tarjeta muestra el sprite cuando está disponible, el nombre, la probabilidad, el nivel y las notas de momento y condición cuando las hay. Los iconos de caña se muestran a 20px delante del porcentaje en la línea de datos.
 - En los métodos largos y en las tarjetas compactas, el nivel numérico lleva delante «nv.».
 
 ### Oscuros del lugar
@@ -537,24 +542,25 @@ Usan la misma disposición que los bloques cortos de encuentros, con un bloque p
 - La **baya del día** ocupa toda la fila, sin altura fija ni casilla, con los 8 sprites de bayas.
 - **Tiendas.** Rejilla de tarjetas de 240px con el precio junto al nombre del artículo.
 - Tiendas solo aparece si el lugar tiene tiendas en el juego elegido.
+- **«Dentro de la ciudad»** es un dato de cabecera de ciudades y pueblos. Enlaza edificios, gimnasios y lugares de tipo «otro» del juego elegido si el identificador termina en el nombre normalizado de la localidad o la descripción indica que están allí. Se admiten los nombres alternativos del título. Los enlaces van en orden alfabético, sin repetir la localidad al final y separados por « · ». Sin coincidencias se omite el dato.
 
 ### Capturas
 
-Tracker por edición; la lista de cada juego se guarda aparte (en la app, base de datos local sin cuentas).
+En Capturas, la lista de cada juego se guarda aparte (en la app, base de datos local sin cuentas).
 
 - **Por defecto, la Pokédex regional del juego que juegas:** Hoenn (202) en Rubí, Zafiro y Esmeralda; Kanto (los 151 primeros) en Rojo Fuego y Verde Hoja. Con la faceta «Nacional» se ve la nacional. Lo que marcas cuenta en las dos.
-- Cabecera con dientes: «Capturas en Esmeralda», «Pokédex de Hoenn», contador en Fragment Mono 64px `--ed-text` («0» y «de 202» debajo) y la barra de progreso en zigzag de 10px.
+- Cabecera con dientes y el mismo fondo que la de registro (`--ed-wash` con un 14 % de `--ed` en tema claro). Muestra «Capturas en Esmeralda», «Pokédex de Hoenn», contador en Fragment Mono 64px `--ed-text` («0» y «de 202» debajo, «0/202» en una línea en compañero) y la barra de progreso en zigzag de 10px.
 - Barra de herramientas: facetas «Regional (Hoenn)» / «Nacional» y «Todos» / «Capturados» / «Faltan», el indicador «Guardado» (punto `--ed`) y el filtro «Filtrar por nombre o número» (buscador sin caja).
 - Rejilla de casillas de `minmax(76px, 1fr)`, 84px de alto: el sprite de 64px **camuflado** (silueta: `brightness(0) invert(1)` al 16 % en oscuro, `brightness(0)` al 18 % en claro) y el número en Fragment Mono 11px. Al pasar el ratón se ve en color al 75 %. Capturado (`aria-pressed="true"`): fondo `--ed-wash`, borde `--ed` al 45 %, sprite en color y un punto `--ed` en la esquina.
 - Pulsar marca o desmarca; arrastrar marca varios seguidos. Debajo: «Pulsa para marcar o desmarcar. Arrastra para marcar varios seguidos.»
 
-### Cadena de cría
+### Cría
 
 Rescatada de la app actual, en el mismo sistema.
 
-- En `/<juego>/cria`, el buscador y los grupos huevo van lado a lado en una rejilla `1fr | 1,4fr` y se apilan a 900px de ancho o menos.
-- Dos pasos lado a lado (`1fr | 1,4fr`; apilados a ≤ 900px): «Pokémon que quieres criar» (tarjeta elegida con borde `--ed` y fondo `--ed-wash`: sprite, nombre en Epilogue 800 22px, «Grupos huevo: Monstruo · Dragón» y un buscador sin caja «Cambiar») y «Movimiento huevo en {edición}» (píldoras de 44px con el punto del color del tipo; la elegida se tiñe de su tipo al 18 %).
-- **El cruce:** panel con `Padre ♂ + Madre ♀ = cría`: el padre que sabe el movimiento (hueco discontinuo de 96px «Elige un padre abajo» si no hay), la madre de la línea evolutiva, y la cría con un halo del color del tipo y «nace con Danza dragón». A ≤ 620px va en vertical; en compañero se oculta.
+- En `/<juego>/cria`, el buscador usa la misma ficha con dientes que el de la barra. El buscador y los grupos huevo se apilan en una columna a cualquier ancho.
+- En una columna se eligen «Pokémon que quieres criar» (tarjeta elegida con borde `--ed` y fondo `--ed-wash`: sprite, nombre en Epilogue 800 22px, «Grupos huevo: Monstruo · Dragón» y un buscador sin caja «Cambiar») y el movimiento que aprende «por huevo» (píldoras de 44px con el punto del color del tipo; la elegida se tiñe de su tipo al 18 %).
+- **El cruce** se presenta con «Cómo tener un…» y un panel con `Padre ♂ + Madre ♀ = cría`: el padre que sabe el movimiento (hueco discontinuo de 96px «Elige un padre abajo» si no hay), la madre de la línea evolutiva, y la cría con un halo del color del tipo y «nace con Danza dragón». A ≤ 620px va en vertical; en compañero se oculta.
 - **Padres posibles:** rejilla `minmax(260px, 1fr)` de botones: sprite de 64px, nombre en 600, grupo en 13px `--mut` y el nivel al que lo aprende en Fragment Mono 22px `--ed-text`. Elegido: borde `--ed` y fondo `--ed-wash`.
 
 ### Portada «camuflaje»
@@ -587,7 +593,9 @@ Las dos cajas comparten forma y se distinguen por el título. - **Texto original
 - **Cargando**: la cabecera, filas y tarjetas conservan la forma de la página, con bloques `--panel2` y un brillo de izquierda a derecha cada 1,2 s. `role="status"`, `aria-busy="true"` y «Cargando…» para lectores de pantalla.
 - **Error al cargar**: `.state` con borde continuo, «No se ha podido cargar esta página», «Comprueba la conexión y vuelve a intentarlo.» y el botón «Reintentar» (44 px).
 
-En la lista de eventos, cada evento enlaza a su ficha, que enseña las fechas de reparto enteras (en el prototipo solo existe la de Mew del aura).
+### Eventos
+
+Las regiones se escriben completas y «Europa» aparece seleccionada por defecto. La lista se divide en «Repartos» y «Tickets». Cuando coinciden «+N» y el nivel, se separan con « · ». Cada evento enlaza a su ficha con las fechas de reparto completas.
 
 ### Panel de la clave y «Pendiente de guardar»
 
@@ -609,21 +617,21 @@ Sin buscador hasta la #3 y con la navegación limitada a las secciones construid
 
 ### Objetos
 
-- En `/<juego>/objetos`, las filas llenan la rejilla de izquierda a derecha en columnas de 520px como mínimo cuando hay espacio, con 28px de hueco. Cada fila lleva el sprite y el nombre enlazado a la ficha, los iconos de obtención, el primer lugar y el precio si consta. Con `EnlaceLugar`, la imagen del lugar aparece dentro de una pantalla de Pokédex (el escenario `dex` de la cabecera) al pasar el ratón o al enfocar su enlace con el teclado. En táctil, el enlace lleva directamente al lugar. «+N» despliega los lugares restantes.
-- Si un bolsillo tiene varias categorías, cada una forma un subgrupo con su recuento. Las categorías van en orden alfabético, con «Otros» al final. El filtro oculta los subgrupos vacíos.
+- En `/<juego>/objetos`, las filas llenan cada columna de arriba abajo antes de pasar a la siguiente. Cuando hay espacio, cada columna mide al menos 520px y deja 28px de separación. Cada fila lleva el sprite y el nombre enlazado a la ficha, los iconos de obtención, el primer lugar y el precio si consta. Con `EnlaceLugar`, la imagen del lugar aparece dentro de una pantalla de Pokédex (el escenario `dex` de la cabecera) al pasar el ratón o al enfocar su enlace con el teclado. En táctil, el enlace lleva directamente al lugar. Una leyenda explica los iconos de obtención. Las filas reservan cuatro huecos para los iconos y muestran «+N» para los métodos restantes. Junto al primer lugar, «+N» despliega los demás lugares.
+- Si un bolsillo tiene varias categorías, cada una lleva un `h2` con su nombre y su recuento. Las categorías van en orden alfabético, con «Otros» al final. El filtro oculta los subgrupos vacíos.
 - El filtro de la cabecera lleva un embudo, el rótulo «Filtrar» y un subrayado en zigzag siempre visible. El campo va sin texto de ayuda y filtra por nombre en todos los bolsillos. Las máquinas también se pueden buscar por código.
 - Las pestañas de los bolsillos se muestran a cualquier altura y se desplazan horizontalmente cuando no caben. Muestran el recuento filtrado. Las que quedan a cero se apagan y se omiten al navegar con las flechas.
 - Cuando el juego tiene una tabla de máquinas, «MT y MO» muestra primero «Máquinas ocultas» y luego «Máquinas técnicas», cada bloque con su recuento. Las filas enlazan el código y el movimiento cuando tiene ficha, muestran el chip de tipo y los lugares, y rematan con la medalla en MO o el precio en MT cuando consta. En compañero las filas de máquinas ocupan una línea y se omiten los lugares.
 - Si el filtro deja todos los bolsillos a cero, aparece «Sin resultados» con «Ningún objeto se llama así en {Juego}.».
 
-En la ficha de objeto, los párrafos de la descripción y la lista de notas tienen un ancho máximo de 70ch.
+En la ficha de objeto, la cabecera muestra «Bolsillo» y «Precio» cuando constan. Los párrafos de la descripción y la lista de notas tienen un ancho máximo de 70ch.
 
 ### Lugares
 
-- En `/<juego>/lugares` solo aparecen las pestañas de los tipos con lugares en el juego, cada una con su recuento. El orden es Rutas · Ciudades y pueblos · Bosques · Cuevas · Islas · Edificios · Gimnasios · Otros.
+- En `/<juego>/lugares` las filas llenan cada columna de arriba abajo antes de pasar a la siguiente. Solo aparecen las pestañas de los tipos con lugares en el juego, cada una con su recuento. El orden es Rutas · Ciudades y pueblos · Bosques · Cuevas · Islas · Edificios · Gimnasios · Otros.
 - Si una pestaña reúne lugares de dos regiones, se divide en subgrupos por región (Johto y Kanto). La región principal del juego aparece primero y recoge los lugares que pertenecen a ambas.
 - Las rutas se ordenan por número, incluidas las que se llaman «Ruta N (Kanto)».
-- El nombre enlaza a la ficha. `EnlaceLugar` muestra la imagen del lugar dentro de una pantalla de Pokédex (el escenario `dex` de la cabecera) al pasar el ratón o enfocar el enlace. A la derecha, cada icono va seguido de su cifra. La hierba indica especies, la Poké Ball (`suelo`) indica objetos y el entrenador indica combates sin revanchas. La tienda aparece sin cifra.
+- La leyenda explica los iconos de la lista. El nombre enlaza a la ficha. `EnlaceLugar` muestra la imagen del lugar dentro de una pantalla de Pokédex (el escenario `dex` de la cabecera) al pasar el ratón o enfocar el enlace. A la derecha, cada icono va seguido de su cifra. La hierba indica especies, la Poké Ball (`suelo`) indica objetos y el entrenador indica combates sin revanchas. La tienda aparece sin cifra.
 - En los gimnasios con líder, los iconos se sustituyen por «Líder», el nombre y el chip de tipo si se conoce. Cuando faltan datos, la fila indica «Sin datos en origen» o «Detalle en la ficha», según corresponda.
 - El filtro por nombre funciona como en Objetos. Si no hay resultados, aparece «Sin resultados» con «Ningún lugar se llama así en {juego}.».
 
@@ -660,22 +668,25 @@ Casi nada se mueve solo: se mueve lo que entra en pantalla y lo que responde al 
 
 ### Modo compañero (alto ≤ 480px)
 
-Para la AYN Thor (832×412 y 537×412) y el móvil en horizontal. Lo útil en partida, primero y sin desplazarse.
+Para la AYN Thor (832×412 y 537×412) y el móvil en horizontal. Lo útil en partida, primero y sin desplazarse. El modo completo se activa solo por altura. A ≤ 760px de ancho también se aplican las dos reglas siguientes, aunque la pantalla sea más alta.
 
-- Barra de una fila de 48px (ver Barra superior). Sin facetas.
-- Cabecera compacta (ver Cabecera de registro).
+- Cabecera de registro compacta con sprite pequeño y sin imagen de mapa (ver Cabecera de registro).
 - **Pestañas** en lugar de bloques: botones de 44px de alto que reparten el ancho, Epilogue 700 14px, sin cajas, sobre un trazo en zigzag tenue (`--mut` 40 %). La elegida lleva texto `--ink`, recuento `--ed-text` y su tramo del zigzag en `--ed`. Se ve un bloque cada vez y su h2 se oculta.
   - Ficha de Pokémon: «Obtención» (abierta), «Movimientos», «Datos» (evolución y características).
-  - Lugar: «Encuentros» (abierta, con la lista compacta), «Entrenadores», «Objetos».
+  - Lugar: se respeta el orden de la ficha y se abre la primera pestaña con datos. Se omite «Encuentros» en edificios sin encuentros.
+
+**Solo con alto ≤ 480px**
+
+- Barra de una fila de 48px (ver Barra superior). La Pokédex, Capturas y Eventos conservan sus facetas.
 - Lista lateral de 240px cuando el ancho es de 700px o más.
-- Capturas: cabecera de una fila (h1 22px, contador 26px), sin filtro ni ayuda, casillas de 56px con sprite de 32.
+- Capturas: cabecera de una fila (h1 22px, contador «0/202» de 26px), sin filtro ni ayuda, casillas de 56px con sprite de 32.
 - Eventos y Oscuros usan títulos de 24px y `padding: 8px 12px`.
 
 ### Accesibilidad
 
 - **Contraste:** AA en los dos temas y en las 23 ediciones (tabla de Colors).
 - **Foco:** botones, enlaces y casillas usan `:focus-visible` con contorno de 2px en `--ink` y separación de 2px. En las casillas, el contorno va en la caja dibujada. Los campos de texto no llevan contorno. El zigzag del buscador pasa a `--ink` al enfocar. El campo de la clave indica el foco con el borde en `--ed`.
-- **Teclado:** todo es botón o enlace nativo. Esc cierra el panel de juegos, los popovers y la búsqueda superpuesta. «/» enfoca el buscador. Las pestañas de compañero usan `role="tablist"`/`tab` con `aria-selected` y `aria-controls`, y cada bloque es `role="tabpanel"`. El foco nunca se pierde al repintar: el botón de tema se actualiza en su sitio, los filtros devuelven el foco al botón pulsado y el panel de juegos lo devuelve a su botón. Las facetas que son enlaces marcan la actual con `aria-current`, no con `aria-pressed`.
+- **Teclado:** todo es botón o enlace nativo. Esc cierra el panel de juegos, los popovers y la búsqueda superpuesta. «/» enfoca el buscador. El enlace «Ir a la ficha» permite saltar la lista lateral y llevar el foco al registro. Las flechas arriba y abajo recorren la lista lateral. Las pestañas de ficha usan `role="tablist"`/`tab` con `aria-selected` y `aria-controls`, y cada bloque es `role="tabpanel"`. El foco nunca se pierde al repintar: el botón de tema se actualiza en su sitio, los filtros devuelven el foco al botón pulsado y el panel de juegos lo devuelve a su botón. Las facetas que son enlaces marcan la actual con `aria-current`, no con `aria-pressed`.
 - **Táctil:** objetivos de 44×44 como mínimo (botones de icono, control de juego, facetas, recientes, filas de lista, teselas de la Pokédex, casillas, pestañas). «+N» mide 44 × 44 px y el nombre de la foto de zona tiene un área de toque de 44 px de alto. Los Pokémon del equipo, 72×84.
 - En pantallas táctiles, los nombres de las rejillas de Pokémon, las fechas de Eventos y los resúmenes del buscador saltan de línea si necesitan más espacio.
 - **El color nunca va solo:** los tipos llevan su nombre; las ediciones, su nombre; los métodos, icono con título; los estados, su título.

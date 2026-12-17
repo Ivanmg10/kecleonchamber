@@ -3,6 +3,7 @@ import type { Bolsillo, ClaveGen, LugarIndice, Marca, MtJson, Objeto, ObjetoIndi
 import { indiceMovimientos, tablaMt } from "./datos"
 import type { ClaveJuego } from "./juegos"
 import type { LugarFila, PrecioFila, ResumenObjeto } from "./listaObjetos"
+import { precio } from "./nombres"
 import { evolucionEn, existeEn, type VistaEvo } from "./pokemon"
 import { iconoMt, iconoObjeto, respaldoObjeto } from "./sprites"
 
@@ -45,6 +46,16 @@ export function viasDeObjeto(objeto: Objeto, k: ClaveJuego): ViaObjeto[] | Marca
       + (cantidad != null && cantidad > 1 ? ` · ×${cantidad}` : "")
       + (recurrente ? " · Recurrente" : ""),
   }))
+}
+
+export function precioCabecera(objeto: Objeto, k: ClaveJuego): string | null {
+  const tiendas = enJuego(objeto.tiendas, k)
+  if (!Array.isArray(tiendas)) return null
+  for (const moneda of ["pm", "pb", "pv", "fichas"] as const) {
+    const importes = tiendas.flatMap(t => t.moneda === moneda && t.precio !== null ? [t.precio] : [])
+    if (importes.length) return precio(Math.min(...importes), moneda)
+  }
+  return null
 }
 
 export function precioEnJuego(objeto: Objeto, k: ClaveJuego): PrecioFila | null {

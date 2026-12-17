@@ -61,7 +61,7 @@ export default async function PaginaCriaPokemon({ params }: Props) {
     <main className={`${comun.page} entra-bloques`}>
       <Disponible juegos={clavesCria.filter((k) => existeEn(ficha.generacion, k))} />
       <AnotarReciente reciente={{ juego: clave, href: ruta, nombre: ficha.nombre, icono: iconoMenu(ficha.nacional, clave) }} />
-      <div className={comun.volver}><EnlaceVolver href={`/${clave}/cria`} texto="Cadena de cría" /></div>
+      <div className={comun.volver}><EnlaceVolver href={`/${clave}/cria`} texto="Cría" /></div>
       <h1 className="vh">Cría de {ficha.nombre} en {edicion}</h1>
       <div className={comun.steps}>
         <section className={comun.step} aria-labelledby="elegir-pokemon">

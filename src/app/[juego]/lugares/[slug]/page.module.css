@@ -16,7 +16,8 @@
 @media (max-height: 480px) and (min-width: 700px) {
   .carga { grid-column: 2 }
 }
-@media (max-height: 480px) {
+@media (max-height: 480px), (max-width: 760px) {
+  .enMapa { font-size: 15px; font-weight: 600 }
   .paneles > [role="tabpanel"] > section > h2 {
     position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden;
     clip-path: inset(50%); white-space: nowrap;

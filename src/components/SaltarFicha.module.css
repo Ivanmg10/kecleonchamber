@@ -1,0 +1,8 @@
+.saltar:not(:focus) {
+  position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap;
+}
+.saltar:focus {
+  position:fixed; top:8px; left:8px; z-index:100; display:inline-flex; align-items:center;
+  min-height:44px; padding:0 16px; background:var(--panel); color:var(--ink);
+  border:1px solid var(--rule); border-radius:var(--r-sm); font-weight:600;
+}

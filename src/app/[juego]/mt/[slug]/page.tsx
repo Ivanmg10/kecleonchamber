@@ -98,7 +98,8 @@ export default async function PaginaMaquina({ params }: Props) {
         secundaria={`Máquina ${rotulo === "MT" ? "técnica" : "oculta"} · enseña ${nombre}`}
         escenario={<Sprite src={icono ?? null} silueta="objeto" alt="" tam={120} />}
         chips={tipo && <ChipTipo tipo={tipo} plano />} datos={datos}
-        numero={numero} rotuloNumero={rotulo} ariaNumero={`${rotulo} ${numero}`} />
+        companero={<p>enseña <Link href={`/${juego}/movimientos/${movimiento}`}>{nombre}</Link></p>}
+        numeroEnCompanero={false} numero={numero} rotuloNumero={rotulo} ariaNumero={`${rotulo} ${numero}`} />
       <Bloque titulo={`Dónde se consigue en ${edicion}`}>
         {objeto ? <ObtencionObjeto objeto={objeto} juego={juego} /> : (
           <EstadoDato marca="sin_datos_en_origen" frase={`WikiDex no dice dónde se consigue en ${edicion}.`} />

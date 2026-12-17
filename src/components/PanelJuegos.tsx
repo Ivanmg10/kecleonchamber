@@ -1,6 +1,6 @@
 import Link from "next/link"
 import { usePathname, useRouter } from "next/navigation"
-import { useDisponibles } from "./Disponible"
+import { useDisponibles, useMotivoDisponible } from "./Disponible"
 import { gruposPanel, nombreJuego, PORTADA, type ClaveJuego } from "@/lib/juegos"
 import { empezarNavegacion } from "@/lib/navegacion"
 import { rutaEnJuego } from "@/lib/rutas"
@@ -13,9 +13,12 @@ export default function PanelJuegos({ juego, abierto, onElegir }: Props) {
   const pathname = usePathname()
   const router = useRouter()
   const disponibles = useDisponibles()
+  const motivo = useMotivoDisponible()
+  const grupos = gruposPanel()
+  const hayApagados = disponibles && grupos.some(({ juegos }) => juegos.some((k) => !disponibles.includes(k)))
   return (
     <ul id="games-panel" className={s.menu} aria-label="Juegos" hidden={!abierto}>
-      {gruposPanel().map((g) => (
+      {grupos.map((g) => (
         <li
           key={g.etiqueta}
           className={s.gg}
@@ -67,6 +70,7 @@ export default function PanelJuegos({ juego, abierto, onElegir }: Props) {
           </span>
         </li>
       ))}
+      {hayApagados && <li className={s.motivo}>{motivo ?? "Los juegos apagados no tienen esta página"}</li>}
     </ul>
   )
 }

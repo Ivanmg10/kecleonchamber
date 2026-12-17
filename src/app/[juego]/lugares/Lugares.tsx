@@ -6,6 +6,7 @@ import type { Region } from "@data/tipos"
 import ChipTipo from "@/components/ChipTipo"
 import EnlaceLugar from "@/components/EnlaceLugar"
 import Icono from "@/components/Icono"
+import Leyenda from "@/components/Leyenda"
 import Pestanas from "@/components/Pestanas"
 import type { ClaveJuego } from "@/lib/juegos"
 import {
@@ -24,6 +25,13 @@ type Props = {
   principal: Region | null
   pestanas: PestanaLugares[]
 }
+
+const indicadores = [
+  { campo: "especies", icono: "hierba", texto: "Especies" },
+  { campo: "objetos", icono: "suelo", texto: "Objetos" },
+  { campo: "entrenadores", icono: "entrenador", texto: "Entrenadores" },
+  { campo: "tienda", icono: "tienda", texto: "Tienda" },
+] as const
 
 function Dato({ icono, n, singular, plural }: {
   icono: "hierba" | "suelo" | "entrenador"; n: number; singular: string; plural: string
@@ -67,7 +75,7 @@ function Resumen({ resumen }: { resumen: ResumenLugar }) {
 
 function ListaLugares({ juego, filas, filtrado }: { juego: ClaveJuego; filas: FilaLugar[]; filtrado: boolean }) {
   return (
-    <ul className={`${o.filas} entra`} role="list" data-filtrado={filtrado || undefined}>
+    <ul className={`${o.filas} ${s.columnas} entra`} role="list" data-filtrado={filtrado || undefined}>
       {filas.map(({ slug, nombre, imagen, resumen }) => {
         const href = `/${juego}/lugares/${slug}`
         return (
@@ -98,15 +106,22 @@ export default function Lugares({ juego, nombreJuego, region, subtitulo, princip
 
   const paneles = pestanas.map(({ id, etiqueta, filas }) => {
     const visibles = filas.filter(f => coincideLugar(f, consulta))
+    const items = indicadores.filter(({ campo }) =>
+      visibles.some(({ resumen }) => resumen.tipo === "datos" && resumen[campo]))
     const grupos = gruposPorRegion(filas, visibles, principal)
     return {
       id, etiqueta, cuenta: cifra(visibles.length), desactivada: visibles.length === 0,
-      contenido: grupos ? grupos.map(({ region, filas }) => (
-        <section className={o.grupo} key={region}>
-          <h3>{nombreRegion(region)}<span className={o.n}>{cifra(filas.length)}</span></h3>
-          <ListaLugares juego={juego} filas={filas} filtrado={filtrado} />
-        </section>
-      )) : <ListaLugares juego={juego} filas={visibles} filtrado={filtrado} />,
+      contenido: (
+        <>
+          <Leyenda items={items} />
+          {grupos ? grupos.map(({ region, filas }) => (
+            <section className={o.grupo} key={region}>
+              <h2>{nombreRegion(region)}<span className={o.n}>{cifra(filas.length)}</span></h2>
+              <ListaLugares juego={juego} filas={filas} filtrado={filtrado} />
+            </section>
+          )) : <ListaLugares juego={juego} filas={visibles} filtrado={filtrado} />}
+        </>
+      ),
     }
   })
 

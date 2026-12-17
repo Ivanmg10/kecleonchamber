@@ -15,6 +15,6 @@ export const SECCIONES: Seccion[] = [
   { ruta: "objetos", etiqueta: "Objetos", juegos: (k) => indiceObjetos().some((o) => o.juegos.includes(k)) },
   { ruta: "eventos", etiqueta: "Eventos", juegos: (k) => eventos().some((e) => juegosDeEvento(e).includes(k)) },
   { ruta: "oscuros", etiqueta: "Pokémon oscuros", juegos: (k) => k === "colosseum" || k === "xd" },
-  { ruta: "tracker", etiqueta: "Tracker", juegos: () => true },
+  { ruta: "tracker", etiqueta: "Capturas", juegos: () => true },
   { ruta: "cria", etiqueta: "Cría", juegos: tieneCria },
 ]

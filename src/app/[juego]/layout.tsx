@@ -1,5 +1,6 @@
 import { Suspense, ViewTransition } from "react"
 import { notFound } from "next/navigation"
+import SaltarFicha from "@/components/SaltarFicha"
 import Barra from "@/components/Barra"
 import CargaNavegacion from "@/components/CargaNavegacion"
 import { DisponibleProvider } from "@/components/Disponible"
@@ -26,6 +27,7 @@ export default async function LayoutJuego({
       <Suspense fallback={null}><CargaNavegacion /></Suspense>
       <ViewTransition key={juego} name="pagina-juego" share="auto" enter="auto" exit="auto" default="none">
         <div className={s.app}>
+          <SaltarFicha />
           <EdicionEnRaiz juego={juego} />
           <DisponibleProvider>
             <MarcasProvider key={juego} juego={juego}>

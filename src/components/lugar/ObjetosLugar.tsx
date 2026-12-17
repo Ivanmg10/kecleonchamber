@@ -8,7 +8,7 @@ import Sprite from "@/components/Sprite"
 import Casilla from "@/components/marcas/Casilla"
 import { useMarcas } from "@/components/marcas/MarcasProvider"
 import { nombreJuego, type ClaveJuego } from "@/lib/juegos"
-import { claveMarca, enlaceObjeto } from "@/lib/lugar"
+import { claveMarca, enlaceObjeto } from "@/lib/lugarCompartido"
 import s from "./ObjetosLugar.module.css"
 
 type Objeto = Omit<ObjetoEnLugar, "sprite"> & { sprite: { src: string; respaldo: string } | null }

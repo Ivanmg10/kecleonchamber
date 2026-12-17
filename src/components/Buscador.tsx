@@ -10,7 +10,7 @@ import { nombreJuego, type ClaveJuego } from "@/lib/juegos"
 import { empezarNavegacion } from "@/lib/navegacion"
 import { consultaValida, normalizar } from "@/lib/texto"
 import Icono from "./Icono"
-import { etiquetaResultado, MiniaturaResultado, numeroResultado } from "./ResultadoBusqueda"
+import { etiquetaResultado, MiniaturaResultado, numeroResultado, ResumenResultado } from "./ResultadoBusqueda"
 import ZigzagVivo from "./ZigzagVivo"
 import s from "./Buscador.module.css"
 
@@ -208,7 +208,7 @@ function CampoBusqueda({ juego, variante, inicial = "" }: Props) {
         <label className={s.campo}>
           <Lupa />
           <input ref={campo} type="search" name="q" autoComplete="off" value={q}
-            placeholder={barra ? `Buscar en ${nombreJuego(juego)}` : undefined}
+            placeholder={`Buscar en ${nombreJuego(juego)}`}
             autoFocus={variante === "pagina" && !consultaValida(inicial)}
             aria-label={barra ? "Buscar" : `Buscar en ${nombreJuego(juego)}`}
             role="combobox" aria-expanded={abierto} aria-controls={listaId}
@@ -236,7 +236,7 @@ function CampoBusqueda({ juego, variante, inicial = "" }: Props) {
                     {resultado.numero !== undefined && <small>{numeroResultado(resultado.numero)}</small>}
                   </span>
                   <span className={s.resumen}>
-                    {resultado.resumen.join(" / ")}{resultado.mas ? ` · + ${resultado.mas} más` : ""}
+                    <ResumenResultado resultado={resultado} />{resultado.mas ? ` · + ${resultado.mas} más` : ""}
                   </span>
                 </span>
                 <span className={s.etiqueta}>{etiquetaResultado(resultado)}</span>

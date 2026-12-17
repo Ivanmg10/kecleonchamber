@@ -1,4 +1,3 @@
-import { Fragment } from "react"
 import Link from "next/link"
 import { enJuego, esMarca } from "@data/enJuego"
 import type { Objeto } from "@data/tipos"
@@ -6,6 +5,7 @@ import { lugaresPorSlug } from "@/lib/datos"
 import { nombreJuego, type ClaveJuego } from "@/lib/juegos"
 import { METODOS_OBJETO, precio } from "@/lib/nombres"
 import { viasDeObjeto } from "@/lib/objeto"
+import { detalleVia } from "@/lib/via"
 import EstadoDato from "./EstadoDato"
 import Icono from "./Icono"
 import TextoOriginal from "./TextoOriginal"
@@ -18,6 +18,7 @@ function Lugar({ slug, juego }: { slug: string; juego: ClaveJuego }) {
 }
 
 export default function ObtencionObjeto({ objeto, juego }: { objeto: Objeto; juego: ClaveJuego }) {
+  const indice = lugaresPorSlug()
   const vias = viasDeObjeto(objeto, juego)
   const tiendas = enJuego(objeto.tiendas, juego)
   const edicion = nombreJuego(juego)
@@ -32,14 +33,18 @@ export default function ObtencionObjeto({ objeto, juego }: { objeto: Objeto; jue
         <ul className={s["obt-list"]}>
           {vias.map(({ metodo, lugares, condicion, texto, precio: importe, moneda }, i) => {
             const etiqueta = METODOS_OBJETO[metodo]
+            const nombres = lugares.map(slug => indice.get(slug)?.nombre ?? slug)
+            const detalle = detalleVia(texto, condicion, [...nombres, etiqueta.texto])
             return (
               <li key={i}>
                 <span className={s.oi}><Icono nombre={etiqueta.icono} titulo={etiqueta.texto} /></span>
                 <div>
-                  <b>{lugares.length ? lugares.map((slug, j) => (
-                    <Fragment key={j}>{j > 0 && ", "}<Lugar slug={slug} juego={juego} /></Fragment>
-                  )) : etiqueta.texto}</b>
-                  <small>{texto}{condicion && !texto.includes(condicion) && ` · ${condicion}`}</small>
+                  {lugares.length ? (
+                    <span className={s.lugares}>
+                      {lugares.map((slug, j) => <Lugar key={j} slug={slug} juego={juego} />)}
+                    </span>
+                  ) : <b>{etiqueta.texto}</b>}
+                  {detalle && <small>{detalle}</small>}
                 </div>
                 {importe != null && moneda && <span className={s.ov}>{precio(importe, moneda)}</span>}
               </li>
@@ -53,8 +58,8 @@ export default function ObtencionObjeto({ objeto, juego }: { objeto: Objeto; jue
           <ul className={s["obt-list"]}>
             {tiendas.map(({ lugar, tienda, precio: importe, moneda, precioTexto }, i) => (
               <li key={i}>
-                <span className={s.oi}><Icono nombre={METODOS_OBJETO.tienda.icono} /></span>
-                <div><b><Lugar slug={lugar} juego={juego} /></b><small>{tienda}</small></div>
+                <span className={s.oi}><Icono nombre={METODOS_OBJETO.tienda.icono} titulo={METODOS_OBJETO.tienda.texto} /></span>
+                <div><span className={s.lugares}><Lugar slug={lugar} juego={juego} /></span><small>{tienda}</small></div>
                 <span className={s.ov}>{importe != null && moneda ? precio(importe, moneda) : precioTexto}</span>
               </li>
             ))}

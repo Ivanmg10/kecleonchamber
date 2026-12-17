@@ -43,8 +43,10 @@ export function atributosPokemon(ficha: Pokemon, datos: DatosGen | undefined) {
     lista.push({ dt: "Sexo", dd: ficha.sexo === null
       ? "Sin sexo" : `${porcentaje.format(ficha.sexo.macho)} % ♂ / ${porcentaje.format(ficha.sexo.hembra)} % ♀` })
   }
-  if (ficha.peso != null) lista.push({ dt: "Peso", dd: `${decimal.format(ficha.peso)} kg` })
-  if (ficha.altura != null) lista.push({ dt: "Altura", dd: `${decimal.format(ficha.altura)} m` })
+  const medidas = []
+  if (ficha.altura != null) medidas.push(`${decimal.format(ficha.altura)} m`)
+  if (ficha.peso != null) medidas.push(`${decimal.format(ficha.peso)} kg`)
+  if (medidas.length) lista.push({ dt: "Tamaño", dd: medidas.join(" · ") })
   return lista
 }
 

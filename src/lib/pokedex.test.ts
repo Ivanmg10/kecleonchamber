@@ -20,7 +20,7 @@ test("Kecleon conserva sus vías, atributos y estadísticas en Esmeralda", () =>
   assert.match(kecleon.obtencion[1].condicion ?? "", /Detector Devon/)
   assert.equal(kecleon.evolucion, null)
   assert.equal(kecleon.stats?.defensaEsp, 120)
-  assert.deepEqual(kecleon.atributos.find(a => a.dt === "Peso"), { dt: "Peso", dd: "22,0 kg" })
+  assert.deepEqual(kecleon.atributos.find(a => a.dt === "Tamaño"), { dt: "Tamaño", dd: "1,0 m · 22,0 kg" })
 })
 
 test("Eevee tiene cinco evoluciones en Esmeralda", () => {

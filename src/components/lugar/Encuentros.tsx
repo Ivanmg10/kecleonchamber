@@ -6,20 +6,18 @@ import Icono from "@/components/Icono"
 import Sprite from "@/components/Sprite"
 import { indicePorSlug } from "@/lib/datos"
 import { nombreJuego, type ClaveJuego } from "@/lib/juegos"
-import { bandaMetodo, FILAS_METODO_LARGO, gruposEncuentro, tramos, zonasEncuentro } from "@/lib/lugar"
+import { type EncuentroAgrupado, ORDEN_CANAS, bandaMetodo, FILAS_METODO_LARGO, gruposEncuentro, tramos, zonasEncuentro } from "@/lib/lugar"
 import { CANAS, METODOS_ENCUENTRO, MOMENTOS } from "@/lib/nombres"
 import { iconoMenu, iconoObjeto } from "@/lib/sprites"
 import ColumnasCentradas from "./ColumnasCentradas"
 import FotoZona from "./FotoZona"
 import s from "./Encuentros.module.css"
 
-const ORDEN_CANAS = ["vieja", "buena", "super"] as const
-
 function FilasMetodo({ filas, juego, largo }: {
-  filas: Encuentro[]; juego: ClaveJuego; largo: boolean
+  filas: EncuentroAgrupado[]; juego: ClaveJuego; largo: boolean
 }) {
   const pokemon = indicePorSlug()
-  const canasEnFilas = new Set(filas.map(({ cana }) => cana))
+  const canasEnFilas = new Set(filas.flatMap(fila => fila.canas))
   const canas = ORDEN_CANAS.filter((cana) => canasEnFilas.has(cana))
   return (
     <>
@@ -40,9 +38,9 @@ function FilasMetodo({ filas, juego, largo }: {
         <div className={s.titulos} aria-hidden="true"><span>Especie</span><span>Nivel</span><span>Prob.</span></div>
       )}
       <ul className={s.filas} role="list">
-        {filas.map(({ slug, nombre, momento, condicion, cana, nivelTexto, porcentaje, porcentajeTexto }, i) => {
+        {filas.map(({ slug, nombre, momento, condicion, canas, nivelTexto, porcentaje, porcentajeTexto }, i) => {
           const nacional = slug ? pokemon.get(slug)?.nacional : undefined
-          const notas = [momento && MOMENTOS[momento], condicion].filter(Boolean).join(" · ")
+          const notas = [momento && MOMENTOS[momento], condicion, porcentaje === null && porcentajeTexto].filter(Boolean).join(" · ")
           const especie = (
             <>
               {nacional !== undefined && <Sprite src={iconoMenu(nacional, juego)} alt="" tam={32} />}
@@ -60,12 +58,12 @@ function FilasMetodo({ filas, juego, largo }: {
               <span className={s.datos}>
                 <span className={s.pr}>
                   <span className="vh">Probabilidad </span>
-                  {cana && (
-                    <span className={s.cana} title={CANAS[cana].texto}>
+                  {canas.map(cana => (
+                    <span key={cana} className={s.cana} title={CANAS[cana].texto}>
                       <Sprite src={iconoObjeto(CANAS[cana].sprite)} alt={CANAS[cana].texto} tam={24} />
                     </span>
-                  )}
-                  <span>{porcentaje === null ? porcentajeTexto : `${porcentaje} %`}</span>
+                  ))}
+                  {porcentaje !== null ? <span>{porcentaje} %</span> : !canas.length && "—"}
                 </span>
                 <span className={s.lv}>
                   <span className="vh">Nivel </span>
@@ -87,6 +85,7 @@ export default function Encuentros({ encuentros, encuentrosDelLugar, juego, nomb
 }) {
   const zonas = zonasEncuentro(encuentros, nombreLugar, encuentrosDelLugar)
   const lista: { ancho: boolean; nodo: ReactNode }[] = zonas ? zonas.map(({ zona, clave, filas, ancha }, i) => {
+    const metodos = gruposEncuentro(filas)
     const id = `enc-z${i}`
     const foto = clave !== null && imagenesZona && Object.hasOwn(imagenesZona, clave) ? imagenesZona[clave] : null
     return {
@@ -95,10 +94,10 @@ export default function Encuentros({ encuentros, encuentrosDelLugar, juego, nomb
         <section key={id} className={ancha ? `${s.zona} ${s.zonaAncha}` : s.zona} aria-labelledby={id}>
           <h3 id={id} className={s.cab}>
             {foto ? <FotoZona nombre={zona} src={foto} /> : zona}
-            <span className={s.n}>{filas.length}<span className="vh"> encuentros</span></span>
+            <span className={s.n}>{metodos.reduce((total, m) => total + m.filas.length, 0)}<span className="vh"> encuentros</span></span>
           </h3>
           <div className={s.metodosZona}>
-            {gruposEncuentro(filas).map(({ metodo, filas: filasMetodo }) => {
+            {metodos.map(({ metodo, filas: filasMetodo }) => {
               const { icono, texto } = METODOS_ENCUENTRO[metodo]
               const banda = bandaMetodo(metodo)
               const largo = ancha && filasMetodo.length > FILAS_METODO_LARGO

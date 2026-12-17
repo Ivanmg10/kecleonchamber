@@ -2,7 +2,7 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 import Buscador from "@/components/Buscador"
 import Tipos from "@/components/Tipos"
-import { etiquetaResultado, MiniaturaResultado, numeroResultado } from "@/components/ResultadoBusqueda"
+import { etiquetaResultado, MiniaturaResultado, numeroResultado, ResumenResultado } from "@/components/ResultadoBusqueda"
 import { aResultado, buscar, MAX_CONSULTA, type Resultado, type TipoResultado } from "@/lib/buscar"
 import { esClaveJuego, nombreJuego } from "@/lib/juegos"
 import { consultaValida } from "@/lib/texto"
@@ -42,7 +42,7 @@ function Fila({ resultado }: { resultado: Resultado }) {
         {numero !== undefined && <> <small>{numeroResultado(numero)}</small></>}
         {pokemon
           ? <span className={s.vias}>{resumen.map((linea, i) => <span key={i}>{linea}</span>)}</span>
-          : <span className={s.resumen}>{resumen.join(" / ")}</span>}
+          : <span className={s.resumen}><ResumenResultado resultado={resultado} /></span>}
       </span>
       {pokemon
         ? !!tipos?.length && <span className={s.tipos}><Tipos tipos={tipos} pequeno /></span>
@@ -69,7 +69,7 @@ export default async function PaginaBuscar({ params, searchParams }: Props) {
           </p>
           {lista.length === 0 && <div className="state"><b>Sin resultados</b>Prueba con otro nombre.</div>}
           {GRUPOS.map(({ titulo, tipos }) => {
-            const filas = lista.filter(({ tipo }) => tipos.includes(tipo))
+            const filas = lista.filter(r => tipos.includes(r.grupo ?? r.tipo))
             if (!filas.length) return null
             const id = `resultados-${tipos[0]}`
             return (

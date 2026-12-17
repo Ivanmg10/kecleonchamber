@@ -1,5 +1,5 @@
 .explorer { display:grid; grid-template-columns:300px minmax(0,1fr) }
-.record { min-width:0; padding:24px 36px 48px }
+.record { min-width:0; scroll-margin-top:var(--barra-alto, 0px); padding:24px 36px 48px }
 .lista {
   position:sticky; top:var(--barra-alto,0px); align-self:start; max-height:calc(100vh - var(--barra-alto,0px));
   border-right:1px solid var(--rule); overflow:auto;

@@ -8,10 +8,12 @@ import {
 import { existeEn, REGIONES, repartidoEn } from "./eventos"
 import { MAX_NACIONAL, nombreJuego, type ClaveJuego } from "./juegos"
 import { lugarDeObtencion } from "./lugar"
-import { CLASES, METODOS, REGIONES_LUGAR, TIPOS, TIPOS_LUGAR } from "./nombres"
+import { CLASES, REGIONES_LUGAR, TIPOS_LUGAR } from "./nombres"
 import { codigoEnJuego, imagenObjeto } from "./objeto"
 import { catalogoOscuros, esJuegoOscuros, nombreEntrenador } from "./oscuros"
-import { spriteGenerico, spriteJuego } from "./sprites"
+import { numeroMt } from "./movimiento"
+import { rotuloVia } from "./via"
+import { iconoMt, spriteGenerico, spriteJuego } from "./sprites"
 import { compactar, consultaValida, limpiarTexto, normalizar } from "./texto"
 
 export type TipoResultado = "pokemon" | "lugar" | "objeto" | "mt" | "movimiento" | "evento" | "oscuro"
@@ -24,6 +26,9 @@ export type Resultado = {
   mas?: number
   numero?: number
   tipos?: Tipo[]
+  tipoMov?: Tipo
+  clase?: string
+  grupo?: TipoResultado
   imagen?: string
   respaldo?: string
 }
@@ -33,6 +38,7 @@ export type Entrada = {
   nombre: string
   href: string
   numero?: number
+  grupo?: TipoResultado
   slug: string
   claves: string[]
   compactas: string[]
@@ -145,16 +151,31 @@ export function buscar(k: ClaveJuego, q: string): Entrada[] {
   const texto = q.slice(0, MAX_CONSULTA).trim()
   if (!consultaValida(texto)) return []
   const consulta = prepararConsulta(texto)
-  const coincidencias = indiceDe(k).flatMap((entrada) => {
+  const indice = indiceDe(k)
+  const coincidencias = indice.flatMap((entrada) => {
     const nivel = nivelEntrada(entrada, consulta)
     return nivel === null ? [] : [{ entrada, nivel }]
   })
   coincidencias.sort((a, b) => a.nivel - b.nivel || compararEntradas(a.entrada, b.entrada))
-  return coincidencias.map(({ entrada }) => entrada)
+  const tabla = tablaMt()
+  const maquinas = new Map<string, Entrada>()
+  for (const { entrada } of coincidencias) {
+    if (entrada.tipo !== "movimiento") continue
+    const codigo = numeroMt(entrada.slug, k, tabla)?.toLowerCase()
+    if (!codigo) continue
+    const mt = indice.find(e => e.tipo === "mt" && e.slug === codigo)
+    if (mt) maquinas.set(entrada.slug, { ...mt, grupo: "movimiento" })
+  }
+  const agrupadas = new Set(Array.from(maquinas.values(), mt => mt.slug))
+  return coincidencias.flatMap(({ entrada }) => {
+    if (entrada.tipo === "mt" && agrupadas.has(entrada.slug)) return []
+    const mt = entrada.tipo === "movimiento" && maquinas.get(entrada.slug)
+    return mt ? [entrada, mt] : [entrada]
+  })
 }
 
 export function textoVia(via: Via, k: ClaveJuego): string {
-  const partes = [METODOS[via.metodo]]
+  const partes = [rotuloVia(via).texto]
   if (via.lugares.length) {
     const lugares = lugaresPorSlug()
     partes.push(via.lugares.map((nombre) => lugarDeObtencion(nombre, k, slugDeLugar, lugares).nombre).join(", "))
@@ -201,6 +222,7 @@ function datosPokemon(pokemon: PokemonIndice | undefined, k: ClaveJuego, gen: Ge
 export function aResultado(k: ClaveJuego, e: Entrada, maxVias?: number): Resultado {
   const { tipo, nombre, href, numero, slug } = e
   const resultado: Resultado = { tipo, nombre, href, resumen: [nombre] }
+  if (e.grupo) resultado.grupo = e.grupo
   if (numero !== undefined) resultado.numero = numero
   const gen = genDe(k)
 
@@ -225,13 +247,19 @@ export function aResultado(k: ClaveJuego, e: Entrada, maxVias?: number): Resulta
     case "mt": {
       const maquina = codigoEnJuego(slug, k, tablaMt())
       const movimiento = maquina && indiceMovimientos().get(maquina.movimiento)
-      if (maquina && movimiento) resultado.resumen = [`${maquina.codigo} · ${nombreMovimiento(movimiento, gen)}`]
+      if (movimiento) {
+        const datos = movimiento.porGen[gen]
+        if (!esMarca(datos)) resultado.imagen = iconoMt(datos.tipo)
+        resultado.resumen = [`Enseña ${nombreMovimiento(movimiento, gen)}`]
+      }
       break
     }
     case "movimiento": {
       const datos = indiceMovimientos().get(slug)?.porGen[gen]
       if (datos && !esMarca(datos)) {
-        const partes = [TIPOS[datos.tipo].nombre, CLASES[datos.clase]]
+        resultado.tipoMov = datos.tipo
+        resultado.clase = datos.clase
+        const partes = [CLASES[datos.clase]]
         if (datos.potencia !== null) partes.push(String(datos.potencia))
         resultado.resumen = [partes.join(" · ")]
       }

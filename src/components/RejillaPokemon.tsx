@@ -15,13 +15,13 @@ export type FilaRejilla = {
   href?: string
 }
 
-type Props = { titulo: string; filas: FilaRejilla[]; juego: ClaveJuego }
+type Props = { titulo: string; filas: FilaRejilla[]; juego: ClaveJuego; className?: string }
 
-export default function RejillaPokemon({ titulo, filas, juego }: Props) {
+export default function RejillaPokemon({ titulo, filas, juego, className = "" }: Props) {
   if (!filas.length) return null
   return (
     <Bloque titulo={titulo} cuenta={`${filas.length} Pokémon`}>
-      <div className={`${s.mons} entra`}>
+      <div className={`${s.mons} entra ${className}`}>
         {filas.map(({ slug, nacional, nombre, nivel, nota, href }, i) => (
           <Link href={href ?? `/${juego}/pokemon/${slug}`} key={`${slug}-${i}`} prefetch={false}>
             <Sprite src={iconoMenu(nacional, juego)} tam={32} alt="" className={s.icono} />
