@@ -573,7 +573,7 @@ La cámara de Kecleon: los Pokémon de la generación están escondidos en la pa
   - color (`seen`): enmascarada con un círculo de 150px que sigue al puntero (`--x`, `--y`).
   - Una máscara elíptica deja el centro limpio para el contenido.
 - **Carga:** los iconos salen de una lámina por generación (`public/pared/v1/gen-N.png`, `npm run pared:laminas`) con caché de un año. La pared está oculta hasta que su lámina ha cargado y entonces entra entera con un fundido de 400 ms; sin fundido con `prefers-reduced-motion` y, sin JavaScript, sin pared. En pantallas de 480 px de alto o menos (sin pared) la lámina no se descarga.
-- **Puerta** (centrada, máx. 760px): el logo con nombre en el `<h1>` (máx. 560px de ancho, la cabeza pasa a `--ed-text` al pasar el ratón), el buscador grande y la navegación: Pokédex, Lugares, Objetos, Movimientos, Eventos, Orre, Capturas, Cría, en 500 `--mut`; al pasar el ratón o con foco pasan a 800 `--ink` sin mover el resto (el ancho en negrita se reserva con un `::after` invisible).
+- **Puerta** (centrada, máx. 760px): el logo con nombre en el `<h1>` (máx. 560px de ancho, la cabeza pasa a `--ed-text` al pasar el ratón), el buscador grande y la navegación: Pokédex, Lugares, Objetos, Movimientos, Eventos, Orre, Capturas, Cría, en 500 `--mut`; al pasar el ratón o con foco pasan a 800 `--ink` sin mover el resto (el ancho en negrita se reserva con un `::after` invisible). Al cargar, entra en escalera: logo, buscador y secciones (tabla de movimiento).
 - La capa de color se apaga con el panel de juegos o el de Recientes abierto (`#games-panel`, `#recent-panel`) y con `prefers-reduced-motion`.
 - **Compañero.** Sin pared. El logo con nombre mide 96px de alto y el buscador 20px. Los enlaces de sección tienen 12px de margen superior.
 - **Fallo conocido para la #2:** comprobar en la app que el panel de juegos abierto también apaga la capa de color de la pared.
@@ -591,7 +591,6 @@ Caja `.state`: borde discontinuo 1,5px `--rule`, radio 10px, `padding: 12px 16px
 Dentro de tablas y tarjetas, «Sin datos en origen» va en línea: píldora discontinua `.nd` (12px `--mut`) o texto centrado `.nd-row`.
 
 Las dos cajas comparten forma y se distinguen por el título. - **Texto original (sin estructurar)** (`.raw`): caja de borde **continuo** (hay dato, en bruto), fondo `--panel`, título «Texto original (sin estructurar)», el texto limpio en párrafos (máx. 70ch) y «{entidad} en {juego}, de WikiDex» con enlace. Prototipo: `c2/estados.html`.
-- **Cargando**: la cabecera, filas y tarjetas conservan la forma de la página, con bloques `--panel2` y un brillo de izquierda a derecha cada 1,2 s. `role="status"`, `aria-busy="true"` y «Cargando…» para lectores de pantalla.
 - **Error al cargar**: `.state` con borde continuo, «No se ha podido cargar esta página», «Comprueba la conexión y vuelve a intentarlo.» y el botón «Reintentar» (44 px).
 
 ### Eventos
@@ -656,6 +655,7 @@ En la ficha de objeto, la cabecera muestra «Bolsillo» y «Precio» cuando cons
 | Entrada de listas y rejillas (todos los elementos) | 360ms, sube 6px, curva en S `cubic-bezier(.3,0,.2,1)` (`--entrada-suave`; la frenada `(.22,1,.36,1)` queda para respuestas: desplegables y pestañas); retraso de 30ms por fila + 14ms por columna, con tope de 560ms. En las rejillas, la columna sale de la anchura del contenedor (`container-type`, `--celda`, `--hueco`): todo lo visible entra en diagonal, sin bloques que salgan de golpe |
 | Lista al filtrar | 240ms; 14ms por fila + 7ms por columna, tope de 280ms |
 | Bloques de una ficha | 360ms; 80ms por bloque, tope de 480ms |
+| Puerta de la portada | logo y buscador suben 10px en 420ms (el buscador, 90ms después) y las secciones en escalera: 360ms desde 180ms, 30ms entre enlaces; empieza al salir la página |
 | Sprite de la cabecera de una ficha | 420ms tras 80ms, desde escala .94 |
 | Cadena de evolución | 360ms desde 4px a la izquierda; 160ms + 70ms por paso |
 | Movimientos de la ficha de Pokémon | cada tarjeta espera oculta y entra sola al aparecer en pantalla, en escalera: 440ms, sube 8px, 35ms entre las que llegan juntas (el paso se acorta para no pasar de 500ms). Al cargar, la escalera empieza cuando su bloque ya casi ha entrado (`AparecerAlVer`) |
@@ -665,7 +665,7 @@ En la ficha de objeto, la cabecera muestra «Bolsillo» y «Precio» cuando cons
 | Pieles de las vistas previas | La foto de zona y la foto de lugar usan la pantalla de Pokédex (`c.dex`). Los paneles de texto (equipo del entrenador, «+N» y nota de objeto) usan fondo `--panel2` y borde `--rule`. |
 | Visor de imágenes | entrada CSS de 180ms, sin animación con `prefers-reduced-motion` |
 | Marcar captura | rebote del sprite o de la pokéball 380ms `cubic-bezier(.34,1.56,.64,1)`; punto 260ms |
-| Al cargar una página | la página (`<main>`) no sale hasta que han llegado las imágenes que se ven, las fuentes y, con clave, las capturas del juego, con un tope de 3 s, y sale en un fotograma limpio (dos seguidos de menos de 24ms) para que la entrada no arranque a saltos; la entrada empieza entonces, con todo pintado. En una navegación, la barra de carga sigue hasta que sale (`src/lib/esperaPagina.ts`) |
+| Al cargar una página | la página (`<main>`) no sale hasta que han llegado las imágenes que se ven, las fuentes y, con clave, las marcas del juego si la página las enseña (casillas con `data-marca`; la portada y las páginas sin casillas no las esperan), con un tope de 3 s, y sale en un fotograma limpio (dos seguidos de menos de 24ms) para que la entrada no arranque a saltos; la entrada empieza entonces, con todo pintado. En una navegación, la barra de carga sigue hasta que sale (`src/lib/esperaPagina.ts`) |
 | Sprite que llega tarde (tras el tope o al hacer scroll) | hueco quieto (círculo de `--ed` al 15%) y fundido de 240ms al cargar. En Capturas, sin hueco: la silueta se mantiene mientras carga |
 | Navegación lenta | barra en zigzag de 5px arriba, solo si tarda más de 150ms; avanza al 82% en 2,4s y termina en 180ms |
 

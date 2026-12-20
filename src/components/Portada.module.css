@@ -7,6 +7,13 @@
 .door nav a{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-height:44px;padding:0 10px;color:var(--mut);text-decoration:none;font-weight:500;transition:color .2s}
 .door nav a::after{content:attr(data-t);height:0;overflow:hidden;visibility:hidden;font-weight:800}
 .door nav a:hover,.door nav a:focus-visible{color:var(--ink);font-weight:800}
+
+/* Entrada de la puerta (#65): logo, buscador y secciones suben 10px en orden de lectura. Empieza cuando sale la
+   página (mientras espera, globals.css pausa las animaciones de <main>); con movimiento reducido no hay animación. */
+.door>h1,.door>:nth-child(2){--entrada-dy:10px;animation:var(--animacion-entra) 420ms var(--entrada-suave) backwards}
+.door>:nth-child(2){animation-delay:90ms}
+.door nav a{animation:var(--animacion-entra) 360ms var(--entrada-suave) backwards;animation-delay:calc(180ms + (sibling-index() - 1) * 30ms)}
+
 @media (max-height:480px){
   .main{min-height:0;place-items:start center;padding:8px 12px}
   .door nav{margin-top:12px}
