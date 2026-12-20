@@ -25,7 +25,7 @@ export default function Casilla({ tipo, clave, etiqueta, bola }: Props) {
           marcar(tipo, clave, e.target.checked)
         }}
       />
-      <label className={bola ? s.ball : s.box} htmlFor={id} data-recien={(recien && marcada) || undefined}>
+      <label className={bola ? s.ball : s.box} htmlFor={id} data-marca="" data-recien={(recien && marcada) || undefined}>
         <i>
           {!bola && <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" strokeWidth="3" />

@@ -170,7 +170,7 @@ export default function Capturas({ juego, region, nacional, regional }: Props) {
           <span className="zz" aria-hidden="true" />
         </label>
       </div>
-      <div className={`${s.cells} entra`} key={`${dex}:${mostrar}:${consulta.trim()}`} data-filtrado={filtrado || undefined}
+      <div className={`${s.cells} entra`} data-marca="" key={`${dex}:${mostrar}:${consulta.trim()}`} data-filtrado={filtrado || undefined}
         ref={rejilla} onPointerDown={iniciar} onClick={pulsar} onDragStart={(e) => e.preventDefault()}>
         {visibles.map((fila) => (
           <CasillaCaptura key={fila.nacional} fila={fila} juego={juego} capturado={capturas.has(fila.nacional)}
